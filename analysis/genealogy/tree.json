@@ -1,0 +1,1322 @@
+{
+  "meta": {
+    "title": "Prester John genealogy \u2014 the channel's claimed family tree",
+    "date": "2026-11-27",
+    "status": "v1",
+    "sources": [
+      "GENEALOGY.md",
+      "segments_index.md",
+      "COMPARE_CONTRAST.md"
+    ],
+    "coverage": "35 full transcripts + 165 descriptions",
+    "rule": "The tree is the CHANNEL'S claimed tree unless an edge is marked Verified against an independent source. Channel claims are recorded, not adopted.",
+    "node_count": 77,
+    "edge_count": 84
+  },
+  "nodes": [
+    {
+      "id": "boaz",
+      "label": "Boaz",
+      "class": "verified",
+      "note": "Ruth 4:21-22."
+    },
+    {
+      "id": "david_king",
+      "label": "King David of Israel (c. 1000 BC)",
+      "class": "verified",
+      "note": "Biblical king; the name the whole tree hangs on."
+    },
+    {
+      "id": "solomon_king",
+      "label": "Solomon, son of David",
+      "class": "verified",
+      "note": "Biblical king, 10th c. BC."
+    },
+    {
+      "id": "sheba",
+      "label": "Queen of Sheba",
+      "class": "claim",
+      "note": "Kebra Nagast tradition."
+    },
+    {
+      "id": "menelik",
+      "label": "Menelik I",
+      "class": "claim",
+      "note": "Son of Solomon and Sheba in the Kebra Nagast tradition."
+    },
+    {
+      "id": "abyssinia_kings",
+      "label": "Kings of Abyssinia / Ethiopia",
+      "class": "claim",
+      "note": "Said to descend from Solomon son of David."
+    },
+    {
+      "id": "zerubbabel",
+      "label": "Zerubbabel",
+      "class": "claim",
+      "note": "Named once as the bridge from David to the Exilarchs."
+    },
+    {
+      "id": "aaron_b",
+      "label": "Aaron",
+      "class": "verified",
+      "note": "Biblical."
+    },
+    {
+      "id": "eleazar",
+      "label": "Eleazar, son of Aaron",
+      "class": "verified",
+      "note": "Biblical."
+    },
+    {
+      "id": "phinehas",
+      "label": "Phinehas, grandson of Aaron",
+      "class": "verified",
+      "note": "Biblical."
+    },
+    {
+      "id": "rechab",
+      "label": "Rechab",
+      "class": "verified",
+      "note": "Biblical (Jeremiah 35)."
+    },
+    {
+      "id": "jonadab",
+      "label": "Jonadab, son of Rechab",
+      "class": "verified",
+      "note": "Biblical (Jeremiah 35)."
+    },
+    {
+      "id": "sargon",
+      "label": "Sargon of Akkad",
+      "class": "verified",
+      "note": "Historical."
+    },
+    {
+      "id": "naram_sin",
+      "label": "Naram-Sin, grandson of Sargon",
+      "class": "verified",
+      "note": "Historical."
+    },
+    {
+      "id": "cush",
+      "label": "Cush",
+      "class": "claim",
+      "note": "Genesis 10, as read by the host."
+    },
+    {
+      "id": "havilah",
+      "label": "Havilah, son of Cush",
+      "class": "claim",
+      "note": "Genesis 10, as read by the host; ASR garbled."
+    },
+    {
+      "id": "magi",
+      "label": "The Three Magi",
+      "class": "claim",
+      "note": "Prester John is claimed as their descendant."
+    },
+    {
+      "id": "bagratid_david",
+      "label": "David, 78th descendant (Bagratid claim)",
+      "class": "unverified",
+      "note": "78 generations claimed, none listed."
+    },
+    {
+      "id": "exilarch_office",
+      "label": "The Exilarch (office, Babylon)",
+      "class": "verified",
+      "note": "Hereditary head of the Babylonian Jewish community, tracing descent from David. Definition verified; the chain as the host builds it is Channel claim."
+    },
+    {
+      "id": "hezekiah",
+      "label": "Hezekiah, last Exilarch (d. 1040)",
+      "class": "verified",
+      "note": "Wikipedia: last exilarch, tortured to death 1040."
+    },
+    {
+      "id": "david10",
+      "label": "David X, 'last Exilarch' (d. 1305)",
+      "class": "conflict",
+      "note": "Host calls him the last exilarch of his lineage to reign in Babylon in 1305 - 265 years after Hezekiah."
+    },
+    {
+      "id": "solomon1_ex",
+      "label": "Solomon I, Exilarch (king of Telmas)",
+      "class": "unverified",
+      "note": "Claimed son of Prester John."
+    },
+    {
+      "id": "solomon2_ex",
+      "label": "Solomon II, Babylonian Exilarch",
+      "class": "unverified",
+      "note": "Named by the host; no independent check in the record."
+    },
+    {
+      "id": "makir",
+      "label": "Makir, grandson of Solomon II",
+      "class": "unverified",
+      "note": "Named once by the host."
+    },
+    {
+      "id": "hasdai6",
+      "label": "Hasdai VI of Babylon",
+      "class": "unverified",
+      "note": "Claimed son of Prester John / David."
+    },
+    {
+      "id": "david_nathan",
+      "label": "David Nathan (second Exilarch line)",
+      "class": "unverified",
+      "note": "Named once; never placed (no father, son, or dates)."
+    },
+    {
+      "id": "ben_david",
+      "label": "Ben David (Exilarch claimant)",
+      "class": "unverified",
+      "note": "Competed with his brother for the post of exilarch."
+    },
+    {
+      "id": "jacob",
+      "label": "Jacob (married into the Exilarch family)",
+      "class": "unverified",
+      "note": "Named once by the host."
+    },
+    {
+      "id": "hannah",
+      "label": "Hannah, daughter of the Babylonian Exilarch",
+      "class": "unverified",
+      "note": "First wife of Prester John / Jadon, mother of Solomon I."
+    },
+    {
+      "id": "exilarch_david_sain",
+      "label": "Exilarch David Sain of Babylon",
+      "class": "conflict",
+      "note": "Claimed son of Rajadhiraja Chola II; the name is also part of the failed 'David VI Soslan' merge."
+    },
+    {
+      "id": "rajaraja1",
+      "label": "Rajaraja Chola I",
+      "class": "verified",
+      "note": "Historical Chola king."
+    },
+    {
+      "id": "rajendra1",
+      "label": "Rajendra Chola I",
+      "class": "verified",
+      "note": "Historical; son and successor of Rajaraja I."
+    },
+    {
+      "id": "kulothunga1",
+      "label": "Kulothunga Chola I",
+      "class": "verified",
+      "note": "Historical Chola king."
+    },
+    {
+      "id": "kulothunga2",
+      "label": "Kulothunga Chola II",
+      "class": "verified",
+      "note": "Historical Chola king, reigned 1133-1146."
+    },
+    {
+      "id": "vikrama_chola",
+      "label": "Vikrama Chola",
+      "class": "verified",
+      "note": "Historical Chola king, reigned 1118-1133; son of Kulothunga I, father of Kulothunga II and of Neriyudaiperumal."
+    },
+    {
+      "id": "neriyudaiperumal",
+      "label": "Neriyudaiperumal (Sangama Chola)",
+      "class": "verified",
+      "note": "Father of Rajadhiraja Chola II, per the Pallavarayanpettai inscription; per some historians a brother of Kulothunga II."
+    },
+    {
+      "id": "sister_kulothunga",
+      "label": "Sister of Kulothunga II (host's claim - unnamed)",
+      "class": "conflict",
+      "note": "The host's claim. CONTRADICTED by the Pallavarayanpettai inscription as reported on Wikipedia: Rajadhiraja II's father was Neriyudaiperumal (Sangama), grandson of Vikrama Chola - not a sister of Kulothunga II. The host misread 'maternal grandson of Vikrama Chola' as 'grandson through his mother of Kulothunga Chola II'. Kept as a fork - see CONFLICT_RESEARCH.md section 9."
+    },
+    {
+      "id": "rajadhiraja2",
+      "label": "Rajadhiraja Chola II (r. 1166-1178)",
+      "class": "verified",
+      "note": "Historical 12th-century Tamil king."
+    },
+    {
+      "id": "son_david_chola",
+      "label": "Son of Rajadhiraja II ('a David')",
+      "class": "unverified",
+      "note": "Claimed son; unnamed."
+    },
+    {
+      "id": "bagrat2",
+      "label": "Bagrat II of Georgia",
+      "class": "verified",
+      "note": "Historical Bagratid."
+    },
+    {
+      "id": "bagrat3",
+      "label": "Bagrat III of Georgia",
+      "class": "verified",
+      "note": "Historical; son of Gurgen II, grandson of Bagrat II."
+    },
+    {
+      "id": "george1",
+      "label": "George I of Georgia",
+      "class": "verified",
+      "note": "Historical; son of Bagrat III."
+    },
+    {
+      "id": "david_soslan",
+      "label": "David Soslan - MERGED NODE",
+      "class": "conflict",
+      "note": "ONE node carrying TWO claimed identities: Alan prince (Verified, Wikipedia) and Babylonian Exilarch (Channel claim). The merge fails - see GAPS A-1. Shown as one node deliberately so the merge is visible."
+    },
+    {
+      "id": "tamar",
+      "label": "Queen Tamar of Georgia",
+      "class": "verified",
+      "note": "Historical queen, r. 1184-1213."
+    },
+    {
+      "id": "george4",
+      "label": "George IV of Georgia",
+      "class": "verified",
+      "note": "Son of Tamar and David Soslan."
+    },
+    {
+      "id": "rusudan_daughter",
+      "label": "Rusudan, daughter of Tamar",
+      "class": "verified",
+      "note": "Historical; daughter of Tamar and David Soslan."
+    },
+    {
+      "id": "rusudan_aunt",
+      "label": "Rusudan, paternal aunt of Tamar",
+      "class": "verified",
+      "note": "Historical; daughter of Demetrius I."
+    },
+    {
+      "id": "demetrius1",
+      "label": "Demetrius I of Georgia",
+      "class": "verified",
+      "note": "Historical king; father of Rusudan the aunt."
+    },
+    {
+      "id": "borena",
+      "label": "Borena, mother of Tamar (Alan princess)",
+      "class": "verified",
+      "note": "Historical; Tamar's mother."
+    },
+    {
+      "id": "khazar_kagan",
+      "label": "The Khazar Kagan",
+      "class": "claim",
+      "note": "Unnamed ruler; host gives two versions of who he is."
+    },
+    {
+      "id": "aaron2",
+      "label": "King Aaron II (Khazar)",
+      "class": "unverified",
+      "note": "Host gives him as an alternative to the Kagan as David of Taman's grandfather."
+    },
+    {
+      "id": "daughter_kagan",
+      "label": "Daughter of the Khazar Kagan (unnamed)",
+      "class": "claim",
+      "note": "Mother of King David of Taman."
+    },
+    {
+      "id": "david_taman",
+      "label": "King David of Taman (Khazar)",
+      "class": "claim",
+      "note": "A real figure in the literature: purported Khazar ruler, reigned 986-998, known from a single document of uncertain authenticity (possibly a Firkovich forgery). The host's 'grandson of the Khazar Kagan' and marriage to Princess Tamar are not in that record. See CONFLICT_RESEARCH.md section 11."
+    },
+    {
+      "id": "tamar_ross",
+      "label": "Princess Tamar (Ross / Khazar line)",
+      "class": "conflict",
+      "note": "A SECOND Tamar, distinct from Queen Tamar of Georgia - same name, different person. See GAPS A-2."
+    },
+    {
+      "id": "george_taman",
+      "label": "George, son of David of Taman and Tamar",
+      "class": "unverified",
+      "note": "ASR garbled ('George zul zenobius'); claimed son."
+    },
+    {
+      "id": "prester_john",
+      "label": "PRESTER JOHN (claimed hub)",
+      "class": "hub",
+      "note": "The hub every line converges on. Every identity edge into this node is a Channel claim unless marked Verified."
+    },
+    {
+      "id": "wang_khan",
+      "label": "Wang Khan (Ong Khan)",
+      "class": "claim",
+      "note": "Historical Kerait ruler (d. 1203); identity with Prester John is Channel claim."
+    },
+    {
+      "id": "caras",
+      "label": "Caras / Karas",
+      "class": "unverified",
+      "note": "Claimed father of Wang Khan."
+    },
+    {
+      "id": "genghis",
+      "label": "Genghis Khan",
+      "class": "verified",
+      "note": "Historical (1162-1227)."
+    },
+    {
+      "id": "batu",
+      "label": "Batu Khan, grandson of Genghis",
+      "class": "verified",
+      "note": "Historical."
+    },
+    {
+      "id": "daughter_pj",
+      "label": "Daughter of Prester John (unnamed)",
+      "class": "claim",
+      "note": "Claimed to marry a Khan to establish a maternal lineage."
+    },
+    {
+      "id": "daughter_gk",
+      "label": "Daughter of the Great Khan (unnamed)",
+      "class": "claim",
+      "note": "Claimed wife of Prester John."
+    },
+    {
+      "id": "great_khan",
+      "label": "The Great Khan",
+      "class": "claim",
+      "note": "Unnamed; father of Prester John's claimed wife."
+    },
+    {
+      "id": "parsifal",
+      "label": "Parsifal / Parzival",
+      "class": "unverified",
+      "note": "Prester John is claimed as his son, grandson, or nephew - the host himself does not know which."
+    },
+    {
+      "id": "lebna_dengal",
+      "label": "Lebna Dengal (David II of Ethiopia, r. 1508-1540)",
+      "class": "verified",
+      "note": "Real Ethiopian emperor, also called David II. Existence Verified; identity with Prester John is Channel claim."
+    },
+    {
+      "id": "david_title",
+      "label": "'David' - the title (office)",
+      "class": "claim",
+      "note": "The merge mechanism: 'David is a title being passed on... Solomon is still a David' (#19 13:18)."
+    },
+    {
+      "id": "clan_ross",
+      "label": "Clan Ross",
+      "class": "verified",
+      "note": "Real Scottish Highland clan."
+    },
+    {
+      "id": "roose",
+      "label": "Roose / Rus",
+      "class": "claim",
+      "note": "Sound-alike bridge to Russia."
+    },
+    {
+      "id": "russia",
+      "label": "Russia",
+      "class": "claim",
+      "note": "Claimed to take its name from Clan Ross / Roose."
+    },
+    {
+      "id": "picts",
+      "label": "The Picts",
+      "class": "claim",
+      "note": "Claimed to be Clan Ross."
+    },
+    {
+      "id": "druses",
+      "label": "The Druses",
+      "class": "claim",
+      "note": "Claimed to be Clan Ross / Roose."
+    },
+    {
+      "id": "andrews",
+      "label": "The Andrews family",
+      "class": "claim",
+      "note": "Host's family; claimed kindred of the kings of Jerusalem."
+    },
+    {
+      "id": "st_andrew",
+      "label": "St Andrew",
+      "class": "verified",
+      "note": "Scotland's patron saint."
+    },
+    {
+      "id": "jerusalem_kings",
+      "label": "Kings of Jerusalem",
+      "class": "claim",
+      "note": "The Andrews are claimed as their kindred."
+    },
+    {
+      "id": "host_andrews",
+      "label": "The host (Andrews)",
+      "class": "verified",
+      "note": "The host says on camera his last name is Andrews (#1 1:39:51). The genealogy ends at the genealogist."
+    },
+    {
+      "id": "pharaoh",
+      "label": "The Hebrew Pharaoh",
+      "class": "claim",
+      "note": "Legendary; father of Princess Scotia."
+    },
+    {
+      "id": "scotia",
+      "label": "Princess Scotia",
+      "class": "claim",
+      "note": "Legendary eponym of Scotland; daughter of the Pharaoh."
+    }
+  ],
+  "edges": [
+    {
+      "parent": "boaz",
+      "child": "david_king",
+      "relation": "great-grandfather of",
+      "kind": "descent",
+      "source_video": 22,
+      "timestamp": "36:09",
+      "tag": "Verified",
+      "note": "Ruth 4:21-22: David is the great-grandson of Boaz."
+    },
+    {
+      "parent": "david_king",
+      "child": "solomon_king",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 12,
+      "timestamp": "1:34:13",
+      "tag": "Verified",
+      "note": "Bible: Solomon son of David, king of Israel."
+    },
+    {
+      "parent": "solomon_king",
+      "child": "menelik",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 7,
+      "timestamp": "29:29",
+      "tag": "Channel claim",
+      "note": "Kebra Nagast tradition: Menelik son of Solomon and the Queen of Sheba."
+    },
+    {
+      "parent": "sheba",
+      "child": "menelik",
+      "relation": "mother of",
+      "kind": "descent",
+      "source_video": 7,
+      "timestamp": "29:29",
+      "tag": "Channel claim",
+      "note": "Kebra Nagast tradition."
+    },
+    {
+      "parent": "menelik",
+      "child": "abyssinia_kings",
+      "relation": "ancestor of",
+      "kind": "descent",
+      "source_video": 12,
+      "timestamp": "1:34:13",
+      "tag": "Channel claim",
+      "note": "Kings of Abyssinia are said to be descended from Solomon son of David."
+    },
+    {
+      "parent": "david_king",
+      "child": "zerubbabel",
+      "relation": "descendant of (via the exile line)",
+      "kind": "descent",
+      "source_video": 19,
+      "timestamp": "53:32",
+      "tag": "Channel claim",
+      "note": "Hezekiah traced descent from David through Zerubbabel; the generations between are never given (GAPS M-8)."
+    },
+    {
+      "parent": "david_king",
+      "child": "bagratid_david",
+      "relation": "78th descendant of (claimed)",
+      "kind": "descent",
+      "source_video": 10,
+      "timestamp": "1:14:30",
+      "tag": "Unverified",
+      "note": "78 generations claimed, none listed (GAPS M-5)."
+    },
+    {
+      "parent": "aaron_b",
+      "child": "eleazar",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 32,
+      "timestamp": "19:39",
+      "tag": "Verified",
+      "note": "Bible: Eleazar son of Aaron."
+    },
+    {
+      "parent": "eleazar",
+      "child": "phinehas",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 32,
+      "timestamp": "19:39",
+      "tag": "Verified",
+      "note": "Bible: Phinehas, grandson of Aaron, son of Eleazar."
+    },
+    {
+      "parent": "rechab",
+      "child": "jonadab",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 23,
+      "timestamp": "1:25:41",
+      "tag": "Verified",
+      "note": "Bible (Jeremiah 35): Jonadab son of Rechab forbade his descendants wine."
+    },
+    {
+      "parent": "sargon",
+      "child": "naram_sin",
+      "relation": "grandfather of",
+      "kind": "descent",
+      "source_video": 11,
+      "timestamp": "1:12:47",
+      "tag": "Verified",
+      "note": "Standard history: Naram-Sin was Sargon's grandson."
+    },
+    {
+      "parent": "cush",
+      "child": "havilah",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 24,
+      "timestamp": "1:09:33",
+      "tag": "Channel claim",
+      "note": "Host reading Genesis 10; ASR garbled ('Havila the son of Kusha')."
+    },
+    {
+      "parent": "magi",
+      "child": "prester_john",
+      "relation": "ancestor of",
+      "kind": "descent",
+      "source_video": 17,
+      "timestamp": "9:38",
+      "tag": "Channel claim",
+      "note": "Prester John claimed as a descendant of the Three Magi; also #22 1:23:49, #30 47:16."
+    },
+    {
+      "parent": "david_king",
+      "child": "david_title",
+      "relation": "becomes (David as a title)",
+      "kind": "identity",
+      "source_video": 19,
+      "timestamp": "13:18",
+      "tag": "Channel claim",
+      "note": "The merge mechanism, stated by the host: 'David is a title being passed on... Solomon is still a David.'"
+    },
+    {
+      "parent": "prester_john",
+      "child": "david_title",
+      "relation": "IS",
+      "kind": "identity",
+      "source_video": 19,
+      "timestamp": "13:18",
+      "tag": "Channel claim",
+      "note": "Prester John is a David because David is a title, not a person."
+    },
+    {
+      "parent": "prester_john",
+      "child": "exilarch_office",
+      "relation": "father of (the Exilarchs)",
+      "kind": "descent",
+      "source_video": 27,
+      "timestamp": "14:01",
+      "tag": "Channel claim",
+      "note": "Also #23 1:02:36: 'Prester John being the father of exilarch.'"
+    },
+    {
+      "parent": "prester_john",
+      "child": "solomon1_ex",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 31,
+      "timestamp": "51:04",
+      "tag": "Channel claim",
+      "note": "'Prester John, father of Solomon the first, the Israelite king of Telmas.' Also #32 1:16:11."
+    },
+    {
+      "parent": "prester_john",
+      "child": "hasdai6",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 19,
+      "timestamp": "1:03:27",
+      "tag": "Channel claim",
+      "note": "'Father of Hasdai the sixth of Babylon.'"
+    },
+    {
+      "parent": "exilarch_office",
+      "child": "hannah",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 25,
+      "timestamp": "1:15:04",
+      "tag": "Channel claim",
+      "note": "Hannah, daughter of the Babylonian Exilarch; also #19 1:02:33."
+    },
+    {
+      "parent": "hannah",
+      "child": "prester_john",
+      "relation": "spouse of (first wife)",
+      "kind": "spouse",
+      "source_video": 19,
+      "timestamp": "1:21:46",
+      "tag": "Channel claim",
+      "note": "'Jadon married his first wife... Hannah the daughter of the Babylonian [Exilarch].' Also #31 38:48."
+    },
+    {
+      "parent": "hannah",
+      "child": "solomon1_ex",
+      "relation": "mother of",
+      "kind": "descent",
+      "source_video": 31,
+      "timestamp": "38:48",
+      "tag": "Channel claim",
+      "note": "Husband of Lady Hannah of Babylon, father of Solomon the first."
+    },
+    {
+      "parent": "solomon1_ex",
+      "child": "solomon2_ex",
+      "relation": "successor of (Exilarch)",
+      "kind": "descent",
+      "source_video": 27,
+      "timestamp": "1:25:06",
+      "tag": "Channel claim",
+      "note": "'Solomon II, Babylonian exilarch.' Succession asserted, not traced."
+    },
+    {
+      "parent": "solomon2_ex",
+      "child": "makir",
+      "relation": "grandfather of",
+      "kind": "descent",
+      "source_video": 27,
+      "timestamp": "1:31:38",
+      "tag": "Channel claim",
+      "note": "'Solomon II and his grandson Makir.'"
+    },
+    {
+      "parent": "exilarch_office",
+      "child": "hezekiah",
+      "relation": "last of (d. 1040)",
+      "kind": "descent",
+      "source_video": 19,
+      "timestamp": "53:32",
+      "tag": "Verified",
+      "note": "Wikipedia (COMPARE_CONTRAST \u00a71): last exilarch, Hezekiah, imprisoned and tortured to death in 1040."
+    },
+    {
+      "parent": "exilarch_office",
+      "child": "david10",
+      "relation": "last of his lineage (d. 1305)",
+      "kind": "descent",
+      "source_video": 25,
+      "timestamp": "1:19:21",
+      "tag": "Channel claim",
+      "note": "'The last exilarch of his lineage to reign in Babylon was David the 10th, 1305.' CONFLICTS with Hezekiah (d. 1040) - see GAPS A-4."
+    },
+    {
+      "parent": "david_king",
+      "child": "david_nathan",
+      "relation": "descendant of (second Exilarch line)",
+      "kind": "descent",
+      "source_video": 14,
+      "timestamp": "1:30:20",
+      "tag": "Channel claim",
+      "note": "'Second exilarch line of descendant of King David is David Nathan.' Never placed: no father, son, or dates (GAPS M-11)."
+    },
+    {
+      "parent": "exilarch_office",
+      "child": "ben_david",
+      "relation": "claimant of",
+      "kind": "association",
+      "source_video": 25,
+      "timestamp": "1:13:34",
+      "tag": "Channel claim",
+      "note": "Competition between Ben David and his brother for the post of exilarch."
+    },
+    {
+      "parent": "jacob",
+      "child": "exilarch_office",
+      "relation": "married into",
+      "kind": "association",
+      "source_video": 27,
+      "timestamp": "1:35:15",
+      "tag": "Channel claim",
+      "note": "'Jacob married into the Davidic exilarch family, married into the line of David.'"
+    },
+    {
+      "parent": "rajadhiraja2",
+      "child": "exilarch_david_sain",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 31,
+      "timestamp": "35:43",
+      "tag": "Channel claim",
+      "note": "'Exilarch David Sain of Babylon, son of Rajaraja Chola II.' Also phrased as 'exilarch father of exilarch David Sain' (#14 1:24:10) - same claim, since Rajadhiraja = Prester John = father of exilarchs."
+    },
+    {
+      "parent": "rajaraja1",
+      "child": "rajendra1",
+      "relation": "father of / successor",
+      "kind": "descent",
+      "source_video": 14,
+      "timestamp": "36:05",
+      "tag": "Verified",
+      "note": "Standard Chola history as read by the host: Rajendra I, son and successor of Rajaraja I."
+    },
+    {
+      "parent": "rajendra1",
+      "child": "kulothunga1",
+      "relation": "ancestor of",
+      "kind": "descent",
+      "source_video": 13,
+      "timestamp": "1:36:45",
+      "tag": "Channel claim",
+      "note": "Generations between Rajendra I and Kulothunga I (Rajadhiraja I, Rajendra II, Virarajendra, Athirajendra) are never traced (GAPS M-9)."
+    },
+    {
+      "parent": "kulothunga1",
+      "child": "vikrama_chola",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 9,
+      "timestamp": "1:01:59",
+      "tag": "Verified",
+      "note": "Vikrama Chola, son of Kulothunga I. The verified chain fills the gap the host leaves between Kulothunga I and Kulothunga II."
+    },
+    {
+      "parent": "vikrama_chola",
+      "child": "kulothunga2",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 9,
+      "timestamp": "1:01:59",
+      "tag": "Verified",
+      "note": "Chellur plates: Kulothunga II was the son of Vikrama Chola. Some secondary sources call him grandson instead - the sources disagree; see CONFLICT_RESEARCH.md section 9."
+    },
+    {
+      "parent": "vikrama_chola",
+      "child": "neriyudaiperumal",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 10,
+      "timestamp": "32:27",
+      "tag": "Verified",
+      "note": "Pallavarayanpettai inscription as reported on Wikipedia: Ediriliperumal (Rajadhiraja II) was 'the son of Neriyudaiperumal and the grandson of Vikrama Chola.'"
+    },
+    {
+      "parent": "neriyudaiperumal",
+      "child": "rajadhiraja2",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 10,
+      "timestamp": "32:27",
+      "tag": "Verified",
+      "note": "Wikipedia infobox: Father - Sangama Chola (aka Neriyudaiperumal). This is the verified chain; the host's 'grandson through his mother of Kulothunga II' is a misreading - see the fork edges below."
+    },
+    {
+      "parent": "vikrama_chola",
+      "child": "rajadhiraja2",
+      "relation": "grandfather of",
+      "kind": "descent",
+      "source_video": 10,
+      "timestamp": "32:27",
+      "tag": "Verified",
+      "note": "Wikipedia: Rajadhiraja II was 'a maternal grandson of Vikrama Chola.' Maternal vs paternal is itself a fork in the sources: the inscription gives the line through his father Neriyudaiperumal, which would make him a paternal grandson."
+    },
+    {
+      "parent": "kulothunga2",
+      "child": "neriyudaiperumal",
+      "relation": "brothers (per some historians)",
+      "kind": "association",
+      "source_video": 10,
+      "timestamp": "32:27",
+      "tag": "Verified",
+      "note": "Wikipedia: 'According to some historians, Neriyudaiperumal the father of Rajadhiraja Chola II was a brother of Kulothunga Chola II and another son of Vikrama Chola.' So Rajadhiraja II is Kulothunga II's NEPHEW, not his grandson."
+    },
+    {
+      "parent": "kulothunga2",
+      "child": "sister_kulothunga",
+      "relation": "father of (HOST'S CLAIM - contradicted)",
+      "kind": "descent",
+      "source_video": 10,
+      "timestamp": "32:27",
+      "tag": "Channel claim",
+      "note": "FORK - the host's claim, kept, not deleted. CONTRADICTED by the Pallavarayanpettai inscription (Wikipedia): Rajadhiraja II's father was Neriyudaiperumal, grandson of Vikrama Chola. The host misread 'maternal grandson of Vikrama Chola' as 'grandson through his mother of Kulothunga Chola II.' See CONFLICT_RESEARCH.md section 9."
+    },
+    {
+      "parent": "sister_kulothunga",
+      "child": "rajadhiraja2",
+      "relation": "mother of (HOST'S CLAIM - contradicted)",
+      "kind": "descent",
+      "source_video": 9,
+      "timestamp": "1:01:59",
+      "tag": "Channel claim",
+      "note": "FORK - the host's claim, kept, not deleted. 'Grandson through his mother of Kulothunga Chola II' (#9 1:01:59; #10 32:07; #13 1:35:54). The verified chain runs through his FATHER Neriyudaiperumal. See CONFLICT_RESEARCH.md section 9."
+    },
+    {
+      "parent": "rajadhiraja2",
+      "child": "son_david_chola",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 35,
+      "timestamp": "6:24",
+      "tag": "Channel claim",
+      "note": "'His son is a David, he's a David and a Chola.'"
+    },
+    {
+      "parent": "rajadhiraja2",
+      "child": "prester_john",
+      "relation": "IS",
+      "kind": "identity",
+      "source_video": 7,
+      "timestamp": "1:13:17",
+      "tag": "Channel claim",
+      "note": "'Prester John was Rajadhiraja Chola II.' Also #7 1:13:46, #10 31:40, #14 9:10."
+    },
+    {
+      "parent": "prester_john",
+      "child": "wang_khan",
+      "relation": "IS (also called)",
+      "kind": "identity",
+      "source_video": 19,
+      "timestamp": "4:07",
+      "tag": "Channel claim",
+      "note": "'Prester John is also called Wang Khan.' Also #21 43:08, #25 1:05:59."
+    },
+    {
+      "parent": "caras",
+      "child": "wang_khan",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 26,
+      "timestamp": "1:13:22",
+      "tag": "Channel claim",
+      "note": "'John also known as Wang Khan, son of Caras.' Inference: 'Caras' is plausibly ASR for Kurchakus (Khurchakus) Buyruk Khan, Toghrul's father per the sources. See CONFLICT_RESEARCH.md section 6."
+    },
+    {
+      "parent": "prester_john",
+      "child": "genghis",
+      "relation": "foster father of",
+      "kind": "descent",
+      "source_video": 12,
+      "timestamp": "13:13",
+      "tag": "Channel claim",
+      "note": "'They're calling Prester John the foster father of Genghis.' Also #14 46:43, #26 1:13:39 (blood uncle or foster father)."
+    },
+    {
+      "parent": "genghis",
+      "child": "batu",
+      "relation": "grandfather of",
+      "kind": "descent",
+      "source_video": 26,
+      "timestamp": "54:15",
+      "tag": "Verified",
+      "note": "Standard Mongol history: Batu Khan, grandson of Genghis Khan. Also #26 1:37:00."
+    },
+    {
+      "parent": "prester_john",
+      "child": "daughter_pj",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 38,
+      "timestamp": "1:26:13",
+      "tag": "Channel claim",
+      "note": "'Khan wants to marry Prester John's daughter to establish a lineage... a maternal lineage.' Daughter unnamed (GAPS M-7)."
+    },
+    {
+      "parent": "great_khan",
+      "child": "daughter_gk",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 6,
+      "timestamp": "15:51",
+      "tag": "Channel claim",
+      "note": "'Emperor Prester John taketh always to his wife the daughter of the Great Khan.' Daughter unnamed (GAPS M-3)."
+    },
+    {
+      "parent": "daughter_gk",
+      "child": "prester_john",
+      "relation": "spouse of",
+      "kind": "spouse",
+      "source_video": 6,
+      "timestamp": "15:51",
+      "tag": "Channel claim",
+      "note": "One of Prester John's two claimed wives - never reconciled with Hannah (GAPS M-3)."
+    },
+    {
+      "parent": "parsifal",
+      "child": "prester_john",
+      "relation": "father / grandfather / nephew of (unsure)",
+      "kind": "descent",
+      "source_video": 32,
+      "timestamp": "42:29",
+      "tag": "Unverified",
+      "note": "'Prester John is like the son of Parsifal or grandson or nephew.' The host himself flags the uncertainty (#40 1:16:57). RESOLVED by the source: in Wolfram's Parzival, Prester John is the son of Feirefiz, Parzival's half-brother - i.e. Parzival's NEPHEW. See CONFLICT_RESEARCH.md section 10 and GAPS A-11."
+    },
+    {
+      "parent": "prester_john",
+      "child": "lebna_dengal",
+      "relation": "IS",
+      "kind": "identity",
+      "source_video": 15,
+      "timestamp": "23:54",
+      "tag": "Channel claim",
+      "note": "'Call King David many of times: Lebna Dengal... Rajadhiraja Chola.' Also #31 0:55. Lebna Dengal's existence is Verified; the identity is Channel claim."
+    },
+    {
+      "parent": "prester_john",
+      "child": "lebna_dengal",
+      "relation": "ancestor of (descendant of earlier Prester Johns)",
+      "kind": "descent",
+      "source_video": 22,
+      "timestamp": "41:28",
+      "tag": "Channel claim",
+      "note": "'The Prester John in the 1500s is just a descendant of the previous Prester Johns.' CONTRADICTS the identity edge above - the host claims both (GAPS A-8)."
+    },
+    {
+      "parent": "bagrat2",
+      "child": "bagrat3",
+      "relation": "grandfather of",
+      "kind": "descent",
+      "source_video": 19,
+      "timestamp": "1:11:42",
+      "tag": "Channel claim",
+      "note": "Host's chain is garbled ('George I was the son of Bagrat III who was the grandson of...'); the intermediate generation (Gurgen II) is not named."
+    },
+    {
+      "parent": "bagrat3",
+      "child": "george1",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 19,
+      "timestamp": "1:11:42",
+      "tag": "Verified",
+      "note": "Standard Georgian history: George I was the son of Bagrat III."
+    },
+    {
+      "parent": "george1",
+      "child": "david_soslan",
+      "relation": "ancestor of (ascribed)",
+      "kind": "descent",
+      "source_video": 7,
+      "timestamp": "1:10:05",
+      "tag": "Verified",
+      "note": "18th-century scholar Prince Vakhushti ascribed David Soslan's descent to George I of Georgia. Also #26 1:10:02."
+    },
+    {
+      "parent": "demetrius1",
+      "child": "rusudan_aunt",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 7,
+      "timestamp": "1:16:14",
+      "tag": "Verified",
+      "note": "Rusudan, daughter of Demetrius I; Tamar's paternal aunt. Also #7 1:16:22."
+    },
+    {
+      "parent": "rusudan_aunt",
+      "child": "david_soslan",
+      "relation": "patron of",
+      "kind": "association",
+      "source_video": 25,
+      "timestamp": "1:00:19",
+      "tag": "Verified",
+      "note": "Wikipedia: David was under the patronage of Tamar's paternal aunt Rusudan. Also #7 1:10:21."
+    },
+    {
+      "parent": "david_soslan",
+      "child": "tamar",
+      "relation": "spouse of (second husband)",
+      "kind": "spouse",
+      "source_video": 7,
+      "timestamp": "1:15:37",
+      "tag": "Verified",
+      "note": "David Soslan, Alan prince, second husband of Queen Tamar (married c. 1191, died 1207). Also #7 1:10:38, #25 41:01."
+    },
+    {
+      "parent": "tamar",
+      "child": "george4",
+      "relation": "mother of",
+      "kind": "descent",
+      "source_video": 26,
+      "timestamp": "1:09:38",
+      "tag": "Verified",
+      "note": "George IV, son of Tamar and David Soslan."
+    },
+    {
+      "parent": "david_soslan",
+      "child": "george4",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 26,
+      "timestamp": "1:09:38",
+      "tag": "Verified",
+      "note": "George IV, son of Tamar and David Soslan."
+    },
+    {
+      "parent": "tamar",
+      "child": "rusudan_daughter",
+      "relation": "mother of",
+      "kind": "descent",
+      "source_video": 7,
+      "timestamp": "1:15:37",
+      "tag": "Verified",
+      "note": "Wikipedia (COMPARE_CONTRAST \u00a71): David Soslan's two children were George and Rusudan, successive monarchs of Georgia."
+    },
+    {
+      "parent": "borena",
+      "child": "tamar",
+      "relation": "mother of",
+      "kind": "descent",
+      "source_video": 19,
+      "timestamp": "1:19:30",
+      "tag": "Verified",
+      "note": "Borena, Alan princess, mother of Tamar."
+    },
+    {
+      "parent": "david_soslan",
+      "child": "borena",
+      "relation": "cousin through (Alan kin)",
+      "kind": "association",
+      "source_video": 19,
+      "timestamp": "1:19:30",
+      "tag": "Verified",
+      "note": "David Soslan was a cousin of Queen Tamar through her Alan mother Borena."
+    },
+    {
+      "parent": "rusudan_aunt",
+      "child": "david_soslan",
+      "relation": "mother of (host's reading)",
+      "kind": "descent",
+      "source_video": 10,
+      "timestamp": "1:09:30",
+      "tag": "Channel claim",
+      "note": "CONFLICTS with the verified record: 'Princess Rusudan, mother of David Soslan, King of Georgia.' Also #13 29:10, 29:25. David Soslan's mother is not Rusudan in the standard record. See GAPS A-3."
+    },
+    {
+      "parent": "david_soslan",
+      "child": "exilarch_office",
+      "relation": "IS (merged: 'Exilarch David VI Soslan')",
+      "kind": "identity",
+      "source_video": 10,
+      "timestamp": "43:55",
+      "tag": "Channel claim",
+      "note": "THE FAILED MERGE (COMPARE_CONTRAST \u00a71): 'Sain became a Babylonian exilarch and the husband of Queen Tamar.' The exilarchate ended in 1040, ~150 years before Tamar's marriage in c. 1191. Geni link context 'Exilarch David VI Soslan of Babylon and Georgia' is the bridge - and the link is truncated, so it cannot be opened. Tag is Channel claim; the merge itself is disproven. See GAPS A-1."
+    },
+    {
+      "parent": "tamar",
+      "child": "tamar_ross",
+      "relation": "SAME NAME - two different Tamars",
+      "kind": "same_name",
+      "source_video": 19,
+      "timestamp": "1:13:47",
+      "tag": "Unverified",
+      "note": "Queen Tamar of Georgia (12th c., Verified) and 'Princess Tamar' of the Ross/Khazar line are two different people sharing one name in the telling. No distinction is drawn on camera. See GAPS A-2."
+    },
+    {
+      "parent": "rusudan_aunt",
+      "child": "rusudan_daughter",
+      "relation": "SAME NAME - two different Rusudans",
+      "kind": "same_name",
+      "source_video": 7,
+      "timestamp": "1:16:14",
+      "tag": "Unverified",
+      "note": "Rusudan the paternal aunt (daughter of Demetrius I) and Rusudan the daughter of Tamar and David Soslan. Same name, two generations. See GAPS A-3."
+    },
+    {
+      "parent": "khazar_kagan",
+      "child": "daughter_kagan",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 22,
+      "timestamp": "1:28:58",
+      "tag": "Channel claim",
+      "note": "King David of Taman was a grandson of the Khazar Kagan via his daughter."
+    },
+    {
+      "parent": "daughter_kagan",
+      "child": "david_taman",
+      "relation": "mother of",
+      "kind": "descent",
+      "source_video": 22,
+      "timestamp": "1:28:58",
+      "tag": "Channel claim",
+      "note": "Grandson of the Khazar Kagan through his mother; mother unnamed."
+    },
+    {
+      "parent": "khazar_kagan",
+      "child": "david_taman",
+      "relation": "grandfather of",
+      "kind": "descent",
+      "source_video": 22,
+      "timestamp": "1:28:50",
+      "tag": "Channel claim",
+      "note": "'King David of Taman was a grandson of the Khazar Kagan.' Also #23 1:17:34, #25 1:03:31."
+    },
+    {
+      "parent": "khazar_kagan",
+      "child": "aaron2",
+      "relation": "IS (possibly the same person)",
+      "kind": "identity",
+      "source_video": 22,
+      "timestamp": "1:28:58",
+      "tag": "Unverified",
+      "note": "The host gives two versions: grandson of the Khazar Kagan OR of King Aaron II. It is not clear whether Aaron II IS the Kagan."
+    },
+    {
+      "parent": "david_taman",
+      "child": "tamar_ross",
+      "relation": "spouse of",
+      "kind": "spouse",
+      "source_video": 19,
+      "timestamp": "1:13:47",
+      "tag": "Channel claim",
+      "note": "'Ross princess Tamar... Khazar King David of Taman and their son.' Also #19 1:16:38."
+    },
+    {
+      "parent": "david_taman",
+      "child": "george_taman",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 25,
+      "timestamp": "1:03:15",
+      "tag": "Channel claim",
+      "note": "'King David of Tamar and their son George... was also a king of the Kard.' ASR garbled ('George zul zenobius')."
+    },
+    {
+      "parent": "tamar_ross",
+      "child": "george_taman",
+      "relation": "mother of",
+      "kind": "descent",
+      "source_video": 25,
+      "timestamp": "1:03:15",
+      "tag": "Channel claim",
+      "note": "Same garbled segment as above."
+    },
+    {
+      "parent": "clan_ross",
+      "child": "roose",
+      "relation": "IS",
+      "kind": "identity",
+      "source_video": 9,
+      "timestamp": "1:27:55",
+      "tag": "Channel claim",
+      "note": "'Roose... also is that Russia, also is the Clan Ross.' Also #10 38:53."
+    },
+    {
+      "parent": "roose",
+      "child": "russia",
+      "relation": "IS ('Russia gets his name')",
+      "kind": "identity",
+      "source_video": 10,
+      "timestamp": "38:53",
+      "tag": "Channel claim",
+      "note": "'Russia, remember Roose... Russia's named after [Clan Ross].' Also #20 17:41, #22 45:16."
+    },
+    {
+      "parent": "clan_ross",
+      "child": "picts",
+      "relation": "IS",
+      "kind": "identity",
+      "source_video": 20,
+      "timestamp": "57:51",
+      "tag": "Channel claim",
+      "note": "'Roose, land of Roose, princes of Roose, which is Ross, Clan Ross are the Picts.' No cited source equates a Scottish clan with the Picts or with Russia (COMPARE_CONTRAST \u00a72)."
+    },
+    {
+      "parent": "clan_ross",
+      "child": "druses",
+      "relation": "IS",
+      "kind": "identity",
+      "source_video": 23,
+      "timestamp": "1:30:42",
+      "tag": "Channel claim",
+      "note": "'The Druses and Clan Ross and Roose who lived in the wilderness.'"
+    },
+    {
+      "parent": "andrews",
+      "child": "clan_ross",
+      "relation": "strongly associated with",
+      "kind": "association",
+      "source_video": 1,
+      "timestamp": "1:42:57",
+      "tag": "Channel claim",
+      "note": "'This family was strongly associated with Clan Ross... originally known as Clan Seol Andrea.' Also #21 1:22:44."
+    },
+    {
+      "parent": "andrews",
+      "child": "st_andrew",
+      "relation": "from the race of",
+      "kind": "association",
+      "source_video": 23,
+      "timestamp": "43:21",
+      "tag": "Channel claim",
+      "note": "'Andrews, from the race of St Andrew and the Kindred of the kings of Jerusalem.'"
+    },
+    {
+      "parent": "andrews",
+      "child": "jerusalem_kings",
+      "relation": "kindred of",
+      "kind": "association",
+      "source_video": 23,
+      "timestamp": "43:21",
+      "tag": "Channel claim",
+      "note": "No generational chain from the kings of Jerusalem to the Andrews family is ever given (GAPS M-4)."
+    },
+    {
+      "parent": "host_andrews",
+      "child": "andrews",
+      "relation": "member of",
+      "kind": "association",
+      "source_video": 1,
+      "timestamp": "1:39:51",
+      "tag": "Verified",
+      "note": "'My last name is Andrews, as many of y'all know.' The genealogy ends at the genealogist."
+    },
+    {
+      "parent": "clan_ross",
+      "child": "tamar_ross",
+      "relation": "ancestor of (Ross princess Tamar)",
+      "kind": "descent",
+      "source_video": 19,
+      "timestamp": "1:13:47",
+      "tag": "Channel claim",
+      "note": "'Ross princess Tamar... from these offspring come kings... and Princess Scotia of Egypt.' Generations between not given."
+    },
+    {
+      "parent": "pharaoh",
+      "child": "scotia",
+      "relation": "father of",
+      "kind": "descent",
+      "source_video": 40,
+      "timestamp": "31:51",
+      "tag": "Channel claim",
+      "note": "'Princess Scotia, daughter of the Hebrew Pharaoh.' Scotia is the legendary eponym of Scotland."
+    },
+    {
+      "parent": "tamar_ross",
+      "child": "scotia",
+      "relation": "ancestor of",
+      "kind": "descent",
+      "source_video": 19,
+      "timestamp": "1:13:47",
+      "tag": "Channel claim",
+      "note": "'From these offspring come kings... and Princess Scotia of Egypt.' Garbled ASR; generations between not given."
+    }
+  ]
+}
