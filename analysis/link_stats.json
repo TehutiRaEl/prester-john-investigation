@@ -1,21 +1,17 @@
 {
   "total_rows": 169,
-  "fetched": 166,
-  "failed": [
-    144,
-    145,
-    146
-  ],
-  "total_links": 5746,
-  "complete": 1217,
-  "truncated": 4443,
+  "fetched": 169,
+  "failed": [],
+  "total_links": 5803,
+  "complete": 1228,
+  "truncated": 4489,
   "null_url": 86,
-  "unique_urls": 1282,
-  "unique_domains": 568,
+  "unique_urls": 1288,
+  "unique_domains": 570,
   "top20_domains": [
     [
       "en.wikipedia.org",
-      512
+      516
     ],
     [
       "432thedrop.com",
@@ -23,19 +19,19 @@
     ],
     [
       "books.google.com",
-      257
+      259
     ],
     [
       "geni.com",
-      193
+      196
     ],
     [
       "gofundme.com",
-      164
+      167
     ],
     [
       "biblehub.com",
-      152
+      155
     ],
     [
       "<truncated host>",
@@ -43,7 +39,7 @@
     ],
     [
       "paypal.com",
-      115
+      118
     ],
     [
       "<no-host / relative / fragment>",
@@ -55,15 +51,15 @@
     ],
     [
       "webstersdictionary1828.com",
-      104
+      106
     ],
     [
       "google.com",
-      94
+      95
     ],
     [
       "upload.wikimedia.org",
-      90
+      92
     ],
     [
       "streaming.radio.co",
@@ -75,29 +71,29 @@
     ],
     [
       "etymonline.com",
-      63
+      67
     ],
     [
       "archive.org",
       60
     ],
     [
-      "serenityhome.wordpress.com",
-      54
-    ],
-    [
-      "realhistoryww.com",
-      54
+      "mhoe.clothing",
+      56
     ],
     [
       "jewishencyclopedia.com",
+      55
+    ],
+    [
+      "serenityhome.wordpress.com",
       54
     ]
   ],
   "top_urls": [
     [
       "https://upload.wikimedia.org/wikipedi...",
-      90
+      92
     ],
     [
       "https://streaming.radio.co/s96609da25...",
@@ -109,7 +105,7 @@
     ],
     [
       "https://www.paypal.com/donate/?cmd=_s...",
-      68
+      71
     ],
     [
       "http://webstersdictionary1828.com/Dic...",
@@ -128,12 +124,12 @@
       55
     ],
     [
-      "https://serenityhome.wordpress.com/20...",
-      54
+      "https://www.gofundme.com/f/help-us-bu...",
+      55
     ],
     [
-      "https://www.gofundme.com/f/help-us-bu...",
-      52
+      "https://serenityhome.wordpress.com/20...",
+      54
     ],
     [
       "http://432thedrop.com/uploads/3/3/8/9...",
@@ -156,6 +152,10 @@
       49
     ],
     [
+      "https://www.mhoe.clothing/",
+      48
+    ],
+    [
       "http://grimfinger.net/AurelianNPKMap.png",
       44
     ],
@@ -168,10 +168,6 @@
       43
     ],
     [
-      "https://www.mhoe.clothing/",
-      42
-    ],
-    [
       "https://www.jstor.org/stable/201238?s...",
       41
     ],
@@ -181,6 +177,10 @@
     ],
     [
       "https://biblehub.com/jps/hosea/3.htm",
+      39
+    ],
+    [
+      "https://webstersdictionary1828.com/Di...",
       39
     ],
     [
@@ -196,8 +196,8 @@
       37
     ],
     [
-      "https://webstersdictionary1828.com/Di...",
-      37
+      "https://www.geni.com/people/Exilarch-...",
+      35
     ],
     [
       "https://cash.app/$432TheDropRadio",
@@ -205,10 +205,6 @@
     ],
     [
       "http://piedmontvahistory.org/archives...",
-      34
-    ],
-    [
-      "https://www.geni.com/people/Exilarch-...",
       34
     ],
     [

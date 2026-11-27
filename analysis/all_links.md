@@ -2,77 +2,77 @@
 
 Channel: 432 The Drop Radio (@432thedropradio). Playlist: "Priest King Prester John" (169 videos).
 Source: video descriptions fetched 2026-11-26/27 via text-fetch of each video page (youtu.be short URLs; the fetcher strips `?v=` from watch URLs).
-Coverage: 166 of 169 videos fetched. NOT fetched (3): 144, 145, 146 — re-fetch pending (overnight cron).
+Coverage: 169 of 169 videos fetched. NOT fetched (0):  — re-fetch pending (overnight cron).
 
 ## Totals (computed from descriptions.jsonl, 2026-11-27)
 
-- Total link occurrences: **5746**
-- Complete URLs (as fetched, not ending in `...`): **1217**
-- Truncated URLs (ending in `...`, as fetched): **4443** — NOT complete working links; do not present them as such until re-resolved in a live browser.
+- Total link occurrences: **5803**
+- Complete URLs (as fetched, not ending in `...`): **1228**
+- Truncated URLs (ending in `...`, as fetched): **4489** — NOT complete working links; do not present them as such until re-resolved in a live browser.
 - YouTube video/playlist references with no URL exposed in the fetch: **86** (title only, url null in the JSONL)
-- Unique URL strings as fetched: **1282** (truncated variants of the same target count separately — the true unique-target count is lower and can only be settled once truncated URLs are re-resolved)
-- Unique domains, normalized (www. stripped; truncated hosts bucketed together): **568**
+- Unique URL strings as fetched: **1288** (truncated variants of the same target count separately — the true unique-target count is lower and can only be settled once truncated URLs are re-resolved)
+- Unique domains, normalized (www. stripped; truncated hosts bucketed together): **570**
 
 ## Top 20 linked domains (by occurrence; www. stripped)
 
 | Rank | Domain | Occurrences |
 |---|---|---|
-| 1 | `en.wikipedia.org` | 512 |
+| 1 | `en.wikipedia.org` | 516 |
 | 2 | `432thedrop.com` | 460 |
-| 3 | `books.google.com` | 257 |
-| 4 | `geni.com` | 193 |
-| 5 | `gofundme.com` | 164 |
-| 6 | `biblehub.com` | 152 |
+| 3 | `books.google.com` | 259 |
+| 4 | `geni.com` | 196 |
+| 5 | `gofundme.com` | 167 |
+| 6 | `biblehub.com` | 155 |
 | 7 | `<truncated host>` | 129 |
-| 8 | `paypal.com` | 115 |
+| 8 | `paypal.com` | 118 |
 | 9 | `<no-host / relative / fragment>` | 111 |
 | 10 | `britannica.com` | 107 |
-| 11 | `webstersdictionary1828.com` | 104 |
-| 12 | `google.com` | 94 |
-| 13 | `upload.wikimedia.org` | 90 |
+| 11 | `webstersdictionary1828.com` | 106 |
+| 12 | `google.com` | 95 |
+| 13 | `upload.wikimedia.org` | 92 |
 | 14 | `streaming.radio.co` | 83 |
 | 15 | `jstor.org` | 82 |
-| 16 | `etymonline.com` | 63 |
+| 16 | `etymonline.com` | 67 |
 | 17 | `archive.org` | 60 |
-| 18 | `serenityhome.wordpress.com` | 54 |
-| 19 | `realhistoryww.com` | 54 |
-| 20 | `jewishencyclopedia.com` | 54 |
+| 18 | `mhoe.clothing` | 56 |
+| 19 | `jewishencyclopedia.com` | 55 |
+| 20 | `serenityhome.wordpress.com` | 54 |
 
 Notes on the top 20: `<no-host / relative / fragment>` covers relative paths and bare fragments pasted in descriptions (e.g. `/ membership`, `/ 511017888949917088`) plus local `file:///` paths and YouTube refs with no URL exposed; `<truncated host>` covers URLs whose hostname itself was cut off by the fetcher (e.g. `warlockasyluminternationalnew...`) — the full host is unknown, not guessed.
 
-## Deduplicated URLs (all 1,282 as-fetched strings, most frequent first)
+## Deduplicated URLs (all 1,288 as-fetched strings, most frequent first)
 
 Format: `count × URL` — `TRUNCATED` means the fetched text ends in `...` and the URL is incomplete.
 
-- 90 × `https://upload.wikimedia.org/wikipedi...` TRUNCATED
+- 92 × `https://upload.wikimedia.org/wikipedi...` TRUNCATED
 - 83 × `https://streaming.radio.co/s96609da25...` TRUNCATED
 - 83 × `http://432thedrop.com/NewDrop/drop-shop/`
-- 68 × `https://www.paypal.com/donate/?cmd=_s...` TRUNCATED
+- 71 × `https://www.paypal.com/donate/?cmd=_s...` TRUNCATED
 - 67 × `http://webstersdictionary1828.com/Dic...` TRUNCATED
 - 58 × `http://432thedrop.com/`
 - 57 × `http://432thedrop.com/NewDrop/6510-2/`
 - 55 × `https://www.gofundme.com/2q4bwxks`
+- 55 × `https://www.gofundme.com/f/help-us-bu...` TRUNCATED
 - 54 × `https://serenityhome.wordpress.com/20...` TRUNCATED
-- 52 × `https://www.gofundme.com/f/help-us-bu...` TRUNCATED
 - 51 × `http://432thedrop.com/uploads/3/3/8/9...` TRUNCATED
 - 51 × `http://realhistoryww.com/world_histor...` TRUNCATED
 - 50 × `http://www.case.edu/affil/GAIR/cba/ru...` TRUNCATED
 - 50 × `http://432thedrop.com/uploads/3/5/3/3...` TRUNCATED
 - 49 × `http://freesalim.net/content/censorsh...` TRUNCATED
+- 48 × `https://www.mhoe.clothing/`
 - 44 × `http://grimfinger.net/AurelianNPKMap.png`
 - 43 × `https://itunes.apple.com/app/id132730...` TRUNCATED
 - 43 × `https://play.google.com/store/apps/de...` TRUNCATED
-- 42 × `https://www.mhoe.clothing/`
 - 41 × `https://www.jstor.org/stable/201238?s...` TRUNCATED
 - 40 × `https://books.google.com/books?id=4v5...` TRUNCATED
 - 39 × `https://biblehub.com/jps/hosea/3.htm`
+- 39 × `https://webstersdictionary1828.com/Di...` TRUNCATED
 - 38 × `https://the-red-thread.net/genealogy/...` TRUNCATED
 - 37 × `https://moorishnews.wordpress.com/201...` TRUNCATED
 - 37 × `https://www.britannica.com/biography/...` TRUNCATED
-- 37 × `https://webstersdictionary1828.com/Di...` TRUNCATED
+- 35 × `https://www.geni.com/people/Exilarch-...` TRUNCATED
 - 35 × `https://cash.app/$432TheDropRadio`
 - 34 × `http://piedmontvahistory.org/archives...` TRUNCATED
-- 34 × `https://www.geni.com/people/Exilarch-...` TRUNCATED
 - 32 × `https://archive.org/stream/nationsame...` TRUNCATED
 - 32 × `http://www.fiaah.org/content/view/24/59/`
 - 32 × `http://amerique-latine.com/ala/en/cus...` TRUNCATED
@@ -85,15 +85,15 @@ Format: `count × URL` — `TRUNCATED` means the fetched text ends in `...` and 
 - 30 × `https://en.wikipedia.org/wiki/Chileab`
 - 29 × `https://www.geni.com/people/David-I-D...` TRUNCATED
 - 27 × `https://www.paypal.com/cgi-bin/webscr...` TRUNCATED
+- 27 × `https://www.davidrumsey.com/luna/serv...` TRUNCATED
 - 26 × `http://432thedrop.com/drop-library.html`
 - 26 × `http://www.asis.com/stag/starchiv/tra...` TRUNCATED
+- 26 × `https://www.geni.com/people/Rajadhira...` TRUNCATED
 - 26 × `https://www.theroot.com/did-a-black-m...` TRUNCATED
-- 26 × `https://www.davidrumsey.com/luna/serv...` TRUNCATED
 - 26 × `https://rumbletalk-images-upload.s3.a...` TRUNCATED
 - 25 × `http://2.bp.blogspot.com/-ZA4USbu_V30...` TRUNCATED
 - 25 × `https://www.digitalcommonwealth.org/s...` TRUNCATED
 - 25 × `https://www.ancient-hebrew.org/alphab...` TRUNCATED
-- 25 × `https://www.geni.com/people/Rajadhira...` TRUNCATED
 - 25 × `/ membership`
 - 24 × `http://www.ancientegyptonline.co.uk/t...` TRUNCATED
 - 24 × `http://allpeace.blogspot.com/2005/08/...` TRUNCATED
@@ -104,14 +104,14 @@ Format: `count × URL` — `TRUNCATED` means the fetched text ends in `...` and 
 - 23 × `https://earth.nullschool.net/#current...` TRUNCATED
 - 23 × `https://www.gofundme.com/stewartbabyfund`
 - 22 × `http://www.nasa.gov/centers/dryden/pd...` TRUNCATED
+- 21 × `http://www.walkinginplace.org/march/0...` TRUNCATED
 - 20 × `https://trumpet-call.org/2017/08/15/i...` TRUNCATED
 - 20 × `https://www.jewishencyclopedia.com/ar...` TRUNCATED
-- 20 × `http://www.walkinginplace.org/march/0...` TRUNCATED
 - 20 × `/ 432thedrop`
 - 19 × `https://www.lhup.edu/~dsimanek/febibl...` TRUNCATED
 - 19 × `https://www.globalresearch.ca/america...` TRUNCATED
+- 19 × `https://en.wikipedia.org/wiki/Chickam...` TRUNCATED
 - 18 × `https://books.google.com/books?id=N60...` TRUNCATED
-- 18 × `https://en.wikipedia.org/wiki/Chickam...` TRUNCATED
 - 18 × `https://www.432thedrop.com/`
 - 17 × `https://www.gofundme.com/VanessaPerkins`
 - 17 × `https://www.chapatimystery.com/archiv...` TRUNCATED
@@ -127,12 +127,13 @@ Format: `count × URL` — `TRUNCATED` means the fetched text ends in `...` and 
 - 15 × `https://www.etymonline.com/search?q=d...` TRUNCATED
 - 14 × `https://en.wikipedia.org/wiki/Quivira`
 - 14 × `https://en.wikipedia.org/wiki/Tangut_...` TRUNCATED
+- 14 × `https://biblehub.com/jps/jeremiah/30.htm`
+- 14 × `https://2.bp.blogspot.com/-T0PAwm-Nzn...` TRUNCATED
 - 13 × `http://2.bp.blogspot.com/-T0PAwm-NznE...` TRUNCATED
 - 13 × `http://432thedrop.com/NewDrop/2017/12...` TRUNCATED
 - 13 × `https://www.solbones432.com/`
 - 12 × `https://en.wikipedia.org/wiki/Anan_be...` TRUNCATED
 - 12 × `http://www.rogerlouismartinez.com/wp-...` TRUNCATED
-- 12 × `https://biblehub.com/jps/jeremiah/30.htm`
 - 12 × `https://gofund.me/fe01e191`
 - 12 × `https://fliphtml5.com/uymh/zaye`
 - 12 × `https://en.wikipedia.org/wiki/Treaty_...)` TRUNCATED
@@ -146,7 +147,8 @@ Format: `count × URL` — `TRUNCATED` means the fetched text ends in `...` and 
 - 11 × `https://www.etymonline.com/search?q=y...` TRUNCATED
 - 11 × `https://www.dropbox.com/home/Antarcti...` TRUNCATED
 - 11 × `http://www.viewzone.com/phoenician.html`
-- 11 × `https://2.bp.blogspot.com/-T0PAwm-Nzn...` TRUNCATED
+- 11 × `https://biblehub.com/jps/psalms/89.htm`
+- 11 × `https://www.jewishencyclopedia.com/ar....` TRUNCATED
 - 11 × `/ @432thedropradio`
 - 10 × `http://432thedrop.com/NewDrop/2018/04...` TRUNCATED
 - 10 × `https://www.chabad.org/library/articl...` TRUNCATED
@@ -155,9 +157,7 @@ Format: `count × URL` — `TRUNCATED` means the fetched text ends in `...` and 
 - 10 × `https://archive.org/details/bub_gb_Yc...` TRUNCATED
 - 10 × `https://en.wikipedia.org/wiki/Strait_...` TRUNCATED
 - 10 × `https://www.biblegateway.com/passage/...` TRUNCATED
-- 10 × `https://biblehub.com/jps/psalms/89.htm`
 - 10 × `https://www.researchgate.net/publicat...` TRUNCATED
-- 10 × `https://www.jewishencyclopedia.com/ar....` TRUNCATED
 - 10 × `/ discord`
 - 10 × `/ tdr432`
 - 10 × `https://www.gofundme.com/f/emergency-...` TRUNCATED
@@ -229,6 +229,7 @@ Format: `count × URL` — `TRUNCATED` means the fetched text ends in `...` and 
 - 6 × `https://books.google.com/books?id=Ecu...` TRUNCATED
 - 6 × `https://www.chabad.org/blogs/blog_cdo...` TRUNCATED
 - 6 × `https://www.etymonline.com/search?q=utah`
+- 6 × `https://www.shavei.org/blog/2011/05/2...` TRUNCATED
 - 6 × `https://www.raremaps.com/gallery/deta...` TRUNCATED
 - 6 × `https://forums.mmorpg.com/discussion/...` TRUNCATED
 - 6 × `https://en.wikipedia.org/wiki/Qara_Kh...` TRUNCATED
@@ -269,9 +270,9 @@ Format: `count × URL` — `TRUNCATED` means the fetched text ends in `...` and 
 - 5 × `https://mailchi.mp/432thedrop/tribe-u...` TRUNCATED
 - 5 × `https://www.etymonline.com/search?q=a...` TRUNCATED
 - 5 × `https://books.google.com/books?id=Isp...` TRUNCATED
+- 5 × `https://books.google.com/books?id=VHc...` TRUNCATED
 - 5 × `https://www.definitions.net/definitio...` TRUNCATED
 - 5 × `https://www.hebrewpod101.com/blog/201...` TRUNCATED
-- 5 × `https://www.shavei.org/blog/2011/05/2...` TRUNCATED
 - 5 × `https://www.ebay.com/itm/272962306390`
 - 5 × `http://feineigle.com/books/2018/chron...` TRUNCATED
 - 5 × `https://chronologia.org/en/seven5/emp...` TRUNCATED
@@ -295,6 +296,7 @@ Format: `count × URL` — `TRUNCATED` means the fetched text ends in `...` and 
 - 5 × `https://www.kilkennyweather.com/index...` TRUNCATED
 - 5 × `https://www.eh-resources.org/little-i...` TRUNCATED
 - 5 × `https://www.census.gov/topics/populat....` TRUNCATED
+- 5 × `https://grimfinger.net/HWKingdomMaps/...` TRUNCATED
 - 5 × `https://www.bible.com/bible/316/GEN.1...` TRUNCATED
 - 5 × `https://biblehub.com/jps/daniel/1.htm`
 - 5 × `https://en.wikipedia.org/wiki/Draggin...` TRUNCATED
@@ -303,8 +305,12 @@ Format: `count × URL` — `TRUNCATED` means the fetched text ends in `...` and 
 - 5 × `https://www.heritage-history.com/inde...` TRUNCATED
 - 5 × `https://www.britannica.com/topic/Karaism`
 - 5 × `https://www.geni.com/people/Toghrul-O...` TRUNCATED
+- 5 × `https://www.etymonline.com/search?q=s...` TRUNCATED
 - 5 × `https://www.kingjamesbibleonline.org/...` TRUNCATED
 - 5 × `https://www.stolenhistory.org/article...` TRUNCATED
+- 5 × `https://www.etymonline.com/search?q=p...` TRUNCATED
+- 5 × `https://www.020mag.com/en/news/207/us...` TRUNCATED
+- 4 × `https://books.google.com/books?id=VqA...` TRUNCATED
 - 4 × `https://books.google.com/books?id=SFQ...` TRUNCATED
 - 4 × `http://the-red-thread.net/genealogy/a...` TRUNCATED
 - 4 × `https://www.bibliotecapleyades.net/so...` TRUNCATED
@@ -322,7 +328,6 @@ Format: `count × URL` — `TRUNCATED` means the fetched text ends in `...` and 
 - 4 × `https://openresearch-repository.anu.e...` TRUNCATED
 - 4 × `http://www.vexillumjournal.org/wp-con...` TRUNCATED
 - 4 × `http://grahamhancock.com/phorum/read....` TRUNCATED
-- 4 × `https://books.google.com/books?id=VHc...` TRUNCATED
 - 4 × `https://texashistory.unt.edu/ark:/675...` TRUNCATED
 - 4 × `https://www.geni.com/people/Hanan-Jew...` TRUNCATED
 - 4 × `https://www.geographicus.com/P/Antiqu...` TRUNCATED
@@ -332,7 +337,6 @@ Format: `count × URL` — `TRUNCATED` means the fetched text ends in `...` and 
 - 4 × `https://fph.fandom.com/wiki/Kara_Khitai`
 - 4 × `https://en.wikipedia.org/wiki/Ophir`
 - 4 × `https://mb.com.ph/2018/11/11/king-sol...` TRUNCATED
-- 4 × `https://grimfinger.net/HWKingdomMaps/...` TRUNCATED
 - 4 × `http://www.federationmsta.org/IMAGES/...` TRUNCATED
 - 4 × `https://en.wikipedia.org/wiki/Qahtanite`
 - 4 × `https://xrysostom.blogspot.com/2005/0...` TRUNCATED
@@ -342,7 +346,6 @@ Format: `count × URL` — `TRUNCATED` means the fetched text ends in `...` and 
 - 4 × `https://biblehub.com/jps/ezekiel/37.htm`
 - 4 × `https://books.google.com/books?id=hWk...` TRUNCATED
 - 4 × `https://www.ancientaurajewelry.com/bl...` TRUNCATED
-- 4 × `https://www.etymonline.com/search?q=s...` TRUNCATED
 - 4 × `https://books.google.co.cr/books?id=i...` TRUNCATED
 - 4 × `https://www.geni.com/people/Rusadan-o...` TRUNCATED
 - 4 × `https://432thedrop.com/drop-chat/`
@@ -350,13 +353,11 @@ Format: `count × URL` — `TRUNCATED` means the fetched text ends in `...` and 
 - 4 × `$432TheDropRadio`
 - 4 × `https://en.wikipedia.org/wiki/Battle_...` TRUNCATED
 - 4 × `https://www.instagram.com/p/Chi6Wmho9...` TRUNCATED
-- 4 × `https://www.etymonline.com/search?q=p...` TRUNCATED
+- 4 × `https://michaelruark.wordpress.com/20...` TRUNCATED
 - 4 × `https://www.facebook.com/profile.php?...` TRUNCATED
-- 4 × `https://www.020mag.com/en/news/207/us...` TRUNCATED
 - 4 × `https://www.google.com/search?q=negat...` TRUNCATED
 - 4 × `https://en.wikipedia.org/wiki/Schr%C3...` TRUNCATED
 - 3 × `http://www.theroot.com/articles/histo...` TRUNCATED
-- 3 × `https://books.google.com/books?id=VqA...` TRUNCATED
 - 3 × `http://franckenland.blogspot.com/2014...` TRUNCATED
 - 3 × `http://i.imgur.com/pZ0WtGq.jpg`
 - 3 × `https://books.google.com/books?id=DvY...` TRUNCATED
@@ -382,6 +383,7 @@ Format: `count × URL` — `TRUNCATED` means the fetched text ends in `...` and 
 - 3 × `https://www.abarim-publications.com/M...` TRUNCATED
 - 3 × `http://chronologia.org/en/articles/ma...` TRUNCATED
 - 3 × `https://peoplepill.com/people/ong-khan/`
+- 3 × `https://www.google.com/search?q=rimon...` TRUNCATED
 - 3 × `https://www.britannica.com/topic/Samb...` TRUNCATED
 - 3 × `https://www.infolink-islam.de/Authors...` TRUNCATED
 - 3 × `https://blackcentraleurope.com/source...` TRUNCATED
@@ -453,11 +455,18 @@ Format: `count × URL` — `TRUNCATED` means the fetched text ends in `...` and 
 - 3 × `https://www.dropbox.com/sh/ke3rcr050j...` TRUNCATED
 - 3 × `https://www.google.com/search?q=terra...` TRUNCATED
 - 3 × `https://en.wikipedia.org/wiki/SWEAT_(....` TRUNCATED
+- 3 × `https://www.pinterest.com/pin/5110178...` TRUNCATED
+- 3 × `https://www.etymonline.com/word/germa...` TRUNCATED
+- 3 × `https://i.pinimg.com/originals/52/14/...` TRUNCATED
+- 3 × `https://www.cabq.gov/artsculture/kimo...` TRUNCATED
+- 3 × `https://moguldom.com/370401/the-real-...` TRUNCATED
+- 3 × `https://www.ictj.org/sites/default/fi...` TRUNCATED
+- 3 × `https://www.taotv.org/wp-content/uplo...` TRUNCATED
+- 3 × `https://en.wikipedia.org/wiki/Kafir`
 - 3 × `https://www.google.com/search?q=moroc...` TRUNCATED
 - 3 × `https://www.americaistheoldworld.com/...` TRUNCATED
 - 3 × `https://www.tiktok.com/@adeeb.ben.ele...` TRUNCATED
 - 3 × `http://read.upcolorado.com/read/go-ea...` TRUNCATED
-- 3 × `https://michaelruark.wordpress.com/20...` TRUNCATED
 - 3 × `https://www.amazon.com/dp/B0F5KCNPMG?...` TRUNCATED
 - 2 × `https://drive.google.com/file/d/0Bye0...` TRUNCATED
 - 2 × `https://archive.org/stream/HinduAmeri...` TRUNCATED
@@ -526,7 +535,6 @@ Format: `count × URL` — `TRUNCATED` means the fetched text ends in `...` and 
 - 2 × `https://en.wikipedia.org/wiki/Robert_...` TRUNCATED
 - 2 × `http://archive.is/iq2QO#selection-531...` TRUNCATED
 - 2 × `https://biblehub.com/jps/nehemiah/2.htm`
-- 2 × `https://www.google.com/search?q=rimon...` TRUNCATED
 - 2 × `https://www.healthline.com/health/mon...` TRUNCATED
 - 2 × `https://www.bibliotecapleyades.net/ci...` TRUNCATED
 - 2 × `http://432thedrop.com/NewDrop/2017/08...` TRUNCATED
@@ -721,17 +729,15 @@ Format: `count × URL` — `TRUNCATED` means the fetched text ends in `...` and 
 - 2 × `https://oldprintgallery.files.wordpre...` TRUNCATED
 - 2 × `https://docs.google.com/document/d/1u...` TRUNCATED
 - 2 × `https://collections.library.yale.edu/...` TRUNCATED
-- 2 × `https://www.pinterest.com/pin/5110178...` TRUNCATED
+- 2 × `https://www.etymonline.com/word/Ethio...` TRUNCATED
 - 2 × `/ 187532771962205677`
 - 2 × `/ 437412182530092184`
 - 2 × `/ 40673202861112479`
-- 2 × `https://www.etymonline.com/word/germa...` TRUNCATED
-- 2 × `https://i.pinimg.com/originals/52/14/...` TRUNCATED
-- 2 × `https://www.cabq.gov/artsculture/kimo...` TRUNCATED
-- 2 × `https://moguldom.com/370401/the-real-...` TRUNCATED
-- 2 × `https://www.ictj.org/sites/default/fi...` TRUNCATED
-- 2 × `https://www.taotv.org/wp-content/uplo...` TRUNCATED
-- 2 × `https://en.wikipedia.org/wiki/Kafir`
+- 2 × `https://i.pinimg.com/564x/70/5c/65/70...` TRUNCATED
+- 2 × `https://ohr.edu/explore_judaism/ask_t....` TRUNCATED
+- 2 × `http://www.viewzone.com/baboquivari.html`
+- 2 × `https://www.amazon.com/Books-Gene-Mat...` TRUNCATED
+- 2 × `https://www.geni.com/people/Giorgi-II...` TRUNCATED
 - 2 × `https://trivent-publishing.eu/home/14...` TRUNCATED
 - 2 × `https://etymology.en-academic.com/269...` TRUNCATED
 - 2 × `https://en.wikipedia.org/wiki/Chicora`
@@ -1205,12 +1211,12 @@ Format: `count × URL` — `TRUNCATED` means the fetched text ends in `...` and 
 - 1 × `https://www.utoronto.ca/news/medieval...` TRUNCATED
 - 1 × `https://www.everand.com/search?query=...` TRUNCATED
 - 1 × `https://biblehub.com/kjv/psalms/83.htm`
-- 1 × `https://www.etymonline.com/word/Ethio...` TRUNCATED
-- 1 × `https://i.pinimg.com/564x/70/5c/65/70...` TRUNCATED
-- 1 × `https://ohr.edu/explore_judaism/ask_t....` TRUNCATED
-- 1 × `http://www.viewzone.com/baboquivari.html`
-- 1 × `https://www.amazon.com/Books-Gene-Mat...` TRUNCATED
-- 1 × `https://www.geni.com/people/Giorgi-II...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Rimmon#....` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Rome_(d...)` TRUNCATED
+- 1 × `https://www.amazon.com/Calalus-Jewish...` TRUNCATED
+- 1 × `https://calalus.com/fifty-facts-tucso...` TRUNCATED
+- 1 × `https://www.bitchute.com/video/Xzw4np...` TRUNCATED
+- 1 × `https://www.bitchute.com/video/6h6ui1...` TRUNCATED
 - 1 × `https://www.swartzentrover.com/cotor/...` TRUNCATED
 - 1 × `https://www.google.com/search?q=in+th...` TRUNCATED
 - 1 × `https://yandex.com/search/?text=%22ne...` TRUNCATED

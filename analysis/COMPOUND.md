@@ -26,18 +26,18 @@ presented as fact.
   169 videos, 471.1 hours total, avg 167.3 min, 81,706 views (screenshot).
   Description: Hosea 3:4-5.
 - Series span: kingdrop 2016 pt 1 through Prester John #164 (2026-era posts).
-- Descriptions with text on file: 165 of 169 (analysis/descriptions.jsonl,
-  counted directly 2026-11-27 ~07:50 PST). Row n=1 holds links but null
+- Descriptions with text on file: 168 of 169 (analysis/descriptions.jsonl,
+  counted directly 2026-11-27 ~00:17 PST). Row n=1 holds links but null
   description text — its full text lives separately in
   analysis/template_description_video001.md — so link_stats.json counts
-  166 fetched. Still failed: n=144, 145, 146 only.
-- Links: 5,746 occurrences, 1,282 unique URLs, 568 domains
-  (analysis/all_links.md, link_stats.json, updated 2026-11-27 07:01 PST).
-  4,443 URLs arrived truncated with "..." — flagged, never guessed.
+  169 fetched. Failed: none.
+- Links: 5,803 occurrences, 1,288 unique URLs, 570 domains
+  (analysis/all_links.md, link_stats.json, updated 2026-11-27 00:17 PST).
+  4,489 URLs arrived truncated with "..." — flagged, never guessed.
 
 ## Top linked domains (by occurrence)
-en.wikipedia.org 435; 432thedrop.com 386; books.google.com 221;
-geni.com 174; gofundme.com 151; biblehub.com 138; paypal.com 103;
+en.wikipedia.org 516; 432thedrop.com 460; books.google.com 259;
+geni.com 196; gofundme.com 167; biblehub.com 155; paypal.com 118;
 britannica.com 99; webstersdictionary1828.com 98; google.com 87;
 streaming.radio.co 78; upload.wikimedia.org 76; jstor.org 57;
 etymonline.com 53; serenityhome.wordpress.com 51; archive.org 50;
