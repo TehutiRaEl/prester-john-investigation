@@ -2,12 +2,835 @@ n: 24
 title: kingdrop 2017 | Prester John #23 | The Serpent Devours the Venomous Snakes
 video_id: w1C9da1C2lU
 url: https://www.youtube.com/watch?v=w1C9da1C2lU
-duration_seconds: 6147
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 6147 (1:42:27)
+published: Jan 9, 2017
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 4654
+likes_at_capture: 140
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-27 ~03:16-03:23 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 775 (762 verified from the saved panel PDF + 13 from the live-panel tail read, 2026-11-27 ~03:16-03:23 PST; single browser run, last segment not independently corroborated)
+first_segment: 0:07
+last_segment: 1:42:19
+fetched_date: 2026-11-27
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- DUPLICATE TIMESTAMP (panel-printed, kept as shown): two different segments at 31:16 — 'St.' and 'further uh quotes Vin as saying the country known as Guatemala in Central America is named after Buddha being a...'. Same class as #010 1:37:13 and #018 4:46. Verified in the raw panel PDF text.
+- CAPTION GAPS (panel's own record, carried as timestamp jumps, nothing invented): 32:11 -> 32:38 (27s), 40:27 -> 40:59 (32s), 50:42 -> 51:14 (32s); no segment in the PDF or the tail read at those points.
+- Skip-navigation repair 2026-11-27: 8 panel line(s) cleaned — YouTube 'Skip navigation' UI tokens stripped, 5 merged segment(s) split, 0 segment(s) whose text the panel print did not render (every split segment's text was present in the print). Split direction per line: text after 'Skip' goes to the following bare timestamp (same-layout precedent #012 1:45:32); #024 43:12 (~480 wpm), 1:31:04 (~360 wpm), 1:35:06 (~403 wpm) and 1:27:03 (~283 wpm) fail a speech-rate test if kept whole. 39:05 is rate-NEUTRAL (~255 wpm, plausible) — the split follows the bare-timestamp precedent only, recorded as a judgment call. Note the lowercase 'skip' in 39:05 'let me skip down a little bit' is genuine caption text and was preserved. Known limit: the raw layout alone does not discriminate split direction — see PROGRESS.md 2026-11-27.
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/024_w1C9da1C2lU.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 13 segments 1:40:53-1:42:19 from the live-panel tail read (same browser run as the PDF, 2026-11-27 ~03:16-03:23 PST). Tail text verified against the PDF-verified overlap (from 1:40:01): 5/6 exact matches. The 1 diff is trivial: the PDF print truncates segment 1:40:42 at '...from idol' while the live tail read gives '...from idol worship.' — the live read is one word fuller at the panel-print wrap. The PDF governs for the overlap region; the tail text is used ONLY for segments after the PDF cutoff. Seam 1:40:42-1:40:53: one segment may exist in the gap; not invented. Last segment 1:42:19 'complexities of the emerging racial consciousness of the Renaissance. For for' is cut off mid-sentence as shown in the panel; not completed. Last segment NOT independently corroborated by a second browser run.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
+- The browser task quoted no segment count (the panel displays none); its first segment (0:07) and last segment (1:42:19) match this file. The panel print renders only the first ~770 segments, so the tail was captured separately as verbatim text. Counts above are from the PDF + tail.
+- OVERLAY NOTE: the browser screenshots rendered a secondary video overlay showing '0:02 / 27:59' over the player area on this video; the page's own player controls (seek slider and duration button) and the transcript panel consistently showed the full duration (1:42:26) and the transcript running to 1:42:19, so the full duration is the one recorded here.
+
+
+## Chapter 1: Serpents and frequencies (0:07)
+0:07 Let go.
+0:16 Love to the brother Chris Duncan. Man, the research team is extraordinary here at Drop Nation.
+0:25 Let's just get into it. This is a uh book called India Once Ruled the Americas.
+0:32 Going to get some babies out this bathwater from uh Jean Matlock.
+0:39 You know, a lot of this stuff is written in the same perspective of uh you know, finding these savages here. What's this serpent? This serpent, this worship of serpents and this and that.
+0:51 We've been given reflections, but not the whole picture. We've been given the reverse.
+0:59 Everything we've learned has been the reverse meaning. They reversed us.
+1:03 Remember, they flipped us upside down and spun us around. India once ruled the Americas, they say.
+1:11 Who's this President John of the Three Indas? India once ruled the Americas, they say.
+1:19 You know, now they're going to try to, you know, get you into their own thing.
+1:23 But let's go. Keep surfing it. Just as Messi, Messi's followers
+1:32 worshiped a snake swallowing its tail, so did Moses require the same of his followers.
+1:41 Messi. Okay.
+1:43 The Bible tells us that Moses forced the Israelites to stop worshiping their god in the form of a golden bull called
+1:50 Beaal or Beaal is Beaal Ishvara.
+1:59 All right, as the Indians called it.
+2:02 However, he thought that worshiping a snake was a fine idea. All right, so now in this perspective, you know what
+2:10 I'm saying? This is how it is. This is ah yeah, you know, before white people came along, y'all was already messed up.
+2:17 Y'all was so messed up, man. Look at all the stuff, y'all. You know what I mean?
+2:20 So, you'll see cuz this author is going to really show his uh his stance, his position real quick. But, you know,
+2:29 let's get this. So, you know, they're saying that, you know, Moses wanted to worship a snake. He he thought it was a fine idea. Let's just keep going.
+2:39 Consequently, he attached a brass serpent tail devour on top of a pole and told his people that this worship would
+2:47 be would protect them from venomous serpents and other dangers in the Arabian desert.
+2:56 So right here you already have and this author is not going to point it out but you know you have this
+3:03 you know uh reflection of one serpent this brass serpent this tail devour on top of this pole Moses's staff.
+3:14 Uh we got it before that kissoto drop man. Uh love to ma truth she got some more kissoto however you say it
+3:22 and she's dropping it. So, um, y'all y'all go check out MA Truth, man. And look to everybody sending me links, man.
+3:29 I mean, I literally, you know what I'm saying? I mean, whenever I get cozy, you know what I'm saying? I I dig a little bit of this and dig a little bit of
+3:37 that, you know what I mean? But I really appreciate so much because it's always timely and, you know, keep on dropping it. Keep on dropping. You already know it. music@432drop.com.
+3:47 Hit me up, man. All right. And so again, you got this, you know, Moses serpent and then
+3:55 you have right here it says, so Moses told his people that this
+4:03 worship would protect them from venomous serpent. So there must be another serpent frequency that this serpent is
+4:12 going to protect them from this venomous serpent.
+4:18 So what do you have? a friendly dragon and a not so friendly dragon. A friendly serpent and a not so friendly serpent.
+
+## Chapter 2: Indigenous serpent truth (4:26)
+4:26 You see that there are just by this one passage alone serpents against each other. All serpents were not created equal.
+4:36 You got the kits of cotto and all the you know fiery serpent you know. So not all serpents are the same. So because one nation's rocking a serpent does not
+4:45 that serpent doesn't represent the same serpent. All nuggas ain't the same. All nagas ain't the same. You have the
+4:53 spin-offs and you have the hijacks of your nagas nagush kings frequency.
+5:01 So again, he's saying Moses thought it was a fine idea to worship a snake, but then you see this differentiation
+5:09 between serpents. Consequently, he attached a brass serpent tail devourer on top of a pole and told his people
+5:17 that this worship would protect them from venomous serpents, the other serpents and other dangers in the
+5:24 Arabian desert. The Lord said unto Moses, "Make thee a fiery serpent." Another text says, "Flying fiery
+5:33 serpent," so more of a dragon, "Make thee a fiery serpent." Nagash. Nakash
+5:42 and set it upon a pole. And it shall come to pass that everyone that is bitten when he lookth upon it shall live.
+5:51 All right.
+5:54 So you have to be bitten by this particular frequency of serpent. You know what I'm saying? You could see all right the met you know what I'm saying
+6:02 metaphysics of it. Good. All right. If it's a literal thing, or do are you really being bitten by a dragon, by a
+6:10 literal snake coming from the pole, does it have a another meaning? A lot of the, you know, metaphysics, you know what I'm
+6:17 saying? Folk break it down a whole another way, right? So, all right, let's keep going. You know, because we're giving you this stuff,
+6:25 man. Drop Nation sends all these links not because we have answers, but because, you know, it's stuff that we like to read and and ask about. You know what I'm saying? So, I'm opposed the
+6:33 question. You come to your own, you know, uh, next step. You know what I'm saying? We're all coming to our next steps. This is a hijack free
+6:40 environment, a hijack free zone. So, I'm not going to judge you for your conclusion. You know, leave your comments, whatever it is, as long as,
+6:48 you know what I'm saying? It's all, you know what I'm saying? Peace and power.
+6:51 You feel me? So, um, but yeah, you know, come to your own, you know, journey.
+6:56 This is your place for you to journey hijack free, man. So, I'm not going to tell you that Kitsakoto is this and Moses is that and President John is
+7:03 this. We are in part 23 of the investigation of Press John. This particular one, I just want to have a good time surfing the wave with it. I
+7:11 have so many links that I just want to get to. Um, I don't even know which order is what, but you know, it's going to cover. It's going to get there, man.
+7:19 But, I think we're going to fill in a lot of the gaps, you know what I'm saying, this time around before we kind of wind into our our dismount into part
+7:27 25, you know what I mean? So, we got a couple more parts after this and then I'mma try to take a break off of this priest king, man. But I know it's going
+7:34 to be a centerpiece because we got so much out of it in these uh so far 22 now 23 parts. All right. So, love to y'all
+7:43 for making this a real thing. For the validation, for the levitation, all right, for the elevation, for the vibration, it's such a good sensation.
+7:52 You know what I mean? To be drop nation, you know what I mean? Let go.
+7:57 Filipino and Asian all my Haitians. All right, man. Y'all get it. Y'all get it. All right. So the Lord said unto Moses, "Make the fire and
+8:05 serpents and set it upon a pole and it shall come to pass that everyone that is bitten when it looked down shall live." Whatever that means to you. Numbers 21
+8:13 8-9. So at that time Moses at that time at the time of Moses, India
+8:20 had converted every single nation on earth. It say from the people living in the largest cities to the depths of
+8:27 every jungle excluding for obvious reasons the excoses to this irresistible Ishvara religious symbol.
+8:38 So if you calling it Ishvara then this is the Ishvara that is the baal.
+8:44 But it says the Bible tells us that Moses forced the Israelites to stop worshiping their god in the form of this baile and instead you know had a
+8:53 different serpent frequency that was against another serpent frequency.
+8:58 But now this author is just going to lump all this into Shiva worship. And you're going to see them lump uh kitto into Shiva and everybody's Shiva. But
+9:06 remember they're linking they're they're saying right here watch out for the hook. All right. So India had converted everybody
+9:15 um to this irresistible ishvara religious symbol the snake eating itself symbolized the eternal
+9:22 birth death and all that so ishvara means the baal so he's saying India had converted everyone to this baal but
+9:31 remember the bible tells us that Moses forced the Israelites to stop worshiping ba and he gave them a different
+9:40 brass serpent tail tail devourer frequency and told his people that this worship will protect them from venomous
+9:47 serpents. So other serpents, so we've been given one serpent, a Christianized
+9:54 perspective of a serpent, but what is this brass serpent? What's this other?
+9:58 What's this Moses serpent? What's this Kitso?
+10:02 All right, so we're going to, you know, we're just asking the questions cuz we see that there's differences that there's an indigenous truth. They're going to try to, you know, make it's a
+10:11 cult of some drunken sex craze, you know, whatever the case is. And, you know, how else would they do you? What do they do you now? You're savage.
+10:20 You're just some drunk brute sex crave negroes. That's all you care about is sex and money. You know, they're going to do the same thing with your
+10:28 foundational legends, man. So, you know, we got to surf the way. Got to ask questions, man.
+
+## Chapter 3: St. Patrick and Shiva (10:35)
+10:35 At the time, Moses, India, had converted every single nation on earth. But from the people living in larger cities to the depths of every jungles excluding
+10:42 for obvious reasons the Eskimos to this irresistible Ishvara religious symbol.
+10:47 All right. This the snake eating itself symbolize the eternal birth, death and re and rebirth of all living beings in this world. This fact alone should more
+10:56 than convince anyone that Indian traditions once dominated the world. The the Christian myth of St. Patrick St.
+11:04 packer killing all the snakes and uh someone did a drop man how this whole St. Patty's is a brother is a melanated
+11:11 situation. So man, y'all look that up in Ireland. All right, which also you know we got the Scottish Scotland, you know,
+11:19 situation. So all melanin from what I'm hearing.
+11:23 I think uh it was uh our brother Ray Hagens actually that drops on this just symbolizes the eradication of the Naga
+11:31 snake worship cult cult man they like to label you cult so just remember that in Ireland Patrick derives from the
+11:40 Sanskrit petar is father Shiva Shiva Shiva Patrick all right so is is
+11:47 is that what the Hebrews were doing worshiping St. Patrick is that what the Christians and then we're doing. All right. So with this Patrick worship is
+11:54 saying that from Sanskrit petar isha father Shiva. So Patrick is Shiva. So when you according to this so when you
+12:03 celebrating St. Patrick's day you celebrating Shiva. All right. Shiva is Zeus.
+12:10 You'll see he is Zeus. Jesus. Jesus. Shiva. He is Zeus.
+12:18 several hundred years after Moses established the Naga religion among the Jews. All right. So there's this is the author's interpretation of Moses's rod
+12:28 turning into a snake and and protecting the people from the other snake worship from the other snake energy. Now it's
+12:36 Moses established the Naga religion. All right. I mean y'all got to dodge the hijack, but we're trying to get it clear. So it says it became clear that
+12:45 the Israelites were totally dedicated to the worship of Vishnu Shiva. Ah but again
+12:53 that's very odd since this ishvara
+13:02 is the same Ishvara that's be that Moses forced the Israelites to stop worshiping. So you can't say here that
+13:09 Moses was against it and then say here that oh it became so clear that the Israelites were dedicated to Shiva when
+13:18 you just said that Moses was against the baal Shiva you know golden calf situation the bull
+13:26 ba golden calf situation and then came with his symbolic situation that they're putting on this
+13:33 serpent. All right. So, we we're asking the right question, man. Let's go. As symbolized by the serpent consuming itself, then
+13:40 the then reigning king Hezekiah banned this Indian religion. Okay, so he's banning Shiva. Makes sense to me. He
+13:49 removed the high places and broke the images and cut down the groves and broke to pieces the brazen serpent that Moses had made. For unto those days the
+13:58 children of Israel did burn incense to it, and he called it Nahushan.
+14:04 Notice the similarities of the terms nakash nakushan naka nahusha nahusha.
+14:11 Interesting. And all right. So, you know, can we surf that and say that uh
+14:20 um you know, this uh you know, brazen serpent or whatever the case was some idol that
+14:28 Moses set up that was destroyed by King Hezekiah, you know, did that happen according to,
+14:36 you know, how you, you know, go back to it now? Does that add up or, you know, all this stuff is worth revisiting? You
+14:44 know what I'm saying? want you kind of surfing in this particular, you know, expose these things in this type of life. So, you come to that. You know what I'm saying? But I'm just going to
+14:52 put it out there. Is that that or are they, you know, hijacking the energy that Moses was was uh, you know,
+15:00 bringing bringing the folk? You know what I'm saying? Was it order or was it out of order? I'll let you decide. Now, this is where we're going to get interesting. All right. So we got the Nahusha Nagusha.
+
+## Chapter 4: Moses and the Aztecs (15:11)
+15:11 Um Nahan, right? While the Mashika, now remember we heard this name before, Mashika,
+15:20 right? While the Mashika, ancient Mexican. So Mashika is Mashico.
+15:27 We're searching for their promised land.
+15:32 Wait a minute. So we're in Moses. We're talking Moses. And sudden we're in America talking about Moses.
+15:41 And now we got Moses and this mesha while the mesha
+15:48 ancient mesh. Is this mesha connecting to Moses? Is this Mexico connecting to Moses?
+15:57 They're going to try not to, but we will. Ancient Mexicans were ancient
+16:03 Mexicans. Moses. Ancient Mexicans. Moses were searching for their promised land.
+16:12 They too had some problems with serpents. When they arrived in the Valley of Mexico, the people in control
+16:19 of the region, the Tex, refused to let the Aztecs settle there. The Aztecs then went into the wilderness of what is now
+16:27 called El Prego Pedrego, the place of stones, and built some humble stones or humble homes.
+16:34 Okay. All right. Now, right quick, let's go back to this mesh cuz I told you we saw this before and I brought this link up a couple times recently.
+16:49 That's right. Let's go right back into the roosters cuz I want to keep all this stuff flying around you. All right.
+16:57 Okay. Meh.
+17:02 Meshika, Moshika, Mashik, Mashika, Mosaka, Turkey, Gazaria, Mosa.
+17:12 Remember how all that connects with Moses, Moscow is Moses, Roose, Ross,
+17:21 possibly the Moshi cultures in South America and the now dead Mashika languages in Peru.
+17:31 All this from who they're hiding this meesh under the uh tribes of Japet Japet much of modern roose Russia parts of
+17:40 Georgia and the caucuses re region the Huns we're going to get into these Mongols ancient Mazaka Mosak Moske Moshi
+17:50 Mos Musavi Capidoshia Moscow all this is Moses reflects the old
+18:00 possibly migration as far as South America and a couple of drops ago we went into Moses the founder and got some
+18:07 of that out man. So, you know, let's get right here. Mesh was the son of Jet, they say. All right.
+18:16 Whose prosperity are thought by some to be the Muscovites and Skittheians, a barbarous sort of people, nomads, right?
+18:24 Um, I hope I got a link that's linking the Skitia also with Skyians with South America as well, like they just did.
+18:33 Meesh is frequently mentioned with Tubal and his father with Gog and Magog. The Targam here calls them Asiatics.
+18:42 Uhoh. What do they call you Negro Asiatics?
+18:47 Okay. Rather than rather the Capidosians according to Josephus and Stra make mention of a city of theirs called
+18:54 Mazaka and the rather since they are mentioned with the Cardines Kadarines
+19:01 or Arabian Sites Sites and were nearer to the land of Judea than the former.
+19:12 I know I know a lot of stuff's popping up man. said, "Dar, okay, we're going to get into this." Yeah. Yeah. Yeah. Just keep all this.
+19:21 Just let all this play. Let it all swirl around. Let it all swirl around. Let it all swirl around. We're just talking
+19:28 Moshe, Mosaka, Moshaka, Mashika, Naga.
+19:35 The Aztec then went into the wilderness, what is now called El Prego, the place of stones, and built some
+19:43 humble homes. L. Pedrego is a plane of pure lava rock located near the National
+19:51 University of Mexico and it is now a fashionable residential district. When the Aztecs took up residence in the
+19:59 place of stones, they discovered that it was infested with rattlesnakes. People were continuously continually being bitten. To take care of the snake
+20:08 problem, the Aztecs decided to kill and eat these denisonens. After a few months, no more snakes were left.
+20:16 So the Aztecs were one snake, one serpent was against another serpent.
+20:24 H one serpent energy was against another serpent energy. H snake devouring a snake. Hm.
+20:36 Notice that there is a strange unity between the snake problems of both the followers of Moshe Moses and those of me.
+20:48 There can be no doubt that the story of Moses's wanderings once penetrated and influenced ancient Mexican myths.
+20:57 [Music]
+20:59 And I tell you that Mexico is Meshica is me is Moses just like Moscow is Moses.
+21:07 So you have the same people whether it's in Peru or South America.
+
+## Chapter 5: Prophets and migrations (21:23)
+21:23 Mazaka mesh, possibly the Moshe, Moshe
+21:31 and cultures in South America and in and the now dead Moshica, Mexico,
+21:40 languages in Peru, Moscow, Mazaka, Mos Moses is your foundational legend.
+21:54 They're going to, you know, try to spin the kitu away from Moses into some drunk, you know, ba Vishna. You know
+22:02 what I'm saying? But they already gave up the drive when they separated the two serpents. You know what I'm saying? So, they can't call everything Vishna now when there's two different serpents. And
+22:10 Moses was against this calf worship, this golden calf, what they called Vishnu earlier. What did they call it?
+22:28 Moses forced the Israelites to stop worshiping their god in the form of a golden bull called bal or balashwar bal
+22:38 ishvara ishvara is their shiva vishnu worship so there's two different things in the
+22:46 separation so this mashi there can be no doubt that the story Moses his wanderings Moses' wanderings once
+22:54 penetrated influence ancient Mexican l myths. Moses died during the Exodus.
+23:03 Out of what Egypt? We're going to get into this Egypt and we're going to get into the Grand Canyon. Let's go. Prophet Messi also died
+23:12 while the Aztecs were wandering from place to place.
+23:16 So you have Messi and Moses. Messi connecting to Moses of the Aztecs. Now they now while they're trying to make
+23:24 this Kitakoto and and this Moses be some serpent Vishnu worshipper and they just separated the two serpent
+23:33 frequencies. And which frequency are you? One is devouring the other. Right now one is getting devoured by the other.
+23:44 Your energy comes from above the barrier.
+23:47 So, we're just trying to, you know, connect our way out of this. You know what I'm saying? Surf our way out of
+23:54 this for clarity. Moses died during the Exodus. The prophet Mesh also died while
+24:01 the Aztecs were wandering from place to place. The Bible tells us that the children of Israel rebelled against Moshe during the Exodus. While the
+24:10 Aztecs were looking for the promised land, a witch named Malle Cito. Malle
+24:17 Cockito, I believe, however it is. Now, I want y'all to remember, you know what I'm saying?
+24:25 Uh, you know, go back to the video where I'm dropping a comment for Horus Butler and he gets into this Mali and Malinaco and how the Aztecs are connected to Mal
+24:33 Malanaku or Mali and he's saying, "Oh, they're saying they're coming from Africa. They they the Aztecs say they came from Molly.
+24:41 Watch how this [ __ ] goes. And all praise the creator cuz the bro Chris Duncan just sent me this link today and I said, "Man, I'm going to drop it right off the
+24:48 press, man. Let's just go." Cuz I didn't even research the Malano. I just, you know, got at him just on strength off
+24:57 strength of just the foundation that we're surfing on.
+25:01 Now he's saying the Aztecs his confirmation for this old uh you know Aztecs and and all these
+25:10 black indigenous people here coming from Africa is this Mali Malano situation that the Aztecs are saying they're coming from Malanakaco.
+25:20 Now you're just flowing with this Aztec connection to Moses, right? In Mexico, right? Let's Let's go with this Malanco
+25:27 drop. Let's go. Pay attention, Horus Butler.
+25:32 This is how you surf the wave and get wavy.
+25:36 Stay thirsty, my friend. While the Aztecs were looking for their promised land, a witch named Mali Kito,
+25:45 which they're calling Treacherous Flower Girl.
+25:49 treacherous flower girl and her allies caused so much trouble such as eating eating children that the Aztecs had to abandon them. All right.
+26:01 So while these Aztecs were looking for their promised land with this meshi Moses Moshika mesha
+26:10 while the Aztecs were looking for their promised land following Moses some witch some hijack feminine energy came along
+26:20 named Molly Kokito the treacherous flower girl here's your Molly
+26:27 and her allies caused so much trouble meaning that they were hijacks here,
+26:35 such as eating children, that the Aztecs had to abandon them.
+
+## Chapter 6: Saka and the Skithians (26:42)
+26:42 Oh, no. But someone says, you know, this this this brother horse brother said that these Aztecs were claiming Mali as their birthplace. Like they're coming
+26:51 from Mali in Africa. And here you have this separate source from an author.
+26:58 Fair use. Fair use. Jean Matlock. I mean, you got to go against this matlock drop. India once ruled with the
+27:05 Americas. I mean, we're going to connect it. Let's go all the way with this Malinop. We going to get there. So, this treacherous flower girl, her allies, her
+27:13 allies caused so much trouble such as eating children that the Aztecs had to abandon them. In Sanskrit, Malini equals
+27:22 wicked flower girl. Malik Kito and her followers eventually settled down on the
+27:28 top on the mountaintop co in what is now the town of Malanakaco near Mexico City.
+27:38 So does Malakco have anything to do with Mali in Africa or this treacherous flower girl? This this this hijack
+27:46 frequency, this fallen angel frequency, this witch
+27:53 are the Aztecs claiming to be from this witch frequency or did they these followers of Moses and and their allies
+28:02 cause so much trouble such as eating children? These witches cause so much trouble as it as eating their children that the Aztecs abandoned them.
+28:12 Abandoned this witch, these followers of Moses, Moshe, Messi abandoned this frequency of Mali.
+28:23 So if it did come from Zeus and it did come from over there, then it was Matumbo.
+28:32 It was abandoned. Matumbbo. No. No, no, not here. Not here. No, no.
+28:41 They m tumbled this [ __ ] man. So don't put Molly on the Aztecs when the m when the Aztecs did what?
+28:49 Abandon them.
+28:51 So this Malikto and her followers eventually settled down on on the mountaintop co in what is now the town
+28:59 of Malanako near Mexico City. Yeah, this hijacked Malanakaco was abandoned by the Aztecs.
+29:10 Although few tourists visit Malanakaco, the small ruins there, most of which were cut out of solid stone, are as
+29:17 impressive as those in Maya Yugatan. I especially appreciate a temple with stone carvings of the Aztec zodiac on
+29:24 the floor. If India and Mexico were once the same nation, we should find some sign of Saka. The Skittheians. There we
+29:32 go. I told you the Skittheians are going to come.
+29:36 All right. So, the Saka Skitheians are the Coch Chaldans in Mexico. These names are also answered to the Mexican roll
+29:45 call of mysteries. Saka Teekas Khuan Kuluakan. Archaeologists have found negroid clay figures here. Negroid.
+29:57 Okay, we get it. Look, the indigenous truth has you surrounded. Y'all going to have to get down and lay down, but you
+30:04 can't run from it. The indigenous truth has you surrounded. Archaeologic Archaeologists have found Negroy clay
+30:11 figures here with the Zekas Zakatkas called Huan Kuan
+30:19 Zakatan Zakapu Zaka I'm trying man I'm trying and many
+30:26 others St. Patrice writes, "The high priest of the m mixed texts bore the titles taka,
+
+## Chapter 7: Buddha and the Americas (30:35)
+30:35 the man of Zakya, Tay meaning men, zaka, having no meaning in their language, but merely employed to designate a monk."
+30:45 Some other significant terms of zakatan, the place of Zakya, Zaka Teepeek, the mountain of Sakya. In China, Buddhists were often spoken as sons of Saka.
+30:57 Sakamuni meaning the name that was bestowed onto Buddha during his lifetime. His original name being Guatama.
+31:04 All right, so we got that out the OSB.
+31:06 Remember the map at North and South Guatima as the name for North and South America. Nor is it this nor is this all.
+31:16 St.
+31:16 further uh quotes Vin as saying the country known as Guatemala in Central America is named after Buddha being a
+31:24 corruption of Guatam Madan the land of Guatama the encircled cir serpent
+31:33 now listen all right hey that's the uh that's where you get it from uh that's the source the encircled serpent by
+31:39 Mfield out now while Khan here we go how does this connect to Preston John I Oh
+31:46 no. Everything the indigenous truth is pressed to John.
+31:51 He has you surrounded. So while Khan and penny penny pony pony or phoenician
+32:00 Phoenician is penny let's go reveal the religious orientations and way of life of some ancient Indic peoples.
+32:11 Khan C A N. Remember how uh Columbus wrote it? Remember how Columbus wrote it?
+32:38 Let's start up here. This is out of uh the
+32:49 Atlantic Monthly volume 104. Let's go.
+33:03 A week before he lands in Guanai.
+33:07 All right. Columbus opines that opines or has an opinion that the Pisnan
+33:14 suggestion to steer southwest is not made with respect to Kapango. 2 days after this discovery, he feels he must
+33:22 go on to try and find Kapango. And when he reaches Cuba, Cuba, he believes it, he believes it.
+33:32 But the signs the Indians make to be this very land of Kapango.
+33:38 Cuba. They're going to call Japan and other sources Japan. Kapango.
+33:45 Japang. Kapango, but they're really referring to Cuba.
+33:50 From the signs Indians make to be this very land. At the same time, he is equally anxious to reach the mainland of China. He is determined to to deliver
+33:59 the letters of the Catholic kings to the Grand Can.
+34:04 Now, that's looking for China, right? We just talked about Cuba, right? Now, so hopeless and anacronism with the said
+34:13 Grand Can. He gathers from All right. He gathers from the natives a
+34:22 Cuban monarch was now at war. The K's great great ship. So the C can is Khan.
+34:29 So the Khan's great ship he understood became or came to Cuba. 10 days journey from the Chinese mainland. So the same
+34:38 Cuba is only 10 days journey from the Chinese mainland.
+34:43 All right. All right. So, we're talking about the same land ruled by the same carrier ruler. Who? Press the John.
+34:51 Prej W. Let's go.
+34:56 The cotton of the West Indies would be sure of a good uh market in his cities. The
+35:03 Majesty was perhaps in the grand city of Cay.
+35:08 It is certain he writes while still off the Cuban coast that I am in front of Zetto and Guance of Amar Harbor, Amoy
+35:18 Harbor and Hung Hungu and again the Keriba and Kiba which was
+35:26 described to him as the mainland behind Espanola in our language the north coast of South America.
+
+## Chapter 8: Quest for the Khan (35:34)
+35:34 So we're just talking Cuba and South America. We're talking Cay Columbus believes he has at last located the name and the kingdom of the Khan.
+35:46 [Music]
+35:49 Of the Khan, Wong Khan, I say.
+35:59 Where's my Wong con?
+36:04 I like to get it like it's the first time around here.
+36:17 This is how you really surf the wave, man.
+36:20 You just go from tab to tab, man. It's just start reading stuff.
+36:26 Cuz everything I have up here, trust me, I put up here for a reason.
+36:30 because we gonna get to it all, you know, to my best ability. That is I don't want to get that wrong con because we just said come.
+36:43 Let's get it. Let's get it.
+36:57 Here we go. Wong Khan. So he's looking for the great Khan, CN, which is really K H A N.
+37:07 So we could, you know, you got your uh Gang is Khan. But this is a Khan. This was a, you know, this title, this royal title. Wong Khan, Prester John.
+37:20 Prester John. Prester John. Tagru Wong Khan is his name. Another name. We also
+37:28 got the Raja Raja Cholas, different things. Remember how they split up your history and they put you back in the timelines? Your timelines play. I keep
+37:38 switching these names around. All right, so I just want to get this con.
+37:44 Let's get back into it because it's going to get real curvalicious.
+37:51 Oh man, we got some thunders and lightnings going on, man. So y'all hold your rain boots, man.
+37:57 Hold on to your rain boots, man. So, while the con and the pan, right? Where's my Columbus truck first?
+38:14 All right.
+38:17 So, it is certain he rides while off this coast of this Cuban coast. All right. So behind Espanola in our language is north coast of the north
+38:24 coast of South America. Columbus believes he has at last located the name in kingdom of the Khan of the Khan. And that's why we just got the Wong Khan.
+38:36 Wong Khan and carry it to the Mongol Empire. Wong Khan Pster John. Press the John. So I just want to keep that
+38:43 flowing. So Columbus felt that he had finally reached this land of this Israelite king. Remember, he's looking
+38:50 for the king. He's looking for the goldie. The goldie. All right. Now, we
+38:57 can get back here, man. So, we got some very interesting drive with this uh you know what I'm
+39:05 saying? This mesh Moses Aztec we just got in that uh Malano. So, let me skip down a little bit.
+39:17 Actually, that's good. That's good. I'm going to stop right there cuz that's a lot of good drought coming in with the Kakotum. But I just want to get what we got.
+39:26 Okay, remember we're just talking South America. Remember Columbus is just talking South America too. Everybody's talking South America. And now these
+39:34 languages are dead. Moshica languages are now dead in Peru.
+39:39 You remember how Cortez and then wrote up on Peru and Mexico simultaneously, man. Like being bow. taking out
+39:47 Jerusalem, Jerusalem, the holy city, Mount Zion, Columbus dropped it on you a long time ago to be able to take it to Colombina and civilia.
+39:57 These are all their records, their Vatican stuff. They were their records.
+40:04 They knew they were coming for the take down of the holy city.
+40:10 And it's all around this mashika, this mazaka, this Kazaria, these black Khazars. Let's keep going. What else we got?
+40:27 All right.
+40:59 Trying to see if there's one more thing I think I wanted to drop on this. Man, I don't want to miss nothing. Sometimes
+41:07 I just go and I'm like, man, man.
+41:16 Okay. Okay. Yeah. Yeah. Yeah. I want to get some of this Zeus. Want to get some of this Zeus.
+41:24 All right. So, here we uh you know what I'm saying? We got this Kakoto. They're calling him also new shop, but that's also there is Shiva. So, remember how
+41:33 they're just going right into this uh you know other serpent and everything is now Shiva. Everything is now the serpent worship. everything in Shiva when they
+41:41 just showed you two different vibrations of this serpent and they're just going to now hijack everything into one of
+41:48 them and one of them what they're going to do is take this kitu and put them all into this same thing. So let's see how they do it. But you know that's the
+
+## Chapter 9: Zeus, Shiva, and Dionysus (41:56)
+41:56 hijack that's coming. So uh according to the legends kitu like
+42:02 nuhasha was arrogant sexually arroid errant and covetous of other men's wives
+42:10 and one night so these legends you know we're not we're not going you know this is going to go there one night Kakoto got drunk and raped his own daughter for
+42:18 that he was exiled from Mexico leaving Mexico's southwest coast of Yucatan on the boat of serpents all right so this
+42:26 is you know some legend that you know they're did they hijack it on Gitakoto?
+42:31 Did this actually happen? How do you know where where's the evidence?
+42:37 All right. So, this Nusha uh myth existed in every corner of the globe.
+42:42 Some some scholars think that it was a worldass religion. Even in India, he was classified as a deity dea.
+42:52 Uh the Greeks called him Dianius. Dianicius. For the Romans, he was Bakas.
+42:59 So the drop here is that, you know, follow this Dianinis and this Bakas.
+43:03 This is going to connect back to their Shiva. Although they're going to try to hijack Kitakoto in this. They're really just talking about their gods,
+43:12 which you'll see. You'll see how it all adds up. So, let's go. Um, there Shiva worship here. You know what
+43:19 I'm saying? What they're, you know, linking in this other serpent that's here. So, of course, we had the hijack frequency here. We had Atlantis here, no doubt. But you have this tribe of Moses.
+43:29 You have these Aztecs. You have, you know, I'm seeing these rockabites. These rockabites.
+43:36 Remember the rockabites. Remember the rockabites, a separate people, a separate people.
+43:45 All right. These are these people were a membered people. And Jeremiah said to the house of Rockabites, "Thus says the
+43:52 Lord of hosts, the God of Israel, because you have obeyed the commandment of Jonadab, your father, and kept all his precepts and done according to all
+43:59 that he commanded you. Therefore, thus say the Lord of hosts, hey, hey, the God of Israel, Jonadab, the son of Rakab,
+44:06 shall not lack a man to stand before me forever." So this was the prophecy from the most
+44:15 high that Jonadab the son of Rakab which became these Rakobites which are also these Kennites which are also these chariots which are also these preser John's people.
+44:26 The prophecy was fulfilled after return from captivity in Babylon. The Recabites are mentioned in 1 Chronicles 25:55 and
+44:34 taking the profession of scribes, an occupation almost exclusively that of the Levites.
+44:42 Now, what's their connection with the Levites?
+44:47 They are not necessarily the tribe of Levi, but they are like a spin-off, a connection of the Levites that are, you know, keeping the law pure.
+44:58 They don't have land, you know, per se.
+45:01 They are nomads. They they are keeping a purity, you know, to where they don't even deal with uh like a portion of the land type of thing. You know what I'm
+45:10 saying? They they deal with, you know, just keeping the purity of the law. No material things like that. They are, you
+45:18 know what I'm saying? This these monks, you can say. So, we keep hearing this monk. All right. Monk's mouth. Monk's mouth. You can call these people monks.
+45:28 They didn't live in in fancy houses or none of this stuff. They lived in tents.
+45:33 You know what I'm saying? You can literally call these people monks, man. All right.
+45:40 Okay. Okay. Okay. Let's have a good time. Let's have a good time. All right.
+45:45 So, I think we got we you know what I'm saying? Let me get to the zoo. Let me get to the zoo. So, get what they're calling that. All right. Also traveled to the Yucatan,
+45:53 Yucan, Guatamala and South America. And in each stopping place, he left a symbol of the snake eating its tail. All right.
+46:00 So in Greek mythology, Dionius was the god of wine and vegetation. He taught all human beings how to cultivate grape vines and bring grape juice to
+46:09 fermentation. He was also a son of Zeus.
+46:16 So you're connecting now Shiva Zeus you can easily, you know, go right back
+46:25 into the Egypt thing. You know what I'm saying? The thought frequency, all that. Same thing.
+46:31 This Ammon Rah Zeus, same thing. Is Jesus, same thing. Jupiter, same thing.
+46:40 And that's why we watch all the hijacks like Jehovah, you know, yay, all that. I mean, as we got an ethmology of defiance.
+46:51 Hey, that yay Jay Yaya. Ye. You know, this is what we're looking at.
+46:59 So, we're dodging our hijacks. He was also son of Zeus, known to us as Jupiter. Jehovah. They're saying Jehovah, Jehovah, Hov, Hova.
+47:12 And of course, Shiva.
+47:14 Now, they're going to throw this mesh in here like Moses is also Shiva. Even though Moses was against the Shiva
+47:21 frequency, they just broke that down. He was against what they was worshiping. He broke that down. One snake against another snake.
+47:31 Mahash Mahadiva. All right. So, they're hijacking Moses in there, but you see where they're getting at with this Zeus and the Shiva.
+47:39 All right, I think that's what I wanted with that Zeus before I keep going. All right, so you got Shiva, also Vishnu, the Anosius,
+
+## Chapter 10: Sheba and Solomon (47:48)
+47:48 and they're throwing kits of culture in there same way they do Moses, man. So, those are the hijacks I'm dodging, you know, cuz I see how they're splitting it
+47:56 off and then acting like it's all about Shiva all of a sudden, as if they didn't break it down with the uh, you know, two completely separate waring frequencies.
+48:07 All right, I wanted to connect. Uh, let's see.
+48:17 Let's see. Let's see.
+48:19 All right, I'm going have to do like another
+48:31 drop on this, man, cuz we Man, my man Chris Duncan, man, I only meant to kind of cover this for a minute, but you made me get it a little
+48:40 further in, man. So, I'm going to keep going. All right. Okay. Okay.
+48:46 Now, how does this play, man? What's going on? What's going on? What does this have to do with Sheba?
+48:53 Shea. Who is Shea? What is Sheiba?
+49:00 Let's get our books up for the old snapping
+49:14 man. Love to AD. Love to the fam bam.
+49:18 All these great links, man. And you know, like I said, we gonna we're gonna surf on it a little bit.
+49:25 Actually, I'm going to take this to page 330. Oh, yeah.
+49:37 Yeah, man. I mean, you know, it's tough to make time sometimes to get deep in this bang, but
+49:44 what we're on right now just seems to be so thorough that it's not very difficult. Like every time we sit down, it's something like, you know,
+49:52 tremendous connection being made. I mean, even right now, man, I don't even want to go there, but
+50:00 they just they just dropping. Okay, come on.
+50:07 Yeah, AD warned me about this one, man.
+50:10 I know Uno sent me some crazy drop, too, man. I mean, man, love to the King Her, man. We be doing it. J Stew and the
+50:18 tribe, you know, having a good time with this, man.
+50:22 Having a good time, you know, having these discussions with all y'all, man.
+50:31 All right. Shea.
+50:42 All right. All right. All right.
+51:14 Come on, man. Don't old snap me. There we go. Thought they snap me again.
+51:23 All right. Shea queen. Shea queen. Sheba queen. Let's go.
+51:31 Now, what do they say about this Sheba?
+51:33 All right. Monarch of the South Arabian tribe and contemporary with Solomon whom she visited.
+51:41 Come on, man. Give me a jammer. Queen of Sheba hearing of the wisdom and wealth of Solomon visited him at Jerusalem accompanied by a brilliant retinue.
+51:50 There she found at this at this fame at his fame she was found. There she found
+51:56 that his fame, great as it was, fell short of the truth. And after exchanging costly presence with him, she returned
+52:04 to her own land, marveling at what she had seen and heard. And that's in first kings 1-13. Now according to Josephus,
+52:13 she was the queen of Egypt and Ethiopia and brought to Palestine the first specimens of balsam which grew in the
+52:21 holy land of the historian's time. The country over which she ruled is usually supposed to have been the district of Sabah.
+52:32 Sabah, okay, in northern Arabia. But despite thorough explorations by recent travelers and scholars, no
+52:41 reference to any queen of Sheba has been found in the numerous Sabian inscriptions as such that the phrase
+52:49 does not refer to a queen but to a kingdom and hence to a king whose contemporary is said to have been Job.
+53:01 All right. Abisinian legends.
+53:06 There are all the known historical references to the mystical mysterious oriental princess and neither of the two
+53:14 talmuds contain any other illusions. So, of course, we know they're hiding Sheba.
+53:19 We know about the Queen Khifia. We understand that now. You know, you have that. And you also have a a nation that they're connecting to this Su or Saba.
+53:29 The legends connected her with her seven. The legends connected with her name seem therefore to have originated in Abbisinia.
+53:39 Abbiscinia remember President John emperor de los Abosios.
+53:47 Abosios. So these are the abbiscinian legends. How does this connect to President John?
+53:55 I mean, they're talking Solomon on you, but you know, we're just talking about King David.
+54:01 And Solomon is also a David. David is a title. So Solomon is also King David.
+54:08 So which one? Let's go. The kings of Abbisinian trace their descent to a certain Menelch, the reputed son of the
+54:15 Queen of Sheba and Solomon. So you hear about this Ethiopian legend there. What about the legend here? And if this is
+54:23 Khalifa, if this is Queen Khalifa, if it is Queen Khalifa, remember Khalif is black. Cali Black the Black.
+54:34 So Khalifa is just a title black. Her name is not Khalifa. What is her name? Is it Sheba? Is it Saba?
+54:43 The African traveler Hugh de Ro claims to have discovered in an Abbiscinian manuscript in the gay dialect the earliest version of the
+54:51 story of Solomon John P John he's he's definitely a Ptor John a priest king and
+55:00 the queen of Sheba which had been known previously only through popular tradition the p the present ruler of
+55:08 Abiscinia at the time of his victory over the force of Italy I think they're talking about Salasi.
+55:15 All right. Uh actually declared himself to be a descendant of the Judean uh you know lion. They're talking about Salazi.
+55:24 All right.
+
+## Chapter 11: Sarah the Black (55:31)
+55:31 All right. Cool. Let's get that right there. So now she Let's go here. Songs about St. Sarah.
+55:41 Sarah Lali. Sarah the Black. The Romani patron saint. Roman patron saint.
+55:52 Sarah the Black. A Roman patron saint.
+55:56 Okay, let's get it. You know, let's just see what they talking about.
+56:00 Now, this post uh presents information about St. Sarah. Sarah Lali, Sarah the Black.
+56:08 Seven YouTube videos about St. Sarah are also showcased in this post along with
+56:14 selected comments uh from some of the you know discussions. All right. All right. Let's get it.
+56:22 All right.
+56:24 The addendum to this post provides information about the Indian goddess Cali. So we have Khalifa, we have California black. Cali is just black.
+56:34 Now you heard about the goddess Cali.
+56:36 the black. You heard about the black Madonna.
+56:41 So there is a you know this you know black um you know what I'm saying is seems to be two versions man. You got
+56:49 this um like a hijack version of this of this uh you know Krishna Shiva you know
+56:58 like the uh the feminine version just like Christ has a feminine version the Mary the St. Mary or the or the Christ.
+57:06 So you hear about that and then you also hear you know what I'm saying about this this you know
+57:14 uh what you call it um you know more of a patron you know however you want to say you know this uh patron you know
+57:22 queen here you know doing all these patriotic things and if we're only talking about sheba I mean can we connect you know how are we going to connect this man so we're only talking
+57:31 about Sheba then you're getting back into this Solomon Sheba connection Now, where do we go from here? You know, when
+57:39 they label her a goddess, I mean, our history's all been broken down for us. We're going back. Is this
+57:47 the same Indian goddess? Does this have to be a negative thing?
+57:52 Is this someone who, you know, uh, was against the creator or is this a Sheba in a situation where she's, you know,
+58:01 converted or, you know, chooses up? You know what I'm saying? and she ends up choosing uh the order of the creator.
+58:07 So, um you know, making her people rock with the order of the creator. So, is this the same thing? I mean, these are all questions. I don't know. I wasn't
+58:15 there, man. I'm just reading it with you. So, let's go.
+58:18 All right. So, I accept the belief that the Romani saint, Roman saint known as Seriel Cali is derived from the Indian goddess Cali.
+58:29 So we're talking about India ruling America, but you are the India, the Indies. You are them, the Nagas.
+58:39 But because that goddess is mentioned in the previous information that this post quotes. All right, let's go. Let's go.
+58:46 I learned about Sarah Cali. Sarah Cali. Sarah the Black. The Black from May 24.
+58:53 All right. Thanks for sharing. So she's just shouting bunch of people out. I want to get right into it. Stop play play. No more play play.
+59:02 All right. So, which Cali is this? Which which khif is this? You know what I'm
+59:08 saying? We're going to um I think right now connected right into the, you know,
+59:15 Egyptian ISIS situation. So, we know we have that that remember we talk about the feminine frequency. So, we have the Isis frequency, right? And then you have
+59:25 you know the beautiful frequency of the order of wisdom and you know what I'm saying the creator. So what's the you know what I'm saying? Let's let's see
+59:33 what we surfing. So in Gaul was a Egyptian woman black of skin and beautiful to see. According to legend
+59:40 she was a prophetist and leader of her local Gaelic tribe. And this is where the legend begins. One of our people who had the first epiphany was Sarah Cali.
+59:51 She came from a noble line and ruled her kin on the bank of the Rome. Thanks to this mysterious revelation, she knew
+59:58 many secrets. By the river Roni, tribes work with metals and then traded with them. Roma
+1:00:07 at the time had polytheistic beliefs. They believed in many gods.
+1:00:12 They form they followed several deities and once a year they took part in a procession with the statue of Ishtar
+1:00:20 star Ashar Asher Isis. All right. On their shoulders they walked into the sea
+1:00:28 with it hoping for Ben benediction. One day Sarah Lali had a vision. She saw
+1:00:35 three holy women calling desperately for help. So Sarah didn't hesitate and went to meet them in a small boat. But the
+1:00:43 sea was so temptious that Sarah almost lost her own life. Finally, in desperation, not knowing which direction
+1:00:50 was best, she threw her dress into the waves. And lo and behold, by some miracle, it served as a wrath and helped
+1:00:57 her to convoy to convey the three Marys to shore.
+1:01:04 So she saved these three Marys. The holy women baptized Sarah as a reward and recommended the gospel to her.
+1:01:16 Okay. Okay.
+1:01:19 All right. I know. Okay. So, is this is Sarah Cali the ISIS figure or
+1:01:29 you know what I'm saying? Is she, you know, another feminine frequency?
+1:01:35 All right. So, so they say that they these people, you know, once a year worship Ash,
+1:01:42 right? And they they would walk in the sea and they would disappear and [ __ ] and then one day, you know, people needed help. So Sarah didn't hesitate, you know, they were desperate.
+1:01:54 Um she saw these three holy women calling desperately for help. So she saved them and they ended up being these three Marys and these people baptized
+1:02:02 her and all this stuff. They always try to baptize us, right? Let's go. There are other stories for the women that
+1:02:09 Roma call St. Sarah. Some in which she was a servant of the Marys. This is a
+1:02:16 version of the Catholic Church except of course the Cath. So they're they have to make a version of the story for them to accept. This is why they're having all
+1:02:24 their councils. So what's the indigenous truth of this Saint Sarah? Let's go.
+1:02:32 Is she a Christian baptized by then? So was Pretor John, right? They baptized him too according to them. Somebody did.
+1:02:44 So this is a version the Catholic Church accepts. Note she is not a Catholic saint.
+1:02:52 Others in which she traveled Gaul giving arms to the needy. I I chose a story in
+1:03:00 which she was the hero. The hero. So one she's a hero, the other she's getting baptized. The other she's just helping
+1:03:08 the needy. So is that more in line with the Sheba Saba?
+1:03:13 You know what I'm saying? True Queen Khalifa legend or is this this, you
+1:03:19 know, you know what I'm saying, uh, converted, baptized, you know, other person or, you know, whatever the case
+1:03:27 is. Is she a hijack or is she not? Let's go. Same thing with President John.
+1:03:31 We're on part 22, but some people still think he's a hijack. So, I started out thinking he's a hijack. All right. So, now we, you know, we're getting
+1:03:39 somewhere. I mean, everyone's kind of getting where they everyone's getting where they getting.
+1:03:44 All right. So, here's another source. It says, uh, I guess it's a Wikipedia source here. It says St. Sarah, also known as Sarah Cali. Sarah the Black
+1:03:52 Romani. S Catholic is the patron saint of the Romani people
+1:04:00 Roman people Romani people okay the center of a veneration is St. Mary de la
+1:04:08 de laare a place of pilgrimage for Roma in southern France. Legend identifies her as the servant of one of the three Marys. All right, so we got that already.
+1:04:17 Now look, some authors have drawn parallels between the ceremonies of the pilgrimage and the worship of the Hindu goddess Calli.
+1:04:24 Okay. Is it is this is is is this Cali?
+1:04:29 You know what I'm saying? Is this Cali Asher? Are they connecting the worship of Calli with Asher? Is that something
+1:04:36 else? Let's keep going. If we continue the s if we compare the ceremonies with those performed in France in the shrine of St. Sarah, we become aware that the
+1:04:46 worship of Cali Dura Sarah has been transferred to a Christian figure.
+1:04:52 So now you know what it breaking down is like. So this Cali then they Christianize it to be a saint.
+1:05:01 But I ask you again, are they Christianizing an indigenous truth of someone who's given to the
+1:05:09 needy and just taking care of her people and then they came and vilified her as this devil god? This, you know what I'm saying? Some type of devil.
+1:05:18 I mean, but then they still had to turn her into a saint like St. Maurice,
+1:05:26 like St. Thomas, like St. John Johannes.
+1:05:33 I don't know. I don't know.
+1:05:37 All right. And you can see these images when you uh Google Sarah Cali. Sarah the Black. She's she's very black. All right. She's very Cali.
+1:05:48 And you know, you can go I'll leave this link. You can click on these videos, check out different people worshiping this Sarah Cali.
+1:05:56 All right.
+1:05:58 I think that's what I wanted to get from here. All right. Cali Shiva. Cali Shiva. Sera.
+1:06:07 Let's go. What does it mean? Who is the Shea?
+
+## Chapter 12: The sons of Jockton (1:06:16)
+1:06:16 The days a ple. The days of Ple. The days of Ple. Who are the sons of Jotan?
+1:06:22 Again, love to ad man. We just going quick, man. We just surfing the wave. We doing what we do. I don't know, man.
+1:06:31 I'm just chilling. I see this Shea Saaba here. What is this? Now, these are, I
+1:06:38 believe, kings sons, right? So, now we have a son Sheba. A son sibba.
+1:06:45 All right. Two different things. Who knows?
+1:06:50 All those sons of Jocktown. According to St. Jerome again. We are in the works of Sir Walter Riley. The history of the world by Sir Walter Riley. Love AD.
+1:07:01 Let's go. And all the sons of Jocktown according to St. Jerome dwelt in the east parts of the world or India even from the So we're back in India.
+1:07:12 We trying to get to this truth. We're trying to know the difference between these nagash and the [ __ ] What's the real energy?
+1:07:21 Huh? What's that real energy? Energy centers. What they calling kundalini
+1:07:29 serpent spine. Serpent energy. But is it really a flow? A order.
+1:07:35 And have we been spun around out of order?
+1:07:39 Sure we had chaos here. Sure we had order here. Let's go.
+1:07:45 So all those sons of Jtown according to St. Jerome dwelt in the east parts of the world or India even from the river
+1:07:51 Kofi or Chaos or Kaz which is one of the branches or heads of Indas. But the certain places of those
+1:08:00 certain sons cannot be gathered out of the scriptures. The words of Moses being general and their dwelling was from
+1:08:07 Messa Messi Messa Mashika as one as thou goest unto Safar.
+1:08:17 A mountain in the east. A mountain in the east. Sephar. All right.
+1:08:23 Of all these 13 sons, there were only three memorable to it. Shea, Ofer, and Hala. Havila.
+1:08:34 So only three of them were memorable or renowned. According to this concerning whose names to avoid confusion, it is to
+1:08:42 be observed that among the sons of Kush, two of them had also the name Siba and Havala.
+1:08:52 So Kush had the son Sheba Havala. So did Janah.
+1:09:00 Abraham had also a third Sabah Sheba. Even Abraham had his son Saba and Sheba.
+1:09:08 Whoa.
+1:09:09 So, one Saba and Sheba is not the other Saba and Sheba. Or is it? Or or ain't it? But it seems to be a few. You know
+1:09:17 what I mean? So, let's go. His grandson, his grandchild by his wife Coutur was Sabasheba.
+1:09:24 But Siba, the son of Kush, and Sheba, the son of Ragmma, his nephew, we have left in Arabia. Felix
+1:09:33 and Havila the son of Kusha Pontig Saba the grandson of Abraham was that some have thought the father of the Sabians
+1:09:41 in Persia the Sabians in Persia sons of Abraham and which
+1:09:49 in which nations the Dianazis back to this Dianazis back to this dianis they call Zeus make it mention all All right.
+1:10:06 All right. Let me get it right here. All right. For Persia was accounted the furthermost east country in respect to Judea,
+1:10:15 which also ovid setth. Oid set it under the sun rising.
+1:10:22 Under the sun rising. All right. Yet seeing the rest of Abraham's sons seated themselves on the borders of Judea, I
+1:10:30 rather chose to leave Sabah, the son of Abraham in Arabia, the desert where Balamy setth a city of that name. Then
+1:10:39 he gets into but Sabah the son of Joan the son of Iber E I E I E I E I E I E I E I E I E I E I E Iu E I E I E I E I E
+1:10:46 Iu Hebrew the son of Hebrew as I conceive inhabited India.
+1:10:56 Prester John of the three Indies the furthest India not the India you're
+1:11:03 thinking the further India you're in it for Donosis a fur and it's perigis
+1:11:13 or a description of the world which he wrote in Greek verse among the regions of India findth a nation called sabi
+1:11:22 taxis it says all that in the midst of these dwell these sabi sabi shea
+1:11:31 and the taxi saith the dianas. All right. Then you got of one of Jockton's
+1:11:38 sons and of Peru and of the voyage of Solomon. Ofur was an inhabitant of the East Indies and St. Terome understands
+1:11:46 it in one of the islands plentiful with gold which are now known by the name Maluca. Josephus understands Ofur to be
+1:11:56 one of those great headlands or mainlands in India. Which India which by general name are called
+1:12:05 Cherrosini
+1:12:06 [Music]
+1:12:08 Cherro Cherros Nessi Cherosi or peninsula of which
+1:12:15 there are two very notorious Ket and Melakan.
+1:12:21 Perisicius takes it rightfully for the island of St. Jerome do but he sets it in the headland of Malaka but Ofer is
+1:12:29 found among the Mleus further east. Then you got Montana out of the 2 Chronicles 6 gathers that of was Peru in America.
+1:12:40 Wait.
+1:12:44 You know I'm going to go there to my favorite reality simulation.
+1:12:53 Oh, we're only talking President John. Let's go.
+1:12:56 Only talking President John, [ __ ] Let's go.
+1:13:00 O fur. O fur. O fur. All right. Remember this is a hiberian war m reality simulation made in Arizona. right in the
+1:13:09 four corners. This is a pangia situation. So whatever the reality simulation of it all but we're getting
+1:13:15 picland it's all connected which means that this simulation is simulating a time before the days of pale when the earth was divided. This is before pale.
+1:13:27 All right before the earth was divided. We're just talking of fur and they said of fur is
+1:13:35 you know what I'm saying in America now yeah if you go to Peru you have black
+1:13:41 kingdoms the black coast here and all that but you also have a over o hir
+1:13:50 [Music]
+1:13:51 you know a little up right here and it's right near the four corners as you see this
+1:14:00 would I guess representative of the four corners. All this leading into will be Mexico here. But this has Egypt here. I
+1:14:09 mean, how does it play? Kim Lexor, Egypt is here. Stasia, they call it Kush is here. You keep hearing Kush, but it is
+1:14:18 way here in the west coast on this reality centilation before the earth was divided and they flipped you around and switched you around and flipped you
+1:14:26 upside down and spun you on a ball. You still have your black kingdoms. You still have punt.
+1:14:35 Don't make the frequency punt you into reality. Punt. All right. Darthur.
+1:14:41 Zimbabwe is here and Iranistan is here which is Persia. And you see all this is connected just like those lands like the
+1:14:49 condom kamari lands and the Laia and the Atlantic lands and all the lands that are broken apart.
+1:14:57 And again, we're just talking about Ofer, Ofer, Ofer. And Ofer is right here.
+1:15:04 You're the eastern Ofer, the Ofer Meadowlands, and all that is here. And we got to keep studying on this reality
+1:15:12 simulation. But we're just talking of fur.
+
+## Chapter 13: Ofer and Peru (1:15:17)
+1:15:17 So they're saying that this this this cat Aras Montana out of 2 Chronicles 3 6
+1:15:27 gathers that Ofer was Peru in America looking into the West Ocean commonly
+1:15:34 called Ma Desur or the South Sea by others Mari Pacific the Pacific Ocean
+1:15:41 Peru of All right. I mean, you just saw another source that got O4 in America. Whether it's Peru or not, we don't know.
+1:15:50 All right, but let's go. The words in 2 Chronicles are these. And he overlaid the house with precious stones for beauty. And the gold was gold of param.
+1:16:03 [Music]
+1:16:05 Junius takes this gold to be the gold of Hella, remembered by Moses in the description of paradise. And the goat of
+1:16:14 that land is good. Finding a town of Kerosene, Carine, a province of Susanna
+1:16:21 called Barbia so-called. And he thinks by corruption for pervine from whence whose king
+1:16:29 subjected by David press John. David press to John. David
+1:16:37 brought this gold with which they presented him and with which David preserved for the enriching of the
+1:16:44 people. David enriched the people with this gold and of but but this fancy of Peru had deceived
+1:16:54 many men before Montana and pisses who also took of for Peru and that this question may be subject of no further
+1:17:02 dispute. It is very true that there is no region in the world of that name.
+1:17:07 Sure I am at least that America hath none. No, not any city, village or mountain. So call. But when Francis
+1:17:15 Pasaro first discovered these lands to the rebient and Panama, arriving in the region of Andalaba Liba commanded a province of magnificent riches and
+1:17:23 dominion inferior to none. Some of the Spaniards utterly.
+1:17:28 So here's the here's the flip. So they say of for Peru, Aras Montanis, you know what I'm saying? And Pises both were
+1:17:37 scholars and made that distinction. But then they said, well, nah, man. The Spaniards were just utterly ignorant, utter, utterly ignorant of that language
+1:17:46 demanded by signs. And they could as they could the name of the country and pointed uh their hand offward. A river
+1:17:54 or torrent or brook that ran by. The Indians answered Peru, which was either the name of the brook or the water. Now,
+1:18:03 both of these could be right. You know what I'm saying? But Peru, whether it's the name or not, of this or
+1:18:11 that, um I remember I believe uh the sister Israel's Redemption, you know, was breaking down that that uh like the
+1:18:18 Pacific Ocean, you know, is not the actual, you know, name. Uh I know Francisco broke it down as well. You
+1:18:26 know how that's not the actual you know what I'm saying? Uh you know Pacific you know all these names have been you know taken out of you know context of what
+1:18:34 they actually are whether they're land masses or just just referring to the water itself. So Peru could easily been referring to the water. You know what I
+1:18:42 mean? Who knows man? But all right. So we got this fancy and this thing about Peru and no fur. Let's keep going man. Let's keep going.
+
+## Chapter 14: Grand Canyon and Egypt (1:18:51)
+1:18:51 Let's keep going. I told you we'll get into this uh this uh Egypt, this Grand
+1:18:58 Canyon in just a little bit. Another great link from the King Chris Duncan.
+1:19:03 He said within this is alchemy egg yumi verse blog spot. I'll leave all this for you.
+1:19:12 Within the Grand Canyon and enigmatic system of tunnels leading to evidence of an ancient Egyptian voyage to America.
+1:19:21 a voyage or are we connecting that Egypt is America
+1:19:27 or Egypt is stag
+1:19:34 which is Kim Luxar Kush all that is already here so if it's here already it's here already now we know that when
+1:19:42 it got established here in these Atlantean dynasties it was hijacking our land that we were predating it so we are
+1:19:50 not it these dynasties and this Egyptian [ __ ] is not us. It's a remnant of what was
+1:19:58 hijacking us and the saying was hijacking all of our NDEs and that's where this Shiva zoo situation is happening and that's what this Buddhist
+1:20:06 Buddhist Buddhist situation is happening and a lot of this Atlantean hijack is following or you know this thought
+1:20:13 frequency you know whether it's they're calling it a rift this or that that the moon the crescent the sun all these
+1:20:20 celestial things are now pinpointing all these areas but what's the indigenous truth of India. Was it indigenous true?
+1:20:29 Oppressed the job. What else do they call him?
+1:20:41 The land oppressed child man. Love to uno for this. Cuz you think, you know, you think we just talking about priest
+1:20:48 kings and some people might not really feel what we saying when we talking about President John.
+1:20:56 So, I just want to get to the land of President John. Let's see what chapter do we want here.
+1:21:10 President John at last. Pretor John lived in a tent. So, we're going to get a little bit dismounted to the Rockabites again, the Kennites, the
+1:21:18 Cari, and they're the nomads. They're the Mongols. So because they're living in a tent, they're being called nomads and Mongols.
+1:21:27 All right, these people were keeping the law connected to Eden.
+1:21:34 We know that we have our kingdoms and our, you know, all all that stuff going, but there were tribes that just were rocking nomadic like, but they were
+1:21:42 simple, but they were still, you know, wealthy cuz they had, you know, connection to all this wealth throughout the vastness of his empire. He had no
+1:21:51 fixed above. They were nomads. They were moving.
+1:21:55 But paramulated his nomadic court according to the exingencies or politics or wars.
+1:22:04 Pretor John they're calling Lebna Dango Dit. We got this before, right? Was this
+1:22:11 ruler's young ruler's name as it figures in Ethiopic Ethiopian chronicles? As you already know if you know Hebrew, Dwit is
+1:22:19 David. But these Portuguese contemporary simplified it to David. The Portuguese
+1:22:25 hijack simplified it to David. Dewit David led a dangle dwit press to John David. King David.
+1:22:38 Which King David? Is it Salon?
+1:22:42 when we talk about timelines and don't don't make me have to go there how your significant history is really cracking after the 900s and they pushed it back
+1:22:51 in the BCs. We're just talking 11 letter Dangle Dit King David. As for the fancy title
+1:22:59 bestowed on him by the European imagination that died hard the Moors and Abisinians call him Emperor and not
+1:23:08 Prester John. They call him the emperor de los ainos the king.
+1:23:15 They all know him as king. But then they all you know form the confederacy to take down the king.
+1:23:24 And when you went down so came the wealth of the Gentiles until your land be trotted by Gentiles.
+1:23:33 Albuquerque seems to have been the first person to take note of this fact. But the Moors and Abisinians notwithstanding
+1:23:41 to the Portuguese he had always been President John and President John he would remain to the end. They called him priest king to the end. Press the John.
+1:23:52 All right. The emperor at this time was some 20 years of age. This young young king David old queen Helena's tutelage
+1:24:01 was a thing of the past. The daagger still lived at court but in retirement.
+1:24:06 Young David, like his namesake and alleged ancestor, had embarked early on a military career at a senior with an
+1:24:14 independent Muslim tribes of Adele and Har seething about her southern frontiers
+1:24:21 needed a warrior. King Ladeno at the age of 17 had buckled on his sword. He had met the famous Emir Maf
+1:24:30 on the plains of Zelia. So now you hear about these battles of President John taking down the sultans, taking down Darius and the
+1:24:39 Medis and the Persians kicking ass. And he started young kicking ass. Lebna dangle Dwit King David started young whooping up on that ass.
+1:24:51 So we got a little bit of the Shivas.
+1:24:53 You know what I'm saying? I just wanted to kind of get a little bit of that Sarah the Black and how they connected and yeah, you know what I'm saying? And
+1:25:01 they they they like to go here and there. You know what I'm saying? I know that there's an indigenous true about our khalifa about our khalif. But we're
+1:25:09 just talking about the black the black queen. All right. Black and beautiful. She says right in the song of
+1:25:18 Solomon's. I am black but calmly but it's really I am black and beautiful.
+1:25:24 Now, how did this get down with the Solomon Sheba here and the Prester John or King David Khif Calli Sarah Cali
+1:25:34 here? What's really going on? I mean, we're getting somewhere.
+1:25:39 Where's our Moses? Where's our King David? Where's our lineages? Where's our kingdoms?
+1:25:45 All right.
+
+## Chapter 15: Paradise and Eden (1:25:53)
+1:25:53 All right. All right. Let's go. So, we're back into Egypt.
+1:25:59 We got about 10 minutes. Let's go. The original story goes that the term found on underground network of tunnels high
+1:26:06 above the Colorado River containing various artifacts, statues, and even mummies. A major discovery. No doubt
+1:26:14 about it. Impossible to slip off the archeological radar. Still, the Smithsonian Institute reported has no
+1:26:22 records on the subject even though they know about this drop about these mummies and artifacts in Colorado. So, what
+1:26:30 happened to find out there's only one guy? The article itself, though the article was anonymous, it did identify some of the archaeologists involved
+1:26:39 under the direction of Professor SA Jordan with the Smithsonian back adventurer Je K. And that's a lot of people got this draft. So, yeah, man.
+1:26:48 I'm I'm going to keep it uh keep it wavy. All right. Who then uh relates his findings. But the story gets weirder
+1:26:56 when when the Smithsonian stated that it had no Kinc Kaid or Jordan on record. So it denied all this stuff about the Kinc
+1:27:03 Kaid. And early in one in one inquiry from 2000, the institution replied the
+1:27:10 Smithsonian Institute had received many questions about the article. All right, man. Let's get into it, man.
+1:27:19 Now, the Smithsonian's Department of Anthropology has searched its files without finding any mention of a Professor Jordan concaid or a lost Egyptian civilization in Arizona.
+1:27:30 Nevertheless, the story continues to be repeated in books and articles. There is. So that's a quote from
+1:27:40 out of the April 5th, 1909 Felix Gazette about GE King and the discovery. They
+1:27:47 say great undergrad, great underground citadel in the Grand Canyon
+1:27:53 huned by a ancient race of oriental origin possibly from Egypt or it was Egypt.
+1:28:03 It's where it started. It's where the dynasty started. Where the Atlantean hijack started. So that was the quote
+1:28:10 from that. All right. So I just want to get to the meat of this so we can get going.
+1:28:21 So again, the account is quite factual.
+1:28:23 Idols resemble Buddha rather than are rather than they are Buddha. The worship
+1:28:30 resembles that of Tibet. That is King Kade is trying to use analogies to explain his discovery. It is the
+1:28:38 anonymous author of the article who makes a connection with ancient Egypt and lets his mind float to one of the biggest discoveries of all time. Still,
+1:28:46 the newspaper apparently never followed up the story.
+1:28:51 All right. So, we got some of these before and we showed you, you know, some of these uh caves and, you know, all this stuff coming out the Grand Canyon
+1:28:59 all coming out the Felix or Phoenix Arizona Gazette article April 5, 1909 that everyone can look up. It stated
+1:29:07 that King K brought the story in Underground Citadel to the city Phoenix Phoenician Phoenix and Gazette yesterday
+1:29:16 after having discovered the site several months ago. But it's clear that as far as the newspaper was involved, they were reporting on recent information. But why
+1:29:24 Kade had not included his discovery in the original account back in March is more enigmatic, even though the newspaper may have wanted to run it.
+1:29:34 All right. So, what about the cave? It is the fact that the canyon has many holes and caves, most of which are discovered by hikers. A clear favorite
+1:29:41 for the Egyptian connection is the area about 94 miles creek and Trinity Creek
+1:29:47 has sites with names like Isis Temple, Tower of Set, Tower of Ra, Horus Temple,
+1:29:55 Osiris Temple, etc. In the haunted canyon area are such name as Chops Pyramid, Buddha Cloister, Buddha Temple, Manu Temple, Shiva Temple.
+1:30:08 So, we do connect the Shiva here, but not all of what they're calling serpent energy was connected to this Shiva here.
+1:30:17 It was one against another, one devouring another. Now, look at how they got this uh zone in Arizona.
+1:30:26 They call it the Orion zone.
+1:30:29 You see how these temples are connected to Orion the same way they are over there in Egypt. But it started here first, my friends.
+1:30:40 Utah, Arizona, New Mexico. Notice in Utah, none of this
+1:30:47 uh Atlantean temples are there. These Atlantan temples seem just to be in Arizona. At least right here we're
+1:30:55 talking about the Orion zone chakra. Now they say chakras but we also know that they formed artificial chakras whenever
+1:31:04 thought is things. So they made their own kundalini chakra or artificial chakra energy. They also hijacked chakra
+1:31:12 energy. So these could be the chakra energy from the trees that were cut down. The sacred trees that they turn and hijack. So all that all that's in
+1:31:21 play. All that's in play. But look, these are how these temples are lining up in Arizona. And it is Orion, is it
+1:31:29 not? So you have Egypt here. These Orion's own chakras. You can look all this up for yourselves.
+1:31:36 For yourselves. All right. Let's keep going.
+1:31:40 Let's keep going. All right. So, we got this last time, the travels of Madnoli, who you know, mentioned some drop, man, about the Sheba and all that.
+1:31:51 Um, I'mma leave this here for you to look up, man. But he also brings up the garden of Eden and Salin sail
+1:31:58 salin contains in the first place uh plantain trees and in which the natives call figs. The plantain has more the
+1:32:07 character of the garden plant than of a tree. It is indeed a tree of thickness, having a stem of thick as oak, but so
+1:32:15 soft that man can punch a hole in it with his finger, and from a hole, water will flow. Wo! The leaves of these
+1:32:22 plantain trees are most beautiful, immensely long and broad, and of a bright emerald green. In fact, they use
+1:32:30 them for tablecloths, but serving only for single dinner. Wow. Also, newborn children after being washed and salted
+1:32:38 are wrapped up in alows and roses in the leaves without any swaththing. And so place like that's a natural birth, man.
+1:32:45 To come out and be wrapped in alows and roses. That's how we did it, man.
+1:32:50 Without any swing and so placed in the sand. The leaves are some 10 L's in length more or less. And I do not know
+1:32:57 what to compare them in form unless to be elam eleant el whatever that means.
+1:33:05 The tree produces its fruit only from the crown but one stem it uh will bear
+1:33:14 one stem will bear a good 300. Wow. So you see how your trees you know what I'm saying? How they how
+1:33:22 they always took care of you when they separated you from your trees. They separated you from everything. Now think
+1:33:30 about how we're born in hospitals and compared to what you just read about the aloe about the aloe. All right. So it
+1:33:37 gets into this paradise drop and I was wondering what this uh sail was. They said this mountain
+1:33:46 sailing how they connected it with paradise. And this researcher here according to the book uh island paradise
+1:33:53 the myth and examination or contemporary of contemporary Caribbean in Sri Lanka
+1:33:59 by Melanie A. Murray. All right. Uh she says this uh you know they're connecting this
+1:34:08 Sri Lanka with this uh what's it sailing? Let me get it bigger.
+1:34:16 So you see the same name sailing. Sale. All right.
+1:34:20 The garden of Eden in Salem contains in the high in the first place these trees.
+1:34:25 So in Salem it's saying this is garden of Eden. is a separate source talking about Sri Lanka and it's saying that
+1:34:33 this sail zen sale the word serendipity meaning accidental sag sagicity they were always
+1:34:42 making discoveries by accident and suggestity of things were not in the quest of was invented in the 18th
+1:34:49 century by the you know water so this serendipity name whatever they're calling it we're just talking about paradise all right so Sri Lanka has
+1:34:58 tradition has traditionally been regarded as a paradise by both travelers and natives alike. Paradise is associated with the legend of Adam's
+1:35:06 Peak. All right, so we just got out of here. The garden of Adam and Singate source refers to it as Adam's Peak Sri
+1:35:13 Lanka paradise associated with Adam's Peak. Documented in travelers tales and accounts, Adam's Peak is known as the butterfly mountain thanks to the
+1:35:22 beautiful multitude of butterflies that fly from the island to die at the peak.
+1:35:27 A native legend recounts that from the sailing to paradise is 40 miles and the sound of the fountains of paradise is
+1:35:35 heard here. So you can hear the sounds of paradise in Sri Lanka and again we're just talking about India and President
+1:35:43 John of the Indies. Now it says this sacred site of Sri Prada. All right. So we're connecting that. All right. So we
+1:35:51 got the Buddhist hijack in it. But what's the indigenous truth? Is the Buddhist connected to the Atlantean
+1:35:58 hijack? And is that hijacking your frequency? So just because you see these things being connected to this Buddhist stuff, there was a frequency, an
+1:36:07 indigenous frequency of it. You know what I'm saying? Before it was hijacking to the Krishna and the Christ and all the other stuff like that. The sacred
+1:36:14 site of Shri Prada is a sanctuary for four phase Christian, Buddhism, Hindu, Islam. So all these hijacks now are
+1:36:22 hijacking this sanctuary, but you don't know nothing about it. You don't know nothing about Sri Lanka and India and you being connected to all these lands.
+1:36:29 You don't know nothing about this Garden of Eden, wherever it is. And if it's there, Columbus said it was here connected to the Oronco River in South
+1:36:36 America. So how does this river in South South America connect to this? Is it all connected? How do we connect it back to
+1:36:45 this St. Thomas and all this stuff? All right, let's keep going. Let's keep going. Again, we're just talking about the tribes of Moses. We're back in the lost tribes and promised land. We're almost there.
+
+## Chapter 16: The tribe of Yianis (1:36:56)
+1:36:56 Almost getting ready for the mount for the mount tribes of Moses. So, I said, man, I heard about I remember these
+1:37:02 tribes of Moses. We talked about and lost tribes and promised lands. We on page 46. Pull it up and drop library, man. Get you some flutes. Let's go.
+1:37:14 So, we have seen it functioning just this way in Pressor John letter. But the neighbors across the river in Ld we're
+1:37:21 talking about this other traveler eld his accounts are not Pressor John and his Christian subjects here rather is
+1:37:29 Ld's description of them. So let's hear about from El Dad. Go ahead El Dad. Take it away. He said there is also the tribe of Moses our just master which is called the tribe of Yiannis.
+1:37:41 Yianis. Yahanis.
+1:37:44 because it fled from idol worship and clung to the fear of God the creator. A river flows round their land for a
+1:37:52 distance of four days journey on every side they dwell in beautiful homes provided with handsome towers which they have built themselves. They
+1:38:01 sew and reap and have all sorts of gardens. Gardens, gardens, gardens with all kinds of fruit and cereal, namely
+1:38:07 beans and melons and gourds. Gourds, onions, garlic, wheat, barley, and the seed growth 100fold. They have faith and
+1:38:15 they know the law. Their law. They know law. This tribe of Moses is all about the law. Keep that in mind. Moreover,
+1:38:25 they see nobody and nobody sees them except the four tribes who dwell on the other side of the rivers of what they're
+1:38:33 calling Ethiopia, which is here. This is also in Ethiopia here in America. They see them and speak to them, but the river Sanan is between them.
+1:38:44 So, there's these other four tribes they're saying on the other side of the river. And how does this connect to the 10 tribes?
+1:38:53 They have plenty of gold and silver.
+1:38:55 They sew flocks and cultivate the crimson warm worm and make beautiful garments. So they have these beautiful garments.
+1:39:02 Now they're across the river. So if a tribe of Moses who's across the river is from four more tribes, but these guys over here, they don't mess with nobody.
+1:39:11 They keep it pure. What else are they called? Are they possibly called uh are they possibly called uh
+1:39:20 are they possibly called recobites referred to in Jeremiah 35?
+1:39:26 The word came in Jeremiah from the Lord from hea in the days of Joan the son of Josiah king of Judah go to the house of
+1:39:34 the recites and speak with them and bring them to the house of the creator into one of the chambers.
+1:39:41 All right. Who who's the most high asking?
+1:39:46 You know what I'm saying? This prophet to bring this tribe, this tribe of Moses who keep the law. All right. These are
+1:39:54 Levites of the tribe of Moses and the priesthood. And though not all of them are necessarily prophets or priests, a
+1:40:01 whole nation of them implies an exalted religiosity. Indeed, they were too exalted for the possession of territory
+1:40:09 in biblical terms and were not one of the 12 tribes among whom Joshua divided up the land of Canaan. All right. They
+1:40:17 were not one of the 12 tribes. They are the 13th. What are they? They are there are therefore not one of the 10 lost
+1:40:25 tribes. This legend of the gathering or of a gathering of them in a country of their own is not exclusive to Eld. But
+1:40:33 its origins are quite obscure as it as is the name it gives them. Giannis is simply a Hebrew word meaning fleeing.
+1:40:42 Fleeing. Yiannis. Fleeing so that it may be a proper name but part of a designation. The tribe that flees that is from idol
+1:40:53 This is the tribe of the law that flees from idol worship named Yianis for fleeing. Yian is for fleeing. But other
+1:41:01 texts make Giannis a proper name which can be either that of the tribe or his Levite founder.
+1:41:09 Giannis Levite founder Moses.
+1:41:15 Levite founder. This could be a direct forebearer of Prester John.
+1:41:22 remember this.
+1:41:24 Okay. So, Prester John, forebearer of this Levite, founder of this tribe, Yian
+1:41:30 is here's a simple here. Here is a people of virtually priestly priest king
+1:41:36 status living across the Saman from some of the lost tribes of Israel in a condition of unique sanctitude and
+1:41:45 bearing either itself or in the person of its leader, the name Giannis. Could this have been adapted into Latin form?
+1:41:52 Yianis isn't prespter a likely notion to have emerged out of the legend of the tribe of Levites.
+1:42:01 If there is indeed a Jewish identity or Israelite identity buried in the legendary personality, President John, then he is a significant symbol not only
+1:42:10 of a certain more favorable aspects of Judeo-Christian relationship or Israelite relationship in the Middle Ages, but also the particular peculiar
+1:42:19 complexities of the emerging racial consciousness of the Renaissance. For for
+--- END OF TRANSCRIPT ---

@@ -2,12 +2,793 @@ n: 26
 title: kingdrop 2017 | Prester John #25 | Return of the Immortal King, Intolerant Missions to Three Indias
 video_id: a1ck7Urjosg
 url: https://www.youtube.com/watch?v=a1ck7Urjosg
-duration_seconds: 5962
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 5962 (1:39:22)
+published: Feb 12, 2017
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 5101
+likes_at_capture: 142
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-27 ~03:27-03:44 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 730 (718 verified from the saved panel PDF + 12 from the live-panel tail read, 2026-11-27 ~03:27-03:44 PST; single browser run, last segment not independently corroborated)
+first_segment: 0:01
+last_segment: 1:39:14
+fetched_date: 2026-11-27
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- CAPTION GAPS (panel's own record, carried as timestamp jumps, nothing invented): 52:58 -> 53:21 (23s), 1:15:42 -> 1:16:21 (39s), 1:25:48 -> 1:26:13 (25s), 1:28:11 -> 1:28:40 (29s); no segment in the PDF or the tail read at those points.
+- Skip-navigation repair 2026-11-27: 1 panel line cleaned — YouTube 'Skip navigation' UI tokens stripped, 1 merged segment split, 0 segment(s) whose text the panel print did not render (every split segment's text was present in the print). Split direction: text after 'Skip' goes to the following bare timestamp (same-layout precedent #012 1:45:32); 1:11:08 is rate-NEUTRAL (~227 wpm, plausible) — the split follows the bare-timestamp precedent only, recorded as a judgment call. Note: 2:56 'the eventual navigation around the Cape of Good Hope' is genuine caption text ('navigation' as a word, no 'Skip' token) and was left untouched. Known limit: the raw layout alone does not discriminate split direction — see PROGRESS.md 2026-11-27.
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/026_a1ck7Urjosg.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 12 segments 1:37:50-1:39:14 from the live-panel tail read (same browser run as the PDF, 2026-11-27 ~03:27-03:44 PST). Tail text verified against the PDF-verified overlap (from 1:35:06): 19/20 exact matches. The 1 diff is trivial: the PDF print truncates segment 1:37:42 at '...blending of Greeks and' while the live tail read gives '...blending of Greeks and Armenians' — the live read is two words fuller at the panel-print wrap. The PDF governs for the overlap region; the tail text is used ONLY for segments after the PDF cutoff. Seam 1:37:42-1:37:50: one segment may exist in the gap; not invented. Last segment 1:39:14 'that we can have a basis again to come back to some of this great tra you can go back and get some more the mazaka' is cut off mid-word ('tra') as shown in the panel; not completed. Last segment NOT independently corroborated by a second browser run.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button is NOT a reliable caption check; the transcript panel is the source of truth.
+- The browser task quoted no segment count (the panel displays none); its first segment (0:01) and last segment (1:39:14) match this file. The panel print renders only the first ~770 segments, so the tail was captured separately as verbatim text. Counts above are from the PDF + tail.
+- CC BUTTON NOTE CORRECTED: the builder's boilerplate said the player CC button read 'Subtitles/closed captions unavailable' on this video; the browser report for this run only says the CC button was ignored throughout and establishes no such reading for this video. The claim is removed. The CC button is NOT a reliable caption check in general; the transcript panel is the source of truth.
+
+
+## Chapter 1: Introduction to Part 25 (0:01)
+0:01 man if you would have told me a couple of months back that we'd be doing a part 25 part
+0:10 25 of the investigation of press John is no way no
+0:16 way but yo you know as you can see you know what I'm saying we took a few weeks back man just to take a step
+0:25 back really uh you know take some leaps forward at the same time and here we are man 25 love to you drop
+0:33 Nation 5:00 in the morning man I'm just trying to just do this man cuz I know my baby's going to wake up and like Daddy
+0:41 with some pancakes man so I'm trying to get this done but yo man this is part 25 the investigation of el Presta
+0:48 Von did a black man discover the F of you we got some of this before you know
+0:56 just uh digging on this Nigo amazing fact about the Negro number
+1:04 61 what myth of the Eternal youth in Africa inspired Europeans for centuries I mean why did they start
+
+## Chapter 2: The myth of Eternal Youth (1:12)
+1:12 looking for this black king whenever he encountered a counterintuitive fact my mother's
+1:20 brother my Uncle Ed was fond of saying that's another one of these things they just don't tell us as if key bits of
+1:29 information about the order of things were systematically being withheld from black people at the top of my own list of
+1:38 things were we weren't told in school is the fact of the legendary Fountain of Youth was not only thought for centuries
+1:46 to be located in Ethiopia which one which one but that the man who
+1:54 discovered it and wrote it was a black man so everybody know this you know
+2:01 so-called black this copper color man had to drop on the Fountain of you I mean that's why they were looking for
+2:08 him and why do you think they were looking for him why do you think they needed an an
+2:15 alliance with this kinship this rulership this priesthood this priest king European artists even painted
+2:23 portraits of him and sometimes decorated their maps of Africa with his image European Kings popes and explorers from
+2:32 Marco Polo to Pon de Leon knew of him in his magical Rim that's
+2:39 right when de Leon and the Spanish composant were wandering around the swamps of Florida trying not to be eaten
+2:47 by alligators it was a black man and his mythical fountain for which they were likely searching in
+2:56 fact one way to think of the conquest of of the oceans and the eventual navigation around the Cape of Good Hope
+3:03 in the late 15th century was that it motivated or was motivated among other things by the desperate search to find
+3:12 the black patriarch pra priest and tap into his
+3:19 wealth and might and Military might so they needed this priest King's military
+3:25 might to fight against Islam these this Christian Pope needed to
+3:32 recruit the power that they've heard have been mowing down Islam already this
+3:39 King David here this prester John here so the goal was not only to
+3:48 liberate the holy land they say but also to exp to experience this King secrets of immortality so in their
+3:58 minds they're Liber liberating the holy land but they're looking for the black priest king to help them liberate
+4:06 it and they want to get his secrets to immortality while they do
+4:14 it while searching for this mythical Fountain this Fountain of Youth
+4:23 n i mean we're just talking about the man's wealth this black patriarch tap into his wealth
+4:30 we got to really decide what version of his story we are going to put into our
+4:38 minds are we going to do the same old Tanto Indian oh coming down here you know Indian
+4:47 or do you really see how this stuff really went down when you get into these kns Templars this was high technology high
+
+## Chapter 3: Defining the three Indias (4:57)
+4:57 society I mean even the Moors and Morocco breaking down that this was already Morocco and if this was already the
+5:05 Moroccan Empire if this was already going down here then whatever Confederacy and
+5:13 whatever treaties were made against the other people that were here that had the land that they
+5:20 wanted whatever help they needed to conquer their seed their Shem shemite
+5:27 Brothers of shim of Abraham it wasn't the same Indian story
+5:35 we've been told in textbooks I mean when you understand when you comprehend the images
+5:45 man just put in negro preed John you
+5:55 know you get negro PR the joh you see the Templar cross in the back
+6:01 the Templar cross there's more to it when you dig dig on this Cardinal north south and east and
+6:10 west this cross has always been representing north south and east and
+6:16 west what energy what dimension what are we talking about what's the indigenous drop of this
+6:26 symbol before the Christian hijack and what's going on with the priest king
+6:32 look at the crown the priest king elani read red Ethiopia which
+6:42 one when I say which one I'm not just saying that to say which one you know what I'm saying I'm saying which one I
+6:49 mean we get right here in this drop uh this book called the way the prophetic Messianic voice to the path of the
+6:57 edenic Kingdom Eden Kingdom right the
+7:07 Yas now this goes into Krishna and we need to get back cuz we are digging on the three indias and what how how and what and
+7:17 what is where and of course you got the Hindus you know planted all that here and this being India here and that being India
+7:24 there I mean we just talking India we need to get our Perspective game
+7:33 together we need to get our a as a muzzle equad Destin AE projection this is not a globe people
+7:41 this is as if you were a bird looking down on the earth from the Vault of the sky The
+7:50 Vault of heaven looking down as this is was considered to be what the North Pole
+7:57 but then we can flip it remember you've been flipped but if we're just talking about that North America South America or as
+8:06 the you know moabites like to call all of this Africa Africa Africa Africa Africa but all right we just talking
+
+## Chapter 4: Perspective on connections (8:14)
+8:14 about indigenous people before the hijack North South America you have your so-called Africa
+8:22 here in your Asia Europe situations and all you have is India India and India all of this is
+8:32 India if you want to call it you know I mean all these are generic terms dark dark regions dark people we'll get it
+8:39 man we're going to go quickly this is part 25 I'm going do a compilation man of just some of the stuff we went over
+8:46 with a little bit of the new newo and see where we're at man and this is a series that we going to keep going so it ain't no rush to get from here to there
+8:55 you know this is an investigation that's going to be ongoing the one series I can tell you that as long as you know what I'm saying we're here you know dropping
+9:04 anything over here you know or on our site we will be you know still investigating press jump because it's
+9:12 always going to be something that I enjoy doing and it's such a I mean so many people in so many walks of life have looked into this and we've just now
+9:21 caught up with it but now we got a foundation that they never had we have a fresh breath you know what I'm saying we
+9:28 got that pure water that they've never added to the solution so we can get a different
+9:36 result we can have a different Consciousness about this so when you talking prent John you talking Columbus coming here to
+9:46 you know meet with the great Khan and all that kind of stuff across the river from PR John Israelite King all the stuff that he's saying everything that's
+9:54 coming down here I'm coming to America to conquer the holy city the pro land here and word to my brother Iran Reed
+10:02 for pointing this out man I mean look at the look at the perspective we're talking so you see America here you see
+10:10 Asia here look how close it is look how close it is look how close it is so it's nothing for you to have
+10:19 dominion and roll up in here at any moment in Asia Asia and America is very close I
+10:27 mean clearly it was connected clearly there must have been you know even Little Island you know ways you can
+10:35 Island hop like the brothers you know what I'm saying uh be breaking down you Island hop all right so you got your Island hop game going on everything's
+10:44 going on everything but you see the connection it ain't about going to Europe by the traditional route that
+10:51 you've been taught it's about connecting right here when you have perspective so
+
+## Chapter 5: Ethiopians and the Indias (10:59)
+10:59 again we just mentioned this Ethiopia right and we'll get back into this
+11:08 Christian now it's saying the Yas and his tribe yadas his own tribe and Nation this was this tribe of chrishna they're
+11:16 say all right so we going to get into it well let's just rock rock Dodge the hijack stay focused so we got the three
+11:24 Indians were doomed to Destruction for their sins they said uh so these descendants of yahuda or yudah which is
+11:33 the true pronouncing of Judah yudah Mr Marie says the yadavas were the
+11:41 most venerable immigrants from India they were the blameless and Pious
+11:50 Ethiopians Ethiopians if you go to the site right now uh man you know love to the family Dr Nation man you know what
+11:58 I'm saying y'all you know uh kings and queens to all y'all man just for all the reading and the research that you've been doing over
+12:06 these months that we've been surfing this wave um you know it's been tremendous you know what I'm saying um someone just
+12:14 dropped some great drop about the uh Untouchables of India so that's right there on the side check it out right now
+12:20 42 the drop you already know and we'll get into that so you know what I'm saying you can kind of get a head start
+12:28 so we got these Ethiopians now the cat over there that's you know what I'm saying uh you know don't got his name
+12:36 off the off top of my head but that's dropping on this mentions how Ethiopia and India are synonymous and that India was once called Ethiopia and now we
+12:45 think Ethiopia Ethiopia today we've been given a specific region but in perspective Ethiopia was the dark
+12:53 skinned regions which is the whole earth all the whole earth is Ethiopia or India you depending on how you breaking it
+13:02 down or what perspective you're having or it could be Morocco if you have that perspective or it could be Earth if you have that
+13:11 perspective but it says yavas were the most venerable immigrants from India they were the blameless and Pious Ethiopians who Homer mentions and calls
+13:20 the remotest of mankind the remotest of mankind in the most remote region of man
+13:29 kind we already talked about the three indias the one two three press John of the three indias which one is more
+13:37 remote to them door number one door number two door number three so you have a lot coming right back here to the South
+13:46 America we're talking
+13:48 [Music]
+13:49 about the most remote remotest calls the most remotest of mankind part of them says the old
+13:58 Hind writers remained in this country and hence we read of two Ethiopian
+14:05 Nations the Western and the Oriental East and the west east and the west but we got three
+14:14 indias right some of them live far to the East and they are the yavas who stayed in
+14:21 India While others resided far to the West far to the West so you know
+14:29 different you know perspectives you know what I'm saying Trace you know they try to say okay well these Israelites are coming out of you know in that India
+14:38 there over to this India here way back when uh you know all this connection like there others say it started here
+14:46 and this that that then when you get into the whole Buddha and the Brahma and all that kind of stuff you got the Atlantean residue or the atlantan hijack
+14:54 which again goes right back into North America right back into Egypt and North America and that's the perspective when
+15:03 you see the hijack in India now all that was coming out of Atlantis Waring you know all these
+15:12 little Wars between these Fallen guys in these you know situations here
+15:19 so let's get back to this so we have this uh PR the John
+
+## Chapter 6: The first Fountain of Youth (15:29)
+15:29 this black patriarch this black patriarch all right I'm just getting some you know cuz you know we always get this but I just want
+15:38 to get this I just want to get it so we had this black
+15:45 patriarch it tapping into his wealth and Military might whatever his true name might have
+15:53 been he was known throughout Europe as pror John the formidable priest king of ancient
+16:04 Ethiopia where's my uh negro I got so many d right we go all
+16:13 right so we got this joint I mean we got this joined before we're just talking about the last Noble
+16:22 image of the Negro they say according to Rudolph Sanders R Sanders like Goose n Goose King PR
+16:31 PR Yan Juan Yan PRI
+16:38 John le dangle de Roger her Roger troller David slin Exar David slin of
+16:47 course they don't have no image up they don't have no image up so I must provide you an
+16:56 image they don't have no image up so must provide our own
+17:08 image all right where we at where we
+17:24 at all right all right so pre the John the formable
+17:31 priest king that's say in Ethiopia now while the most most of us associate the found of Perpetual youth with the new world especially
+17:40 Florida I mean did you know that most people associate peret the found of Youth with the new world especially
+17:48 Florida did you know that most people do all right so most people do believe
+17:56 the Fountain of Youth is right here in America the promised land facts that has only been the case this
+18:04 saying for the last 500 years it said for much of the longer stretch of History so at first they were looking for it somewhere else then sometime in
+18:13 the last 500 years they said no I think it's right here in America look we're in America now we're
+18:23 in the promised land now it must be here for a much longer stretch of History actually dating all the way back to the
+18:30 5ifth century BC its home was believed to be Ethiopia back then the first Persian Empire touched three continents
+18:39 but Ethiopia resisted invasion in the vinous history of the Greco Persian War
+18:46 the grand the first Grand historical narrative Herodotus recounted how the king of Ethiopia protected protective of
+18:55 his lands scoffed at the average LIF lifespan of the Persian 80 While most of his people The Long Live Ethiopians live
+19:03 to be 120 years old while some even went beyond that age at first Herodotus writes the king attributed the feat to
+19:12 the Ethiopian diet boiled this same boiled flesh in milk is that the Ethiopian
+19:19 diet but when his visitors showed Wonder at his number of the years he led them
+19:26 to a fountain wherein the they had washed they found their fleshy their flesh all glossy and sleek
+19:35 and if they had bathed in oil as if they had bathed in oil all right so they went to this Fountain they washed and found their
+19:43 flesh all glossy and Sleek as if they had bathed in oil and a scent came from the spring like that of violets the
+19:52 water was so weak they said that nothing would float in it neither wood nor any
+19:58 any lighter substance but all went to the bottom if the account of this F Fountain
+20:05 be true it would be their constant use of the water from it which makes them so long
+20:13 lived all right and 100 1,1 1,1 ideas that changed the way we think Robert ARP suggests that this was the first
+20:22 recorded mention of the Fountain of Youth in history there had to be a reason Ethiopians appear to live longer all right so to get into that now
+
+## Chapter 7: The Prester John letters (20:30)
+20:30 introducing preor John we think the arrival we think the arrival of be hon these last album on iTunes this month
+20:38 was Mei meteoric meteoric but 800 years earlier the
+20:47 mysterious arrival in European courts of the so-called letter prent John ignited a search for an African king and his
+20:55 King Kingdom unrivaled in his geog graphic scope one lasting centuries in endurance so 800 years earlier du the
+21:04 math you in 2000 something what 2017 something crazy all right go 500 years back you're in
+21:11 the 1500s all right so now you have this launch for this this whole search for
+21:19 this prent John based on this letter that's coming out we got some of that the letter of 1165 and some claimed it was later than that
+21:29 let's just say that the quest to find this black king was so P was no passing F Malcolm let's author of The
+21:37 distinguished 1947 article pressed John the 14th century manuscript at Cambridge again is this play is it play that we're
+21:45 in part 25 is it play that we're searching for this you know people think oh man what y'all doing man looking for PR PR John
+21:54 talking about the timelines and King Solomon and King David talking about Anatolia for the Manco do the timelines
+22:02 play now this guy is right you know doing this manuscript uh at Cambridge in transactions of the royal Historic
+22:10 Society believed the story of pres John had been transmitted Orly well before his letter so that when it arrived in
+22:17 Europe and 12th century Witnesses were ready to receive and believe it although there had been word of the representative for press John visiting the pole from India in
+22:26 11:22 India as we will C often refer to the Horn of Africa so now you have a
+22:32 connection again India is Africa right Asia all this stuff whatever you want to
+22:40 call it but all that is considered India then 1158 AO Bishop of freezing in Germany so it's Bishop of freezing in
+22:49 Germany and 1158 AO Bishop publishes famous Historia day Duos cabis
+22:58 in it he told of a visit he had observed decades before between the pope Eugene theii and Bishop Hugh of jabala Syria
+23:07 who in pressing for another Crusade referred to presbyter yanes presbyter yanes prestor John as the Christian King
+23:17 which later they're going to call an historian as we know uh who had scored scored a decisive Victory against his
+23:25 Persian Midian and Assyrian rivals on the other side of the tigis river before
+23:32 his own horses had stemed steamed and crossing over it into the holy land so
+23:40 he's whooping up on these Persians medians and Assyrians in describing the encounter AO
+23:49 Trace presper John's ancestry to the Magi we know as the three wise men or Kings who from the East brought gifts of
+23:57 gold Frankin of the mer to baby Jesus all right so before this baby Jesus who
+24:03 were the Magi who were the magic men who was Enoch who was
+24:12 Moses you know what I'm saying so when you get into these Magics and and and and and you know uh Salem Salem Salem
+24:21 Jerusalem Salem which hunts you know Enoch magic Solomon Magic everybody had
+24:29 magic it's just a matter of what order your magic was in and if your magic was directly from the Creator as Moses's
+24:36 magic was your magic has order over their magic but when you fall you go after their magic cuz you forget your
+24:45 magic your order you learn it from them instead of going within connecting to your care
+24:53 getting that adom that adom magic power over fire water air land power over the elements that you
+25:01 have by Nature by being the crystal you are you go after abstract abstract merus
+25:08 synthetic merus Gifts of gold Magi PR John ancestry to the Magi all right so then
+25:17 it's going to go to the letter PR John all right you know go get all this cuz you know this is all in Alexandria The
+25:24 Vulgate Bible you know what I'm saying
+
+## Chapter 8: Secrets of immortality (25:33)
+25:33 I mean right so let me get to the pr John found of view now to account for PR John's age and work around it Robert
+25:40 silverberg writes in his 1972 book the real of PR John the legend of the Fountain of Youth in Ethiopia was
+25:47 Blended in as an interpolation here's the version transcribed from a slider
+25:54 later manuscript in Silver bir's Book whoever drinks of his water three times without having eaten will have no
+26:01 illness for 30 years and when he has drunk of it he will feel as if he has eaten the finest meat and spices for it
+26:09 is full of God's grace a person who bathes in this Fountain whether he be of 100 or a thousand years will retain the
+26:19 age of 32 32 all right know that when we were
+26:26 born and blessed in the womb of our mother 562 years ago and since
+26:34 whoa who all right so this is you know all right so he say know that we know
+26:43 that we were born and blessed in the womb of our mother 562 years ago and since then we have bathed in the fountain six times and
+26:52 other words pror John was letting readers know that by the miracle of the Fountain of Youth he was
+26:59 562 years old and going strong how old is PR John
+27:10 now however old he is he looks 32 as a result of this interpolation building on the Fountain of Youth
+27:18 Herodotus had identified in Ethiopia 1500 years before Europe's difficulty in making contact with PR John then was of
+27:27 no moment silverberg argues for he was Immortal and could wait a while longer
+27:34 to be discovered President John was in that most exclusive Club of personalities who had staying power for
+27:42 centuries not years or minutes then you get into the Portuguese Encounter of prestor John and everyone's
+27:50 using these priest king titles priest king titles but the brother just kiic prent John just kicked he was 5 62 years
+28:00 old I mean dig on that for a minute 562 years
+28:09 old so who is prestor John I mean now I mean can we do the math if he's 562 years old and guess the
+28:18 time he's writing this letter you know I mean could be subract 562 years from that some people say this
+28:26 letter was what man I mean look this is what we got to do what we got to do all right all right so I just want to get a piece of that so we can link back and
+28:34 know that when we talk President John we talking the priest king when uh you know when our T you
+28:44 know what I'm saying breaks down you know King David will reign forever you know King David will
+28:51 return that our prophets will return does this have anything to do with it this this why water this pure
+28:59 water that they're swimming in right right all right man you know before I forget just know everything that we do
+
+## Chapter 9: Roose, Russia, and Mazaka (29:06)
+29:06 here it's always in the frequency and it's always fair use all up in your kaboo all right get it copyright
+29:14 disclaimer section 107 fair use 1976 all right we just talking press
+29:22 John man love to my man medicine man I want to get a few minutes man let's back it up man get back to that 7 Minute Mark
+29:29 let's get about 7 minutes look at these images and think about the image of the Indian and The Invasion and the white
+29:38 man coming and all the little Indians and all this look at how these people just look at this stuff man now
+29:45 this was going on in Europe now we're going to connect that back to the roosters we're going to connect that back to mazaka as we've been doing press
+29:54 John the carriots we we connecting the carriots and the recites you know what I'm saying so let's let's do some work man this is
+30:03 press John 25 man this this got to be big this got to be live because we're only talking Roose and Russia we're only
+30:12 talking khazaria mazaka how much you want to bet that mozak the founder got something to do with pror John the
+30:20 priest king how much you want to connect these this mazaka and this bantine situation with this mashika and this
+30:29 Peru and this South America and this Garden of Eden the terrestrial paradise and the Orono river that Columbus said flowed out of the terrestrial
+30:38 Paradise they knew Eden is here they knew where they were at and if Eden is here and the found of Youth is here
+30:45 sucker man medicine man man he said yo I'm surfing way I just clicked on this man I said whoo I got a lot of homework
+30:54 to do and we all do hope hopefully everybody already been digging on this medicine man I'm getting into it right
+31:01 here belly flopping in part five go back to the top love to the BR a let go you
+31:10 know pay attention to the flow
+31:29 [Music]
+31:37 yes
+31:48 sir what has been concealed will be revealed man I told you we only talking
+31:54 Roose we only talking Roose Roose let
+32:02 go we're only talking Roose
+32:12 [Music]
+32:19 [Music]
+32:30 [Music]
+32:47 [Music]
+32:56 [Music]
+33:05 [Music]
+33:14 [Music]
+33:16 present
+33:23 [Music]
+
+## Chapter 10: Crosses and the hijack (33:32)
+33:32 now with y'all I'm digging in all this too man I see all these crosses and I immediately think hijack this and hijack that and then I'm looking at these
+33:40 frescos and I also think like you know I mean people are painting this you know what I'm saying I mean you
+33:48 know so somebody might paint a picture of me one day they might put a put a cross on this up man so I'm trying to
+33:55 get to the you know you know what I mean into the real spill of it all man and there's got to be some I mean
+34:03 you know what I'm saying some sincere sincere sincere connection here with this bezan
+34:12 tee with they're calling uh the black Holy Roman Empire you know what I'm saying all this stuff
+34:19 to you know what they have today and in Rome you know what I'm saying in that Rome
+34:28 but this first joint that was popping off right here that was going down which we're going to connect again the
+34:36 carriots and how their descendants and these people you know these so-called Mongol Wang Kong Prest the John was
+34:44 ruined settled throughout Europe and I'm seeing how we connect these Mongols these carriots to this bantine
+34:53 situation get theous indigenous drop of what was being represented here you know I mean and while this is
+35:02 going on when you see you know what I'm saying uh you know just while this is
+35:09 going on knowing the connection that's going on here in the promised land is think about the so-called Indian you
+35:18 know what I'm saying image that they're giving us here you know what I'm saying that we're trying to connect and trying to get off these images off their TV and
+35:26 off their media when you see Cats walking around and and full you know what I'm
+35:31 saying night night armor armored up you try to J the pose and try to
+35:39 compare and say is it like this or is it like that if Cass is walking around in
+35:46 armor you know what I'm saying in the 800s then how do you go from that to thinking that you just literally running around
+35:55 naked either you're running around naked or you're in armor you know what I'm saying we're trying to get to exactly what was popping when they found us here
+36:03 and if the mo say that this was already Morocco here then were they in armor of course cuz we see the St mauce images
+36:12 and all this kind of stuff which of course is amias andr so which Moors are these and which Moors are those I'm just
+36:20 throwing all this out cu this is pre John 25 man we trying to get to the root of it all love to the Kings love to the Queens let's go
+36:29 [Music]
+36:41 [Music]
+36:48 [Music]
+36:59 [Music]
+37:06 [Music]
+
+## Chapter 11: The identity of David (37:13)
+37:13 I mean my people you are everywhere you are represented everywhere
+37:23 [Music]
+37:30 [Music]
+37:32 this was Europe This was Europe not the Europe you see Braveheart and this was
+37:42 Europe so we're digging on the tribes now the migrations
+37:52 now we know the hijack is real we know that this Baby's in bath
+38:00 for we know there's babies in the bath water King David look at
+38:10 him who is pre John I mean it's crazy you know that
+38:18 we're just you know surfing the W talking about timelines and the possibility that you know what I'm saying this press John that we are you
+38:25 know hot on the trailer we on your ass PR the John this 12th century situation could
+38:32 it be the actual King David I know it's I know but something about this image when
+38:39 I look at this and then I go back to this
+38:47 one then I go to this I go to this and I go to
+38:55 this and I go to this this then I go to
+39:02 this and this is El praan the priest king emperor of the deos
+39:13 abos you know you know what I'm saying you know what I mean oh we crazy
+39:21 to call this King David we know it's a descendant of David we know he's called David D we know he's called David and we know
+39:31 our timelines play I you've been serving the raave you
+39:38 already know where I'm going you know the timelines play so we ain't crazy I mean they want
+39:45 us to think we're crazy they say we got a bunch of crazy hypotheses bunch of crazy theories but
+39:53 we're not crazy if anat for Theo the chog lunar ecse anular solar eclipse and
+40:01 another another lunar eclipse you can infer what the path of totality was and a whole deal from these from this these
+40:08 descriptions the creators of modern chronology namely scaller and petavius trying to astronomically solve the
+40:16 problem of those eclipses were not able to do it without leaving out some of the data provided by fuses who by the way says he was a first a witness of this so
+40:25 what FCO did he said let's make no presupposition about this where are the exact astronomical solutions for this Triad of eclipses and they turn out
+40:33 there turns out to be one in the 11 Century ad and one in the 12th century a and no others so what FCO does quite
+40:42 regularly is he will appeal to astronomical arguments to try to determine which is the principle one and and his his conclusion and however crazy
+40:51 it may sound is extraordinarily well argued is that the only legitimate history is the modern history from about 300 on and most of that by the way um is
+41:00 from 900 on most of it is from 900 on the only legitimate history people listen up and however crazy it may sound
+41:08 is extraordinarily well argum is that the only legitimate history is the modern history from about 300 on and
+41:15 most of that by the way um is from 900 on from 300 on we got like statuary documents things like that most he
+41:23 thinks most of the things that we think of as historical events really did happened but the question is when and where and maybe of course how many times
+41:31 and he thinks didn't happen 10 times it only happened once and most of that stuff happened after 900 most of it
+41:37 happened after the 900s and all we are doing we serveed the wave and we're being you know what I'm saying
+41:44 scientific in this investigation as we say if it happened after the 900s we going get into this carries man we going
+41:53 to get into this Carri we going to get into these nou if it happened after the
+42:00 900s then could this be the actual King David the actual King David the actual
+42:08 King David that says he's how old how old are you uh priest king I remember this letter was in
+42:18 1158 a talking 1165 ad all right this letter of pressor John talking about
+42:27 you know all the drop all his Fantastical you know s his kingdom had peace without poverty an
+42:36 abundance of wealth precious stones a sprawling Palace an invincible Army and array of ever more intriguing creatures
+42:44 and a Hier hierarchal and a hierarchal hierarchy in which 70 Kings paid him tribute and Hier
+42:52 and with 70 Kings pay tribute 70 Kings 70 Kings then I heard another one says 72 Kings so how many kings did King
+43:01 David have pay him tribute so President John has 70 Kings if you if indeed you can number the stars and Sands of the
+43:10 sea you may calculate the extent of our dominion and our power is this the actual King David if the real legitimate
+43:20 history happened after the 900 now how old did he say he was
+43:28 562 years old know that we were born and blessed in the womb of our mother
+43:37 562 years ago and since then we have bathed in the fountain six
+43:44 times whoever drinks of the fountain three times without eating will have no illness for 30 years and when he is drunk of it he will feel as if he's
+43:52 eating the finest meat and spices for is full of the grace of the Creator and the person who age in this Fountain whether he be of 100 or a th000 will will regain
+44:01 the age of 32 and it says know that we were born in the blessing the womb of our mother 562 years ago and knowing that all the
+44:10 legitimate happen history really happened after the 900s and then they pushed it back in the timelines go get all that drop you go get it you go get
+44:19 it then if it's happening after the 900s and he saying he's 562 years old and the letter was written 1165
+44:30 all right are we talking about I mean you know how are we connecting this to the King David whether it's the timeline
+44:39 situation or if he is literally 562 years old because he has the Fon of Youth could this still be the exact same
+44:47 person this David and this
+44:55 particular you know I mean painting here El prester ju El priest king King David this King David and this King David
+45:05 let's get some more of this beautiful job Medicine Man my brother
+
+## Chapter 12: St. Michael and the Khan (45:18)
+45:18 [Music]
+45:24 [Music]
+45:35 [Music]
+45:45 Zachariah oh Shake
+45:53 [Music]
+46:04 Joe is it play
+46:10 [Music]
+46:19 [Music]
+46:20 play WoW St Michael of chero now we're going to see another p
+46:28 painting a fresco where showing remember the uh black gangas Khan the B the bat
+46:34 Khan was was slicing and dicing him and then it said he was
+46:40 slicing a prince of Ru or Russia St Michael of Chena but it had a white image being
+46:49 sliced and I said you know the ruses didn't look like this now this is a Roose
+46:57 and this was the one that was being killed in this image you're about to see for not what they say paid obeses or or
+47:06 o obedience to or worshiping this Shrine or this Idol of gask Khan this black
+47:13 gask Khan image go to my man dub sty my man C so this was the actual image of
+47:21 this you know white image you're about to see who's being killed by Batu Khan the grand son of gask Khan for not
+47:28 showing love to this gask Khan Shrine because he is of the lineage of prester John of the carots of the
+47:37 roers gas Khan killed his forefather all the same family right one
+47:44 more another more one kind another kind a merry KH
+47:59 [Music]
+48:07 [Music]
+48:20 dosis David
+48:23 [Music]
+48:32 [Music]
+48:33 there three
+48:41 [Music]
+48:46 M like I'm
+48:51 [Music]
+48:52 done Emmanuel right Emmanuel right
+49:03 [Music]
+49:07 IM now when they say Christ remember they're just calling him a ISU they're calling something a messiah he's being
+49:16 hijacked with this term Christ nestorian Christ now when they say Jesus and you
+49:25 know it's Joshua you got to go get the drop because if you're looking for a messiah you're
+49:32 going to find Joshua you're going to find you with Joshua coming up in the toage of
+49:41 Moshe who literally saved your ass and brought you into a promised land and if
+49:49 someone brings you into a Promised Land led by the Creator they are a Christ
+49:55 they are a messiah they are that which is bringing you salvation from the
+50:02 Creator personally not something that you're believing in coming and going but
+50:10 something that actually is literally saving you someone who's actually literally saving you if the Creator
+50:18 whoever the Creator sends to save us whether it's King David with the Fountain of Youth that's a messiah you don't need to
+50:27 believe in their versions of it but they will hijack your versions of it they'll hijack the foundational Legends and
+50:34 we're getting to the foundation of this Christ of this Messiah of the many Messiahs of Israel
+
+## Chapter 13: Messiahs and Israelites (50:43)
+50:43 and none to be worshiped none boast above the Creator none say they are the Creator Joshua never says he's a Creator
+50:52 Moses never says he's a Creator where do you get off with these Messiahs that then say oh well Jesus Is God oh it's
+51:01 the flesh thing that those are the counsels of Nas and those of the councils that were all you know you know
+51:09 put and sprawled with people Conjuring up magic to enslave you magic to tie
+51:16 this to this to that together but th had already done a great job of that already th had already done a great job and was
+51:23 doing a great job influencing these people on both sides calling themselves Christians and Muslims and all of these
+51:30 Waring energies but who was against all hijacks who was fighting against the Christians and the Moos and the Muslims
+51:39 who were the Christians trying to recruit they were trying to recruit these band of
+51:47 Mongols these Mongolians these K these carriots and who were they these recites
+51:58 who are they these were these Israelite Hebrews that are being hidden in history under
+52:05 different terminologies like Christian nestorians bezan tees they're being hidden under titles
+52:14 like Mongolian or African let go
+52:26 [Music]
+52:37 [Music]
+52:40 and even in this stuff man you got nothing but copper color angels and now our our children today can't even
+52:47 imagine a black angel because all of these images are destroyed
+52:58 [Music]
+53:21 [Music]
+53:23 Roose now look how all these normal people then now you're got these animal headed people I mean were they splicing
+53:30 and dicing oh man St Christopher the doghe headed I mean were they just talking
+53:38 about his uh his characteristics or did he really have a dog
+53:48 head ah here it is so this is the one that my man dub Styles dropped this is the black gangas Khan and underneath the
+53:57 uh fine print they called this Sir Michael you know there we go Sir Michael chernov Prince Michael
+54:06 chernigov that's 709 I remember where we were at 509 by 500 remember that name Prince Michael
+54:15 now they're calling this the Prince Michael chanov Batu Khan grandson of genghiskhan
+54:21 who is a black man somehow he's not black but this guy is black right Batu Khan stabbed this
+54:30 Michael chanov chernov to death for his refusal to do obeses or bow down to this
+54:38 gangas Khan Shrine depicted as a Blackman it said on the portrait that we read there's a caption underneath it
+54:45 said note how genas Khan is depicted as a black man go back and get that drop So This Bat Khan is now shanking up this
+54:54 this this Michael of chov who is a Roose all right and I said well he don't look like a Roose and then now the brother
+55:02 just dropped this and now we see another Michael De chanov St Michael De
+55:12 chanov is this the same guy you just saw no so these were melanated people
+55:19 visiting a shrine of one of his ancestors gask Khan genas Khan is a ancestor to the
+55:27 Negro he was a relative direct bloodline to this pre John but these were one
+55:35 group of cons and another group of cons both melanated people both Moors now you got their bloodlines
+55:44 connecting into Asia and Europe and these are this connection here with these bezan tees and this mazaka now
+55:51 let's keep going we're almost there
+
+## Chapter 14: Empire and hierarchy (56:02)
+56:02 yeah man you probably had some doe headed people walking around you man back then
+56:09 man on the real time so again Prince Michael the chov
+56:17 now you see the hijack so you see they give you a little truth a little lies you see paintings you know you still got to get to the you got the white wash you
+56:26 now you see it was a brother being stabbed by another brother whose uncle or great her grandfather was a brother
+56:33 and a bunch of Brothers standing around why this brother didn't want to do obedience to this Shrine in the Pagan ritual this brother ain't no Pagan he's
+56:42 a Roose this is a prince he's a Roose all of it plays with rusia Russia
+56:51 right mazaka khazaria right Jas KH the black man look at him look at
+57:01 his Shrine the black man the shrine of gas
+57:08 [Music]
+57:11 KH now you see ban little more melanated than you saw in the other picture this is the one that was
+57:19 stabbing Prince Michael who's a that brother so it was this brother that was stabbing that other brother and that's
+57:26 how the really went down y you already
+57:38 know which leads us to the great pror John King of the three Indies three Indies three indas people three massive
+57:47 lands of black people three massive lands of dark people the Earth man the Moors just called him emperor of
+57:55 everything thing he was just Emperor he was just Emperor this black
+58:04 man dark copper color brother King David three indias three Indies the great
+58:12 press John y'all check the rest of that out from Medicine Man again we only talking King David press
+58:21 John how does it play play how does it play man let's uh we got
+58:29 about oh yeah we got a good amount of time man so let's get into some uh Recon uh you know I'm going try to go quickly
+58:35 just to recap on some things I know it's been a couple weeks man we done got into a couple other series and different things but that's how we going to do it
+58:44 man we're moving water over here so I hope you're enjoying the library you're digging on it we're going to get right back in
+58:51 it let's just uh take a couple seconds cuz you know we get a little excited when that reality sets here love to drop
+59:01 Nation up to every one bit of every melanated family we just getting our drop our truth so when we talk about the
+59:08 truth we just talking about reality like what's real if I step on this floor is it real or will I fall through it so if you're giving me
+59:17 something that I'm going to fall through you know I'm going have to cut it up I'm going have to frequency it up so we can
+59:24 get the indigenous truth the reality we're just getting reality everyone has a truth Your Truth my truth
+59:32 what's real man what does America really look
+59:37 [Music]
+59:40 like and who was pre John man I mean this is dope you know
+59:48 some stuff you got DOD hijack again when we talk about this Ethiopia situation and we get two Ethiopians three Ethiopians
+59:57 at least two right the west and the
+1:00:00 [Music]
+1:00:02 East where's that at here we go all right the blameless of
+1:00:10 the P
+1:00:11 [Music]
+1:00:13 Ethiopians hence we read of two Ethiopian Nations the Western and Oriental some lived in Far East some
+1:00:20 lived in the Far West
+1:00:23 [Music]
+1:00:27 so when you hear Ethiopia again it wasn't nailed down to a place until later before that it's just you're in
+1:00:36 Ethiopia in Ethiopia wherever that is to the in the mind of a hij now you know we got fam that was you know rocking
+1:00:45 against you and because of that there's a lot of hijack to Jack to die so you got this Jesus Christ popping up all over this
+1:00:54 so-called Ethiopia today this Coptic situation you know I mean so there's definitely a serious Roman
+1:01:03 Confederacy happening there now this is concerning the queen
+
+## Chapter 15: Queen of Sheba and Solomon (1:01:10)
+1:01:10 of the souths Queen Sheba South now when you think South I want you to also think
+1:01:17 Amazon you know what I'm talking about if you've been surfing it and how this queen was born I have
+1:01:25 discovered written in that manuscript and in this manner also do the do the Evangelist
+1:01:33 mention the woman and our lord they're calling JC now of course you just talking Joshua the Messiah you might not be talking
+1:01:42 this other thing so you know feel free to you know surf that as well when they go there they might just be mentioning
+1:01:49 Joshua the Messiah in condemning the Jewish people the crucifiers who lived at the time
+1:01:57 spoke saying the queen of the South shall rise up on the day of judgment and shall dispute with and condemn and overcome this generation who would not
+1:02:06 hearken unto the preaching of my word for she comes from the ends of the Earth to hear the wisdom of
+1:02:16 Solomon have you heard about this in relation to the day of judgment we talk about the Judgment a lot apocalypse different
+1:02:23 things how does the Queen Sheba play how does Sarah
+1:02:31 play now Queen of the South shall rise up on the day of judgment and shall dispute with and condemn and overcome
+1:02:39 this generation who would not hearken unto the preaching of my word for she comes from the ends of the Earth to hear the wisdom of
+1:02:49 Solomon you don't think PR John plays in this judgment who was pressor John
+1:02:56 and why are we in the investigation part 25 and the queen of the south of whom he spake was the queen of Ethiopia which
+1:03:05 one and in the words ends of the Earth he maketh illusion to the delicacy of the Constitution of women and the long
+1:03:14 distance of the journey and the burning heat of the sun and the hunger on the way and the thirst for water the ends of
+1:03:22 the Earth the third India the Americas and this queen of the South was
+1:03:30 very beautiful in the face and her statue was superb she was beautiful all right and her understanding and intelligence which
+1:03:39 God had given her the Creator had given her were of such High character that she went to Jerusalem to hear the wisdom of
+1:03:47 Solomon now this was done by the command of God and it was his good pleasure and
+1:03:55 moreover she was exceedingly Rich for God had given her glory and riches in gold and silver all right and Splendid apparel
+1:04:03 now even though she was Ethiopian the most high was Raising her up for a purpose and camels and slaves and she
+1:04:10 chose up and she chose up most high knew she would CH choose up and camels and slaves and trading men
+1:04:19 and Merchants and They carried on her business and trafficking for her by sea and land and in India
+1:04:27 Ethiopia India Ethiopia India I mean I'mma leave this link you
+1:04:37 see all kinds of great things you know I've been surfing already concerning the queen of the South concerning the visions of the
+1:04:45 earth man how the queen came to Solomon the king and she arrived in Jerusalem and
+1:04:53 brought to the king very many precious gifts which he desired to possess greatly and he paid her great honor and rejoice and he gave her a habitation in the Royal
+1:05:02 Palace near him and he set her food both for the morning and evening meal each time 15 measures by the quore of Finly
+1:05:12 Ground White meal cooked with oil and gravy and sauce in abundance in 30 measures by the cor of crushed white
+1:05:21 meal where from bread for 350 people was made and the necessary platters and trays and 10 stall oxen and five bulls
+1:05:31 and 50 sheep without counting the kids and deers and gazel and fatted fouls and vessels of wine containing six great
+1:05:39 measures and 30 measures of old wine and 25 singing men and 35 and 25 singing women and the finest honey man I mean he
+1:05:47 said you could just say he said her out all right Solomon set her out that's all we have to say that's all we have to say
+1:05:55 all right and Solomon was working at the building of the house of God and Rose up and went to the right and to the left and forward and backward and he showed
+1:06:04 the workmen the measurement and the weight and the space covered by the materials and he told the workers in metal how to use the hammer and the drill and the Chisel and he showed the
+1:06:12 stone masons the angle the measure and the circle of the circumference and measure and everything was wrough by his
+1:06:20 order and there was none who set himself in opposition to his word we're just talking Solomon all right we just talking
+1:06:29 Solomon we're just talking David we just talking PR John and everything was Rob by his order and the speech of the Beast
+1:06:37 and the birds there was nothing hidden from so he can understand the speech of the Beast and the birds now the pressor John
+1:06:46 say that you know he was one in peace with all the animals and sheu was W in peace with all the
+1:06:54 animals everybody at peace with the animals and he forced the Devils to obey him by his wisdom you heard about the
+1:07:01 ring that this priest king had they had all the devils in check asth Beal one magic had rulership over the
+1:07:11 other magic the fiery flying serpent had order over the venomous snakes and he did
+1:07:18 everything by his means of the skill which God gave him when he made supplication to him for he did not ask
+1:07:25 for victory over his enemy and did not ask for riches and fame but ask God to give him wisdom and understanding whereby he might rule his people and
+1:07:34 build his house and beautify the work of God the Creator and all that he had given him in wisdom and understanding
+1:07:42 now it's a lot more to get out of that but let's just keep going for a second now again we're doing Recaps and tying this together we're just talking King
+
+## Chapter 16: David Saon and Georgia (1:07:50)
+1:07:50 David this King right this David selin of Babylon and Georgia who they're also
+1:07:58 calling prestor John the pandian we got into a little bit of the pandies which we need to get back into the
+1:08:05 panis the pans the cholas the cholas and pans India India India the three Indians
+1:08:15 exilar that means you're ruling during the Babylonian captivity but Babylon is Ethiopia and
+1:08:23 Ethiopians call themselves Babylonians get that last drop love to the brother King d man you know y'all
+1:08:31 subscribe y'all y'all support man the fan that's trying to that's not not trying to but bringing you the drop taking time out their day they could be
+1:08:40 on the streets slapping you in the back of the head but they're just bringing you drop so you know love to them man now he's the father of Exar his die
+1:08:49 his D Babylon and Solomon the Israelite king of Tas and the Israelite king of
+1:08:57 dama so this is David sand who they're also calling prestor John David
+1:09:05 saon now let's keep reading a little bit you know we we touched on this David saon this Georgia which connected us to
+1:09:12 the elenia or Allens Queen Tamar Raj Raja Chola which we just got from here
+1:09:21 Roger Roger J II Jadon emperor of so so Davis sa they call it the baron dynasty
+1:09:30 of Georgia Georgia Russia rose and a an anonymous chronicler writing during the
+1:09:38 reign of George lha the fourth son of Tamar and David Sasa so this is Da this George ler is
+1:09:47 the son of this David S 1212 1223 ascribes to sain a bred ancestry a
+1:09:55 virgin of his b to origin found further development in the works of the 18th century Georgian scholar Prince vush
+1:10:02 vush bony he considered sand to be a descendant of George I of Georgia George the of
+1:10:10 Georgia King George I first of Georgia now is this who uh the brother assir Duke was calling the dirty Moors these
+1:10:19 Kings these Georges these dark Georges these rulers that were ruling in Europe
+1:10:26 Europe then the Moors get expelled or they say expelled out of Europe but they're still having these issues with these dirty Moors going back and forth
+1:10:34 all right so we're connecting that with this Edward the black and Edward the Prince Edward and all this stuff you know these Andros and Roes and this more against
+1:10:43 more and the alliances that were made all Allan uh so he's the direct desend of
+1:10:50 George the first of Georgia and his Island wife Aldi were parents of Demetrius all right is this St Demetrius
+1:11:00 let's go let's go and unfortunate Pretender to saying uh to the Georgian Crown whose son David was forced by bad
+1:11:08 ith of Georgia to flee alenia according to V hushi David and his descendants atan and Jadon married into the Allen
+1:11:17 ruling family and became Kings of OC all right so whatever they're calling
+1:11:24 unfortunate Pretenders while they saying you know you know that uh King Demetri or this the
+1:11:33 parents of Demitri and unfortunate partender to the Georgian Crown whose son David was for so you know I don't
+1:11:41 know what they are you know using to uh you know back up this particular statement sometimes this is Wikipedia
+1:11:49 and they just throw stuff out there like they seem to be doing they got to substantiate these claims man
+1:11:56 uh so he was forced by bra bagrat I fourth of Georgia to flee
+1:12:04 alenia now David and his descendants Aton and Jadon married into the Alan ruling families and became Kings of
+1:12:13 OC OC IE Allens the Jaton is said to have sain's father had been Sand's
+1:12:22 father pres John's father King dav's father all right while the account is considered credible by the modern
+1:12:29 Scholars such as Mary and whatever that is the issue of s's origin Still Remains uncertain so they still don't know they
+1:12:38 still don't know nothing about pres J we're all just talking about the 13th century and the 12th the same Century so a passage from the 13th century
+1:12:46 Anonymous Georgian histories eulogies and sovereigns relates that David was under the patronage of Tamar's p patr
+1:12:53 radan and came to descendants of Ephraim and came with the descendants of
+1:12:59 Ephraim who were OC now you have Ephraim now you have Levi now you got the recites now you got all these things
+1:13:07 coming out and David is saying he's ruling he's a ruler of the carots he's Wan Khan who's Wan
+1:13:15 Khan Wan Khan and carriots in Mongol Empire Wong Khan of Wong Kong as prestor
+1:13:22 John also known as t r Wang Khan son of caras all right so
+1:13:31 Katan now gas Khan called him Khan Etc Khan father so gangas Khan that black
+1:13:39 genas Khan is calling him Khan father and then we got how he's the uh blood uncle or Foster father of this gangas
+1:13:47 Khan so it was a family affair and gangas Khan took out his uncle who he called Khan father
+1:13:55 the tarar rebelled against the J Dynasty 1115 this is the 12th Dynasty up until 1234 which is the 13th Dynasty let's go
+1:14:05 back to the 13th mean 13th century 13th century so we're matching up timelines here relat David SL David was under the
+1:14:14 patrons of of Tomar tar efim all right so we're connecting all that connected all this with this s all right let's keep
+1:14:22 going all right all right man let's just dip right here man right quick the Boston University School of
+
+## Chapter 17: Christian missionary history (1:14:32)
+1:14:32 Theology Library all right so we going to get into the mind of a hijack into this theology I'm just going with
+1:14:44 y'all you know you see how this Christianity connects to the Chas to the
+1:14:51 mozak the founder to mazaka to Russia to
+1:14:57 Georgia to David saand King of Georgia king of Ethiopia it all
+1:15:05 plays just surfed away all right so it's edited you know this is handbooks for
+1:15:12 Bible classes private students edited by re Marcus DS
+1:15:20 9,000 9,000 fifth edition Short history of Christian missions all right by George
+1:15:27 Smith so you going to get into these Christian missions you know it's coming out to Boston you know University
+1:15:33 situation Library all right that's the drop on that all right quit man want to go to P
+1:15:42 let's go 28 oh yeah
+1:16:21 let's get it here it's a lot of drw man I can start
+1:16:31 anywhere you know I just want to get it from uh I don't know got a lot to cover so let's go all right so the family
+1:16:39 consisted of the father terac so these are the families that's you know making this particular migration the ninth and descended from shim After the flood and
+1:16:47 three boys Abram father of elevation and he was as he was first called theore and Haram the wh remain
+1:16:55 behind at least for a time and Heron had died leaving the sun locked with the intention of reaching
+1:17:03 the far distant and fertile Syrian coast of the Mediterranean at Canaan Abraham set out with Sarah princess his wife and
+1:17:11 half sister Terk his father and lot his
+1:17:19 nephew they followed the river up its fertile Valley 400 m miles to a camping ground on the on little Bic territory
+1:17:28 and about at a spot 50 Mi to the east of the Euphrates on the edge of the desert the name of the settlement haran in
+1:17:36 memory of the Dead son and brother there t died during the Long Hall halt while
+1:17:44 Abraham was being RI ripened in years of faith and wisdom and higher civilization of the day for the next step haran
+1:17:52 became his colleague we have the original clay tablets of the time and later the Assyrian translations
+1:17:59 found in the very spots in the Book of Genesis itself tells us of the signant of Judah in the third generation after
+1:18:06 so wonders has the personality of Abraham marked history at its earliest
+1:18:12 Source the TAMU Josephus and Kuran represent Abraham as introducing
+1:18:20 Egypt the knowledge of astronomy arithmetic the pares see in him there zaster or
+1:18:29 zerra which you always have the we also have connection to Joseph uh you know what I'm saying especially as it connects to these Grand
+1:18:37 Canyon situations and this Euphrates in America as well as you know and all the Traditions unite in attributing to him
+1:18:45 the authorit of certain books so in Haram however no more than in her was he separate from idolatry the
+1:18:52 last traces of the old life passed away with his father Terro the desert had been its place had been placed between
+1:19:00 the infant church and the universal heathenism he crossed it by the way of holing us familiar to his descendants
+1:19:07 and used by the Magi on their way to Bethlehem the missionary Abraham was 75 years of age
+1:19:15 and had yet 100 years before him when after short Hal a short halt at Damascus where the Arabs still profess to show
+1:19:23 his habitation he symbolically took possession of the Promised Land by building an altar first at sashem then
+1:19:31 near bethl and then in heon at all the way to Egypt the Divine call which had
+1:19:38 silly drawn him to Earth and had audibly spoken at Haram of a land that I will
+1:19:45 show thee a Promised Land right America right a Promised Land right a land that
+1:19:52 I will show thee in a great ation that I will make thee declared at these three Central spots all the land which thou
+1:20:00 seeth to thee will I give give it and I will make thy seed as the dust of the Earth for
+1:20:07 number all right in her and heran and Egypt which
+1:20:15 stress of famine led Abraham to visit were already so given over to Idol and
+1:20:22 nature worship that a later prophet describe Chala as the land of graven images and they are mad upon Idols
+1:20:31 Jeremiah 138 much more was Canaan all right Canaan the cruelty of
+1:20:38 molak and the impurity of Asher were filling the cup of iniquity which sank the people to a depth of horror probably
+1:20:47 unmatched in the history of the
+1:20:51 [Music]
+1:20:52 race all right so listen man listen we got Kanan we know where Kanan is we understand what's happening here in
+1:21:00 America we understand how Joshua was kicking out the Canaanites and they recovered in Morocco there in so-called
+1:21:09 Africa today after being booted out from here in America then came back with reinforcements
+1:21:17 here did treaties like the treaties of peace and friendship on the so-called negro today that doesn't know who they
+1:21:26 are one kind against another kind one more against another more an age-old
+1:21:34 Battle of a family who is behind the veil today pulling the strings pulling the
+1:21:43 strings all right so let's take this belly flop to let's go 28
+1:21:56 [Music]
+1:22:02 man man they be blocking Pages man
+1:22:18 [Music]
+1:22:26 some good dve here man I was going to get something else but
+1:22:31 boy oh boy we just talking Scotland look this is just documenting all these Christian missionaries man and you
+1:22:40 know they you know they got Asia and Scotland you every the missionary developed at the Reformation was arrested in Scotland and England as it
+1:22:49 had been in Germany so that only a few obscure and persecuted but spiritual and heroic Christians saw to saw the
+1:22:57 conversion of the Nations and that by unorganized agencies outside of Protestant churches we have seen a luism
+1:23:05 become fossilized into a stoning Orthodoxy and pical dogmatic
+1:23:10 ISM dogmatism leaving it for a few pees and United Brethren to preach and suffer
+1:23:17 for the kingdom of Christ in Scotland where the whole people after successfully struggling for civil
+1:23:24 Freedom carried out Reformation in its most radical form the self-seeking Lords of the congression plundered church and school and poor alike of the Abbey
+1:23:34 properties and persecution followed in its most Pious form the conventioners had enough to do in keeping the
+1:23:41 Presbyterian Church from being uh altogether consumed by the flames in the pictish and Saxon times
+1:23:49 the Scots have been missionaries of a free and spiritually indep dependent Church what they're calling Church
+1:23:57 they're just you know referring to the to the group or you know what they're calling religion or what they're calling
+1:24:04 a group of spirituality a spiritual meeting place don't let the church hijack you we just talking pics we just talking pics and let me
+1:24:13 back it up go to 120 yet I'm glad I got there though man
+
+## Chapter 18: Inquisition and 1492 (1:24:22)
+1:24:22 that's what happens when your belly flly I'm trying to stay on
+1:24:25 [Music]
+1:24:27 point man let's
+1:24:34 [Music]
+1:24:36 go let go almost dead
+1:24:48 12 it's a big book man it's one of those books that's like 500 pages or something crazy
+1:24:58 all right 128 here we
+1:25:04 [Music]
+1:25:07 go
+1:25:08 [Music]
+1:25:12 columa let me go back one more
+1:25:19 [Music]
+1:25:25 man every time I look up something new I see and I'm sure you experiencing the
+1:25:31 same thing man the more we keep
+1:25:48 digging New Jerusalem that's all I had to
+1:26:13 see yeah man when you go through this and you see how much how many missions we're talking about the new
+1:26:22 world in North America the two Reformation principles of missions the Reformation began begun in the 16th
+1:26:30 century took 200 years to spiritualize the Protestant churches of Christendom and to extend them over the new world of
+1:26:37 North America Reckoning from 1512 when Luther nailed his 95 thesis
+1:26:45 against the abuse of indulgences on the door of the castle Church of Wittenberg it may be said the Reformation took
+1:26:53 three three centuries to bring the churches back to Apostolic purity of Doctrine three centuries 300 years
+1:27:02 worship and life but besides this to make them missionary churches in the wider and even higher sense than either
+1:27:11 the fathers of or the reformers knew this the Reformation did by two principles especially Luther had to be
+1:27:20 had been careful so you got this Luther right Martin Luther as a citizen of the Holy Roman Empire which was
+1:27:28 conterminous with christiandom all throughout the Middle Ages to base his reforms on the N Seed
+1:27:37 Creed all we getting back into the Christian the NY Creed which had been improved by Pope damasus and gradually
+1:27:46 departed from by the pope successors all right all right then you got this Greek
+1:27:52 Testament I mean all right I just want to see
+1:28:11 something let me see something right quick as I surve this way with you
+1:28:40 [Music]
+1:28:46 Ah that's what it is all right those are another job I wanted to
+1:28:55 get right here
+1:29:02 monteo intolerant missions all right let's get it from here so far before this time was raymon L that the
+1:29:11 Inquisition which the Council of tulis tulus had created in 1229 to punish all
+1:29:18 right 1229 all right so 13th century just stay right there to punish the name
+1:29:24 sake a namesake of his and extricate the Alis Alis it's almost sounds like
+1:29:33 albinos was in 1478 introduced into Spain to deal with muhammadans and Jews
+1:29:40 and all Christians whom Rome pronounced all right so now you got the 1452 Papa Bo you got this coming out of
+1:29:47 Rome put them into Perpetual servitude all these people all these Moors okay in
+1:29:55 the little sense in the little state of aorus Christianity so recovered its ground by means of the same physical
+1:30:02 Force which Muhammad had preached that by F by 1502 the Moors were expelled from Spain the Jews who had formed a
+1:30:11 highly organized Guild of foreigners in every country had carried out in a materialistic sense the prophecy of
+1:30:19 Isaiah so he's saying the Jews who were highly organized had a high organized Guild he saying of foreigners in every
+1:30:28 country had carried had carried out a materialistic sense of the prophecy of Isaiah you shall eat the riches of the
+1:30:38 Gentiles had two years respite respite during which the priest plied with ped
+1:30:47 them with Cardinal Mendoza's cism catechism so that the event angelical
+1:30:54 preacher and pop maker Bernard of clairval had in the 12th century when
+1:31:01 heralding thei Crusade urged the soldiers of the Cross not to slaughter the people who were scattered among all
+1:31:11 the nations as living Memorial of Christ's passion this was his
+1:31:18 quote of course they're doing this Christian Christian Christian but there was a decree put out by this Pope maker
+1:31:27 Bernard de clairo had in the 12th century so we're talking about the 1100s the same time that this letter came out of prester
+1:31:35 John 1165 right 12th century remember your timelines all legitimate history happened after the 900s and they flipped
+1:31:44 your history upside down when Herold in the Second Crusade he urged the soldiers of the of the Cross not to slaughter the
+1:31:51 people who were scattered among all Nations as living Memorials of Christ passion while our own charitable anom
+1:32:01 anel of catur had written a dialogue between a Jew and a Christian on a Christian faith but in
+1:32:09 1481 seille was the scene of the burning of 291 Jews or Israelites we're talking
+1:32:17 about
+1:32:18 [Music]
+1:32:21 1481 in the next 20 years the infamous Inquisitor General toquam burned
+1:32:30 10,220 persons chiefly Jews or Israelites
+1:32:38 Negroes he burned in effigy 6,860 condemned in absence and compelled
+1:32:46 9632 to conform A Century of this work did not suffice nor could the Jews or Israelites
+1:32:53 purchase Toleration by the tempting offer of 30,000 duket duckets to kers
+1:33:00 the muhammadin like get up office take this money it was a tempting offer huh but
+1:33:08 they couldn't purchase the Toleration in
+1:33:14 1492 here we go this is what you got 1492 Columbus sail the ocean blue
+1:33:24 what really went down in 1492 and what does it have to do with you soall
+1:33:33 negro all right we going to get our our battery juice so we can have a
+1:33:41 nice move this m here hold up hold up right all right we are
+1:33:50 juicing We Are Juicy all right so all right 1492 the decree went forth
+1:33:58 withd drove from the peninsula the ablest of its population into other lands and gave to England and not a
+1:34:05 few of its greatest families so you know the more more than a few
+1:34:12 much more than a few of these greatest families as well as the D Israel dises
+1:34:20 now what's this disra I see Israel I see Israel but I see Israelis and
+1:34:26 Israelis the Jew like the muhamad and twofold offspring of Abraham after the
+1:34:34 flesh what flesh was it a flesh that look something like a
+1:34:41 this priest king preor John that type of Flesh the Jew like The muhammadan
+1:34:49 two-fold Offspring of Abraham after the same flesh is still the appropri appr probium
+1:34:59 of missions and I said what's appropriate got to you just check this
+1:35:06 out right quick and it says appropriate harsh criticism were censored the Public Disgrace arising from someone's shameful
+1:35:13 cont conduct disgrace shameful honor an occasion or cause of reproach or
+1:35:21 disgrace so some occasion of reproach some occasion of disgrace the conduct of
+1:35:29 disgrace so the Jew like The muhammadan two-fold Offspring they're both offsprings of
+1:35:37 Abraham after the exact same flesh of Abraham flesh is still the appropriate of
+1:35:45 missions it's still the disgrace the act of disgrace of their Christian missions
+1:35:55 they still committing disgraceful acts that's still the target of their disgrace of their missions and I want to
+1:36:03 get into this later too the Reformation of the home mission of christom the discovery of America and the opening up of
+1:36:11 India how does India play how does India play and I'll leave this link I left it
+1:36:19 before this is connecting called Jewish Bubba the khazarians black quar all right they going give you
+1:36:26 hijack images but you know these are not the carriots this is not Wong Kong and the carriots these are not the real
+1:36:36 carriots carots Kazarian Tarter and Jews of CR these are not the tarar or the original
+1:36:45 Russian Israelites right but this is what they want you to think they look like now this is what they want you to
+1:36:51 think these CR creian tartter no these are not the creian tars these are
+1:37:00 hijacks the tars were led by batuk Khan grandson of genas Khan in 1223 the same batuk Khan that we just
+1:37:09 showed stabbing Prince Michael the rush the Russian for not bowing down to genghiskhan
+1:37:17 Shrine so this hijack group of cons these Tarter were let by batuk Khan grandson of genas
+1:37:26 Khan and they went into ke Ukraine they constitute the majority of cr's population from the time of its
+1:37:35 ethnogenesis up until the mid 19th century cran tartars are not turkey but a mixture of many settlements from
+1:37:42 Europe and Asia they're asiatics when Tarter entered the territory they managed to cause the blending of Greeks and
+1:37:50 Italians ottoman Turks and Southern coastlines in central mountains and tur speaking kcharts and cumans on the Steep which
+1:37:59 form the cran tartar ethnic group I know that's confusing they're just saying a lot they're just saying a
+1:38:06 lot now it says no kazara went from Pagan to Judaism now Crimea is switched to
+1:38:13 Islam so if this cria switched to Islam what do they have to do with this Baku Khan what do they have to do with
+1:38:21 this they say to Judaism but if these are Israelites then which ones are switching
+1:38:30 to you know of course people were converted different ways and different this but what's the OG black aaran what
+1:38:38 are we talking about the kesar kazari what are we talking about the
+1:38:46 [Music]
+1:38:48 kesar I want to pull this up just to get a little bit of it right quick cuz when we hear this kesar again how
+1:38:57 did it play with the mazaka with is kesar what is ceria and this book is from Raymond van
+1:39:05 dime becoming Christian the conversion of Roman capid doia this is why I kept you in this Christian theology so
+1:39:14 that we can have a basis again to come back to some of this great tra you can go back and get some more the mazaka
+--- END OF TRANSCRIPT ---

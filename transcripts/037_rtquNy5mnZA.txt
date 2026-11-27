@@ -2,12 +2,468 @@ n: 37
 title: kingdrop 2018 | IL PRETEIANNI RED, The Arrival of the Patriarch of the Indians | Prester John pt 36
 video_id: rtquNy5mnZA
 url: https://www.youtube.com/watch?v=rtquNy5mnZA
-duration_seconds: 3556
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 3556 (0:59:16)
+published: Apr 13, 2018
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 3543
+likes_at_capture: 150
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-27 04:25-04:35 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 431 (422 verified from the saved panel PDF + 9 from the live-panel tail read, 2026-11-27 04:25-04:35 PST; single browser run, last segment not independently corroborated)
+first_segment: 0:00
+last_segment: 59:15
+fetched_date: 2026-11-27
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/037_rtquNy5mnZA.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 9 segments 58:13-59:15 from the live-panel tail read (same browser run as the PDF, 2026-11-27 04:25-04:35 PST). Tail text verified against the PDF-verified overlap (from 54:01): 30/30 exact matches AFTER the Skip-navigation repair (28/30 before: 56:52 is a PDF truncation, 57:01 is the merged line the repair splits — the tail's 57:01 text matches the split exactly, corroborating the split direction). The PDF governs for the overlap region; the tail text is used ONLY for segments after the PDF cutoff. Seam 58:05-58:13: one segment may exist in the gap; not invented. Last segment NOT independently corroborated by a second browser run.
+- CAPTION GAPS (panel's own record, carried as timestamp jumps, nothing invented): 27:51 -> 28:17 (26s); no segment in the PDF or the tail read at that point.
+- Skip-navigation repair 2026-11-27: 3 panel lines cleaned — 2 merged segments split (7:06/7:13, 56:52/57:01) and 1 text prepended to the following segment's existing line (39:19 -> 39:28 'weave'). Split direction per line: text after 'Skip' goes to the following bare timestamp (same-layout precedent #012 1:45:32). 56:52/57:01 is CORROBORATED by the live tail read (tail 57:01 text matches the split exactly). 7:06/7:13 (~150 wpm) and 39:28 (~120 wpm) are rate-plausible and rest on the bare-timestamp precedent only — recorded as judgment calls.
+- CHAPTERS: 5 inline headings (no timed Chapters list — the panel is titled only 'Transcript', no Chapters tab, and the description has no Chapters section): Introduction to the Book (0:00), The History of Prester John (1:35), Connection to America (34:51), The Letter and Legends (40:32), Interpreting the Text (46:12). Builder times match the report exactly 5/5. DURATION: the player showed 59:15 vs the playlist's 59:16 (1s difference, the usual rounding). CC BUTTON: the browser report for this run establishes the player CC button read 'Subtitles/closed captions unavailable' on this video, so the builder's CC line stands.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
+- The browser task quoted no segment count (the panel displays none); its first segment (0:00) and last segment (59:15, 'buy') match this file. Where the panel's list view truncated a long segment, the browser verified the full text by reading the individual transcript element, so the tail is the panel's complete segment text. The panel print renders only the first ~770 segments, so the tail was captured separately as verbatim text. Counts above are from the PDF + tail.
+
+
+## Chapter 1: Introduction to the Book (0:00)
+0:00 drop nation would they do what they do what they do oh man I'm feeling I
+0:09 feeling like a rock star today man feeling like a rock star but you know what man I went to look at my Presta
+0:16 John book man love to love to the battle family you know me I've been trying to let my little homies you know do some
+0:24 reason man but somebody done took a bite out my book dog I'm a fixer I'm a fix-it
+0:31 man don't worry time of Dixie it's just the tire calm down I'm a fix-it man down
+0:38 down down it's gonna be some furniture moving there's gonna be some furniture
+0:44 moving around here all right man what it do man spot shallow wah wah blow it down
+0:54 higher March down man left in the guardian love to higher mark man get in that classroom love today eat the squad
+1:02 you know we you know we busy you know I'm saying you know we live every night man stop playing we back man Prestage on
+1:10 damn damn mmm all right man we'll fix it
+1:20 man Prestidge on 37 let go man in your face bone i'ma jump right into it man
+1:26 tie battle actually scanned the joint yeah I mean so highlight you guala don't
+
+## Chapter 2: The History of Prester John (1:35)
+1:35 howl at koalas Mary don't holler at koalas let go I'm jumping right here
+1:47 the beginnings of Prester John oh yeah by the way man free Feeny's dragons on the wall I'll
+1:58 hop to everybody that's been supported man that drop shot man click 'add him links keeping the water flowing and keeping the fire burning every big that's truly mattered and we truly
+2:07 appreciate their high I mean cuz this energy is all we got I mean so that's what we doing we appreciate you and we
+2:14 know that we got a dragon on the wall is
+2:21 it you are you the wall of protection who was Prestage on who was the night I
+2:29 said who's the Nagai remember man remember the picture they got in here of
+2:38 the priest King where to go where to go there we go remember the picture of the priest came
+2:47 who was Prestidge on so as much as this book has cost this is a high level academia
+2:55 uh we've gotten uh you know we've gotten brothers from you know I'm saying different walks you know I'm saying
+3:02 whether it be more science temple whether it be you know I'm saying you know magic Sciences of such-and-such I
+3:10 don't know man but we getting confirmations all over the place and you know I'm saying that's pretty much what they tell them that it's like what y'all digging on is is that real spill you
+3:19 know it's on those other levels you know I'm saying but see we're not sworn to secrecy we're not sworn to keep secrets from our
+3:28 own tribe from our brothers we are we're on that Daniel 12 man we're on that body
+3:38 bag then he's getting furniture moving around here man down down
+3:48 look man so stay focused man you are the water you are the substance you are the
+3:55 flow you continue so these aren't secrets does this is a family a family history and we're sharing it because
+4:02 it's time for the secrets to be done because the spell has to be done in order for the spell to break we of Daniel 12 when the books are being
+4:11 unsealed we must we must surf the wave we must teach we are the cons you know
+4:20 I'm saying we're the Khan dynasty so we're the ones to teach let go there you
+4:26 go who was Preston child
+4:42 that's a beautiful California day praise
+4:47 framer and shaper all praise oh wow
+4:54 there goes every breath you take is the Creator and there ain't no debate about
+5:01 breath when you take a breath that is not hot that's time it's a feminine it's
+5:08 the NL the exhale is the masculine is the wha it's that fire never it's that
+5:14 fire [ __ ] but before the Dragon can breathe that fire you gotta take that breath man check his mama in take that
+5:22 rule walk right the the spirit the soul right the rule out and I take your mama
+5:27 gotta take wisdom in right there Wow Wow every time you breathe you're saying the
+5:35 creator's name I so win the crater tells you not to take his name in vain he's saying don't take your own breath in
+5:44 vain don't take your own life in vain without breath you have no life don't turn your life into vanity I mean yeah you know I'm saying don't don't
+5:52 disregard me but damage you disregarding yourself man ain't that how pops will talk to you like okay yeah I mean yeah you definitely disrespecting the house
+6:01 so you definitely gonna get that work but really man I want you to know that you disrespecting yourself man you're
+6:09 disrespecting your Wow you're disrespecting your old breath man every breath is the Creator every breath you
+6:17 take his life what is Eve but life right Eve Hawaa
+6:23 hawaai my life we're talking life man what's more life than a breath so it's
+6:32 not an external hi or hey or yeah it's a on that fifth letter Hebrew you see Big
+6:41 Mama with her arms raised hi Big Mama like this come on baby you don't walk through the door they die
+6:48 of the dollar you started with that strong power that L that I left right going into the 10th most I go into you
+6:57 get fired up now you're ready to move you start walking you got your garm your gimel right that's the one two three letters of the Pictou hebrew then you
+7:06 get to letter number four which is the door letting number four is the doorman we walk through that door that portal we
+7:13 like where they do who's meeting us on the other side big momma momma with our
+7:19 arms open wide and you say that's what happens when you walk
+7:28 through the court it's a revelation it's you've got life that's the career
+7:35 now what happens next a six letter that six letter is that Wow that fire come up that foundation that tip a write that
+7:43 that foundation that's secure so I'm just taking the time to remind you cuz we're getting priestly it's all about
+7:52 prestige ah ah it's all about press the check I'm gonna get it fixed I'm I'm
+8:02 real tough so when you got that why you got that huh Wow you know you got your fire coming from
+8:09 coming from your soul all right you got that fire that ignition that carbon right you got that carbon then you get your seventh letter which is your rest
+8:18 your design and it's really your weapon yeah I mean after you done chose up Big
+8:26 Mama has given you life your father has given you the vibration the wah the foundation so you got that fifth and
+8:33 sixth letter which is a secure breath it's a breath of safety it's a breath of foundation it's a breath of security
+8:40 that's why we say wow that drop nation we just follow the Pictou paleo and a
+8:48 child a child can follow that so we are children and you get your design you get your rest you get your cutoff day you
+8:56 get your Shabbat you get your separation you get your weapon right you got your weaponry you know I'm saying you ready go you got your bow you got your bone
+9:04 all right you ready you got your soul you got your Excalibur you got your Excalibur man all right
+9:11 it's my Excalibur man it's my copper vessel man all right Amazon about I don't know like 30 bucks
+9:21 I know I could do better you know I want like I want to find like one you know I mean from like some cave or something I
+9:30 want to find a real copper vessel this is cool it's just cool it is better than the
+9:36 clasp Amazon got the drug let's go
+9:46 reading pause it read it pause it
+9:55 remember what we're talking about here remember what we talked about
+10:12 let's go in 1122 a mysterious man
+10:20 calling himself John patriarch of the Indians
+10:28 Prestidge ah is the patriarch of the
+10:36 Indians whose the Indians
+10:51 [Music]
+10:53 pause it really
+10:57 [Music]
+11:01 say go play play back this is impressed echad 37 damn 37 I mean we're just doing
+11:12 my desert we do Presta hours you know I'm saying you know multiple times a week man so we're all like president
+11:19 probably the same thing pressed our 37 by now so we got 37 hours of press to our live in the ether at 43 to the trial
+11:28 calm and enjoy the ether enjoy the flow love taught my wave surface man taking that surfed away childish man tell
+11:36 afraid man just just trust me look man surfed away for five nights a week just one week five minutes going there for
+11:45 five minutes five nights even on a replay and just tell us how you feel going to drop drop
+11:53 chatter check to check chatter and tell us how you feel love to my chatterbox what it do in 11:22 a mysterious man
+12:02 calling himself John patriarch of the Indians appeared in Rome and narrated before Pope colleagues Callixtus ii
+12:11 stories of marvels and miracles which took place in his homeland so you
+12:19 already write this Negro king is who they're all searching for in 1122
+12:29 and apparently he has a meeting with the Pope now the Pope in 1122 it's of course
+12:36 a brother so it's more of a tribal meeting you know more of a tribal checkup you know checking what was
+12:45 popping with you we got the marbles we got to drive I am The King I represent all the Indians I
+12:52 am David I am the priest let's go so he told him the marvels and the
+13:00 miracles which took place in his homeland especially in connection with Saint Thomas who in tradition was supposed to have converted have
+13:09 converted India so you know that's their Christian spend on this Thomas but we got another spin on times twenty years
+13:18 later when a tremendous battle took place in the Far East twenty years later
+13:25 so this 1122 that must be what at 11:40 alright okay they say 1141 the Battle of
+13:33 khat Wan near some mark Sam our clan or Sam our counter Europeans would cast
+13:41 their mind back to his earlier child in reality
+13:48 the battle was between a Mongol warlord by the name of yelu yelu dashi and the
+13:56 leader of the Muslim world so they're saying in reality this is what they're
+14:04 saying is the battle that took place in 1141 this is real spill real history
+14:12 real story I 1141 there was a Naga war
+14:31 I need you to get it because they've doesn't so much brainwashing every time
+14:40 I say David you think of a white man or something that's not you but I say Prestidge ah you don't think that should
+14:47 be included in Black History Month huh it's damn near the only thing that
+14:55 should be included if you understood and over stood the key to your salvation is
+15:01 be increasing with Hosea three and five says the children will return the children of Israel will return and seek
+15:10 a while seek our Creator seat oh wow we
+15:17 return to seek our Creator and David our
+15:22 car our priest king this is what is
+15:29 prophesied that we return to our creator and we seek David
+15:38 I'm just talking about David tonight where's his sword where's his armor where's his dragon
+15:47 let's go so the battle has taken place in 1141 the Europeans would cast their
+15:56 mind back to this earlier John in reality the battle was between a Mago remember who they're calling Mongols right the the Wang Khan's right so it's
+16:06 just another title for you warlord by the name of yeah Lou - II know we've dug on some yeah Lou
+16:14 but you go dig on yellow and see where you go ye Lu dashi da Shi I already know
+16:21 my sister Jackie had to me it's gonna be diggin on yellow dashi you already know love and peace - Jackie Anthony man for
+16:29 all the drive so much Drive and I I respond to your comments you know I don't have time to check in here like
+16:37 that but I do respond live and eat there live every night all right so you know if you drop a comment here he's
+16:45 waiting for a response I probably already responded live and I'm saying 1 4 3 2 2 drive radioman so go ahead and
+16:53 dig on it we are the dragons on the wall we're talking drop nation yeah I mean let go so this yellow da she had a fight
+17:02 is not a war against the leader of the Muslim world don't that sound like King David who's fighting Islam who's keeping
+17:12 gog and magog and check who's fighting the Ishmaelites in Moab in Psalms 83 who
+17:18 was fighting them yeah Luda she huh okay so he's fighting the Sultan Sanjar who
+17:29 was utterly defeated Crusaders in the holding land interpreted this victorious mongol warlord to be a mighty christian
+17:36 king they interpreted he wasn't no Christian he wasn't no Christian he's a knight man
+17:44 it wasn't no Christian he's a Naga that cross don't mean Christ that cross don't
+17:52 mean Christ it means the intersection it means the
+18:01 point the target if you extend your perspective of that
+18:09 cross or any cross and you fade out you're gonna see more just go see nothing but lines and intersecting
+18:17 you're gonna see a grid of lines with a bunch of intersections now you can zoom in on any of those intersections and
+18:26 you'll find that cross right but that cross is not by itself is connected to a whole grid and that grid is you you are
+18:35 the grid you are protecting all of those points which are vortexes which are energy points which are dragging lines
+18:42 you're the nut that protects the grid that little cross is but a tiny piece of
+18:51 the full green if you keep extending it and keep crossing you have more crosses
+18:59 and more grids to protect and who is protecting the grid my lager who's
+19:07 protecting the grid remember that cross is a mark it's a sign it's the letter tau the last letter
+19:15 of Hebrew is a cross just like the Andrews shield right the roof same thing
+19:22 its degree let's go so they're interpreting this Presta giant as a Christian Kane because he's whipping up
+19:30 on the Sultan he's keeping him in check so the Christians are feeling allied to this Negro king this king of the Indians
+19:39 remember how he started it in 1122 a mysterious man calling himself John patriarch of the Indians
+19:50 but these don't look at this dis don't look like the Indian today this little
+19:59 like Naga dad dad don't look like no
+20:06 Native American but he's the patriarch
+20:13 of the Indians and the definition of
+20:20 American in 1828 is the copper color race is found here found here by the
+20:33 European
+20:44 any questions my not just stare at this look at all the
+20:54 different you know saying tints and shades man you got you know and high go you know I mean yellow almost and you
+21:04 got that ready you know I mean look at all the shades look at this this is not the man this is
+21:14 the copper penny this is copper you did
+21:18 huh huh I'm talking knocking Knights man
+21:27 where's your sword man where is your soul this is the patriarch of the
+21:32 Indians the patriarch don't play with me this ain't no play play King David is
+21:41 real but he's hiding in a timeline we're talking eleven hundreds let's go 11:22
+21:50 got this patriarch of the indians i so he had a mighty victory than calling him
+21:56 also yellow yellow - you want to see how you spell that
+22:12 had a fight against them leader of the Muslim world the Sultan Sanjar who was
+22:19 utterly defeated and Crusaders in the Holy Land interpreted this victorious press desire to be a mighty Christian
+22:30 King but really they just wanted an ally and dubbed him Prestidge I'm convinced that he intended to him assist them
+22:38 defeat the Muslims in the Crusades so they're convinced that he's gonna help them out and what do you say I'm a
+22:47 dragon on the wall jack we dragoons man
+22:55 Nam we hijack free we ain't no Christians ain't no Muslims we're not uh
+23:02 no dude dude a which we call them you know Jewish you know I'm saying not many
+23:09 we're not his men with a common dynasty you could take your titles you can leave them we have ancestors we have actual people that we connect with right here on this
+23:18 turn we're talking high water we're talking high water you can't talk about
+23:26 high water then maybe we know we're talking about we're talking how why should why let's get it
+23:36 and thus the legend of Prince John was born around two decades later an anonymous European rider adopted the
+23:43 persona of Cresta John and wrote a humorous letter describing the marvelous Kingdom this work was widely read in Middle Ages
+23:51 and survives in many different versions so it's always funny when they try to give like something there's an absolute oh yeah well somebody came in wrote a
+23:59 humorous letter well I'm not take your word for it who are you trying to discredit you know the same way that the ancestors keep
+24:08 doing for let's go so there's a letter called it's in Latin so I'm gonna show
+24:16 you the title in Latin in case you read
+24:24 that I'm go to the English translation just know I'm diggin on translation let's go and here's the English
+24:33 translation pause it
+24:52 alright you got him let's go on the arrival of the patriarch of the Indians
+24:59 to the city of Rome in the time of Pope Callixtus ii during the 12th century middle this anonymous text was first
+25:07 uncovered by frederick sardick in the 1870s and has since become a part of the
+25:13 Prestage on canon the Prestidge on canon all the studies the text dates to the
+25:21 first half of the 12th century and deals with the journey of a mysterious traveler by the name of John from India
+25:30 to Rome where he describes the marvels of his oriental homeland before Pope
+25:37 Calixtus so who's the oriental who's the
+25:44 Mongol who's press teacher who's the
+25:54 knight who who founded the Templar and
+26:04 who's the patriarch of all the Indians and who's the Orient there's good see
+26:14 you see the connection all right let's go in ancient times the custom is read
+26:21 to have been the studies of good events were to be committed to memory and plainly presented in the written word
+26:28 because anything made so well or done so eloquently or elegantly will be reckoned as nothing unless afterwards a
+26:37 description or explanation pleases the next man for what will it benefit it virtually advantageous to men lay hidden
+26:46 and do not shine through by strong clear example indeed the clarity of a gemstone
+26:55 covered over by darkness will remain hidden unless it is revealed once the darkness has been lifted we are lifting
+27:03 the veil from here undertaking a difficult task although we seemed unworthy we have nevertheless taken care
+27:10 to communicate to future men those very amazing things which we're told about the Apostle Thomas and our time at wrong lest they lay hidden for future
+27:19 generations and through carelessness man unless they remain hidden from future
+27:26 generations we are Unseld in the book let's go so at the time of Pope Calixtus
+27:33 ii specifically in the fourth year of his papacy in 1122 may you know that something worthy of being remembered in
+27:41 new annals took place in the Roman fatherland truly when the patriarch of the Indians arrived in Rome specifically
+27:51 that India which makes up the farthest end of the world I'm out of here man
+28:17 body bag Dagon body bad for the illusion
+28:26 glossy Walkman it's Keegan Brewer the legend and the
+28:34 source is breaking down that there's more than one India you Nagas come from the India that occupies the farthest end
+28:43 of the world my Naga that's 1122 when did they roll up on you
+29:02 for real for real for real for a man that's all you need to know I could put the book down you can go get it so you
+29:10 need to know is that there are more than one India's India is a vague term food
+29:17 is an area of copernicus right now there's more than one you live in India
+29:25 what they call superior I have maps we showed maps showing North America as India superior many you know I'm saying
+29:34 researchers have shown maps showing America as India Tibet cafe all these
+29:42 things could tie the carrot the kora the Carolinas the carpet I which is could
+29:47 they cat I is Cathy cat I is cat a
+29:53 lesbian I love to Jackie Anthony what
+30:00 does the cat I have to do with the hittites man I'm trying to tell you now
+30:08 we just serve from the way truly when the patriarch of the Indians arrived in Rome specifically of that
+30:15 India which makes up the farthest end of
+30:18 the world read it the farthest end of
+30:30 the world with his coming he performed a miracle for the Roman Court and almost all of Italy to wandering since no one
+30:37 had come here from that place through the course of innumerable years this is
+30:46 the first time they've seen a Naga I said why are you different value you got a different vibe about you for real
+30:54 for it was good priests King I mean we're hearing all the rumors of your conquest over the Sultan
+31:06 [Music]
+31:09 so he comes with miracles miracles man remember we got the Daniel walking on
+31:17 water oh we're gonna talk about that again out the Benjamin up to Dula Daniel was walking on water he turns invisible
+31:25 and King excuse me deaf David King David is walking on water in the Benjamin up to
+31:33 doula paid seventeen go get up drop library password is one two three four get you through the dog come hijack free
+31:41 he's walking on water man he's being held by the king of Persia they go to
+31:47 season well he is thrown into a dungeon or jail for like you know for life he gets thrown with the life prisoners so
+31:55 he's done he gets put away for life his life is now over he's dead right his life is over he's he's put in jail for
+32:03 life ask anybody in jail for life you know I mean they would say that part of my life is dead I have to start a new
+32:10 life right now in three days he rises from the dead he gets out of prison right asleep
+32:17 he shows up in the king of Persia score this is an engagement up to do
+32:24 rabbi bitchin King David shows up in the
+32:31 king of Persia score after three days of being thrown away with life in jail so
+32:39 he rises from the dead in three days and then they go to season he says I'm out of here he turns invisible just like The Hobbit
+32:48 you know Thorin you know Lord of the Rings he turns invisible just like Solomon David get it he turns invisible just like President
+32:56 John said he got rings that make him invisible nights King David 1100 I'm still talking the
+33:04 eleven hundreds so you see how important the 1100 saw do you see how important the 11 unders are why is it not in your consciousness why you're not aware you
+33:13 don't think it matters you think it just doesn't matter it's dark it's dark ages' not it's naka ages it's the Nagas ages
+33:25 it's the copper ages man David they they follow after him he
+33:35 takes off his shawl throws it on the water and proceeds to walk on and they go after him in boats
+33:42 and they can't catch that's King David in the eleven hundreds as told by rabbi Benjamin of to doula
+33:51 get it out the library so what I'm saying is if you know that David if Hosea three and five is telling you
+33:59 you're gonna wake up seek your Creator and David then you're talking Messiah right that's a messiah right as Joshua's
+34:08 a machine at Moses and mushiya we have mushy ox this particular machine the
+34:14 scepter would never depart the scepter would never depart from Judah and the scepter would never depart from King
+34:23 Dave they're not at night where's your sword
+34:35 my Naga oh it's in the museum it's in the British Museum they got all your Naga swords oh my you
+34:43 might want to go check it out let's go so truly when the Patriarca the
+
+## Chapter 3: Connection to America (34:51)
+34:51 Indians arrived in Rome specifically of that India which makes up the farthest
+34:57 ends of the earth America let's go with his coming he performed a miracle for
+35:06 the Roman Corps and almost all of Italy to wanderin since no one had come here from the place through the course of
+35:14 innumerable years no one's come here from America man so by you even coming here - then that was the greatest
+35:22 miracle it gave him hope that there was more [ __ ] to conquer it gave him hope
+35:29 that there was virgin land out there that they can go to just like they want to go to another planet oh we're gonna terraform another planet
+35:38 and go [ __ ] that [ __ ] up all right cool we from Earth my [ __ ] so you know yeah
+35:47 y'all [ __ ] get out of here man us Nagas it's gonna hold this [ __ ] down you know I'm saying because we from here you can't just come [ __ ] our [ __ ] up and
+35:55 then talk about flying the [ __ ] out if I come on man you know I'm just be a real charmer that's craziness it's asinine it's very Paris it was very it's a
+36:03 parricide mentality [ __ ] your [ __ ] up and leave you gonna you got to get this work man gonna have
+36:11 to get there's not a night work man I don't think his play play I mean you
+36:18 read Isaiah chapter 11 so you occupy the farthest ends of the
+36:26 earth this miracle that he came from that place through the course of here from that place through the course of
+36:33 innumerable years no one had come here from no one's come there from America man Wow nor had anybody from such distant
+36:43 lands and barbarous region's ever been seen throughout almost all of Italy
+36:50 besides this ever said patriarch John of blessed life John the Baptizer right he
+36:59 got the Fountain of Youth he's dipping his people turning them back to the age of 32 every time that's
+37:06 a real baptism John the Baptizer 200 Baptists you see he's written all throughout their new tests and different
+37:14 variations he's King David he's John the Baptist it's all the same he's Jesus
+37:22 rising in three days walking on water oh what a great story let's go let's go
+37:30 nobody in Italy has seen no nada this
+37:37 was like huh they've never seen this face y'all they've never seen his face
+37:45 this wasn't from Africa there was something different he had a
+37:51 different vibe about him I'm just talking about the red man I'm just talking the red man
+38:00 the ruddy man the ruddy man all right
+38:07 man let's go man [ __ ] Oh crazy you know you got to read it I got to read it this way I can't just speed through this I'm
+38:15 not trying to read 20 pages and then say look do you remember all that shouldn't I man I'm trying to really like get it I'm getting it which you know I'm saying
+38:24 like you get what this [ __ ] is saying you think this is are you entertaining
+38:32 just having a good time are you getting with this is saying to you they've never
+38:39 they've never seen you before it's a miracle so what do you think they
+38:46 said when they came to a land full of Nagas Indians after hearing about the patriarch the chief the priest King King
+38:55 David Dawa Lam to dangle Raja Raja Chola all whooping up on on on a Persia
+39:04 saltador that sounds 83 they found you
+39:10 and I said oh praise our God we've we've arrived we're never leaving we're never
+39:19 leaving this place we've heard so many great things please Moctezuma take us on a tour we need to see everything there's so much
+39:28 weave with so much we heard you guys are so amazing now I'm gonna kill all y'all now I'm
+39:37 gonna take all now I'm gonna break your weapon now I'm gonna poison now I'm gonna take all your kingdom down no we
+39:44 just need a little bit more land let's do this treaty and I hope well it's a retreat oh well for the Cherokee you
+39:52 know who wasn't down with the treaties the chicken mark I wasn't down with the chileans man the chicken Magua Cherokee
+40:00 said in 1785 nah boss boss they followed their priest king who they're called in
+40:08 dragging canoe dragging canoe dragging canoe led his people out of harm's way
+40:15 into a new land they went from Tennessee higher the overheal Cherokee to the lower Cherokee
+40:24 in Alabama did they cross any water we got to put hearty should be gotta put
+
+## Chapter 4: The Letter and Legends (40:32)
+40:32 all this [ __ ] together that's called man we gonna put it all again
+40:39 so check it so nor had anybody from such distant lands and barbarous regions ever
+40:45 been seen throughout almost all of Italy man nobody from America's been seen and
+40:52 none of these cons have been seen man they just heard about your heaven they heard about your paradise and here we
+41:02 are you think I'm crazy I'm the nagas still in my land I'm still in my leg I'm looking around and you
+41:11 think I'm crazy cuz I should just accept this [ __ ] it should be cool
+41:17 how do you think he would feel how do
+41:24 you think he might call him crazy too
+41:27 [Music]
+41:31 so they seemed nobody from such distant lands indeed if anyone wishes to know the reason for his visit may he know
+41:39 that it was this with the death of his predecessor the patriarch of the Indians of happy memory the patriarch of the
+41:49 Indians of happy memory all the Indians were calmly brought together and they eventually elected him high priest
+41:57 although he was unwilling and for a long time resisted as his problem then after
+42:05 the custody of the holy place they have finally been given by election to this aforesaid patriarch John that's their
+42:14 story and of course it's always gonna be an abstraction for these people he began
+42:21 to diligently inquire about how he might at some and some time come to Benson team as procedure demand in order to
+42:30 receive the pallium and the other insignia of confirmation and rain now when you dig on this rank the title of
+42:40 Prester child is high above any king's anyway so if a day in reality he's just coming to check this this he's King day
+42:50 you know he's just coming to check in life I'm saying and when you talk about the bezel team remember
+42:58 the bezel teen Empire was taken out in 1453 one year after the 1452 doomed I
+43:06 versus papal bull right so who was the PAP of who targeted what empire was attacked immediately the bezel team
+43:15 empire was taken down in 11 or excuse me 1453 that's before 1492 right so you see
+43:22 the attack you can get a perspective of all the Nagas and attacks across the plane and these are the vortexes right
+43:30 this is the grid these are the lines you put the crossing in there you got a bunch of crosses all over the place because it's a bunch of vortexes all
+43:37 over the place this is the earth plane we have vortexes we have areas you know I'm saying that we
+43:43 indigenous to let's go then with God's favor after the space of a year he
+43:51 arrived at his destination greatly fatigued from such a long journey while delaying there a while as is the habit of a royal rank he came to the
+43:59 attention of the Roman leg legates allege AIT's legends whom the affirmation Pope Calixtus had sent to
+44:09 Constantinople for the benefit of mutual peace and friendship keep hearing about these treaties of peace and friendship
+44:16 discovered between Roman and Greek kings their conversion with the aforesaid John
+44:25 patriarch of the Indians was extremely unclear so they don't know [ __ ] about [ __ ] because neither did he understand
+44:34 what the Romans were saying nor did the Romans understand what he was saying that neither was speaking not he wasn't trying to talk like them he wasn't
+44:42 trying to master their English come on man but with the introduction of an
+44:50 interpreter of this and what they called his interpreter but with the introduction of an interpreter which the
+44:57 Greeks call a drag oh man you think I'm
+45:05 making it up I don't know where's it with my Drago Molly we go
+45:16 [Music]
+45:18 Drago man Drago man the Greeks call a Drago man
+45:36 can't make this up so why would the Greeks need this dragon interpreter to
+45:44 speak to press the job you say
+45:50 impressive John with speaking dragon
+45:54 small man the Greeks call a drag go man
+
+## Chapter 5: Interpreting the Text (46:12)
+46:12 down down down we're talking dragons man
+46:21 all right now we got out of here before that the Nagas played with a dragons by pulling them by the tail and and they
+46:30 treat him and the dragons are like like cows amongst them or dogs to them like they're just that obedient to these Nagas cuz those are your those are your
+46:39 joints those are your partner's man dog that's your wallet protection that's your wallet protection man so the Greeks
+46:47 call him a drag old man they began to question each other on their respective conditions of the Romans and the Indian
+46:53 region and of the Indian region when in turn the variety and nature of the
+47:00 Italians have been sufficiently inquired into and he had realized that according to God and the dignity of the Age Rome
+47:09 was the head of the entire world come on hijack he immediately undertook to and treat
+47:17 the Romans to take him with them to Rome so that he could see with his own eyes these things and Rome was they had
+47:25 described to them so if anything he's like okay so y'all them y'all rule this this little area here all right man let
+47:33 me take take me to that spot man so I could really see what's pop you know and perhaps when possible report back to the
+47:42 Indians whence he had come indeed the Romans did not refuse this but having settled the matters for which they had
+47:49 been sent they set out to start the journey together with him then after so much effort because of the distance of
+47:56 the trek they finally reached the walls of Rome after he arrived and learned the truth of the promises he was seen to
+48:05 jump for joy exceedingly and to praise God who had made him worthy of such a great sight come on they want to
+48:12 Christianize but then they say they don't know nothing at the same time but after this he was integrity he was
+48:20 interrogated by the clergy and Pope with frequent questions about the markable affairs of his Indian region
+48:29 Indian man Indian man with the Romans which the Romans were ignorant of but
+48:36 especially about the miracles of the most sacred Apostle Thomas so he must be rocket in America which glowed from him
+48:45 there after the departure of his human flesh and glow there until now so
+48:55 they're saying that this sacred apostle glowed which glowed from him there after the departure of his human flesh and
+49:03 still glow so he's just glowing glowing on shining off there on a certain day and by no means a small group of
+49:12 clergymen and laypeople congregated in the Lateran Palace in the presence of the Roman pontiff Pope Calixtus the
+49:20 second there with the Pope and his Corps president commanding he the aforesaid patriarch of the Indians speaking
+49:29 through an interpreter begin to describe his native land quote the city which we are in charge of by the Lord's grant is
+49:38 called holding up HUL in a homer indeed it is the head and
+49:45 mistress of the Indian Kingdom so they're calling this land Oh indeed it
+49:57 is the head in the mistress of the Indian Kingdom it is large as four days
+50:03 journey from side to side truly the thick walls in which the city sits is such that to roam and chariots joined
+50:13 together can easily ride a public and so great is the height that it seems tall compared to the loftiness of Roman
+50:22 towers he's like man to say nothing ours our stuff is tall compared to the
+50:28 loftiness of the Roman towers man we got towers that are shining we got towers that have a whole nother
+50:37 perspective man there with the Pope and his court present and commanding it the aforesaid Patriot Guard of the Indians
+50:45 speaking through the interpreter was describing his land calling it all none the mistress of the Indian Kingdom is as
+50:53 large as four days journey from side to side and so great is the height that it seems tall compared to the loftiness of
+51:01 Roman towers through the middle of the city the Python the fights on Python so you got the Python really how does that
+51:10 connect we eat it one of the rivers of paradise there we go it flows with the clearest water so he's telling you that
+51:19 paradise is here the garden eating is here in the farthest India at the ends of the world in India superior which is
+51:27 America the definition of an American in 1828 is the copper color erases value so
+51:34 my life they found you in paradise big
+51:42 facts they just found us in paradise
+51:48 now it's the American dream they've divided our land
+51:55 they've polluted our land they've massacred our people and they want us to
+52:02 forget about it that's the sad day you
+52:08 destroy Israel you destroy Jerusalem you destroy a Jew lose you destroy
+52:16 Israelites you destroy priests and colors and that's forgotten about by who
+52:24 whose God tells you to forget your massacre our Creator our huar uaaah
+52:31 framer and shape it tells us to remember remember our deliverance
+52:39 wakie wakie season Redemption season last part of my good is this and we're
+52:48 gonna make our dish now we out of here decent power should box on the wall hope you had a wonderful Pesach wonderful pair of silver
+52:56 you got your alkaline weak man happy out alkaline weak man it's an alkaline way you got the alkaline and you remember
+53:05 your deliverance and you alkaline why you did it no yeast for a week come on man
+53:13 can't a body fade life our customs give us life no matter what you think about
+53:21 let me take let me see you have a whole nation of people to take a whole alkaline week together go well copy me
+53:30 from us can you dig that let's go so he said the city we're in charge of is
+53:39 called whole nah they got the Python River one of the rivers of paradise flows with the clearest water sending
+53:47 forth most precious gold and most precious jewels from which the Indian
+53:53 regions are most are made most wealthy and within the entire city is completely
+54:01 inhabited by the most faithful they say Christians come on man in America in the
+54:09 Paradise so we already know Nagas right the most faithful Nagas cons
+54:16 among these no wicked or faithless man can ever dwell okay no wicked man dwell
+54:22 with the cons we hijack free we dragons on the wall baby I know wicked man well
+54:30 we got dragons on the wall hey you gotta get it you got to get a Draco man to talk to me bring your drink old man
+54:40 maybe we can yeah I mean have a common perspective you know I mean so you can know what I'm saying get your drag old man man we're talking
+54:48 priest King we're talking press a child among these no wicked or faithless man can ever dwell as history relates
+54:57 without coming quickly to his senses or collapsing dead in an unforeseen end
+55:13 peace and power man this is procedure number 37 and it feels good to vibrate
+55:24 feels good to collect the breeze by Briggs method to make it this far on our journey man you you've seen us overcome
+55:32 adversity you've seen us overcome adversaries you're up saying you've seen us eat they're up man and not just take
+55:41 the high road but just take the take take the reality roll you know I'm saying take the road to where we know that if you go down that road there's a
+55:50 low bridge side you got a you driving a your truck driver you're driving a tall truck that roll right here has a low
+55:59 bridge size letting you know don't come down that road your truck can't fit down
+56:06 that road so that's reality it's not in
+56:12 you know interpretation it's not an opinion it's reality the creator's
+56:19 commandments are reality if you care if you take a life you know I'm saying unjustly you know I mean you ready No
+56:27 so it is what it is we got rules and regulations we have a priesthood so all we're doing right now is remembering who
+56:34 we are looking down that road say if I do go down that road I might not want to drive a truck Thanks you know it's like
+56:43 saying there's the road is gonna end it's gonna run out and one man that's
+56:52 the fact if you go down that road the road is gonna run out let's call me no roll you're gonna drop off the clip now what we do very well as we line up
+57:01 hijacks and we boot the ass on the metaphysical magical cliff bone and Mount Shasta you know every night in the ether you know I mean we mean we do it
+57:10 together because being hijacked free is not a hobby it's a lifestyle and when we're live together every night
+57:19 it's not like you - it's all good but you know we're doing it at the same time right now y'all watching this video at different times
+57:27 you're not witnessing together you're not witnessing as we're speaking as we're digging on this this is what this
+57:34 is this is just what we do this is what we don't we just pick it up and dig on it you know it it's our natural desire
+57:42 so for the illusion to be unraveling we know that it's unraveling by design we know that Daniel 12 is in effect and we
+57:50 know that you know being a high-tech freedom when we witness and get those bad vibrations off of us that's what that's all we talk about a hijack is
+57:57 just negative energy everybody ain't a hijack you know some people just an [ __ ] or something you know I mean but
+58:05 someone that truly has the energy to destroy it not build that's a hijack and
+58:13 all that energy that you get bombarded with every day come on over to the truck come dig on in man we live at 10 o'clock
+58:20 Pacific every night and we boot these hijacks off man we just visualize it you
+58:26 say fo3 - this is sparta you're the
+58:32 hijack falling man is crazy man it's a crazy experience we do it every night man it's tough to win childish be a dragon on the wall be a wall protection
+58:41 stop hijacking people with your thoughts just like it says in Tanaka mati the teachings of so famous I'm just talking
+58:49 toe Texas I'm just talking Solomon the Builder he's letting you know that your thoughts are the evil wild beast get the
+58:58 robbers out of your head get the robbers out of your gates control that and you
+59:05 will control your destiny much of a peace and power and vibrate up and either up I have to eat the squad should
+59:15 buy
+--- END OF TRANSCRIPT ---

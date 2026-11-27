@@ -2,12 +2,701 @@ n: 32
 title: kingdrop 2017 | Flying Dragons in the Realm of Ha-Khan (High Priest), Koba=Pan | Prester John #31
 video_id: eg1RlT-xJMU
 url: https://www.youtube.com/watch?v=eg1RlT-xJMU
-duration_seconds: 5599
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 5599 (1:33:19)
+published: Oct 22, 2017
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 6111
+likes_at_capture: 177
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-27 04:04-04:19 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 650 (640 verified from the saved panel PDF + 10 from the live-panel tail read, 2026-11-27 04:04-04:19 PST; single browser run, last segment not independently corroborated)
+first_segment: 0:07
+last_segment: 1:33:10
+fetched_date: 2026-11-27
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/032_eg1RlT-xJMU.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 10 segments 1:31:58-1:33:10 from the live-panel tail read (same browser run as the PDF, 2026-11-27 04:04-04:19 PST). Tail text verified against the PDF-verified overlap (from 1:29:03): 20/21 exact matches. The 1 diff is trivial: 1:31:48, where the PDF print truncates at '...are bridges' vs the tail's '...are bridges of sorts' — the PDF governs. The tail text is used ONLY for segments after the PDF cutoff. Seam 1:31:48-1:31:58: one segment may exist in the gap; not invented. Last segment NOT independently corroborated by a second browser run.
+- CAPTION GAPS (panel's own record, carried as timestamp jumps, nothing invented): 1:36 -> 2:07 (31s), 15:50 -> 16:17 (27s), 25:01 -> 25:31 (30s), 25:58 -> 26:30 (32s), 26:30 -> 26:56 (26s), 29:34 -> 29:56 (22s), 30:52 -> 31:28 (36s), 31:28 -> 32:22 (54s), 1:12:48 -> 1:13:16 (28s); no segment in the PDF or the tail read at those points.
+- Skip-navigation repair 2026-11-27: 4 panel lines cleaned — 2 merged segments split (34:04/34:11, 1:23:15/1:23:22) and 2 texts prepended to the following segment's existing line (47:59 -> 48:07 'miracle of the fountain of', 52:34 -> 52:43 'David J Namath and'). Split direction per line: text after 'Skip' goes to the following bare timestamp (same-layout precedent #012 1:45:32). All four splits are rate-plausible (34:11 ~111 wpm, 48:07 ~220 wpm, 52:43 ~129 wpm, 1:23:22 ~210 wpm) and rest on the panel's own printed following timestamps + the precedent; none is tail-corroborated (all four lie before the tail region) — recorded as judgment calls.
+- CHAPTERS: 12, titles match the browser report 12/12; builder times are first-segment-derived (ch. 2 4:56 vs report 4:50, ch. 4 12:36 vs 12:29, ch. 8 37:54 vs 37:48, ch. 12 1:25:23 vs 1:25:18) — the usual derived convention. DURATION: the player showed 1:33:18 vs the playlist's 1:33:19 (1s difference, the usual rounding). CC BUTTON: the browser report for this run establishes the player CC button read 'Subtitles/closed captions unavailable' on this video, so the builder's CC line stands.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
+- The browser task quoted no segment count (the panel displays none); its first segment (0:07) and last segment (1:33:10) match this file. The panel print renders only the first ~770 segments, so the tail was captured separately as verbatim text. Counts above are from the PDF + tail.
+
+
+## Chapter 1: Introduction to the investigation (0:07)
+0:07 why
+0:17 wha-why spiracle rocks welcome to part
+0:26 31 in the investigation of El pressed Awad wongkom priest King Haakon
+0:34 pressed a joke we've been surfing the wave we've been
+0:43 surfing the wave live every night Monday through five Friday man 10 - we say ten
+0:52 - - but you already know man is 10 2 3 10 - foe 25 to 30 hours of live Rica and
+1:03 the families in the chat room and much a hive to the drop chatta chatta chatta chatta we just surfing away all night
+1:12 long don't mind us Tara Mae you Jeremy
+1:19 you how you would it do live from Costa Rica live from Costa Rica dragon eggs
+1:28 everywhere oh they just fell off of some mountain or cliff in a spherical form
+1:36 you see them hatching man do you see them do you see them hacci man
+2:07 Costa Rica
+2:20 love to every we're just talking about the sprouting see do you see them
+2:28 hatching man and what happened to that
+2:33 one man do you think it's play play man
+2:44 cameraman you we're just talking Costa
+2:47 Rican a spherical boulders on stone
+3:02 spheres Costa Rica I'll have to carry you we just surfing the way right here alive
+3:13 man by 10 to 10 to 3 yeah me one of those now we're gonna try to make it
+3:22 just tended to cut it off so I can try to get some rest man and you know good four hours to be great we just been going in man we've just
+3:30 been going in cuz it's no hijacks allowed yo you come over here you click this player you click this link up here
+3:38 if you just want to listen live it'll take you to a screen like this alright
+3:46 got some logic play right now so you can just kind of still surf the wave and still have your live listen elite open
+3:53 up man get that drive man
+4:06 I know this is where you come for three
+4:14 - to drive ready Alma driving nation and we've been patiently waiting getting that healing dude every night right here
+4:23 live on the radio enjoying a float give us that IHOP yeah give us that a high love - a turtle gang
+4:31 man and Waka Flocka ain't no joke man chef candy been dropping that drop man
+4:41 up to the aqua yarn for tuning up chef caddy could seep and drop in that drop you know she's from Trinidad so she just
+4:50 may like whoa there's something called the dragging mass they also call it the
+
+## Chapter 2: The dragon mask ritual (4:56)
+4:56 devil man you'll see why because they want to slay the dragon they have a whole dance i'ma show you right they
+5:05 have a whole dance about slaying the dragon and Carnivale so what's the
+5:11 energy behind carne vibe come to the
+5:17 side you dig on it man the devil the accuser has the great power of evil has
+5:25 been much depicted in religious and secular culture and art as a spirit of power of evil though sometimes used for
+5:34 minor demonic spirits the word devil generally refers to the plants of evil
+5:39 spirits and as such takes various forms and the religious religions of the world
+5:48 in traditional Trinidad Carnival the devil dragon mass I am not making it up
+5:57 may be divided into three main groups of characters the amps the beasts and the
+6:04 rulers so these are their characters of demon characters the Apes the king of our time Argan Tanya
+6:14 master's ceremony the king yet may wear a crown on his head to distinguish himself from other hips and amp is a
+6:21 character who wears a pair of scaled pads or candle over his skin types you got the ax man the bell man the
+6:30 scale man they got the Beast King Beast here's what we got the king freaky knees
+6:44 the King beast was a large dragon mask with a protruding tug his costume is covered with the head - telling scales
+6:53 of different sizes and you come over here you get all this drop they even got
+7:00 the gentleman Jim have Prince of Darkness you know look this is carnival man this is Carnivale right
+
+## Chapter 3: Priest kings and hidden history (7:16)
+7:16 I told you care what man you got to drive you go get that elbow rule walk god we're just talking waka flocka it's
+7:25 breaking down into the Khan dynasty and Peru con Peru con Peru what they call
+7:32 snake we know is dragon priest Kings have dragons how do we know found a great PDF for the
+7:43 book of Jubilees go get that drop man meet in black robes chef caddy digging
+7:50 on it man the wifey is tuning up black robes we'll get some of this connected to Phoenix and Koba and the Jesuit the
+8:00 whole who wears black robes who wears black rose when you go to court what order are they serving yeah they've been
+8:08 called black robes was this the 16 1700s called black robes and now we don't call
+8:15 them black robes no mo the Jesuits and the Inca now caramel just dropped this
+8:23 too and we're dropping so why he's pulled it up black robes and carom a who's dropping Jesuits at the same damn
+8:30 time do you know what I mean by surfing the wave and the healing dude come on man carob may you got some dragging
+8:40 drive-by the homie eye of a dragon homicide 540 man you'd be seeing him in comics for a long time but the bro serves to wave on a nightly basis
+8:49 on tdr man the drive radio he's any man all that man because y'all takers play
+8:57 play let's go to the drop chat let's grow let's go to drop check let's see what kind of drops been going on nightly
+9:04 in the drop check man
+9:10 you got a sign I mean if you don't if you don't got drop you better register on the side to make sure you got the
+9:18 recent password cuz I keep telling y'all gonna change and it will and it will and it will
+9:26 [Music]
+9:29 yeah Silver Surfer we were just talking
+9:37 on the Quicksilver in the balcony Silver Surfer yeah man silver surfers are quad Larissa and
+9:46 she's in there all night we just having fun a man shot by shot a wild the sisters giving us beautiful portraits of
+9:54 her downtown sunrise I can stay here all day and Shabbat just listen right a
+10:01 lotta hoie for the day of rest a wild there's all things well and that beautiful think I'm gonna leave my porch
+10:09 and go sit in the park and feel the vibe to music no recon but just refresh it hey what's going on this is all last
+10:18 night all this is last night this is all last night man man this is incredible
+10:28 from the game of thrones with a you know lady here clearly says the red comet
+10:36 means one thing or what I say what's the record Chino what's the red comet comet meteor dragon right the red comet means
+10:43 one thing boy dragons yeah the red comet means pecans landing yeah
+10:51 - Kyle's landing yeah man we just surfed it away okay so all this I mean I
+11:00 haven't even I gotta go to the archive messages just to get to the rest of last night we got books dropping in real-time
+11:07 beautiful man our mighty bush man has a reading force the brothers reading animals are cops
+11:14 equals he's gonna start his own he got his own slot starting next Thursday 8 o'clock Eastern Time called the campfire
+11:22 just readings you know beautiful readings with a great indigenous flow man so that's my bro Bush man Manny got
+11:31 hockey oh this is happening right in your face bone know what da dr angel
+11:37 equals truck car oh yeah oh yeah he's talking the vibe there I'm still on last
+11:46 night's show I ain't stops I can do this all day this is all last night's show but you'll
+11:52 have to sold him fruit man ty popke ty battled man Jase to was in the building and case dude was in the building
+12:01 much of haunted the Stuart family support the Stuart family right here click that late man
+12:11 much of hi to the tribe so far you you have put that a high - Jase - so far you
+12:20 have put that a high - Jase - and they're beautiful yeah power got so much of hi - Roger leave for stealing John's
+12:29 Larisa Freeman tired of battle was dealing a copper cut awakening Michelle maquette everyone's off an anonymous
+
+## Chapter 4: Geographic mysteries (12:36)
+12:36 much a high truth love adventures sister Jasmine seller Charles all giving to the
+12:43 stewards cuz they opened the door but your hive to the Stuart let's go we're
+12:50 just talking drop chat so come in here vibrate you know I'm saying coming here vibrate come correct man
+12:57 come correct hijack free cuz we got guardians on the wall I believe that believe that this is
+13:07 Prestidge on 31 can we have some fun we made it to 31 can we have some fun we
+13:17 just the Homa drop nation and you got pressed a child 1 through 30 all right
+13:26 here lined up for you man all the way to 30 minutes we'll get that drive ah we having a good time let's go
+13:35 oh you don't want to show you something
+13:42 he's got thick his play play yeah this dragon sighting reported in Eastern Caribbean chef kandi got to drive what
+13:51 did she say my sister Carrie Carrie J got the drop Cuba Dominica is assigned to North America this is crazy
+13:59 I'm just surfing the wave on the homepage man yes all this has to do with procedure this is out the New Oxford
+14:09 American Dictionary second edition in most editions afterwards have a section called countries of the world and it
+14:18 Cubans assigned to North America Cuba is in most of America Dominica is assigned to North America Dominican Republic
+14:26 North America Haiti is assigned to North America Jamaica to North America Trinidad to South America
+14:33 overall the Caribbean islands and those from there are indeed true indigenous but they're calling more ich we know our
+14:42 indigenous starts to hijack however many of the Caribbean islands are the false independence and sovereignty because many of them are externally free we
+14:51 behind the scenes they're stealing the British Empire governance and rulers and all these great drives me and all
+14:58 these ladies go really man much a hot two-car Jay give me that a hot man the family is a bunch of researchers and
+15:07 reporters man putting it right here for you keeping that water flowing you'll be getting into this book drive by eye of a
+15:16 dragon man much a hot I have a dragon man keeping that water flowing we're just talking shangri-la and this is that
+15:24 little ritual dance man you're gonna see just a little snake caper sneak peek or there's Carnivale little snip it so you
+15:35 know what ain't no fleckner
+15:50 okay enter Feeny's a green dragon hmm
+16:17 back in that good drink OPD a man just talking Feeney's man
+16:25 pree Feeny's free Phineas free Feeny's
+16:34 we're talking the akkadian national dragon preserved
+16:43 we're talking to coastline where all these eggs are popping up all over even in Costa Rica right even in Costa Rica
+
+## Chapter 5: The Phineas dragon mystery (16:52)
+16:52 right right all up the coast right Feeny
+17:04 is who has been living in a small crab concrete pit for 70 years today Phineas is the only Great Dragon
+17:12 alive in captivity in America today Phineas is the only Great Dragon alive
+17:19 in captivity in America in 1972 the newly formed world ragged fund used
+17:26 Feeny's as their poster dragon to raise funds
+17:37 the newly fallen world dragon fund used phineas as their poster dragon to raise funds for the protection or slaughter or
+17:46 in slave men of dragons in 1978 a new dragon enclosure was built for fee Gnaeus
+17:52 you think this is a game go get that previous drop all the cloud forest drop
+18:00 1 & 2 you see this ain't play play I go into the Fort Tryon National Park
+18:11 before leaving our expeditions to see the Acadian green dragon why is that dragon greening and Trinidad Carnivale
+18:19 it's the green dragon it's Phoenix con Seattle and I made a stop to see the country's most famous dragon in
+18:27 captivity the most famous dragon in captivity Phineas Fort Tryon Park Zoo and Upper
+18:35 Manhattan his home to Phineas a 140 year old Acadian green dragon that has lived
+18:42 in New York for over a century and it goes into the PT Barnum which the
+18:49 Petey's named the benefactor says the last dragon was donated to the New York zoo in 1891 upon Barnum's death and
+18:57 named Phineas and honor his benefactor named Phineas and honor of his benefactor huh
+19:13 Feeny it's according to the Hebrew Bible Feeny s or phineas was a priest was a
+19:21 priest all his benefactors named Phoenix is it a cover-up is it a coincidence that its benefactor his name after a
+19:29 priest of Israel a priest during the
+19:39 Israelite Exodus journey the grandson of Aaron and son of Eleazar the high priest
+19:47 ha ha the high priests ha ha free Feeny's
+19:58 oh man he gets better it only gets better with time it only gets better with time so you got a high priest named
+20:07 Feeny and now you want to tell me now you want to tell me that he's just named after his owner this is a noble a noble
+20:16 creature who's in captivity with you negro you're in captivity Feeny is in captivity named after a high priest of
+20:25 Israel Kendrick Lamar just said he's an Israelite who's dragging his digs and
+20:30 who is this free Phoenix we're just
+20:36 talking Phineas Phoenix is the only great dragon alive in captivity and
+20:42 America so you mean a five you know in
+20:50 case that didn't exist let me just say I want to say who's Feeny's and try on
+20:59 state Tryon Park Zoo where they still have a dragon or where they have
+21:09 say hello to Phineas now he's a rhino now he's a rhino is this the same rhino
+21:16 [Music]
+21:19 is this to save rhino that they used to start the world ragged fun in 1972 did
+21:27 they use a rhino to start a world dragon fun in 1972 the newly formed world
+21:34 dragon fun use Feeny's as their poster dragon did they use a rhino to raise
+21:40 funds and in 1978 they build a new
+21:44 enclosure for Feeny's really really we
+21:53 just talked to Fort Tryon say hello to Feeny and see if there was
+21:59 no if there was no dragon fund if there
+22:08 was no world dragon fun maybe they can get away with a rhino but because they
+22:16 put a rhino in the picture that lets me know they're covering this [ __ ] up for us there would be no fee Gnaeus the damn
+22:23 rhino I'm just talking Phineas according to the Hebrew Bible Phineas was a priest
+22:31 a priest he's a high priest man get the
+22:39 drop high priest every day's are going to the Book of Joshua Feeny as son of eliezer appears again in
+22:49 the book of Joshua and tribes of Reuben and cat together with the half tribe Manasseh depart to take possession of their lands beyond the Jordan
+22:58 Joshua huh Eleazar rocking with Joshua
+23:02 huh hmm okay okay
+23:12 hmm Phineas Phineas Phineas Phineas Feeny is Phoenix this is getting good
+23:20 this is getting good are you putting it together we putting it together Feeny is this painting captive he's the only
+23:29 great dragon of luck let's go back
+23:38 [Music]
+
+## Chapter 6: Dragon slayers and symbolism (23:44)
+23:44 please at some point you got to say when they talk world Dragon Fund in 1972 and he's
+23:53 traded today on a New York Stock Exchange under TDF and now you have the Templeton dragon fun TDF on a New York Stock Exchange and it just told you he
+24:01 started the world dragon fund in 1972 did they use a rhino
+24:10 say hello to Phineas this is hijack Phineas this is hijack Feeny is he over here talking to hijack Feeny is is he
+24:18 talking to Phineas I'm out of here man I'm out of here let's go yeah we just getting our warm
+24:27 music go on man because we're gonna get back in these cloud forests sometimes
+24:35 you might have to go you know to the Madeira islands why we'll see you'll see we're just surfing the way why is there
+24:45 a green dragon Feeney's in the carnival being portrayed
+25:01 [Music]
+25:31 [Music]
+25:37 [Music]
+25:40 enter the dragon slave this is the energy of the Dragon Slayer
+25:47 here we go
+25:51 [Music]
+25:58 [Music]
+26:30 [Music]
+26:56 okay here comes a duel look at how the story is playing out they're not [ __ ]
+27:05 around they're not [ __ ] around so here's the dragon excuse me the dragon
+27:12 and the dragon slayer so the energy of the dragon slayer they eats the dragon the Ethiopians in Western Europe that
+27:21 are eating the dragon getting life here's the dads and here's their story
+27:36 so the devil can't be the dragon fool with the dragon the Dragons fighting the devil and in
+27:45 Revelations 12 when the dragon is ready to devour the woman's child it's ready to devour the devil Zeus Jupiter being
+27:54 born out of her womb the dragon is slaying the devil because the devil has slayed the dragon
+28:06 [Music]
+28:18 [Applause]
+28:25 [Music]
+28:33 I wish she had more time watch this all
+28:45 night we could watch this all night love to chef candy for that drive you're not man I mean we can't make this up pop GU
+28:53 got some great drop man the remember it's indigenous conduct ah so it's 40 fault man your honor can he prove French
+29:02 got some job I want to get this on the dismount man ought to be beautiful beautiful go get this drive stop what
+29:11 you're doing and get this dry matter of fact I want to get like a couple minutes this is getting about a minute or two
+
+## Chapter 7: Training the next generation (29:18)
+29:18 man we bout to go hard and just press the John we're just getting set up watching the dances we're watching the
+29:25 dances you're on a time my bro Aiki he blueprints and family his family is your pie yup I mean it's beautiful
+29:34 let's get a couple minutes so you can know about these uh these beautiful princesses were training up my skating
+29:56 what my little princesses you're gonna make a video today somebody say online when everyone to encourage our princesses
+30:04 princess to see a little while mom thing
+30:11 watch me let us rejoice and be glad in if we love his face is kind into generosity his strength courage yours
+30:20 law generation they're with me otherwise
+30:25 there we go you're familiar with I was a
+30:35 princess that was a lot so yeah we want to do today is first of all we want to
+30:43 whatever special thing about assuring that we impress upon our children impressed upon our King I'll keep the
+30:52 training our princesses and training want to ensure that they are beating the world
+31:28 are you ready go ahead on how well we
+32:22 give in the chapter six and let my six-year-old me and I promise you okay
+32:35 so that's very important before we do that my four-year-old from coming from
+32:42 proverbs chapter 22 verse training up a
+32:48 child okay baby train up atop here
+32:55 tonight that's right that didn't get monthly love way here you go away you go
+33:04 go ahead that's right it's all about Chinese of our children a little while now we want
+33:14 to get it to the quick let's remember remember family this is all about our children this is not just about the
+33:22 adults not just about us it's about making sure that we need to the same generation okay so what further do we want to jump right on into this and
+33:30 we're going to read divide each chapter six okay we're going to stop it at a couple of places I'm gonna do some commentary
+33:37 but after we do that we're gonna go down and you want okay so then let's dive into this I'm going to turn this over turn the screen a little bit so that my
+33:46 six-year-old my six-year-old princess can also can also all read and put our
+33:55 implicit throughout the segment we're going to allow a four-year-old princess to make sure that she respects the
+34:04 proper setting for the two first sticks so that we can keep in mind what we're trying to do and importance of it
+34:11 okay so princess will you please start the reading everybody in chapter 6
+34:18 starting their personal one and this is a command the laws a right rulings which
+34:25 the law you're allocating has humanity to the zoo in the land which you are passing over to effect so that you feel
+34:35 Hawaii your elephant it guard all his laws and his command but God can man you
+34:42 you and your son and your son and your grandson your turn now let's back up
+34:50 here I want you to reverse to again reverse to good so that you fear Oh while you're le do or not Elohim
+35:00 good God all your powers and his command which I command you you and your son and
+35:09 your grandson all the days of your life
+35:13 as you heard she said that you and your
+35:22 son and your grandson all the days of your life and that your day will be
+35:29 prolonged oh what a Wow you know what I'm talking about do you know what I'm talking about pure water pure water pure
+35:38 water Florida y'all how to die yeah how to die yeah on the die Hebrew Prince train up a
+35:49 child you see what's flowing in the job radio mag this is your drop this is your
+35:55 healing dude this is your water and with that we ready go we waited go we just talking Hawai
+36:09 go subscribe - your honor - hebrew prince the bro is growing every day
+36:14 every day we're just talking hi Wow a
+36:21 highly prominent name is that of a while it was the most ancient name for the creator and it's easily identified from
+36:31 the Hebrew verb meaning to form or to mold or to shape when the Israelites
+36:39 were given yeah why now they put the yard front right we dodged a hijack during the exodus they call it a new
+36:47 name is the i ye new name did your creator need a new name for you or do you have an ancient love song they
+36:57 forgot to get they forgot the old Hawaa hawaai they no longer remembered a while
+37:09 [Music]
+37:13 a wild occur in Iowa they no longer
+37:28 remember in awhile el-hawa names are scattered around the
+37:37 world you see him popping up every ha woo away Allah Allah alright man so much a not to Hebrew
+37:45 Prince you know how to dial a man go go go
+
+## Chapter 8: The fountain of youth legend (37:54)
+37:54 dropping that drop of real time chef candy also drop this link
+38:11 which literally you know I'm saying so you just say anything these are the hips
+38:16 [Music]
+38:17 see buff slaying the dragon you see how he got the dragon like a round like by some type of you know rope see we got
+38:25 the dragon tied down on a rope he's still a green dragon right he's still a green dragon right free Phoenix
+38:33 I'll be talking green dragons we safely the Draco Rex's free Phoenix in
+38:41 captivity today and for trying this is real simple when you get to gets real
+38:50 simple we're simplifying in a real-time who is press to job all that to get to
+38:59 press a job why why let's read this is a great book called Shambhala the fascinating truth behind the myth of
+39:08 shangri-la I have a dragon hit us with this and it's all goes down in the chat
+39:15 room let me tell you some esoteric societies have always been aware of this
+39:20 Gnostic substratum substratum beneath the or detects veneer of history well
+39:28 that's a fancy word of saying Feeney's priest king priest Ella Hayes are thus
+39:37 the Templars were back in the Templars already never pressed John said watch out for those treacherous Templars he
+39:45 wasn't talking about all Templars but the treacherous was because tech presage odd is a Templar presser John is
+39:55 therefore the nucleus of what this Templar is but they're protecting the
+40:00 Holy Grail and who's the Holy Grail who carries the function who carries the
+40:09 function will you go look that up we got it last time putting Holy Grail press to
+40:17 John see what you come up with we came up would be forward to Doc's that the Holy Grail is literally the function
+40:25 of the priest-king whoever is carrying the function of the priest king is the Holy Grail worthy of protecting by the
+40:34 temple of whose order was founded in Palestine or dr. high gentleman here
+40:41 Mary come in 1118 we're known to have believed secretly in the unity of all
+40:49 bloodlines hmm all races and religions the unity okay we're just talking unity right we're talking Israel right we're talking the
+40:57 Holy Grail right and to have practice spiritual techniques and rituals that bear many points of resemblance to ones
+41:04 from Asia so you know this is a Shambhala link that's gonna want to combine all this with the Tibet Tibet India India but we dug on India we know
+41:14 we're in the farthest India so we can build from here we're an impressive John 31 me and got to slow down too much
+41:26 so it is by no means possible at the medieval nightly orders of Europe ambitious to extend the domain of
+41:34 Christendom were aware of and even at certain convert called covert connections with the initiatic center of
+41:43 high Asia for their own religious purposes listen up who is pressed to John Thomas believed so he points out
+41:52 that in 1184 Wolfram von Eschenbach we're about to get the Wolfram von Eschenbach we dropped the book already
+42:00 they have it right here the two Tarot tutorial we also have one called the was
+42:07 that the first of all parts of all the Knights the knight Templar and Parsifal
+42:14 Parsifal is another name where you find press to John because they had two European eyes and put them in this story
+42:22 called parsable or tutorial and sometimes precedent is possible depending on who's riding it sometimes
+42:29 pressure John is like the son of parse award or grandson or nephew so Parsifal
+42:36 is connected to prestige on hip and hip that's also being found in the book to torment a troubled or of knight templar
+42:45 who summoned eyes summarized the Holy Grail Holy Grail is Presta John Legend's
+42:53 in the romance tutorial hinted at the spiritual link between the Holy Grail in Asia described the Grail as they stole
+43:00 right we know more than that but there is a crowd stalled and there is a stone even being mentioned in the Papa book
+43:08 about a stone that they were given by their ancestors right I mean what does that got to do with the Ark of the
+43:16 Covenant and this stone is called Grail was itching Bach Thomas asked speaking of
+43:25 shambhala and the same time I said Tom Ani stone and then meet my sister
+43:33 singers tell the hero Parsa Vall here we go so we got the parsifal book we're gonna get into that and presage on 32
+43:41 carries the sacred cup or stone to Asia to the kingdom of tutorial a priest king
+43:47 a priest king who bears a strong resemblance to the phantom emperor of
+43:55 Asia whom Christians called prestige
+44:07 trust the John plays everywhere and if you're not looking for your priest-king in your play plane if your direction
+44:17 isn't toward your kingdom towards your priest king hi Kim towards the function or the energy of priests
+44:24 cave and what it's really about you think it's in two dimension you think if you just read it off a pain you think they're gonna give it to you in
+44:32 English they're gonna give you a job you might have to keep digging keep digging keep digging like Shambala the mythical
+44:42 kingdom of Prester John was a country full of Marvel's so again this is what they're calling the phantom emperor
+44:51 emperor of the three India's Prester John and who like to Touro live for
+45:01 about five hundred years really you're telling me in a separate
+45:11 book that we never heard of about Shambhala and tutorial in Parsifal you
+45:18 telling me that you're telling me us that Presta John was about five hundred years old
+45:25 and all we gotta do is say did a black
+45:31 man discovered the Fountain of Youth who
+45:39 was pressed adjourned
+45:47 I mean it's a decent question right who
+45:53 is your priest king who has the function
+45:58 the order and how old again oppressor John say he was when he took six baths
+46:07 in the fount of you going into the hole they left about to get that letter again
+46:18 huh not to get that letter oppressor turn huh let's just get it here to account for presser John's age and work
+46:26 around it Robert Silverberg rights in its 1972 book the Rev oppressor John that the legend of the founder pukin
+46:32 Ethiopia the Fountain of Youth why would they eat your dragons do they get
+46:41 younger hold that thought the realm of pressure John that the legend of the Fountain of Youth in Ethiopia was blended in as an
+46:49 interpolation here's the version Jack transcribed from a later from a slightly later manuscript in silver Birds book
+46:58 whosoever whoever drinks of its water living wha-ha-ha-ha-ha three times
+47:08 without eating you got a fast you got a drink of the water three times will have no illness for thirty years and when he
+47:16 has drunk of it he will feel as if he has eaten the finest meat and spices for it is full of a wast grace
+47:23 a person who bathes in this fountain whether he be a hundred or a thousand years old they must have had a thousand
+47:33 year old people right will regain the age of 32
+47:43 know that we the whole tribe we priest-king Prester John is telling you
+47:49 know that the whole tribe we were born and blessed in the womb of our mother how long ago five hundred and sixty two
+47:59 years ago and since then we have bathed in the fountain six times in other words Presta John was letting readers know that by the
+48:07 miracle of the fountain of youth he was five hundred and sixty-two
+48:10 years old and going strong okay
+
+## Chapter 9: Atlantis and the Gobi desert (48:28)
+48:28 Phantom emperor Prester John lived for about 500 in 500 years by the miracle
+48:38 the Fountain of Youth he was 562 years old and going strong Prester John lived
+48:45 for 500 years about know where these dragons got to do anything huh you think you could find any drop that has
+48:54 Prestage on Shambhala dragons and the
+49:01 Knights Templar drop all in one paragraph well let's read it in the book caution bottle of the fascinating truth
+49:10 behind the myth of shangri-la by Victoria LePage royal page 216 two plus
+49:17 one plus six is nine to sixteen times two is four three two we're in the
+49:22 frequency let's get it I said turn the
+49:30 page to sixteen two plus one plus three is nine were in the frequency let's get
+49:36 it like some bottle of the mythical kingdom of prestige I was a country full
+49:44 of Marvel's it was said to lie in the Gobi Desert and to possess a fountain of
+49:54 external youth from which all the inhabitants could drink all the
+50:02 inhabitants could drink know that we
+50:09 were born and blessed in the womb of our mother five hundred and sixty-two years ago and since then we have bathed in the
+50:17 fountain six times and this was body 1100 how many times have they bathe how
+50:24 many times have we Bey
+50:34 fountain of external youth from which all we all the inhabitants could drink thus banishing sickness in old age only
+50:43 the purest souls could live and press to John's land only the purest souls could
+50:51 live and priest-king this land you have to choose up where crime poverty and
+50:59 injustice were unknown a magic mirror a magic mirror enabled the king to observe
+51:08 everything that happened in the world you think it's play play right oh yeah
+51:16 right that sounds like a movie hmm
+51:24 you know they turned everything into movies right because when we did on black ropes it's a historic novel it's a
+51:34 historic novel about these Jesuits doing digging on black robes there is a film on it called black robe do you think
+51:41 it's play play when we dig on black rope oh it seems like a movie right let's get
+51:54 it man that's good only the purest souls could live and press the John's land
+52:03 only the pure souls can live in presage honestly that's good I don't want to go
+52:16 to war right now in Japan I don't want to go to war right now I just wanna I just wanna float man I just want to flow with job because they've been eating our
+52:25 dragons they've been getting life we've been telling you what free Feeney's they got a green dragon you know dancing
+52:34 around Carnivale you're reading these documents like this hard-to-find document right here called press to John and the gypsies
+52:43 David J Namath and Central Michigan University doing drop on what the problem of gypsy prehistoric
+52:50 prehistory between the dye and a newbie and the indus river circuit 81 thousand
+52:56 1400 Wow and you dig you dig you dig
+53:07 bang there is an interesting paragraph
+53:17 written in the 13th century by the English philosopher Roger Bacon now they're going to mention another Bacon Francis Bacon and you tell me what they
+53:25 all have to do with each other bacon huh about some exotic strangers in Western Europe called Ethiopians what
+53:34 you mean there's not just an Ethiopian one placed I mean every all these dark regions are just a generic term for dark
+53:43 people they call it the openings in the Greek the reptile that the Ethiopians in
+53:49 the Greek eat is the dragon the reptile that these Moors in Western Europe are eating is your dragon the Moors and
+53:58 Western Europe are eating your dragon and what happens when the alchemical
+54:04 Dragon Slayer presents your opposite and they slay your our chemical dragon the
+54:13 alchemical serpents lays the alchemical dragon with its opposite the reptile of
+54:19 the Ethiopians Moors of Western Europe
+54:25 eat is the dragon free Phoenix why do they eat fini is why did he eat the
+54:32 dragon for it is well known that wise Ethiopians huh how did they get their wisdom how did they get their intellect
+54:41 how did they get their youth how did the moors of western europe get their
+54:48 intellect wisdom in you it is well known that wise Ethiopians have come to Italy Spain France and England and those
+54:56 countries of the Christian where there are what good flying dragons you still think is play play
+55:09 do you think it's play play 560 two
+55:17 years ago he was 516 YouTube 562 and going struggle they eating it drag is in
+55:27 Western Europe while they're putting their papal bull and on that [ __ ]
+55:36 right here I'm saying and those countries are the Christians where they are a good flying dragons and that by
+55:42 occult Hearts which is magic which they possess they drive the Dragons out of
+55:49 their caves and they have an art of preparing their flesh free Feeney's and
+55:58 they partake of it against accidents of old age against accidents of old age
+56:06 what does that mean that means they get life this is their foul of you by eating
+56:12 you you are the joke on you are you have
+56:22 it all in you already when the most I breathe when you got that breath you
+56:28 have all energy these energies that were created before you by your Creator are
+56:35 here to guard you guide you guard you you go to 1828 Webster dictionary what
+56:43 happens again in case we forgot you look up dragon
+56:48 or you get the whole you know weaned iku then you get the meteor a fiery meteor
+56:56 number three a fierce violet person male or female what a male or female person a
+57:05 man or woman is a dragon a fierce violet one the one you're fighting is fierce
+57:12 and violent and they are a dragon mmm I just want you to sit with that I want
+57:19 you to sit with this definition of a dragon cuz if I said what's a definition would you say person another female that's fierce would you say that would
+57:29 you say a meteor and when you look up Prestidge on or you just put in preston priest will you get a meteor
+57:38 what's a meteor dragon what a fiery
+57:47 shooting meet here they call them stars with the tail right so you telling me Preston priest-king Preston Preston John
+57:56 is also represented as a meteor yes dragon yes because we make when they can
+58:04 it did what create such violence for who the hijack that a collision is set on fire who's getting set on fire by this
+58:12 collision the hijack priest II priest king Preston is a hijack Slayer the dragons are hijack slated which is
+58:20 why your dragons are in captivity today and why we keep saying over and over
+58:28 again man in case you don't get the memo free Feeney's who's in captivity today the last great dragon and why they're
+58:36 dancing around as green dragons because they're doing what they're eating you're dragging these Ethiopians of Western
+58:44 Europe Ethiopia's right have a way of preparing their flesh they drive the Dragons out their cave and have an art
+58:52 of preparing the flesh and they partake of it against accidents of old age they get younger and prolong their lives and
+59:01 make their intellects subtle meaning super-smart beyond all estimation it is not necessary to speculate here that
+59:09 these so-called Ethiopians were in fact ye gypsies gypsies Egypt would do the West European more how to do it Egypt by
+59:19 permission of the Pharaoh right of Maxim it's all the Confederacy but to explain
+59:26 part of the reason why these Egypt seas were well regarded and well treated on their first arrival we can now
+59:34 turn our discussion of priced Prestidge on press to meteor dragon meteor dragon
+59:42 why were these a Gypsys so well regarded by the western european in the 14th century while they're rolling up on you
+59:50 why was Egypt so important to these malls and why were they well regarded and working as a team in a 14th century
+59:59 you better turn your discussion to Prestage on the person the letter and
+1:00:05 the legend we're just talking patriarch
+1:00:13 let's go back man I'll take his play play like Shambhala the mythical kingdom of Prester John was a country full of
+1:00:21 Marvel's it was said to lie what they're calling the Gobi Desert and to possess a fountain of eternal youth a fountain of
+1:00:30 youth and they partake of it against accidents of old age prolong their lives
+1:00:39 so while you have a real fountain of youth they eat you and your dragons to get what younger against accidents of
+1:00:47 old age possess a fountain of youth from
+1:00:54 which all inhabitants could drink thus banishing sickness and old age only the purest souls can live and present ours lands where crime poverty
+1:01:02 and injustice were unknown a magic mirror enabled the king to observe everything that happened in the world
+1:01:08 flying dragons flying dragons Prestidge on flying dragons Prester John flying
+1:01:16 dragons carried men for long distances through the air Prester John's flying
+1:01:27 dragons King David's flying dragons carried men for long distances through the air and a magic ring Lord of the
+1:01:36 Rings Solomon's ring could make them invisible move Solomon
+1:01:43 Prester John Rae a huge tower rose in the middle of the city and there a wonderful magic stone was guarded day
+1:01:53 and night Thomas regards all these legendary ideas from which fetching Bob
+1:01:59 drew so much of his material as hinting at the real existence of this who they're calling Asiatic world center of
+1:02:07 initiation we're talking America and as furnishing elements of the Templar
+1:02:14 secret Gnostic or secret doctrine secret we're only talking prestige on the
+1:02:22 nightly orders that nightly the nightly orders Great Western Enterprise failed
+1:02:29 but the vision live and all and woven to its seductive thread through the revolutionary esoteric discourse of
+1:02:38 later Renaissance and Reformation circles the early 17th century saw the publication of francis bacon bacon bacon
+1:02:47 roger bacon later man wiki reading is
+1:02:54 gonna tell you specifically that you know Roger Bacon was the one giving him the drop in telling them well there's another document that we got in the
+1:03:02 chatroom and man so much drop literally saying that Roger Bacon was the word you know suggesting you know certain breeds
+1:03:09 when you get it to like the bright copper Dragons or the regal dragons the ones that were red bacon was the one
+1:03:18 breeding dragons the reptile Ethiopians eat is the Dragons they get younger who was Prestidge on he was 562 years old
+1:03:27 and going strong Francis Bacon's posthumous work New Atlantis Atlantis is
+1:03:35 in which he set forth his utopia was an allegorical account embodying his conception of the ideal religious and
+1:03:44 scientific society the perfect social state already foreshadowed by the medieval initiate orders and later by the most crucians man you get into some
+1:03:53 deep stuff we start digging on his Atlantis bacon model his idea New Atlantis on
+1:03:59 players Atlantis as a name implies planters Atlantis getting that library
+1:04:08 man pulled his book up called ignosi is Donnelly's Atlantis the answers moving a world and they don't
+1:04:16 show you some drop right away this is presented to the libraries of the University of Toronto is it play play by William G ox Toby let's get it back
+1:04:26 we're just talking to copper the copper dragon now you see it is this is a map of what the profile of Atlantis this is
+1:04:35 the bottom of the ocean I know it's sideways turn your head to the left turn your head to the left this is the bottle the right is the bottom the left is the
+
+## Chapter 10: Mapping the peaks of Atlantis (1:04:43)
+1:04:43 top right you see ocean level bottom of ocean they're mapping the profile of
+1:04:49 Atlantis Wow now focus on me man focus on me man do you see every time it Peaks
+1:04:58 up to the top right here in the Bermudez what's happening with the Bermuda Triangle or the dragon triangle you see
+1:05:05 again where this Atlantis Peaks up to azureus now Atlantis is here right at the bottom of the ocean so-called or the
+1:05:14 waters are just risen so high from this flood right Atlantis see all this is Atlantis all
+1:05:22 this is a part of Atlantis under the water this is the top you see how it peaks at azureus and peaks at madero and
+1:05:30 peaks at the Bermudas these are called islands today those are not just Islands
+1:05:36 they are the top of Atlantis these are the peaks of Atlantis so when the water
+1:05:45 goes down these are just the mountain peaks these are just the tops and lantus is way down here but it's still peaking above the water where and places you
+1:05:54 call islands like Zoras let's go to Azure s in Portugal or beauty of the Atlantic Ocean
+1:06:02 Atlantis Atlantic Azura's remember Ozora speaks three times it's a
+1:06:11 part of Atlantis come on let's get this
+1:06:15 dismount look at his oars man Atlantis
+1:06:25 man look at look at Atlantis this is Atlantis this is Atlantis
+1:06:36 this is Atlantis these are the this is Atlantis these are the peaks the top look at all this land that's about to be
+1:06:44 revealed again man
+1:06:51 Wow this is just the top of Atlantis but
+1:06:58 what they're calling Atlantis after atlas we don't have to call it Atlantis after Atmos do it this is earth and how
+1:07:10 dope is that man look at this just peeking out right just peeking out the
+1:07:18 water right just peeking out so they having a good time and a good time in
+1:07:27 Azores where else does it peak my dairy Metiria let's go to Madeira I looked it
+1:07:37 up here's the images of material what do you see the same damn thing
+1:07:43 this is around Portugal remember The Pillars of Hercules and the gates and all that this is the part that fell but
+1:07:51 this part is still peaking above the water man so you see my door is the same paint beautiful right same thing same
+1:08:02 thing that latches right beautiful right
+1:08:10 so we surfing the wave I mean we're talking the Souris these are the peaks now that where our eyes are open we have
+1:08:17 the profile of Atlantis we can see clearly free feeties remember chef candy dropped
+1:08:27 this book man the new world we got this you know and that cold was cold the
+1:08:32 cloud for series again you know what was
+1:08:41 covert talking about was Cobra pate talking about which means sky being in the language of these people so that's
+1:08:49 not his real name he said my real name was never spoken before and I would not
+1:08:54 utter it now I am the last of my kind
+1:09:02 I am the dragon from the line of dole des dragons the Flyers of the beret nose Mountains
+1:09:10 he looked at beret nose nothing we look at Barbados everything so again Horace Butler got that two letter rule and it's
+1:09:18 true they skip the letters when you take them out instead of bar a nose or bar Beto's nice to be in the end let's go
+1:09:26 mountains in the high country with Pele I said we got Barbados coming up to be
+1:09:35 clear I'm not just any dragon I am the last of my kind I have been transformed I am now a symbol of truth a vessel of
+1:09:42 origin and earth history I am a condor went to the past and future Wow
+1:09:50 free Phoenix what do they say I mean a they gave it a drop before we leave it
+1:09:57 on expedition Acadian green dragon we made I made a stop to see the country's most famous dragon in captivity Feeney's
+1:10:05 Fort Tryon National Fort Tryon Park Zoo in Upper Manhattan his home to Feeny's a 140 year old Acadian green dragon that
+1:10:14 has lived in New York for over a century you know how the Iroquois were hatching dragons in New York we got that love to miss Dean the copper-colored Awakening
+1:10:22 and miss D surf the wave every night live so she's trying to drop on us live
+1:10:29 in 1857 PT Barnum acquired for Katy and green dragon hatchlings which he placed in his American Museum I think all
+1:10:37 museums are covered for dragons that's why they got those big dinosaur bones everywhere those are dragon bones or
+1:10:44 replicas in New York when the museum burned down so he put four green dragons Barnum acquired four Acadian green
+1:10:53 dragon babies or hatchlings when the museum burned down I wonder what happened in 1865 two of the small
+1:11:01 dragons were killed the remaining dragons were taken on tour with Barnum for over a decade do you take his play play in 1888 Barnum
+1:11:09 donated one of the dragons to the London Zoo do you think his play play but it was quickly but it did quickly got sick and died in 1889 the last dragon the
+1:11:18 last dragon you got that glow you got that glow showing up was donated to the
+1:11:26 New York zoo in 1891 upon Barnum's death the name Phoenix man [ __ ] man the Last
+1:11:32 Dragon I am the last of my kind to be clear I'm not just any dragon I'm the last of my kind I've been transformed
+1:11:41 I'm now a symbol of truth a vessel of origin in Earth history I am a con doing to the past and to the future
+1:11:49 I was sitting exile nearly six thousand years ago to live in the unnamed lands until my death
+1:11:57 the Emperor dragon in the Council of Drake's foresaw the rise of the powerful group of humans called the black robes
+1:12:05 so when you go back man I mean even with the plan of the Apes man I mean we drop
+1:12:12 that into chat man the chat is amazing man and you know when you look up Koba implanted the Aves it says he's a barn a
+1:12:19 bull dragon look up Koba planning the Apes it'll say barnable he's a bar table and altered barnable bar in a boat right
+1:12:28 beret knows mountains bar and a boat okay barring a boat Barbados barnable
+
+## Chapter 11: Koba and the black robes (1:12:35)
+1:12:35 Marino's burritos barnable Barbados when we clicked on
+1:12:42 barnable it says he's a pen can't make
+1:12:48 this up okay I made this up
+1:13:16 told by the boat here we got the bonnet
+1:13:18 boat koba we're just talking planning
+1:13:31 aids man you know that's about you already they're getting smarter to other people getting more animalistic right Kobo wasn't altered bondable with a
+1:13:40 strong hatred for humans stemming from years of ablution abuse and neglect he had a scar over his blind left I look
+1:13:47 for and look and looks more feral than the other Apes held at the gene sis
+1:13:55 laboratories love to Aqua Larissa for this she says look at the name of the lavatory it's Genesis laboratories
+1:14:01 Genesis Genesis Genesis jam / sis Genesis alright
+1:14:09 he was liberated from captivity free Feeney's cuz this dragon right here in this book drop my chef candy his name
+1:14:16 Kohlberg that's how we got this drug they called me Koba PI a tie which means
+1:14:26 sky being cold or in a bow huh altered
+1:14:34 barnable click on bondable by the bow is a pan paniscus just stop right there
+1:14:45 they came from the same pan pan pan ah I
+1:14:59 don't mean it's great
+1:15:06 how to find his doggy and you
+1:15:23 Pan who was Prestidge on four three two to trot
+1:15:31 just kidding you just talk about healing Duke also called rocks out here Raja
+1:15:39 Chola maybe a part 33 will get mone strollers
+1:15:43 Prester John the what panier pan Prester
+1:15:52 John the pandan emperor of soley soley husband of Lady Anne of Babylon all
+1:16:02 right this is the excel arts during Babylonian captivity the Israelites father of Solley mud and the XLR King
+1:16:11 David Prester John is the father of Solomon and the XLR King David so it's a family of David's right we're talking
+1:16:20 Prestage on the family of David's eight what pan and you look up Koba or bonny
+1:16:27 bow and you have what pan Koba pan get
+1:16:35 this dismount I'm not just any dragon I was sent into
+1:16:43 exile the rise of the powerful group of humans called the Black Rose chef candy
+1:16:50 just dropped on the Black Rose and in order to protect the sanctity and future of Earth's creatures they instructed me to perform several more teen which is a
+1:17:00 you know I'm saying like a you know whole like health you know we dug on that last time you get it man but in
+1:17:07 other words instead of like you know I'm saying saying that I've been in sin and here's my confessions and saying here's
+1:17:16 my confessions I'm in sin this Sarah Moore teen literally means that you're without sin and because you're without saying all the information is stored
+1:17:25 into your bones look it up in my bones and in my very essence I am now
+1:17:32 preserving this story because he is guilt-free he is hijack free it is an entire chronicle of the earth and a rise
+1:17:41 of humans and also the extinction of the Dragons don't forget
+1:17:50 this mythical kingdom of Prester John has flying dragons carried men for long distances through the air and a magic
+1:17:59 ring could make them invisible we're just talking about freeing Phoenix
+1:18:06 Phoenix the dragon run okay we're talking about these black robes so this
+1:18:17 DNA codes there's DNA codes and this Feeney's huh free Phineas I am 57,000 years old but time is in fact relative for a dragon time is
+1:18:26 similar to that of first time slowing measured gradual and constantly evolving dragons evolved within their own lifetime we adapt to our surroundings
+1:18:33 but we do not breed as other species do our biology is unique our genes are not changed by transmutation from one generation to the next because we do not
+1:18:41 conceive our young but rather we welcome them into life as members of the Jacana order the commencement of duty on no
+1:18:50 matter where from the earth day spa eggs no matter where from the earth they
+1:18:57 spawned no matter where from the earth day spa the sprouting seed of too early
+1:19:05 we just surfing away black robes black royal was first published in 1885 the
+1:19:14 historical novel by brian moore setting new france is Canada new France is Canada America we're talking America in
+1:19:23 the 17th century its central theme is the collision of European and Native American cultures collision soon after
+1:19:31 the first contact First Peoples First Nation peoples historically called the French Jesuit priests black robes the
+1:19:39 French Jesuit priest brought black robes because of their religious habit these are the hijacks what if Feeny is say
+1:19:48 about that aka Koba then he got a dive to highjack of these
+1:19:57 black robes because or de dragons while we just did
+1:20:07 what as or a now we gotta Zorn a huh well some of these black code black roads and powerful group of humans
+1:20:15 caught the Black Rose he's gonna get more into the Black Rose where he goes into the laws conviction sacrifice
+1:20:23 deliverance empathy protection these five laws represent the unbreakable bond and the ultimate commitment of all dragons a treaties with all living
+1:20:33 creatures the earth and the infinite sky why why mother earth and your why I beat
+1:20:42 it out rock with my right hand rock why I beat out the firmament god of the sky mother and father Connor the black robes
+1:20:51 Connor was peering out the window trying to locate and all the streets were empty and he was nowhere inside yeah of course Jenny said seeing the
+1:20:58 world Connors face it says that the black robes were the most powerful the early human societies that they had isolated themselves in the Moreno's mountains which Cabella thought was
+1:21:06 located somewhere in Eastern Europe interesting maybe maybe it says that they disappeared for a thousand years
+1:21:15 and then we emerged all the guy trapped in the caucuses by the Western European Moors you mean when they went to war
+1:21:23 with the Dragons when they went to war with the Dragons the dragon says that the Black Rose protected only their own
+1:21:31 wealth who does that sound like not the earth this eventually led to the humans fighting against themselves over possessions the dragon says that this is
+1:21:39 when avarice was born in the human heart what the dragon said what the dragon said connie said what the dragon said
+1:21:48 Connor said I'm just telling you what it says apparently the black robes purposely purposefully created distrust
+1:21:55 purposefully created distrust among other humans they began turning on each other they also invented beliefs
+1:22:02 invented beliefs invented beliefs inception about powers beyond their knowledge of the earth I don't know what
+1:22:11 this means exactly I guess he means gods so here comes their system Connor was pacing between the wind on
+1:22:19 the door anymore about the black robes it says the Dragons became became a myth and that black robes turned the Dragons
+1:22:27 into dark magic let's get the dismount it says the dragons became myth and the
+1:22:34 black robes turned the Dragons into dark magic which caused the other humans to fear the Dragons fear now you're under a
+1:22:44 fear spell and eventually even the memory of the dragons were considered
+1:22:49 dangerous to the humans on earth so they turned them into dark magic to create a
+1:22:57 fear spell I have a dragon just drop some more man
+1:23:07 on the same bug man left I have a dragon Co beside he had a lot to tell the old chief he rested his head into the grass
+1:23:15 next to East se wha-at see wha who's SC wha let's see his breath was
+1:23:22 warm his massive chest expanded as he breathed like that of the bellows before the fire long before the written histories of human written records of
+1:23:30 human history he stated in an age of prosperity enlightenment there were many dragons like me and see while shivered
+1:23:37 as he adjusted his blanket tightly around his aging shoulders Koba moving closer so Cobras are dragon hi Lynette
+1:23:46 se Hwa his hunky and sey leaned against colbus warm belly the frigid winds deflected off the massive body Thank You
+1:23:55 Koba se Hwa said my kin Kohlberg continued along with all of Earth's
+1:24:02 species witnessed the arrival of the earliest humans into the old world Mike and witnessed the arrival of the first
+1:24:12 humans into the old world the home of my earliest ancestors you're in it America
+1:24:19 and we accepted together we existed together peacefully me my Nagas for
+1:24:27 hundreds of years and joined the Earth's many bountiful splendors in the veil of my home this is until the end of the
+1:24:36 Dragons Koba said sadly what happened to your king they were purged from time Koba said forcefully defeated by a group
+1:24:45 of humans called the black robes the dragon slayers what happened a World War
+1:24:52 one what happened to Nagasaki Nagasaki Hiroshima what happened and now my kind
+1:25:02 the dragon of oh the dragons of old they live only in my memory I am the very last dragon SC wha
+1:25:11 and and soon I will be gone too and I fear that Dragons will remain nothing
+1:25:16 more than old fables and stories we just
+
+## Chapter 12: Angels of presence and conclusion (1:25:23)
+1:25:23 talked in black robes man so get that drop he was talking Jesuit we're just talking the energy they're talking about there's a whole film on it cuz the whole
+1:25:31 film on it let's get this dismount wow
+1:25:39 it's a great link I'm a drive right here called you know I'm saying that dragon
+1:25:46 in the Phoenix in the Bible and script many nations have legends of dragons in Phoenix birds the legends include poor
+1:25:53 trails of their expect of their parents even though dragons of Phoenix birds can no more be seen according to legends
+1:26:02 dragon the Phoenix birds have flight capability or ability the dragons flight ability is not explained European legend
+1:26:09 art shows dragons with wings but Asian dragon heart doesn't show wings Asian art shows clouds and stars stars meteors
+1:26:19 shooting stars when dragons fly in the sky but there is no explanation of how they could fly dragon flight is a
+1:26:26 mystery for dragons were massive animals of enormous size Psalms 104 has a prophetic view of the new earth and
+1:26:34 Dragons will live again one of the Hebrew names for the dragon his Leviathan saw is 104 24 26 love to
+1:26:42 sister Larissa for a wonderful Leviathan drought that we got a while has manifold
+1:26:49 how manifold are your works in wisdom you have made them all the earth is full of your creatures dragons yonder's and
+1:26:57 the sea great why creeping things creeping things in numerable are there living things both small and great their
+1:27:04 gold of ships and Leviathan dragons that you farmed to sport in it good God told Jacob of his success and
+1:27:13 creating the dragons in the creation day of old which confirms many legends can you draw out Leviathan with a fish hook
+1:27:21 or press down its tub with the core can you roll his nose and pierce his childhood I created dragons God created
+1:27:28 dragon so wonderfully that they are involved well to any attack by conventional weapons they are invincible and comment Joe 41 can you feel its skin
+1:27:38 with harpoons or its head with fishing Spears lay hands on it think of the battle you will not do it again any hope
+1:27:45 of capturing it will be disappointed we're not even we're not even the gods overwhelmed at the sight the dragon's sight remember the etymology of Dragon
+1:27:54 is seeing clearly or the deadly plants no one is so fierce as to dare to stir it up dragons are evidently
+1:28:02 uncontrollable and fierce in nature job 41 dragons are strong in answer I would not keep silence concerning its limbs or
+1:28:11 his mighty strength or splendid frame some say Leviathan is a crocodile because it has a crocodiles face who can
+1:28:18 open the doors of its face there is terror all around its teeth man so there's plenty of drag and drop man you
+1:28:25 know saying go get that drop you know again get that book of Jubilees no I mean because breaking down the whole
+1:28:33 seraphim the orders the high orders of angels the first orders of the orders of
+1:28:39 the orders of what to say sanctification all the Angels of
+1:28:48 presents and the angels of sanctification these two great classes he has hidden us to keep the Sabbath
+1:28:55 with him so these two great classes keep the Shabbat with the Creator with you
+1:29:03 angels of presence and sanctification are these the Dragons of presence and the Dragons of some sanctification
+1:29:13 another great drop of a dragon dragons by Aloha in a very beginning of Earth's development before man stepped on her
+1:29:21 surface the Dragons were here the angels were here the Dragons of creation the angels of creation came into the space
+1:29:29 allocated for Gaia or earth and wove the elements of earth air fire earth and water to create the physical plane do
+1:29:38 not mistake these creatures that's being missed for they were real and powerful creative forces they were immensely
+1:29:45 powerful beings and simply through their presence they set in motion the cycles that would later become the weather they
+1:29:55 set in motion the cycles that would eventually become the weather what is it saying Jubilee he's got the angels of presence angels
+1:30:02 of sanctification on the first day right
+1:30:11 he created the heavens which are above earth and the waters not a spirit spirits angels huh which serve before
+1:30:19 him the angels let's just say dragons of presence dragons of sanctification dragons the spirit of fire and thus dragons of the spirit of the winds and
+1:30:27 the Dragons are the spirit of clouds and of the darkness you know the snow and the hell in the air and the hoarfrost
+1:30:33 the Dragons of the winds clouds snow hell they were immensely powerful beings
+1:30:44 and simply through their presence they set in motion the cycles that would later become the weather patterns we
+1:30:51 in snow hell of the earth they spiraled their bodies around and around until the pattern of creation was formed when the
+1:31:00 plane dropped so this whole earth plane dropped in vibration and later times they slept what happened to these
+1:31:08 dragons when they slept when the vibration dropped they became stiff and slept it is as if the dragons created
+1:31:16 the landscape of the hills and mountains so you see all these mountains looking like dragons or heels it is no mistake
+1:31:24 that some of our mountain ranges resemble dragons because they slept and they will wake there are many places on
+1:31:32 this plane where the Dragons still sleep this is the time for them to wake up the Dragons hold in their bodies the code on
+1:31:40 how to ascend planes planes into the fifth dimension there are many places of
+1:31:48 this on this plane we're dragging still asleep but this is the time for them to wakey-wakey wake up the dragons are bridges
+1:31:58 so they are a bridge we're talking high orders of angelic energy that are bridges between above the barrier and
+1:32:07 what between the very high what they're calling starry dimensions but we know it's the unknown to them the unknown
+1:32:14 Quicksilver right dimensions of earthly realms the dress so they're a bridge between the high realms and the earthly
+1:32:22 realm they carry the information the Dragons have the ability to take very high information from the stars or the Creator
+1:32:30 right from above the barrier and anchor it into the matrix so they can come into
+1:32:37 the matrix like was his name and in the matrix your needle and Morpheus and then so they go into the matrix so to give
+1:32:46 what information to help wake the people up right the Dragons have the ability to take very high information and anchor it
+1:32:53 into the matrix of the plane I'll get this job man
+1:33:01 I'll get this Drive much of hi for all your wonderful comments man I had more time i reading buddies wanna put them up here man so y'all know man leaking the
+1:33:10 left frame of the shape or the matter in the spirit we walk the wisdom and the order once again that enemy collectively has perverted our scriptures
+--- END OF TRANSCRIPT ---

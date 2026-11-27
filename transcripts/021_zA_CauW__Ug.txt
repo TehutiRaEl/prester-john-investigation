@@ -1,13 +1,850 @@
 n: 21
-title: kingdrop 2017 | Prester John #20 | Columbus Seeks the "Gran Can" (Prester-Khan) in Farther India
+title: kingdrop 2017 | Prester John #20 | Columbus Seeks the Gran Can (Prester-Khan) in Farther India
 video_id: zA_CauW__Ug
 url: https://www.youtube.com/watch?v=zA_CauW__Ug
-duration_seconds: 6307
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 6307 (1:45:07)
+published: Jan 3, 2017
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 7570
+likes_at_capture: 251
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-27 ~02:59-03:12 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 794 (781 verified from the saved panel PDF + 13 from the live-panel tail read, 2026-11-27 ~02:59-03:12 PST; single browser run, last segment not independently corroborated)
+first_segment: 0:04
+last_segment: 1:44:56
+fetched_date: 2026-11-27
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Skip-navigation repair 2026-11-27: 5 panel line(s) cleaned — YouTube 'Skip navigation' UI tokens stripped, 4 merged segment(s) split, 0 segment(s) whose text the panel print did not render (every split segment's text was present in the print). Split direction per line: text after 'Skip' goes to the following bare timestamp (same-layout precedent #012 1:45:32); #021 38:40 (~390 wpm), 53:35 (~377 wpm) and 1:41:17 (~840 wpm) fail a speech-rate test if kept whole. 1:41:17 is CORROBORATED by the live tail read (tail 1:41:19 text matches the split exactly). 1:01:48 is rate-NEUTRAL (~203 wpm, plausible) — the split follows the bare-timestamp precedent only, recorded as a judgment call. Known limit: the raw layout alone does not discriminate split direction — see PROGRESS.md 2026-11-27.
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/021_zA_CauW__Ug.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 13 segments 1:43:15-1:44:56 from the live-panel tail read (same browser run as the PDF, 2026-11-27 ~02:59-03:12 PST). Tail text verified against the PDF-verified overlap (from 1:40:01): 21/23 exact matches. The 2 diffs are the Skip/navigation merged line at 1:41:17/1:41:19, which the repair splits — the tail's 1:41:19 text matches the split exactly, corroborating the split direction. Seam 1:43:05-1:43:15: one segment may exist in the gap; not invented. GAPS in the caption record: no segment exists at ~1:40:17, ~1:42:14 or ~1:44:01 in either the PDF or the tail read (18s, 18s and 17s jumps); not invented. Last segment NOT independently corroborated by a second browser run.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
+- The browser task quoted no segment count (the panel displays none); its first segment (0:04) and last segment (1:44:56) match this file. The panel print renders only the first ~770 segments, so the tail was captured separately as verbatim text. Counts above are from the PDF + tail.
+
+
+## Chapter 1: Introduction to Prester John (0:04)
+0:04 [Music]
+0:06 Part 20 of the investigation of El Press Dewan.
+0:21 Just take it all in. Whatever you're doing out your day, whether it's going fast or slow, let
+0:27 yourself adjust and just take 10 deep breaths.
+0:33 I mean, even if you make it five, it's going to be beneficial.
+0:38 You can't research all this in the same frequency of your invader. You have to separate.
+0:48 You have to separate from their frequency to put this together.
+0:55 Let's go.
+0:59 All right. We're going to go right into this document.
+1:05 And uh it was so much I wanted to bring to you today getting into a very hot topic that I
+1:13 want to get into. But um I came across this and I just had to drop this first because I know it's going to build a little bit more foundation as we get
+1:21 into part 21 and 22 and who knows where it's going to where it's going to go. We may never end this, you know. We may
+1:28 continue our Press of John series as long as we continue, you know. So, um it's one of those series. It's more than
+1:36 just parts. It's uh it's digging and we've been digging a a tunnel and we see,
+1:44 you know, glimmering hope of a foundational legend of the priest king of the takedown.
+1:54 Now you pull this up, you know, we say is this play play. You see President John's being investigated all over the world, all across the plane. So, you
+2:03 know, we ain't tripping by looking for our ancestor, Prester John.
+2:12 I mean, you know, Ronald Sanders, you know, when you pulled up this link, Lost Tribes, Promised Lands, pulled this up.
+2:19 We're going to get back into it. And of course, Ronald Sanders called President John the last noble image of the Negro.
+2:29 He said your priest king is the last noble image of the negro
+2:36 noble nobility. Negus nagas
+2:45 emper de los abbiscinios ethiopia. We got into the ethiopas. We got into the indas.
+
+## Chapter 2: The geography of the Indias (2:53)
+2:53 We're only talking about the three indas.
+3:09 We're only talking about the three indas. Three indas. This latter concept became a standard one. A standard one.
+3:18 This latter concept became a standard one in the middle ages of the three Indas. One of the indas faced Ethiopia.
+3:27 Remember our riddle. One of the indas faced Ethiopia. India is his indes.
+3:32 According to pseudo abdias, the second one faced Persia and the third occupied the ends of the earth.
+3:43 So which India are you in that occupies what represented to them your invader as the ends of the earth?
+3:54 Did they not just discover the Americas?
+3:58 So, this represents the ends of the earth. It says between the ocean, uh-oh, and the rim of darkness.
+4:10 All right. So, this is all according to someone who's looking from the outside in, not the inside out. The rim of darkness. See, it might be your realm of
+4:18 light and their rim of darkness.
+4:22 The third became especially fruitful for the geographical imagination. The region of untold islands. I mean should I say
+4:30 more? These are the indies the untold islands right in which the plural form
+4:37 India's ethmological ethmologically one of the same as indes. So ethmologically one of the same as indes
+4:45 India. So when we say indas we're just talking about the indes.
+4:50 We're talking about the three indes. is the untold islands remember at the ends of the earth.
+4:55 All right. All right. And again the three Indians among medieval geographers uh but for the most Europeans even learn
+5:03 ones the term covered a vast and distant region of dark skinned people. So the third the term indas or indies only
+5:12 covers even to the learned eur Europeans even to the learn invader.
+5:18 The term covered a vast distant region of dark skinned people. So don't think India is in one place. It's all these
+5:27 terms were general until they made them specific and they only made them specific to cover their illusion to create the illusion. They got you
+5:35 looking for Africa when you're standing in it. You're looking for Libya when you're standing in it. You're looking for Kush when you're standing in it.
+5:45 You're looking for Egypt, you're standing in it.
+5:49 You're looking for Jerusalem. You're standing in it. What is your holy covenant?
+5:56 Oh, they they love their laws and their laws and their laws and their treaties.
+6:01 But what is the holy covenant? What is the covenant between the people, the dark-kinned people in the ends of the
+6:08 earth and the creator of the earth? What is the covenant of the darkkinned
+6:15 people? The Indas, the three Indas, the term covered a vast and distant region of dark-skinned peoples. What is their
+6:22 covenant with the creator culminating in a countless array of islands in one direction and in
+6:32 Ethiopia, the biblical cushion the other, they're saying? So, they still want to put the biblical cushion the other side. That's fine. But guess what?
+6:41 We know that there's a countless array of islands of dark-kinned people and that is referring to the three indas or
+6:49 the further India as you'll see it called and we're only talking about President John. So let's go pull this up.
+6:57 Now I want to take a different uh approach in this one. That's why I wanted to do do this first before we get into another
+7:04 great great topic man. And I'm just going to say it like that. I ain't going to give it away. I gave it away already.
+7:10 So I ain't going to do it twice.
+
+## Chapter 3: Timelines of 16th century (7:14)
+7:14 Chapter six, the influence of Prester John legend in the 16th century. So we kept focusing in the 12th century. So
+7:22 for this part of the investigation, I don't like to be, you know, locked down too much, especially when it comes to timelines. And I want to at least
+7:29 consider the possibility that the Voyic manuscript and all that was, let's say, written in the 15th
+7:38 1500s. We're talking about the 16th century.
+7:43 And then just consider for a second, you know, don't care about the reading right now. Just take a few seconds and
+7:50 consider if Pretor John, either King David,
+7:56 either King Solomon, either a lineage, a lineage of David,
+8:03 a lineage of the rulership of Jerusalem here that Columbus said he's coming to take and seize the holy city here.
+8:11 Can you imagine if that was just conquered in the 1500s?
+8:17 Can you imagine if Jerusalem what if Jerusalem Let me just pose the question since we're in part 20. We're coming to
+8:24 a couple good, you know, we can throw out some good theories now, man. We can throw them out. We can add them in. We can know. We could stand on our circle,
+8:32 man, and and know that we got foundation. When we researched our timelines, when we researched Lebna Dango Dwit, the land of Pretor John, all
+8:41 kind of documents. Now we're getting into another great document out of the University of Toledo.
+8:48 A team of researchers in the University of Toledo put this together. So, let's go. What if
+8:55 we're just talking Preston John in the 16th century, not the 12th century?
+9:03 And if that's the case and we're still connecting the pre John to the Khan and the Wong Khan and the Genghask Khan and
+9:10 the whether he's the uncle or foster father, whatever you want to call it, but we're just talking about the family of Khans, which is just the title of these rulership, these these Wongs.
+9:22 You're going to hear him referred to as even the emperor of China, right? But China is just Asia.
+9:28 And we understand this Asia, Mosa, Kazaria, all that is Asia. Mosaka,
+9:36 Moses, these Asians, these roosts, these Russians. Back to the clan. Ross.
+9:44 So, turn to uh 120, I believe this page is. Yeah. Go to 121.
+9:51 So, let's just imagine for a second that the Pretor John takedown just happened in the 16th century or 1500s.
+9:58 And let's then take it a step further and say that King David himself was just taken out in the 15th century or 16th century in the 1500s.
+10:10 And the least you should be able to connect is that a descendant of King David, a descendant of Solomon was taken out in the farther India.
+10:21 So they gave you a mixed story with this Columbus being lost and looking for India thing. He wasn't looking for India
+10:28 as you know it. He considered the three indas and we're going to get this in this research that Columbus was well aware of the three indas was well aware
+10:37 that he was still looking for a India which is probably why you referred to as Indians
+10:49 because there's three and they're just talking about the what the vast region distant region distant
+10:56 the farther the furthest the third the ends of the earth region of dark-kinned people. Not the one that was close to
+11:04 them, but the one that was in the ends of the earth. They couldn't find him.
+11:08 And how did he affect the 1500s? Let's go. Historians, let's get it bigger.
+11:16 Nice and big for you. Here we go. Here we go. All right.
+11:20 Historians often conclude discussions of the influence of the legend of Prester John with the temporal assumptions about
+11:28 the when or about when the myth sees to be a driving force in European expansion. The myth after all had to end
+11:37 somewhere and typically in typical historioggrapher conjecture usually brings the Prester John legend to a
+11:45 close after contact was definitively established between Portugal and Ethiopia. More importantly though in
+11:52 1492 arrival of Columbus in America often serves as a convenient point of demarcation between medieval
+12:01 perspectives in the early modern world for the general population and even many scholars and typically the postc
+12:08 colombian historical narrative is bare bereft of any discussion of the legend
+12:16 of Prester John. So it's absent postc colombian post Columbus of any discussion of Pretor John. Why is that?
+12:25 So when we start tying President John to Columbus, remember we got it here.
+12:34 [Music]
+12:36 Let's go up a little bit.
+12:38 You know, one of the most interesting lines that we've gotten out of this book so far, the bruh bruh Ronald Sanders kicking.
+12:49 Where we at?
+12:55 Oh man, still a lot of drop to get out of this.
+12:59 We might have to just end uh our last part just with a straight up reading of getting back in this drop right here, man.
+13:11 All right, let's go one more chapter back.
+13:18 This is very important to keep coming back to because it was the one that kind of set it all for us where we say, "Wow,
+13:24 this is this might be uh even bigger than we thought."
+13:31 We got into the end of Crust John. And right quick, since we're in this, let's get this right quick.
+
+## Chapter 4: Human condition of the Negro (13:58)
+13:58 All
+13:59 [Music]
+14:11 right. A true child, a true child of that ka kalis and kohi theological age.
+14:18 Pakeo saw suffering in another in other men as the outward sign of God's contempt for them. And like many other Europeans, he
+14:27 considered blackness to be another such sign. In one particular striking passage, he joins the growing chorus of
+14:34 those who in his day were rejecting the old and relatively humane climate theory of color.
+14:42 So he's rejecting this climate theory, you know, that, you know, you got to be black because you're in a darker climate and you got to be light because you're
+14:50 in a lighter climate. Many of the ancients said that two lands lying east and west of one another would both have
+14:57 the same degrees of the sun and would be in all things alike as to their equal share of the sun. This is true.
+15:04 Such is the variety employed by the majesty of great nature in her work, creative work that we find from
+15:12 experience that the inhabitants of uh Gina Ga Gina Gana are very black. I
+15:22 always I can never say Gana. All right, but Gana are very black. So the inhabitants of Ganaa are very black whereas the inhabitants of the same
+15:31 latitudes beyond the ocean to the west are brown and what they call almost white. Right? Uh these are the inhabitants of Brazil. Now we got into
+15:40 the Roman Brazil connection with uh the brother fire. If any should ever if any should a
+15:48 white because of the many forests which protect them from the sun. I would answer that there are as many as the
+15:55 dense forest in this eastern side. And if they should say that the inhabitants of Ganaa are black because they are
+16:03 naked and the inhabitants of Brazil so-called white they just mean light because they wear clothes. I answered
+16:10 that nature has given them an equal privilege in this for they are all naked as when they were born and and that we
+16:18 may say that the sun affects them equally and now it only remains to know if they are both descended from Adam.
+16:28 All right. So, you know, they're going into this theory of, you know, the sun being hot or cold and all that kind of stuff like that. So, let's go down right
+16:36 here with these examples. We can see the dehumanization of the west African proceeding hand in
+16:45 hand with the demystification of the east and the conccom conccomatant
+16:52 disillusion of the idea of the noble Ethiopian. It is significant moreover that we see Pekco speak of the negro
+17:00 this way in the context of the comparison between him and the new world Indian. Although we have seen the concept of the undifferentiated southerntherly world of black devils.
+17:11 We're going to get into that chapter appearing as late as 1520s. The pig pigafeta's account of Mellin voyage. It
+17:20 is Pekco's view. The unfavorable comparison hinted at both Columbus and Peter Martyr that will come to the four and prevail in the ensuing epic.
+17:31 Whatever the ending is to suffer, he is to emerge gradually as a full-fledged member of the human family. Even when
+17:40 feared and despised, the legacy and experience of the fresh western horizons will work in his favor and his respect.
+17:47 But the human condition of the negro circumscribed with chains of the body and spirit as Africa itself was by the
+17:56 trade routes of European ships was with only occasion and fleeting expectations not to be thought about for some 200 years. The human condition of the Negro.
+18:09 Now let's get into this human condition of the negro. Then we're going to get back on our document. We got a lot to get out of that.
+18:21 [Music]
+18:28 This is a great chapter, you know, if y'all want to get ahead, check out this chapter, Black Devils, cuz it's going to start showing you the demonization, the
+18:36 demonizing, the, you know, what they're calling the demystification of uh, you know, your noble image and
+18:43 what they're calling your past noble image. And that's what I want to get right here right quick.
+18:51 [Music]
+18:59 [Music]
+
+## Chapter 5: Columbus and the great Khan (19:05)
+19:05 All right. First, let's get this.
+19:10 All right. So, you remember this line right here. One of the purposes of the voyage, Columbus, right? So, Columbus brought his Hebrew interpreter. One of the purposes of the voyage, as we have
+19:19 seen, was to find the great con. Now, we're going to get into this right now in the other dock. All right? So, one of the purposes of the voyage, as we have
+19:28 seen, was to find the great con. And Taurus, who was the Hebrew interpreter, was to be the mouthpiece
+19:35 for this encounter, presumably on his on the basis of his Hebrew. Perhaps Columbus and his supporters had decided that the great con reported on by Marco
+19:44 Polo. All right, so we're going to get right into this. Columbus, how he had the records of Marco Polo, how he understood the great Khan was here, and
+19:53 how he even said to uh Isabella and Ferdinand that he was going to report directly to this great con and others
+20:01 might be the Israelite king who dwelt across the river from Press John. Then they get into how they're 10 tribes over
+20:08 here in exile. So you have the Israelite king of the, you know what I'm saying, of Ephraim. Then you have the Israelite
+20:16 king of Judah, which is most likely referring to this pressor John or priest king. So there's two kings over here.
+20:23 And they're calling, you know, these great cons, you know what I'm saying?
+20:26 The great Khan, the great king, the king of Cath, the king of China, the king of Asia, the king of Ethiopia, the dark-skinned regions, the king of the three indies.
+20:38 Columbus and his supporters had decided that the great Khan reported on by Marco Polo and others might be the Israelite king. So one right here, you know,
+20:46 Columbus knew about the king here. He knew that the kingdom of Israel was here.
+20:53 So in the biblical debina civilian when he says he's coming to America to seize the holy city in Mount Zion, he knows the Israelite king is here. It is a takeown of Israel.
+21:06 Many people are going to hijack into this this and this uh you know Morocco this and this was it Morocco before it was the kingdom of the creator.
+21:18 Did the creator give Morocco to the Moors and and this to that and letting tell them to make treaties for their lands and their lat latitudes and
+21:26 longitudes or is this land the land of Shim? Is this land a promised land?
+21:36 And when do we come with these treaties and these other laws and this other constitution of this and constitution of that?
+21:44 Where's the creator's constitution? Who's bending a knee to Baal?
+21:52 Who's in Moab bending knees to Baal but the Moabites? And who are the Moabites today?
+22:00 Uh stay tuned cuz it's going to get good these next few series
+22:18 1492 arrival of Columbus in the Americas often serves as a convenient point of demarcation between medieval perspectives in the early modern world
+22:25 for the general population and even many scholars and typically the postcolian historical narative. ative is bare berd of any discussion of the legend of
+22:34 President John is missing. President John is missing. The traditional interpretation of the legend of President John suggest that European
+22:42 interest in President John precipitously declined in the early 16th century. All right. So a decline happened in the
+22:50 1500s of mentioning Preto John. But there are quite a few examples of the continued faith in the existence of
+22:57 Pretor John that extend into the 17th and 18th centuries.
+23:03 Continued faith in the existence of Pretor John extending into the 16 and 1700s. People, I told you California
+23:12 just got rolled up on in the 1700 by your invader. put together your own timeline and see your takedown was very
+23:20 very recent and King David was very very recent and the Babylonian captivity and the Syrian captivity were very recent
+23:29 compared to these BCs before hijack after hijack. Yet for European explorers and their sponsors, the mere discovery
+23:37 of new lands by Columbus and other voyagers created more questions than the voyage voyages themselves answered.
+
+## Chapter 6: Intellectual challenges (23:45)
+23:45 Jokeim Cooper's thoughtprovoking essay on the intellectual challenges posed by Columbus's expeditions, look it up,
+23:54 addressed the un problem unproatizing attitude exhibited by most Europeans and
+24:02 coming to terms with new lands hither and two hither too unknown flora and
+24:09 fauna and the process of integrating an unprecedented amount of novel information with traditional views of
+24:17 the cosmos. What? So this is all what they wanted to do when they came here.
+24:22 They heard about the flora and the fauna and they wanted to integrate unprecedented amount of novel
+24:28 information with traditional views of the cosmos. Whoa.
+24:34 To the creator's people relevant to the present study. Cooper described a concurrent evolution in the legend of
+24:42 the powerful priest king priest king David who long tantalized Europeans. Now
+24:50 look this is from Cooper still if despite it being withheld from
+24:56 human paradise humans paradise had a place on earth. So if despite it being withheld from humans, paradise had a
+25:04 place on earth, it was likely that neighborhood that neighboring regions did to a certain extent participate in
+25:12 its parad paradisical nature. The whole idea in earthly paradise becomes more concrete as the regions adjoining
+25:20 paradise were linked to the realm of Pretor John the mythical Christian king which of course we got in the previous
+25:28 you know I'm not going to go into it again but netoran means old king renowned for wise counsel we're talking about a wise kings what
+25:36 they're calling netorian Christians so dodge the Christian hijack cuz you're going to keep seeing Christian pop up and we got into what they're calling netor Christians and these are
+25:44 Christians that did not believe that this Jesus or this Christ was God, but that their Christ or their anointed,
+25:52 their Messiah was separate, was a messenger of the creator, not the creator itself. So this new doctrine of these Christians that are coming in
+26:00 saying that, oh Jesus is God, that was never how it rocked and that was never the origin of it. They never made this
+26:08 flesh into man and made this had to make this God and this that. Anything that was flesh was Messiah.
+26:15 There were many Christ in that way of anointed. But when you specifically say Christ, you're talking about the anointed of the Greeks, anointed of the
+26:22 hijack. That which was created to be anointed for them and for their salvation, which means blending you and amalgamating you. So that you don't
+26:30 think tribal. Cuz when you think tribal, they have no salvation. Their only salvation is raising up your tribe,
+26:38 rocking with your tribe. If they don't rock with your tribe, there is no salvation for the anyone outside of the creator's tribe. The creator is tribal and everyone's hiding that from you.
+26:49 Now it's just we're all one. It's all good. I'm a parlay on your land because you can't claim your land because you're not tribal anymore. But America is
+26:57 tribal. You just forgot. And this was your tribe. These were your priests, kings. This was your nature.
+27:05 The whole idea in earthly paradise became more concrete as the regions adjoining paradise were linked to the realm of preser John the mythical netorian Christian king right in central
+27:14 Asia. Central Asia first mentioned in the chronicle auto of freing finished in 1158.
+27:23 1158.
+27:26 Now I don't know if I had this picture up right now. Auto.
+27:30 I was doing this, you know, over here just doing some recon.
+27:38 Yeah, I'll get it later for y'all. There's some great drop out this link.
+27:48 Hopefully I have time to get some of this today. I mean, this one just came out rocking.
+28:07 Oh man, I don't want to get too uh you know me, you know me. But yeah,
+28:16 I might just leave this link and let y'all dig on it.
+28:20 It was something that I wanted to just pull out right quick.
+28:29 [Music]
+28:37 Hey, I may just have to read this whole thing. It's hard to skip any of this. All right.
+28:50 You know those things that just pop out at like 3:00 in the morning. You say, "Man, I'm leave this link up.
+28:56 I know. I just keep passing it. Ah, it's going to get me.
+29:00 All right, let's find this together. It mentioned our trees, you know, kind of it just threw the trees out there and it stopped me. Okay, here we go.
+29:10 Here we go. Here we go.
+29:13 All right, so this is supposed to be All right, we going to get into the Moors and this and this Treaty of Tripoli and all kinds of stuff, man.
+29:21 We're going to get all kinds of stuff, man.
+29:23 It's going uh I don't want to lose. All right. All right. Just so y'all know.
+29:32 All right. So, this is a document called The Wonderful Prodigies of Judgment and Mercy. All right. Old school joint.
+29:40 Uh discovered in near 300 memorable histories containing one dreadful judgments upon atheists, blasphemers,
+29:47 swearers, curse. So, it's all kinds of stuff. I think it's from the 1600s. I want to say it says 1729 right there.
+29:56 Octavo 8th edition. All right. By Robert Burton.
+30:01 And I'm going to jump into, you know, what they're describing. And you know, it's going to be hard to belly flop this cuz it's so much good stuff.
+30:09 As you know, I'm going to belly flop right here. All our merchants and traders that have been
+
+## Chapter 7: The trees of stone (30:17)
+30:17 in Tripoli agree in the confirmation thereof, the Moors report. All right, so these Moors are reporting on something
+30:25 to somebody. All right, that this town was once very populous and fruitful. All right, so we're talking about America.
+30:33 All right. So, this town was once very populous and fruitful as may appear by the trees of stone
+30:43 of several sorts of fruit planted around it. The trees of stone.
+30:51 Can y'all see that?
+30:54 I can't get no bigger. All right, read it. So these moors are reporting that this town was once very populous and
+31:02 fruitful as may appear by the trees of stone. What stone? What? What? What stones, man?
+31:12 We're talking about trees from the silicon era. We're talking about your crystal trees.
+31:19 All the rocks and stuff you see around you are broken off trees, man. Trees of stone.
+31:26 They tore down the street trees to build stone monuments of every sort of fruit planted round
+31:35 about it and in places that retain the forms of gardens and orchids, but the inhabitants being given to all manner of vice and beastly lust.
+31:45 So now that's us. We're just given to all kind of vice and beastly lust, but they're coming over here slaughtering and poisoning us, saying, "Look at you
+31:52 guys. You're you got beastly lust. Kill them all.
+31:57 to the scandal of human nature. God Almighty in a moment stopped all their actions and turned their bodies uh into firm stone. All right. So, you know,
+32:05 it's going to get into all that, but trees of stone, trees of stone, trees of stone, trees of stone, you know, and then it's going to get
+32:13 into their little, you know, mythology around it. But we're going to get into this joint. These are documents that just kind of pop up when we're recounting.
+32:25 So 1600s. So this document, you know what I'm saying? The mythical uh this nestan Christian right in central Asia
+32:34 first mentioned in the chronicle of auto freesling finished in 1158.
+32:39 All right. So check it out. So as time went by, the myth of President John merged with classical tradition of the Ethiopians
+32:48 as one of the happiest of nations, which in turn was supplemented by the biblical story of Queen of Sheba.
+32:59 It's leading right into where we're going. My folk already know it. My folkers already know it. So which in turn, so let's back it up. As time went
+33:08 by, the myth of President John merged with classical tradition of the Ethiopians as one of the happiest of nations. So as time went by,
+33:18 your foundational legend was merged with classical tradition of Ethiopians that they're making up as one of the happiest
+33:27 of nations, which in turn was then supplemented by the biblical story of the Queen of Sheba and the contemporary knowledge of Ethiopians being Christians. So that's contemporary now.
+33:37 But Ethiopians were not Christians.
+33:41 We're talking about nestrians. We're talking about something else. Christians was a hijack Christ. They had to put that on everything.
+33:49 So Queen of Sheba, biblical story, all of that it's saying coming after the foundational legend of Pretor John.
+
+## Chapter 8: Myth and geography merged (34:00)
+34:00 So let's think about this for a second. You got Preston John rocking over here.
+34:03 He is a king. So he says he has 72 kings that pay tribute unto him. He seems to be the emperor east and west.
+34:12 Now this is before the Bible. This is before we got any translation at all of any Bible coming from King James in there.
+34:22 So before that Bible before you were presented with the 1603 was President John was the priest king was King David.
+34:33 Right? Did King David not exist before the Bible? Not the commandments, but the Bible. Right? So, which in turn was
+34:41 supplemented by the biblical story of the Queen of Sheba, which we are going to connect to Sarah Cali. That's another
+34:49 gem we got out Horus Butler's book. Oh, we're going to get the gems and we're going to we're going to put it together like we
+34:56 like you never seen it before. You can't slow down the m the machine, the motion.
+35:02 When the Most High cranks this baby up, we gone, man. We gone. Queen of Sheba, Sarah Cali, Caulifia. You're going to
+35:11 see how Khifia ties into Pre John. Oh boy. The black Madonna
+35:18 and contemporary knowledge of the Ethiopians being Christians. All right.
+35:22 So the whole complex of ideas led to a brief to a belief in existence of a great socalled Christian empire which
+35:31 we're only talking about the kingdom of Israel. They're hijacking as a Christian is empire.
+35:37 So whenever you see Christian Empire just for the sake of our build for the sake of our our wave we're surfing think
+35:44 Israel and they're hijacking that so that they're hiding it. All right. located in
+35:51 a vaguely delimited east. So unlimited east, quote unquote east. This
+36:00 this Cooper couldn't even put east. He had to put it in quotation marks, which means what?
+36:06 Is either it's east or it's not east, right?
+36:10 So if it's east in quotation marks, then it's like me saying quote unquote black.
+36:16 Well, I know it's not black, so I'm putting the quotes quote unquote uh Jewish, quote unquote, you know, Indian, quote
+36:25 unquote East. It means it's not the real East. It means East is a vague term for something that is distant from them, an
+36:33 orient. It's just in the east. It's just out there. Think about it.
+36:42 So this President John predated the biblical story of the Queen of Sheba and
+36:50 the contemporary knowledge contemporary the new knowledge of the Ethiopians being Christians.
+36:57 The whole complex of ideas led to a belief in the existence of a great Christian or Israelite empire located in
+37:04 a vaguely delimited or unlimited so-called east which could easily be referring to the west comprising both
+37:12 India and Ethiopia. Hm. Unlimited east comprising Ethiopia and India.
+37:20 Unlimited east comprising Ethiopia and India.
+37:25 where Columbus and his supporters had decided that the great Khan reported on by Marco Polo and others might be the Israelite king.
+37:35 Oh, who dwelt across the river from Prej H what river?
+37:46 Well, maybe we're just talking about the Saba and remember plays the role of Asherith,
+37:54 the place that must be reached, found, and crossed. At some point, the Euphrates ceased to be simply their
+38:02 Euphrates and became instead, as it sneaked into Edris's vision, simply the river.
+38:16 The Euphrates ceased to be the Euphrates and just became the river.
+38:23 Euphrates is not in one place like the brother Hire Kickman. Go check out Hire's last drop and all the drops he dropped before that.
+38:33 And remember, Euphrates.
+38:40 Euphrates.
+38:42 This is what they're calling a cynica or Mohawk Indian, right?
+38:52 And this Indians over here repping in this 1700s
+39:00 and what they're calling this image of these tap yards grazing by the river Euphrates.
+39:10 The river Euphrates.
+39:17 It says uh uh for he does not picture the animal as he saw it surrounded by onlookers in the
+39:25 white elephant in rather he paints a colorful gocher or gosh of several tapers grazing peacefully in the waters
+39:33 of what is undoubtedly meant to be the Euphrates River in America.
+39:39 Euphrates River in America. This is from the 1700s. This is what they were painting here.
+39:47 The Euphrates River in America. The Euphrates River goes all across the
+39:54 plane. It picks up everywhere. It it connects everything. You have, you know, the Euphrates River
+40:02 called by many, many, many different names.
+40:06 Oh, they all snapped us. They old snapped us. It's all right. We're going to build it back up. They old snap us. We build it back up.
+
+## Chapter 9: Surveying explorer accounts (40:14)
+40:14 All right, we back.
+40:18 So when we hear Euphrates River, y'all just know already
+40:26 the Euphrates River is everywhere. And so we got to, you know, dodge the hijack. We got to overcome all the brainwash. We got to admit that we've
+40:34 been taught lies. You know, our teachers have taught us lies. as we put together about our mythical priest king continue
+40:41 far beyond the 1520 exchange of ambassadors. So we have more of a recent now connection between Columbus and King
+40:50 David that we need to discuss. I mean that's worth discussing.
+40:56 The whole complex of ideas led to a belief in the existence of a great Christian empire located in a vaguely
+41:03 delimited or unlimited east comprising both India and Ethiopia by placing the discoveries of the Americas in the
+41:10 neighborhood of that emperor empire. The chronicers deprive them of their provocative nature at least as long as
+41:18 one was prepared to accept them as newas or new indas in the literal sense.
+41:26 So by placing the Discovery Americas in the neighborhood of that empire, we're talking about the India and Ethiopia,
+41:33 the Chronicles deprive them of the provocative nature, at least as long as one was prepared to accept them of as
+41:40 new Indas or farther Indas or the Third Indas. Let's go. The sudden awareness of Europeans of the Americas did not result
+41:49 in an immediate lifting of any metaphorical veil of classic geography and European explorers continue to hold
+41:56 fast to traditional ideas about the nature of the world and its peoples.
+42:01 Peter Mancall noticed that few Europeans were eager to establish overseas colonies, nor did any information about
+42:08 the new continents quickly reshape the way the Europeans looked at the world around them. Yet gradually these beliefs and attitudes change, including
+42:16 traditional views about the so-called Christian priest, King Netorian, priest, king, Pretor John, King David. Some
+42:25 European writers and explorers continue to place great stock in the legend.
+42:31 Others acknowledge Prester John while diminishing his importance. While some Europeans inhabited or exhibited a
+42:39 blending of Prester John legend with known information about the Mongol cons,
+42:47 a phenomenon I describe as the Prester Khan legend.
+42:53 A phenomenon I describe as the Prester Khan legend. So if this is being, you know, put together by these researchers
+43:01 at the University of Toledo and here we are separately doing research as Drop Nation and we're both
+43:08 putting together a Prester John legend, a Prester Khan legend, Wang Khan, Khan of the Cari. They called us Khan.
+43:19 They called us Mongols. We were hidden in all these titles.
+43:24 A survey of the prominent 16th century or 1500s European travel writers and global explorers provides a significant
+43:33 amount of evidence about the endurance of the legend of Preston John while simultaneously demonstrating the wide varieties of perspectives that Europeans
+43:41 exhibited towards the existence and imminence of a mythical priest king David. This chapter surveys some of the
+43:49 16th century explorer European explorers and writers who un whose understanding of the world showed evidence of the continued influence of Press the John
+43:57 legend. We begin with an individual to whom perhaps the greatest amount of literary and historical attention has been paid in the entire cannon of
+44:06 writings on European expansion. Drum roll please. Crisal Cologne.
+44:12 Crisal. We got to start with Columbus man. Let's start with Columbus's writings about Preston John. What's going on?
+44:19 The 1992 quincenti quincentiary of the first voyage of Christopher Columbus brought with it
+44:27 much needed wave of historaphical reassessments of go
+44:33 explorer and much of the literature was especially critical of Columbus. This of course in stark contrast with the
+44:41 welcome imagined by Samuel Elliot Morrison for the 1892 commemoration of the first Colombian voyages in which the
+44:48 author claimed that the entire west world joined in celebrating the 400th anniversary of 1492.
+44:56 So everyone in the west loved it. We all love being invaded, right? We all love being poisoned and and and and and you
+45:04 know, man, I mean, when you think about the toxic influence that has occurred since
+45:12 this time and how it's going to connect with all these treaties and all these things we're going to get into, wow, do we get overflowed by a black death.
+45:22 And we are not the black people. The black people are the ones spreading death.
+45:28 The high volume of historical works on Columbus that coincided with the Quinton century included a number of texts that
+45:35 reexamine the medieval influences on the world of Will Columbus. Yet little attention has been paid by historians to the influence of the legend of President
+45:43 John on the development of the ideas held by Columbus about the world. This may in part be attributed to the fact that the main destination envisioned by
+45:52 Columbus was the so-called island of Kipango. Kapango and they're calling it a corruption of
+46:00 the world word Japan. Now, if we get into this, no, we got to do our own recon stuff cuz you know, is it is it not? But let's go with it.
+46:10 So, Kabango is a corruption of Japan.
+46:13 This research is saying few versions of the legend of Prester John situated the mythical priest king in close proximity to or in control of the Japanese island.
+46:24 So it is not surprising that connections between President John and Christopher Columbus would be made by scholars.
+46:31 Another difficulty in discerning the extent to which Christopher Columbus was influenced by Preston John is the explorer's original journal has not
+46:40 survived. We are at least one generation removed from the original manuscript.
+46:44 And I wonder why these things don't survive. You know, it's always for a reason. We are at least one generation removed from the original manuscript.
+46:52 And the best sources who use the original document are Ferdinand Cologne, the son of Christopher Christopher Columbus, who used the manuscript in
+47:01 preparing a 1571 biography of his father and Baroleami de Lascas, the Dominican frier, who used the Columbus journal as source material for historias.
+47:11 Thus, modern historians are subject to the edit summaries and biases of two different 17th century writers when attempting to use the journal as a source of information about Columbus.
+
+## Chapter 10: Columbus's library research (47:23)
+47:23 There's another reason why historians have not inquired into the influence of the legendary President John on the thinking of Columbus. It is
+47:31 simply this. The journal Columbus does not contain the words Prester John. Listen up.
+47:36 So Columbus's journal doesn't necessarily contain the words preser John. Why is that?
+47:44 Scholars should not be faulted for failing to find the presence of text that does not exist. However, there is more work involved in making a
+47:51 connection between Prester John and Columbus than simply scanning a printed translation of the journal for keywords
+47:59 like Press to John just titles. To understand how Columbus viewed the world is it is important to consider the books
+48:06 that influenced the Genovves explorers thinking. Morrison noted that Marco Polo's travels and Mandville's
+48:13 travels right the travels of Sir John Mandville were among the texts that Columbus frequently referred. Moseli
+48:21 observed that beheims 1492 globe used many of the same sources as Columbus in
+48:28 the geographia of Patalamy was among the most important works utilized by both men. Other works consulted and annotated
+48:36 by Columbus from his personal library included such texts as ply the elders natural release histori
+48:44 lies the historium umbique gastarum of pious or pas I palism Iago mundday
+48:53 Columbus on the basis of the ba on the basis of the basis of the medieval classical text he consulted clearly was
+49:01 a personal person heavy heavily influence influenced by a world view in which legend and fact are not easily
+49:08 separated. So how are we going to separate your myth? Let's see. Columbus was also influenced by the writings of Florentine cosmographer and
+49:16 mathematician Paulo de Posa Tosskanelli who provided Columbus in a pair of letters with a map instructions for reaching the spice islands and other
+49:25 points in the eastern Asia via a western sea route. Some historians suggest that Columbus carried the letters from
+49:32 Tascanali with him on the first voyage while others do not make this assertation assertion. But it is clear
+49:40 that Columbus preserved the letters as both Lascasus and Fernando Columbus had access to the Tasanali
+49:48 uh missives misives. The letters provide information that is highly reminiscent of the rhetorical or or the rhetoric associated with the Preston John legend.
+49:59 Tuscanelli wrote that when that voyage shall be made, it will be to powerful kingdoms and cities and most noble provinces.
+50:10 Again, Tascanelli wrote that when that voyage when Columbus's voyage shall be made, it will be made to powerful kingdoms.
+50:20 They took down Israel. He said, "I'm coming to conquer the holy city, Mount Zion." I'm going to get it again, man.
+50:28 Powerful kingdoms and cities and most noble provinces. Most noble, Israel.
+50:36 Very rich in all manner of things and great abundance and very necessary to us, such as all sorts of spices, in
+50:43 great quantity, and jewels and greatest abundance. The explorer who undertook the westward journey noted Tuscanelli
+50:52 would meet kings and princes who are very desirous more than ourselves to have intercourse and speech with
+51:01 Christians. All right. So they're thinking these kings here are more desirous than themselves to talk to them of these parts. They want to meet
+51:09 President John in these noble negro images.
+51:16 They want to meet up with President John. They want to see the noble image.
+51:20 They want to see what's being considered your last noble image, negro.
+51:27 They want to see President John again.
+51:31 The kings and princes, these people they think are going to be desirous because a great part of them are Christians. No.
+51:41 No.
+51:44 dodge the hijack this religious affiliation. I mean, this is why they was, you know, really
+51:51 rocking that cross, trying to get these attentions of these people that already had an indigenous symbol.
+51:58 They already understood their true north and their true south and their true east and the true west.
+52:04 They were trying to get the attention of the king of Jerusalem who was at war
+52:12 against other Moors empires, the Medis, the Persians, other Muslims.
+52:20 You know, the Moors themselves tell, you know, in their own history about, oh, these Moors against these Moors or this against that. Professor John can easily
+52:28 be considered a Moore for being great. more. I have more than you. He's great.
+52:39 But not all these great Moors were rocking the same empire or the same order.
+52:46 Some knew that their land like President John. I mean, when you have the Garden of Eden, when you have the fountain of youth,
+52:55 who's going to tell you about longitudes and latitudes and treaties?
+52:59 Are they making treaties for Preston John now?
+53:03 So it seemed that some people were in collusion with the take down of this priest king here even in the 1500s or 1400s or 1300s.
+53:13 All more ain't the same more. All great ain't the same great.
+53:18 You don't have to make treaties for that which is yours.
+53:24 If somebody busting your house, are you going to make a treaty for your bedroom?
+53:28 Are you going to say, "Yeah, take take my house. Take my wife and kids, you know, but give uh, you know, let me do a
+53:35 deal for this bedroom right here." Or do you just make it happen? Either it is or it
+53:42 ain't. Either you got my house or you don't. Either you got my land or you don't. Who's making treaties unless it's not their house?
+53:52 Does the creator give you land in Morocco and land in America?
+53:59 Choose one. Cuz that one world order stuff as if we all come from the same lineage and father and priesthood.
+54:09 That is what I call the black hole. They want you to go back to sleep to forget your tribal roots and forget you're a tribe.
+54:18 Oh, look at this great empire. Look at our laws. But forget our tribe. What tribe are you? Is it Moabitete? Is it Israelite? which Hebrew, which
+54:27 Ethiopian, which Indian, which more?
+54:32 I'm setting it up because we're going to go there. I'm just setting it up. All right.
+54:39 So, this religious affiliation is most certainly in keeping with the Christianity of Pre John, which wasn't Christianity at all. as is Tascanelli's
+54:49 claim that the island of Kapango is most fertile in gold, pearls, and precious stones, and that the inhabitants cover the temples with solid gold.
+54:59 Let's keep going.
+55:02 However, it is in the Library of Columbus that the direct connection between President John and the Explorer
+55:09 can first be made. All right, let's connect President John with Columbus. Let's go.
+
+## Chapter 11: The quest for speech (55:15)
+55:15 Columbus owned a 1577 edition of Marco Polo's travels and the copy owned by Columbus is filled
+55:23 with the explorer's annotations along the running commentary left behind by Columbus in his copy of the travels are two clear references to Prester John in his own handwriting.
+55:35 Both jotting uh both jottings referred to the island mandible described as Sakatra sultra.
+55:45 Now I've never tried to look this a culture up you know
+55:52 and don't forget you Euphrates River in America. All right Euphrates River in America. So you see
+56:00 the actual you know evidence of these paintings of these tipers and this is you know different describing different
+56:10 what they're calling advertisements of the new world and what it says right here America.
+56:25 Where does it say? Here we go.
+56:29 It has been captured with great difficulty and cost in the river Euphrates in America. So there it goes again. River Euphrates in America. Now
+56:38 let me put that Sakatra in Sakatra Island.
+56:55 Y'all want to go to Wikipedia? All right. Spell Sakotra is an island and
+57:03 small archipelago of four islands of the Arabian Sea. They're saying the territory is part of Yemen and
+57:12 subdivision of Adan Aden. Aden Eden Aiden. All right.
+57:19 And it goes into the east of the Horn of Africa Arabian Peninsula.
+57:25 This is what they're calling the island of Sultra. Now, we know it's the three indies and we know we got all that.
+57:31 Now, just for fun, just for fun, cuz I never like to take it at at first length. I'm just going to
+57:40 put America. Do a little cross reference.
+57:48 Whoa. Yemen and Guatanimo prison in paradise.
+57:52 It's a culture. a small island in the Indian Ocean.
+58:03 [Music]
+58:08 All right. So, they're going to stick with Yemen on us. They're going to stick with Yemen. All right. So, keep that in mind. We're going to come back to it.
+58:15 We're going to get more into that Satra.
+58:17 and Columbus took seriously the presence believed to be there the enigmatic enigmatic Prester John.
+58:25 The diary entry made by Columbus in the journal October 21st 1492 includes a reference to one of his staged goals
+58:33 stated goals in the following passage Columbus discussed the nature of a particular duty prescribed to him by
+58:40 Ferdinand and Isabella. Listen up. This is from Columbbo Christo Cologne.
+58:47 I intended to search the island until I had speech with the king.
+58:54 I mean, we're just getting started here, y'all. Which king?
+58:58 The same priest king we've been talking about. I intended to search the island until I had speech with the king, says
+59:06 Columbus, and seeing whether he had the gold of which I had heard.
+59:15 I shall then shape a course for another much larger island, which I believe to be Kapango,
+59:23 Japan. Right. Possibly. Judging from the signs made by the Indians, I bring with me, they call it Cuba. Whoa.
+59:34 How do we go from Japan to Cuba? That's why I said dodge the hijack.
+59:42 So, we going to hear Cuba. Let's go. And they say that there are many ships and many skillful sailors there beyond this island. There's another called Bosio.
+59:51 Bosio, which they also say is very large, and others we shall see as we pass lying between. according as I
+59:58 obtain tidings of gold and spices I shall so I'm going to take tidings of gold and spices I shall settle what
+1:00:06 shall be done I am still resolved to go to the mainland South America
+1:00:13 and the city of Gusay in China they say and to deliver now look they're they're
+1:00:21 putting China in they put Japan in Columbus didn't say China or Japan so when you parenthesis they're putting it there. All right?
+1:00:31 Just like they say cafe a and then they've put China but last time we got that cafe a was also referred to as Cuba.
+1:00:38 So most of this could still be just talking about South America and the islands around South America. So when you see the parenthesis don't trip and to deliver the letters of your highness
+1:00:47 to the great con requesting a reply and returning with it. So he's expecting to go to, you know what I'm saying? Find
+1:00:56 have speech with this king to deliver the letters of your highness to the great Khan.
+1:01:03 C A N K A N K H A N requesting a reply and returning with it.
+1:01:10 Reply from what? Give me all your Columbus in the journey journal entry referred to the great Khan the emperor
+1:01:19 he believed controlled cafe China gapango Japan they're saying China and Japan are
+1:01:28 both in parenthesis so we could just just be talking about Cuba and the islands around Cuba on the surface this this reference might
+1:01:37 simply be dis dismissed as an outdated illusion to the Mongol Khans who ruled China during the UN dynasty.
+1:01:48 However, given the considerable reliance by Columbus upon
+1:01:56 Marco Polo's travel, we might also conjecture that this passage is an example of the Prester Khan hypothesis.
+1:02:04 Prester Khan hypothesis discussed earlier in this dissertation. It is indeed possible that Columbus considered
+1:02:11 the kingdom of Prester John to have been subsumed by or in the state of subordination to the imagined emperor of
+1:02:19 the great con. Or it is also possible, of course, since they're just jumping on a theory. They just have an hypothesis, right? So, we can add to their
+1:02:28 hypothesis since they don't know that Columbus considered the kingdom of Pretor John to be that of the great Khan.
+1:02:39 Now you remember how we got the Israelite king living across the river from Pretor John. So that's a theory that they have that there's an Israelite
+1:02:47 king here and then Pretor John was also here. But we have related Lebna Dango Dwit. We have known you know they're not
+1:02:54 saying that this Pretor John is also called David, King David. They haven't added in the timeline. So, we have research that they just haven't, you
+1:03:02 know, avenues they just haven't um, you know, gone on. And we're researching the avenues that they've gone that we haven't gone to yet. So, now we're in
+1:03:09 the 15th century. We're not in the 12th century, excuse me, the 16th century. We're in the 1500s.
+1:03:21 And we're just talking about your man, my man. Yo, King, President John,
+1:03:28 and we're staying in this document, y'all. Let's go. We're gonna get a lot of it. A lot of it. Big chunk. Big chunk.
+
+## Chapter 12: Vasco da Gama's mission (1:03:36)
+1:03:36 So, it is possible that Columbus considered the kingdom of President John to have been subsumed or in the state of subordination to this imagined empire of
+1:03:43 the great Khan. Or it was the empire of the great Khan. And this was the emp this was the emperor
+1:03:51 emperad emperor de los a abviscenios Ethiopia the ethiopia here and there of the west
+1:04:00 and the east another passage from the journal shares even more similarities to the lands
+1:04:08 believed to be controlled by prester john ah see controlled by pressor john so subordination to the imagined empire
+1:04:16 emp empire of the great con. We're just talking about President John's land just like the uh travels of Sir John Manderville.
+1:04:26 The admiral or Columbus says that all the people he has hither to met have very great fear of those of Caniba or Canea.
+1:04:37 All right, we heard about the cannibals where they're calling cannibals. There's different reasons why they might have been called cannibals. Either they were really cannibals or that was just the
+1:04:44 savagery put on them. And all of us weren't called cannibals. So certain people might have been maneater maneaters which it even says in John uh
+1:04:53 travels to Sir John Mandville that they were islands of cannibals.
+1:04:58 They affirmed that they live in the island Bohill which must be very large according to all accounts. The admirable
+1:05:06 the admiral Columbus understood that those of come to take people from their homes.
+1:05:13 the being the be being very cowardly and without knowledge of arms. For these cause for this cause it appears that
+1:05:21 these Indians do not settle on the sea coast owing to be owing to be near the land of Canada. So they they don't want
+1:05:30 to be around the sea coast because they're near these islands of these cannibal. According to this, when the natives who were on board saw a course
+1:05:38 shape for that land, they feared to speak cuz they knew to stay away from certain places. I mean, hey, thinking
+1:05:45 they were going to be eaten. Cannibals eaten. Nor could they rid themselves of
+1:05:52 the fear. They declared that the cannibis cannib
+1:05:59 faces. The admiral thought they lied and was inclined to believe that it was people from the dominions of the great Khan who took them into captivity.
+1:06:10 So perhaps these weren't cannibals per se, but just people being, you know, feared as such, you know, uh, from the
+1:06:20 means of the great kind. Who know? Who knows? Who knows, man?
+1:06:24 The references to the very large island that the natives called Bajillo can be directly traced to the letter of Tascanelli who describes Bajillo as a
+1:06:32 thriving port in Cath. All right, we're talking about Tartar. We're talking about Cay. We're talking about the land of Preston John.
+1:06:52 We're talking Tataria.
+1:06:57 Now here it's called Tataria and wherever the TARDIS was where the Tatari now we heard South America you know we
+1:07:05 see the South America connection also to Tatari.
+1:07:15 They have well they have Azeroth here and Archon but we have all that over here in our maps as well. So,
+1:07:21 you know,
+1:07:34 [Music]
+1:07:37 these are just different images of these maps. So this Tataria all so
+1:07:48 you like maps like me, you know, but of course they're just mapping out the traditional, you know,
+1:07:57 so-called Africa Libya situation and we got Cth and Tataria and all that stuff even the Roman artifacts and all
+1:08:05 that happening around earlier uh you know 11th century 12th century in South
+1:08:11 America all that stuff. So, you know, we're going to dig on it.
+1:08:19 Columbus believed that the long saw terrestrial paradise would necessarily be located in precise
+1:08:28 and perfect antipotal balance with Jerusalem. On his third voyage, Columbus also speculated that he might have
+1:08:35 located this terrestrial paradise. One wonders if the inclusion of these fantastic creatures is an example of
+1:08:43 Columbus looking for and finding evidence to support the fantastic world he had been conditioned to believe was the world of the three indas.
+1:08:54 The three indas again like it's the first time you have one India facing what?
+1:09:07 Persian you have one India facing what? Let's get it quickly.
+1:09:20 [Music]
+1:09:22 No more oh snapping me trying to jam us up, but we always find our way through the
+1:09:29 old snaps over here. All right, so let's go.
+1:09:37 [Music]
+1:09:41 Vibe out. Vibe out. It's just it's just a drop, you know. It's nothing for you to, you know, be too frantic about learning.
+1:09:50 You know, this is just a continuation.
+1:09:52 It's just a process. And you know, we are coming to
+1:09:58 [Music]
+1:10:00 quite the uh build here, man. And we're understanding that finding the keys to this priest king is
+1:10:08 unlocking the keys to us. Again, one of the three indas face Ethiopia according to Suda Abdias. The second faced Persia
+1:10:16 and the third occupied the ends of the earth between the ocean and the realm of darkness. The third became especially fruitful for the geographical
+1:10:24 imagination, the region of untold islands. So this third India became especially fruitful for the geographical
+1:10:31 imagination. The region of the untold islands of which the plural India ethmologically one of the same as Indies. Untold islands. A vast and distant region. Vast and distant region.
+1:10:42 Even to the learn Ethiopians is a vast and distant region of dark-kinned people. That's it. A vast and distant region of dark- kinned people. That's it.
+1:10:54 The fantastic world. All right. One one wonders if the inclusion of these fantastic creatures is any is an example
+1:11:02 of Columbus looking for and finding evidence to support the fantastic world he had been conditioned to believe was
+1:11:09 the world of the three Indians. So when they say he was looking for India he got lost, he knew that there were three. So stop it.
+1:11:20 He's looking for the king, not the sultan. Not the sultan.
+1:11:29 Not the sultan behind all these treaties and everyone paying homage to the sultan and all this, you know, hijack that's
+1:11:36 going on here. This colonies. See, we were colonized already.
+1:11:43 If this is called Morocco and that's called Morocco, then they colonized us already. These Moabites, we have a priest. We have a king.
+1:11:55 [Music]
+1:11:59 So, who's colonizing you? Who's making treaties to take down your priest king?
+1:12:03 Who what other moors took down these moors? These greats.
+1:12:12 What other moors took down these moors?
+1:12:18 When the Columbus began his momentous 1492 voyage, he possessed a vague notion of traveling in the westerly direction to reach part of the fabled Indies.
+1:12:29 Indies indies. The three indies. The Genovese Explorer.
+1:12:35 Not bad. You know, I'll be getting excited. I'll be getting excited.
+1:12:40 [Music]
+1:12:42 So, this Genovese Explorer wrote of the great kind. So Columbus wrote of the great Khan. He might not have said
+1:12:51 Prester John, but he's referring to the great Khan that he hoped to encounter going in the westerly direction. And he
+1:12:59 was likely to have believed that anything was possible in the Indies, even meeting the fabled Prester John,
+1:13:08 the King David, who they're calling a Christian.
+1:13:13 He's just rocking order. While determining the exact motivation and thoughts of Columbus is impossible given the the generation lost between sources
+1:13:22 and the fact that Columbus composed his journal of the return trip, it is safe to say that the kingdom of President John was within the realm of possibilities Columbus must have
+1:13:30 considered as he figuratively and literally ventured into previous unchartered waters. That's when the voyages of Vasco de Gama very important.
+
+## Chapter 13: Tribal heritage and titles (1:13:39)
+1:13:39 Check that out. Unlike the previous example of Columbus, the study of the influence of President John on the expeditions of Vasco de Gama requires
+1:13:46 less effort to discern. The story first voyages of Vasco de Gama to India 1497 and 999 needs little rehashing in this
+1:13:55 study and oftism attributed to Ghana to Gama. We came to
+1:14:01 seek Christians and spices, right? They came to seek these Christians
+1:14:09 and their gold papom that verse is put these Sarah sins into perpetual slavery.
+1:14:17 Take their kingdoms, take their duties, their principalities, take everything they have and give it all to the successors of the invader.
+1:14:27 Doctrine of discovery, manifest destiny, they called it.
+1:14:33 We came to see Christians and spices underscores the underscores the multiple Portuguese motivations in
+1:14:40 overseas exploration, expansion, exploitation. While retero attributed to Ghana is at least one degree of
+1:14:48 separation removed from the explorer's hand. These there seems to be little doubt that the document reflects at least the sentiments of Vasco de Gama
+1:14:55 and his patrons in Lisbon including in the religious motivations of GMA was a prescription by Emanuel the first of
+1:15:02 Portuguese of Portugal to make contact with Preston John. So everybody wanted to make contact with the priest king and
+1:15:09 I ask you who is your priest king? Who is he?
+1:15:15 Why is everybody hiding him? Why has everybody got the history even the treaties but no one mentions your priest king? The Rotero depicted the first
+1:15:24 voyage of Oscar de Gama initially mentions the kingdom of Pretor John as his Portugal vessels reach what is
+1:15:32 modernday Mosmb beek. GMA learned from Swahili some Swahili merchants on the coast of Mosmb beek the possible
+1:15:39 location of Pretor John in the following passage from the Rotero Gama from the Rotiro Gama described the point at which
+1:15:48 he receives clues as to the possibility of contact with the mighty Prester John's kingdom.
+1:15:55 We were told, moreover, that President John resided not far from this place, that he held many cities along the
+1:16:03 coast, and that the inhabitants of those cities were great merchants and owned big ships. The residents of Pretor John
+1:16:11 was said to be far in the interior, and could be reached only on the back of camels.
+1:16:19 These moors had also brought hither two Christian captives from India. Whoa.
+1:16:34 I told you we going to have to go there.
+1:16:36 I'm going to keep going cuz I want to get, you know, as much of this document as possible. We're going to make our dismount soon. So, but check it. So, we
+1:16:43 were told by Columbus. So, this is uh Gamma speaking. Gamma. We were told, moreover, that the President John resided not far from this place, and
+1:16:52 that he held many cities along the coast, and that his inhabitants of those cities were great merchants and own great big ships. The residents of Press John was said to be far in the far in
+1:17:01 the interior and could be reached only on the back of camels.
+1:17:06 And just in case you didn't know who GMA was talking to, who was g who was giving GMA the drop, he says these Moors had
+1:17:12 also hither two Christian captives from India. This information and many others which we heard from who? The Moors.
+1:17:23 So these Moors had two Christian captives from India. Do you think they were white Christian captives from India
+1:17:30 or do you think they were Netorian Israelite captives from India? I'll let you decide.
+1:17:39 Were they just some, you know, white Christians rocking Christianity in India? Or were these also people from
+1:17:47 the NDS dark-kinned people that they were referring to in this document as Christian to relate
+1:17:54 Preston John's people to them? They think President John's a Christian, but these people also have Christian captives. President John's the emperor
+1:18:02 of the three indies. He's the emperor of the three indas. And these people have captives from India.
+1:18:09 So now you're going to research and realize that President John was against these Moors.
+1:18:14 And even the Moors talk about other Moors being, you know, having an internal situation between one kingdom of Moors and another kingdom of Moors.
+1:18:24 All Israelites are Moors, but not all Moors are from the same father. And this has been the back and forth.
+1:18:31 This is a family affair going on here.
+1:18:34 Who's protected under these treaties and laws? Not the typical negro coming from these lineage of this King David. But
+1:18:42 those Moabites and those that are under that banner are protected under these treaties because these are the treaties
+1:18:50 done against you to take down your priest king here. Which is why you never heard about him even from your melanated brothers.
+1:18:59 Cuz not all of us rocked together and the kingdom that was taken down wasn't theirs.
+1:19:05 They hijacked it and claimed it was theirs. They didn't have the fountain of youth.
+1:19:12 They weren't located near the terrestrial paradise.
+1:19:19 But they hijack it all under the general term of more great this information and many others which
+1:19:26 we heard rendered us so happy that we cried with joy and prayed God to grant us health so that we might behold what
+1:19:35 we so much desire. Okay, now let's go real quick. Real quick.
+1:19:44 Since they all stab me, I got to do this extra fast. Find this link here.
+1:19:53 Let's try this one.
+1:20:08 All right. You've seen this lick before.
+1:20:10 Imperati blog spot. You've seen Lady Andros before.
+1:20:17 You know how that's connecting to the family, the kings of Jerusalem, the the Andrews. But let's go. Let's go.
+1:20:30 Let's go. Let's go. Let's go. Let's go. Let's go. Let's go. Let's go.
+1:20:41 And we're going to get into this St. Maurice. I mean, just look at the swag of St.
+1:20:48 Maurice for a second when you see what was taken down.
+1:20:58 Let's look at the swag of St. Maurice for a second and we're going to get get into this. Amadas Andrus. His name is
+1:21:06 Amadas Andrus. He was kned and called St. Maurice and more just means great.
+1:21:13 He was kned as is great.
+1:21:20 H when you got so much dropped it's hard to slow down. So we're going to get into this more.
+1:21:26 Right. M O R E. What's the difference between this m o r e? We're going to get into these crosses and how you see certain crosses on things and they call
+1:21:36 certain crosses the Jerusalem cross or the this cross or the that cross. All right. More, right? Spelling variations.
+1:21:44 Moret. Moret. Moray. Moray. More. More.
+1:21:48 More. But not all more is the same. And that's what we're talking about. We get into andros.
+1:21:57 Andros. Andrew Andrews family crest
+1:22:11 Andros the ancient picture Scottish name Andros comes from the baptism name Andrew which in Greek means manly. So we
+1:22:18 got all that with the say patron saints spelling v v v v v v v v v v v v v v v v
+1:22:28 v v v v v v v v v v v v v v v v v v v v v v v v variations are commonly uh among Scottish names. So we're going to get into this English thing. You know, I'm trying to keep it fresh for y'all cuz it's all going to play. Andrew, Andrews,
+1:22:36 Macandrew, all that. First found in Cathus or Cafe. We're going to keep hearing about this cafe. Cafe. First
+1:22:44 found in Cathnes. This family was strongly associated with clan Ross. It was originally known as Clan Seol Andrea.
+1:22:52 All right. Chief of the clan rendered homage uh King Edward first of England 1296. So we're going to see all these Jacobite rising and how it was going down there. We heard about these picss.
+1:23:03 Now the more the more m o e right you see on this family crest here and down
+1:23:11 here it says more m o r e. It doesn't say M O R. There's, you know, these little differences are very important.
+1:23:18 The more I want more gold. I have more gold. I have more energy. The Moore surname in Scotland is thought to have
+1:23:26 been a topographic name for someone who resided near a moore or heath. So if you're near Moors, you're a Moore. In
+1:23:35 Gaelic, Moore, M O R, means great or big. Therefore, a scribe may have mistaken the adjective more m o r
+1:23:44 greater or big as a surname more m o r e or mure m u iir. This may explain the
+1:23:52 occurrence of the surname mure or a variant in northern Scotland. The name mure would seem out of place in that region because it holds a meaning of
+1:24:01 living by a moore or heath, not the typical landscape of the highlands.
+1:24:08 to where you're going to talk about all these different variations. So, it could mean that you live nearer more. It could just mean greater or big, all these
+1:24:15 things. But the scribes may have mistaken the adjective more, meaning greater or big, as a surname. So, they
+1:24:22 will put more on everybody's crest that is great or big, or that's being labeled M O R, more, great, big. All right, let's get back to it.
+1:24:34 So, other these moors had also brought hither. So some moors relate directly to Moab. Some moors relate to certain other tribes. Which tribe are you? All right.
+1:24:44 What is your daddy? Who's your daddy?
+1:24:46 What's your inheritance? What did the creator give you as a inheritance?
+1:24:54 Let's skip down a little bit.
+1:25:04 I got to do a belly flop just to cover exactly what I want to cover at this point.
+
+## Chapter 14: The cross and the Nile (1:25:13)
+1:25:13 Belly flop. Belly flop. Okay, here we go.
+1:25:20 So, Arasto's work introduces Preston John as a character named Cinnipole.
+1:25:27 Okay, so we have a new name, Cineipo. You know, I'm just going to put it over here. I'm not going to do too
+1:25:35 much with it. I'm just going to put it over to the side cuz I've never heard that.
+1:25:41 You know, nothing even comes up when you put that stuff, man. But maybe if I just put press the John next to it, send it po.
+1:25:51 All right.
+1:25:55 Uhhuh. All right. So, I'm I'm going to leave that there cuz I got to research it and that's going to be another part probably. All right. So,
+1:26:04 uh so Aras Sto's work introduces President John as a character named Cinnipo described as an emperor who welds the cross instead of the scepter.
+1:26:14 The cross. Which cross? Remember, there are crosses. There are crosses.
+1:26:35 here are crosses. All right. So, you got this Jerusalem cross here. You got the S St. Andrews cross, right? You got the
+1:26:42 one that's on the uh what's the crest that we just dug up here?
+1:26:52 right here. You got this cross, right?
+1:26:55 They're calling this one here the
+1:27:08 calling this one here the St. Andrews cross. So, this is Andros's own situation.
+1:27:16 All right. Then you got the Passion Jesus cross thing. Then you got the patriarchal cross. Then you got the Templar cross. So, we're going to get into the Templars next. The Jerusalem cross. Let's go.
+1:27:27 So, which one? Right. Don't be rousled and dazzled, man, by the brainwash. We got to get into this thing ourselves.
+1:27:34 Describe the emperor President John who wills a cross. The cross instead of a scepter. Okay. The kingdom of this literary vision of the mythical press of
+1:27:42 John according to aristo teams with people and cities of we and wealth stretched from here in in in parenthesis
+1:27:51 Nubia but they didn't say Nubia they just said here to the mouth of the red sea the vast riches of President John as
+1:27:58 described in Orlando fieros far exceeded the comparatively meager wealth of any
+1:28:05 of his European contemporaries everybody's wealth comped compared to this priest king was considered meager
+1:28:15 which is in keeping with the general 16th century European understanding of the legendary priest king. It is following in this following patches
+1:28:22 arises provides readers with a tantalizing sketch of the dazzling court of Pretor John the castle in which the which the Ethiopian the dark skinned
+1:28:32 king right sovereign resided was an in opulence far in excess of extren chains
+1:28:39 of the draw bridges and gates every hinge and bolt from top to bottom indeed everything for which we use
+1:28:48 iron here was made of gold. Everything that we use iron, they make up gold.
+1:28:54 Even though this finest metal was in such abundance, it was not disdain. The great loia lagas of the royal palace
+1:29:03 consisted of arcades and limpid crystals, ruby, emeralds, sapphires, and topaz spatially out space out
+1:29:11 proportionally provided a glittering fry of phrase of red and white and green and blue and yellow beneath the fine
+1:29:19 ceilings. Aristo's Presto John was not merely a king of great personal wealth.
+1:29:23 Though the kingdom of Prej depicted in Orlando Furiso was a region containing products of significant interest to
+1:29:32 European merchants in their financers and aristrials did not fail to provide enticing details of the commodities that could be obtained there. In the
+1:29:39 following passage aristri presented readers with a glimpse of the commercial potential commercial potential of the
+1:29:46 kingdom of President John. Balsom originated here. Balsam originated here.
+1:29:51 Jerusalem never had remote such an abundance. Ah, or did it or does it?
+1:29:58 From here derives the musk that we import. And from here to the amber sent to the bartered on the sent to be bartered on the shores. From here in
+1:30:06 fact come the very things that are so costly in our lands. President John according to Eistro was a particularly
+1:30:14 powerful ruler. in the narrative notes that of all the kings of Ethiopia there ever were, he was the richest and most
+1:30:22 powerful of all the kings of Ethiopia, he was the richest and most powerful. The narrative of Orlando Feru indicates that even the
+1:30:30 Sultan, the king of Egypt pays tribute to Prester John. Wait, just wait.
+1:30:42 Even the Sultan. So even you know whatever Muhammad we're talking about here.
+1:30:49 Oh, we're gonna connect all this Muhammad, we're gonna we're going to connect the Muhammad. We're going to connect the
+1:30:57 Baffomet. We're going to connect Moab and Beal and the Moabites and what they actually worship and what's really going on here.
+1:31:07 Let's go. Let's get our dismount. So the king of Egypt. All right. Of course, we're in the furthest Ethiopia. Egypt is here. Even Horus Butler told you that.
+1:31:16 And they have a sultan and even their sultan.
+1:31:20 So who's the Egyptian sultan? Who's rock who's rocking the so-called Muslim Islam here? The colonies of Morocco. Islam.
+1:31:28 Islam on top of the creator's turf.
+1:31:32 Who's rocking Islam and turning America into Islam? Who's turning America into Morocco?
+1:31:42 Whose law should we be keeping? Moroccan law or the creator's law?
+1:31:47 And who's the sultan who's also called the king of Egypt?
+1:31:53 Now, we heard this Mansam Musa Press John connection. We heard Mansam Musa described as an Africanized Presto John.
+1:32:01 Are these two different people? Is is this is Musa the Sultan? I mean, are we having, you know, two strong, you know,
+1:32:09 melanated situations happening? But according to the narrative of Orlando Furiosa indicates that even the Sultan, the king of Egypt pays tribute to
+1:32:18 President John. Pays tribute to King David. Even the Sultan, President John got the fountain of
+1:32:26 youth, man. King Solomon got the fountain of youth, man. One of the reasons for the g geopolitical power of President John according to aricio was
+1:32:35 that the legendary priest king priest king possess the ability to divert the now from its natural course and flow in
+1:32:42 a new bed. Wait, this priest king
+1:32:49 El Prris Dewan, Emperor Deas Abiscinos, emperor of Ethiopia, all the enth Ethiopia, emperor of the three indas,
+1:32:58 King David according to Ariosto was the legendary priest king pos who
+1:33:05 possessed the ability to divert the now from its natural course.
+1:33:11 So, not only did he have the terrestrial paradise fountain of youth, but this priest king, this King Solomon or David could divert the now from its natural
+1:33:20 course and flow in a new bed, thus exposing Cairo in its neighborhood to immediate famine.
+
+## Chapter 15: Visual depictions of the king (1:33:29)
+1:33:29 So, the creator gave them to drop over the now to divert the now from its natural course and flow in a new bed and
+1:33:36 expose Cairo to immediate famine. Pster John had to drop on all that. Yet Pster John was no mere paper tiger hiding behind his authority and massive armies.
+1:33:47 Eristo noted that Prester John possessed more sineu or spirit than anyone else and more courage than anyone else.
+1:33:55 Aristrio included an interesting twist to his version of the Prester John legend. One that evoked the Greek myth of the fineas.
+1:34:05 The Prester John in Orlando FiOo had been punished by God for becoming as profound as Lucifer and for planning war
+1:34:13 against his creator. Prester John's haughtiness resulted in an unusual punishment that left him perpetually
+1:34:20 hungry. In the following excerpt, Aristro explained the process by which the cursed Pressor John was tormented.
+1:34:28 Ah, let's look at it. I mean, if Press John was able to be taken down, perhaps there was some that happened. Maybe he did, you know, cross the line.
+1:34:37 Did he? I'm not here to act like I know anything, but I'm asking you. Did Pester John cross the line? Did King Solomon
+1:34:43 ever cross the line? According to script according to script. Yeah, King Solomon crossed the line. Right. So, if this is
+1:34:51 possibly Solomon, then this might also add up. Every time the poor unfortunate was driven by dire necessity to eat or
+1:34:58 drink, at once a swarm of infernal Avengers would appear. Thus obnoxious brutes the the harpies with their
+1:35:06 predators snout and tailings they would scatter the dishes and snatch the food and what their greedily bellies could
+1:35:13 not hold was left contaminated and be found. Fortunately for Sapo Prester John the curse would be lifted in the
+1:35:20 appearance of one Oafo who fulfilled a prophecy that only a knight on a winged horse could banish the harpies harpies.
+1:35:30 a knight. We're gonna get into these knights, these Templars. All right.
+1:35:34 Aafo, who arrived in Ethiopia a stride, a hippogri successfully, whatever that is. All right. Successfully sent the
+1:35:41 harpies fleeing a flying horse. They're calling the hippogri. Successfully sent the harpies fleeing by blowing a magical
+1:35:49 horn, sealing them back to hell. In hell, and relieving Presstor John of his plight. In gratitude, President John agreed to provide his considerable
+1:35:58 armies to help Austafo and the residents of Paris Perry fend off an attack in the form of Muslim invaders. So, President
+1:36:07 John was against the Christians. That's why the Christians were trying to form an alliance with him because he wasn't allied already with him and he was
+1:36:16 against so-called Muslims or the Islam Sultan situation. So, it seems like a
+1:36:22 Hebrew to me. Seems like a King David to me. President John Sapo also provided guidance to Austafo in the art of
+1:36:30 training these Ethiopian and Nubian soldiers to fight the hated Sarissens.
+1:36:35 All right. So what they're calling notice we've been hijacked with the word Sarasin on us. But Sarasin is referring
+1:36:42 more to these Muslim invaders in this particular context. So you know these Ethiopians and Nubian soldiers to fight
+1:36:50 the hated invaders, the Muslim invaders. All right. And Aristo noted that the holy old man instructed him point by point.
+1:37:01 Grateful for being saved from the harpies and also for receiving from Oafo a special ointment that cured his
+1:37:08 blindness, Pretor John gave him not only the men he requested for his invasion of Bizerta, the modern-day Tunisia, but
+1:37:16 fully fully a 100,000 men more and offered his own services into the bargain. Alafu and President John
+1:37:23 defeated the Muslims and Europe was safe from invasion, at least for the time being.
+1:37:31 So we're talking about invasion. We got the picss in Europe. We got us in Europe. The account of President John in Orlando contained quite a few elements.
+1:37:41 The legendary priest king found in President John's letters and subsequent related literature that was discussed early in his dissertation. President
+1:37:48 John was first and foremost what they're calling a stalward Christian. All right.
+1:37:52 So here we go. Here we go. You know, whoever's riding this wants to hijack him into a stalward Christian, which we already know that has baloney, right?
+1:38:01 Suppress the priest king's wealth far surpass that of All right, so we got the well. How much more time we got? Couple more minutes.
+1:38:10 All right, let's get it going. Let's get it going. Got about five minutes. Man, there's so much in here.
+1:38:18 I'm forced to belly flop a little more with y'all cuz I want to get to this end.
+1:38:24 One of these parts here
+1:38:36 when they're getting more into the image, the image and what's really going on.
+1:38:45 Now, you heard about these mountains of the moon here. All right. Abbott noted the visitors to the kingdom of President John would find the fabled mountains of
+1:38:52 the moon which he considered to be the source of the Nile River. This belief is typical for the 16th and 17th centuries and the search for the mountains of the
+1:38:59 moon would continue in the 19th century with the expeditions of John such and such and them in the southern shores of
+1:39:07 Lake Victoria. Lake Victoria looking for the mountains of the moon. Abbott also claimed President John was able to extort a sizable tribute through innovative water management techniques.
+1:39:20 Innovative water management techniques in the following passage man.
+1:39:25 So explain the supposed history of President John's manipulation of the flow of the Nile. Again, the princes of Egypt have paid unto the governor of the
+1:39:33 Abbiscinis. Preston John's a great tribute time out of out of mind which of late the great Turk supposeding to be a
+1:39:43 custom needless did deny till the people of the Abbiscinis by commandment of their prince did break down their dams
+1:39:51 and drowning Egypt did endorse the Turk to continue his pay and to give much money for the new making of them very
+1:40:01 earnestly to his great charge desiring a peace Man. So this is more evidence that the
+1:40:08 President John King David controlled controlled the flow of the now man.
+1:40:26 All right. Cool. Cool. So I'mma get into the appearance. The appearance.
+1:40:33 Oh man, wish I had more time y'all. Y'all know how it goes.
+1:40:38 I always think I got more time, but it's just so good to us.
+1:40:43 All right, so let's just go into the appearance, man.
+1:40:51 So the gradual disappearance of Pressor John from historical discourse. Despite the substantial evidence of the influence of the legend of Pretor John on the minds of European rulers,
+1:41:00 thinkers and explorers, the topic has not merited an especially significant body of scholarly research and debate among historians particularly in the
+1:41:07 fast uh particularly in the past few decades. So they're talking about how this stuff has been weaned out.
+1:41:17 Oh, here we go.
+1:41:19 We may assume this is from Otto. Good faith Otto. All right. We may assume that he had met the bishop Cabala in the
+1:41:27 circumstances indicated and that the latter who may be expected to have been well informed on the oriental politics
+1:41:34 talked about a nestan ruler called John Neestorian again old king renowned for wise council I told you it's never late
+1:41:42 they always call Pretor John a netorian but apparently Otto retained only in perfect impression of the details of this information he goes on to offer an
+1:41:51 account of the enterprise of Pretor John which brought uh patentant as far west as Mesopotamia and he is represented as wintering for several years. All right.
+1:42:03 All right.
+1:42:05 I know I know we're doing the belly flops, but I have to get to this uh description here.
+1:42:23 All right, here we go. Visual representations of President John and his kingdom. Visual representations of President John and his kingdom. Earlier
+1:42:32 images tend to illustrate the mythical priest king with facial features and skin colors with their calling similar to Europeans which later representations
+1:42:40 began to depict preset John with more exotic figures features imagined to be associated with the people in Africa or
+1:42:48 Asia. Yet there are ex exceptions to the general to the generalizations. I might also argue that visual depictions of by European artist of President John
+1:42:57 reflected their own assumptions about the manner in which President John was portrayed. So everyone started portraying him in their own little way.
+1:43:05 All right. The land of Abassia. Let's go. Let's go. Let's go. Let's go.
+1:43:15 visual representations of Preston John in them.
+1:43:24 Here we go. Here we go.
+1:43:29 So, they're going to keep now, you know, throwing this Africa thing. So, all and in all these kingdoms of the Negroes, I have never found anyone who could give
+1:43:38 me more information on what those men had written. Thus, not knowing anything, I cannot bear witness to anything. And I had I leave I leave researching the
+1:43:46 matter to those who are curious about such things. So we're talking about President John.
+1:43:53 Now they started giving them you know images like this. I'm going kind of skip through the images.
+1:44:10 You know what I'm saying? And they started giving images of this crazy place with these crazy people, dog heads. Remember the doghead heads? Lands
+1:44:18 of Presto John, these, you know, hermaphrodites and, you know, they started making all these dark s sorcery, you know what I'm saying?
+1:44:26 Type of images of President John in his kingdom. Then they threw this in here and they said this is Pre John,
+1:44:36 you know what I mean? You know, riding this horse or something like that, right? President John of the Indas.
+1:44:42 Indas. Europeans viewed the legendary President John.
+1:44:46 And it reminded me of this image that we got a while back. I think this is it here. Boom.
+1:44:56 Look at this. Look at that. Same feather in the hat.
+--- END OF TRANSCRIPT ---

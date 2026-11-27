@@ -2,12 +2,715 @@ n: 31
 title: kingdrop 2017 | Prester John or The Noble Ethiopian | Search for "Holy Grail" = Priest King | pt. 30
 video_id: MXct2n5mNCg
 url: https://www.youtube.com/watch?v=MXct2n5mNCg
-duration_seconds: 5407
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 5407 (1:30:07)
+published: Oct 15, 2017
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 3789
+likes_at_capture: 99
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-27 ~03:48-03:59 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 668 (656 verified from the saved panel PDF + 12 from the live-panel tail read, 2026-11-27 ~03:48-03:59 PST; single browser run, last segment not independently corroborated)
+first_segment: 0:04
+last_segment: 1:29:58
+fetched_date: 2026-11-27
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- CAPTION GAPS (panel's own record, carried as timestamp jumps, nothing invented): 1:06 -> 1:29 (23s), 34:06 -> 34:30 (24s), 40:28 -> 40:52 (24s), 41:45 -> 42:17 (32s), 44:15 -> 44:36 (21s); no segment in the PDF or the tail read at those points.
+- Skip-navigation repair 2026-11-27: 8 panel lines cleaned — YouTube 'Skip navigation' UI tokens stripped, 5 merged segments split, 0 segment(s) whose text the panel print did not render (every split segment's text was present in the print). Split direction per line: text after 'Skip' goes to the following bare timestamp (same-layout precedent #012 1:45:32); #031 11:30 (~323 wpm), 44:36 (~420 wpm), 53:25 (~315 wpm) and 1:25:46 (~373 wpm) fail a speech-rate test if kept whole. 1:25:46 is CORROBORATED by the live tail read (tail 1:25:55 text matches the split exactly). 1:09:31 is rate-NEUTRAL (~245 wpm, plausible) — the split follows the bare-timestamp precedent only, recorded as a judgment call. Also stripped the 'Create 9+' button badge from 1:16:39 ('dragons in 9+1828 dictionary' -> 'dragons in 1828 dictionary'; the speech is 'in the 1828 Webster dictionary', said at 1:16:28 and 1:16:48). Known limit: the raw layout alone does not discriminate split direction — see PROGRESS.md 2026-11-27.
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/031_MXct2n5mNCg.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 12 segments 1:28:39-1:29:58 from the live-panel tail read (same browser run as the PDF, 2026-11-27 ~03:48-03:59 PST). Tail text verified against the PDF-verified overlap (from 1:25:04): 24/28 exact matches. The 4 diffs: 2 are the Skip/navigation merged line at 1:25:46/1:25:55, which the repair splits — the tail's 1:25:55 text matches the split exactly, corroborating the split direction (overlap becomes 26/28 after the repair). The other 2 are trivial: 1:26:08, where the PDF print is fuller ('...wishing on a jin. They're' vs the tail's '...wishing'), and 1:26:15, where the tail has a closing quote the PDF print lacks. The PDF governs for the overlap region; the tail text is used ONLY for segments after the PDF cutoff. Seam 1:28:31-1:28:39: one segment may exist in the gap; not invented. Last segment NOT independently corroborated by a second browser run.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button is NOT a reliable caption check; the transcript panel is the source of truth.
+- The browser task quoted no segment count (the panel displays none); its first segment (0:04) and last segment (1:29:58) match this file. The panel print renders only the first ~770 segments, so the tail was captured separately as verbatim text. Counts above are from the PDF + tail.
+- CHAPTERS: the report's chapter times come from the 'In this video' panel; the builder's times are first-segment-derived (ch. 2 18:04 vs 18:07, etc.) — the usual derived convention. DURATION: the player showed 1:30:06 vs the playlist's 1:30:07 (1s difference, the usual rounding). CC BUTTON NOTE CORRECTED: the builder's boilerplate said the player CC button read 'Subtitles/closed captions unavailable' on this video; the browser report for this run establishes no such reading for this video. The claim is removed. The CC button is NOT a reliable caption check in general; the transcript panel is the source of truth.
+
+
+## Chapter 1: The history of Prester John (0:04)
+0:04 Shabbat increase.
+0:11 Peace to the tribe. We going to relax and enjoy this. This is Pre John30.
+0:20 Relax and enjoy, man. You got us here.
+0:24 I'm doing this for the real wave surfers. We going we going to do it Marley style.
+0:30 We going to get it back like it's the first time, man. Let go.
+0:37 Feel good. Before we get deep, just enjoy the water.
+0:47 Vibrate and activate.
+0:49 This is part 30 in the investigation of priest king pressan also known as Raja
+0:55 Chola II Lebna dango dit or king David
+1:06 I mean also known as the holy grail hang on put on your rain boots
+1:29 to the top, baby. To the top.
+1:34 Love the doors you do, man. For the great vibration.
+1:41 While we at it, man, much high to cow dub styles.
+1:51 Cal Styles. This is Gangask Khan, my people.
+2:02 This black man is Gangask Khan.
+2:07 [Music]
+2:17 You get at the very bottom of the page right there.
+2:24 Right there. I'mma read it to you at the very bottom of the page, man.
+2:30 Prince Michael of Chernag Arus prince was passed between fires in
+2:37 accordance with ancient Turo tradition. Batu Khan stabbed him to death. See that blade right there?
+2:48 For his refusal to do obesence or obey or bow down to Genghask Khan shrine in the pagan ritual.
+2:58 Oh, Genghaskhan was on that pagan stuff, huh?
+3:03 Listen up, my naga. It says, "Note that Genghask Khan is depicted as a black man." I'm not making this up.
+3:14 Note that Genghask Khan is depicted as a black man. This is a painting by Rian painter VS Smeirnov in 1883.
+3:28 Can you dig it?
+3:30 So when we talk we're talking Roo. We're talking Russia.
+3:35 The real Russians. The real Mongols were Russians. Mongols were the Russians.
+3:40 They tried to act like Mongols invaded Russia. That's what they're trying to hide up with the high with the uh you know destroying all the paintings. They
+3:49 call them Russian icons. All the fresco are being destroyed of all the melanated paintings of all the royalty
+3:58 because the so-called Mongols are being hidden because the so-called Mongols are you
+4:08 and they're hiding all your history of the dark ages in this Mongolen horde.
+4:16 Oh, I mean they're hiding the Templars and they're hiding the Holy Grail.
+4:24 And who is Genghask Khan?
+4:31 He said Preston John took in oh uh black ass Genghask Khan right here and he wanted to turn on the Khan. So when they
+4:39 got here, it was this black Genghask Khan and his family fighting against Wang Khan, the real Khan, priest king,
+4:48 King David, Press to John. And this is a moreon more battle and one-sided did treaties.
+4:55 Now, this is supposed to pick depict Michael deserving, but of course, this is a iconic class
+5:03 photo. We got a real one that had a melanated brother as Michael. So this is a newer version as a white man. See how they keep they'll give you some drop and
+5:11 then layer by layer they keep making it more white or so-called mongle but this
+5:18 is the actual 1883 and you see Genghaskhan is a as it says no Genghaskhan is depicted as a black
+5:26 man. So we're talking about just the melanated family. We're just talking about the melanated family. Don't get thrown off when we talk cons cuz Genghask Khan is a black man. Let's go.
+5:38 [Music]
+5:40 Oh man, we just surfing the wave, man. Don't mind us. We just doing what we do.
+5:47 Surfing the wave, man.
+5:51 Y'all want to surf the wave with some uh
+5:55 [Applause]
+5:56 know we got that water going for a reason. Y'all want to surf the wave with Tai battle? Let's get it, man.
+6:04 [Music]
+6:09 Let's surf the wave for some tie battle poetry. Man, I wish I had my applause button, my sister. We will be applausing
+6:18 all night long for you cuz Tai Battle has written a poem every day. We drop it daily. You know what I
+6:26 mean? Well, Monday through Friday we're live. So, we drop it Monday through Friday. She makes sure she has some fresh water pouring at all times. That's
+6:33 why anytime you come over here, you scroll down. What do you see? You see that water right there,
+6:42 this is the water of Hawu D. The water pours for the battle family. Guardians on the wall.
+6:51 Special water. This is special water.
+6:53 And this keeps flowing. It keeps flowing. It keeps flowing with drop nation triing up. Shabbat la.
+7:04 And I just said free Phineas. Y'all remember I said, man, y'all get 29. This is 30 now. I said free Phineas.
+7:12 Remember Phenas, man. This is the great dragon, man. That's held in captivity in upper Manhattan, New York City right now.
+7:23 I mean, give me the drop. Give me the drop.
+7:30 Phenius, the most famous dragon in captivity.
+7:34 Phenius Fort Triion Park Zoo in upper Manhattan is home to Phineas, a 140year-old
+7:43 Acadian green dragon that has lived in New York for over a century. Then it goes on to talk about the captivity of
+7:50 Phineas. Now, if it's true, like they say that the dragon is connected with its dragon
+7:57 rider or it's naga. It's, you know what I'm saying? It's connection. You, these are your pets. They got they things.
+8:04 These are your things. They're in captivity right now. One is named Phenas and it's in captivity in Trion Park Zoo in upper Manhattan, New York.
+8:18 And they actually built a new um you know what I'm saying cage or you know captivity surrounding for it and I think
+8:26 the late '7s in the late 1970s man. So this is recent.
+8:32 So the sisters going to talk Phenas and then we going to talk Phenas cuz Phineas is absolutely relevant to our investigation of Priest King Pre.
+8:44 Free Phenas.
+8:48 We going to get those shirts, man. Free Phineas, man.
+8:52 Free Pheni is from the caves of Trion Park where he is currently contained.
+9:01 Free Pheni is from the grounds that are filled and tracked with noisy trains.
+9:09 Freeeni is from where crowded streets like Manhattan and Broadway are made.
+9:17 Freeen is from the bonds of stocks that are traded in exchange. Man
+9:24 free is from the concrete prison cell and cut loose to change.
+9:32 Free Phenas from the belly of which he feels all his people's pain.
+9:40 Free Phenas. Wow.
+9:46 Free Phenas so elements so the elements can breathe their fiery iced up rains.
+9:53 Free Phenas from captivity so the earth can restore her natural grains.
+10:00 Free Phenia is so the chosen can wash and erase the bloody stains. Free Phenia so the cons can enjoy their green
+10:09 pastures and flat plains of W freeas.
+10:17 We just talking fine. We just talking battle poetry and the sister has written a poem every day we drop it man. It's
+10:25 tie battle poetry night every night and the water keeps flowing. Much a high tide battle. We just talking fine
+10:33 now. Right quick. I just pulled up right quick man.
+10:37 Hold up, man. I got I got somebody dropping some something on me. Okay. Okay. Okay. Over there on that play.
+10:49 It's all good. We got the water flowing. Let's go.
+10:56 Fort Triion Park is a public park located in the Hudson Heights in Enwood Inwood neighborhoods in the burrow of Manhattan and New York City.
+11:13 Before leaving our expedition to see the Acadian green dragons in the wild, Conell and I made a stop to see the country's most famous dragon in
+11:22 captivity, Phenas. Fort Triion Park Zoo in upper Manhattan is home to Phineas, a 140year-old Aadian green dragon that has
+11:30 lived in New York for over a century. In 19 or excuse me, 1857, PT Barnum acquired four Aadian green dragon
+11:38 hatchlings which he placed in his American Museum in New York. When the museum burned down in 1865, two of the
+11:46 small dragons were killed. The remaining dragons were taken on tour with the Barnum with Barnum for over a decade on the PT
+11:54 Barnum Grand Traveling Museum and Mina. In 1888, Barnum donated one of the dragons to the London Zoo, but it then quickly got sick and died.
+12:04 In 1889, the last dragon was donated to the New York Zoo. 1891 upon Barnum's death and named Phineas in honor of his benefactor.
+12:16 So this was the last dragon, the last dragon, the last great dragon. I'm talking the alpha dragon.
+12:24 Now named after somebody, right? Named after his benefactor, they say, right?
+12:29 Named after somebody freeies, man.
+12:38 Uh, play play. Don't be play play.
+12:43 Don't you play play, man.
+12:52 So, the last dragon was donated to the New York Zoo in 1891 upon Barnum's death and named Phenas in honor of his benefactor.
+13:05 A beautiful Victorian dragon house was built for Phenas and he quickly became the central attent
+13:14 attraction by the 1960s. However, the New York Zoo,
+13:21 the dragon house. So, they started, you know what I'm saying? Everything got transferred. They started building a new containment for this particular dragon in captivity right now in New York City.
+13:34 This is real spill, man. We No one can make this up, man.
+13:47 Oh they trying to play play me, man. That's all good. You know what we do on our reboots, man. We just uh we just talk on them right quick.
+13:55 Let this joint reboot itself. Sometimes it gets too too much uh high wire.
+14:01 When you talk Finn is the dragon, go crazy.
+14:06 Yeah, man. Restore my task, man. Stop play me, man. Stop play me, man.
+14:12 You know, I'm about to go crazy. Things started glitching. The uh matrix starts glitching when you speak Fineas. He's like, "Man, D must be going crazy." He's
+14:21 saying that there's a great dragon named Phineas in captivity in New York City right now.
+14:29 Well, is that so hard to believe? You believe in dinosaurs? We're just looking for Pretor John. Pster is meteor. Meteor is dragon.
+14:40 Is it so hard to believe?
+14:47 We just talking Phineas. They build a Victorian dragon house. All right, man.
+14:56 Said he was living in a a cramped concrete pit for 70 years.
+15:05 All right, man. Hold up. Here we go.
+15:12 This is so hard to believe. Remember this great uh drop our sister Miss D and the copper color awakening. Doug on us
+15:20 about the revol revolutionary war. Now it says down here the Irakcoy hatched 32 dragons in New York alone.
+15:31 The Irakcoy Cherokee hatched 32 dragons. Hatched 32
+15:39 dragons. Hatched 32 dragons in New York City in 1809.
+15:46 1808 to 1809.
+15:54 The Americans were rapidly building area core of their own with the aid of native tribes. So again, this is an account of the revolutionary war. You got black king George in 1750 something.
+16:06 All right. Now there's a revolutionary war with the so-called white folk they sent over here to get freedom from the
+16:14 black European royalty. So then they go and make treaties on the that's
+16:21 already fighting us here. More on more war that's already taking place. And who
+16:28 gives them dragons? The that we fighting here give them dragons. The that we find here give the Nagas we fighting here give them their
+16:35 dragons. That's why it says it can be assumed that they got their area of support from other nations. They said it
+16:42 is not known how the revolutionaries countered Britain's dragons.
+16:49 This is the revolutionary war. They were fighting dra. You see burnt rocks all over the place. When you start really going on these trails, you see burnt up
+16:57 rocks, man. Fighting dragons. How did they fight them? They got their dragons.
+17:02 They got their aerial support from other nations. The Irakcoy hatched 32 dragons. The Iriccoy hatched 32 dragons.
+17:11 This ain't play.
+17:16 So, we got the drop on the world dragon fun.
+17:19 All right. The sister just, you know, we dropping all that on you already. You got the drop on the world dragon fund, Templeton Investments,
+17:28 Templeton Dragon Fund. It's ain't play play. They said they uh built up a a dragon fund to raise money to protect Phenas.
+17:40 In 1972, the newly formed World Dragon Fund used Phenas as their poster dragon.
+17:47 World Dragon Fund. Templeton Dragon Fund currently trading on the New York Stock Exchange under TDF. You look it up.
+17:55 Let's go.
+17:58 So now you look at this Fort Triion Park, right? Oh man, where's my water?
+
+## Chapter 2: Phineas the captive dragon (18:07)
+18:07 Sister Tai got that water flowing. We had our reboot. They tried to cut our water off, man. But it's all good. I said it's all good. We're just surfing the wave. We are the water.
+18:21 Tribing up. Vibing up.
+18:31 And don't you play play.
+18:38 Yeah. You know, this stuff is their stuff is going to start glitching more and more the more reality sets in. So, be patient. in this. You know, I know a
+18:47 lot of people having tech issues all kinds of ways and it's hard to drop this drop. You got to really appreciate the fam that's dropping drop because it's
+18:55 hard. Sometimes we got to re-record things multiple times. Sometimes you got to, you know what I'm saying? To try to upload it might take multiple attempts.
+19:03 You know what I'm saying? That that might take a whole day for some folk.
+19:06 You know, me included, man. You know, these things are happening, man. So, to do this, the live radio, all that.
+19:12 again. Come over here. Chill out in the chat room. All right. Five nights a week, 1000 p.m. to 2:00 a.m. Even 3:00 a.m. I'm just dropping drop over here.
+19:22 Come hijack free. You know what I mean? Come hijack free and just surf the wave.
+19:26 Get in the chat room. You always get the chat room right on top. All right.
+19:32 And subscribe to the site so you got the uh passwords and all that, man. And uh yeah, man. So when the sister's digging
+19:39 on Triad National Park, let's get our water flow. Let's go. Let go. Let go.
+19:46 Let's get our water flow.
+19:54 There's our Georgia. Let's get that back. Surfing the wave. Surfing the wave, man.
+20:01 With Georgia 432.
+20:07 Let's get it all the way back. Let's Let's bring it all the way back. We're just talking Trion Park Zoo, Upper
+20:16 Manhattan. We're just talking President John. This is President John 30. Let's go.
+20:28 All right, man.
+20:31 All right, man. We going We going to roll with our water. Let's go, man. These people play playing with us today.
+20:38 Let's go. Let's go. Let's go. Let's go. We got time. Tryon Park Zoo.
+20:45 We're talking Phenas. And look what they got over here. Say hello to Phenas.
+20:54 An endangered. What?
+20:57 So now this is Phenas in the Trion Park Zoo. They replaced your dragon Phenas with a rhino because they had to use the
+21:07 name. The name was too popular. They knew that we would look up the name. So now you got a rhino named Phenas,
+21:14 which is pretty much a dragon, you know, loosely speaking, dinosaur dragon. And
+21:22 they're replacing. This is the new image. This is the new hijack phenas. Welcome to the new hijack phenas.
+21:32 Fort Triion Park Public Park. All right. All right. Now, check this heart out.
+21:39 Located in Hudson Heights, Inwood neighborhood, Manhattan, 62 acres park situated in ridge of upper Manhattan on
+21:46 the commanding view of the Hudson River, George Washington Bridge, New New Jersey Palace.
+21:54 The area was known by the name Kik something like that. by the local Lape
+22:01 tribe. Remember ODB say his family sold Manhattan. Remember that? So certain
+22:07 tribes sold Manhattan literally and was called Langberg Long by the Dutch settlers.
+22:17 The park was created was a creation of philanthropist John D. Rockefeller Jr.
+22:25 Bodyb.
+22:27 So the Rockefellers came in got their hand on these. You know what I'm saying? Remember how the dragon
+22:36 remember this? Right. So here's the nesting grounds that are pre so-called protected
+22:45 federal nesting grounds that they're so called saying that they're protecting right.
+22:51 They said Phenas is the only great dragon alive in captivity in America.
+22:57 This is the Acadia National Dragon Preserve. Now it's called Acadia Federal Preserve. All right.
+
+## Chapter 3: The world dragon fund (23:05)
+23:05 This is the nesting ground all through New York. Right here, upper Manhattan.
+23:09 This is the Here you go. This is the area. This is where Phineas is right here. The nesting ground of the Acadian green dragon, man. Free Phenas, man.
+23:21 This is Sir Lancelot's dragon. You know what I'm saying? Quite possibly. which means that he's still alive. Ephenius is still alive if you know what I'm saying.
+23:30 But let's go. Let's not go crazy.
+23:35 So yeah, we got the Rockefellers. All right. Bought several of the estates beginning 1970 in order to create it. He
+23:42 engaged the Alsman brothers firm formed by the Suns F. All right. So then all this adds up now to the what?
+23:52 Templeton Dragon Fund.
+23:55 Templeton Dragon Fund shareholders proposal. No action letter. You got the job. Click the links below. Let's go.
+24:03 Here's the hijack fine the rhino that you'll see today.
+24:09 All right. This is the Fort Triion National Park. Upper Manhattan Closters Museum and Park were created by the endowment grant industrialist
+24:16 philanthropist John Rockefeller. He brought several hundred acres of the palisades on the other sides of the Hust River to preserve the view. To preserve
+24:25 the view. To preserve the view or to preserve the nesting ground or keep it in check. Keep
+24:34 it in check. They just buying up the land so that you don't find it. They're just buying up the land so that you don't find it. Oh man. Freezing me out, man.
+24:45 Oh, they trying to jam us up, man.
+24:50 I ain't trying to jam up, man. I'm I'mma do my own reboot. So, let's keep talking, man.
+24:58 Reboot. Reboot.
+25:00 Let's keep talking. Let's talk for a minute. Calm down. Let's slow it all the way down. I take these as opportunities to talk on you.
+25:11 All they doing is creating, you know what I'm saying, their own containment so that you don't find the drop.
+25:20 So that you don't find it.
+25:23 So that they can say it's a federal preserve. And when they do that, automatically you're triggered to be like, "Hey, I'mma stay away from this
+25:30 place. Oh, I need to get a ticket to get there. Oh, man. I need to save up for that. That sounds like a family vacation
+25:38 or something." I mean, when they say Federal Preserve, that don't really sound like something you want to see unless you really are searching. But you
+25:45 nagas ain't searching, right? We're too busy in the entertainment industry trying to entertain for a dollar like a circus.
+25:56 Our armies are entertaining on the football field or entertaining on the basketball court. The gladiator arena is continuing and continuing.
+26:08 Where's our army?
+26:10 Every Sunday you see our army playing on the field. Where's our army? You see them. They're being paid millions of
+26:17 dollars not to protect you.
+26:23 But it's a beautiful thing now. Right now we're starting to see the vibe, you know, spread throughout the entertainment business like the Walka
+26:31 Flocka interview or you got Colin Kaepernick and some other folks, you know what I'm saying, that are, you know, I mean, a little more so-called conscious. They're coming out of it.
+26:40 They're breaking the spell. They're breaking the spell. All right, man. So, you got it. Let's get the drive, man. Let's go.
+26:50 You know, I got to get my water back.
+26:57 Got to get our tie battle water back, man.
+27:01 Cuz we ain't going to let them cut our water off. That's the whole point right now, man.
+27:07 Is keep the water going, keep the water flowing. Wow. Wow.
+27:15 So, right now the wake up season is is happening all around us. We're seeing like little spurs pop up here and there, man. You know, this and that.
+27:23 We're trying to be patient with each other. We're trying not to trip. You know what I'm saying? Not everyone got all the drop. Kendrick Lamar might say, "I ain't black no more. Don't call me a
+27:32 color no more. That ain't that ain't fact no more." You know what I mean?
+27:36 That might wake a few people up in the entertainment business. You know, maybe, maybe not. I'm an Israelite. He might
+27:43 say that literally on the record and folks would still be sleep. You know, maybe it's a sigh out.
+27:51 [Music]
+27:54 So, what's the next step? Free Phenas. How important is Fenius?
+28:03 How important are your weapons when you look at man?
+28:06 What's going to happen, man? How am I going to do this? What if I go here?
+28:10 What if I What if I do that? You know what I'm saying? How important is Phoenix, man? In real time. Where my homie at? Wait for our water.
+28:20 Yeah, they over here on hijack mode for real.
+28:27 There we go. There we go. We just got to be patient, man. Y'all see me going through it with y'all, so don't think y'all the only ones that be going through, you know what I mean?
+28:39 all this tech uh you know frequency high hijackisms. You know what I'm saying? This happens in real time.
+28:48 Here we go. And again, you see the whole Pressor John series, man. Hey man, maybe this was just a good opportunity to remind you that the entire Pressor John
+28:58 series is right here archived for you in the playlist. You know, I don't normally do playlist, man. So, definitely dig on it. Go back. You can get all the drop.
+29:08 You know what I'm saying? And you can scroll this drop. Get all the drop from one all the way to 28. All right. Oh.
+29:15 Oh. Oh. Aha. My sister Lissa rocking the hoodie, man. Rocking the dry. There we go. That's what I'm talking about. We
+29:23 back. We back. We back. We back. Got our water flowing again. So, all right, man.
+
+## Chapter 4: Genghis Khan as King David (29:31)
+29:31 So, yeah. We got the uh you know, we got this Tryon Park, man. You got the link, man. It's crazy. So, Rockefeller bought
+29:39 all this stuff up. You dig on it? Let's go.
+29:45 Oh yeah, man. CJ Battle dropped that track. We drop it all the time live, man. Love of my life. It's a beautiful drop, man. Go get that. We got some great book drop happening right here.
+29:55 Uh, Miss D, the Copper Color Awakening actually dropped me all this, man. Much a high to Miss D. Uh, Chris Battle got a wonderful drop.
+30:05 He just put up, emailed me.
+30:07 The battle family is now exploring Negro Bill Trail, man. So, the Battle family is on the move at all times. That's why
+30:14 we got the moving water, that drop poetry, these drop links, man, that just keep flowing, man. We will get some
+30:21 meteor drop when we get out of here, man.
+30:24 So remember last part we were digging on this you know this King David spring 12:21 the report
+30:33 was circulating among the victors that in the east king David either the son or nephew of the prespter but then they said in the
+30:42 incurrence in 1222 and many expected that king David
+30:49 uh h let me go back son he had placed himself at the head three powerful armies that was moving upon the Muhammadan country. So all right. So
+30:58 then you got this King David popping up. The King David is no other than the Mongolian conqueror Gangghis Khan.
+31:07 And now you think that's some, you know, somebody look like a modern day Chinese person or something like that. And all you need to know is that an 1883. Ah man, we got to get that drop again.
+31:19 Where my con at? My batu con. Let me pull it up right here. You know, repetition breaks the spell.
+31:28 My download.
+31:32 So, you got that in the top, but I just wanted to show you again just so we can see it again together.
+31:40 This is a painting of fresco in Russia in Russia. in Russia
+31:50 of Black Gangers Khan.
+31:55 Trying to get it down for you. There we go. As close as I can get it so you can see this ain't no pl.
+32:03 So you can see this ain't no play.
+32:12 All right. So, when you hear Gangs gone, you're talking the melanated family.
+32:15 You're not talking about what they're giving you in modern day images and depictions and all that stuff. Let's go.
+32:29 So, King David, none other than Genghask Khan.
+32:34 But of course, this is after the Khan invasion. This is after Genghaskhan already had invaded.
+32:46 This is after melanated brother invaded their melanated brother and took the K.
+32:57 So now he's taken the David, the title of King David. And that's what we're picking up on. Genghask Khan is now doing what?
+33:09 King David is no other than Genghask Khan.
+33:17 And we had to dig on that manual. This manual of the Bzantine cuz this is a big piece right here. They had risen up
+33:25 against their own ruler, King David, murdering murdering both him and his father.
+33:31 The horrible slaughter committed by the Mongols soon proved that there were no pious pilgrims bound for the holy scepter. Oh, the Mongols got something
+33:40 to do with the holy scepter. We'll get into this grail business.
+33:45 Still less they were Christians. Well, of course, we know they're talking historian. And when they talking historian, we know they're talking what?
+33:54 Old king.
+33:58 Old king renowned for wise counsel. Old king renowned for wisdom. No doubt. No doubt. Where we at?
+34:06 So all this stuff's going on in the 1200s. What do you mean King David is in the 1200s? What do you mean King David's popping up in the 1200s?
+34:30 Marco Polo speaks of a country called Abashia as part of India probably Abbisinia. We're talking the goose.
+34:38 Then the goose designated the neg.
+34:42 Now this priest king your priest king your king David.
+34:53 They go with this fountain of youth saying he's 562 years old.
+35:04 This David who got hijacked
+35:13 by his own family and then he took the David. He took the
+35:20 Khan when they got here. We're fighting amongst each other. Then come the treaties.
+35:28 These Davids Exelar David the the six Sland of
+35:38 Babylon and Georgia. Get the job. We must have dropped this maybe part 10.
+35:43 Exalar David S of Babylon son of Raja Hiaja Chola II Jhateron Empire of Souli
+35:52 Pster John what? So there's a David that is the son of Prester John 1300s.
+36:04 Well, it's all lining up now when we click this Roger here. Roger Chuller II.
+36:16 It's all lining up now, huh? Wow.
+36:25 Wow.
+36:28 Roger. Raja chose the second Jeron Emperor of Soleie Prester Chan.
+36:36 And that's going to bring us, you know, possibly next time into this pandian empire. This pan pan pan pandian empire.
+36:46 Father of Solomon the first, Jewish or Israelite king of Telmas, Hannas,
+36:54 Wah, king of Tahama, and Exelar, king the David the 6, Sland of Babylon and Georgia.
+37:08 Oh man, they on their job. We going to keep it flowing.
+37:13 This is the uh fourth time they froze us out. Fourth time they froze us out.
+37:21 They don't like nothing we're talking about. Why, man? That's what you got to figure out. Why you not hearing this
+37:28 nowhere else? Why you not getting this connection? What is going on with this connection?
+37:35 Why do they keep disconnecting you?
+37:38 Why do they keep disconnecting us? We going to get through it though. We just going to keep it rolling. If we do this five, 10 times, it don't matter cuz our water keeps flowing. You are the water.
+37:50 So, what's going on with this Roger Roger Chola the second pand?
+38:00 All right. Now, we going to connect it, man. Matter of fact, that reminds me because I want to actually get this drive from the uh Anatoli for the MCO
+38:08 because, you know, some folks might not have, you know, be connecting their timelines. It might be like King David is supposed to be in the BCS or
+38:16 something. You know what I mean? Or, you know, something crazy. It don't make sense to be digging on no Roger H. Roger the Chola Jaron Pre. What's a Pandy?
+38:28 Who's Roger here?
+38:32 I mean, you know, they don't even got no image for it, but we're just talking about something going down.
+38:41 I mean, you know, this is, you know, this stuff is well covered up here as you can see. You know what I'm
+
+## Chapter 5: Chronology and duplicates (38:48)
+38:48 saying? Husband of Lady Hannah of Babylon, father of Solomon the first, Hebrew king of Telmas, Hanan.
+38:58 This is Jewish king of Tahama. Interesting, huh? Exalar. Exalar.
+39:03 Exalark's all your kings or chiefs, you know, during this, especially this Babylonian captivity.
+39:10 Now, let's get this right here, man.
+39:14 If they freeze us out, guess what? We're going to come back again, man. It's perfect timing cuz I want to get back on this
+39:23 for the main call cuz we need all this, man. We need orientation.
+39:28 We need the indigenous truth. We need to comprehend frequency. We need to comprehend energy and energy grid. So
+39:37 then we can function around this dragon business cuz then we understand they are your guardians. When you hear guardian
+39:45 angel or this and this and this, who else has wings flying around protecting you, protecting your energy?
+40:00 Pause it right here.
+40:04 Don't want to get it from a certain spot, man. We got to surf the wave and get the skinny right now, man.
+40:21 Let's see where I want it. I pass it already.
+40:28 Y'all know what I want, man. That part they started dropping all the books off, showing you how they just dropped you off in the timelines like right in your face.
+40:52 I think it's about right here. I'm just going to belly flop. Let's belly flop, man. Let's belly flat
+41:03 for the main.
+41:13 All right, turn it up. This map contains tens of thousands of names, several thousands dates, informations about a
+41:21 disturbance, the main books of the original sources. This is Anatoli for the Menco. He's a chronographer and in Russia in Russia. So, he's taking these
+41:30 sources in Russia with the astronomical events and putting them back together and picking out which are the phantoms
+41:38 and duplicates and which your actual history. We're just talking about his story and these historians in the Middle
+41:45 Ages or medieval times or dark ages, they really jammed us up. He's unraveling that in real time. This is the minority report. Let's go.
+42:17 So then this material was evaluated using techniques developed by me and my colleagues.
+42:27 [Music]
+42:29 And I noted on this map there were duplicates, that is periods that were shown to be similar by these methods.
+42:44 How is this done? Anatoli Fenco divided the history of the world at certain points. Then every era's detail was displayed on the time axis.
+43:04 periods which had similarities were moved to be simultaneous on a time scale.
+43:11 A lot of work work. This ain't no play play to show how much overlap there is in the traditional chronology of the historical
+43:20 events for the main code assign each time interval a letter
+43:33 for example the second Roman Empire was marked by the letter K. The same letter was used to mark its duplicate for the main had discovered duplicates.
+43:48 duplicates man and other historical periods as well as the duplicates were identified for by
+43:56 other letters for example C and P also marked on the map so we marking the duplicates man the duplicates duplicates
+44:04 keep that in your So a structure emerges that shows both
+44:15 the time axis and repetitions on historical events. This map was named global chronological map.
+44:36 That is, it shows what should be the true chronology of historical events.
+44:41 It became apparent that in the traditional chronology there are three major time shifts. Listen up my naga my neg.
+44:50 It became apparent that in the traditional chronology there are three major time shifts. This is what they've done to you.
+45:00 They take your King David and they're going to put him back in the past.
+45:06 They're going to take your Joshua and throw him back 300,
+45:12 1, and 1800 years and call them different names and different titles in different places to confuse you. Yes, they will do that.
+45:23 Yes, these are sorcerers people. So, you're digress down in the 1500s. You dig on President John in the 1100s.
+45:30 You dig on President John in the 700s. He took six baths in a fountain of you. He says he's 562 by the year 1165.
+45:39 Don't think I'm crazy. They made me crazy.
+45:54 But where's the real King David? Where's the real priest king? It must have happened recently and they threw it back
+46:01 18800 years. Where's the real who you call Christ? Who you call Jesus? Joshua.
+46:07 Where's the real Joshua? It must have happened more recently and they threw him back in time.
+46:15 A lot of real historical events of the Middle Ages were copied on paper by medieval chron chroniclers and sent into the past.
+46:25 Body bag. Can you
+
+## Chapter 6: Unraveling true history (46:36)
+46:36 go? How could this happen if the chronicers of the Middle Ages made unintentional mistakes? Did they do it
+46:42 on accident? People take the four ancient chronicles. They
+46:50 all describe the same events that occurred, for example, in Europe in the 1400s. Uhoh.
+47:03 But the authors of these chronicles were living not only in different countries but even at different times. They spoke and wrote in different languages and
+47:11 used a different calendar a different time.
+47:27 Not surprisingly in telling of the same king got it. Who is Prester John? Where's
+47:37 your priest king? Where's King David in your timeline is all I'm trying to find.
+47:44 It's all Drop Nation is digging on.
+47:48 Where's Moshe? Where is Moshe? Where's Mosak? Where's the foundational legend in your actual reality?
+47:57 Not 70 AD. Some Titus Vespusen. What does Titus Vespusen have to do with I don't know America's Vespacius?
+48:08 What does Titus Vespius Flavius have to do with America's Flavius Vespacius? Oh,
+48:17 America's named after America's Vespacius. Vesputus.
+48:23 Come on, man. Same thing. Same invasion.
+48:27 The Roman invasion you think happened in 70 AD just happened with these black ass Romans with black ass King James and them. Black ass King George and them.
+48:37 The just happened. Those are the real Romans. The black ass Romans. They just invaded the Hebrews here. You're
+48:45 reading about your invasion that just happened, but you think it happened in 70 AD. They got you totally up.
+48:53 You just got invaded, fool. Look at the papa bull.
+49:00 Not surprisingly in telling of the same king, city or battle. They gave them
+49:06 totally different names. Who's Raja Hajj to II? Who's David Sland? Who's Lebn Dangle Deweit?
+49:15 Who's Alexander? Who's author? Who's author of Camela?
+49:24 Who's King David?
+49:36 Therefore, when chronicers in the 1500s and 1600s read these records, they decided that they were talking about four different eras, very different eras, very different eras.
+49:56 And instead of putting these accounts simultaneously on the same time axis just like they did the Egyptian new
+50:02 suits, instead of saying, "Okay, they're all the same. This is happening at the same time." They arranged them in sequence,
+50:12 stretching it out. That is one after another. Watch this Watch this
+50:19 Here's King David. Let's drop him off right
+50:28 here. Press John right there. Let's drop King David right here. Let's drop King David way the back here in the BC.
+50:36 Let's put King David in the BCS. Same king.
+50:44 Only with the help of mathematical statistics can we have a truly objective analysis of old text. Without them unfortunately it is impossible. It is
+50:51 impossible. It is impossible to construct a chronology with the what these people have done with their sorcery. It's always saying who is President John?
+51:01 Who is King David?
+51:04 Who is Raja Raja Chola II? Emperor of Solie. Oh, it's Prester John, father of Solomon the first, the Israelite king of Telmas.
+51:15 What is Pan? What is Pandian? Who are the choers? Have we dug on it yet? Let's go. We're only talking about the holy grail.
+51:24 What do we mean? We're talking about the grail stone.
+51:30 Clearly, the foundation stone of the world is the same as the black or the hidden sun in the center of the earth. All right, let's see. Or the grail stone.
+51:43 Let's dodge a hijack and get to the drop. You got the drive. You pull up the link.
+51:49 Let's go. Which is said to be hidden in that location.
+51:54 The grail romances provide us. Let make sure you can see as much as you can. I know it's small. You pull it up, man.
+
+## Chapter 7: The Holy Grail legend (52:01)
+52:01 This is from the biblioes.net. All right. We're digging on the grail. We're digging on the grail.
+52:10 Remember mechazo deck is thus both king and priest. Priest king. So Mechisedc is
+52:17 priest king. Who is Pastor John? Every time Melchisodec ran into someone, he blessed them with a priesthood. He blessed Abraham with a priesthood. Who is Pastor John?
+52:31 Clearly the foundation stone of the world. All right. Grail stone. Grail romances provide us with much insight into the king of the world concept. He
+52:40 is represented in the story by one of the supporting characters, Prester John.
+52:46 What does Prester John got to do with this grail?
+52:50 A king who is mentioned in passing as ruling over a spiritual domain in the far away East. Where are you? You think
+52:59 you're in the west in America? You're in the east. You're in the far east. The
+53:05 furthest India east, the Orient. and who quite fittingly is said to come from what? Devidic descent.
+53:16 Prester John the king we're talking priest king malis deck king of the world
+53:25 emperor of the abbiscinius emperor of the indas the three indas President John a king mentioned in passing as ruling
+53:33 over a spiritual domain spiritual domain in the far away east and who quite fittingly is said to come from Davididic
+53:42 descentic descent A David Evolola continues the track tactus pulerus.
+53:53 Is this play play? You dig on it. Tractus pirimus.
+53:58 Refer to him as king of kings. Rex Regnum. He's the king of the world. Why
+54:05 are we looking for priest king? Cuz he's your last noble image.
+54:15 Man, hold up, man. This is the fact that you think this is play play in 2017 to look for your king.
+54:27 You think it's play play in 2017 to know where's your king?
+54:35 Because there's a new image, right? I mean, you don't have an image no more. Where's your noble image? Point to it.
+54:41 point to your noble image, negro.
+54:48 Well, you know what did Ronald Sanders say in the Lost Tribes of Promised Land?
+54:55 With that legend, for the time being, all hope of a noble image of the Negro.
+55:01 with that legend went for the time being all hope of a noble image of the negro
+55:08 to counter the one that was coming with growing force out of West Africa. Now there's a new image of a savage for you.
+55:16 But before that you had a regal image.
+55:20 You had a priest king image. Now there's a new image with that legend went for
+55:27 the time being. All hope of a noble image of the negro.
+55:36 Noble image of the negro. Huh? Tractorus pul cherry moose refers to him as king
+55:42 of kings. Regnum. He combines spiritual authority with regal power. Yet
+55:49 essentially Prester John is only a title and name. We know that, right? It's a title. Where did they drop your title
+55:57 off in the timeline? Anatoli Ferco just told you that which designates not a given individual but rather a function.
+56:05 What's the function of a priest king, a messenger, a messiah thus in Wolfen von Etchinbach, we got
+56:15 some of that. We got it up, you know, click the link below. There's a great uh doc, man. A book by Wolfram von Etching.
+56:24 In the tutorial, we find Prester John as a title. The Grail.
+56:32 Whoa. So, Indiana Jones in the search for the Holy Grail wasn't about a finding a cup.
+56:39 Remember, it's about some Oh, if I drink from it, I get the fountain of youth in a cup. It was about finding Prester John.
+56:48 Remember the monument that's in South Africa right now for the Portuguese seaf fairer seaf farers the sailors that were
+56:55 looking for Pretor John from 1165 to 1665 500 years they were looking for
+57:01 Pretor John from 1100s to the 1600s and you don't care about your priest king the last noble image of the naga the
+57:10 negro in America the copper color American your con got stolen Your con got stolen.
+57:22 Your con got stolen. Now who's calling themselves Americans?
+57:28 Who's the American?
+57:32 Who's the holy grail? Pretor John as a title. The grail as we see indicates from time to time. Listen up my negro.
+57:44 as we will see indicates from time to time the person who must become Prester John.
+57:51 Where is Prester John?
+57:55 Prester John as a title the Holy Grail as we will see indicates from time to
+58:04 time the person who must become Prester John. Prester John is a function.
+58:11 It's not just one. Oh, here's the man. Here's it's an energy. It's a wave. You're surfing the wave right now.
+58:18 You're surfing the wave of the function of the priest king.
+58:24 Moreover, in the legend, Prester John designates one who keeps in check, one who checks, one who keeps in check the
+58:32 people of Gog and Magog, the heathen, who exercise a visible and invisible
+58:39 dominion, figuratively, dominion over both natural and invisible beings.
+58:49 What does Solomon's ring do?
+58:52 and who defends the axis of his kingdom with lions and giants. And they have it in quotation marks because they really
+58:59 mean dragons, man. Phenas man, free Phenas man right now in the Triion
+
+## Chapter 8: Parzival and Prester John (59:09)
+59:09 Triion Park Zoo. Man, I can't make this up. I'm just
+59:16 reading about the Holy Grail. This is another book called a quest of the dragon in Berkeland by Paul Kakayi Manasia something like that.
+59:27 It's talking about Prester John a few centuries after the introduction of the Kakra into Tibet possibly by the
+59:34 Shambala king himself Prester John. Now you dig on the Shambala Shambala legend. He talks about some redeemer at the end.
+59:43 You know what I'm saying? We'll probably get some of that. the Shambala myth.
+59:47 It's about some redeemer, you know, raising the vibration of the people. We're gonna get some of that, man. So, a few centuries after the Let's get this bigger.
+59:57 A few centuries after the introduction of the Kauakra into Tibet, possibly by the Shimala King himself, Prester John
+1:00:04 sends messengers to the emperors and pope. Remember the letter? And at this time, the situation of European Christianom was grave. to the expanding
+1:00:13 subject Turk celljuk Turks had administered a crushing defeat to the Bzantine Empire and had even
+1:00:20 captured Emperor Dagenus in 1091 who was released in an act of magnanimity
+1:00:28 in 1144 to 1187. One crusader state after the next fell until Jerusalem which had been recaptured by the crusaders fell in 1187.
+1:00:40 So they're telling you Jerusalem fell in 1187. They told you President John got wrote up on in 1203. Put it together.
+1:00:47 President John's appearance at this time may have been designated to create hope.
+1:00:52 The last noble image of the Negro was designated to create hope. Since that king promised to bring relief to the
+1:00:59 Christian kings by invading from the east. Uh but did he do it? Did he help these hijacks out? He claimed to have
+1:01:07 been Christian. that he claimed and maybe he was in a sincic way. So they're telling you he wasn't no Christian cuz
+1:01:15 they're saying maybe he was in a scretic way. Remember scretic if something is or sincretinism is
+1:01:25 pulling from different places to put it to like Christianity is just one big melting pot of all this pagan
+1:01:32 that's sincere. So they're saying or maybe he was in a way of pulling random together. Maybe he was a Christian.
+1:01:39 They're reversing it right of thinking.
+1:01:42 However, San Fosty Sab and his had his hands full taking care of things in his own region and was in no position to offer any real assistance. However,
+1:01:51 sometimes hope is all that is needed to continue the struggle. In the end, help did come in the form of a great Mongol
+1:01:59 Wong Khan eruption from Central Asia. So now this eruption of these cats whooping up on these Turks, help them out.
+1:02:11 Pretor John appears to have created something else designated to psychologically spur the Christian warriors into action. So now they're looking for this alliance.
+1:02:22 They're hoping to get alliance to help them against the Moors and against Islam at the time that was whooping their ass.
+1:02:28 In the romantic literature that arose after the letters of the Eastern King, we hear of the relic known as the Holy Grail.
+1:02:38 Uh-oh, here's comes this Holy Grail.
+1:02:40 Whatever the Holy Grail was, the literature gives divergent views. It was located somewhere in the farthest indies. The farthest indies. Remember we
+1:02:49 got out the lost tribes and promised lands. You're in the farthest India in the Garden of Eden. If the Garden of
+1:02:56 Eden was not enough, surely the Holy Grail would lure the brave soul past Sariss armies
+1:03:04 to the mysterious east. Who are they calling the Sarissens? A Sariss head.
+1:03:10 They're calling the copper color races Sarissens. Now, some of these are rocking with the Sultan and some are not. Some of these are Templars and some
+1:03:19 of these are who President John was calling treacherous templars.
+1:03:30 This is another book called The Holy Grail, Imagination and Belief by Richard W. Barber.
+1:03:38 All right. I mean, we just digging on it, man. Don't mind us.
+1:03:43 Wait. Let me uh get something off here first.
+1:03:50 Yeah. Yeah. All right. So, in order to make President John more palatable to European office audiences, he makes the
+1:03:57 king none other than the nephew of parival. So, this parsible. All right.
+1:04:03 So, we're saying if the garden of Eden was not enough, surely the holy grail could lure the brave soul. So, they needed this holy grail. They needed this Prester John.
+1:04:13 All right. to encourage them in their fight against Islam. Now, of course, they're calling Sarris. Remember, it
+1:04:22 says down here the sariss was used early century Roman Empire describing Arab tribes. So, we're just talking about
+1:04:29 Islam, but they're labeling everyone Sarissens. That's that's melanated in these particular, you know, docks.
+1:04:37 Although they're looking for the lost tribes of of Israel identity, the red thread, the surnames, right? All right.
+1:04:44 So, we got that before. So, this is how they try to confuse you. They throw Sarah or they'll throw more, but you know, more means great. So, you know,
+1:04:52 Sarah sins don't even really mean Islam by definition. You're just talking about Sarah's son. Sarah's sons. Who's Sarah Cali? Who's Sarah the Black? All right.
+1:05:02 So, you're talking about the the definition, the realness of it, but then they're starting to apply it to the Arab, to the Islam. All right. But what came first?
+1:05:13 So, we're digging on this. These knights were known as Templars.
+1:05:19 According to Von Etchinbot, we're talking about the Templar, man. They're protecting the Grail. Who's the Grail?
+1:05:26 It's somewhere in the furthest indies.
+1:05:28 Where are you, Naga? You're in the furthest indies.
+1:05:33 So, pass the Sariss armies to the Mysterious East. You're in the Mysterious East. You're in all of what they're talking about. So then they got
+1:05:41 this drop called uh von et von etchinbeck in the early 13th century first suggested that Turo the
+1:05:50 grandfather of Parzville had brought the grail back from somewhere near the Ganes. Remember the Ganes is one of the
+1:05:58 rivers that flows out of Mount Rama where where the Oronak River is. This is South America people and founded in order of knights to guard the relic.
+1:06:10 Ganjes. Ganjes. You see that right?
+1:06:16 We just surfing the wave man. We enjoying this man. President John 30. We enjoying this man. So again,
+1:06:24 Wolf Wolf first suggested that to that Toro, the grandfather of Parzville, had brought the Grail back from somewhere near the Ganes.
+1:06:36 All right. In order to make President John more palatable to European audience, he makes the king none other than the nephew of Parival.
+1:06:45 And now click the link below cuz I dropped the whole drop.
+
+## Chapter 9: Dragon legends and history (1:06:57)
+1:06:57 found this link. I will be putting it up in our drop library soon. This is parsole
+1:07:06 and you know maybe uh in a future part we'll start reading this parzival a nightly epic by wolf from von etching
+1:07:14 translated by Jesse West 81 1912. So, what's so special about this pars? Well, again, click the link below and you got it. Click the link below and you got it.
+1:07:29 In order to make President John more palatable to European audience, he makes the king none other than the nephew of Parzville. So in this wolf friend von
+1:07:38 etching box drop that we got first suggested that tutorial of grandfather parival had brought the grill back from somewhere near the ganes.
+1:07:48 We're just talking the temple dragon fun.
+1:07:52 Oh man, where's my uh war rainma drop man?
+1:07:59 Hell yeah. Gorgeous. Gorgeous. Gorgeous.
+1:08:15 That's the guy.
+1:08:24 Where we at? Where we at? Here we go. be belly flopping in these. All right.
+1:08:33 The Pan Indians of the Grand Sabana.
+1:08:39 All right. See this mountain Rama as a stump of a mighty tree that once held the fruits and tuberous vegetables of
+1:08:47 the world. So we're just talking this flat top mountain. All right. It's
+1:08:55 said to be the source of the Guyana, Amazon, and Oronakaco.
+1:09:01 You know what I mean? You see all these waterfalls coming out of it. So there's this mystery. This is a mysterious east we're talking about, man.
+1:09:09 So you got the parcel drop.
+1:09:12 So apparently there's some Pressor John dropping. It's dropping the same way other romances saw the European eyes. Press John and John Jera Tatero.
+1:09:22 Parzival becomes the spiritual son of Prester John and assumes his name in throne
+1:09:31 in the Dutch Lancelot. Prester John is the son of Parzville in the Dutch Lancelot. Prester John is the son of Parzival.
+1:09:44 Now Phenas, there's a cartoon called Phenas and he's the dragon of Fancelot which is Lancelot. So, is this Lancelas Dragon? That's an honest damn question.
+1:09:56 That's an honest damn question.
+1:09:59 So, now in this book, The Holy Grail, imagination and belief.
+1:10:04 We got right here. Parival and Tutorial set out with the Grail to find a new home for Let's get it bigger.
+1:10:11 They travel far far field and eventually come to Marcelis.
+1:10:16 Guided by the Grail and the Wanderings, they embark in voyage to India, the Indies, America,
+1:10:25 where the legendary President John rules. He is both priest and king. I can't make this up. How many
+1:10:33 sources do we got to cooperate your last noble image? Priest and king. 562 years
+1:10:42 old by the time he writes a letter in 11 1100s. Priest and king. King David.
+1:10:51 Let's keep going.
+1:10:55 He is priest and king. Pester John rules India indeed. Priest and king and his empire which embraces the whole of Asia.
+1:11:07 All right. Remember where we at is a fitting resting place for the holy vessel.
+1:11:13 His palace stands near the earthly paradise garden of Ed Garden of Eden and is even
+1:11:22 richer than the Grail Temple. Much of this drawn from travelers tales and from tales about President John, a great what? Christian, oh netorian.
+1:11:33 Come on. Emperor in the east who would ally himself with Western crusaders and retake Jerusalem. All right. And they wish they were looking for the ally.
+1:11:44 They were looking for the ally. But what you need to know is that he has Jerusalem, that he controls Jerusalem.
+1:11:53 It is to Pressor John that Toro recounts the story of the Grail. When he is finished, he begs that it should be concealed from him so that he may die.
+1:12:04 This comes to pass and he is buried in the splendid tomb. Therefore, therefore, then forward the grail no longer
+1:12:11 provides food and the names that appear on it are those of sinners who are to be punished. All right, man. So, this Toro
+1:12:19 parzival drop is huge and the grail is important because remember what we talking about.
+1:12:26 Remember what the drop said right here?
+1:12:36 Essentially, President John is a title and a name. All right.
+1:12:40 Presstor John is a title. The grail. The grail. The holy grail indicates from time to time the person who must become
+1:12:47 Prester John the function. Moreover, in legend, President John designates one
+1:12:53 who keeps in check the hijack Magog and all the other hijacks who exercise a visibility or visible and
+1:13:03 invisible dominion figuratively dominion over the natural invisible beings and who defends the access of the kingdom
+1:13:10 with lions and giants and dragons. And this kingdom is also found a fountain of youth.
+1:13:21 I can't make this up.
+1:13:25 I can't make it up. We just surfing the wave together. And his kingdom is found the fountain of youth. The dignity of a
+1:13:33 sacred king is often accompanied by biblical remnances by presenting Pretor John as the son or nephew of King David
+1:13:42 and sometimes as King David himself by presenting Pretor John as the son
+1:13:50 nephew of King David or sometimes King David himself. David, king of the Hindus.
+1:13:59 We're talking the Indas, who was called by the people Prester John, the king, Pretor John, descendants, descends from
+1:14:07 the son of King David. So you talking about Solomon, all of them are John's.
+1:14:12 All them are are are kings. King Davids, all of them are Davids. All right. So he dies the hijack. We get the babies out of these drops. You know what I'm
+1:14:20 saying? And put it together. We put it together. So in the same way other romances salt the Europeanized Press John. So you're going to get a lot of
+1:14:28 white versions of him iconic class, right? But you know he's the last noble image of the negro David. Let's go.
+1:14:43 So it all plays during the Revolutionary War. They're looking for President Don up into the 1600s.
+1:14:49 Dragons are being borrowed to fight in these dragon wars. Americans were rapidly building aerial core. Americans were breeding dragons at a frantic pace.
+1:15:01 1808 to 1809, the Irakcoy hatched 32 dragons in New York alone.
+1:15:08 The Schumash Native Americans, Americans, cons in California were also
+1:15:15 known to have dragons capable of flying across the Rocky Mountains. Phenius is in captivity and you think this is play.
+1:15:24 Okay. Well, you got the parable drop and you know what I'm saying? We'll be able to dig on that a little further later.
+1:15:30 Man, the funny thing is that this Phineas is a Draco Rexus. He's being held captive
+1:15:38 and he's a Draco Rex. And what do you have in the children's museum? The Draco Rex's skeletal reconstruction.
+1:15:45 Draco Rexes. They call him a hog war.
+1:15:48 This is not play. Draco Rex's. You see it down here. Make sure you can see it.
+1:15:58 Got that. Draco Rex's hog warship. All right. Got that. All right.
+1:16:07 Hogwarts man. Like like uh Harry Potter. So they talking wizardry, witchcraft, all that stuff right here.
+1:16:15 They trying to talk all that stuff on you. That's all good. Y'all going to freeze me again. It's all good, man. We surfing the wave. We got a lot to talk
+1:16:22 about. We going quick. We going to do our dismount on these meteors.
+1:16:28 Um if you were surfing the wave, man, you got to drop live. You know what I'm saying? We uh you know been talking medias, man. you know, just put it up in the uh in the 1828 Webster dictionary.
+1:16:39 All that he said meteors, it's just a flying body. We don't really know what it is. Some fiery thing. You look at dragons in 1828 dictionary, it says
+1:16:48 meteors. You look up prester like Prester John in the 1828 Webster dictionary. What do you get again?
+1:16:58 Meteors. What are meteors? What are all these meteor tracking sites doing?
+1:17:04 What are they really tracking in these media tracking tracking sites?
+1:17:13 Ah man, we hijacked free around here.
+1:17:19 What are they tracking? They tracking the Draco Rexes. They tracking a Draco.
+1:17:29 Draco Rex's skeletal reconstruction.
+1:17:32 This is in the children's museum, people. The Draco Rexes,
+1:17:47 man. Much a hob again to the fam. I a dragon, man. Homicide homicide 540, man.
+1:17:54 Been surfing away with us, man, on a nightly basis in the chat room. Chat room's been dropping major work.
+1:18:02 Major work, man.
+1:18:04 Man, we maybe we'll pop in the chat room before we get out of here, man.
+1:18:09 So, it says right here, "The truth is that the fathers of modern paleontology use the term dinosaur and dragon interchangeably." This is a great link.
+1:18:19 Please dig on it, man. I have a dragon, much dinosaur and dragon interchangeably.
+1:18:26 So, you know, it's very interesting that there's a Draco Rexus Aadian dragon in captivity.
+1:18:32 This is just one of a thousand different species. And there's also a Draco Rex in the California Museum. Okay. And
+1:18:41 dinosaurs and dragons used interchangeably. Let's get to these meteors, man. Let's go. Let's go.
+
+## Chapter 10: Meteors and folklore (1:18:49)
+1:18:49 Ain't no time for play. Aha.
+1:18:58 Pressing John 30. We hijack free. Must be something to this one, man. They ain't never work this hard. They never work this hard to slow us down.
+1:19:09 But every time it just brings us back into our flow.
+1:19:15 So what's what's going on with these media? You say, D, what you talking about? What do you mean?
+1:19:23 What do you mean about this media business?
+1:19:28 Oh, you forgot we forget so soon.
+1:19:43 I'm just talking about the American, man. I'm not I'm not going crazy when I talk meteor. When I talk media, I'm talking American. I'm talking the con, right?
+1:19:54 When I talk Prester, I'm talking a meteor.
+1:20:04 When I talk dragon, I'm talking a shooting meteor.
+1:20:13 What is Preston John? Who is Preston John? And who are you? Because according
+1:20:20 to this, a dragon is just a fierce violent person, male or female. Because this man or woman is a dragon. This man
+1:20:29 or a woman is a dragon. A fierce violent person. I guess that means that you don't accept their invasion very well.
+1:20:38 It might make you fierce and violent. It might turn you into a meteor.
+1:20:45 So when they're tracking all these so-called meteors in the sky, meteor beliefs project, dragons as meteors are comments in Russian folklore beliefs. I
+1:20:53 dropped this on the site under drop links. Dig on it. Elizabeth A. Warner wrote this article. An investigation is presented into the connections and wrote
+1:21:01 Russian folklore beliefs between meteors and comets which are not always clearly distinguished from meteors and such beliefs and dragons. The datable
+1:21:09 surviving text span from the early 11th century in modern terms. Although most of the material was recorded from the 11th century onwards or back in that
+1:21:18 11th century people, I began to investigate the relationship between dragons and meteors and Russian folklore in response to an inquiry from Alistar
+1:21:26 McBth. The following is not intended as a research article and is content and li is its content and its content is
+1:21:35 limited to sources in my personal library. All right, disclaimer disclaimer.
+1:21:40 My first reaction to the question, do the Russians traditionally equate meteors with dragons? Was that according to my recollection, they definitely did?
+1:21:48 They definitely did. Later, I realized that I had no clear idea what a meteor was. Well, You ain't the only one.
+1:21:59 When you put in meteor, even in 1828, all they tell you is a general sense, a
+1:22:07 body that flies or floats in the air. A fiery luminous body, flying or floating.
+1:22:13 A fiery luminous body, flying or floating. Okay, so I realized I had no clear idea what a meteor was. After I
+1:22:20 reading through the available material, I came to the conclusion that Russian folklore sources are equally equally confused. So the 1828 sources are
+1:22:28 equally confused. Lack of a precise definition of the term meteor before the 20th century is clear from Russian
+1:22:35 dictionary entries. So is in the Noah Webster dictionary. Lack of a precise definition.
+1:22:43 General sense a body that flies or floats in the air. Got it. So what are they saying in the Russian dictionary?
+1:22:52 Shrevinski uh dictionary of old Russian which covers uses in the medieval period. Uh oh, that's a that's a big point.
+1:23:00 Medieval. Oh, here we go. And no entries for meteor or comet. So, this dictionary had no entries for a meteor comet and
+1:23:08 such, but does have one for a star with a tail. Not a comet, not a meteor, but a
+1:23:14 star with a tail, which is defined as a comet or a meteor. star with a tail. One
+1:23:22 of the most authoritative dictionaries in the 19th century contains the general definition of meteor as any atmospheric phenomenon.
+1:23:32 It could be aquous. How do you get a aquous meteor? Ignous. Oh, that's the fire aerial or luminous. So meteors
+1:23:40 could be aquous in the water. Huh? Under ignous meteor sty thunderstorms, fiery pillars, boss thongs. Definition of a
+1:23:49 comet, a heavenly body which in comparison to others is a huge mass. Ah, seem to have a nucleus while surrounding area form something. Listen up my naga.
+1:23:59 This is very important.
+1:24:02 All right. So, it may seem to have a nucleus. We're just talking a meteor or star with a tail. While the surrounding
+1:24:09 area forms something like a tail, beard or tangled locks.
+1:24:16 I can't make this up to you. You got to get this link. It's only four pages. Read it.
+1:24:25 While the surrounding area forms something like a tail, beard, or tangled locks.
+1:24:33 Now, why would they be using locks to describe a meteor?
+1:24:38 Why would they be using tangled locks in a beard to describe a meteor? Uh a body that flies or floats in the air.
+1:24:48 We decide before that. Uh dragon, a violent person, male or female, as
+1:24:56 this man or woman is a dragon, a meteor, a dragon, a meteor, a dragon, a fierce,
+1:25:04 violent person, male or female, male or female, a person, male or female.
+1:25:10 person, male or female. This man or woman is a dragon cuz they're fierce and
+1:25:16 violent to us. Meteor,
+1:25:24 something like a tail, beard, or tangled locks. We know we're talking hair because we're talking beard and we're
+1:25:32 talking tangled locks, man. A star with a tail, man.
+1:25:38 This term star with the tail is also referred under the entry star in addition to linguistic interest had a king collector of folklore and
+1:25:46 illustrates many of the definitions with folk beliefs and sayings. Thus, the shooting star is linked with the belief that a young girl could determine her
+1:25:55 future husband where her future husband lived by watching the direction taken by a star at Christmas. All right, so here's their hijack. So, they're making
+1:26:04 shooting stars, right? They're wishing on a genie. They're wishing on a jin.
+1:26:08 They're wishing on a dragon. They're wishing on a genie. They're wishing on a star. They're wishing on a jin. They're
+1:26:15 wishing on a dragon. Every time they see a dragon, they say, "Make a wish.
+1:26:20 There's a dragon. Make a wish. There's a dragon. Make a wish." But this dragon has a beard and tangled locks. This dragon is a violent person.
+1:26:32 Male or female, this man or woman is a dragon. We're just talking meteors.
+1:26:40 You get the rest of this because it even goes deeper than that when it deals with the star with a tail. Dragons as
+1:26:47 meteors, man. We might have enough time to make a quick dismount, man. I'll drop this link. The legend of the dragon
+1:26:54 fruit also dropped to us by the family eye of a dragon, man. So, get this dragon fruit because this is going to
+1:27:01 connect with major work. I mean, obviously, we can do 10 different drops on everything we drop in the Press of John series. I'm I'm just putting it all
+1:27:10 in the Presto John series. So, everything I would normally drop separately, I could have dropped all this separately. I could have did a whole drop on on Dragon Fruit. I'm just
+1:27:18 dropping links cuz we got to go. We got to go. I'm about to make a discount at present John 50. Be out of YouTube. I'm done with YouTube. You know what I'm saying? I'm going be right back, man.
+1:27:28 Only place you going to be able to find me is right here on the site. The only place you gonna be finding how we digging and ciphering in real time
+1:27:37 dropping that White Cliff John and 432 will be coming right here out of our own live player. And that's what we're doing right now. Five days a week from 10 to
+1:27:45 2, man. So you dig on that, man. Um, you know what I'm saying?
+1:27:51 Definitely get this b this joint from uh Chris Battle, man. He's I mean the Battle family's out there, man. Doing
+1:27:59 their thing, man. searching, being, you know, explorers in real time, man.
+1:28:07 You know, looking for that repeatable and observable science, man, in real time. And I love it, man. I love every
+1:28:14 bit of the flow that's coming from this uh, you know, this this family, man.
+1:28:21 It's just one unit that we get to watch, witness, know what's going on. All right. Big Chris Battle William Grandstaff Trail.
+1:28:31 Me and Kai, it's uh this is on the trail maps still says Negro Bill
+1:28:39 Trail. Uh at the trail head off the highway.
+1:28:46 It's called Grandstaff Trail Head for William Grandstaff
+1:28:52 who was a half African, half indigenous melanated man who was one of the first
+1:28:59 settlers of Moab. M he uh lived here in the late 1800s, moved here from Alabama and made a name
+1:29:08 in life for himself until a uprising of natives
+1:29:15 caused him to abandon his home, his 40 head of cattle
+1:29:22 and his business, ice business that he'd established here and moved to Colorado.
+1:29:32 Heading down to the Arch Natural Bridge Archway on Negro Bill Trail in Moab, Utah.
+1:29:40 Big Chris Battle, man. Guardians on the wall. I'm trying to tell you, man. So, dig on that drop right here, man. Chris
+1:29:48 Battle, go click on it. Uh, there's also some wonderful drop.
+1:29:54 I had it over here in the drop of the week, man.
+1:29:58 But the meaning man, you know, Yante Hebrew Prince, man, have been dropping amazing. Just drop after drop.
+--- END OF TRANSCRIPT ---

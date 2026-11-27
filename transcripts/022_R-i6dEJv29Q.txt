@@ -2,12 +2,831 @@ n: 22
 title: kingdrop 2017 | Prester John #21 | The Knights Templar, Mosoch (Moshe) the Founder
 video_id: R-i6dEJv29Q
 url: https://www.youtube.com/watch?v=R-i6dEJv29Q
-duration_seconds: 6117
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 6117 (1:41:57)
+published: Jan 4, 2017
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 8484
+likes_at_capture: 222
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-27 ~02:59-03:12 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 736 (721 verified from the saved panel PDF + 15 from the live-panel tail read, 2026-11-27 ~02:59-03:12 PST; single browser run, last segment not independently corroborated)
+first_segment: 0:02
+last_segment: 1:41:54
+fetched_date: 2026-11-27
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Skip-navigation repair 2026-11-27: 5 panel line(s) cleaned — YouTube 'Skip navigation' UI tokens stripped, 4 merged segment(s) split, 0 segment(s) whose text the panel print did not render (every split segment's text was present in the print). Split direction per line: text after 'Skip' goes to the following bare timestamp (same-layout precedent #012 1:45:32); #022 2:46 (~308 wpm), 11:02 (~285 wpm), 41:20 (~330 wpm) and 1:33:01 (~336 wpm) all fail a speech-rate test if kept whole. Known limit: the raw layout alone does not discriminate split direction — see PROGRESS.md 2026-11-27.
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/022_R-i6dEJv29Q.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 15 segments 1:39:59-1:41:54 from the live-panel tail read (same browser run as the PDF, 2026-11-27 ~02:59-03:12 PST). NO overlap verification was possible: the tail read starts after the PDF cutoff (1:39:51), so no tail segment can be checked against the PDF. Seam 1:39:51-1:39:59: one segment may exist in the gap; not invented. GAP in the tail read: 1:40:22 -> 1:40:40 (18s) with no segment reported there, uncorroborated by the PDF (which ends before it); not invented. Last segment 1:41:54 'Redemption stay up sud' is cut off mid-word as shown in the panel; not completed. Last segment NOT independently corroborated by a second browser run.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
+- The browser task quoted no segment count (the panel displays none); its first segment (0:02) and last segment (1:41:54) match this file. The panel print renders only the first ~770 segments, so the tail was captured separately as verbatim text. Counts above are from the PDF + tail.
+
+
+## Chapter 1: Welcome to drop nation (0:02)
+0:02 Time to Get Cozy lay on back if you're at work love to you if you're driving love to you if
+0:11 you're at home just you know ate you a turkey burger or something man love to you man if you just had some
+0:19 vegetables if you're getting cozy you had some uh you know some some Tomatoes you know I don't
+0:27 know something electric you know love to you for that if you're on a smoothie diet love to you for that love to
+0:35 everybody uh that's just you know someone said hey man go check this out so you came to check out drop nation is what we do but over here we get cozy
+0:44 with this frequency man you get cozy with our learning environment click on the links we about to go in there with the kns Templars this is the
+0:53 investigation of el PR Juan PR John Juan Khan Le dangle the we part
+1:01 21 hold on let me fix this fire right quick I need to I need to get this fire situated we need to turn up in here man
+1:09 we need to get on toasted okay here we go all right all right right there right there okay
+1:16 okay okay I'm feeling it man I'm feeling good love to everybody man how how you
+1:24 already know we jumping right back into this uh document at the University of
+
+## Chapter 2: Columbus and Prester John (1:31)
+1:31 toito right we're going right in there um you know a couple things I wanted to get I made a real quick Dismount last
+1:39 time so I didn't get to get everything I wanted to get but I wanted to go back to uh on page 127 click on the link this is
+1:48 uh you know these researchers coming right out this thing man from different uh points of views is pretty good you know what I mean you know they they get
+1:57 around a little bit you know they went into the sakat ra the sakra out of the travels of what they call Marco Polo's
+2:05 travels a copy owned by Columbus is filled with the Explorer annotations among the running commentary
+2:13 left behind by Columbus in his copy of travels are two clear references to prestor John in his own
+2:22 handwriting so columus is referencing prestor John of course he knows that the Israelite King is here
+2:30 of course we got that before how he knows that the Israelite King is here we got that right out the library click on you know 432 drop.com click on that drop
+2:39 library and you'll get you know right on that first to second link right there you know Columbus came right there in
+2:46 the biblo of De sevilia saying I'm coming to America to seize the holy city in Mount Zion in
+2:54 America so of course he knows he's coming to the third India the further India looking for this Israelite King this
+3:02 priest king now it mentions a place called sakra which is very interesting I know
+3:09 it's over there in Yemen on that side so but you know this is pres the three India so I think he had a bolds and
+3:16 different area codes you know I think he was all around prestor John is of course a title so it's not just one prestor John it's a title of prestor John's it's
+3:25 a title of King David's it's a title of David's right it's a title of Raja haaja
+3:33 cholas all kind of names we got but yo so this was a reference from Columbus in
+3:40 his own writing about PR John it says both jings refer to the island mandal
+3:47 remember the travels of ser John mandal we'll get back into that described as sakra and Columbus took serious the
+3:55 presence believed to be there the enigmatic prestor J so yeah let me jump into the Catra I
+
+## Chapter 3: The island of Socotra (4:02)
+4:02 know uh somebody out there in drop Nation dropped a link as well on this I don't have that one up right now but I
+4:09 just want to get this in CRA right quick it's interesting man I mean they call this I'll Le this link this is dark
+4:16 roasted blend.com you know what I mean this is the most alien looking place on Earth Catra Island I know it's near
+4:26 Yemen uh you know when you look up these language isri language they say it's a sematic
+4:34 language says you have to see it to believe it we covered some uh they said we covered some other worldly places y
+4:43 yada but this island simply blows any in notion about what is considered normal blows away any notion of what is
+4:51 considered normal for a landscape on Earth so look at these images these I mean youo teach me to be
+4:58 priest man talking about the trees man what kind of trees is these man they calling you know all kind of little
+5:04 crazy names but these trees look like mushrooms and you know I mean like inside out craziness man but you know
+5:15 look at this stuff man this is the natural you know
+5:23 formation this is what's going on in the Botanical Botanical so when you when you think about stuff like this and you
+5:30 go back to the vnic manuscript you know then you start to kind of probably see things that start adding up and making sense so and I'm leave this link for
+5:39 y'all to look up this culture Island but look at these trees man now when you read it it says these
+5:48 trees were you know known to have healing powers and you know um look at this it says the names of culture is
+5:56 derived from the Sanskrit name meaning the island of bliss the island of bliss
+6:03 they call the trees dragons blood trees all right so they've been called dragons blood trees but the sources of valuable
+6:12 resin for varnishes dyes and cure all medicine cure all medicines coming out
+6:19 these trees cure all cure all medicine used in the medieval ritual magic and
+6:27 Alchemy uh-oh so something's magical is going down with these trees and
+6:36 Catra okay okay Patra so you know this is what columus
+
+## Chapter 4: Quest for the great Khan (6:45)
+6:45 is mentioning in his own writings now check it right here we got this before I intended to search the island until I had speech with the King
+6:54 he knows he's looking for the king he knows he's looking for PR John
+7:02 and seeing whether he had the gold of which I had heard and I shall and I then shaped a course for a much larger Island
+7:10 which I believe to be Kango and he said they called it Cuba Kango they called it
+7:18 Cuba then we're also going to hear the island of cath CA also being referred to his Cuba in different
+7:25 ways he says uh I intended I am still resolved to go to the mainland into the city of
+7:33 Gus and to deliver the letters of your highness to the great Khan to the great Khan on the
+7:42 mainland requesting a reply and returning with it all right so it says Columbus in this journey into refer to
+7:49 the great Khan the emperor he beli controlled cath who they're calling China and Kango who they're calling
+7:57 Japan but it was just he said they called it Cuba so if Columbus is saying they called it Cuba why they keep saying
+8:04 Japan all right so let's uh skip down to a part that I meant to get on the Dismount I definitely had to rush it cuz
+8:13 we was running at a time but yo we always come back for the drop that's what we do
+8:20 do love to all the family hope you having a great day man and you know I know it's been a lot of heavy frequency man so if you navigating through it for
+8:29 a lot of seems like it's turning up and it's like damn when is this stuff going to stop I chose up how come it
+8:36 ain't you know how come it ain't all peaches and cream I mean look it ain't over till it's over you
+8:44 know what I'm saying it's going to be hot until it's hot pressure until it ain't no more pressure you have to make a decision right here now that you're
+8:52 going to keep your feet moving if you keep your feet moving I guarantee you success guarantee
+8:59 your self success if you just don't give up keep your feet moving no matter what you're going
+9:06 through so let's go let's keep our feet moving let's keep being moving
+9:13 water all right so you go go to page 207 I'm still
+
+## Chapter 5: Mapping the priest-king (9:26)
+9:26 in the same research document from the University of Toledo and looky look at here what do we
+9:36 have Chief among the European geographical Traditions that viser included in this map so we're talking
+9:44 about a map called new plane and exact map of
+9:50 Africa uh 1652 now that's when we saw sort of a piece of this before I wish I had the color version cuz you want to
+9:59 see all these dark indigenous people but if you look up this today you're going to see a bunch of white people here so
+10:08 they completely hijacked the map they took all these dark look at all these dark people Ethiopian you know what I'm
+10:14 saying every all this stuff you know so this is where they're getting pressed
+10:21 John Let's Get It All right so Chief among the European
+10:28 geographical tradition that V included in this map is the presence of a powerful Aban ruler now this is when they were still looking and you know
+10:37 considered him to be in so-called Africa then it was Asia you know I mean then they were still looking and now Columbus is actually requesting audience and a
+10:46 speech with the King looking for this priest king here so they kept moving until they said okay he's in the farthest
+10:53 India Columbus wasn't lost like you thought he was lost oh I'm looking for IND now he's looking for the third India
+11:02 the third India and that's what we got in part 20 go back and get that uh the presence of a powerful abian
+11:10 abian right remember we got that atmology it just means mixed or mixed multitude or you know
+11:18 ruler who this is the you know name of Ethiopia prior to being called you know the Greek ethiop Ethiopia it was
+11:27 ABIA again the did you call yourselves abian probably not ruler who possess vast domains in Africa continent is say
+11:37 so remember PR John was ruler of the three Indians so he ruled all King David
+11:44 had to drop on all that but let you know we're going to get it we're going to get it Prest John has depicted a new plane all right so this is the depiction of
+11:52 Prest John in 1652 now this particular chapter this uh researchers are talking about how you
+
+## Chapter 6: Evolution of an image (12:00)
+12:00 know the image you know change you know um I think first uh with the Columbus they were trying to just put
+12:09 him like a white person you know what I mean so it was a white image then they started kind of having to you know keep looking and realize okay this must be
+12:17 the area here and this must be this and they had to accept this image you know and then of course it changes again you know what I'm saying as it gets into
+12:26 lost tries and promised lands you know the white up with things you know people don't want uh the current population to
+12:34 know these things so it's not in your history books as much influence as pre John has had on all history it is not in
+12:42 your history books and that's why we have to get it here at the jop so since the figure prester John King of abin
+12:49 depicted on V visner map shows evidence of an evolution in European visual representations of the legendary priest
+12:58 king the skin color of pressor John is decidedly darker in color than in earlier European representations of the
+13:05 priest king again first they had to make him look like them to say oh we're looking for a Christian he's a Christian
+13:14 then he became a nestorian Christian and he had to differentiate and know that they were looking for oh this king must
+13:22 be in Ethiopia and so they had to make it make sense and then they said okay well he must look like this
+13:30 all right then they're still looking for him here but they're still looking for they're looking for Eden they're looking for the terrestrial paradise and they
+13:37 know that this particular kingdom is connected to the terrestrial Paradise you think it's a myth well they want you to think it's a myth so we're going the
+13:45 opposite way just by default all right so European representation of the priest Kings though lighter in tone than many
+13:54 contemporary depictions of subsaharan Africans so he made them lighter than Africans and the facial features of the subject possesses characteristics
+14:02 substantially more African than European yet pror John also wears an elaborate European style Crown beckoned with
+14:10 precious stones implying that the artist believe that this Monarch was a king of substantial wealth
+14:17 and power moreover viser pres pres John is arguably more European likee in
+
+## Chapter 7: Symbols of royal power (14:25)
+14:25 depiction than any of the other monarchs chosen for the map all right so European like to them is
+14:33 whatever the you know what I mean but the four African kings are depicted wearing an array of exotic headgear
+14:41 featuring items such as feathers and horns while the king of moraca wears an enormous round turban similar to the
+14:49 headpiece worn by the Ottoman sulan and we got about how pressor John
+14:56 was straight up beefing with the sultan and he he said even but even the sulan had to pay him tribute we got that
+15:03 earlier um I believe it was was in uh this document here so get that in part 20 go back to part 20 and get the drop
+15:10 and get 19 18 17 16 all the way back to one if you need to uh you know take your time with this because you know we're really digging something we know
+15:18 whatever we digging here you know what I mean you know how it is if you out there hiking and you go off the path and you're like damn this is a different
+15:26 path This Is A Road Less Traveled This Is A Road Less Traveled but we've
+15:33 been traveling it and we're in part 21 so kings and queens to you so the king of
+15:42 Morocco wears an enormous round turban similar to the headpiece worn by the ottoman salt all right soan
+15:52 oron the Magnificent many contrast the prestor
+15:57 John as the Ed by visner even by his has orn ornamentation even has ornamentation
+16:06 similar to the FL Dees we got a little bit of these fles but we should go back there so closely associated with the
+16:14 heraly of the French so yeah love to the brother Chris Duncan who gave us some great job on his flor de leav which we
+16:22 got to go back as we get reminded of it all right so it's going to get into you know this Africanized you know press the
+16:30 John and uh you know how these images started you know changing and all that I wish we had these in color but
+16:38 definitely go back and get this link and you know write it on out write it on
+16:45 out now let's see I want to get a little bit of his conclusion
+
+## Chapter 8: The africanized legend (16:54)
+16:54 here let's see right here okay so there's another image it's hard to see but of course he's you know he has his
+17:03 hat on and you know he's a melanated brother um I wonder if we can just get a
+17:11 better image by going try to pull it up ourselves
+17:36 [Music]
+17:38 come on don't be paining just cuz you know those be too small might be the best we can do on the
+17:46 quick NZ it is a little bit color for us so we can I don't know how well you can see
+17:56 that probably not well at all but these are just melanated people you know what I mean have very interesting dress they
+18:05 got like robes on with like cowboy hats or something crazy all
+18:13 right I'm just trying to get a better look at it might be the best we can do for
+18:21 now uh love to my sister that sent me this uh I'll leave this link too this is a great uh like home School type of
+18:29 indigenous people you know game for kids type of thing you know it's a good step in the right direction great step great
+18:41 step so it says the pressor Johnny imagined by the unnamed artists who designed the front
+18:48 piece to Historia General de Ethiopia the one we just looked at retain some of the European features of earlier
+18:55 artistic Renditions of pre John and his kingdom but the trend in this image is toward a sort of africanization of a
+19:04 legendary character prestor John skin tone is darker and many of his subjects wear simple clothing while walking
+19:12 barefoot the setting of PR John's cord appears to be rather tropical in a group of palm trees surrounding the Royal
+19:19 Throne surrounds the Royal Throne pror John is dressed in clothing that would be not be considered you know typical
+
+## Chapter 9: Demystifying the east (19:27)
+19:27 that's why we said what was they wearing got the hats for a 17th century European Monarch and he is depicting wearing what
+19:35 appears to be a leopard skinned Shaw and light colored leather boots not present in this image however are the earlier
+19:42 material signs of opulence and power the artist the artist Imaging the scene chose to emphasize the spiritual rather
+19:51 than the military powers of PR John according to the throne are a group of ecclesiastical fig figures including
+20:00 one individual who might be characterized as a bishop or Archbishop these might be missionaries as a depiction scene contains quite a few
+20:08 representations of what they're calling a christogram IHS which is incorporated into the Seal of society of Jesus and
+20:16 all then you know of course these are the people painting these images and they have to implement and Incorporated back into
+20:25 Christianity even though you're going to keep hearing them named as something different but they wanted it you know they wanted that Ally against the you know Muslim
+20:34 forces they wanted a something of they wanted a mythical figure to Fascinate him look yet into the 18th century this
+20:42 mythical figure continued to Fascinate Europeans Europeans are fascinated by pror John ah Europeans love this
+20:52 man y'all don't understand this is pror John I give you press the
+21:00 J King David Europeans are fascinated by it they're fascinated by his
+21:07 gold they're fascinated by his kingdom his wealth they're fascinated by his
+21:16 people they make lots of money off his people today lots of money off of Israel
+21:23 today all right so let's rock with that remember this Catra man very interesting
+21:31 interesting drop and like I told you Ronald Sanders you know when he talks about press
+21:40 John let you know straight up straight up this is uh you can get this link
+21:47 right out the web right out the drop library page 121 love to all the family that's dropping these links
+21:56 man love to all the re search team man you already know man it's a beautiful
+
+## Chapter 10: Loss of the noble image (22:14)
+22:14 thing he too was living was a living sing symbol of the demystification so you keep hearing about this
+22:21 demystification of the East all right demystification of the East like they're just oh they're demystified it they're
+22:29 they're breaking it down they're they're recoding something they're demystifying it they're breaking it down they're breaking it
+22:37 apart ending like the legend of prester John and the abini and dust with that Legend went for the time
+22:45 being all hope of a noble image of the Negro
+23:06 with that Legend we're going to get into this more into Legend even the legend of Moses and
+23:13 mazaka the foundational Legend with that legend for the time
+23:19 being all hope of a noble image of the Negro all with that Legend went for the
+23:27 time being all hope of a noble image of the Negro
+23:35 so press the John is your ancestor
+23:41 this was your last Noble image oh you think I'm just wasting my
+23:48 time in part 21 of pressor John I wouldn't do it unless I truly felt it was a key to unlocking something
+23:57 in our energy something to make it real for us something to make it real for us
+24:07 something to connect that which they have demystified that which they have taken
+24:15 away we are regaining something we are building something we are returning
+24:23 something and with that Legend went for the time being all hope of a noble image of the Negro to counter the one that was
+24:33 coming with growing Force out of West
+24:40 Africa wow so the one that was coming with growing Forest out of West Africa let's
+24:49 see I mean we're getting that there was a civil war going on here like my bro Isaac Ford is digging on and my bro a is
+
+## Chapter 11: The slave trade reality (24:58)
+24:58 digging on and all all the team man un know High digging on it
+25:05 man and you know we're looking at this you know more and more and how everything is considered more but what's really underneath the you know what I'm
+25:14 saying whose land is it see elpress the
+25:21 W was against the Christians they were just trying to you know Ally Ally with him
+25:28 but they were trying to Ally with a ghost until they really figured out what time it really was and then they just wanted to take him
+25:40 down you know the Muslims and you know the Darius and medes and the Persians
+25:47 were getting all they can handle Darius was getting that work by PR John the sultan was paying tribute to Prest John
+25:56 King David go back to part 20 and catch on up but we're surfing the wave I mean we
+26:04 don't got to be right but what's the growing Force coming out of West
+26:12 Africa what is Conquering our Noble image don't we all think we're from West Africa
+26:20 today so there was a growing Force coming out of West Africa that was erasing the noble image your last Noble
+26:27 image they were erasing this and now they say you came from West Africa on slave ships
+26:43 man with that Legend went for the time being all hope of a noble image of the Negro to counter the one that was coming
+26:51 with growing Force out of West Africa one of the most Vivid depictions of the West African image now taking shape in
+26:58 the minds of many Portuguese can be found in the esmeraldo the ctis situ ores a geographical historical Handbook
+27:07 of the African Coast written about 1508 by duerto PCO Piero from which we have
+27:14 already quoted with reference to master jomi of major PCO had worked for years
+27:23 as a civil servant of various parts of the growing Portuguese Empire and had had intimate experience of the African
+27:30 slave trade and all its ugliness so when they say keep saying African slave trade remember they got you from here and
+27:38 brought you there but of course they were already doing slave trade you know whatever you know what I'm saying so you
+27:45 know this is a continuation of things when you look at what the story they tell you here is that you know 99% of us
+
+## Chapter 12: Savage or king? (27:53)
+27:53 think you know what I'm saying sh yeah 99% of us probably think that you know what I'm saying we come off some boats from somewhere else and the truth is 99%
+28:02 of us was from right here and then you got a 1% coming from there and most of us coming from here to
+28:09 Europe here to Africa to Spain so yes there is a slave trade but it's
+28:22 reversed for a poor horse you can receive here six or seven slaves he typically rides of one place of the
+28:30 coast for a poor horse you can receive six or seven slaves the captain who was engaged in
+28:37 this barter should guard against these Negroes for they are bad people the loading that permeates his descriptions begin gradually to extend to the
+28:46 physical characteristics so he just start talking bad about everybody all right but that's the image that now took
+28:53 over now the young European mind of the of the of the BR BR of the brute black
+29:01 of the ugly black right of this Savage black and the last Noble image you had was right
+29:09 here now they say you were Savages Columbus came over here and discovered Savages and you read right here that he
+29:16 was coming over to meet with the King to see if he had the gold what is really popping I mean how
+29:25 does monuma really fit into this are we staring at him or is that another depiction of
+29:33 another thing if that's all we were given but yet priest the priest king and his Israelites were rocking here so it seems
+29:42 like this story was just knocked out but Columbus was looking for him across the river the sanyan from the Israelite
+29:51 King so let's keep going let's keep going
+30:08 pull this link up before the old snap me again get cozy y'all remember we getting
+
+## Chapter 13: Connection to King David (30:19)
+30:19 cozy where's my
+30:31 fireplace knew something was off y it's getting cold it was getting cold
+30:39 man here we go yeah man this is a pretty good little joint right here Native American
+30:48 shamanic music dig on it if you please you know
+30:58 hold on as we navigate through a little bit of this internet static little turbulence sometimes it gets little
+31:05 bumpy when you get Coes as long as we get the fire going as long as we get the fire
+31:12 breathing on us okay I feel like we're starting to flow again so now that we got that
+31:19 going let's see if we can get our link up now here we go see see see man
+31:28 I'mma Jump Right In Here this is a lot so I will be belly
+31:35 flopping but I want to jump right on there oh
+31:47 man whoa we just got super old snap man you know our process man we keep building keep
+31:56 building tell told you we going through turbulence man told you we had to get Co
+32:39 all right hopefully we get it now apologize for the for the static
+32:47 y'all but we had to get it going so this was your last Noble image
+32:54 and I know it seems you know kind of you know what I mean but you're you're hearing something that you just haven't been presented in like
+33:03 a formal type of way you no one you know no Elders pulled you cold and said hey man you need to dig on this pre John man
+33:11 it's getting kind of real around this pre John now before I even get to my temple
+33:20 drop let's get this link back up you see how
+
+## Chapter 14: Prophecies of the east (33:31)
+33:31 they just oh snapped All My Links man oh man oh man when I catch these man one day I'm going
+33:38 catch these mother all right here we go so we got some of this link before and previous Parts I want to get right
+33:45 into how we are talking about King David here now King David all right let's go
+33:54 back in the spring of 1221 the report was circulated among the victors that in the
+34:01 East King David Son either the son or nephew of the preser we're talking about
+34:08 preser John had placed himself at the head of three powerful
+34:16 armies and was moving upon the muhammadan countries now we got into this Thoth
+34:24 frequency we got into the OSB how thth also says he incarnated as Muhammad it's the same Isis the crescent
+34:34 and all that it's the same aot a lot Asher situation Isis situation same
+34:44 energy it's the same energies our brothers are carrying along today worshiping Bal and they don't get
+34:53 it they don't get why they're more interested in more more moish morish treaties and all these things that they
+35:01 have to cut deals for without claiming truly claim it at all because you need the Creator for
+35:09 that there is no loophole between us and the Creator so it says King David either the
+35:17 son or nephew of the presor had placed himself at the head of three powerful armies and was moving upon them mohamadian countries and Arabic prophecy
+35:25 for told that when Easter fell on on the 3 April so it's a Arabic prophecy the religion of
+35:33 Muhammad would be abolished this occurred in 12:22 and many expected that King David and his host would offer
+35:41 their support to the long awaiting Army of Frederick I know I know I know King
+35:49 David what what is he talking about King David wait are we talking about the same King David let me just click on King
+35:57 David right right quick King David all right King David in
+36:09 the Bible the name David is born only by the Second Son by the second king of Israel the great grandson of Boaz and
+36:18 Ruth all right he was the youngest of eight Sons Isa or Jesse son of Jesse
+36:27 a small proprietor of the tribe a small proprietor of the tribe of Judah dwelling at Bethlehem where David was
+36:36 we're talking about King David man now I know what you're saying you might have just this might be
+36:44 your first time so let's just do it like this
+
+## Chapter 15: Parallel timelines (36:51)
+36:51 man I'm going interrupt our tribal Rhythm to take a small commercial break into the parallel timelines in history
+36:59 for 2 minutes and get it like it's the first time because you like King David what are you talking about King David in the 12th century why would King David be
+37:08 here in the in the 1500s what do you mean letting the dangle do wi and prestor
+37:14 [Music]
+37:15 John they told me that this was BC but what if all your BC history happened after the 900s and you have to
+37:24 research anatol for the mano anat for the m and go back to that drop
+37:32 ancient uh H ancient knowledge you know parallel history you know timelines parallel timelines all that go back to
+37:40 those drops we'll be continuing that series but check out the parallel timelines and histories and you tell me where is King David hiding in the BCS or
+37:49 did it just happen after the 900s which one is valid
+37:58 so take for example th's pipian Wars there are three eclipses mentioned in the pipian wars they occur they're
+38:07 described with great fullness there's an lunar eclipse an annular solar eclipse and another another lunar eclipse uh you
+38:15 can infer what the path of totality was and a whole deal from these from this these descriptions the creators of modern chronology namely scaller and
+38:23 cavius trying to astronomically solve the problem of those eclipses we're not able to do it without leaving out some
+38:31 of the data provided by fdes who by the way says he was a a witness of this so what FCO did he said let's make no presuppositions about this where are the
+38:40 exact astronomical solutions for this Triad of eclipses and they turn out there turns out to be one in the 11th
+38:46 century ad and one in the 12th century a and no others so what FCO does quite regularly is he will appeal to
+38:55 astronomical arguments to try to determine which is the principle one and and his his conclusion and however crazy it may sound is extraordinarily well
+39:04 argued well argu is that the only legitimate history is the modern history from about 300 on and most of that by
+39:10 the way um is from 900 on Yes you heard it right so these are chronographs you know going through the history and he's
+39:19 breaking down based on research of Russian scientist andat toally for the mangle the only legitimate history
+
+## Chapter 16: The battle of the sultan (39:28)
+39:28 the only legitimate history as far as the history that you are reading in books and that you are being taught the
+39:36 only legitimate history you're being taught biblically or any other way happened after the
+39:45 900s not that nothing happened before that and that you know these dynasties and Atlantis and all that didn't Happ before that but we're talking about your
+39:54 actual like your history man most of your freaking history man
+40:03 the legitimate part however crazy it may sound is extraordinarily well argued is that the only legitimate history is the
+40:11 modern history from about 300 on and most of that by the way um is from 900 on from 300 on we got like statuary
+40:19 documents things like that he thinks most of the things that we think of as historical events really did happen but the question is when and where and maybe
+40:28 of course how many times and he thinks didn't happen 10 times it only happened once and most of that stuff happened after 900 most of that stuff happened
+40:36 after the 900s So based on that premise and the possibility what are we talking about here when it comes to King David and why
+40:45 would he be springing up in documents in the 1200s and we got that letter of King
+40:52 David uh from the 1165 so King David's popping up man research it all right you got UT vaning
+41:01 does not mention the exact year the battle of the Eastern conqueror the Persian Sultan so this this pers sulan is conquered all right
+41:11 so you know the mythological the mythical journey to Rome of a certain Patriot John prestor John of India of
+41:20 the three Indians they're saying in 1122 so whether it's happening in the 1200s whether it's happening in 15 whether it's happening in both
+41:28 and the pressor John in the 1500s is just a descendant of the previous prestor John's all that can be play you
+41:35 know I'm saying I'm rocking with all that but let's get back here King David either the son or nephew of PR John all
+41:44 right had placed himself at the head of three powerful armies and was moving upon the Muhammad muhammadan countries in Arabic
+41:53 prophecy for told that when Easter fell on the 3rd of April the religion of Muhammad would be abolished this
+41:59 occurred in 12:22 and many expected that King David and his host would offer their support to the long awaiting Army
+42:07 of federick II here's where it's going to get fun put on your rain boots let
+
+## Chapter 17: Franks and the Templars (42:14)
+42:14 go the enthusiasm that this announcement created in the camp of De led to a premature outbreak of the
+42:24 Franks against Cairo Cairo Cairo Egypt Cairo Egypt
+42:33 Franks Recon the Franks and you're going to get their connection but all we got to do is this
+42:42 oh man I gotta I got to get my old snaps back here we go one at a
+42:52 time first thing I got to do is get my rhythm back we got a fire
+42:59 going okay fire is burning yeah we back we
+43:10 back now I can get cozy so we talking about the
+43:14 [Music]
+43:17 FRS love to Jessie Ben for connecting so much so many babies in this bath water so many babies in this bath water we're
+43:25 just talking about the Franks you know we trying to make a correlation I'm not saying that all of Andros or
+43:34 Andrews were were were good or on the right side of things some were on the other side not all Moors were this and
+43:41 what they're calling Moors were that this house of Andros was a huge house the clan Ross was a huge Clan you had a lot of Divisions so I'm seeing Andrews
+43:50 on both Sid you know what I'm saying I've seeing you know a lot of a hijack coming out of this way some ways coming this way is pulling I see I see the
+43:59 trace all over the place you know but it it seems to be Case by case you know what I mean so this is from the writers
+44:07 of triw watch.com it shows that the roots were part and parcel with the
+44:15 Franks in forming the knight's
+44:19 [Music]
+44:21 Templar right on time all right so the roof
+
+## Chapter 18: The Red-One ancestry (44:27)
+44:27 the Roose Clan Ross lady Andros lost tribes of Andros I mean we're just talking
+44:36 California and Andrews Island Andrews Island and you know all that but you know we're just trying to surf the way we're talking Roose we're talking
+44:46 Russia we're talking King Charles Andros II was a steward of the Noble House Andreas Andros Andrew so he's going to
+44:55 play and this uh it shows that the Roose were part and parcel or they were connected
+45:03 they were allied with the Franks so the Roose and the Franks were Allied in forming the Knights
+45:10 Templar let's keep going and this supports my findings that Franks and Russians
+45:16 Roose right the real Russians Clan Ross and Ru were from the same stock of
+45:24 peoples the red ones the Red Man the copper color
+45:31 man the Red Man the copper color man interesting so you saying the copper
+45:38 color man formed the nights Templars man I mean when you talking to Copper color man you
+45:46 talking you talking the Russian truth man I mean what's really going on with these what they're calling red
+45:55 Creo oh man red and black roses and called them color roses from there to the present we
+46:02 have white separation colored laws slave mentality black and white stereotyping in the Americas taking a trip to America was
+46:11 like taking a trip to Mars Mars that Charles II the black king didn't want to make so he chose sir Edward Edward
+46:20 Edmond Andrews andrw Andre andr Andrews and his many Rel his many relatives Oliver Cromwell not able to
+46:29 leave for America himself wanted King Charles I first had to enrich him King Charles I first had had to enrich
+46:39 himself so I guess he wanted his head Oliver crownwell one of King Charles the first is had to enrich himself he and
+46:46 other members of the parliament had the king executed in 1649 many Andrews Andrews Anderson's
+46:54 Ross and others left England for America in the early 1600s
+47:01 okay now we talking we just talking we just
+47:12 talking
+47:14 [Music]
+47:16 muh uhhuh The Black Queen Philip Philippa of
+47:23 England the daughter of William hanat it says this the lady whom we saw has
+
+## Chapter 19: Hebrew identity and exodus (47:31)
+47:31 not uncomely hair bewicked blue black and brown her head is clean shaped her forehead high and
+47:39 [Music]
+47:41 Broad oh man all right we're just talking about the black prince Edward IV of England was black because of his mother
+47:50 and not the armor he wore I mean all these you know
+48:01 now I see some interesting drop here you know I'm just surfing the W man I'm just surfing away it says Josephus was quite
+48:09 insistent in claiming that the heos hab Ru were actually Hebrews and that the Exodus was the
+48:18 exposion of the last of the fth dynasty Kings dynastic Kings from Egypt
+48:28 the first is that manto in the version preserved by uus refers to the hios not only as Shepherd Hebrews but as
+48:37 Phoenicians purple Dy the Hebrew alphabet and paparo so they call him papar Rus paper
+48:45 papar paper that the papar Roo is coming from Roose or Clan Ross paper used for
+48:53 writing Scrolls was derived from that of the Phoenician habiru swampy reads of the Nile Delta
+49:01 remember how preor John had control over the flow of the N hios Greek habiru are
+49:08 the one and only Roose Royal Clan Royal Hebrew scribes Gile of the ancient
+49:15 dynasties of other Shepherds they call africanas and methos
+49:22 Manos of other Shepherds so these Shepherd hios all R Roose our clan Ross
+49:30 oh man man man man man where we
+49:36 at all right I'mma come back there
+49:46 man I want to get on this amadias amadas and gross right quick
+50:04 where is it at let's see all right says on the morning of 6th
+50:14 June 1637 amay amias Andros was kned by King Charles
+
+## Chapter 20: St. Maurice and Andros (50:24)
+50:24 I all right remember Charles is andr so amay Andros was kned by King Charles
+50:31 I and called from that point called de se mares of St
+50:39 Maurice from then forth to the present Maurice means great one from the name Mo or
+50:48 megas all right so amadias or excuse me amyas Andros was kned by King Charles I
+50:57 and then called St morce just meaning great one so these Andros are
+51:06 Israelites you know and this more title it's just m o r remember how we got it remember how we got it cuz we going
+51:16 to cycle right back into these MOS and these treaties man remember would you make a treaty if someone broke in your
+51:23 house for your bedroom would you you say let me make a treaty for this bedroom man let me keep this bedroom
+51:30 man either they get your house or they don't and that's the bottom line when it's your land you don't make treaties
+51:38 for it you only make treaties when you're visiting when you're colonizing when you want to set up a colony of Morocco
+51:47 here and call this West Africa in America let's get it
+51:56 we just getting to this indigenous truth lady androse you're going to keep
+52:02 seeing it this is your ancestor
+52:09 Alexander let's get it flow with me flow with me oh man you
+52:20 get into the jidan oh man okay okay all right oh man
+52:27 I mean Roman coin struck 48 BC they said look at the
+52:33 Lots that's all over the place in Europe any but specifically I want to get what we got last
+52:41 time oh man another picture of Alexander look at the fro we already went there with pror John
+52:50 and Alexander now we got St Maurice now this is Maurice
+52:57 and his name is what his name is amay Andros but he was
+53:07 kned by King Charles and then called St Maurice just meaning great one so more just means great one don't let him fool
+53:14 you we're all great ones right look how he's
+53:22 rocking yeah oh yeah you got a lot of the St Maurice here and this is just the house of
+
+## Chapter 21: Hijacking the identity (53:31)
+53:31 androse your ancestors said to be a cameo of
+53:38 Maurice elector of Saxony and look this is the 1500s man so they didn't tell us this something you
+53:46 know ain't about oh y'all y'all all became slaves in 1492 that is I'mma tell you that right now
+53:56 you know this is God as envisioned by Maurice so you know whatever this is I
+54:04 as we know we don't make graving images you know what I'm saying of the Creator so we going to keep it
+54:11 flowing now I mean this is King Philip of
+54:18 Spain clearly a brother clearly a brother then they made him nice and white nice and
+54:29 M clearly a brother oh but they make him nice and white all right man now
+54:37 okay this is what they're calling Emperor Charles now what you know look at this look at this look at
+54:44 this look how they just look what they do now this is supposed to be a real
+54:51 image of Queen Elizabeth daughter of James the first look at the fro on the daughter of King James the
+54:58 first and as you know about the Jacobite risings and the Scottish highing and the and the pixs and Clan Ross was going
+55:06 against King James so Clan Ross was going against King James in the ja in the Jacoby Rising so this was one group
+55:14 of family going against another group of family right you can call this Esau you can call this whatever you want to call it you can call it Moab you can call it
+55:23 all kind of things you can call it different type of Moors and these type of Moors but this was the family we was going
+55:31 at as you know a lot of motto situations this is John of Saxony all
+55:39 right so this is what I wanted to get with that
+
+## Chapter 22: Adjectives vs surnames (55:42)
+55:42 [Music]
+55:43 Mo all right we got this last time as
+55:54 well the more surname in Scotland is thought to have been a topographical or topographic name for SE so it's
+56:02 topographic is based on where you're at all it's not your bloodline it's just topographic it's where you're at for
+56:09 someone who resided near a Moore by residing topographically near a more you're a
+56:15 mo or Heath in Gaelic more means great or big so again Maurice means great one
+56:23 they used it like that therefore a scribe or someone passing down your history today or someone trying to trick
+56:30 you to think oh we're all Moors and we have no bloodline we have no specific tribal
+56:39 bloodline they don't claim their tribe of moabit unless it's kind of on the document we claim Israelite because it
+56:48 connects us directly to the bloodline and seed and energy of the Creator yes we call on that and yes it
+56:55 is real real cuz it's within us we don't bow our KNE to Bay more means great or
+57:02 big therefore a scribe may have mistaken the adjective Mo as a surname Mor or m
+57:09 muui r and this may explain the occurrence of the surname M or a variant in Northern Scotland so when it starts
+57:17 popping up on the Andrew Crest right on the family crest of Andrew you
+57:25 see more m m o r you know why because this may explain the
+57:33 occurrence of the C name your or variant in Northern Scotland a scribe may have
+57:39 mistakenly have mistaken the adjective m o r as a surname m o r e or m u i
+57:47 r which just means more great or big and a scribe would say oh okay great
+57:55 big surname so they gave him the surname more when it's just talking about an
+58:02 adjective not a surname it is an
+
+## Chapter 23: David as conqueror (58:11)
+58:11 adjective so we get into the same Aras and we get back to the Roose and
+58:20 franks were part and parcel or Ali and forming the knight's Templar we understand understanding the
+58:26 Franks we're understanding the Roose all
+58:37 right now we can get back here and say King David or let's see the enthusiasm the enthusiasm that this announcement
+58:45 created in the camp the led to a premature outbreak of the Franks against Cairo Against The
+58:51 Sultans right and the defeat of the army so against the muhammadans the Franks were against the muhammadans King David
+59:00 was against the muhammadans now they want you to say oh yeah we're Moors we we pay tribute to the sultan but the sultan pay tribute to King
+59:09 David oh forget King David forget the last Noble image of a negro forget your king we're Moors we
+59:16 have a mo sulan Islam Islam right he wasn't rocking Islam Islam
+59:24 right not King David King
+59:31 David the historical germ is easily discovered King David is no other than the Mongolian conqueror who they call
+59:38 jenes jangus jangus K then you're going to see him refer to you know later you know as as being
+59:47 killed by genas Khan which again goes back into the theory of him being the uncle of genghiskhan
+59:53 also the Foster f lost their father who took in gas Khan but they're all melanated remember
+1:00:01 the great KH remember the melanated con I hope I can pull that
+1:00:18 up let's see if I can get her quickly
+1:00:33 hopefully I have it in my bookmarks we're getting there man hope hope we still feeling cozy we at the 1
+
+## Chapter 24: The Black Khan (1:00:42)
+1:00:42 hour Mark we're going to get into these Templars and make a beautiful Dismount into
+1:00:49 it thank y'all for all the energy y'all saying man with the comments man everyone buying theop shirts everyone
+1:00:56 supporting J St everyone keep giving love to J St man and keep putting your prayers out to Mario and shal and the
+1:01:04 family Chamilia you know I'm saying the family Vanessa Perkins out there holding it down man and keep praying you know what I'm saying that everything is
+1:01:11 smooth with our land and the transaction as we get through these last little processes man so you keep praying for us
+1:01:18 cuz we're doing this for you you know doing this for you let's try to find this black kind hopefully we got it here
+1:01:33 Where's My Car come
+1:01:44 on oh man oh man I really want it I really want it how bad do I
+1:01:50 want kind of bad kind of bad let's see if I can get it this way
+1:02:00 again I mean that's how bad I want this picture man I thought I saved it for y'all but
+1:02:08 let's get it and this is love again to the family
+1:02:17 sent me this wonderful wonderful joint man he said man I've been sitting on this man my man dub sty said I was sitting on this man the homie cow we
+1:02:26 dropped this before but it's worth a double feature it's worth a double
+1:02:34 drop let's see where we at let's see where we
+1:02:49 at oh yeah oh yeah love to the family man everybody keep emailing me the job sorry if I
+1:02:57 don't get back to everybody fast enough uh you know what I mean but you know what I'm saying I will do my absolute best
+1:03:05 guaranteed let's go now looky looky here let's start with
+1:03:17 the description again Prince Michael sh sherov a root but we know this ain't no
+1:03:24 this ain't no root here right but imagine he was a Roose all right was passed between fires in
+
+## Chapter 25: Prince Michael's legacy (1:03:32)
+1:03:32 accordance with ancient turo tradition ban batan stabbed him to death
+1:03:39 for his refu refusal to do obeses or bow down to gangas
+1:03:45 Khan his Shrine in the Pagan ritual so they wanted this Roose so imagine a real
+1:03:54 Roose not this IM of a Roose but imagine this image of a
+1:04:05 Roose imagine this image of a
+1:04:17 Roose imagine this image of a Roose
+1:04:34 so this is supposed to be a Roose you see how he's trying to be decked out like us right he's trying to figure it
+1:04:41 out now Roose was passed between fires in accordance with the Turk Turk Mongol tradition so these Turks hijack their
+1:04:49 way into this Mongol curiot family now Bon
+1:04:56 stabed us Roost to death for his refusal to bow down to genas Khan Shrine in the Pagan ritual well if he's a roost and
+1:05:04 he's an Israelite and the Israelite would not bow down to the shrine of gask Khan and instead of bowing down he died
+1:05:14 so we got to look up this Prince M Mikel all right cuz apparently he was stabbed to death for doing the right
+1:05:20 thing not worshiping no idols and no Pagan ritual now it says note that
+1:05:26 gangas Khan gangas Khan is depicted as a black man painting by Russian painter
+1:05:34 smearing off all right get your smearing off not that gang is kind is depicted as
+1:05:41 a black man
+
+## Chapter 26: The death of David (1:05:54)
+1:05:54 Bang so it's a family affair you know this guy is supposed to be a black man and he's a black
+1:06:01 man so I've heard that you know he's the you know what I'm saying pror John is
+1:06:08 the blood Uncle of gas and I is say bloodline it's a family affair that's going on with these
+1:06:16 so-called Mongol but one hijack the other and now they're doing Pagan rituals now they're
+1:06:23 doing Turk Mongol tradition we look into this Prince Michael you I
+1:06:29 mean and this is your black gas Khan note that gangas Khan is depicted as a black
+1:06:38 man okay so we can take that with us right here when it says King David is no other
+1:06:46 than Mongolian conqueror gang is Khan who at the time with his three Legends pushed forward toward the west and in
+1:06:54 most sangu sanguinary battle annihilated the power of Islam The Sultans prestor
+1:07:02 John annihilated The Sultans he and his many successors were favorable to the Christians I wonder why
+1:07:11 and adverse to the muhammadans muhammadans muhammadans the Mongol Kingdom also surpassed all Asiatic
+1:07:18 princip principalities by its display but the name of David given to the Eastern conqueror Still Remains
+1:07:26 explained so now we're going to differentiate that and now this is the third stage where we're going to actually apply it I think more correctly
+1:07:35 to where it shows gangas Khan um you know I'm saying
+1:07:43 basically not that it's completely accurate but it's saying killing King David now there's no evidence of you know you know none of this stuff if King
+1:07:52 if this is really king um King Solomon you you know then how did he die so I mean there's no evidence of the death
+1:08:00 you know I'm saying of prestor John and 122 we don't have that but this is the story so I'm just saying we're sering the wave and don't get linked up too
+1:08:09 much you know oh he died here and he died here because they don't have the evidence of the actual death all right so again Prest John has the Fountain of
+1:08:17 Youth but they all got to have conclusions to the stories so since here they had risen up against their own ruler King David murdering him and his
+1:08:27 father they're saying in 1202 so is this a further or earlier lineage of this you know preor John here
+1:08:34 there's King David here either way we're talking about a King David that was murdered in
+
+## Chapter 27: The secret of the Templars (1:08:40)
+1:08:40 122 the speculum historial of Vincent de buas bvz says in the year of our 122
+1:08:49 after murdering their ruler David the tartar set about destroying the people people certain historical
+1:08:58 facts form the basis of this remarkable report all right so then they get into uh this mentions that bar hebreas
+1:09:06 mentions in 106 the Mongolian tribe of the cariot that was a specific tribe of the Mongols that pron John was ruling in
+1:09:13 Upper Asia have become Christians parentheses nestorians and again atmology that just
+1:09:21 means you come from a renowned king of WI counil a wise famous King which we're
+1:09:28 linking right back into King Solomon King David so we just talked about the
+1:09:35 Franks we discussed how that goes right into this Franks and Ru form the knight's Templar so let's keep going
+1:09:44 here with that train of thought let's see what we can do now you're going to
+1:09:51 get this whole thing about who formed the knight's Templars let me try to get these links going for y'all so we can just do
+1:09:58 it let's get all these going let's get all these going y'all get cozy while I restore my links man so we can get our discount I
+1:10:07 don't even want to play play you know if you know what I mean I don't want to play play all right let's get all that stuff
+1:10:18 going actually I can kill this one cuz we done with the Toledo joint
+1:10:25 what's this here got some Templar drop we don't need
+1:10:34 that get all my links up man
+1:10:56 right trust me it's going to pay off later cuz I don't want to be uh playing a
+1:11:03 guessing game on which link is which when it comes to Dismount season all right I think we're good up until that
+1:11:09 point cool let's go back Hughes they pays who is Hugh hug get H gets H get
+1:11:18 they pays or pays they say 1070 to 11 36 was the
+1:11:26 co-founder and first Grandmaster of the Knights Templar look at this nice white image they have over here very
+1:11:35 befitting they say King Baldwin II of Jerusalem seeding the temple to hu hug
+1:11:44 the and Godfrey they Sint all all right remember the Franks right the
+1:11:52 Franks was the co-founder of the nights Templar no early biography of hug dep
+1:12:01 pains exist they don't know who the he is nor do latter writers cite such a
+1:12:09 biography none of the sources of his later career give details of his early life we don't know where he came from
+
+## Chapter 28: The Grail and Ethiopia (1:12:16)
+1:12:16 information is therefore scanty and uncertain embellishments depend partly on documents that may not refer to the
+1:12:24 same individual partly on his stories histories written decades or even centuries after his death
+1:12:34 damn what's up with all that why they why they hiding this guy why don't you get no history on him not
+1:12:43 even in Wikipedia all right let's just keep going this is another link white Knights
+1:12:52 Dark Continent interesting right belly flop into this and keep it
+1:13:06 pushing and remember the nights Templars is all about that Ark of the Covenant the Holy Grail all that stuff like that
+1:13:13 so it was all about keeping some type of secret no one can say they know exactly what secret it was but let's see how
+1:13:22 this ties in to prestor John I mean I can't imagine a secret bigger
+1:13:29 than what Prest John can be about with his Garden of Eden Fountain of Youth situation doesn't that fit into the Ark of the Covenant especially when dealing
+1:13:37 with this Ethiopian Solomon situation with the Covenant but if the Ethiopia is here and there and they got you thinking there
+1:13:46 and if India is here and there and they got you thinking there then they're Crossing you over at every turn and they had you at hello
+1:13:55 this latter fact caught my eye because I knew that Frederick like wa had been a German by birth before his election as
+1:14:03 Emperor 1152 he had been Duke of swabia and I also knew that this same
+1:14:14 Frederick that this same Frederick now make sure I'm not tripping on his federick I mean
+1:14:25 we did just mention Frederick right here so in this occurred in 1222 hey look look we got some stat here so
+1:14:33 let's go and many expected that King David and his host would offer their support to the long awaiting Army of
+1:14:41 Frederick II the enthusiasm that this announcement created in cap of demary led to a premature outbreak of the Franks against
+1:14:50 Cairo now you see the comparison between his Kang of Khan and King David's story except I don't think that King David is necessarily gangs Khan but that he is a
+1:14:59 uncle or Foster father or family member of this cariot Mongol emperor empire C
+1:15:08 so-called China Asia all that is India India India India he's the Emperor of
+
+## Chapter 29: Knights of the temple (1:15:15)
+1:15:15 Asia the Emperor of so-called Africa which is connected to India the emperor here because he is King effing
+1:15:22 David the most high said I'll put him on the throne to rule the Earth King David rules the
+1:15:29 earth oh you going to get down and lay down yes sir all right so as we get it
+1:15:37 here oh don't forget don't forget we're just talking about the knights we're just talking
+1:15:44 about Knights we're just talking about hug the pains they got no oh wait hold
+1:15:51 up we just talking about hug they pains now you see the Jerusalem cross here
+1:16:02 this is the knight's Templar this is look like it look like literally my big bro my big
+1:16:09 bro a brown skinn copper color brother who founded the Knights
+1:16:18 Templars now what secret what Arc and how does this relate to Preston
+1:16:29 John I also knew that the same Frederick had been one of the two monarchs specifically specifically named
+1:16:38 amongst the various Christian Kings we just got that he's an historian all right and you get the drop
+1:16:46 in previous drops about that but you do the atmology and you just get Old Kings R now for wise counsel so they're hijacking him they want to recruit him
+1:16:54 to Christian Jes to whom the letter of pressor John had been addressed in the year
+1:17:02 1165 investigating further by learn something else something that turned out to be a major importance G Kat had been
+1:17:10 closely associated with the Knights Templar who according to Emma Jung study were considered to be guardians of Solomon's
+1:17:19 Temple of course they're guarding Solomon's Temple I also knew that it was from Solomon's Temple that the Ark of the
+1:17:27 Covenant had mysteriously disappeared in Old Testament times I was therefore excited to discover that in paral W from
+1:17:35 had described the Guardians of the gril as Templars and had referred to them flatly as a noble Brotherhood who by
+1:17:45 Force of Arms had warded off men from every land with the result that the
+1:17:51 Grail had been revealed only to those who had been summoned to mon
+1:17:59 monal to join the grow the grow company so you got the Secret order they're protecting what Solomon's Temple they're
+1:18:07 protecting the Creator Secrets it seems so who are these people protecting
+1:18:14 the Creator's Secrets now you're going to have them hijacked into different things you know I'm going to show you a video later uh Brothers you know
+1:18:22 bringing in the bment situation with the Moors um and it's very interesting the mahamed bid situation the connection
+1:18:32 there um and everyone has their versions of what these secrets were and they can spin them this way spit them that way you know but this is how we're surfing
+1:18:40 it and we're connecting this simply through these Andros and who are these
+
+## Chapter 30: Noble brotherhood (1:18:52)
+1:18:52 Andros the house of Andros from the race of St Andrew and the Kindred of the kings of
+1:19:01 Jerusalem kindreds of the so these are the literal bloodline of Jerusalem these Jerusalem kings that formed the knight's
+1:19:10 Templar that formed the night's Templar that formed the night's
+1:19:18 Templar we're going to get that next now this is a little blog cited someone
+1:19:27 says who guys girl T says come on now don't hijack me now who
+1:19:35 guys that pays pays was a French nobleman of a of a of moish royalty Mo
+1:19:44 ah back to the mo I mean are we talking
+1:19:51 about you know what I'm saying are we simply just talking about great
+1:19:59 or big big or
+1:20:11 great the adjective more as aame more more means great or big therefore a scri
+1:20:18 man mistaken an adjective more as a Sur name they're mistaking the adjectives for their names interesting and we're
+1:20:27 just talking about who get their P their pwns of P of pwns this is a place he's
+1:20:33 from who guys is from a place called P pays but they don't know much about
+1:20:42 him but we know we're talking about hidden treasure we know we're talking about Solomon's Temple we know we're talking
+1:20:49 about hugz this brother this Roose this Roose
+1:20:56 here's another image of HZ this another melanated brother over here and then it says found of the night Templar
+1:21:04 elore great big great or big so you see you know another you know
+1:21:13 drawn up image but you know just talking about the melanin situation and when you scroll here you're going to see a lot of these Black
+1:21:21 Knights sir Elon a true Knight of Cam like yes there were moish Knights were they protecting moish
+1:21:29 Secrets or were they protecting Jerusalem are they being hijacked by the are they being colonized by the Moors
+1:21:37 like we were colonized by Amaro a moris royal royalty well we know
+1:21:46 he's royalty the hidden Legacy of the Templar let's get ready we're going to get into this Mount Mo we get into this
+
+## Chapter 31: The mysterious John (1:21:54)
+1:21:54 mount come on keep it cozy the hidden Legacy of the Templars prestor John in the year 1145 the German
+1:22:03 Bishop AOL of freezing reported in his chronicon a most astonishing episode the pope he reported had received a letter
+1:22:11 from a Christian ruler of India they say whose existence had been totally unknown until then and that King had affirmed in
+1:22:19 this letter that the river of paradise was indeed located in his realm the river of
+1:22:26 paradise Bishop OT named as his iMed ediary though whom the pope had received
+1:22:34 the epistle Bishop Hugh of
+1:22:41 Gabel a town of the Mediterranean coast of Syria H is this the same
+1:22:48 H is the same H could it be the same all right I don't know
+1:22:56 let's just go
+1:23:06 bang all right the ruler was reported was named John okay Interesting Man interesting
+1:23:16 right so this bishop H gabal Town of the Mediterranean Ser the ruler it was reported was named John the elder or
+1:23:24 being a priest prester John one more time Bishop Otto named as an immedi
+1:23:34 ediary through whom the pope had received the epistle Bishop Hugh of
+1:23:40 gabal a town of the Mediterranean cost of Syria the ruler it was reported was
+1:23:49 named John the elder or being a priest pressor John he was reputedly a lineal descendant of the Magi got that before
+1:23:58 the Magi these magic these Enoch magicians right who had visited Christ
+1:24:05 the child they say and this is their you know you know I'm saying when East meet West type of situation he defeated the
+1:24:14 Muslim kings of Persia right and formed a thriving so-called Christian kingdom in the lands
+1:24:21 of the ends of the Earth the end ends of the Earth Columbus just found y'all so-called Negroes in the ends of the
+1:24:30 Earth where prestor John was rocking defeating Muslim kings he was defeating the Muslim
+1:24:41 kings but now we should be moabites pressure John it says all that was Graham hanock pres
+1:24:49 John is a Corruption of presor John the Apostle John they say is he St John did
+1:24:56 they hijack him into St John the Apostle Emperor John's of bantine oh we going to get into these basan tees man I
+
+## Chapter 32: Treacherous Templars (1:25:05)
+1:25:05 got to go quick let's go all right Knights of Christ they have the
+1:25:13 Portugal Knights of Christ they have the churches of
+1:25:23 laelia let's get this one there are French men among you of your lineage of your retinue who hold with the sarasin you confide in them and you trust in
+1:25:31 them that they should and will help you this is supposed to be from pror John himself so check it
+1:25:38 out right so he's telling his former brother he said look man there's some Frenchmen among you of your lineage and from your retinue to from your pedigree
+1:25:47 and they hold who hold with the sarin so they're holding with the Moors
+1:25:54 you confide in them and you trust them and they should and will help you but they are false that they should and will
+1:26:01 help you but they are false and treacherous may you be brave and of great courage and pray do not forget to
+1:26:09 put to death those treacherous Templars so here we see some people could read this as oh he's talking about
+1:26:17 he's calling the Templars treacherous or you can read it as you know great courage and pray do not forget to put to
+1:26:24 death those treacherous Templars like those who are committing treachery against the Templars those Templars who
+1:26:33 are treacherous those treacherous Templars those treacherous Negroes am I calling all Negroes treacherous no I'm
+1:26:40 calling those treacherous Negroes treacherous and it appears to me that he's saying do not put to death those treacherous do not forget to put to
+1:26:48 death those treacherous Templars those who are breaking the law breaking the Covenant and that's a preor John letter written
+1:26:57 in 1165 they say we got that I think in uh you know one of the earliest you know it was before part 10
+1:27:05 I know that so let's keep going let's keep
+1:27:17 going all right we're only talking about your kns we're only talking about the kns
+1:27:25 now we got into this before with the Raja her rajas I just want to pick it up a little
+1:27:33 bit as we get into these kesars because we're going to go into quesaria and make a Dismount in khazaria what is kesaria
+1:27:40 it is mosaka it is mosak this Brer we got into David slin
+
+## Chapter 33: Kazaria and Moses (1:27:51)
+1:27:51 and this braer we'll get back into this trust me so don't trip princess Tamara right we got into the tamaras Raj rajas
+1:27:59 it's all connecting Mary the Kazar King David of Tamar now it vexed me I said why are
+1:28:07 they calling this Kazar King and then I just remember the black quazars and the ab Kazarian they're calling AB Kazarian
+1:28:16 and I remember that kesar is mosak is mosaka it's Moses and the original term anology of
+1:28:25 what we're talking about all of it has been hijacked man married the Kazar King David of Taman
+1:28:34 and their son georgees zul zenobius was also King of the kazars georg's zoo was
+1:28:43 to marry the Jewish Ethiopian Queen Jewish Ethiopian queen or Israelite Queen Judith or
+1:28:50 git King David of Taman was a grandson of the C Kagan if you think I'm bullshitting pay
+1:28:58 attention King davidan was a grandson of the Kazar Kagan or King Aaron II via his
+1:29:05 daughter princess Zenobia princess Zenobia married the chief or Prince man
+1:29:12 of one of the kar kesar ethnic or Clan groups ethnic or Clan groups which is a hint let you know we're talking about
+1:29:20 ethnic Clan tribal groups the original khazarians or mashika or
+1:29:29 mosaka that came from the Siberian homeland of the cumans call zingu Empire they were the
+1:29:37 descendants of King Hosea the last king of Israel so we're not talking about the
+1:29:44 hijack quazars you hear about now about these quazar so-called Jew kazars we're talking about the ab Kazarian the
+1:29:51 original ones of that territory before it was called kazara or kasari it was
+1:29:59 mosaka it was named after mosak or Mesi or Moses mosak is Moses and it's the
+1:30:07 tribe of Moses are we going to get it let's try to go all right so these were the descendants of the king Hosea the last
+
+## Chapter 34: Mazaka the founder (1:30:15)
+1:30:15 king of Israel and his Warrior Horsemen from the tribe of manasse who fled into the East and
+1:30:22 eventually established a man sight Kingdom North of China whoa so we got a kingdom north of China
+1:30:31 we got into the David sofin which is Raja haaja the David sand we got into the pror Johns being David sand he's
+1:30:39 called Davis laon and prester John or Roger Roger oh man
+1:30:46 Jadon Roger haraj Chola II all these are names for the same cholen emperor of the
+1:30:53 three indias three indias again Columbus knew about the three indias PR John is
+1:31:01 the Emperor of all of the Indies let's keep going all right cool
+1:31:08 cool where's my moaka drop here we go let's jump right into it for the
+1:31:21 Dismount okay okay okay and with going to go fast the making of Christian communities in late Antiquity in the
+1:31:29 Middle Ages go back you know some months ago we got a great drop hours on this mazaka drop but I'm going get it real
+1:31:36 quick here I'm just talking about mosak the founder Moses the founder where are they hiding Moses where are they hiding
+1:31:44 the foundational Legend of Moses mosak the founder in the early 5ifth Century pH strus my man Isaac Reed did some
+1:31:52 great job on his felo wrote another ecclesiastical history Phil estres was a native of capid doia that is turkey that
+1:32:00 is bantine that is khazaria that is Kazar that is mosak now listen to how
+1:32:08 this applies to Moses and grew up in the shadows of the great capian fathers despite their prominence Festus did not
+1:32:16 Embrace their vision of Orthodox theology instead he and his family accepted the doctrines of eunomius another capian Theologian whom basil and
+1:32:25 Gregory of n or Nissa would personally discredit and vilify so they vilified the OG they Vil what they
+1:32:33 called Orthodox theology which was just the law the law nor did filus remain in capid doia since eventually he moved to
+1:32:42 Constantinople in his ecclesiastical history philus was hence both uh economical economical and local
+1:32:52 he included many tidbits of informations about biblical events in the Roman Empire and he was interested in legends about capid doia when he mentioned
+1:33:01 mazaka now you got this also in uh The Book of Jubilee Josephus I think it's in chapter 6 mentions mosak get that again
+1:33:11 when he uh goes into we might get a piece of it with the tribes of japet so they're hiding the tribe of Moses and the tribe of japed and they're calling
+1:33:19 it mosak and he he he leaves a little hint he says you know there's a on you know this is you know for those that are
+
+## Chapter 35: The legacy remains (1:33:26)
+1:33:26 able to understand there's something about this tribe and he's putting it right there and he's calling it mosak
+1:33:33 which is also mosaka the original name for the city that eventually became kazara when you order a Caesar salad
+1:33:40 you're ordering a kesar salad kesaria these are your black kesars from mosaka
+1:33:47 from mosak the founder and who is this the original name for the city that eventually became cons he noted that
+1:33:54 this name was derived from mosac the founder of the capid doans mosac is an intriguing Primal
+1:34:04 ancestor mosak is an intriguing Primal ancestor his name suggests some sort of semetic derivation in his reputation as
+1:34:13 the founder of the capid Doan seems to hint at a foundation Legend I told you about your foundational Legends for the
+1:34:20 region that was older than the adaptation of Greek myths it was older than the Greeks unfortunately he remains
+1:34:27 completely obscure just like Hugh de pays is obscure you're always a myth to them philes in fact knew so little about
+1:34:36 the legend that he could not match up the consonants and vows in order to make sense of the postulated eological link
+1:34:43 between the city's name of mosaka and moso's name so he Shrugged and invented a makeshift fanatic transfer after the
+1:34:51 passive of time the city was called Messiah through a swerving in the later Roman Empire all that survived whatever
+1:34:59 whatever Legend there was may have been about mosak were his name his reputation and his obscure connection with this
+1:35:07 with the name of the city so they're saying that all that remained after these Romans and Greeks got
+1:35:15 done whatever Legend there may have been about mosak or Moses where his name his
+1:35:22 reputation well you never heard mosak so you have heard about the reputation of Moses so that lets you know we're referring to a famous
+1:35:31 Foundation of Moses his reputation in obscure connection with the name of the city mosak is mosaka are the original
+1:35:40 black kesars from karia which is mazaka and Moses and this is where these roofs this
+1:35:47 is where all this stuff is coming from the myth of mosak the founder was l lost was a lost memory a fragment of an
+1:35:56 abandoned past a casualty of the adoption of Greek mythology or the imposition of Roman rule or the expanse
+1:36:04 of Christianity or the expanse of so either one of these could have killed Moses
+1:36:12 they said the myth of Moses mostak the founder was a lost memory a fragment of an abandoned past a casualty of the
+1:36:19 adoption of Greek mythology or the imposition of Roman rule or the expansion of Christianity in a Greek
+1:36:27 Roman and Christian Society mosak the founder had become meaningless in the Greek Roman and
+1:36:37 Christian Society mosak the founder have become meaningless
+1:36:47 Kazar in case you think we crazy let's go to britannica.com we're making a Dismount right here
+1:36:55 sorry if y'all hear my kids going crazy it's 3: in the morning and sometimes they wake up and Jammy up it's a full ass party going on in the room I'm about
+1:37:02 to check they ass 5 minutes man so they got 5 minutes to go crazy cuz it's about to go down up in this all right Daddy
+1:37:11 Daycare all right kazari turkey remember the bantine the the original Holy Roman Empire all right so you got this Roman
+1:37:19 night stuff happening here and then there's a new Roman Empire there but originally it was here and this casari is mosak and are they hiding the tribes
+1:37:28 of Moses and calling it some Roman situation all right so or are they hijacking it all Roman kazara all right
+1:37:38 Central turkey all right so we talking about kazari ceri
+1:37:44 kazari let's get down a little bit all right it was originally known as
+1:37:51 mazaka later it was called you CIA by Aras for King Ares ues it was a residence of the
+1:37:59 capian Kings and was sacked by tiganis the first king of Armenia so it was
+1:38:06 rolled up on they rolled up on you huh originally it was just mosaka
+1:38:14 Moses now let's get this let's get it and you got this before
+1:38:24 we're talking about mosaka we're talking about mosak we're talking about America remember and Josephus they hide
+1:38:32 him in JP mes mes much of modern Russia get this let
+1:38:40 me get bigger let me get bigger much of modern Russia parts of modern Georgia we got
+1:38:49 the Davis slon of Georgia and the caucuses region Huns ancient mazaka
+1:38:55 mosak MOSI mosa and musavi in capid doia Moscow reflects the old name possibly
+1:39:04 migration as far as South American right there body bag so don't
+1:39:12 get fooled with this jpip they're just talking about the tribes of Moses and it's coming out of Roose
+1:39:20 Russia modern Georgia mazaka mosak MOSI and it says possible migration as far as South
+1:39:29 America possibly the MOSI mashi and cultures in South America and the now
+1:39:36 dead mashika languages in Peru much of Northern Russia Moscow and region mosavi
+1:39:43 fiends Baltic State all this is Roose all this is Clan Ross all this is you all this is Andrew all this is Israelite
+1:39:51 Kings Jerusalem possibly the m shei and cultures in South America and the now dead mashika
+1:39:59 languages in Peru when you research these languages they just went extinct in the early
+1:40:07 1900s they just went extinct in Peru in the early 1900s and it's the same mikica that
+1:40:14 mxico is mxico is Moses Moses is Moscow hell yeah it's Mexico too Moses is
+1:40:22 across the board because the Creator intended for this foundational Legend to rise back up from across the
+1:40:40 board he preferred to mention mosak the founder and mazaka the Region's original founder and the city's original name
+1:40:47 even if the shards of their memory left him puzzled about the connections rather than wanting to forget get old legends
+1:40:54 about capid doia FIA struggled to recollect and record them he was still trying to remember the past and I'm
+1:41:02 telling you we're only talking about press John we're only talking about the
+1:41:10 night's Templar only talking about hug go day
+1:41:18 you gu they pains we only talking about hug get they pain
+1:41:25 a nice Templar they're protecting the Solomon Dynasty they're protecting the Ark of the Covenant and this is your
+1:41:34 king and David will reign again this has been part 21 of the investigation of
+1:41:41 prestor John stay tuned we digging on it hope you are enjoying a continuation of
+1:41:48 your year and I look forward to our new year and our new Harvest and our new
+1:41:54 Redemption stay up sud
+--- END OF TRANSCRIPT ---

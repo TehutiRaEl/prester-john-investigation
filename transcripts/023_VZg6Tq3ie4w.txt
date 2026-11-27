@@ -1,13 +1,831 @@
 n: 23
-title: kingdrop 2017 | Prester John #22 | Rechabites, Kenites, "Mongol" Karaites | The Law Keepers
+title: kingdrop 2017 | Prester John #22 | Rechabites, Kenites, Mongol Karaites | The Law Keepers
 video_id: VZg6Tq3ie4w
 url: https://www.youtube.com/watch?v=VZg6Tq3ie4w
-duration_seconds: 6300
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 6300 (1:45:00)
+published: Jan 6, 2017
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 4359
+likes_at_capture: 129
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-27 ~03:16-03:23 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 783 (769 verified from the saved panel PDF + 14 from the live-panel tail read, 2026-11-27 ~03:16-03:23 PST; single browser run, last segment not independently corroborated)
+first_segment: 0:01
+last_segment: 1:44:54
+fetched_date: 2026-11-27
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- CAPTION GAP (panel's own record, carried as a timestamp jump, nothing invented): 20:16 -> 20:51 (35s) with no segment in the PDF or the tail read.
+- Skip-navigation repair 2026-11-27: 5 panel line(s) cleaned — YouTube 'Skip navigation' UI tokens stripped, 5 merged segment(s) split, 0 segment(s) whose text the panel print did not render (every split segment's text was present in the print). Split direction per line: text after 'Skip' goes to the following bare timestamp (same-layout precedent #012 1:45:32); #023 2:33 (~393 wpm), 1:27:31 (~334 wpm) fail a speech-rate test if kept whole; 1:31:49 (~270 wpm) and 1:40:11 (~263 wpm) lean split. 1:40:11 is CORROBORATED by the live tail read (tail 1:40:19 text matches the split exactly). 5:45 is a rate outlier: the whole-line rate (~240 wpm) is plausible but A would be ~407 wpm, above this video's observed clean-segment max of 350 wpm (11:21) — the split direction there rests on the panel's own printed 5:54 timestamp (raw layout shows '5:54navigation' on its own line, then 'Skip', then 'broke away man have been building' as the 5:54 segment's text) and the #012 precedent, not on rate. Known limit: the raw layout alone does not discriminate split direction — see PROGRESS.md 2026-11-27.
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/023_VZg6Tq3ie4w.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 14 segments 1:43:14-1:44:54 from the live-panel tail read (same browser run as the PDF, 2026-11-27 ~03:16-03:23 PST). Tail text verified against the PDF-verified overlap (from 1:40:04): 21/23 exact matches. The 2 diffs are the Skip/navigation merged line at 1:40:11/1:40:19, which the repair splits — the tail's 1:40:19 text matches the split exactly, corroborating the split direction. Seam 1:43:07-1:43:14: one segment may exist in the gap; not invented. Last segment 1:44:54 'delos alinos and next time man we're going to get' is cut off mid-sentence as shown in the panel; not completed. Last segment NOT independently corroborated by a second browser run.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button is NOT a reliable caption check; the transcript panel is the source of truth.
+- The browser task quoted no segment count (the panel displays none); its first segment (0:01) and last segment (1:44:54) match this file. The panel print renders only the first ~770 segments, so the tail was captured separately as verbatim text. Counts above are from the PDF + tail.
+- CC BUTTON NOTE CORRECTED: the builder's boilerplate said the player CC button read 'Subtitles/closed captions unavailable' on this video; the browser report establishes that only for videos 2 and 3 of this run (#024, #025) and says nothing about the CC button on this video. The claim is removed for #023. The CC button is NOT a reliable caption check in general; the transcript panel is the source of truth.
+
+
+## Chapter 1: Community support and gear (0:01)
+0:01 if they can't tell us who we are how can they tell us who we're not man I'm excited love to everybody krice Rock the
+0:10 drop Shabbat shalaan love to J Stu love to the family love to the community love to everybody
+0:19 surfing the wave um supporting the site supporting the shirts man I'm so excited man love to Uno man he gave me the drop
+0:27 on uh you know how to kind of do things myself be more economical and do different things man so I got the shirt
+0:33 press in man I got I got all the all the patches and the letters man we got a new slogan y'all y'all ready we might have
+0:42 to get some flutes for this one I mean we impressed John 22 I told you this is going to be a 22p part series we might have to get some flutes going for this
+0:50 one man but yo so now I got the all the joints to be able to you know kick out you know my own product man I feel good
+0:58 about that you know what I'm saying just to kind of you know put my own touch on it man do it myself you know what I'm saying have my fam rock rock it for me
+1:07 man and get it going man it's going to be beautiful man so the new slogan y'all ready y'all ready y'all ready no hijacks
+1:17 allow bang I should have put that bang on there but no hijacks allow so I got the letters I'll be putting them on myself
+1:25 I'll be putting the patches on myself uh it's the uh the plastic saw what's it called plastic saw uh heat press you
+1:33 know situation man it's it's a beautiful thing um it's a good quality you know very cool situation that we could you
+1:41 know I'll be able to keep changing the slogans and make it you know make sense man keep it fluid for everybody man uh a lot a lot cooler man and I just feel
+1:50 good kind of you know making it come from us to you um on a more personal level so no hijacks allowed I know some people been waiting for that one people
+1:59 hear me a long time ago man WI a no hijack shirt coming man so we got the joints man um so yeah you know starting next week you know I'll be uh you know
+2:08 getting those ready to get cranked out um we still have a few of the uh if you can't if they can't tell us who we are how could they tell us who we're not and
+2:16 uh we'll keep coming back with those and different things man but we're going to keep it moving we're going to keep it uh fluid over here be moving water love to
+2:24 everybody dropping that drop and again man love to Uno for that man I'm really excited to get you the know hijacks AOW shirts # drop nation and then we're
+2:33 going to man you know what I'm saying do all kinds of fun things man change up the colors and change up uh you know what I'm saying you know from you know
+2:42 shirts to the you know hoodies and you know different things like that man pretty soon you know I mean we we have a good time with this man and again we got
+2:49 the swag freak you know what I'm saying love the ra love the D will getting going with that man so these are all ways to support us uh everybody sign up
+
+## Chapter 2: Direct support and funding (2:58)
+2:58 for the drop tun package love to y'all y'all uh send me your music keep sending your music in to the drop box uh if you
+3:04 need uh that link again email me music 432 th drop.com if you've been signed up for a while and haven't sent your music
+3:12 in for a while send it all in if you need that link get at me music 432 thedrop.com or email me at drop dropn
+3:21 432 th drop.com I know that some of y'all are just signed up you know just as a way of supporting it's $5 a month
+3:29 so you know if you just want to support us and support the framework at 4 through2 the job so we can get the software and everything that we need to
+3:36 you know come to even more pure water um build our own you know radio network our own um entire Communications Network as
+3:44 you know we got that acres of land coming 10 acres of land man love to hire love to uh ad man I mean we pieced up
+3:52 for that so we're moving along we're moving along and you know it's going to be soon I man I you know I'm boiling over with the uh you know just vibration
+4:01 and joy to get on that land and start building it with the family that's already there man again so if you are supporting this you're supporting us
+4:09 this $5 a month is very you know critical you know what I'm saying to our framework keep supporting that King uh J
+4:18 St man all you got to do is come over here you can click on support drop nation that that's how you support J personally and what's going on with the
+4:26 family out there all the lovely family Vanessa Perkins and chaliz and Chamilia all the Queens holding down to King Mario holding down to King J St all the
+4:35 family that's connecting with him soon I know people have plans so things are happening man and and and that's the best we can do that's the best version
+4:42 of ourselves uh you can click on the PayPal right there if you just want to drop some drop you know what I'm saying some people drop five bucks I'm like man love to y'all man cuz that that helps
+4:51 you know what I'm saying uh you know some people drop you know 50 bucks and people drop more than that so we will be also coming with a framework for those
+4:59 that want to support uh someone left a message and say you know uh if somebody wants to give bigger donations but they want to do it more um you know what I'm
+5:06 saying Anonymous I guess you know so we'll have a framework set up for that too uh as we get going so you know for those that want to you know put in you
+5:14 know a nice chunk man um to you know help the children help help the family uh you know build on the land that we already purchased you know we put the
+5:23 20,000 out of our pockets you know we we took that away from whatever we were doing in our families put that together
+5:30 for you to have a refuge you know what I'm saying so that support that you're doing to the PayPal or just straight up
+5:37 to drop Nation you you can also click uh right here nice and easy off the YouTube page you know what I'm saying and give
+5:45 some love to uh the family that's there and I'm making this very specific I'm going to do a whole new G for me a whole new one um that's a general one because since J St and I and the family been out there all this time and you know what I'm saying they there the ones that you know
+5:54 broke away man have been building
+6:02 and building with us and we've been building with them so we need to be able to you know help them manage specifically so this you know go for me
+6:12 right here these funds will offer support to Jay St in our tribe you know we're going to dedicate this 100% to Jay
+6:19 Stu so everything that's coming in here from this point everything is going directly into the hands of J Stu uh so
+6:27 far man you I'm just proud of everybody I I don't compare this to anything cuz I've never done this before you know what I'm saying so this is an amazing effort to me you know what I'm saying
+6:35 and we're going to keep doing it because we're just testing and growing and as we test these these these energies these you know what I'm saying we can separate
+6:43 the hijack we can do the Alchemy we can come together you know what I'm saying after we've tested all these things man we know that we know what a hijack is so
+6:51 when our family comes together like this you know it's hijack free we're rocking our shirts no hijacks allowed we're talking frequency no hijack frequency
+6:59 out and if you want to support that keep supporting J St and again this is going right to the hands of J St all but about
+7:08 $210 of this has already gone into the pocket into the hands into uh the support of the family so uh on Monday
+7:17 I'll be going doing another wire for another 200 and that'll be pretty that'll be everything that's in here so even though it says 1360 all of it has
+
+## Chapter 3: Vision and community building (7:26)
+7:26 gone already you know what I'm saying other than that 200 that I'm going to put in wire directly to my man J Stu this week all of it is already going
+7:33 directly into the hands of J Stu and the family there because you know again it's supporting a family that has broken away already you know that needs help in
+7:41 their transition that's already getting transitioned on the road during their trials on a road food whatever the essentials the brothers and the sisters
+7:48 need as they are bearing through a cold winter you know but they're getting through it beautifully man and every time we talk and connect it it's just an
+7:56 amazing um inspiration so keep being you know keep inspired man love to Richard how and everyone dropping that drop
+8:03 anonymously man this is a beautiful Drop beautiful drop all these drops are keep you know keep flowing in so just know that when you put this in it goes
+8:11 directly to the hands of the family and click this link man so y'all know how beautiful the family is and y'all can see the beginning and this was months
+8:20 ago and they're out there right now rocking rocking rocking with the Creator and their sacred trees and we will all
+8:27 be united we are already United you dig so uh keep supporting man keep loving and again I'm going to start a whole new
+8:34 one just more of a general one you know what I'm saying as you know for everybody as people start motivating cuz eventually people will start motivating
+8:43 but for the people that are already setting the precedent already putting it down already you know leading the way I think you agree that we can build one
+8:51 community at a time here and this is the community that has uh you know transitioned you know right before your very eyes man hey hey how
+9:00 you already know how we do it love the drop Nation you got the drop keep rocking the drop keep supporting the familiar familiar you already know how
+9:09 we do man like I said this is part 22 and I think we going to need some fluts for this so let's go into that drop
+9:16 Library let's bring it all down I know I'm hyy I know I'm hype the energy is Flowing we know great things are uh upon
+9:25 us and even know no matter what hijack you're going through no matter what jam up you going through I'm going through
+9:32 it with you all right I'm going through it with you man trust me on that I'm going through I'm going through it with
+9:39 you I'm going it through it with you we are manifesting the drop together
+9:49 y'all hope you're vibing man to all this dropping here man so much family has dedicated these Great Links I have lots
+9:58 more to put up for you you know I drop about eight at a time whenever I can sit down and do it you know I'm doing this myself y'all y'all
+10:06 be patient y'all be patient y'all be patient we got a lot going on for you we
+10:14 trying to get this land oh my goodness we're getting our uh our virtual you know connection and
+10:23 servic is going to the public to the people to the community we're tuning this music
+10:30 we're doing our own shirts we're in the schools getting the frequency of learning connecting to the
+10:37 children we putting the communities in 432 man and all this is happening while we're dropping that drop so it's a lot
+10:46 going on I appreciate all your help all the love all the prayer and that's how we get down
+10:53 [Music]
+10:55 so Vibe out Vibe out Vibe out Vibe out I mean this so much drop we
+11:04 have not got to yet right we're just beginning with this drop so one of the other services we
+
+## Chapter 4: Historical analysis and origins (11:12)
+11:12 have is these free PDFs check out uh let us find the TRU who has many PDFs on his site as well all right keep it going man
+11:21 I mean that's the inspiration for this I saw what let us find the truth there and I said wow how can we put it in our frequency you know what I mean so here
+11:27 we go but how do we do this where do we start with these black haar with this preor
+11:34 John part 22 how does it
+11:37 [Music]
+11:40 relate well we just got a document out the University of
+11:48 too and uh this is out the Chicago Journal but the the the last one out the Toledo
+11:56 University definitely uh broke down beautifully how uh you know the re-examination of prestor John and all
+12:03 that so after coming out of Toledo now we're coming out of
+12:08 [Music]
+12:10 Chicago I just want to kind of see where we at right quick with these cushites coin and
+12:19 quazar let me get my water cuz uh once I get started we're going to flow Mighty
+12:27 smooth with this
+12:37 right again Dodge to hijacks people I know everybody you know this weather's driving people crazy man I'm trying to
+12:45 feel good got my tea hot and cold and cold and hot man Dodge all hijacks y'all
+13:00 but I'll keep fighting if you keep fighting with me tell you that I'll keep fighting if you keep fighting with
+13:08 me Chicago Journal this is from uh Patrick T
+13:16 English Journal of near Eastern
+13:19 [Music]
+13:23 studies we have a date here published the University of Chicago press 19th 59
+13:30 okay going to 1959 it was accessed in 2010 whatever that means all
+13:37 [Music]
+13:42 right cusats cooin and Kazar when Herodotus visited cois mingia
+13:50 in the 5ifth century BC he found its people to be as described them black skinned woolly hair
+14:00 just roll with we're talking about the co Che all right black skin woolly hair that is
+14:09 seemingly of negro type automatic we just talking black
+14:15 quazar we're just talking Abazar
+14:20 [Music]
+14:23 is oh I need some more tea can y'all hook me up anybody got the drop on them some uh you know ginger tea or something you
+14:32 know what I'm talking about you know what I'm talking shabash shalawam man get cozy get healthy all that
+14:39 man they were he says circumcised and he quotes the Coan the Egyptians and the Ethiopians he remarked
+14:48 are the only races which from ancient times have practiced circumcision interesting
+14:56 huh the Phoenicians and the syrians of pal Palestine I.E the Jews themselves admit that they adopted
+15:05 the practices or the practice they're saying from Egypt so he's saying that the syrians the Jews
+15:14 the syrians of Palestine the Phoenicians adopted it he's saying from Egypt he noted that the cians were linen
+15:23 wore Linen in the same way as Egyptians and different and differently from all other peoples
+15:31 now when we mention these Egyptians here I want you to think about the shepherd
+15:38 Kings cuz we know that this is not your typical you know what I'm saying Egypt rundown or story of this it's that so
+15:45 we're connected these Hebrew these these Shepherds these so-called heos we're connected all
+15:53 that how do the Shepherds play how do Shepherds
+16:02 play he noted that the coochs wore Linen in the same way as Egyptians and different differently from all other
+16:10 peoples after making inquiries both in cois and Egypt about Coan Origins he came to the conclusion that the
+16:18 legendary Egyptian World Conqueror SEO CEST
+16:24 costus must have left part of his army on the river of fais and he was returning from what is
+16:34 now South Russia so he's saying that this Egyptian
+16:40 uh conqueror must have left his army in southern Russia so let's see how these Jews play
+16:50 now this particular researchers is trying to connect it through Egypt so we're going to flow with it but
+16:57 we know that a lot of this is code word when they say negro and we know that Egypt is here we can kind of see what
+17:05 they're hinting at even though they say Egypt or they say this or say
+17:11 that now before I even get started I just want you to meditate on this image right
+
+## Chapter 5: Heraldry and symbolic imagery (17:19)
+17:19 [Music]
+17:22 quick let's see let's see h
+17:29 meditate on this image they call him Dam Nicolo Prince of Congo on a visit to
+17:42 Portugal notice he's rocking that same what they call Iron Cross here but
+17:48 Jerusalem cross the same Templar situation we just got into the black Templars
+17:57 right we just got into to the black Templars
+18:02 [Music]
+18:18 right all right how and Wells tried to discredit
+18:25 heraus statement by suggesting that he only called the kochian black because he thought of them as Egyptians and that
+18:33 his ideas of Egypt appeared appearance were confused by
+18:39 many negro slaves seen by him in Memphis negro slaves in
+18:48 Memphis herodicus however records nothing as to his having seen a single negro slave in Egypt whereas he was
+18:56 constantly in conversation with priests who presumably were typical Egyptians of Mediterranean race Mediterranean race
+19:05 since Herodotus noted as a meticulously careful Observer says that the cians
+19:13 were black and wooly hair there seemed to be no reason for supposing that they were
+19:21 otherwise how and Wells quote Herodotus account of the origin of DOA Shrine as
+19:27 evidence that he thought of Egyptians as black well we know that and he says
+19:34 though it's not the Egyptians are black but that the oral traditions of the pr of the priestesses might have changed
+19:42 Egyptian women into black dove that's how they try to spend it right and then they get into the to the
+19:51 Turkish and the abazia all right even if Georgian princes or Turkish land owners were ever
+20:00 settled in abazia it seems unlikely that they would go to the trouble and expense of bringing coals to Newcastle by
+20:08 importing slaves from Africa in sufficient numbers from to form an enduring community so how did this black
+20:16 community get there again meditate on the image
+20:51 I mean meditate till you can't meditate no more because you're getting a lot of
+21:01 different images these days they're switching it up on us a lot let me see if I can get this
+21:09 [Music]
+21:10 bigger the prince also wears around his neck another type of cross the tonic Knights tonic
+21:20 Knights the order of Brothers of the German House of St Mary in Jerusalem
+21:32 so what does this young prince have to do with Jerusalem I mean they're calling him even right here it says laughably laughably he's called Dom
+21:41 Nicolo Prince of Congo on a visit to Portugal this you know this researcher is calling it
+21:50 laughable that he would be called The Prince of the cono you would say yeah he looks like an African prince
+21:56 sure but look at this Jerusalem crossies rocket I know we thought all crosses
+22:02 were equal right all crosses are the same right when you hear cross you say
+22:10 Columbus you say Christian that's all you
+22:24 know you don't think about the different crosses
+22:35 you don't think about the different crosses with these roofs what is this right before we got the true north true
+22:44 South through East through West that still plays and then we had the crossbones and you know that's why we keep building cuz you know does this
+22:52 mean you know necessarily what the OSB you know it's breaking down is coming from
+22:59 these evil or you know these uh Southeast Southwest you know type of thing how do they spin it oh is B is
+23:06 spinning this cross this way how do how would the Andrews spin it they're calling them
+23:14 sarasin Sarah sins Sarah sins Sarah
+23:23 C Sheba Sarah SS that's what they're calling them but we're only talking
+23:31 about the Lost tribes of Israel and the lost tribes of the identity huh they want the DNA they want the
+23:41 blood I mean you're only talking about the pics so what is this cross it's the same cross here as the St
+23:50 Andrew's cross Here's Your Passion of the Christ cross with the sun behind it you see how
+23:56 the Sun is hijacking this passion cross then they got patriarchal then they got the Templar
+24:04 cross and then you have the St Andrew's cross all
+24:10 right Templar cross Templar
+24:17 cross Jerusalem cross Templar Templar look at this
+24:25 Jerusalem cross Jerusalem cross Templar Jerusalem cross Templar Jerusalem
+24:32 [Music]
+24:33 cross so again they say laugh will be this is called Dom Nicolo Prince of Congo on a visit to Portugal note that
+24:41 the prince wears European clothing and icons a royal caret cap with two versions of the tonic Knights of the
+24:49 Holy Roman Empires cross Patty p on the B all right the Iron
+24:56 Cross version commonly used by the modern German military and the Triangular closed tip version of the
+25:04 Cross pet these types of crosses were also common in British heraldry also common so other than them being used or
+25:13 hijacked in their Roman version or their passion of of the Christ
+25:19 version they're also use and what they're calling British royalty now you
+25:27 research that Brit or Britain or Brit means Covenant Brit Britain Britain is the land of the Covenant or people of
+25:35 Covenant so these people Britain is not the land of the Covenant but it's where people like the Scots in Scotland were
+25:44 who were people of the Covenant and they called them PS and Clan Ross and the Roose and Russia and
+25:53 Roose and in that you have the Georgia in Russia this King GE right then you have this uh whole line
+26:02 that's coming out this David and David and sloin and they're also calling him pror John and he's connecting to the carots the Mongol carots calling him
+26:11 Wong or an K and how's that connect right into scripture yeah we going to go right
+26:20 there baby we going to go right to Jeremiah I ain't no liar
+26:29 so all crosses are not the same you have to know your crosses and know what they were
+26:36 [Music]
+26:38 rocking did y'all uh make me some tea yet y'all make me some tea no okay well you know I'm I'm going
+26:47 to make it through but I'm going to get some tea after this man oh yeah drop his tired man drop his tired a lot of people are woring out
+26:55 right now man and then just drain and all that man so I'm with you so all I'm saying I'm with you you feel like you're breaking down like your body's breaking
+27:03 down and all that you know when you choose up it don't mean the pressure stops it don't mean that life gets all you know fuzzy and cute and man
+27:11 gets real man and it takes everything but we going to make it we going to make this man we
+27:18 going to do this the prince also wears around his neck another type of cross what they calling the knights or tonic Knights the order of the brothers
+27:27 of German house of St Mary in Jerusalem right so whatever they're calling it you know these German swarthy black German
+27:34 swarthy or a cross of the Portuguese Templar knights which would be read the prince
+27:42 also wears a medieval treeone jacket all right so you
+27:48 know keep this in mind all right keep it in mind all right
+
+## Chapter 6: Abazian Negroes and history (27:59)
+27:59 so let's get it right here this is abasia or AB khazaria remember khazaria kesar Caesar
+28:08 kesar was originally mazaka or mosak
+28:17 mosak so every time you hear khazaria cesaria whatever they want to
+28:23 call it the original bezan tee what they calling the original
+28:32 uh uh black Holy Roman Empire you know Germany and all that kind of stuff they kind of hide a lot of what was going on
+28:40 with these tribes that were ruling from this area named after
+28:48 [Music]
+28:52 Moses so this is abazia is so far as I know the only negro community in the whole world outside of
+29:00 Africa and the coastlands of the Indian Ocean whoa so this researcher kind of put themselves on blast with this
+29:09 one the only negro community in the whole world outside of Africa well now we know where we
+29:16 stand so when you keep hearing this uh negro Egypt thing they're only looking at it from a perspective so we know now
+29:26 we know that there's only one negro Community outside of Africa so they have to link everything to Africa they have
+29:32 to by default keep linking you to Egypt keep making you Egypt African instead of
+29:40 Egypt Atlantean they make a Egypt African all right again it popped off
+29:48 here first and that's the whole point so uh let's see the that the abaz ab ab kazazi or
+29:58 abian Negroes are a surviving remnant of the ancient cian seems to be a valid hypothesis so of course he wants to link
+30:08 you to Egypt well if you do that you got to come all the way back here to
+30:17 America AB kazaz we just belly flopping cuz we about to get it we about to get it actually let me get here Band 2 there
+30:26 might be a possible connection with the band ethnic prefix abaa the plural prefix for the
+30:34 grammatical class of human beings we do not know that the people whom the Greeks
+30:41 called Co Choy or Co coo called themselves by that name it is conceivable that they called themselves
+30:50 abaas and that the modern community of abas in that case took his name from them if so the
+30:58 syllable K is the root or real name of abaz of ab kazian people and Country as
+31:07 with b gandha and bu gandha the use of quazi Bantu grammatical classes is a feature
+31:16 of some Eastern or east caucus languages then it goes into the warlike and Powerful barbarians of Kash kashka
+31:25 Northeast of the hittite empire were dangerous neighbors to rule hatus or hatus hatas all right then that's where they're connecting it to
+31:33 Kush and you know all that good stuff but we have kush here and that's the that's what we're digging on so they're going
+31:41 to keep connecting you to Egypt there and we have our Egypt here that's the same thing that we were getting at with
+31:49 uh you know horse Butler man is's that you know it's here stop making it over there now I didn't notice but I found
+31:58 out recently that uh the Dropbox link that we put up to still download the horse Butler video
+32:06 has also been removed under some you know fraudulent uh copyright
+32:13 situation so they Horus Butler had it removed from not just YouTube but also the Dropbox
+32:21 link wow I didn't know it was that serious horse Butler man I didn't know you were going to find ways to block
+32:28 videos on Dropbox and YouTube Bro wow I mean now I got to go back and
+32:34 watch this again like what did I
+32:38 [Music]
+32:40 say all right so the next round is just uh re-editing this joint chopping it up and uh emailing it to y'all man so we
+32:49 going to get it out so uh shoot me your email you can email me at music@ 432 thedrop.com as soon as I chop it down
+32:57 into like small all the seg segments I'll start you know emailing out to whoever wants to to get whatever man because I want you to have that
+33:04 information and we see what these people that call themselves our elders will do to block the information find a way to
+33:13 block it and remove it and ban it on Dropbox so you can't even download it and that is your Horus Butler the one
+33:21 that you supported and bought his book and I bought his book this is what he's doing when you disagree with any part of
+33:28 his information so it's all good this one's for you I'm allergic to
+33:36 horse
+33:37 [Music]
+33:41 bu right that's for horse Butler now we're ready to go and I want my tea horse Butler made me some
+
+## Chapter 7: Khazar origins and literature (33:50)
+33:50 tea all right all right so we got the ab kazian Negroes let's go let's go let's go AB kazian negro let's go to
+33:59 Wikipedia let's go to Old Wiki sometimes they got something for us to to build on to drop
+34:06 on Kar correspondence the kar correspondence was an exchange of letters in 950 to 960 between
+34:16 hasai IBN what that whatever that IBN is shapr foreign secretary to the
+34:23 khif of Cordova and Joseph KAG G of the Kazar W that's a mouth fo
+34:32 huh this khif let's go it is one of the few documents known
+34:40 to have been authorized by a Kazar so like all the other things that have to do with what they called
+34:51 here what they call here these these Negroes this Negro Community these ABC Negroes right these
+34:59 black skinn what they say it started off you know They Came Out Swinging with this one
+35:06 Man Came Out Swinging man he found it to be and described them black skin and Woolly hair seemingly of negro type and
+35:16 then he wants to go into the Egyptian hypothesis again they give you some things these Scholars and these research but they never give you the full drop so
+35:23 that's what we doing we we doing Alchemy man we taking the energy from this Stu we getting the Moshe we getting the
+35:30 babies out the bath water oh we getting the Moshe we getting the moset
+35:37 today that's why I had to do it man I was about to just go get healthy on y'all man just take a couple days man get some great sleep bounce back but I
+35:46 had to drop this man then I'm going to crash the hell out but this is you know we going to get this moset out man so bear with me I might have to sneeze on
+35:54 y'all a couple times but you know I'm sorry man but I'm going to get get this drop man blame it on the Chemtrails man let's go so it's one of the few documents all
+36:04 right that have been known to be authorized by kesar and of the very few primary sources of kesar History it gives both an account of the kesar
+36:12 conversion to Judaism all right and it is and of its progress in subsequent Generations so we all heard about the
+36:21 kar conversion now which KR conversion are we talking all right just like the snake you get
+36:30 one version of the snake and there's an indigenous understanding and comprehension of what this snake really
+36:37 is what this energy really is but they give you an abstract version of ooh slimy crazy evil snake tricked tricked
+36:47 Eve you know yeah there are two you know varieties of this stuff what is yours
+36:55 they give you theirs they give you an abstract variety of what they uh observe on you
+37:02 but you have to observe yourself and come back home to see it through your eyes not their eyes so they give you one
+37:10 KR because we get the drop over here we look for the we looking for the uh the
+37:17 black skinn woly here Kar let me just put in look go over here
+37:25 and just put in Black quar man y'all got me working today
+37:33 man if y'all don't send me some TV you know on Skype or something man you know hook me up
+37:40 man got me
+37:44 [Music]
+37:46 working black Kar what's this who are these guys
+37:59 so they're calling these the original Jews in Africa years ago black African people so horse first we wake up and we say we
+38:08 black we African oh look at these Africans so you know but these are what they calling original let's get
+38:15 into these Kars let's see if we can find something cuz they HDE all this stuff
+38:22 so you know Finding real images man these days especially on Google man man she sometimes they tuck something in
+38:31 here for us you know what we got to do we're going to put
+38:39 negro AB Kazi something like
+38:49 that okay well a lot of us seen this going be full right
+39:05 this is a black quazar he's not converting to Kazar he represents the original look at
+39:12 his hair right so you know we know that they're all wearing a bunch of wigs but this is
+39:20 the hair that they are replicating this is the hair that they are replicating they are replicating the woolly hair
+39:28 remember Patrick T English already told you that these kiefs or these Kazar are
+39:35 black woolly haired negro people ab kazari ab
+39:42 kazia they say thought to be Egyptians all
+39:51 right so when you get these images that's who the OG is let's go
+40:01 [Music]
+40:05 back so we keep hearing about this Converse but we're still you know we're just looking for the original so let's go
+40:12 into actually let's get this let's get this so we're talking about the letter
+40:18 of has die has die how's die what does this letter got to do with
+40:26 things first messenger found his way to Constantinople where bantine authorities refused to permit him to proceed further he returned
+40:34 possibly taking the so-called Sher letter pinned by a Kazar and possibly intended for Hai back with him
+40:43 eventually hai's letter was given to Jews attached to a croit Embassy and
+40:51 reach kazara which is mosaka which is Moses via yet another messenger Isaac Ben
+40:59 elizar of Nimitz so Joseph's reply gives an account of kar history and of its
+41:07 current sociopolitical and economic status he further invites haai to come to khazaria an invitation that haai
+41:17 probably never accepted the correspondence has survived in three slightly variant versions over the
+41:24 centuries so people have rewrote this stuff I has thy son of Isaac son of Ezra
+41:31 belonging to the exiled Jews of Jerusalem and Safar a servant of my Lord the king bow to the Earth before him and
+41:40 prostrate myself towards the Abode of your majesty From A Distant land I rejoice in your tranquility and magnificence and stretch forth my hand
+41:47 to God in heaven that he may prolong your reign in Israel praise be to the benefit the
+41:55 benefit the the beneficent God for his Mercy towards me
+42:01 king of the earth to whom abdar rahman's magnificent in power are known bring
+42:10 gifts to him conciliating his favor by costly presences such as the king of the
+42:18 Franks okay here comes these Franks Here Comes these
+42:25 Franks that train is never l remember what we got from Jessie B it shows that the roofs we're going to
+42:34 get into this Georgia Russa Russia we've been in that get the previous Parts if you don't got to drop on that Roose Clan
+42:40 Ross Ross Ross Roose
+42:59 this family was strongly associated with Clan Ross all right Ross is Roose so you get into the Drew is Roose is
+43:08 Ross which they are only connected via the patron St
+43:14 Andrew to what they connected here as Jesse Ben connected for us the house
+43:21 of Andrews from the race of St Andrew and the Kindred of the kings of Jerusalem let's go back all right we're going to
+43:30 connect all this stuff let's go Franks Franks that's what I wanted to get
+43:36 so it shows that the roof were part and partial with the
+43:47 Franks okay so Franks and Roose are going hand in hand informing the Knights
+43:53 Templar informing the Knights Templar all right so it shows that the roots were
+44:01 part and parcel with the Franks ining the knight's Templar and this supports my findings that the Franks and Russians
+44:07 were of the same stock of people the red ones Russia is the land of Roose and
+44:17 we're only talking about the princes of Roose part and parcel with the Franks
+44:26 this is a Prince you don't think he's a prince of roseth we're only talking about the
+44:35 Templar right the knight's Templar
+44:46 right such as the king of the Franks says hesi son of
+44:52 Ezra the king of the gaban who are the Germans the king of Constantinople and others and their gifts pass through my
+45:01 hands and I am charged with making gifts in return let my lips Express praise to God Of Heaven who so far extends his love
+45:10 kindness towards me without any Merit of my own but in the fullness of his
+45:18 Mercy I always ask the ambassadors of these monarchs who bring gifts about our Brethren the Israelites the remnant of
+45:25 the Captivity we're only talking about the remnant
+45:34 people whether they have heard anything concerning the Deliverance of those who have languished in bondage and have
+45:40 found no rest he was anxious to know if the 10 lost tribes existed as an independent Hebrew State
+45:53 anywhere at length Mercantile emissaries of corus a land southeast of the Caspian Sea keep
+46:00 that in mind the Black Sea the Caspian Sea the Black Sea they're saying in modern North Iran
+46:08 or Persia told me you know they they have to put it there this is not what he is
+46:15 saying right told me that there is a king of Judah who was called Al Kazar
+46:27 so when we get into the OG wooly hair negro quazars we're getting back into the kings of
+46:34 Judah we're getting back into mosaka khazaria kesar
+46:43 mosa and yeah please remember please remember other than these copper color
+46:52 Roes Rosses
+46:57 [Music]
+47:04 [Music]
+47:10 let me get it here but I do not believe these words for I thought that they told me such
+47:18 things to procure my good willll and favor I was therefore wondering till the ambassadors of Constantinople came between 94
+47:27 4940 944 949 with parents and a letter from their King to our King and I interrogated them concerning this
+47:36 matter again when we talk about Constantinople we talk about
+47:40 [Music]
+47:42 kesar we talk about
+47:54 mosak get it here
+48:00 [Music]
+48:16 see Moses mosa had it up earlier here trying to find it
+48:27 something told me to keep it up for you too cuz they take these links
+48:35 [Music]
+48:53 away see if it pops up like this here
+49:03 all right I'mma get through it with y'all man let's get
+49:07 [Music]
+49:11 it bang so remember when we're just talking Russia parts of modern Russia and the
+49:19 caucus region Huns ancient mazaka mosak Moshi mosa and MOSI and capid
+49:30 doia what did we just mention with these capid doans here we talked about
+49:39 [Music]
+49:41 Constantinople Let's see we mentioned capid dohia earlier I don't see it on this one but all that is going back to
+49:48 khazaria which is where we're going right back into this Con this a Caspian Sea you're going to hear referred to as capid doia
+49:57 capid doia Moscow reflects the old name possibly migration as far as South
+50:09 American possibly the Moshi and cultures in South America and the now dead now
+50:18 dead all right you are now dead the mosika languages in Peru much of Northern
+50:25 Russia r Ro Roose Ross Russia land of Roose so this particular researcher
+50:33 connects it right away to Peru to Russia and that was all
+50:40 hidden in the book of Josephus you look up Josephus I believe it's
+
+## Chapter 8: Josephus and tribal connections (50:46)
+50:46 chapter uh six I believe man we get it like it's the first
+50:54 time we get it like it's it's the first time because it's always necessary to get it like it's the first time for
+51:02 those that don't feel like going back months ago when we dropped this stuff Josephus chapter
+51:09 6 all right let's pick up right here for for goer founded Those whom the Greeks
+51:16 Now call Galatians GS we keep hearing about this GA king king of the Gish King
+51:24 we got the Esau ISU Jesus esus but were then
+51:32 gites MOG founded those that from him were Mages and who are by the Greeks called
+51:41 skians now as the jafan as for Jaan as to Javon and madii the sons of
+51:48 jafet from madii came the medians who were called medes by the Greeks but from jovon jonia and all the grecians are
+51:58 derived thel founded thit which are now called Iber or the iberians
+52:06 right and so that's that's toble so now we got
+52:12 mosak mosak so this tribe that's coming out of nowhere in Josephus this shit's coming out of
+52:21 nowhere but they're call mosak founded by mosak now they are capid
+52:29 doans that's what I was looking for capian now they are capid
+52:37 doans so all this is in the book of Josephus man look up chapter 6 how every nation was denominated from their first
+52:44 inhabitants and jump on down to where MOS mosak jumps out of nowhere as a tribe founded by Moses so
+52:52 you got this tribe of Moses popping out of nowhere man they're hiding it right here and how do you know they're hiding
+53:00 it let's keep reading so this mosak which we are surfing and connecting to mosak the founder which we got last time
+53:09 this Foundation legend that mosak mosaka became khazaria became the
+53:16 khazarians before whatever story of the converts we're talking with the boine and all that we're talking about the
+53:23 woolly hair negro mosak mosak we're talking about the now dead extinct languages in Peru of mo
+53:32 mo mesika the mesik languages tribes of Moses we're going to get to today now
+53:39 they are the capid doans there is also a mark there is also a mark there is also a Mark what's a
+53:49 Mark it's a sign it's a symbol all right it's a sign it's it's a
+53:58 symbol a mark could be referred to as x marks the spot a x a cross
+54:07 and the order brothers or German House of what they're calling St Mary in Jerusalem these Knights this Templar
+54:14 these Knights these mosak these kesars these Templars there is also a Mark says
+54:23 Josephus look at it there's also a mark of their ancient denomination listen up here's a riddle from
+54:30 Josephus there is also a mark of their ancient denomination still to be showed you don't think there's no drop
+54:40 here what is Daniel 12 say knowledge will be abounding you don't think something is to be showed what does
+54:48 Daniel say what does the angel tell Daniel seal it up it will be unsealed one day there is still more to be showed
+54:56 there is an ancient Mark of their ancient denomination still to be showed coming
+55:03 soon for there is even now among them a city called
+55:10 mazaka which is now kazara we're talking bantine we're talking turkey man J
+55:19 turkey but this ain't no Jive for there is even now among them a city called mazaka which may inform form
+55:26 those that are able to understand what is Josephus talking about man I mean this might be one of
+55:34 the most overlooked passages by Josephus in the whole joint told you I'm going to be sneezing
+55:43 and doing this you know sorry man but y'all didn't bring me no tea and I don't feel good man so you know I'm trying man
+55:51 I don't want to wait till after the Shabbat I want to drop this for you so you can dig on all this I'm going drop all these links uh if I ever forget to drop links I'm sorry I go I go kind of
+56:00 quickly just ask and I will give you those links man straight up so you know that's all we do here is bring you the
+56:08 resources the PDFs sometimes people block us but you know hey oh yeah by the way before I go
+56:24 crazy let's try this one since apparently this has to be done
+56:33 because of our so-called Elder hor is
+56:42 Butler wait I got a better
+56:49 man dang you man dang you man dang you man
+56:57 [Music]
+56:58 dang you for making us do this man dang you horse
+57:06 Butler come on man come on man
+57:15 bad I'm just going to put this up for 5 seconds while I drink my water
+57:30 fair use Moos period this is education we don't monetize this
+57:37 platform all right we we don't get you know what I'm saying I I don't drop your stuff and and and get paid for writing
+57:45 writing books on your stuff all right so leave me alone leave me alone man right so
+57:52 mosak MOS were founded by mosak now they are the capid doans there's also a mark
+57:59 of their ancient denomination still to be showed but for there is even now among them a city called
+58:08 mazaka which may inform those that are able to understand that so was the entire nation once
+58:17 called that so was the intire nation once
+58:23 called why in Russia is there a a mcow why in Russia is there a Moscow and
+58:32 who is this mosak and who are these capian and why is there a mark on their ancient denomination still to be showed
+58:39 still to be revealed by the Creator are we in Revelation season for there is even now among the a city
+58:47 called mazaka which may inform those that are able to understand are you able to understand Dr nation that so was the
+58:54 entire nation once called mes mes Moses Moses Moses Moses in Moscow Moses in
+59:05 Peru Moses in South America Moses in Mexico what is the foundational legend of mosak the founder and what's the
+59:13 found foundational Legend of you so-called negro
+59:20 again with they're calling japeth which is a lie meshe is Mosa
+59:28 possibly the Moshe and cultures in South America possibly the Moshe of South America and the now dead mashika
+59:36 languages in Peru which I keep telling you just went extinct 100 years ago just 100 years ago man did the mashik
+59:44 languages in Peru go extinct and those are the Moses languages and we're only talking about the tribe of Moses that goes back to capid doia that called mosa
+59:52 most of modern Russia like Georgia like David sand of Georgia man let's get
+59:59 it like it's the first time where's my Roger where's
+1:00:07 my where's my s s
+1:00:10 [Music]
+1:00:12 s sorry I'm doing this on the fly man cuz you know got to got to add
+1:00:20 up I didn't expect all this to connect you know what I mean I might be sick but I ain't
+1:00:27 crazy we might be we might be tired and weary but we ain't crazy so we're only talking about exilarch exilarch means
+1:00:36 what the kings of Jerusalem during the Babylonian captivity David they're calling David the 6 here sand of Babylon
+1:00:45 and Georgia also known as Roger her Raja cha II Jaton emperor of so prester
+1:00:54 John hey pan father of ha
+1:01:02 die the six of Babylon brother of Solomon who's also an Israelite
+1:01:09 King and another brother he has Hanan which is also an Israelite King Israelite King Israelite King father of
+1:01:17 Israelite King Solomon pre John also called Le Dango do I'm only talking pror
+1:01:24 John did the black manent the found of Youth does the pre John have the found youth does Solomon have the found youth does King David we're only talking about
+1:01:33 elestan emperor of abos and when we talk abos you're talking abisinia which an
+1:01:42 ethologic atmology dictionary abisinia old name for Ethiopia so the ABIA name predates the Ethiopian
+1:01:50 name to at least the 1630s from modern Latin abisinia
+1:01:56 Haba Haba meaning mixed mixture in reference they say to the
+
+## Chapter 9: Prester John and global exploration (1:02:05)
+1:02:05 different races dwelling there I'll be seeing you so what different races are dwelling
+1:02:14 there did Moses leave out of Ethiopia with a mixed multitude and who was the mix what are we considering the mix are
+1:02:22 we talking about Jethro's people are we talking about the tribe of Moses being a mixed multitude what are we
+1:02:29 really getting to and again we're only talking about has died so we're talking
+1:02:36 about prestor John prestor John prestor John being the father of exilar which
+1:02:44 means an Israelite King has died and we're getting here from the letter of
+1:02:50 has died to King Joseph get it so in all actuality this is prestor
+1:02:58 John's son who is also a prestor John now you read about the prester John
+1:03:05 letters coming out but if HDA is the son of prestor John he's also a prester John or a
+1:03:20 David or check this out if this is not the son of PR John then we're only here talking about
+1:03:28 ha di the 6 being the son of prestor John and perhaps this is a ha he could be ha the second this this right here
+1:03:37 could be hasy the third either way he's Hai and we're connecting him with the kings of Jerusalem just like pressor
+1:03:45 John Kings of Judah tribe of Moses all that all of it plays when Ronald Sanders
+1:03:52 says you know hey this is the last Noble image of the Negro he's talking about your nobility and everybody is mesmerized by
+1:04:01 your nobility let's keep going the Coes remember we the other
+1:04:11 author broke these coaches down and he pretty much called them uh Egyptians you know this
+1:04:19 particular Wikipedia joint goes into the Negro there seem to have been negroid component negro this the Black Sea
+1:04:26 region right the Caspian Sea the Black Sea the Black Sea the Amazon was once what the Black
+1:04:34 River the Black River Amazon all right the Black River
+1:04:43 Amazon so C me all this is black but black black but black black black everything black Negro black this black that black this black that black but
+1:04:52 we're getting into energy and when you get into energy things get a little clearer for it is plain to see that the cians
+1:04:59 are Egyptians right and what I say I myself noted before I heard it from others when it occurred to me I inquired
+1:05:06 of both peoples and the coochs remembered the Egyptians better than the Egyptians remembered the coochs and the Egyptians say that they to the Coan
+1:05:13 remembered the Egyptians better than the Egyptians remembered the co all right the Egyptians said that
+1:05:23 they are considered the Coan part of so s sastrous Army I myself guessed it partly
+1:05:31 because they are dark skinned and Woolly hair so whatever this Egyptian Army were they
+1:05:38 Hebrews we have to research the soost cuz we know we have the shepherd Kings rocking in egyp we can connect all these hebu
+1:05:47 habus let's keep going remember your image remember your images remember your nobility
+1:05:55 remember your images let's go Marco Polo now this is a little curveball for you
+1:06:03 this little curveball from Marco Polo from the Atlantic Monthly volume
+1:06:11 104 the experience of the polos therefore are not merely a delightful or romantic tale they afford a bases and
+1:06:20 starting point for all the subsequent expansion of Latin Europe the new knowledge is bound up up with material
+1:06:26 gain the Venetian Pioneer effectively open to Christian Enterprise or at least to Christian intelligence and study
+1:06:35 those markets which every ambitious and Wealthy loving people had long considered get it bigger for you had
+1:06:44 long considered to be the prizes of the world from this time Frankish Frankish civilization directs itself first by
+1:06:52 Overland then by overseas towards that Cafe all right come on y'all get me
+1:07:01 through this give me some energy get me through this let's go all right the Frankish Frankish all right so you already know these Franks play back into
+1:07:08 the Templars right you know these Franks these roots
+1:07:16 were part and parcel with the Franks and forming the niest Templars and this supports my findings that Franks and Russians were of the same stock of
+1:07:24 people the red one we're talking about land of Roose we're talking about the Franks we're talking about the
+1:07:33 Templar so this is the check it out so from this time Frankish civilization directs itself first by Overland then by
+1:07:41 overseas routes towards C where's C I mean we always keep thinking that's like North Africa right they keep bringing us
+1:07:48 to Egypt right let's go or Egypt there instead of Egypt here those Indies so so when we talk about
+1:07:56 Cath and the cathis or the cathis and all this pre John in relations to the cath cathis we're talking about the
+1:08:04 Indies man where it looks to find the riches if not the Empire which at last rewarded
+1:08:12 its unconquerable energy and persistence in the Colombian or Columbus library at Seville we're back to sevilia Spain
+1:08:20 people remember Columbus said he's come to America to conquer the holy city m al Zion in the bibla de colomina
+1:08:29 in sevilia Spain Seville there's a printed copy of the polo record let's go to Marco Polo the Libra deorum or
+1:08:38 Li diversities of Messier Marco miloni which belong to cologne and in
+1:08:47 this there are manuscript notes by Christopher himself through Christopher Columbus's
+1:08:54 notes on 76 of the 150 Pages showing how well he knew and how much he valued the
+1:09:01 book which perhaps more than any other was his guide so this was his guide according to this researching check it
+1:09:10 out and if Polo's name does not occur in the Admiral's Journal of The Voyage of 1492 or read
+1:09:18 the abstract of the journal which is all that we possess yet Polo's Cafe and zipe
+1:09:25 go remember what they call Japan but was also called Cuba let's go are constantly
+1:09:32 in evidence here in so we're going to keep hearing about Marco Polo's Cafe which again CA Tarter tartar all
+1:09:41 this is connected to South America like we got before all right so a week before he
+1:09:48 lands at Guan Han guanahani Columbus
+1:09:55 uh opin or opines that the Penzone suggestion so his he had an opinion about this pinzone suggestion to steer
+1:10:04 Southwest is not made with respect to Kango two days after the discovery he
+1:10:10 feels he must go on to find to try and find Kango and when he reaches
+1:10:18 Cuba all right so we heard about this Kango being in Japan but now we're talking about Kango Cuba
+1:10:26 he believes it from the signs the Indians make to be this very land so the Indians what they're calling
+1:10:35 the Negroes The Woolly hair Negroes are making signs to him where he's now connected this capango to Cuba now
+1:10:45 buckle up where's my T buckle up he believes it
+1:10:53 from the signs the Indians made to be this very land at the same time he is actually anxious to reach the main land of
+1:11:01 China he is determined to deliver the letters of the Catholic Kings to the Grand
+1:11:09 C all right the grand con now so hopeless and an
+1:11:19 anachronism with the said Grand can he gathers the natives a Cuban Monarch was
+1:11:27 now at War the Khan's great ships he understood came to
+1:11:33 Cuba so he's following the great Khan to Cuba Wong Khan press John the carat
+1:11:43 Mongols buckle up to Cuba Cuba look at all the uh pyramids and stuff off the
+1:11:49 coast of Florida all the sunken pyramids and the waters in Cuba and Florida you you know what we talking
+1:11:56 about 10 days journey from the Chinese mainland all right the cotton of the West Indies see how China and Cuba China
+1:12:05 and the Indies are playing again these are asiatics right so these are all the same people ruling the same Turf from
+1:12:13 China is also in India China's Asia and all that is consider India people West Indies would
+1:12:22 be sure of a good market and his cities his majesty was perhaps in the great
+1:12:29 city of cath which is what Cuba it is certain he writes while still
+1:12:36 off the Cuban Coast that I am in front of Zeto and Gwen Zeto Zeto and
+1:12:44 G of Amar Amoy Harbor and Hui hango I'm G butcher these names but you see it
+1:12:52 pull it up let's get this part and again in the cariba and canba which was described to him as the main land behind
+1:13:02 Espanola Caribs right in our language the North coast of South America Columbus believes he has at last located
+1:13:10 the name and Kingdom of the KH in South
+1:13:16 America not in Ethiopia Africa not in uh Asia over there but in the Asia here in
+1:13:24 the China here and the tartar here in the ca right here in Cuba and South America they have fooled you everything is
+1:13:33 here everything in our language the North coast of South America Columbus believes
+1:13:42 he has at last located the name and Kingdom he said he's looking for the king he's looking for the priest king
+1:13:51 the prestor the priest king Juan King The King you see the crown you see the crown he's looking for the king they
+1:13:59 calling him a Mongol they calling him King David that's how they're hiding them in your
+1:14:09 history in South America Columbus believes he has located at last the name and Kingdom of the
+
+## Chapter 10: The legacy of the Carites (1:14:17)
+1:14:17 KH let's keep going now we got into that Davis slon
+1:14:23 this cousin of Queen tamari Tamar this Tamar plays huge when it comes to Jerusalem lady androse the
+1:14:31 house of androse let's get it right here King Aton was married to an Indian princess
+1:14:41 whose father was the cholen emperor of the three indias again there's three their son Prince
+1:14:48 Jaton was to reign as the cholen emperor Rajah Rajah cholen II king of
+1:14:56 listen up also had a interesting religious background as his father Prince
+1:15:03 David was a so-called Christian yeah all right we know the
+1:15:10 noorian game they're playing but they want him to be they want him to be but he is an
+1:15:18 Israelite so this religious background of the father of Prince David they say of kesar Jewish
+1:15:27 ancestry not kesar Jewish conversion but the ab Kazarian the wooly
+1:15:33 hair negro Israelite ancestry which is not Christian
+1:15:38 sorry and his mother a edian Jewish lady right so could it be that they kind of
+1:15:47 made up you know could it be that the quazars aren't even the quazars like we thinking these Jewish people converted from this and they like huh what do you
+1:15:56 mean the real K are being these these these woolly head negro people and could have be that they made
+1:16:03 up this huge conversion story and modern you know what I'm saying uh you know modern historians to throw us way the
+1:16:12 off to think that everything coming out of here is just converts Kar convert Kar convert what's the misinformation
+1:16:19 and were these Kazar really just rocking out of team mazaka team Mosa team
+1:16:28 bantine that was the original khazaria and that's all the Asia were talking about that's all the China we're talking about that's all the all the uh
+1:16:37 indias the three indias we're talking about up here it says check it out check it out the bagrat princess Tamara
+1:16:45 married the kesar King David So this Negro willly ha David is
+1:16:54 he a convert he's the King David so kesar does not mean hijack it's
+1:17:03 been hijacked King David of Taman and their son George georgius right we have
+1:17:09 Georgia Russia Georgian georgius Sue zenobius was also King of the
+1:17:18 quazar you don't read about this huh you just read about boan and converting George Zuul was to marry the Jewish
+1:17:28 Ethiopian queen or the Israelite Queen emperess Judith or G
+1:17:34 git King David of Taman was a grandson of Kazar Kagan or King Aaron Via his
+1:17:43 daughter princess Zenobia princess Zenobia married the chief or Prince Manny of one of the Kazar ethnic or Clan
+1:17:52 groups Clan tribe ethnic tribes that came from the Siberian homeland of kumas
+1:18:00 and The Zing zingu Empire I mean all this is connected that sound Chinese like a mug
+1:18:07 right it sound Asian like a mug right let's go they were the descendants of King Hosea the last king of Israel are
+1:18:16 they hijacks or are they rocking no hijacks allowed as the king of Israel these
+1:18:23 exilar Kings with their calling and labeling quazars and ab gazaria and the warrior Horsemen from the tribe of manasse who fled into the
+1:18:32 East and eventually established a manite kingdom north of
+1:18:39 China now how do we connect these chinina to the KH to genas Khan the Mongols the carriots let's go let's make
+1:18:47 our Dismount man I am about to go crash and have the
+1:18:57 best sleep of my life y'all cuz I ain't slept in like 3 days man so I'm going to sleep my body's tired whenever I start
+1:19:06 you know you know I know I'm listening to my body man so I love y'all man and this is proven it all right so then we
+1:19:14 get into David saand right David saand David sa Babylonia so man rajer Raja also known
+1:19:24 as prestor John father of has die father of has die father of has die who's writing this
+1:19:32 Infamous letter from these Kazar from the quazar King
+1:19:40 remember all right so we got the polos we got cath we got Cuba we got South America Columbus believes he has at
+1:19:47 least At Last located the name and Kingdom of the Khan the great Khan Wan
+1:19:53 Khan how we know let's go all right perfect perfect where we at oh yeah we got yeah yeah this is beautiful man
+1:20:02 beautiful I know it's a little rough man but me not feeling good but you know I think this is one of the CEST drops of all time so let's let's let's do it like
+1:20:10 this let's do it like this so we're talking about the 10 tribes we're talking about the Exiles we're talking about the Babylonian Babylon Babylonian now they
+1:20:19 were exiled by that river right the San ban River andan these people are transferred
+1:20:27 to these Levites we're calling Levites right so Moses Levites the Levites Express extreme sorrow for the loss of
+1:20:34 the temple and fear that they will be forced to sing in the new place of Exile the Levites are a special group within the children of Israel since they
+1:20:43 did not partake in sin of the golden calf certainly s Yan material these
+1:20:51 people are transferred to S Yan explicitly to be concealed and the Blessed Be he blessed be he the Creator
+1:20:59 right saw that they did not want to sing and concealed them Jan Beyond s s
+1:21:09 s is also the place where another exclusive Jewish group
+1:21:15 Israelites the roab bites rockbit now how who sered the rockbit let's go sons
+1:21:22 of Yana yanada B raka son of raka end up
+1:21:29 so this s b Yan is a place not just a river but a place we heard it referred to before as uh
+1:21:37 Asher it say uh that the place was also known as Asher or can be compared to ashth all
+1:21:46 right now so they're talking about relatives of Moses that there a tribe that is that you know what I'm
+1:21:55 saying that's exiled to the S that's the tribe of Moses relatives of Moses they are praised by Jeremiah for
+1:22:05 the extreme piety or Purity they exhibited in refusing to get drunk in the first temple for this they received
+1:22:12 a promise from God that the of the Babylonian exile Babylonian exile the exil Arts the
+1:22:20 kings of the Babylonian exile the whes of the Babylonian Exile will not affect them and they will never be wiped from
+1:22:28 the face of the Earth Jeremiah 35 so now we're connected as tribe of
+1:22:37 Moses the Sam andan the rockbit sons of Yo yod and re Raa relatives of Moses
+1:22:46 have you heard of a tribe of Moses coming out of Jeremiah called the rabes let's go there recites this is in Bible
+1:22:54 Hub Jeremiah 35 scripture acquaints us with Jeremiah 352 to11 that Jan OAB son of reab in the
+1:23:03 time of juu king of Israel laid an injunction on his posterity not to drink
+1:23:10 wine uh not to build houses not to plant Vineyards to have no lands and to dwell in tents all their lives this they
+1:23:18 continue to observe for about 300 years but in the last year of uh job Kem son of Judah Nebuchadnezzar coming to
+1:23:27 besiege Jerusalem the recites were forced to take refuge in the city though still lodging in tents during the seed Jeremiah receives orders from the Lord
+1:23:35 to invite them into the temple and to offer them wine to drink they refuse to partake of it and their in their Fidelity to the father's injunction to
+1:23:43 their father's injunction was a severe reproof to the Jews and the Divine promise concerning the perpetuity of the
+1:23:50 family Jeremiah 35:19 all right okay get it pause it get it Jeremiah 35:19 Was undoubtedly
+1:23:58 fulfilled though it may not be impossible to distinguish t t m m Tim
+1:24:06 Tim or them as some profess to do among the tribes of Central Asia so I think that means them so some so it may not it
+1:24:15 may be impossible to distinguish them as some profess to do among the tribes of central Arabia but now we're getting all
+1:24:22 this stuff in South America how do we know let's go the descendants of redab through janod or
+1:24:30 jonadab they belong to the kenites canites kenites canites is it kites or kenites
+1:24:40 let's go who accompan the children of Israel into Palestine okay so we're talking about the
+1:24:47 Exodus we're talking about we're talking about Moses married a kenite wife that's
+1:24:54 in judges 116 N JL all right so they this is the mixed this is a mixed multitude right it's
+1:25:02 happening right a mixed multitude abini king of abinal a mixture
+1:25:08 mixed prestor John Emperor deos abos mixed a mixed
+1:25:16 multitude that dwelt among them Moses married the kenite kenite wife all right check it out this is in the eastern
+1:25:23 Bible dictionary and J was the wife of Heber the canite sa so also showed kindness to the
+1:25:33 kenites the main body of the kenites dwelt in cities and adopted uh settled and adopted settled
+1:25:41 habits of Life settled habits of life that Jano je nadab forbade his descendant drink wine liveing cities
+1:25:50 they were commanded to lead always a nomad life a noad life they adhere to
+1:25:56 the law laid down by Jonah Jonah dad man almost there
+1:26:04 y'all almost there take take me with you to the disount take me with you they adhere to the law laid down by jonadab
+1:26:11 and were noted for their Fidelity to the old established custom of their family in the days of Jeremiah 35 and this
+1:26:19 feature of their character is referred to by the prophet for the purpose of giving point to his own exhortation they
+1:26:25 are referred to in Nehemiah 3:14 and 1 Chronicles 2
+1:26:33 2:55 all right Dr Wolf 1839 found in Arabia near Mecca a tribe claiming to be descendants all right so we're talking
+1:26:41 about people claiming to be descendants they were near the Dead Sea a bet tribe has been found near the Dead Sea who also professes to be descendants of the
+1:26:50 same kenite chief chief chief Indian Chief Indies Chief kenite kite kite
+1:26:59 Chief we only talking recar rqua Rec we're talking about the kenites the kenites a part of the kenite tribe join
+1:27:08 the Israelites during the Wilderness wonderings a mixed multitude that multitude that roled out together and
+1:27:15 all this is in Jeremiah 35 all right all right all right all right all right all right all right
+1:27:24 all right we only talking to mixed multitude called the recites let's get it here the Jewish Jewish
+1:27:31 encyclopedia recites members of a family descending from hamama the progenitor of the House of recab otherwise known as
+1:27:38 the kenites otherwise known as the kenites who were the descendants of hob hobab hobab the father-in-law
+1:27:46 Jethro so these people were Moses's father-in-law Jethro's people and Moses's people were that mixed multitude
+1:27:54 that formed this tribe all right so this was a tribe of Israel other than the you
+1:28:00 know 10 tribes or the tribe of you know you know this this this was a tribe of Israel all right um that rocked in this
+1:28:09 Purity they called him Rocka rock rockbit or kenites or kites all right let's go in Jeremiah 13 is recorded that
+1:28:17 the prophet took some recites into the temple and offered them some wine and they declined on the ground uh that Jo
+1:28:24 Johan son of recob their ancestors had commanded them not to drink wine so we got that now Johan appears at an earlier
+1:28:33 point in the Bible as an companion of King juu when he slaughtered the prophets of be all right Jo Johan was
+1:28:39 apparently a champion of the worship of you know he he howah uh as against that of be so that's
+1:28:47 the you know he was hijacked free in other words now let's go let's go down here according to Benjamin
+1:28:56 tulla Judah Lil Nez Israel all right in 1599 claim that the Jews in China are
+1:29:05 descending from the rites and that they are referred to in Esa 12 the land of
+1:29:12 s s all right so you got this s land of sand thing but we got this recab now referring to these woolly haired people
+1:29:22 in China which the tribe of Moses connected to the kingdom the emperor the C the
+1:29:31 same C the same C the same
+1:29:41 cath K those Indies those Indies we're talking about the Franks and K we're talking about China we're talking about
+1:29:49 CA we're talking about Kango we're talking about Cuba we're talking about the main land of China the grand KH and in this Grand con
+1:29:59 this tarar and these tartar Emperors and in South America Columbus believes he has at least located the name and Kingdom of the Khan of the
+1:30:10 KH rock with me man all right so Benjamin up tulla the
+1:30:17 recites all right here's where it gets beautiful the recites made mer morud Expeditions in distant lands and their
+1:30:25 allies um it say their allies and then it says the Arabs which what Arabs are we talking about we're talking about the same Arabs that they're called Arabs
+1:30:34 here which are the Andrew they call these people Arabs too so don't don't get it twisted because we're only talking about the Lost tribes of Israel
+1:30:42 and the druses and Clan Ross and Roose who lived in the wilderness and tense so these people stayed in tense
+1:30:49 man the neighboring countries fear the Jews some of whom cultiv the land raise cattle and contribute tithes to the men
+1:30:57 learned in the law these are lawke keeping these people only rock the Old Testament for the for the poor of Palestine they say and for the mourners
+1:31:06 of Zion and Jerusalem who accept on sabbaths and holy days um who except on sabbaths and holy
+1:31:15 days neither eat meat nor drink wine and who dress in black and living caves so I guess on Sabbath and holy days they do
+1:31:24 eat meat and drink wine so except on sabbaths and holy days neither eat meat nor drink wine and who dress in black
+1:31:31 and Liv in Cav they say this is a quote from them Benjamin's description of the recites is ambig is ambiguous and the
+1:31:39 text being unpunctuated it is difficult to tell whether he refers to the recites when to the Arabs and when to the MERS
+1:31:49 of Zion probably the tents refer to those of the a and the exstension from meat and wine applied to the MERS of
+1:31:57 Zion H the latter evidently were chariots who made frequent pilgrimage to
+1:32:06 Jerusalem in the 10th and 11th century so now he's saying that these recab byes are being also the latter
+1:32:16 eventually evidently were carots so now you see the Raby and carot connection carot
+1:32:24 carriots and I said where did we hear this carriots before so now we hear re rabes are the are the
+1:32:33 kenites right we got the kenites they belong to the kenites and now you see the recites being called kotes kotes
+1:32:42 kenites kotes let's go they speak a little Arabic and Hebrew they speak Arabic and Hebrew all right
+1:32:50 so these are Hebrews called carots where do we hear carry it before carry it from the Hebrew to read meaning what they
+1:33:00 read the law the kites are a sect of Jews or Israelites who believe that only the
+1:33:08 Tanakh Old Testament Bible have Divine Authority wow so they were hijack free these were the nestorian
+1:33:17 Christians they were calling them nestorian Christians they keep saying Christian Christian Christian but we
+1:33:24 know they're only talking about Nestor they're only talking about Old
+1:33:32 King renowned famous for wisdom wise Council Solomon Old King renowned for wisdom a priesthood of
+1:33:40 wisdom and in that wisdom they did not rock with what this Carri are sections of these
+1:33:47 Jews which are Israelites who believe that only the Tanakh Old Testament have Divine Authority and that the Mish and
+1:33:54 the mishna and the talmud are not divinely inspired they don't rock with the talmud they don't rock with the mishna and they don't rock with no New
+1:34:02 Testament Christ or hijack they have a messiah and he is not the Creator he's a messenger he's a beacon for the Creator
+1:34:10 the sect began in the 8th Century in Babylon so they're saying this started in the eth century the same time they said that Bulan converted and all these
+1:34:20 so-called kazars converted to Judaism now it says one version claims that the tamic Judaism was undergoing stagnation
+1:34:27 at the time and Ben David thought to receive Judaism through the you know these are all the virgins but the found of the kots is is thought to be an Ben
+1:34:36 David So son of David so some Son of David is known as the founder of the cariot let's keep going carriots kenites
+1:34:47 rockes all connecting to Jeremiah 35 so now my family when you go to Jeremiah 35
+1:34:54 and you see RAB you can now connect that to the kenites and you say well who are these kenites Moses married a kennite
+1:35:03 wife ah and you say all kenites the latter evidently were
+1:35:09 carites kites who were the kites the kites were a SE of Israelites who only
+1:35:15 rocked the Old Testament carites carots kites Mongolian
+1:35:24 they called them Mongol one of the five uh dominant what they're calling Turco or turk tribes which we got later
+1:35:32 was a hijack they were hijacked later by Turks Turks came and hijacked these things but originally these people were
+1:35:40 just Israelites people confederations Kates Kates all right they had converted it says to the Church of the east of
+1:35:49 nestorian Nestor Nestor nestorian old King re Renown famous for wise
+1:35:56 Council so how you where we at how do you convert to an old King
+1:36:04 Renown for wise counsil no you are now it says in the 11th century and are possible are the possible sources of the
+1:36:12 European prestor John Legend scratch the European and scratch the legend they are
+1:36:18 the foundational Legend the foundational this is the foundation for pre all right so you see
+1:36:27 carots what they converted to prism nestorianism no they were the tribe of prestor John prestor
+1:36:34 John prester freaking John they were defeated by gask Khan in 123 it
+1:36:44 said let's just get it man let's just get it remember the rockid this is from this little Christian website but it talks about one here's the truth they
+1:36:53 are a separate people the Bible refers to a family of men called recites reca father of Johanna belonging to the kenites which are now the kites which
+1:37:01 are now this group uh that is connected to this pror John who is the leader of all these guys and were connected with Israel through Moses's
+1:37:09 marriages with this Jethro all right and uh it says Hebrew and jel with Israel and they entered Canaan as a mixed
+1:37:17 multitude as absans it goes back to Jeremiah 35 1-9 the prophet is told to invite the acit to come to the temple to
+1:37:24 meet him and the whole wine situation happens they were tempted by this wine they brought bowls full of wine get that Jeremiah
+1:37:32 35 all right so same thing I just wanted to get that so we know we're talking about a separate people a separate
+1:37:40 [Music]
+1:37:42 people carry it uh sister sent this to us before let's get a little bit of this perhaps surprisingly given his
+1:37:50 genocidal record with the tardar and Merk t John which is gang is Khan did not order a general Massacre of the carried arto
+1:37:59 aristocracy all right so me skip down he and let me get it right here get it
+1:38:07 right here get it right here we only got a couple more minutes so TAMU Jan this is gangas K all right let's go right here go right here so on the basis he
+1:38:15 pardoned quad one of Tag's Inner Circle but executed Koko kookachu officially
+1:38:22 the on cons equery but really no no more of a boon companion so he murdered this
+1:38:28 on Khan's companion he was gangas KH at war against on Kong Wong Kong which is PR
+1:38:41 John and it says uh TAMU Jan was far more intelligent they say than on Kong on Kong which is Wang Kong was a better
+1:38:49 politician had a more disciplined Army and more efficent ient uh system of intelligence so they you know acting
+1:38:57 like genas Khan just had to drop on PR John but you know what I'm saying we got more so you know I'm going to leave all these links so you can connect these
+1:39:04 carriers the rulers this on Kong this pre John and love again to the sister that drop this on us because it's all about these carriots man and these
+1:39:13 carots are the kenites these kenites are the people of prestor
+1:39:22 John this is another source a system of geography popular and scientific or a physical it says um so we got
+1:39:32 from a predominant tribe to which their hero genis or zingis belong at the time the Mongol were subject to the KH
+1:39:41 of the karates which is pre John called Vang or on
+1:39:48 KH Wang an KH or or Sovereign of all nomadic Tri of Mongolia he was the king
+1:39:55 of all that which included what all the Indies and who was himself a subject of or tribute to the kin sovereigns of
+1:40:04 northern China they're talking about this gangas K beef and at a very and at the very
+1:40:11 term in Intimates at the very term Intimates Vang or ju or press John being the chines title at this very day
+1:40:19 bestowed on the con of the cauas or cauas by the present manure sovereigns of
+1:40:27 China so this was this the Chinese title that we're talking about this we're just talking about zingis we're talking about the curiot Taman himself was born in 1162 so
+1:40:37 that's Kangas Khan all right and his horde inhabited the banks
+1:40:45 of hollow Halen Oran or Black River is probably derived from the appalation of carot or black horde so the carots were
+1:40:54 known as the black horde carriots rockbit kenites
+1:41:02 rockbit Jeremiah 35 preor John the tribes of Moses the cariot
+1:41:10 courts what are they hiding with us people what are they hiding with these carriot courts what are they hiding under this timu Jan and gangas Khan what
+1:41:19 are they hiding in our history check out this gangas Khan his k his his Emperor his legacy what are they hiding in the
+1:41:28 carriots you got to tie down and and get all this dropped because when you research these carriots all you're knowing is going
+1:41:36 back to Anan which is just a Chinese title a rulership title also known as van
+1:41:46 Khan nothing but drop when you get these carots man carat Mongol you're going to get genas Khan but all we're talking about is the rockbit all we're talking
+1:41:55 about is this tribe of Moses and the takeown of it by gangas Khan and they're hiding it all under Mongol Mongol
+1:42:05 Mongols a lot of this stuff I haven't even got to yet I just wanted to pull it up so you can see that there's nothing but drop on these Mongols man and
+1:42:12 nothing but drop when it comes to the carots the prophecy at the coronation of the great KH so animated the spirit of
+1:42:20 his soldiers and they were easily LED on their new Wars we're just talking about the great
+1:42:27 Khan and this you know genas Khan monarchy in China Asia all that that's
+1:42:34 the war that's going on you got the black KH we understand it's a tribal War we're only talking about the black khazarians carots carriots tardar and
+1:42:43 Jews of Crimea we're talking about Russia cria has been a Russian peninsula in the Black
+1:42:50 Sea way back in the 5ifth century with the Greek here Jews settled there from the first century BC they said before the fall of Jerusalem before the Roman
+1:42:58 Invasion but during the occupation so we're talking about Crea these khazarians referring to them in connection with the carots which are the
+1:43:07 rockbit which are the canites which are the Israelites the tribe of Moses the Tarter the khazarians we're talking
+1:43:14 about special specific tribes and no they don't look like this no they don't look like the Turk let's
+1:43:22 go carots Judaism they say Judaism they say Jewish sect which came into being towards the middle of the 9th century
+1:43:29 they say so around the same time they said this is coming now remember your timelines that your real history probably picked up around this 900 Mark
+1:43:37 not like it's coming into being but that this stuff was going down around this time is it possible is it possible as we
+1:43:45 relate this people of the scriptures the Karim are also called the people of the scripture the old Old Testament the
+1:43:54 people of the law the law of who the law of Moshe Wong Kong and the carriot in the
+1:44:00 Mongol Empire Wong Khan as prestor John Wong Khan as prestor John 15th century
+1:44:08 Wong Khan who was the son of karakus of imak cutan reigned in 1160 to 1204 his place was located at the present day
+1:44:16 Anan Batar look that up and he became Blood Brother to Yugi gas Khan called him Khan
+1:44:24 ET Khan father genas Khan called him Khan father research the Tarter
+1:44:30 Rebellion against the Gen Dynasty 11:15 to 12 1234 the Gen Dynasty in 1195 all right the Gen Commander set an
+1:44:39 emissary to to tamaan and the fight between the tars broke out all right so man they got down the cariot the tribe
+1:44:46 of Moses Wan khong also known as prestor John also known as prestor John Emperor
+1:44:54 delos alinos and next time man we're going to get
+--- END OF TRANSCRIPT ---

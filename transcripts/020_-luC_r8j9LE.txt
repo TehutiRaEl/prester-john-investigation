@@ -2,12 +2,834 @@ n: 20
 title: kingdrop 2016 | Prester John #19 | Deciphering the Voynich Manuscript | Solomon's Seal
 video_id: -luC_r8j9LE
 url: https://www.youtube.com/watch?v=-luC_r8j9LE
-duration_seconds: 6375
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 6375 (1:46:15)
+published: Dec 28, 2016
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 2662
+likes_at_capture: 99
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-27 ~02:59-03:12 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 784 (769 verified from the saved panel PDF + 15 from the live-panel tail read, 2026-11-27 ~02:59-03:12 PST; single browser run, last segment not independently corroborated)
+first_segment: 0:01
+last_segment: 1:46:11
+fetched_date: 2026-11-27
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Skip-navigation repair 2026-11-27: 4 panel line(s) cleaned — YouTube 'Skip navigation' UI tokens stripped, 3 merged segment(s) split, 0 segment(s) whose text the panel print did not render (every split segment's text was present in the print). Split direction per line: text after 'Skip' goes to the following bare timestamp (same-layout precedent #012 1:45:32); #020 10:10 (~450 wpm), 1:19:32 (~285 wpm) and 1:35:27 (~270 wpm) all fail a speech-rate test if kept whole. Known limit: the raw layout alone does not discriminate split direction — see PROGRESS.md 2026-11-27. Note: 1:04:23 'books on navigation and astronomy' is genuine caption text ('navigation' as a word, no 'Skip' token) and was left untouched.
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/020_-luC_r8j9LE.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 15 segments 1:44:25-1:46:11 from the live-panel tail read (same browser run as the PDF, 2026-11-27 ~02:59-03:12 PST). Tail text verified against the PDF-verified overlap (from 1:40:00): 27/34 exact matches. The 7 diffs: 1 trivial (1:40:08 'anti- histamine' vs 'anti-histamine' — PDF line-break hyphenation) and 6 substantive same-timestamp wording differences at 1:40:47-1:41:28, where the tail read gives a different wording of the same passage than the PDF print. The PDF governs for the overlap region; the tail text is used ONLY for segments after the PDF cutoff. Seam 1:44:16-1:44:25: one segment may exist in the gap; not invented. Last segment NOT independently corroborated by a second browser run.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
+- The browser task quoted no segment count (the panel displays none); its first segment (0:01) and last segment (1:46:11) match this file. The panel print renders only the first ~770 segments, so the tail was captured separately as verbatim text. Counts above are from the PDF + tail.
+- CHAPTER DISCREPANCY (recorded, not smoothed over): the browser report's chapter titles for chapters 3-12 do not occur anywhere in the saved panel PDF. The PDF's chapter titles are used here (ch. 3 'Viewer comments', 4 'Genghis Khan analysis', 5 'Redemption and critique', 6 'Hidden history and plants', 7 'Bolivian citadel', 8 'The Voynich manuscript', 9 'Cipher analysis', 10 'New World connection', 11 'Medicinal herbs', 12 'Healing and closing'). Chapter TIMES agree 12/12 between the report and the PDF. The PDF governs.
+
+
+## Chapter 1: Takedown controversy (0:01)
+0:01 peace and Power Drop Nation I hope everybody's feeling good and feeling fine and feeling hijack free dodging the hijack
+0:10 frequency we got to keep dodging it y'all got to keep working together I just want to get into a couple comments and you know let everybody know I really
+0:17 appreciate your support man dealing with my my one minute rant on this uh our Elder you know the horse butet situation
+0:26 I mean all we can do is keep going it is um you know it it's shocking it's shocking you know I was I still was
+0:35 holding that 1% possibility that it wasn't him you know that I was just getting trolled by some other crap but the fact that the video was taken down
+0:43 the next day and you know it has his email or Gmail and has you know it was taken down specifically you know it says
+0:52 by horse Butler by his publishing group because he disagreed with our breakdown because he disagreed with our uh
+1:00 conclusions you know or or questions that we had you know or our critique and under fair use you can't do that so we
+1:08 will keep fighting and uh we're here for educational purposes we're not monetizing we've read you know dozens
+1:16 and dozens of books so you know no author none of these so-called hijack none of these hijack authors you know what I'm saying that we're getting the
+1:24 babies out has ever harassed us you know what I'm saying personally and you know left parag RS based on our critique of
+1:32 them and then got our video deleted cuz we shared a couple chapters and again Horus Butler Only writes like 4 Page chapters so we read literally probably
+1:40 like eight pages not just full out you know what I mean we we broke it down we we we brought in maps we did different things based on the research for
+1:49 educational purposes only and you have our video taken down the two hours of research so you can't be for the people
+1:56 you can't be for the people asking questions you can't be for the people Sur in the wave when it comes to someone disagreeing or critiquing your information why write a book if you're
+2:05 afraid of a critique a peerreview you say that we should respect our elders which means that what we're from
+2:12 the same tribe and if we're from the same tribe and you are our Elder then why would you stifen our work why would
+2:20 you remove it before the before the class has a chance to view it and take it in to take the critique in because you you think you discovered Atlantis
+2:28 here and I say that Atlantis is here and d d whatever the case is whatever the case is it don't even matter about what
+2:35 we you know what the thing is you know Egypt is here you want you want Atlantis to come out of Africa fine you think atlantans you know all this kind of
+2:44 stuff fine fine I get it Poseidon you know the son of Zeus comes out of that
+2:51 territory but did they set up Atlantis in Africa first or was Atlantis set up here first and if we're proving that
+2:59 that Atlantis was set up here first then stop saying that these atlantans were migrating from
+3:07 Africa this is their indigenous Turf this is where they started now we know they were hijacking our frequency here already so we are the
+3:17 indigenous here prior to Egypt prior to those hijacks that's why those lands were sunk that's why the manmade lands were sunk
+3:25 but you say there are no sunken lands well we disagree so what so what man I still respect you you're
+3:33 still my Elder right but why would you remove the information because of your ego why
+3:41 write a book and think that it's 100% pure water that there can't be any discrepancy or else you attack the
+3:49 information or a small little framework like this we're over here minding our own business and you jump in here start
+3:56 Le creating dummy accounts and even trolling us leaving comments and then we have our video remov well you know love to all the
+4:04 family that are able to get to it we're able to you know create you know a new system a new
+4:13 system so I'll leave this drop bot links in here and we're going to start doing this more often now that I know we can uh flow like this you know until I can
+4:22 uh figure out how to get all these uh you know megabytes loaded on our website but um you know drop box is a good
+4:30 opportunity for us to make a transition Lu to the Bro Antonio Daniels man and um yeah I was able to load the video here
+4:37 on Dropbox and right here you can download it all right so now uh Mr Horus Butler now people are owning this now
+
+## Chapter 2: Accessing the content (4:46)
+4:46 they are downloading this now now the stuff that you wanted to get booted off of YouTube now those same people can
+4:54 come and download it so the information you're hiding is now more accessible H
+5:03 H all praise existence you dig so I'll leave this link thank you family for your love and I wanted to uh just you
+5:12 know go through a couple comments and you know show my appreciation for the family that's been surfing away and just very supportive
+5:20 from day one that know that all we do is ask questions we don't put ourselves in no box we stand on our Circle we stand on our foundation we know where to
+5:28 Anchor we know that we are immovable that we're not spinning on a ball we know we're immovable we know our land is immovable
+5:37 and it's fixed and it's all revolving around you it's all revolving around the seed
+5:44 of the Creator the energy the frequency we know that we are this frequency we know that 4+ 3+ 2 is 9 we
+5:52 know that when we double that we get into higher octaves which are higher heavens we know that we are indigenous
+6:00 to the Earth not just America of course not we know that we are indigenous to the
+6:06 Earth so stop just trying to make us come out of Africa you know we're indigenous to the Earth they want to tell you you come
+6:15 from one place you're indigenous to the entire Earth so that for the family that's indigenous to the Americans let them be indigenous to the
+6:25 Americans the family that's indigenous in Europe let them be indigenous in Europe stop trying to make them come out of one
+6:32 place that's the sicko version that those are the lies your teacher taught you you have to separate and stop
+6:41 spinning on a ball Mr horse Butler you look silly when you're spinning around around at 1100
+6:49 milph You Look Silly to people that are standing still and firm and fixed and immovable if you're indigenous to one
+6:56 part of the land you're indigenous meaning that you're gen are connected to the Earth there so you going to tell me that the family here ain't indigenous here that
+7:05 they had to come from somewhere else or were they being protected here and wherever they did migrate from if that's
+7:12 the case whoever migrated first is their indigenous land it's their Promised Land the people of the
+7:20 promise so love to the family let's get to these comments love to the sister Jazz 432
+7:28 Herz this is is so full of energy man I mean I got to tell you you know what I'm saying I mean you want to talk about you
+7:36 know the uh she she's just amazing you know just incredible incredible spirit and energy um you know what I'm saying
+7:44 just from the Geto surfing the wave for real for real some people are you know like they say they surfing the wave and other people are truly surfing the wave
+7:51 and when they are there are it truly is no separation between me and them you know what I mean it's just automatic so
+7:59 love to uh the sister jazzz she said keep surfing the way family if they can't stop heyya heya they can't stop us
+8:06 and family please send some of that righteous energy our way we have been rocking and rolling here in Reno Nevada due to the so-called uh earthquakes we
+8:15 had a we had two uh M5 uh I guess that's Category 5 M5 you know I don't know earthquake talk but
+8:22 you know sevens on the RoR I think so you know that's huge two sevens is huge early this morning and the grand is still shaking every now and then with
+8:31 small earthquakes ranging 2 to 3.5 so we're not scared but just a little shaky on the nerves I feel you my sister love and blessing
+8:39 so you know I said you know just remain remain immovable you know what I'm saying you will remain we will remain and yeah I know that shakes us all up I
+8:48 mean earthquakes earthquakes man if you ain't out here if you Ain never been through earthquake then it will shake up your nerves man uh I felt one the other
+8:56 day you know I'm always up late and you know just makes me jump up right away head head towards that uh you know they
+9:05 always say go to the uh the uh door you know what I mean a little you know you know what I'm talking about door
+9:12 entrance thing you know you know doorway go to the doorway you know what I mean so it makes you jump up go to the nearest doorway you know what I mean but
+9:19 you know as a father you go right to your children you know what I'm saying so I know I know it gets shaky I know things are getting shaken up right now
+9:27 but just remain inov my family and we all good so love to the sister love to the sister pan Robinson she said wow they took yours down talking about the
+9:36 horse Butler video but there are other people that read it on YouTube I wonder if their's still up right I mean I guess I guess horse Butler's picky and choosy
+9:45 I guess he's being choosy sister but like I told my Bros and my family I said he did more for us by doing this than
+9:53 any of that drop that was probably in that video because if we weren't you know I'm say saying if we weren't cutting if this
+10:01 wasn't Cutting Edge trust me those researchers would not be paying attention now you know that horse Butler is in the classroom
+10:10 because he is an information you know you know uh fiend so if he don't surf the wave he's going to be here just to
+10:18 try to get some info and then try to apply it in his way to his next book or something you know what I mean so whatever you know it's all good keep
+10:26 learning my Elder I told my Elder I said stay thirsty stay thirsty my friend stay thirsty my friend you know what I mean
+10:35 so you know while they took your down so others are still up she said sorry I missed it but uh it had to be good thank you for what you do love to you sister
+
+## Chapter 3: Viewer comments (10:43)
+10:43 Pam um and yeah I dropped that link on your sister so you know what I'm saying get that water my man Chris Duncan he
+10:50 said that was whack for that if y'all Joint Forces it would be off the chain and I said yeah but instead he prefers
+10:57 the Chain Gang he wants to put us in captivity he don't want us to have the
+11:04 drug all right love to Sergio Amada always dropping dope links uh the family I'm going mess it up
+11:12 but nag nag uh El Hanan he said hey H A I was trying to find the link to the
+11:20 Pangia map uh you had shown the horse Butler in this video that was removed do you still have that link I mean
+11:27 everybody's everybody's upset with to uh uh Elder for removing our information and disturbing our uh flow but of course
+11:35 we are not still water we are moving water so we keep it moving and yeah brother I hit you with all those links
+11:41 man so let's go let go my man your man h mark preor John is in America right now
+11:50 and abandoned the throne in 1174 to be a monk nail in the coffin yeah we got on that Monk's mou man and if y'all ain't
+11:58 subscribed and check out the brother High Mark you missing out on very very very pertinent drop at all times it's
+12:06 always indigenous and it's always that you know I mean Real Deal energy wave man the brother's truly on that energy
+12:14 wave love to the family indigenous alarm clock the drop was getting too hot I said cool water over here my brother cool water uh Granville Hopkins just
+12:23 investment for the next Generations all right love to you brother horse but can't handle the truth says the sister Willam Wilma Bates Wilma
+12:32 Bates is upset with you brother Horus Butler for hiding our truth because if it didn't matter you know what I'm
+12:39 saying you won't try to take it down man it wouldn't matter to you but you did you took down two hours of pertinent
+12:47 research but we got it back up on them we got a new flow horse buet thanks to you Carlos agalar my bro said thanks for
+12:54 making me feel like a friend you completely depicted what I was doing chilling in the corner on my backyard just soaking all the dve all this drive
+13:02 H yeah H all right bro you know what I mean and uh you know like I said some families truly surfing the wave and this brother has always been surfing the wave
+13:09 with us so love to the Brother Carlos agalar my sister The Remnant she said saltier than the Dead Sea I'm yeah the
+13:17 brother's a little salty not you uh Carlos a are we just talking about we talking about horse but and
+13:24 it's sad man it it's just is I had I mean I bought you book man I deserve to read it right I deserve to get the
+13:33 babies out I paid for it I deserve to critique it and peerreview it what I don't have no uh letters after
+13:42 my name I'm nobody well apparently not apparently there's nobody requires a lot of attention from you horse Butler I
+13:50 mean you had to call your legal team YouTube said that you had you did a whole legal assault you know a whole legal thing you know what I mean I don't
+13:59 know what it was but it was some type of thing you did up for them like dang how much time did I take to take down my
+14:07 video the video in the classroom horsebook saltier than the Dead Sea my sister The Remnant let's go daughter of
+14:16 Israel she said the peruse Jerusalem group on Facebook with horse Butler kicked me and other Israelites out the group they were pushing ra as the
+14:24 Creator ah forget them they still think Christ is real and that Israelites are great yeah man you know I see maybe
+14:32 that's the agenda I don't know I don't know but love to you sister again incredible uh love and support from this sister at all times Paco my bro not much
+14:41 but these links could help the coding the V manuscript I got him up my bro I got him up we going to get it we going to get it thank you my brother Kaya
+14:50 ha wow I was going to go back and finish listening to it I had 20 minutes left
+14:57 that's okay all is being revealed and he can't stop the drop H H yes sister but uh you can finish it right here got the
+15:05 drop box up all right all right all right indigenous alarm clock wow glad I watched it yesterday thanks for the drop
+15:13 I agree with your assessment now I have to reread my copy of when rocks cry out hey see brother see brother horse Butler
+15:20 we all bought your book man it's not just me drop nation has supported you man how
+15:28 much have we big up you on this platform man how much do we support your book bro so if we disagree about Atlantis or
+15:37 we disagree about the origin of couple you know whatever the case is why would you have to throw a piss fit about it why would you have to remove the
+15:46 information who are you man who sent you man who sent you horse but Horus butt hurt strikes again let's
+15:56 go you stinking Horus but hurt you stinking over here horse butt hurt you stinking man you stinking Man Tony
+16:06 Armstrong this is why there is so much division among our people when all you are doing when all you are doing is
+16:13 educating people about who they are but we now see what kind of person he is brother it is redemption season and uh
+16:21 you know love to you bro for all you do and all the links and everything bro real talk Mee shredda love to the fan he
+16:29 said man he a turd for that and I just said Horus but hurt you call him a turd and I call him
+16:37 but hurt all right bro love to you man he said the right path shows itself again Horus is not Beyond correction
+16:44 like any of us of course and that's why we just ask questions we put together our theories we we we get that drop we separate it we
+16:53 bring it back we put it back under that microscope and heat it back up that's the a chemical process says those are the so- called black sciences that we
+17:01 apply to the drop so when we heat up Horus Butler what does Horus Butler do he gets but hurt and yes he is a turd
+17:09 for that my brother meech love to the family meech man meech also hit me with this Assassin's Creed dve man I started watching it yesterday for the first time
+17:17 man and there are a lot of babies especially when we tiing that night's Templar that night's templ man see see see what y'all made me
+17:25 do I'm just trying to read some comments and the brother you know but we're just talking about Clan Ross and Roose and and our royal families and how they
+17:33 connect to the kings of Jerusalem and then it says right here this is from the right writer
+17:41 of triw watch.com it shows that the roots are us which is Clan Ross and that's how Russia gets his name were
+17:47 part and parcel with the Franks in forming the Knights Templars so that these Templars were
+17:57 Kings of Jerusalem and and that's what they were hiding so what did they hide in the money pit and why haven't they told us that the nights Templars were these
+18:06 guys now when we go back into my Bros comment okay okay Assassin's Creed set
+18:14 partially in 1492 and that's a lot about the nights Templars so get that drop Asiatic more thanks King Drive for the
+18:21 download drop box not so salty now I'm glad we able to bounce back family I'm glad we able to bounce back man oh man
+18:29 ain't no stopping this now H H much love bro got upset for a moment we all do we
+18:35 all did man Horus Butler is full of that baloney as well as uh We've supported
+18:42 this brother we can also pull the support out from under him as well I am really salty that he's done this it's
+18:50 his choice just as it's ours not to support him the book has a lot of good information in it it's funny how he
+18:57 didn't want it talked about why is this and then he said are you for real he had it removed I bet this book sales have
+19:05 skyrocketed because of drop Nation horse Butler the brother Asiatic
+19:13 Moore saying that your books have Skyrocket because of drop Nation drop Nation ain't just in Engle wood it ain't
+19:21 just in Chicago or Memphis or St Louis or Milwaukee man the drop nation is the
+19:29 water that Waters the Earth it is those that are waking up without a book without a book you don't need a book to
+19:37 tune up your frequency you just have to be knowing your creator is real and around you and exist around you should
+19:46 activate you to who you are and who you're not then you start playing the games man no more play play love to Asiatic more
+19:53 dub Styles blessings I'll try that now dub Styles man I don't know if I got it up right now D Styles
+20:01 man oh man how can I get it up right quick right quick oh I just saved it hold up hold up
+20:09 D Styles just hit us what's up man this is what we do and that's why I appreciate all the family here that's why I'm you know going through all these comments because I want you to know that
+20:17 I do read it and sometimes man y'all be hitting me with these links man and I'm just trying to read through
+20:24 comments but even when we do comments we still drop that drop though oh man is this going to give me the full
+20:33 thing or this going to play play mey is going to play play
+20:43 me all right all right hold up do it like
+20:57 this and again thank you all y'all man for you know taking that extra step man and
+21:03 emailing me you know I hit me up man m music at 432 to drop or drop Nation at 432 to drop but man when you hit me up
+21:13 man at music or drop Nation man at 432d drop.com I do my best to get back to the fam you know A's
+21:21 app and uh you know great bro hope you you know don't mind me I'm not even going to you know you know I think I
+21:29 think it's cool I think it's cool let's see you know what I'm saying the brother said uh what's good brother my name you know what I'm saying all right you know
+21:38 my name is Kyle you might recognize me better as dub Styles though been studying on your videos for a grip now definitely digging what you do I can't
+21:47 thank you enough for your contribution to truth I definitely appreciate you reading everything and I hope you appreciate me reading this bro uh you know sharing it with the classroom helps
+21:55 me keep up while I work as far far as your gang is Con drop I have a pick I've been sitting on for years that I think
+22:03 you need to see it has an unfathomable gravity to it let me know what you think fam all right here we
+
+## Chapter 4: Genghis Khan analysis (22:11)
+22:11 go fam wants us to know what we think about this drop all right so this is gang is
+22:20 K any questions what's the first thing you notice first thing you notice
+22:29 all right and you see you know a bunch of situations happening down here right who are these
+22:38 people so let's get to it let's get to the caption so
+22:45 apparently uh perhaps they're calling this Prince Michael you know I don't know but let's go this is in 1883 a
+22:52 Prince Michael of chero a Roose Russian prince so he must be a new Roose or
+22:59 Russian and this is the 1800s he's not representing the original Roose and Russians
+23:07 right this is Clan Ross rose right this is the original so he ain't representing that I don't
+23:15 think where we at all
+23:26 right so he's a prince prince Michael was passed between fires in accordance with ancient Turco
+23:36 [ __ ]
+23:38 tradition so who are these people turo Mongol Turk monks Mongols remember how we got prent John
+23:47 being the carriot of the Mongol Empire and how they're hiding these Israelites under the term Mongol and now you see the Turk Mongol
+23:56 The Turk Mongol the Turks all right so so they passed
+24:05 through the fire and according to ancient Turk [ __ ] or turk tradition so these Turks do the passing through the
+24:12 fire Batuan stabbed him to death for his refusal to do obis to gask Khan Shrine
+24:20 or basically bow down to it right so this guy Bon stabbed Prince Michael to
+24:27 death for refusing to bow down to gask Khan Shrine in the Pagan ritual now get
+24:33 this people listen up note note note that genas Khan is depicted as a black
+24:44 man note that gas Khan is depicted as a black
+24:53 man love to the family Kyle love to the family dub Style
+24:59 body bag Daniel body bag love you for this Bro you've been
+25:07 sitting on it man you gave it to us at the right time man cuz you know we just read how gangas
+25:14 Khan is the nephew of prester John some call him the Foster son that
+25:21 he was taking into the family that they had uh that they were you know blood related or that gangas
+25:28 Khan you know was hijacked in but now when you see this black gangas Khan then you see that maybe he was the nephew of
+25:36 prestor John remember we're only talking about prestor
+25:43 John King David King David lebna Dango dit right
+25:49 lebna Dango David so yeah is it possible that that's his nephew of
+25:57 course of course now you see it's a family affair right that all the images they've given
+26:04 you were hijacked and it is a family affair all right so again this Prince Michael was
+26:12 you know was passed between fires and according to ancient Turk Mongol tradition Batuan stabbed him to death
+26:20 for refusal to do obes to gask Khan Shrine in the Pagan ritual of the Turks note that gas KH is depicted as a black
+26:29 man painting by Russian painter vs smov 1883 the black genas
+26:42 KH and now you see this guy stabbing hit him death so he's a newer version of the cons he's a new con a Turk
+26:51 con he's a Turk KH ahuh so if if if he's a
+27:00 Turk and he's a Turk KH then would he be a mixture of this and this this
+27:07 Asiatic with this equals that I don't know I don't know I don't know I don't know but yo love to the fan bam my
+27:16 family your family love to the family Kyle for this you know what I'm saying he said this is a great contribution to truth or you
+27:24 know he appreciates our contribution to truth brother you just gave us a wonderful contribution to to truth true
+27:31 water true indeed and much love you know what I'm saying always for that Isaac Ford the Bro say LOL when you getting
+
+## Chapter 5: Redemption and critique (27:38)
+27:38 trolled by famous authors you made it [ __ ] we made it [ __ ] we made it Isaac Ford love to you bro yeah man you know
+27:46 he said sometimes the oppressed becomes the oppressor great point cuz again you know horse brother
+27:54 always complains about being censored you know I gathered all this information and and the people kept trying to censor
+28:00 me and and censor censor censor oh this this is hidden you know uh they don't want me to tell you this all this censor
+28:09 [ __ ] Bro Elder and then you sensor us for someone who hates cens censorship
+28:18 for somebody who has been censored Horus sure does censor the people oh you say something that he does
+28:27 like he has your videos taken down he attacks you legally for sharing his book because he
+28:34 doesn't agree with you and he censors you but he is the one that got censored so we just tell this brother like the uh
+28:42 like Grandma used to always say you can't take the heat get your ass out the kitchen especially when it's a stinky
+28:49 ass especially when you're Horus but hurt stinky ass all right man come on
+28:56 all right uh uh uh shaqua Tona you know she gave a lot of love you know what I'm saying she need that link and she got it
+29:04 love to the sister Shaka ton wash talk proper he said you were cracking his head fam couldn't take it h Henry Lewis
+29:12 Gates had AB the legend video removed also too much Truth for them keep doing what you doing we all got to keep doing what we doing man so love you love to
+29:21 the fam ad love to all y'all man love to everybody surfing all all parts of the way man real talk agalar he said wow my
+29:28 class was interrupted this is what Horus butur did while my class has been interrupted I was in the middle of learning it's a
+29:37 shame I hope you can post another one this is just sad and more than just Clowning man we are just really sad you
+29:45 know what I'm saying we're astonished that our bro our Elder would you know come over here like this and
+29:52 remove our videos cuz we disagree or have a different stance or because we're peer reviewing as peers as drop nation
+30:00 and it's not in line with his research as if he had to have all the drop when he had it and that's forever his drop is
+30:08 forever it cannot be critiqued it cannot be peer-reviewed you know so anyway you know what I mean we going to be all
+30:16 right uh I see that book is a good book brother I seen your video before they took it down love Family Man all the
+30:23 time I see Petra Thro loving this I want how this ties into with the most high speaks on needing us to be the salt of
+30:31 the earth she went into 2 Chronicles 13 5 ought ye not to know that the god of
+30:39 Israel gave the kingdom over over that the God let me get that back ought ye not to know that the god
+30:46 of Israel gave the kingdom over Israel to David forever even to him and to his
+30:52 sons by a covenant of salt they are called they are called to be the Savor Savor
+31:00 salt the Savor or the flavor of men the salts in former days were mixtures of
+31:07 chlorides of sodium magnesium and pottassium come on sister if the salt
+31:13 loses its Savor how can it be made salty again as I was listening to this video
+31:20 this verse made its way into my spirit which by the way is an ad admonition to
+31:27 keep oneself separate avoiding ad mixtures if you will
+31:35 wow y'all dig on it and send some love to Petra The Rock cuz you know enough set enough set that's it body back
+31:44 Francisco Perez I was going to do a video on Ros cry out uh the week before this video too much man keep doing it make him take it all down make horse
+31:51 Butler work for this everybody should just start dropping horse Butler and make him work for this this all right don't stop until you get at least one
+32:00 copyright strike if you ain't got one copyright strike you ain't doing your job man all right love to brother
+32:06 Francisco uh Al d a d he just said wow bang done we get it he get it I get it
+32:14 uh meta sosos love to you fam always uh always supporter always uh loving sister there
+32:22 she just said don't stop and we said to Kei we keep the truth flowing we ain't going to stop wi for hul said wow bro you serious I didn't even get a chance
+
+## Chapter 6: Hidden history and plants (32:30)
+32:30 to watch it I was actually on the way to watch it before I seen this wow so we got that link up again in the drop box and you see how many people are
+32:37 interested in your book uh uh Elder but damn you know damn so yeah we got to it
+32:43 man and Al Raheem I'mma get back to you bro you gave me some great drop there uh uh Jerome Parker much love to you family
+32:52 you know what I'm saying breaking it down the constitutional republic 1 through 15th Amendment prior to 1871 is
+32:59 the Holy Covenant we need to get to it we need to get to it but they're just talking about
+33:06 that uh prisoner of wardrop so English Jonah out in the UK thank you always surfing away from day one Daughter of Zion thanks for sharing sharing o this
+33:15 is so tragic my husband and I reject the New Testament completely makes a lot of sense though they discovered Egyptian stuff in the Grand Canyon arthor Scott
+33:24 pressure bust pipes or makes diamonds to choice is ours h h on that Alchemy Sophia Harris is doing another you know
+33:33 dropping major water on us will you check this book out when you get time absolutely my sister she dropped it on
+33:39 this broken link here that our video was removed by horse Butler on but we definitely got your uh drop here sister
+33:48 and thank you so much for the flow Seiki trinia much love check out the tablet for Illinois me Michigan mexic and
+33:56 Mexico Tron Brown hey hey thanks for the drop my brother love watching the channel if you get a chance Google Yucatan park
+34:05 park teao teao when y'all look this up this y Yucatan Park teao the images will
+34:13 Amaze you I think it is it go good with this drive so you'll see like this ancient park that's been set up like a tourist attraction but they supposed to
+34:21 be having you know a lot of these copper color indigenous people there and again Chris duunk and all is you know what I'm saying making it happen he said LOL if
+34:30 that was horse Butler he throwing bullets come Elder you part of the Legacy don't make me punt you LOL that
+34:38 was funny king drop building his legacy you revealing too much horse Horus butt hurt
+34:45 LOL Horus butt hurt man but yeah man so yeah it was I held it out too I said if
+34:52 it was him but now we know it was and damn really horse but but her uh best Maringa Queen Charlotte of England was
+35:00 black and was sent to live in North Carolina man we got some great job Allan Thompson always drop and drop shakat
+35:07 Tonia always drop and drop so you know man you see what we dealing here you see this is drop Nation you see we making it
+35:15 happen uh El rahee say shalom brother of course this has it hijacks as well but this is something that you might might
+35:23 help our people in Awakening their gifts as well all praise to our spirit credit H so man we got some more drop there so you know a lot of drop that's being
+35:33 given to you has been given you know you know to you from drop Nation from your fellow uh you know what I'm saying fan
+35:41 bam surfing that wave with you so you know we enjoy this being a uh framework you know to come together and assemble
+35:49 and put all this in one place and and get to it as fast and as smooth as we all can man so love to the family love
+35:56 to the family man let's just go fall back for a couple minutes on this megali lithic Mountaintop Citadel of
+36:04 samata in the Bolivian jungle what does it mean this is some secret drop right here we're going to get into that uh vck
+36:12 manuscript a little bit and keep surfing away I love all y'all thank you for your comments thank you for supporting drop Nation go fund me thank you for all the
+36:21 support on the PayPal and everything else y'all doing I love y'all let's keep it rocking
+
+## Chapter 7: Bolivian citadel (36:34)
+36:34 today I'm taking you on a journey into the jungles of Bolivia this place you will have never heard of I
+36:42 don't think it's um kind of time consuming to get there but well worth it
+36:49 it's a huge outcrop of stone in the middle of the high jungle located at an
+36:57 altitude of about 6,000 ft the Journey Begins in laas Bolivia where you fly
+37:06 from 13,000 ft down to 2,000 ft and then you go by
+37:14 land into the high Jungle which takes about 3 and 1 half hours the site is called
+37:23 samata and it's located in the little town that's also called samai paata it's
+37:31 an Inca term which means the high resting place and here is a scale model of what
+37:39 it looks like very enigmatic very strange and very
+37:46 fascinating it's located about 20 minutes Drive outside of the little town
+37:53 as I said called
+38:12 Sami well after a 1H hour flight from laaz to Santa Cruz and then 3 and 1 half
+38:19 hours driving up through the jungle we are now at Sami
+38:51 so the Inca found this place about the year 1400 they did not carve the whole whole thing they made constructions here
+38:59 but what they discovered was that this entire Mountaintop had been carved probably thousands of years prior to
+39:06 their existence the Inca aspect is here that wall you see is Inca
+39:16 construction these walls here are Inca construction but the carving itself just based on the weathering alone tells us
+39:25 that it's much much
+39:49 older so you see these step-like or bench-like features look at the amount of weathering involved
+39:57 and here you have the Inca
+40:25 work once again again we see Inca constructions and then all of these odd
+40:35 carved niches in the Redstone Bedrock
+40:42 itself so it was a very common thing or theme of the Inca to find an ancient site like this that predated them
+40:50 probably probably by thousands of years and then adopt the site and build a cereem monial
+40:57 center around it or in the vicinity this is what we see at such places as Machu
+41:05 picu because the core of Machu picu is megalithic and also oent Tambo Sak
+41:13 waman kenko Etc so the Inca clearly revered whoever these ancient megalithic
+41:22 Builders or people were and decided to build their own structures nearby and often a wall would Embrace an
+41:31 older structure again very common commonly seen in the city and around the city of Cusco in
+41:55 Peru
+42:09 so many archaeologists agree that this stonework here was not the work of the Inca they believed that it was a much
+42:17 older Amazonian tribe A Stone Age tribe who came and did this work but a that
+42:24 sounds ridiculous to me and B why why would a primitive tribe from
+42:31 the Amazon who only had Stone Age tools go to the effort of car carving all of these niches niches Etc if you want to
+42:40 see something similar in and why maybe they weren't primitive with just Stone Age tools
+42:47 fool maybe they was Hightech maybe it doesn't get better as it get goes on maybe it was better then maybe you did
+42:56 not evolve maybe you devolved man maybe mountains Were Trees man maybe mountains were trees all right
+43:03 man I'm going take that we going to go right into it keep checking out the Drive Surf the wave man if you ain't you
+43:10 know if you need the evidence is right here this video is no longer available due to a copyright Claim by Horus
+43:20 Butler Horus Butler his Gmail's right there video taken down manually detected
+43:29 by Horus Butler so the evidence is there we going to get back into our survival drive but you know it's all here for you
+
+## Chapter 8: The Voynich manuscript (43:36)
+43:36 you know I mean um the fan Paco Paco sent this Solomon Seal plant situation
+43:44 all right the Solomon Seal plant situation so I want to get some of this actually I'm going to get uh we might go
+43:52 into this V let's go into this Terence McKenna V manuscript first then we'll get into that a little bit on the Dismount and we will drop on this the
+44:01 man uh my man J St and Isaac Ford was talking about this drop so I don't know I mean clearly it's definitely something
+44:09 is it 100% happening something on New Year's you know of course the chances are slim the chances are slim but it's
+44:17 definitely a lot of babies you know what I'm saying in that drop get on that press John 18 man we're going to come very fast with 19 and 20 all right so
+44:27 you know if you ain't caught up I know you know just just take your time take your time it's there for you this ain't like no HBO special you know what I'm
+44:34 saying all the drop is there for you all that survival drive my man Francisco is keeping it wavy he's keeping it wavy
+44:41 baby dropping on that Holy tree surfing the wave literally and all the drop is here man you can find drop Nations names
+44:49 all their drop is there you know what I'm saying if you want survival drop just go to it if you want Health drop just go to it all right if you want
+44:57 legal drop go to it live and life and money drop and you know what I'm saying we try to just keep the categories flowing keep keep them all flowing all
+45:05 right so without further without further like I said we're going to get back into the Ved
+45:11 manuscript all we talking about is Jaton Raja haaja but we're talking about the vonic manuscript Jaton was a legendary
+45:20 what they're calling Jewish Christian King Jewish Christian King which is just an Israelite King King David Emperor
+45:28 called prestor John called prestor John called prestor John called prestor John
+45:36 the priest king priest king Israelite King priest king and he abdicated the
+45:43 throne in 1178 in favor of his younger brother so he could become a Christian they're calling monk but of course this
+45:49 Israelite King was not a Christian he was what they called an historian Christian he was famous for his
+45:57 beautiful gardens all right so he left to become a monk he was famous for the gardens monk just means that you're in
+46:06 solitude or you're separating from people right so he he got more separate all right more Alchemy he was famous for
+46:14 the beautiful gardens and wrote a book on plants in the hebreo Georgian oian language of his family we got into that
+46:22 Georgia that Roose we got into that Roose that Russia that Georgia that Ross
+46:31 right so you see how we're connecting the Roose with the Georgia back to this preor John priest king in this hebreo
+46:39 Georgian edian language of his family the book is today called the voic manuscript they going to say it's oh maybe it was written by this person
+46:47 maybe it was written by that but you know pror John is all over this thing especially when we deal with these plants and these Botanicals right
+46:57 and uh we got a lot of that that drop uh what was it here yeah you know I mean they're just
+47:06 showing some of these plants some of this plant work for you and we said well what does it mean
+47:13 so this stuff has never been deciphered I mean look at it y'all can you decipher it because they had their
+47:20 major code Breakers this is now sitting in Yale University so Yale Yale University has this manuscript
+47:28 right now it is indecipherable they' have all their code Breakers people have gten insane to figure it out there are
+47:37 things that people have never seen and it's a lot of plants and Botanicals and what they're calling this language here
+47:43 is a what do they say a hebreo Georgian oian language but something they can't figure out man they think it's some deep
+47:52 code but if it is a code then who is a code for if it is a cold then it's cold for
+48:00 you it's for you to figure out it's left for the remnant so something in us should be waking up to start connecting
+48:08 this you know I do believe all right so let's get into this uh where I want to
+48:16 go oh all right all right so yeah we're just talking about press the John
+48:23 getting this vant manuscript so we get this from uh Terence McKenna just remember who we're talking about we're talking about prester John's manuscript
+48:32 King David's manuscript so let's surf the wave and just say it that way so we can stop dancing around this stuff this
+48:41 is you know we did 18 Parts a 18p part Series so far about 2 hours a piece over
+48:47 36 damn near 36 hours of Recon 36 hours of reading books and none of them
+48:55 authors have removed our video only when we get into rocks cry out does the video get removed by the author but 36 hours
+49:04 of reading and not one author has said anything so those seem to be the more
+49:11 secure authors that even if people peer review or critique their work they don't go freaking crazy and get but
+49:18 hurt but some people are not built like that they can't handle that pressure l
+49:25 the John can the priest king can King David can right King David can so yeah when we get into this volume manuscript
+49:34 even though they put this image up this is their image and look behind it it says
+49:42 johanes johanes which is what John which is what
+49:48 El Presta Juan Juan John again he was
+49:53 called Wang w n G Wang Khan Khan Wong
+50:02 Khan all right and we got that that dve from the Bro cow dub styles with the black gang is Khan he's also KH and
+50:10 that's the Foster father or blood Uncle of that black gangas K and now we got this El prester
+50:18 one roll up in your face and now they want to give you this image but behind them they're going to say John all right
+50:25 so let's get it and let's see what this uh Terence McKenna has to say on King David's
+50:39 manuscript greetings this is fost and Bray for sound photosynthesis Brian Wallace is recording and today we have the Good Fortune to talk with Terence
+50:48 McKenna he has chosen a subject that has been interesting to him for quite a while and um
+50:55 the title of this tape is the bonage manuscript what I'd like to talk about today and what's brought me to the edge
+51:04 of my chair recently is uh the vonic manuscript which is something that uh
+51:12 though I had read in occultism fairly deeply and in alchemical literature and that kind of thing I had never heard of
+51:21 this until about a year and a half ago and uh a friend of mine Ralph Abraham who's
+51:28 a mathematician at Santa Cruz began pushing this at me mentioning this
+51:34 encoded manuscript that uh people were interested in trying to figure out what it said and since I had never heard of
+51:43 it I dismissed it uh I assumed that he was misinformed or that if this thing existed I surely would have heard of it
+51:52 but uh eventually I tracked down the references that he gave me and I discovered a very curious
+52:01 cuac in the history of ideas of all it is a manuscript that
+52:08 means it's written in long hand it's not a printed book only one copy is known to
+52:15 exist it's at the Beni rare book room at Yale and it was deposited there by the
+52:22 estate of Mr Alfred vich uh when his wife died the phonic manuscript here are
+52:30 the known facts it was it first appears in uh 1586 at the court of Rudolph II of
+52:39 bohemia which if you know that court in that period this was the Mad Rudolph of bohemia this guy who was surrounded by
+52:47 astrologers Alchemists cryptographers all the intellectual foment of a cult CR and Europe was
+52:56 centered at this court and uh into this situation comes an unknown person a
+53:04 courier who sells this manuscript to Rudolph for the equivalent of
+53:12 $114,000 13 300 gold du cuts which is an enormous amount of money to pay for something like this and
+53:22 um it was in his possession it's in coded it is not written in any known alphabet it is written in what Scholars
+53:31 call vonet script of which this manuscript is the only known example in existence and part of the problem of the
+53:41 vonic manuscript has to do with locating instances of vich script somewhere else so vich script so again just a
+53:50 recap they're calling it a Vonage script and this particular researcher here here says that this priest king prestor John
+53:59 was famous for his beautiful gardens and wrote a book on plants in the hebreo georan edian language so they're calling that same Vonage a
+54:07 Hebrew hebreu Georgian Rus georan Roose georan Roose
+54:15 oan and that's another you know this lineage Georgian you know connection um language all right and
+
+## Chapter 9: Cipher analysis (54:24)
+54:24 then that reminded me of this pentex
+54:35 sh let's see if we can get it now we heard it called vck we heard
+54:42 it called HEB brao Georgian all right let me get this a little bigger for you
+54:49 now it's a separate Source this book is called the cipher of the monks now didn't they just say right
+54:56 here that Jadon was the legendary Jewish Christian King Israelite King Emperor called pressor John on and he abdicated
+55:06 he abandoned or left his throne in 1178 in favor of his younger brother so that he could become a Christian hermit monk
+55:14 hermit Christian of course he wouldn't call himself a Hermit or a Christian or a monk but a priest he was a priest
+55:24 king left to be a priest whatever the situation was that they're saying so monk monk we got the
+55:32 monk Mound remember love to teach me to be Priestly and now we take that same monk over here into a book called The ciphers
+55:41 of the monks a forgotten number notion on the middle of the Middle Ages by David a king and specifically we're
+55:48 going to get into the pink pent texure all right so this says the scatter scattered at the intervals through the
+55:55 text of manal's travels manille manille manille remember that we got before the travels
+56:03 of where are we at right here these are the travels of John
+56:13 Manderville the travels of Sir John mandaville so we're in this so all the stuff we're pulling out now because this
+56:21 is part 19 because this is part 19 19 we gotten so much Drop Like I said we
+56:28 WR we we we've gone through dozens of books getting the babies out so now when we hear these names they pop right up scattered at intervals through the text
+56:36 of mantal travels are number of enigmatic alphabets one for each of the more important countries which he
+56:43 describes they consist normally of the forms of letters their names and key letters showing to which letter of the
+56:50 modern European alphabet each form corresponds they range from genuine Greek listen
+56:57 up through un through they range from gen genuinely Greek through unrecognizably corrupt Egypt Egyptian
+57:06 Hebrew Hebrew remember they call it a hebreo Georgian oian vonic right Hebrew
+57:17 sarasin we got our SAR Persian shalan tartar remember the tartar t
+57:26 Roose Roose tartar Roose r u SS tartar
+57:32 Roose andreus androse the house of Roose remember Roose is Russia Roose were part
+57:42 and parsel with Franks in forming the knight's Templar so prestor John had everything to do with the Knights Templar Cleveland
+57:51 Roose land of Roose princes of Roose which is is Ross Clan Ross are the pics and Roose is
+57:59 Russia wow monks huh so this Hebrew sarasan tardar Roose Caan to an
+58:08 incredible production called pentore pentor and they're calling that the language of prester John's
+58:18 Empire you get a lot of dead ends when you try to research pentex Yore because it's just not spoken of often so pentex
+58:26 your that lets us know we're in The Cutting Edge of things so we're seeing this language of this manuscript this vnic manuscript called
+58:34 pentex we see it called hebo georan oian and then over here they're just calling it straight up
+58:41 vonic it's just vonic right so let's go it's over 275 pages long it has 100 over
+58:50 150 color illustrations of plance in one category
+58:57 what appear to be astrological diagrams in another category and then completely unclassifiable set of
+59:06 images which seem to be basically little naked ladies bathing in strange
+59:12 fountains or perhaps dissected flowers or it isn't clear what it
+59:19 is uh the emperor would not have paid so much money for it if he hadn't been
+59:26 convinced that uh there was something going on with it he had cryptographers at his court who were very Adept at
+59:35 decoding manuscripts none of them were ever able to make any progress with it when his court collapsed in the incident
+59:44 of the winter king and queen of 1619 uh the manuscript passed to his
+59:51 botanist a man named Marcy and at his death it passed to an unknown
+59:59 party who owned it for 20 years and the next place where it's picked up is in
+1:00:06 the library of athanasius kerser who was one of the great polymaths of uh the 17th century and a
+1:00:16 man who himself worked on artificial languages and synthetic languages and he
+1:00:23 uh letters exist of his inquiring after this manuscript and eventually it came into his possession but there is no
+1:00:32 mention of it in any of his known work on artificial languages at uh around
+1:00:40 1635 he decided to join the Jesuit order and uh gave all his books to a Jesuit
+1:00:50 college south of Rome where this book apparently sat on the shelf for the next uh what is it 230
+1:00:59 years uh until 1906 when Mr Alfred vonic bought the entire Library a rare book
+1:01:07 dealer shipped it back to Brooklyn and in going through the stuff Came Upon This manuscript
+1:01:16 um now what's so great about a book which nobody can read well first of all it's
+1:01:24 very unusual books which no one can read codes immensely powerful methods exist
+1:01:32 for breaking codes because this is a matter of military intelligence and uh defense uh concerns and very
+1:01:42 sophisticated uh computer techniques exist to analyze any supposed piece of code and extract meaning from it
+1:01:50 determine whether it is in fact encoded language or not whether you can tell what it says or
+1:01:57 not and the vonic manuscript has become a kind of conundrum of the intelligence Community retired Intelligence Officers
+1:02:06 take it on and attempt to crack it in fact one of the best books written about the Vonage manuscript is called the
+1:02:14 vonic manuscript An Elegant Enigma by mared deero and it is only available from the National Security Agency
+1:02:23 Central Security office for me Maryland this is what your tax dollars are being spent for it's to decode this uh 400y
+1:02:33 old manuscript okay um vonic
+1:02:41 script the most sophisticated computer analysis shows that the manuscript definitely is uh a
+1:02:51 language there is meaning the occurr of prefixes and suffixes certain internal rules of grammar have been
+1:02:59 identified but uh the meaning has eluded all
+1:03:06 comers and it and several people uh if there were more time we could go into people whose whole careers have rested
+1:03:13 on their supposed decoding of it a man named William Newbery in the 1920s
+1:03:20 claimed a complete decipherment and it was later exposed to be a sincere but
+1:03:28 misguided mental derangement had contributed to his belief that he had decoded other people have made attempts
+1:03:37 but all of them none are convincing and so this is where the matter rests one edition of this of this
+1:03:45 manuscript exists it's never been decoded my idea about it is that um
+1:03:55 to understand the vonic manuscript you have to understand the career of John D who was uh the greatest megus of the
+1:04:04 Elizabethan age the court astrologer of Elizabeth I of England the man who had more he had the largest library in
+1:04:13 England Elizabeth and Sir Walter Riley and Sir William Sydney visited him to see his collection of books he W he uh
+1:04:23 wrote on the elements of ukul he wrote books on navigation and astronomy but he also was an occultist and into secret
+1:04:32 codes he was also an intelligence agent he had been at the court of Rudolph the
+1:04:39 year before the sale is alleged to have taken place he and his friend Edward
+1:04:45 Kelly and uh they had bruted it about that Roger Bacon the 13th century
+1:04:52 English monk was the the greatest AST greatest Alchemist of all time and they had really made a flap about
+1:05:00 bacon in Prague at the court of Rudolph then a series of alchemical experiments where they had promised the emperor to
+1:05:08 make gold and had failed caused them to be exiled to Trona so they were in Trona
+1:05:16 when this alleged sale of this manuscript took place in Prague now all
+1:05:22 occult codes in Europe are based or at that time were based on the work of one
+1:05:29 man the bishop of uh uh yanas trmus of sponheim who wrote a book called The
+1:05:36 stenograph which was published in 1535 and in it he explained numerous
+1:05:43 methods drawn from Roman sources in his own imagination for composing codes and
+1:05:49 encrypting messages and all of the uh occult codes which follow are based on
+1:05:56 this D hand copied uh a manuscript of the stenograph when he encountered it in
+1:06:05 Paris he was involved with a series of angel contacts where he elaborated a
+1:06:12 language called inan which like vich is not written in uh characters of the
+1:06:20 English alphabet but has a peculiar set of character is unique to itself over 3,000 words have been defined in in noan
+1:06:29 first through D's uh uh spirit contacts and later the Golden Dawn took it up and
+1:06:36 further expanded it but in these Diaries which are deposited in the British museum there are 93 pages of encrypted
+1:06:46 material which are columns of numbers and uh I believe that uh uh uh to
+1:06:55 eliminate the possibility that D was the author of The vonic manuscript the encoding methods of this material in his
+1:07:02 diary need to be computer analyzed and then compared to the vonic material the other possibility which still involves D
+1:07:11 is uh this person I mentioned Edward Kelly His companion of many years Kelly's entree Kelly was a man of the
+1:07:21 lower classes a much younger man a scoundrel by all accounts and his entree
+1:07:27 to D was he came to him with a book which was in code which he had claimed
+1:07:36 to have found in a uh Crypt of a looted Catholic Monastery in Wales this was
+1:07:44 during the period just after Henry VII's break with Rome uh which and he called this book uh
+1:07:51 the gospel of St dunable and D worked on the decoding of it but
+1:07:58 we lose sight of that book and no known copy of it no copy of it exists so far
+1:08:04 as we know but Arthur D John D's son in his diary talks about how in the period
+1:08:11 before de and Kelly went to Europe his father spent a great deal of time studying a book which was covered all over with
+1:08:19 hieroglyphics and and uh I believe one of two things I mean this is what seems reasonable to me that uh that
+1:08:28 either D and Kelly ponied up a phony manuscript which they sold into the
+1:08:35 court of Ruth because they were poor there's no question about I mean these guys had come to the end of their ropes I believe only John D is the only
+1:08:44 man who could have produced the Vonage manuscript if it's contemporaneous with him either that or there is actually
+1:08:53 some truth to this strange story about Kelly bringing a book to d uh that he
+1:09:00 had found in Wales and in that case Welch and computer analysis of Welch and looking at Welch as the possible basic
+1:09:09 text of the Vonage manuscript should be done and this has never been done so I'm saying a further advance in Vonage
+1:09:16 studies logically demands an analysis of the codes in John D's Diaries in a true
+1:09:22 and faithful relation and Analysis of Welch in relationship to the known
+1:09:28 internal grammar of the vonic manuscript and uh there are other angles
+1:09:36 uh on it uh let me think for what would you like
+1:09:42 to do with it well I would like to know what it says uh at first it sounds very
+1:09:50 mysterious and you actually reach out toward the idea that the reason the Vonage manuscript can't be read is
+1:09:57 because it is not in code at all it simply is in a nonhuman language it's like an object From Another Dimension
+1:10:06 which just you know here it is it cannot be decoded because the bridge is too great but I another possible problem is
+1:10:16 perhaps modern people modern cryptographers who deal with codes are overconfident of their ability to break
+1:10:24 any code perhaps there is just some weird quirky way in which this code is composed that
+1:10:32 it would forever elude your effort to decoding I mean for instance what if somewhere there exist a set of grids
+1:10:40 which have laid over the pages in a certain way caused the part of the Vonage script which could then be
+1:10:49 subjected to normal methods of decoding and would quickly reveal it's a yeah what does it look like what does
+1:10:58 the Vonage manuscript look like it's a small book 10 by 7 in and probably about 2 and 1/2 in thick these uh these
+1:11:07 watercolor drawings are extraordinarily uh peculiar I mean especially for that
+1:11:15 period because all herbales of which there were only about 50 or so in existence at that time were a a uh Drew
+1:11:24 from a common pool of imagery which went back to the herbals of diores and that kind of thing there was a very limited
+1:11:33 pool of images in the European mind at this point in time and yet the Vonage manuscript is utterly unique it's it's
+1:11:41 Unique because Europe didn't know about this stuff and you're going to see keep seeing his tie back into America back
+1:11:49 into North America South America and what they're calling Eden here the Orono river in South America let's keep going
+
+## Chapter 10: New World connection (1:11:58)
+1:11:58 completely peculiar and the way ingredients of the inks and the oh well none of this has
+1:12:05 been looked at and should be looked at this is another thing chemical a chemical attack on the manuscript itself
+1:12:12 should be mounted see Newbery the guy who advanced a uh decipherment in the 20s he believed because a letter
+1:12:21 accompanied it the said it was a bacon manuscript a Roger Bacon and this also
+1:12:28 points at D because D was under the patronage of the Earl of Northumberland and he uh looted a number of monasteries
+1:12:39 where there were large bonian libraries and in fact D had 53 bonian manuscripts in his possession in cataloged in his
+1:12:48 library at Mort Lake uh only 41 of those texts are known to exist in any form at
+1:12:55 all today his library was burned while he was in Europe it was burned by a mob
+1:13:01 incited against this Wizard and uh uh more burn books bury books or whatever
+1:13:09 the bonian you know documents are whatever the case is we saw that before when we were looking into uh and again
+1:13:17 love to the family I mean I'm just sharing links that the family has shared with us um you know to get the drop out of
+1:13:24 uh this bacon bacon yeah 8 years later Mr Cross also attempted to sell it for even larger amount of money but it was totally unsuccessful so he donated it to
+1:13:32 Yale again this is in Yale University who suspects it might have been written by British Franciscan cleric Roger Bacon
+1:13:41 who lived 1214 to 1294 bacon had an interest in alchemy and was at one time imprisoned by the
+1:13:49 church not a great deal is known about the early history of manuscript but it does appear to have been brought to
+1:13:57 Europe brought to Europe excuse me brought by the emperor of the Holy Roman Empire uh Rudi II for the sum of uh
+1:14:06 6,000 or 600 duckets duckets uh but yeah brought to Europe I was referring to right here
+1:14:15 back to Europe so it says the identification of several of the plants as new world specimens
+1:14:24 so again this is like I said coming back to America baby coming back to America the identification of several of the
+1:14:31 plants as new world right specimens brought back to Europe by
+1:14:39 Columbus I mean that's it right there so it was brought back to Europe or these new world specimens as far as the plants
+1:14:48 are concerned were brought back to Europe by Columbus and they're saying well because because they were brought back to Europe because they were brought
+1:14:55 to Europe by Columbus it couldn't be written before 1493 all right that doesn't make sense to us because that's saying that it
+1:15:03 originated in Europe because they were thinking prestor John was over there in Ethiopia that way or or or or those kingdoms but they were just being ruled
+1:15:12 under the kingdom of King David so it didn't have to be written before 1493 for us because we know that
+1:15:21 it is a new world speci so it's coming from here and they don't know [ __ ] about this place and they can't tell you who you are and they
+1:15:28 can't tell you who you're not let's get a little bit more you see how this is not play play to real
+1:15:36 serious Scholars and researchers out there right let's go so
+1:15:43 it may but so Newbery believed then that it was a bonian manuscript Bon gets in there everywhere but when you look at it
+1:15:51 it's obviously 16th century everything about it Mark and bacon of course was 13th century so it's clearly so he's
+1:16:01 just saying it's not bacon uh you know because it's comes from a later time he's not even connecting it even though
+1:16:08 he had the that Johannes in the back at least right here in this dialogue he's not connecting it with a 12th century
+1:16:15 priest king right so just because he's claiming that it was written in the 16th century doesn't mean that it wasn't
+1:16:22 written um you know in the 12th century again Jadon prester John left his throne
+1:16:29 abated his throne 1178 the 12th century he was famous for his beautiful gardens and wrote a book on plants in the hebreo
+1:16:38 Georgian assadian language of his family the book today is called the vnic manuscript so you can't say oh well it's
+1:16:45 not bonian because it was written in the 16th century No it's not bonian because it's written by the priest king King David not some bacon but bacon probably
+1:16:55 got that manuscript from him he probably got his hands on it and added it to his collection and they're claiming oh
+1:17:03 because it was in his collection he wrote it as he wrote all he probably bacon probably didn't write none of those manuscripts at all just collected
+1:17:11 them right see how they trying to hijack this man there are many other angles I mean
+1:17:18 like d is implicated in the rosac Cru conspiracy he was definitely involved at the very
+1:17:26 beginning his book the hieroglyphic monads served as a model for the two primary Ruan documents the F and the
+1:17:33 confessio which were relased secretly in the early 17th century and uh it all was
+1:17:41 coming from Central Europe from Bohemia and the Prague the court of Frederick
+1:17:48 the elector Palatine of bohemia and this guy Rudolph II of Boh of uh of
+1:17:55 bohemia this court these were the alchemical courts these were where the alchemical presses were operating and
+1:18:02 the uh this Protestant alchemical Enlightenment was taking place that the
+1:18:09 coming of the 30 Years War and the collapse of the winter king and queen obliterated this hope this is a very
+1:18:18 complicated moment in European history collapse of the winter king and queen yes this was an incident you see
+1:18:26 Frederick the elector Palatine of bohemia who was the patron of all these alchemical presses and Alchemists wedded
+1:18:35 uh the daughter of James I of England whose name was Elizabeth and he uh this was around
+1:18:44 1615 and he thought that by wedding the daughter of the king of England he was getting now notice this afro and and
+1:18:53 even in this picture she looks like she's more like an albino you know what I'm saying but we already know about James and King James and the melinated
+1:19:01 family there already so when we get those real images that are not whitewashed I guarantee the more melanin starts coming out the nod from the King
+1:19:10 of England to go forward with this uh Protestant alchemical Revolt actually
+1:19:17 James plan was to Wed one of his sons to and this is not King James as we know a
+1:19:24 hapsburg Spanish Catholic Empress to balance it out and he was appalled when
+1:19:32 uh when uh Frederick the elector began to move on this alchemical revolution well then when Rudolph of bohemia the
+1:19:40 guy who bought the vonic manuscript when he died uh there he there was actually a
+1:19:48 set of German princes who by election would choose his successor and they chose Frederick and his Queen Elizabeth
+1:19:56 the daughter of James and they moved from heidleberg and to Prague and ruled
+1:20:04 in the winter of 1619 and 20 but by May of 1620 uh uh the hopss had mounted an army
+1:20:14 and they lay Siege to Prague and uh Frederick was killed she fled it was actually an amazing moment in European
+1:20:22 history m Meyer who one of the great Alchemists of that period died in the streets of Prague in that Siege and one of the young French soldiers in this
+1:20:30 hapsburg Army was the 18-year-old Renee Dart off soldiering and sewing his Wild
+1:20:38 Oats this is the period out of which this manuscript emerges a period when secret societies were rif across Europe
+1:20:46 when John D was spying for the throne of England and at the same time pursuing his own pecul your interests in Angel
+1:20:54 communication and astrology and Caba and all these things and um the vonic
+1:21:03 manuscript is indicative of this paradoxical state of mind and of the
+1:21:10 uh the uh really peculiar and now nearly incomprehensible sort of worldview that
+1:21:18 these people had and it would be very interesting to know what it says I mean looks very promising after all John D
+1:21:26 was definitely the preeminent intellect of his time and the fact that he may have faked this to pay the bills uh I
+1:21:35 would bet that even at that there is sense embedded in it somewhere but the key is d and d and the lines of research
+1:21:44 which study of his life would suggest the well changle the diary codes all this are you pursuing it I'm
+1:21:53 advising a group of people in Santa Cruz computer people and just interested
+1:22:00 people and my voice is one of uh several but uh definitely it's one of the great
+1:22:09 Oddities of human thought and not much heard of because it simply is an elegant
+1:22:17 Enigma wow An Elegant Enigma and as a group in Santa Cruz is right now working on cracking your code of your priest
+1:22:26 king again he's going to try to keep Mak oh this could be a fake this and it's coming out of this this 16th century stuff and again we understand that you
+1:22:35 know other researchers say differently other researchers are putting this in the 12th century you know this tter Roose
+1:22:45 Egyptian Hebrew you know language that they're calling pentex your you know what I'm saying this is
+
+## Chapter 11: Medicinal herbs (1:22:52)
+1:22:52 not something oh coming out of nowhere situation you know what I'm saying so we know that there's Babies now I want to
+1:22:58 get into some drop want to get into some drop that the fan let me get it right let me get it right oh Paco yeah Paco
+1:23:07 hit us with this drop man so let's get into the first one first let's see where it's at yeah the
+1:23:14 Solomon seals plant let's just jump right into it and get some babies hey everyone it's Crystal Raven
+1:23:21 Rose welcome to my wiy side and today we're going to talk a little bit about Solomon
+1:23:27 Seal um some information as well as some medicinal uses and some of the magical
+1:23:35 uses now what you're looking at um now I'm getting I have my scissors and everything over here what you're looking
+1:23:43 at is the actual root from my plant now now again this book has all these plants in it and they're saying it's native you
+1:23:50 know To America that it was being these plants are being brought to you right so back Columbus later if you go on my
+1:23:57 channel um Crystal Raven Rose I do show my entire plant or all the pieces of my
+1:24:03 plant in my garden and I kind of show you what they look like what it looks like um this here is just a piece with
+1:24:10 the root as you see and I'll I'll give you a better look see I have it in some rain water to keep it fresh for right now um and also if you hit me
+1:24:19 on Facebook or Instagram um I posted a picture a couple pictures of Solomon Seal with the root attached
+1:24:28 and um I also posted some information about this particular plant so there's other names for this um it's just most
+1:24:36 commonly called Solomon Seal sometimes King Solomon uh small Solomon lady seal Mary uh St Mary's true Solomon Seal and
+1:24:44 there's also a fake or not fake but false Salomon seal sometimes it's seal root or seal wart so it's a Woodland perennial and
+1:24:54 it's got native varieties in North America Asia and Europe and it can grow to about 2 fet native varieties in North America you heard it right tall and it
+1:25:03 does spread um I've noticed in my garden the greater Salomon seal is much larger than the true Salomon seal but they have
+1:25:10 the identical properties um I know the false Salomon seal has berries on it and those are typically found out like near
+1:25:18 California where the regular real Sal seal mostly like towards the east side of the of our
+1:25:24 country in US Solomon Seal has beries on it and those are typically found out like near California where the regular
+1:25:32 real Salomon seal California strikes again califia strikes again let's go
+1:25:39 mostly wait wait wait Solomon Seal is found mostly in Cali so you heard you know we connecting
+1:25:47 the Solomon and the Sheba and the Sheba with the queen califia Queen California and this queen California has
+1:25:56 the most abundant Solomon Seal come on man side of the
+1:26:05 country so it's a woodland perennial and it's got native varieties in North America Asia and Europe and it can grow
+1:26:13 to about 2 feet tall and it does spread um I've noticed in my G just right quick North America Asia and Europe so that's
+1:26:19 Asia Europe is Asia so North America and Asia those are our lands that's where we are from let's
+1:26:28 go the greater Salomon seal is much larger than the true Salomon seal but they have the identical properties um I
+1:26:35 know the false Solomon Seal has berries on it and those are typically found out like near California where the regular real Salomon seal is
+1:26:43 mostly like towards the east side of the of our country in us but anyway um it it gets the okay got
+1:26:51 you s she saying that the FSE Solomon s is mostly in California so we got to see how they're mixing and matching and the other ones on the East Coast so either
+1:27:00 way we're in America but either way this California seems to play and I want to look into what they're calling the false Solomon Seal maybe that's the real
+1:27:08 Solomon we got to look into it we're just getting this [ __ ] for the first time so you know we know how they say left is right and right is left so is
+1:27:17 the false Salomon seal what they're calling that mostly these berries in California is at the real thing and is what they're calling the real thing in
+1:27:25 the East you know what I mean so let's dig on it man let's keep going very interesting job folk name SE te and the
+1:27:33 flowers are small white to pale yellowish green and tubular and occur in a drooping cluster now my plant is
+1:27:41 particularly um white variety now unfortunately I did have the white blooms they just hang and droop right
+1:27:48 where you see these little um see these little pie pieces here that's where the flowers were and it goes all the way down on the underside of the plant so
+1:27:57 it's going to stick in the ground this way and then as you see it's it's really really long it's got several pieces like
+1:28:04 this okay and um unfortunately I don't have any blooms right now that it already happened in the late
+1:28:11 spring um the root let's see I I wrote some notes here so I didn't forget anything the history and folklore um
+1:28:19 it's actually named for King Solomon of Hebrew lore um who was granted great wisdom by the Hebrew God and had a
+1:28:26 special seal that aided him in his magical workings allowing him to command demons without coming to harm now notice how they say Hebrew God she couldn't
+1:28:35 just say God right because she knows her God this Christian God is a different God the New Testament God is different than the so-called Old Testament God
+1:28:44 those are two different vibrations they said they took away your ancient Love Song Samuel Seawall in the selling of Joseph look it up says they took away
+1:28:53 your ancient Love Song and gave you a most excellent new tune this new frequency they gave you is their new God
+1:29:01 the new test their New Covenant with their new hijack Christ and your old Messiah is no more your old laws are no
+1:29:11 more your drop is gone right so you have an ancient love song We Are Falling In Love
+1:29:19 Again according to herbal lore King Solomon himself placed his seal upon this plant when he recognized its its
+1:29:25 Great Value wow uh this herb gets its name from the fact that when the plant dies back in the fall and the stalk
+1:29:32 falls from the root the scar Left Behind is shaped like a star of David also known as a Seal of
+1:29:39 Solomon it is said that King Solomon Renown um not only for being wise but
+1:29:46 for sorcery but a seal on this plant to uh the seal on the plant to indicate its
+1:29:53 worth and so um this magical herb can be helpful for making difficult decisions and to increase wisdom you can carry it
+1:30:02 as a protective amulet and you can use an exorcism uh you can place on your altar I have some dried pieces on my Altar and it helps ensure the success of
+1:30:10 your workings and if you burn it when um consecrating your tools you can do that you know with salmon seal um they also
+1:30:18 state that uh an infusion of the roots is sprinkle the about to turn away evil and the root has also been used as a means of calling the
+1:30:27 Elementals and it's associated with the Fall Equinox and um it's identified with Saturn okay so a little bit of the
+1:30:35 medicinal now it's identify with Saturn uh moving on right
+1:30:44 so it's crazy but it's not you know what I'm saying how they take our energy and they hijack it and turn it into
+1:30:51 something satanic she said the Hebrew God and then now the things identifi with Satan so
+1:30:59 they Flip Flip everything they take the energy they build a pyramid on your tree and they say look it's identified with pyramids so whatever they you know
+1:31:08 crystals are crystals you can put intentions on them so whatever intentions they're putting on the vibration of this herb or how they are
+1:31:15 relating it to any hijack is the intention that they're putting on it hijacking the frequency hijacking the energy we know that Solomon got nothing
+1:31:24 to do with Saturn Solomon is a seed Solomon is an energy of what's above the
+1:31:31 barrier not the below but what's above has power over that which is below so
+1:31:37 his seal was giving him order over lower vibrations he had them in check he had
+1:31:44 the lower Celestial vibrations in check and that is his seal that's the energy that you have
+1:31:52 that's the energy that we're gaining and getting back let's get a couple more minutes looking at the root itself it looks like a bone don't it it looks like
+1:32:00 Knuckles and that's a tail tail sign or one of the Tail Tail Signs this is good for joints it's good for bones it's good
+1:32:07 for pain and it also is very helpful in the way comre is helpful for um sores
+1:32:12 cuts and um our skin and um they use this Solomon Seal as a tonic for joints
+1:32:20 and Bones they call it a y tonic it's real uh sweet tasting and it's really soothing so any of the roots that are
+1:32:26 slimy um and sweet like this they they say that um when the roots like this are moist or slimy that they they put them
+1:32:33 in Yin tonics okay and um of course please please please contact your physician and do all the research you can before ingesting this herb or
+1:32:42 applying it on your body as a Sav or any kind of tinure workings okay it's extremely important so um it almost
+1:32:50 looks like a vertebrae or bone so that's like I said it it's helpful for our bones um for its medicinal uses now
+1:32:56 Salamon seal is in the lily family okay and it's very very close relative is a lily of the valley now I do have a lily
+1:33:04 of the valley but um it's another part of the yard here and it's just not flowering um I never had the best of
+1:33:11 luck growing Wily the valley but I have excellent luck with the salmon seal it comes back every year it is a perennial um The Lily the valley and the
+1:33:19 Solomon Seal that you're looking at it contains um I think it's conarium or Conan it's known for our heart function
+1:33:28 I think it's like a digitalis or whatever um it's also this plant's also help for the for the lungs okay so it's good for wounds joints bones and also
+1:33:37 has a cooling property to it similar to how comfrey helps us so um I'm going to pull some notes real quickly um on the
+1:33:45 magical properties and I already said a few of them but it is a feminine plant and it's of Saturn and it's for the um
+1:33:52 element of water that's the H and it's also known for exorcism and protection this is a wonderful you know plant to
+1:34:00 put on your altar or you know whatever it is that you're doing as far as you're working there you they're utilizing your
+1:34:08 energy for their benefit and you know nothing about it and they apply it to their gods and their Satan and their
+1:34:15 Saturn so what happens when you apply it to the Creator to that order that the creator has
+1:34:24 bestowed upon us and has dropped it in what they're calling sorcery because that's how they spin it out of control and they say that the root can be placed
+1:34:33 in the four quarters of your house to guard it and it's used in non protection spells extracm spells of all kinds and
+1:34:39 as an infusion um so spell spells so they take it and they use this stuff in their spells all right your energy in
+1:34:47 their spells all right but what's the drop I mean can you put it in your four corn four corners of your house will it give
+1:34:54 you good energy sure but you know I don't know I I I I don't see why not why can't it form a good you know
+1:35:01 positive grid around you in your house but you know how they use it in their spells is a whole another kind of War make this as an infusion you can
+1:35:10 sprinkle it about your home or area to clear it of evil or negativity and um let's see I have some
+1:35:19 dried here let me move this so I don't get it messy of course this is the leaf of my particular
+1:35:27 plant and it's all smashed in there as you can
+1:35:35 see there just some of the root dried little uh pieces of it and then more of what you're seeing here I've got the
+1:35:44 dried pieces like this and this is another container of just all those dried p pieces so and
+1:35:52 it's nice if you can get a hold of the whole route now I do know um in the midwest I was in Michigan a couple months back and in their Woodland Park
+1:36:01 they had Solomon Seal so you could probably find it out in the wild and for and then of course leave an offering okay I'm running out of time I hope you enjoyed this video on Solomon Seal again
+1:36:09 this is Crystal Raven Rose here at my witchy side thank you all right man you know so she's a little you know witchy whatever she do but we just getting the
+
+## Chapter 12: Healing and closing (1:36:16)
+1:36:16 drop out of all these babies so all right you know some babies out this drop some drop these babies man all right so she got her thing all right so love to
+1:36:25 the family Paco he also uh hit us with this great link here man that I'll leave for y'all this is about the plant so you
+1:36:32 can get more information on the Solomon Seal medicinal herb that has Diverse Health restorative properties it can
+1:36:40 restore you right we're talking about being restor it can be used as an herbal tincture sve uh tea or supplement as an
+1:36:48 alternative remedy it may offer relief healing or mending to sport injuries or other conditions related to tendons joints ligaments bones bruises connected
+1:36:56 tissues Carly so a lot of us got these ligament and joints all right so we got to get up on our Solomon Seal it also soes and repairs
+1:37:04 gastrointestinal inflammation and injuries it is effective for feminine uses such as menstrual cramps PMS bleeding and and the like additionally
+1:37:13 it is known to lower blood pressure and relieve dry cough so look what the creator has put for us Solomon Seal has a rich history that goes back many
+1:37:22 thousands of years herbalists and healers both in Europe and North America North America and the Far East the
+1:37:30 Orient all that is yours in Asia and America all right uh Far East have written about its
+1:37:38 diverse effects on numerous conditions in 2010 the US Department of Agriculture natural resources conservation Services identified Solomon c as the C culturally
+1:37:47 significant plant noting its medicinal and restorative values among North American tribal original Nation people
+1:37:56 goly they just talking about Negroes they just talking about you noting its medicinal and restorative
+1:38:03 value among North American tribal original Nash nation of people drop
+1:38:10 Nation it will restore you the US Department of Agriculture natural uh resources conservation Services identify
+1:38:19 Solomon S as a culturally significant plant so it's identifiable to your culture the Hebrews in North America the
+1:38:27 tribes in North America it is our understanding that the national issues of health is presently researching the benefits of Solomon seals for heart
+1:38:36 health so you have all these beautiful plants I'll leave the link you can check this out uh the brother Chris Duncan hit us with this link about the black seeds
+1:38:44 100 in one black seed oil benefits to consider while undergoing life's wear and tear the this one says uh when ancient
+1:38:52 Egyptian kings European Queens religious prophets religious prophets so Hebrews all right Hebrews and modern science come together on an issue it's probably
+1:39:01 worth hearing about all right so they get into let's get into some uh you may know from you may know these black seeds
+1:39:10 from a variety of names the kangi oil black kumman seed oil Nel seeds you know all these names all right schwar schwar
+1:39:18 it's black where's black seed oil come from from black seed oil is simply an extracted oil substance producing produced by squeezing and compress
+1:39:27 compression of black seeds there are countless of Home Appliance um appliances that will allow will let you produce your own oil or you can buy some
+1:39:36 on Amazon what are black seeds the tiny black thick shaped cumman seed is most commonly referred to as black seeds or
+1:39:44 black kumman seeds they are lightly curved with a rough uh distinct texture that makes them unique and easy to identify these ingredients of black
+1:39:52 seeds oil enable it to act as a multi-purpose natural remedy for just about anything and everything take a
+1:40:00 look at some of his properties so this is another of those super herbs all right so you got the Solomon Seal super herb you got you know what I'm saying
+1:40:08 the black seed you can do your oils antibacterial anti-inflammatory antioxidant antifungal anti-cancer anti-asthmatic anti- histamine antiviral
+1:40:17 anti caulin all right just to name a few the two most potent chemicals it contains that cause it to be such an effective remedy as tho quinon how
+1:40:26 however you say that thyo Hydro quinon these are two of the main responsible compounds that you can credit the
+1:40:33 wonderful healing effects to the Creator gave all this to you black seeds Solomon
+1:40:39 Seal and we're just talking about preor John we're just talking about the vonic manuscript
+1:40:47 man we're just talking about the vonic manuscript that you can get anytime time out the library man anytime you come over here to the
+1:40:54 drop anytime you go to the library enter that drop Library
+1:41:03 here you're going to get welcome to swag frequency by the family and only by the
+1:41:10 family welcome to swag frequency 4 32 the drop 4 32 the
+1:41:18 drop get all this great for you all these books all these free PDFs to download all these free PDFs to
+1:41:28 download all right and you go to that vonic manuscript right here and just look at it meditate on it put on the you know
+1:41:37 what I'm saying get your Solomon Seal like that Frankin sist Mur shout out to uh my man aror
+1:41:44 Scott you know what I'm saying you get in here here and you get
+1:41:53 wavy you get in here and you get wavy
+1:41:58 [Music]
+1:42:00 man you meditate on this Bic manuscript and these plants that were left for
+1:42:08 you to decipher they call this language pentex your they call it
+1:42:17 heo Georgian essi pentex your
+1:42:25 vonic they say it's indecis indecipherable by the best cold Breakers that Yale and everywhere in between even
+1:42:33 in Santa Cruz right now they're working on you they want to get to this before you this is a race people you have to get to the drop
+1:42:41 before they do and something tells me that all the keys go through the vonic
+1:42:48 manuscript all the drop goes through the
+1:42:56 manuscript of our King David of our King
+1:43:04 [Music]
+1:43:08 David press the John maybe if we had a little second what I wanted to
+1:43:15 do while we got you here all in one place it just say love to my man Francisco right quick and take this
+1:43:23 disount with him go ahead and dig on it man we talk about surfing the wave is only one way to do it I love y'all stay
+1:43:31 up S up Cho up Francisco take it
+1:43:43 away information and preparing for the journey everybody h mark
+1:43:51 AR junior fire and I just want to showcase uh what we love and hold dear
+1:43:59 to our heart in Hawaii which is what we call the cor tree yeah and the cor tree is a CA tree and it's a rare tree that
+1:44:08 is only in the only in Hawaii other ones are thing about Hawaii a lot of the
+1:44:16 plants are like and manipul or they still carry the first string but
+1:44:25 I'm going show you this right here you see that right there you see like like a burning
+1:44:34 bush see all this trees up on this mountain this is uh corwood Cas trees
+1:44:41 and before they they used to be like the trunks used to be bigs as houses and we used to make um our
+1:44:49 buildings um with Rock stones and that tree trunk and the S and um now you don't see
+1:44:57 them too big there's not many that are too big but um we're starting to replant them now in the forest on the top of the
+1:45:05 forest so that they can become big and we can use them once more for navigating if if the time
+1:45:13 [Applause]
+1:45:15 comes that's why uh a few years ago 20 30 years ago they starting on a mass
+1:45:23 program on teaching the kids of Hawaii at uh and through high schools how to
+1:45:29 navigate using the Stars so um yeah this is the C tree and us over
+1:45:38 here we use it for firewood and it's like the best firewood for barbecuing I mean your Fooda taste so good but
+1:45:47 another thing is it has sap and that sap is used used for many various um
+1:45:54 medicinal properties or um usages and also the leaves also the the
+1:46:02 beans that it has and the flour all have medicinal properties and purposes more plants so um just wanted to show you
+1:46:11 guys this tree it's all over
+--- END OF TRANSCRIPT ---

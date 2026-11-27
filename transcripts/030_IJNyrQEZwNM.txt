@@ -2,12 +2,578 @@ n: 30
 title: kingdrop 2017 | Prester John or The Noble Ethiopian | FREE PHINEUS in New York City!!! | pt. 29
 video_id: IJNyrQEZwNM
 url: https://www.youtube.com/watch?v=IJNyrQEZwNM
-duration_seconds: 4203
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 4203 (1:10:03)
+published: Oct 15, 2017
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 3096
+likes_at_capture: 114
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-27 ~03:48-03:59 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 524 (515 verified from the saved panel PDF + 9 from the live-panel tail read, 2026-11-27 ~03:48-03:59 PST; single browser run, last segment not independently corroborated)
+first_segment: 0:03
+last_segment: 1:10:01
+fetched_date: 2026-11-27
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Skip-navigation repair 2026-11-27: 5 panel lines cleaned — YouTube 'Skip navigation' UI tokens stripped, 4 merged segments split, 0 segment(s) whose text the panel print did not render (every split segment's text was present in the print). Split direction per line: text after 'Skip' goes to the following bare timestamp (same-layout precedent #012 1:45:32); #030 15:11 (~308 wpm), 19:14 (~368 wpm), 40:44 (~278 wpm) and 49:21 (~276 wpm) fail a speech-rate test if kept whole. Known limit: the raw layout alone does not discriminate split direction — see PROGRESS.md 2026-11-27.
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/030_IJNyrQEZwNM.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 9 segments 1:08:52-1:10:01 from the live-panel tail read (same browser run as the PDF, 2026-11-27 ~03:48-03:59 PST). Tail text verified against the PDF-verified overlap (from 1:05:06): 28/29 exact matches. The 1 diff is the reverse of the usual wrap truncation: the PDF print gives the fuller text at 1:05:30 ('...King Charles the seventh to France 1448 the') while the live tail read ends at '...to France'. The PDF governs for the overlap region; the tail text is used ONLY for segments after the PDF cutoff. Seam 1:08:43-1:08:52: one segment may exist in the gap; not invented. Last segment 1:10:01 'the ND' is cut off mid-word as shown in the panel; not completed. Last segment NOT independently corroborated by a second browser run.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button is NOT a reliable caption check; the transcript panel is the source of truth.
+- The browser task quoted no segment count (the panel displays none); its first segment (0:03) and last segment (1:10:01) match this file. The panel print renders only the first ~770 segments, so the tail was captured separately as verbatim text. Counts above are from the PDF + tail.
+- CHAPTERS: the report's chapter times are already first-segment-derived (the panel gives no separate timestamp for a chapter heading); the builder's times match the report 14/14. DURATION: the player showed 1:10:02 vs the playlist's 1:10:03 (1s difference, the usual rounding). CC BUTTON NOTE CORRECTED: the builder's boilerplate said the player CC button read 'Subtitles/closed captions unavailable' on this video; the browser report for this run establishes no such reading for this video. The claim is removed. The CC button is NOT a reliable caption check in general; the transcript panel is the source of truth.
+
+
+## Chapter 1: Introduction to the series (0:03)
+0:03 yeah me
+0:05 [Music]
+0:07 and free Feeny's free Fenian smack you
+0:21 don't know Phineas's man you ain't been surfing the wave live man Monday through Friday you know we come in late man 10
+0:29 p.m. to 2 a.m. for through to the trap talk click on that listen link man cuz we we in the
+0:36 chatroom digging on Feeny as man digging on the Templeton dragging further don't trip we gonna get to it man but free
+0:44 Feeny is man before I even get started with this man wow wow this is part 29 of
+0:51 the investigation of priest-king Prestage on put us the one long car raja
+1:01 raja chola ii king dawa david free
+1:12 finish what dis Phineas have to do with Prestidge on everything I'm just gonna
+1:21 come out and just tell you man you know writing your face bone Phineas is the last great dragon still alive today
+1:32 being held captive in captivity and what
+1:39 the trial we all read it man the trial National Park Federal Reserve in New York Upper Manhattan one of these
+1:48 federal reserve's and preserves all about and to a whole drop on this but I rather drop it to you right now so you in the mix of Prester John cuz if you
+1:56 ain't in the mix the present time you don't need to know this information that you bout to kick hua hua tribe up
+2:03 shabbat da da this is a cold book man you know click
+2:12 on these links man you know surf the wave definitely uh you know surf the wave live man our family man or Bros our
+2:20 sisters my sisters man be dropping serious try this is drop our sister Larissa aqua risk so much love to you
+2:29 much I hop Larissa sister time man everybody that be in the chatroom man involving up a real-time is D and a
+2:37 copper color awakening Isaac for man and chatroom maybe man the homie yeah my bro
+2:45 Ikey our Monica he much hi bro I have a dragon much at heart man
+2:52 this goes on man Jase - what'd he do how what's do case do Committee of what it do man feeling good and tribal right now
+3:01 talking about Prestage on she dropped his dracco pedia the great dragon artist field guide and drawing
+3:10 journal go to our site click on book drop or drop links you know I'm saying we got a lot of drop all the time
+3:16 getting that library man alright so Phineas man when I say free Feeny's let me one you gotta ask yourself is it play
+
+## Chapter 2: Dragons in modern times (3:25)
+3:25 play is a actual warning for dragon enthusiast dragons are not pets dragons are not pets the expeditions and adventures described
+3:34 in this book has been performed under guidance of trained observers experts and drag technologists I didn't know there was a dragon ologist next time to
+3:44 ask me what I do I'm say my jacket knowledge is I'm like one yeah man you dig on it man I'm a dragon knowledge is man because it's all relative what is
+3:52 this right to chena blue Kachina what are these comments what are these meteors you don't get to the definition of a meteor it's just a body flying
+3:59 around man he's flying fiery balls every meteor you're seeing every meteor they're tracking most likely our dragons
+4:08 yeah man I said it dragons everywhere dragons dragons dragons dragons dragons dragons everywhere everywhere knowledge
+4:17 eyes are open you're going to see it every fireball they reporting they don't have no crash Sage's have smooth linings and keep it
+4:25 pushing these people are prepared for war kins your truck cons they're preparing for war they got your dragons
+4:31 in captivity man and they about to get set free the author encourages all
+4:39 readers to be forewarned that the dragons are extremely dangerous and unpredictable animals that should never be approached or harass the severe
+4:46 injury and death may be inflicted by these animals in their natural habitats did he sound like they plan these are real and they're yours
+4:55 they are joke on to see clearly go get that series so you know we're not off our gold we're digging on Psalm 74 and
+5:04 the vibe thing let me dig it on man I mean we've been digging on so much drop on a daily basis you've been digging on
+5:13 it with me man so it's been incredible we've been in that second boot man much I have everyone digging on that second
+5:20 boot we got second group 24 through 30 live on a radio man and I suggest
+5:28 everyone to go dig on that we're just digging on dragons man second Baruch seventy three dragons man coming back
+5:37 man dragons are predatory wild animals intrusion into their nesting grounds threatening to their young and starling
+5:44 behavior are all natural catalysts for dragon attacks they are merely acting upon their instincts do these sound like
+5:51 the plan with you man there are over 1,000 species of dragons living on all seven continents
+5:57 and each of the four oceans of the world okay they just play play so we drop this
+6:07 man you drop this ma'am - Sam three feelings man Feeney is the Katie and green drag is a great dragon man tape
+
+## Chapter 3: The story of Phineas (6:16)
+6:16 man there's actually a cartoon called Phineas Phoenix and something but it's a car to Laguna and this was supposed to
+6:23 be certain Lancelot's dragon man all these you know Knights Templars nice they all had real dragons and they were
+6:30 real dragon riders man and served away think okay you think okay all right man Acadian expedition Oh check this out
+6:39 before leaving on our expedition to see Katie and green dragon in the wild before leaving on our expedition to see
+6:49 the Acadian green dragons in the wild con CL and I made a stop to see the country's most famous dragon in captivity
+6:57 Fenian this is real spill Fort Tryon Park Zoo TR y ou in Park Zoo in Upper
+7:07 Manhattan is home to Phoenix a 140 year old a Katie and green dragon that has
+7:13 lived in New York for over a century in 1857 PT Barnum acquired for a KT and
+7:20 green dragon hatchlings which he placed in his American Museum in New York when
+7:28 the museum burned down oh he put four dragons four green say PT Barnum acquired four Acadian green dragon
+7:36 hatchlings so he put him in a museum and he said winning Museum burned down oh no in 1865 two of the small dragons were
+7:45 killed the remaining dragons were taken on a tour with Barnum for over a decade on the PT Barnum grand traveling Museum in
+7:54 menagerie in 1888 Barnum donated one of the dragons to the London Zoo but he then quickly got sick and died in 1889
+8:02 the last dragon was donated to the New York zoo in 1891 upon Barnum's death and named fini as in honor of his
+8:11 benefactors of his name ain't even Feeney's man his name ain't even Phineas being held captive he's the last great
+8:20 dragon held in captivity Feeny's man the most famous dragon in
+8:30 captivity you got the link pull it up a beautiful Victorian dragon house was built for Phoenix and he quickly became the
+8:38 central attraction by 1967 in New York zoo the dragon house and Phineas who had
+8:45 been living in a small cramped concrete pit for 70 years were all in bad repair in 1972 the newly formed world dragon
+8:55 fun used Phoenix as their poster dragon to raise funds for the protection of dragons I don't think so they're raising
+9:02 funds to slay dragons they're dragon slayers yeah man you heard it right 1972
+9:09 the newly formed world dragon fun used Feeney's yes there's a world dragon fun
+9:16 and love to the sister Larissa because she dove on that and she actually found
+9:23 that this world dragon fun it's now called the temple 10 dragon fun
+9:30 I can't make this up I can't make
+9:36 it up man the Templeton Dragon fun so
+9:43 you know Frank templeton investments are at a it's being traded on the New York Stock Exchange today as TDF and it was
+9:51 specifically put in place to do what in 1972 the newly formed world dragon
+9:58 fund used Phineas the last great dragon in America as their poster dragon to raise funds for the quote-unquote
+10:06 protection of dragons Yeah right make it right Yeah right y'all slaying up get y'all got Feeny's in captivity to raise money
+10:13 to protect Feeny's you got Feeny as in captivity to raise money to protect Phineas they own that play black man in
+10:21 1978 a new Dragon enclosure was built man should get your blood pumping to know that fetuses in captivity right
+10:30 now in Upper Manhattan and try on what they say may wear out dragon fun oh my
+10:36 goodness oh goodness let me say Tryon Park Zoo man you dig on it Tryon Park
+10:43 Zoo Upper Manhattan they're holding Feeny's hostage this is all of the nesting grounds for these particular Katy and Green Dragons all
+
+## Chapter 4: Dragons and dinosaurs (10:52)
+10:52 throughout Maine New Hampshire everything in red is a historical range these are all the nesting grounds man
+11:01 and yeah they say play play when you start seeing these dragon eggs on the beach
+11:07 it's something called bowling ball beach you can look all these stuff up man is
+11:15 this play play is this play play do you see all these dragon eggs yeah before you thought they were rocks huh you thought there was fear achill rocks all
+11:22 over the spherical rocks right spherical rocks huh just a bunch of spherical
+11:30 rocks huh spiracle rocks huh it's the bus's spherical bra you thought that Chinese Mountain Drive was the only
+11:37 Mountain truck he thought it was about dinosaurs all this time look to the family manny man Manny got you actually
+11:45 I have a dragon I believe hit me with this many say the truth is that the fathers of modern paleontology used the
+11:53 term dinosaur and dragon interchangeably for quite some time dinosaurs are the
+12:03 Dragons see up say hey let's get back there anyway man Phoebe's man when I'm
+12:11 saying be nice man hi in 1978 a new green a new dragon exclosure was built for Phoenix
+12:19 and his health in attendance at the part dramatically improved
+
+## Chapter 5: Dragons as historical beasts (12:27)
+12:27 so today Phoenix is the only great dragon alive in captivity in America today so we talk about 1978 so this is
+12:37 relatively a recent update right in 1978 a new dragon enclosure was built for
+12:44 Feeny said 1978 do you think his play-play you think they're not creative that he made hope but just a big
+12:52 sketchbook full of dragons do you see you see this stamp right here says Akkadian natural dragon preserve you
+13:01 google that and then it says Akkadian federal preserve so they took the dragon out but it's originally the Akkadian
+13:08 national dragon preserve here's the stamp we're just talking about this area all this national parks now right these
+13:17 are all breeding grounds and when you look at you know saying where most of the national parks are they're all mostly on the west coast all throughout
+13:24 the four quarters right so there's over a million acres around the Grand Canyon they they don't they've never even
+13:30 gotten close to why why over a million acres around the Grand Canyon may ain't
+13:36 even touched yet what's going on what's going on around that million acres or so
+13:43 I'm just talking Feeney's man look man Phoenix is the only great dragon alive
+13:50 in captivity in America today Phoenix is the only great dragon alive
+13:56 in captivity in America today Fenian is the only great dragon alive in
+14:04 captivity free Feeny's free Feeny is free Phoenix we don't get free Feeny
+14:12 shirts man drop nation let go because he's currently in Upper Manhattan they used this world dragging fun Templeton
+14:21 dragging fun what else we got Franklin Templeton Investments templeton dragon fund do you think it's play play
+14:29 you got the links you you click on it man you got to start digging at some point I mean the sister Larissa is just
+14:37 dropping this drop in the chat room while we live on a radio man so y'all
+14:46 waiting for you two to get the drive we live five hours a week you know Stan's really from 10:00 to 2:00 but then we still playing music up into 3:00 in the
+14:55 morning West Coast time man and we you know he get to it man so come hijack free and kick it man and our secluded I'll cook
+15:02 you would have been in this Drive let's go after our visit concealing I departed New York for our first destination on
+15:11 our harbor or journey on the world's great dragons of the world's great dragons Bar Harbor Maine this is the
+15:19 home to the Acadian national dragon preserve a large stretch of coastal land protected for the Acadian dragon to use
+15:27 as its nesting grounds a large stretch of coastal land protected for the Acadian dragon to use as its nesting
+15:37 grounds a large stretch protected for the Akkadian dragon to use as its nesting
+15:46 grounds do you think it's play play do
+15:58 you think it's play play do you think it's play play your dragons are coming
+16:08 alive and they're coming back and they're just waiting for you to be conscious on that much high frequency
+16:17 when you choose up and get back in the frequency of fire water ether and land
+16:24 so anyway man free Feeney's now you know becoming free Feeney's and if this is
+16:33 certain Lancelot's the hebrew brother Lancelot if it's his dragon because this Camelot nice stuff it's all to do what you
+16:42 impressed John as we've been digging off in this series you know about that already if you've been digging it's part
+16:48 29 now you need to go get that drop if you serious about this investigation the priest king pressed John you might need
+16:56 to know how they pulled up my need to know how they pull it up how Jacob
+
+## Chapter 6: Defining the Naga (17:03)
+17:03 cuckoo I pulled up Jacob cuckoo I was an American from New York oh we're over there again who was
+17:12 present at Larrakia to purchase goods he was a Native American heritage he was a married kind he was a copper color Mary
+17:21 confound him and said his brother had a dragon similar to : Gil cooling Gil is a
+17:27 dragon of you know pure gold golden scales is one of those golden scale dragons Matt look how big this dragon is
+17:36 he planned to take the goods he bought to California he planned to take the goods he bought to California and asked
+17:45 the Chumash that Chumash tried to fly it across the Rockies so he asked the whole Chumash try
+17:52 to fly his dragon across the Rockies how big does this dragon have to be for the
+17:58 whole tribe to pull up stay bent holding Feeny's captive man how big does this
+18:06 dragon have to be he asked the Chumash to fly it across the Rockies rather than sell the dangerous Cape Horn route so
+18:15 instead of hopping in your boat she watched can you fly my dragon across the Rockies how do we know that these dragons was that dang big we get back in
+18:25 this job the cyclope dia of beasts and monsters also dropped by sister Larissa so you know we just surfing away with my
+18:32 sister Larissa every time y'all get rid out of hi when you see her in the comments or in the chat room man real talk real talk and where would we be
+18:42 without our sisters our mothers our lives our daughters show something hi man cuz when when when wisdom connects
+18:50 man when that framer connects man all the way through then we all play significant roles you know I mean in this wisdom and I'm saying what we call
+18:58 wisdom this energy that connects us you know I'm saying our mother you know I'm saying right that frequency we are right when we start choosing up you get back
+19:07 in our vibration which is our father or while security then we're in a vibration of our wha our psyche our security our
+19:14 safety and we're in the breath of our mother we're in that safe breath again we're secure and our breath you haven't been securing your breath in
+19:22 a long time my god I'm talking to my Naga you see all this stuff is relative you
+19:30 have to take control of your frequency you know saying I got no issue and I've
+19:38 said well none of the young gun isn't homies you know people say oh this and die man look when you break it down you're just talking an N
+19:46 and a G whether you talking abou SH not God so you can't be hypersensitive because someone said and then neither it's just completely different
+19:55 to you the eye and the a don't even exist it's the intention you put on the crystal so I would rather hear eyebro say my
+20:04 then let that word have any power to take that power back it's
+20:12 putting the intention back on your Kristen but now you know that you're not you're a Naga you're in the goosh
+20:22 you're upset so you put that intention on it either way it's yours they can't take the N and the G and then turn it into
+20:31 something negative forever so Oh Oh I'm so sensitive about the N and the G because they're putting an attention on it
+20:38 take your in and the G back take your ng back take your kingdom back these people over here play playing with you the
+20:47 Dragon Kings the Dragon King in ancient Chinese mythology they were said to be
+
+## Chapter 7: The Dragon Kings (20:54)
+20:54 for Dragon Kings we're talking press to job this is part 29 ago I'm talking wonk on right wonk on wrong
+21:02 means what King Khan means what priest priest king let's go alright so names
+21:13 all for these you know Chinese priest kings and priests Kings priests kings and his Chinese is you collect leave
+21:20 known as long Wow the game Wang means King we're talking the Dragon Kings they controlled the rain in the waters of the
+21:28 sea and visually they held they each had their own domain but lived together at the bottom of the ocean within a
+21:36 thousand feet deep cave we're talking a tree now you know is possible to live inside
+21:42 of a tree even in the water it must be some some magic we're talking about
+21:49 right let's go they're great they had a great palace made of crystal and pearl lay the
+21:57 entrance to the palace was located in a deep mountain cave man we're talking a tree so it wasn't that enough said he
+22:06 lived in the water but they lived within the tree in the eastern sea all of the
+22:15 creatures of the sea were their servants the Dragon Kings answered only to the Jade Emperor who
+22:23 tells them when and where to distribute the rain or the drop or the dew or the
+22:30 hailing do so with your translation let's go the dragons are described as
+22:37 being between 3 and 5 miles long you get
+22:45 that bigger as you think it's play play the dragons are described as being
+22:51 between three and five miles long men
+22:57 three and five miles long so again again
+23:01 [Music]
+23:03 when this jacob fuqua fuqua planning going to California announced that shoot
+23:10 monsters riotous across the Rockies he was asking the whole tribe rather than sail the dangers Cape Horn route he said
+23:18 all y'all could hop up my dragon come I dragon is three to five miles long take
+23:24 my dragon not your boat but let's go and by the way free Feeney's we're just
+23:34 talking about walk on Prestidge on this is just the intro
+23:43 did this brother did this marinated brother priest king discovered the
+23:50 father of you when I say priest king I'm talking
+23:57 priest king when I say Prestage on
+24:04 priest king I'm talking King David
+24:11 Dawood now this is a title it's a title of a David right I doubt woo Solomon is a David all of
+24:22 his sons are David's so we're following we're surfing a wave with this David's man we we surfed a wave in previous you
+24:30 know I'm saying you know farts man you know we done on the David's Auslander of Georgia roofs and on a weed of our most
+24:38 softer founder muzaka we been through a lot in this investigation we come a long way dozens and dozens and dozens and
+24:46 dozens of hours of research man and collectively it's been hundreds of hours of research we put into this series so
+24:53 much of hard to try I mean when we talk
+
+## Chapter 8: Noah Webster dictionary study (25:00)
+25:00 freeze key press job man
+25:12 we top three skate impressive job with that legend with the legend of the priest king
+25:20 Prester John Emperor I've seen the Emperor of the three Indians emperor of
+25:29 the world when he wrote a letter everybody got it gonna dig on it man
+25:36 we're gonna dig on with that legend went for the time being all hope of a noble
+25:44 image of the Negro with that legend of your priest king went for the time being all hope of a noble image book of the
+25:53 Negro the last hope of a noble image of the Negro to counter the one that was coming so they were repainting you
+26:02 iconoclasm wasn't just with white folk because this particular iconic classic was happening with what growing force
+26:10 out of West Africa now your african-american man you're a married
+26:18 car right you're the copper color of races found here don't that say that now
+26:28 you're looking at car and oh man operates a while while we've been digging on this all week long the
+26:37 family's been dropping just none work sister ties Minh he helped saying dropping screenshots that she actually
+26:43 has this 1828 Webster dictionary man she found it at a garage sale or something so whatever we did when she actually
+26:51 gets the page gets a screenshot puts it in a chaplain car they took your kind
+27:03 I think I'm tripping in here my
+27:08 everybody thinks it's play play in 1828 right after the 1776 takeover their
+27:18 independence they wrote a dictionary this is this is this you're in the mind of a hijacker who just feel like they
+27:25 conquered you right they just feel like they invaded you right so now they're writing definitions about stuff to try to get it in order not for you they
+27:34 don't intend for you to read this this is for them so let's get in the mind of a hijack to see how they describe this
+27:43 particular terminology these English spells right spelling spelled American
+27:51 are native of American a native of America originally applied to the aboriginals original people or copper
+27:59 color races all right the Negro okay the Negro that you saved from Africa is the
+28:06 American American is not some illusion we think of some red riding blue thing you know me Trump going crazy over the
+28:15 national anthem look man this national anthem only being applied to the NFL since 2009 they just doing that to
+28:23 recruit you know I'm saying for a situation so it's just a recruitment tactic that's only been applied to the NFL since 2009 and you've gone crazy
+28:30 because I want to stand to sing along to the hem of the invasion when in
+28:37 the 1828 Noah Webster dictionary the definition of an American is a native of America or rigidly apply to the original
+28:46 people to who copper color races tribes the is the nagas right Yeah right
+28:56 then the goose right just talk to me goose neck goose give me that one now
+29:05 goose and that goose so now they turn it into a liqueur made of wine
+29:12 water these people are off the Hey look at this man look at this man
+29:20 toad you gonna be in the mind of a hijack man it's not the really own
+29:29 definition for neck loose and America
+29:36 let's get back that's disappointing 18:28 that's your definition for the
+29:43 goose king is liquor we in the mind of a hot chick let's go we're just talking
+29:50 about the Amerikan so what happened when they invaded you right so the type of color race is found here by the Europeans so they just found you here
+29:59 but with they're not telling you that the European looked like you in 1400s and there was a so-called black King
+30:08 George on the throne in Europe in the 18th century so that entire time you
+30:16 were invaded by your own people that looked just like you but they were from different tribes so the copper color race is found here we're not these other
+30:26 Confederacy you know same Confederacy but they were connected to the Confederacy that you were already fighting when they got here
+30:34 but now applied to the descendants of Europeans born in America so this original you know I'm saying they're
+30:42 trying to apply it really to the descendants of these so-called black Europeans but now it's applied to the descendants of this so-called
+30:51 white Europeans and it just keeps on going down to life and they're born in America so they took your word they took your car how do you know they took your
+31:00 car we're talking about wonk on press the job hey y'all think it's play play
+
+## Chapter 9: Prester John and Genghis Khan (31:11)
+31:11 you gotta keep your mind keep your mind on selves we'll be talking about we're talking about what the carrots
+31:18 [Music]
+31:24 this is some more wild contract money and receivers man oh man some more walk
+31:30 on man walk on depiction of wongkom as Prester John you're gonna get this again
+31:39 top rule on car they also call them top rule Genghis Khan called him Khan at second father Genghis Khan really looked
+31:47 up depressed Ajay Ganga's kind really looked up the press to John he called him Khan father con means priest what
+31:58 you're gonna learn is that Prestage on took in yungang gets he took him into his family he was his caretaker and gang
+32:04 gets overthrew the priest king now genghis also looked like you genghis was
+32:12 melon ated the mongols were the Russians the Russians are the Mongols you get that out the book right out the library
+32:20 right out the library man you can get that right out the library and the book
+32:27 of medieval empire the Israelite so every got almost 200 books in here man we got more than a so keep on digging on
+32:36 it we got it all here for you for free password is one two three four Steve haven't got around to changing it so I'm
+32:43 still one two three four make sure you subscribe on the side so you got the new password when it changes were just talking about priest-king Prestidge on
+32:51 kangaskhan we looked up to Prestidge on Genghis Khan really looked up the Prestidge on but they took the Khan they
+33:01 stole the Khan so in 1828 their definition of Akkad now in Persia the
+33:08 original Persia is in America an officer answering to a governor in Europe or
+33:15 America so in 1828 instead of the kind being the priest king the priest he's now an
+33:23 officer answering to a governor in Europe or Africa or America Europe or
+33:31 America so there's a governor now governing the Khan now they've stolen the car you just
+33:37 wrecked Amerikan a native of America originally applied to the originals or
+33:44 copper color races or tribes found here by the Europeans but they want your con but now apply to the descendants of the
+33:53 Europeans born in America now you get that the con is now answering to a
+34:02 governor in America the descendants of the European born here has stolen the
+34:09 car but they still give you the truth they say but among the Tartars a con as
+34:16 a chief a prince or a king the Tartars I thought that was just one group of
+34:23 people over there some Tartary Mongol thing that doesn't apply to the negro no the tartar is codeword for negro because
+34:32 when they say tartar we're just talking Prestage on first they try to tell you Oh some acid
+34:40 teeth thing right the acid soft form for minds that I taught her the pot is you know the Tariq acid acid I so acid it's a
+34:50 city they're telling you that this stuff is violent whatever they're talking about tartar either saying violence they're not even saying a group of
+34:57 people particularly they're just saying anyone who's violent against our invasion anyone who's violent against us taking
+35:05 their is a target they're in a state of Tartary during the state of what he'll see at the very bottom it
+35:13 says hell h-e-l-l-o they throw you off in the textbooks they throw you off when I say tartar er tartar they're just
+35:22 talking about the people that they they envision being in hell they envision you being in hell
+35:29 they think they're saviors so the good guy becomes the bad guy and a bad guy becomes the good guy it's a classic
+35:36 flip-flop so you're the savage you're the Beast you're the devil spawn you're the cursed seed you're the curse of this
+35:43 that that you're in hell you're or look at the second definition a
+35:49 person of a keen irritable temper I'm irritable right now I guess I Matata ask
+35:58 me some tartar sauce man and some red snapper and something man let go I'm pissed off so I guess I'm a
+36:06 Tartar you see how they playing when she manicotti play 18:28 got the job so a
+
+## Chapter 10: Meteorological definitions (36:13)
+36:13 con amongst the Tartars or the people in hell the savages he's a chief Oh so con is a chief to the
+36:22 real you know I'm saying righteous who they're calling Todd
+36:27 [Music]
+36:34 just for fun cuz we will get this for the dismount media you've seen all these meteors I'm saying every meteor you're
+36:42 saying these meteors mandis fireballs look at the definition in 1828 and tell
+36:49 me on plate plane in a general sense a body that flies or floats in the air very general oh it could be rain hail
+36:57 snow anything that flies and floats in the air so they try to act like oh you
+37:04 know we're we're uh tracking meteors as if you're supposed to know what that is it could be anything that flies and
+37:12 floats so start digging on those meteor tracking sites because they're tracking not meteors because the meteors anything
+37:21 that flies and floats in other words they're tracking stuff that's flying and floating and they have no idea what it is it's unidentified to them sort of
+37:29 calling it a meteor or they know exactly what it is like the second definition of fiery or luminous body or a parent's
+37:39 flying or floating in the atmosphere we give this name - brilliant globes or
+37:47 masses of matter which are occasionally seen moving rapidly in our atmosphere they're talking about dragons look a
+37:55 meteor like flame Lawless through the sky lawless who they call in lawless
+38:02 were these invaders calling lawless it seems like they got an issue with this meteor to be calling it lawless I was
+38:11 not in order to you hmm what are they
+38:18 called a dragon in 1828 a fiery shooting
+38:25 meeting a shootin meteor meteor dragon dragon
+38:37 meteor will get more you know okay the winged serpent meteor what else
+38:44 a fierce violet person is a dragon so a violent person is a Tartar a violent
+38:54 person is a dragon and a violent person is a right anything lining up to
+39:02 you how they're sucking this into their 1828 conversation amongst themselves so
+39:10 my Nagas are you a violent fierce person towards the invader male or female as
+39:18 this man or woman is a dragon I can't make this up this is the 1828 Noah
+39:26 Webster dictionary I ain't crazy talking dragon they've been talking dragon you just forgot my noggin you just forgot
+39:36 you're a fierce violent person towards yourselves now not towards the hijack male or female as this man or woman is a
+39:45 dragon how do you get your power back you got to separate you got a separate
+39:53 cuz you've died in any cities you need your force you need two trees man you
+40:00 need to get to the real world and get out of these camps me alright then we got the constellation Draco
+40:13 oh yeah yeah we got that uh Isaiah dropped two we got that before the
+40:19 Isaiah solved 74 I mean all the Leviathan drop all tiny that the sister Larissa drop wonderful dropping on the
+40:28 vibe to drive just the tire drive wonderful job connecting the vibe then to Moby Dick because Moby Dick is about this great white whale which is
+40:35 representing a great white dragon there's a movie called age of the dragons with Danny Glover all about slaying this great white dragon or
+40:44 Leviathan or Moby Dick was which was originally mocha dick mocha dick before it was Moby Dick it was all about this
+40:52 great white whale or a well is also a Leviathan that is all about slang
+40:58 Leviathan Moby Dick and it tells you right here definition of a dragon a
+41:06 genus of animals it doesn't say play play right does it say a mythological character in 1828 - they call it a myth
+41:13 no they say no I mean I know exactly what a dragon is uh it's a type of animal the Draco oh they have four legs
+41:20 a cylindrical telling a membrane she's wings radiated like the fins of a flying
+41:27 fish fins and scales levitical of I think very interesting right
+41:34 chuckle of I attend and levitation we're just talking dragon we're just talking a firey shooting media we're gonna come
+41:43 back to it but before we do you might be like but what does God do a press the giant drop well just have you ever put
+41:51 interested in the 1828 Noah Webster dictionary Preston
+
+## Chapter 11: Legend of Prester John (42:02)
+42:02 a meteor thrown from the clouds with such violence that a collision it is set
+42:09 on fire other than a part of your neck that gets that swells when you're mad so again
+42:17 it's about violence right to them because the end of mine of a hijack they're writing this about you it's not
+42:24 you writing the truth about yourself it's dev writing this about you you've been in the mind of a hijack the whole time you're under spell right now you're
+42:31 under spell right now mine are you waking up those wakey-wakey the most sighs dropping that healing dude that
+42:38 drop on you you know that press to John is a meteor and you know that a meteor
+42:45 is a what dragon a fiery shooting meteor
+43:01 Presta a meteor thrown from the clouds and this fire has such violence that he
+43:10 just sets everything ablaze as Prester this priest that's what a priest is from the most high when the Most High sends a
+43:16 priest to them it's such violence it start early it's hell it's hell when
+43:26 the most high seems these people two priests man seems you a priest when the most I send the police to you it's hell to them it start
+43:34 it's a meteor it's a dragon let's go
+43:43 so sometimes you gotta take it back you know you gotta go for you gotta take it back and you know this might be the
+43:52 first thing you do when you look for press a child you might go to Wikipedia I'm saying you might go crazy but I'm looking for press job was it saying
+43:59 Wikipedia look we getting so many books sometimes you got to go back like what
+44:06 does it say Wikipedia maybe it lays it all out for us already you know Prestage on is a legendary so-called christian
+44:15 patriarch remember watch out cuz they gonna keep it in the story and gonna get that a legendary Christian patriarch and
+44:22 King popular in European chronicles in traditions in the 12th to 17th centuries
+44:29 he was said to be a ruler over in that story and Church of the east ever put in
+44:40 that store the story see why they say
+44:47 about the story a follower of his stories all right you know and I die who taught that Christ was divided into two
+44:56 persons a follower of this story is that to talk Christ was divided into two
+45:03 persons that don't sound right Christ divided into two persons huh hmm that
+45:11 store ah nothing to be found so it sounds like you know they want to be
+45:18 also play play in 1828 so you might have to look it up yourself and go to etymology then you put in st since they
+45:28 just talking about Christ being invited how do you know that me next door here we go
+45:37 next door named for old king renowned for wise counsel old king renowned for
+45:46 wise counsel you could look at a couple ways I mean the Most High surely took counsel with the Torah
+45:53 with the framing that what you call wisdom your mama you're talking about your mama and your father your mama and
+46:03 your daddy you're not calling another daddy daddy or mama mama ha your breath why your security of why is your
+46:11 completion your energy so that's the oldest king I know right now for wise
+46:20 counsel is your father or you can look at it as Solomon or David but you know
+46:29 when you see that story they are truly referring to a lineage a wise lineage so
+46:37 when they say a Nestorian church of the east they referring to a lineage of wisdom they're gonna try to time into
+46:45 the Three Magi and then oh he's all about baby Jesus but you know the magic I'm gonna do with that new test the Magi
+46:53 are all your priests and the priests kings he was said to rule over Nestorian
+47:00 nation lost amid the Muslims and pagans of the Orient in which the patriarch of
+47:08 the st. Thomas resided the accounts are very collections of medieval popular fantasy depicting Presta John as a
+47:16 descendant of the Three Magi ruling the kingdom of full of riches marvels and strange creatures like what free
+47:24 Feeney's strange creatures they say so I first Prestidge I was imagined to reside
+47:32 in India the India's tells it in a story that store that store old king renowned
+47:39 for wise counsel that store evangelist evangelistic success there
+47:45 I said Thomas the Apostle star dies Raj from above so after the coming of the
+47:52 marvels in the Western world right now we're talking Mongol on how do we go from that to Marvel you'll see accounts
+48:00 plays the King and Central Asian eventually Portuguese explorers convinced themselves that they had found in Ethiopia so there's some basic job I just dropped
+48:09 it for you you know we're gonna get to the carriers because we just dropped that way press to John and the carriers
+48:16 in the Mongol Empire while kongu a son of Kirkuk comScore coos ain't 1160 1204
+48:27 so we're just talking about that but then they got these Tartars that are rebelling against the Jin dynasty so
+48:34 which side is pressed to Jon on it which side is genghis khan on his went our next you know as we continue in our investigation of course wang means king
+48:43 so we got a dig on the jin dynasty we gotta dig into there you know saying representations of these Tartars depending on who was telling the story
+48:51 of course and again you got this press a giant drive with the pea sauce up i so
+49:02 you got the letter press a job we dev on that a little bit descendant of one of the Three Magi and
+49:13 king of India Prince to China then it gets into their talk and this is
+49:20 where I wanted to pick it up
+49:21 [Music]
+49:26 the Bishop of a curry was correct in thinking that a great king at Concord person now this is over here not over
+49:34 there however King David as it turned out was the King David quote unquote
+49:40 King David as it turned out let's go back 12:21 you got jockey state Vitry
+49:48 Bishop of Accra returned from the disastrous 4th 5th crusade with good news King David of India we're just talking
+49:56 Prestage I'm just talking priest king we're talking King David of the India's
+
+## Chapter 12: King David of India (50:04)
+50:04 Dawood letting the dangle die wheat let's go King David of India we in
+50:16 Wikipedia gave mr. the son or grandson of Prester John the son or grandson of Prester John they're just making a guess
+50:25 because if one is a David that means Prester John is a David if it's his son it must also be a David let's go that
+50:33 mobilizes armies against the Saracens now their version of Saracens are referring to Islam not with the call you
+50:42 Saracen sometimes in the papal bull again these titles are tricky Lee throw em ru depending on the perspective now
+50:49 we're in the perspective of King David Saracen Ark is Islam a Saracen are the Moors anybody who's rocking with the
+50:57 Sultan but in reality they are the origin of Saracens you got Sarah sons so
+51:07 it's not incorrect to refer you know Saracens in terms of our lineage but the way that they you know the split
+51:14 happened with this sons of Sarah you know I mean you got this Islam you got this you know saying you know Sultan Muhammad
+51:24 e'en situation all come through the Saracen situation but they're still labeling us Saracens remember they're
+51:33 still labeling us service
+51:35 [Music]
+51:40 it's still labeling you as what hey Saracen hey just talking to and ruse but
+51:48 we're really just talking a roof so you're gonna keep seeing this ruse come up roof roof roof roof blue shift
+51:56 are all that roofs the word Saracen was used in the early centuries of the Roman
+52:03 Empire describing an arab tribe so they are incorrectly thought as Saracen in
+52:12 the mix when they deal with these so-called Scottish here because they're really getting at the lost tribes of
+52:19 Israel identity and the ruse so the labeling USERRA says you're throwing you off here but I'm just showing you an
+52:28 example of how they do it same thing with more on Andrews crest it would say mor e cuz you know I want more this that
+52:37 more means great so they're labeling these things great or Saracens within there's another you know perspective
+52:46 when I'm saying based on the context you know it's gotta be in the right context
+52:54 to this bishop of King David of India son Oh crass and oppressed Ajay mobilizing his armies against the
+53:02 Saracens so he's not mobilizing and gets himself when you do with the ruse you do with muzaka this is all the same
+53:10 thing so we know we're talking about Islam or you know saying the Sultan he had all red already conquered Persia so
+53:19 he was already whooping Sultan s then under the queer queer as me on empires
+53:26 control and was moving on towards Baghdad as well the descendants of the Great King who had defeated the subjects
+53:37 so Jack's in for 1141 switch time with the Turks he already woke up on the Turks Persians so that's why they trying to recruit him
+53:45 so man we need we need help in our Crusades against these against Islam we need help against Islam we already hearing that President John
+53:53 is just whooping up with his dragons he's just kicking ass planned to reconquer and rebuild two rules alone so
+54:00 this King David and 1221 I'm saying watch your height your your timelines
+54:06 and dr. hijack we're talking 12 21 but before that we're just talking one car
+54:14 1162 1204 a lot happening this 12th century man a lot happening in the 12th
+54:21 century man because when they're digging all the lost tribes of Israel identity they're just talking about the
+54:28 copper-colored cons the Bishop of a Korea was corrected thinking on a great
+54:35 king at conquer Persia however King David as it turned out was the tinkers Mongol rulers Genghis Khan
+54:42 so Khan so they're saying this in this version Khan who was also carrying a title of David he was carrying remember
+54:51 he jacked the car he took over the card and then he took over your title of David so now he's also calling himself
+54:57 King David because he took over King David's title his reign took the story
+55:05 of Prester John in a new direction though genghis was at first was at first seen as a scourge of Christianity's
+55:14 enemies he proved to be tolerant of religious faiths I so would say he got hijacked so the
+55:22 link between Presta China Ganga's khan was elaborated upon at this time as that Presta became identified at as genghis
+55:31 Ganga's his foster father or caretaker just like we got from another source i
+55:38 suppress ur became identified with gang it's his foster father so when gang is to say whether it's a
+55:45 happenin gangs in 1203 to blue jean which his gang gets defeated the carrier
+55:54 defeated Prestidge on and the carriers they say who were distracted by the collapse of their own coalition so something happened internally
+56:03 does that match up with script and King David something happen internally does that match up with Solomon top rule
+56:11 trying to escape to the namings who were allies but was killed by an aiming warrior who did not recognize it and
+56:18 then later they say well you know that's just one story another story is that you know I'm saying they never killed Preston either found
+56:25 Prestage on again so you know I mean and you got this letter popping up man you know that I took six baths and finally
+56:34 Youth I'm still rocking remember this
+
+## Chapter 13: Monument in South Africa (56:43)
+56:43 that we driving on kind of cooperating the same thing right here this is awful a carton do have it die or the medical journey to roll of a certain patriarch
+56:51 John of India 1122 in his visit to catalyst is ii could have been of the origin not much later in the manuscript
+56:59 dating from the latter part of the 15th century so then you could jump to the 15th century just like horror Marx said man left it
+57:08 grow hard you know that these twelve hundreds and these seventeen unders are interchangeable what timeline are we any in the mind of
+57:15 a hijacked if you can't you jumping from 1100 that he conducted 1,500 you still looking for St John you dropped it live
+57:22 on a radio much a haunted fatty man surfing awake man we dropped that uh you know saying they got a monument right
+57:29 now in South Africa you know did it they were looking for press the job for like and I wonder if I still got that uh they
+57:36 were looking for presses I tried five hundred years
+57:41 [Music]
+57:44 we got that money get it yeah I don't
+57:57 know where it is right now but we had this thing and I probably bookmarked it
+58:08 500 years I believe is 11:11 hundreds to
+58:14 uh to the 1600
+58:22 [Music]
+58:25 probably just took it off yeah yeah we had so many links gone man solving these called
+58:37 I was gone Google in man and see if you can finally put impressed Ajay Monument
+58:49 South Africa Africa yeah man
+58:56 to the Portuguese seafarers Port Elizabeth
+59:05 [Music]
+59:09 this might be the one they were that one gone there yeah
+59:22 they'd be taking these legs down with a hurry I don't know about the original one here's the presage on Memorial unveiled
+59:31 1986 by the their Portuguese ambassador South Africa dedicated to the mythical
+59:38 ki King priest Prester John do you think this is playing play that weird Vesta gating priest king when there's a monument in
+59:46 South Africa South Africa unveiled in 1986 by the Portuguese ambassador the
+59:54 Portuguese that ambassador drops this and Monument in 1986 and they think we crazy for dinging our priest king King
+1:00:01 David and the Portuguese explorers who discovered South Africa and says
+1:00:08 President John and the Portuguese explorers will discover South Africa the memorial consists of a large Coptic cross central circle figures oppress the
+1:00:16 child so the other documents said that they were it was specifically dedicated to the Portuguese explorers that were
+1:00:24 looking for presage on and that was very interesting that's the one I went fine you know it wasn't all we were just dedicated it's the press to John and the
+1:00:32 Portuguese explorers the Portuguese explorers and press it diamond out of the same thing so they're dedicating this really to the Portuguese explorers
+1:00:39 that were searching for president Jang from 1165 to 1660 five five five hundred
+1:00:47 years is it play play
+1:00:54 looking for priest-king press the giant dice to hijack she'll to meet spit the
+1:01:01 balls you know what they're looking for you know what's really going on man
+1:01:17 oh yeah here's where it gets good here
+1:01:24 his work is good we're just talking about King Dave
+1:01:37 with the collapse of the Mongol Empire headed to the setting for the this lesson the latter finding no favorable
+1:01:44 background an upper or middle Asia was shifted to the hill country of the caucuses or to the indefinite parts of India they're looking everywhere for
+1:01:52 priest-king pressing charge they got memorials up these Portuguese explorers everyone's looking press the John in Spanish the Crusades everyone's looking
+
+## Chapter 14: Conclusion of investigation (1:02:01)
+1:02:01 for the drop if he was killed in 1200 why would they be looking for him in the
+1:02:08 1400 and 1500 and 1600 side it is true that all earlier Council to press return
+1:02:15 designated India as his kingdom the India's UN the further India but in the Middle Ages the term India was so vague
+1:02:24 again so vague so it's not what you think it is it's so vague these Indians
+1:02:31 these India's these Andes are interchangeable vague general just like
+1:02:41 Ethiopia general with the legend obtained in this way no definite location India was so vague the term was
+1:02:50 so vague India was so vague that the legend obtained in this way no definite location but the 14th century there
+1:02:59 appeared by the 14th century there appeared many real or fictitious accounts of voyages which pointed to the
+1:03:06 modern East Indies as the kingdom of the Prestage ah the modern East Indies Indies hmm the most important document
+1:03:15 of this or somewhat later period is the aforementioned tract Optus pol cherry
+1:03:22 mus and some maps especially Catalonian published in 1375 we find a Christian
+1:03:30 kingdoms given in India in a different map another map 14:47 towers are to be found at the foot of the caucuses at the
+1:03:38 underneath it is written the press perturb King John built these towers to prevent the Tartars from reaching him
+1:03:46 king of the world if you add my panels eleven eighty eighty one had already spoken to the presbytery as king of
+1:03:54 Armenia professor bruno desta supports the hypothesis found on these and other possible grounds all right
+1:04:02 Marco Polo speaks of the country called a Vasya as part of India meaning
+1:04:10 probably Abyssinia so we're still talking I have a senior not Jackie
+1:04:17 many scholars among newly are the opinion that Pope Alexander's any magic letter was sent to the neck loose you
+1:04:25 know we tried to find that goose they said wine or the line of Ethiopia no the king of Ethiopia my knot on my neck
+1:04:34 loose it's just an energy it's just an energy get out the spell and I'm at a
+1:04:41 much earlier time it was customary to see in him the press patter of the legend press printers priests in 1328
+1:04:49 the Christian Bishop John or the historian John of Colombo in Indy or the Indies designated to the goose as
+1:04:58 Prester John it was pressed a giant man
+1:05:06 who is this David I mean that's what we're trying to get to
+1:05:10 [Music]
+1:05:15 Prestage on in jerusalem at the beginning of the fifteenth century Abyssinian please describe the country
+1:05:22 to the Christian Portuguese merchants as the kingdom of Prester John the Grand Master of the Knights of Rhodes or Road
+1:05:30 a road ila and expressed the same opinion in a letter written in King Charles the seventh to France 1448 the
+1:05:37 interpretation was most popular at the end of the 15 most popular at the end of the 15th in the beginning of the
+1:05:45 sixteenth century on account of voyages of discovery made by the Portuguese they got a monument for the Portuguese seafarers looking for the priest king
+1:05:53 who had to our first persistently sought the press to John's Kingdom along the whole African coast they looked in
+1:06:00 Africa couldn't find him there and believed that in your in Ethiopia they had at last fallen in with him as a
+1:06:09 matter of fact the Christian King map of Abyssinia half a century successfully withstood the onslaught of Islam and
+1:06:15 that goosh combined and it in his person a kind of spiritual and temporal power the name of John records in a remarkable
+1:06:24 manner and a long line of princes in that land the old math oldest map discovered by P Joseph Fisher on which
+1:06:33 America is mentioned 1507 places prosperous country in Asia in the following words this is the land of the
+1:06:43 Good King and Lord known as Prester John he's everywhere where is Asia where's
+1:06:52 the Indies either way man wherever you got an oppressive Chinese everywhere
+1:07:00 they got a monument to press the China South Africa we are part 29 of our
+1:07:06 investigation we just surfing away the Lord of the eastern and southern India Lord of all kings of India or the Indies
+1:07:15 and whose mountains are found all kinds of precious stones that's on the monument on the Carter marina
+1:07:24 1516 in his place in Africa regnum hi Besh an ABC press potato press
+1:07:31 potential press press to jaw in later times it was general opinion that ever seen it was the press because native land
+1:07:38 Tara a Presta as the Portuguese called it only towards the end of the 17th century the discipline yin disappeared even in the 17th century they didn't
+1:07:47 know in Lua Vosloo thoughts great worker after senior said that the land had been wrongly named the presses kingdom the
+1:07:56 left the legend had a stimulating effect on Portuguese discovers now they want to come here and look for him right come to
+1:08:05 America and indirectly encouraged the missionary activity the missionary activity of the Franciscans and
+1:08:14 Dominicans and Central Asia and China the conversion of the Mongolian ruler often being often their goal they wanted
+1:08:23 to convert Prestidge on to their favor or kill him Wow
+1:08:29 we're just talking priest king this is a great link because this is breaking down
+1:08:36 you know this King David King David is no other than the Mongolian Conqueror
+1:08:43 Genghis kind is he or is he taking the title and this occurrence in 1222
+1:08:52 immediate meaning expected that King David and his host would offer their support to their long awaiting arm so
+1:09:01 this was with a spring of 1221 the report was circulated among the victors that in the East King David either the Sun or nephew of the press return they
+1:09:11 didn't know but in reality this was after genghis khan invaded priest-king press to john and took the khan and then
+1:09:18 he took the David so they didn't know if he was a southern nephew of Prestage on taking his title King David we're just
+1:09:25 talking David he's talking to priest king I mean he doesn't have the found if you remember what he said
+1:09:35 and well please can't save my did you forget how old priests can use me
+1:09:47 we're just talking laminate angle lambda dangle and also known as the wheat or
+1:09:54 David Prester John man pressed it out of
+1:10:01 the ND
+--- END OF TRANSCRIPT ---

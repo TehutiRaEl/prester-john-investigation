@@ -2,12 +2,824 @@ n: 27
 title: kingdrop 2017 | Prester John #26 | An Entire Nation Once Called Mosoch | Theodorus Aimeri-Khan
 video_id: mCvkV6h9v3g
 url: https://www.youtube.com/watch?v=mCvkV6h9v3g
-duration_seconds: 6201
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 6201 (1:43:21)
+published: Feb 13, 2017
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 4499
+likes_at_capture: 137
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-27 ~03:27-03:44 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 772 (760 verified from the saved panel PDF + 12 from the live-panel tail read, 2026-11-27 ~03:27-03:44 PST; single browser run, last segment not independently corroborated)
+first_segment: 0:01
+last_segment: 1:43:16
+fetched_date: 2026-11-27
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Skip-navigation repair 2026-11-27: 5 panel lines cleaned — YouTube 'Skip navigation' UI tokens stripped, 5 merged segments split, 0 segment(s) whose text the panel print did not render (every split segment's text was present in the print). Split direction per line: text after 'Skip' goes to the following bare timestamp (same-layout precedent #012 1:45:32); #027 59:32 (~291 wpm) and 1:39:47 (~383 wpm) fail a speech-rate test if kept whole. 11:51 (~220 wpm), 1:03:55 (~248 wpm) and 1:35:24 (~240 wpm) are rate-NEUTRAL — the splits follow the bare-timestamp precedent only, recorded as judgment calls. Known limit: the raw layout alone does not discriminate split direction — see PROGRESS.md 2026-11-27.
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/027_mCvkV6h9v3g.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 12 segments 1:41:50-1:43:16 from the live-panel tail read (same browser run as the PDF, 2026-11-27 ~03:27-03:44 PST). Tail text verified against the PDF-verified overlap (from 1:40:04): 13/13 exact matches — zero diffs. The PDF governs for the overlap region; the tail text is used ONLY for segments after the PDF cutoff. Seam 1:41:42-1:41:50: one segment may exist in the gap; not invented. Last segment NOT independently corroborated by a second browser run.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button is NOT a reliable caption check; the transcript panel is the source of truth.
+- The browser task quoted no segment count (the panel displays none); its first segment (0:01) and last segment (1:43:16) match this file. The panel print renders only the first ~770 segments, so the tail was captured separately as verbatim text. Counts above are from the PDF + tail.
+- CHAPTERS: the panel notes these chapters are auto-generated. DURATION: the player showed 1:43:20 vs the playlist's 1:43:21 (1s difference, the usual rounding). CC BUTTON NOTE CORRECTED: the builder's boilerplate said the player CC button read 'Subtitles/closed captions unavailable' on this video; the browser report for this run only says the CC button was ignored throughout and establishes no such reading for this video. The claim is removed. The CC button is NOT a reliable caption check in general; the transcript panel is the source of truth.
+
+
+## Chapter 1: Introduction and context (0:01)
+0:01 peace and power to the family I hope you're having a great day great night all right getting a couple things figured out whatever it is mixing and
+0:10 matching milking and boxing drop Nation what it do copyright
+0:18 disclaimer all up in your Caboose we're in the library we're feeling
+
+## Chapter 2: Legacy of Mosak (0:24)
+0:24 good we're feeling good we're back at it y'all we back at it we're back at it you know I mean matter
+0:33 of fact let's pick up where we left off PR John 26 just can't get
+0:41 enough we just can't get enough all right so we're back in the becoming Christian the conversion of
+0:50 Roman capid doia months ago when uh I first uh
+0:57 started digging on this man you know something told me man not to put it away it's kind of like that hyborian war map
+1:05 if you know what I mean and now it's just uh you know I enjoy coming back with fresh eyes you
+1:12 know fresher eyes so I know we got cut off my bey let's keep going chapter 5 the founder of the capid
+1:23 doans we're just talking about the foundational Legend of things and as they keep calling PR myth Queen Sheba
+1:30 myth allegory you're not real Negro you have no Noble image negro you are a homeborn
+1:38 slave is Israel a homeborn slave were you born to pay
+1:45 taxes were you born to be a slave to have people mix up your history
+1:52 and push them back in the timelines and tell you you're from somewhere else and take your
+1:58 inheritance tell you you're black you're dead so we just get on this Moses so we
+2:06 can connect that to the kazara to the bantine to the Knights Templar to pror John the priest
+2:14 king in the early 5th Century a cidian scholar wrote an ex extensive ecclesiastical history that surveyed the
+2:23 developments of the previous Century in his homeland philus had grown up in the Shadows of the great capian fathers
+2:32 despite their prominence Phil estrus did not Embrace their versions of Orthodox theology instead he and his families
+2:40 accepted the doctrines of eunomius another capian the theology who basil and Gregory orn or
+2:49 NAA would personally discredit and vilify nor did philes remain in capid doia since eventually he moved to
+2:57 Constantinople Constantinople in the earlier in the in his EC ecclesiastical history philus was hence both economical
+3:07 and local he intended included many tidbits of odd information about biblical events and the Roman
+3:15 Empire now we're going to get you know get to thinking on this Roman Empire in a different way you know how we serve the Wes so let's keep uh being
+3:23 different all right let's keep being scientific and he was interested in legends about capid doia when he
+3:30 mentioned mazaka mazaka the original name for the city
+3:38 that eventually became khazaria khazaria Caesar Caesar Black
+3:46 Caesar black quazar so as we got this before we get it like it's the first time if you brand
+3:54 new if you just belly flopped into part 26 of prestor John amen man Kings to you
+4:02 Kings to you man you are fearless you are fearless but definitely go get that drop um you know what I'm saying drop
+4:09 nation is just providing so many um you know great Breck rums on this Trail and this is again one of those series that we're going to keep going as long as we
+4:17 can do it man you know what I mean when we when he mentioned mazaka the original name for the city that eventually became
+4:26 khazaria he noted that his name that this name was direct red from mosac the founder of the capid
+4:37 doans so what's the foundational Legend of mosak in which mazaka is named after now
+4:47 became khazaria now we just call it uh you know Turkey you know whatever turkey then you
+4:55 got the you know original holy Empire Roman Empire but what's this Roman what's this
+5:04 Romana what's this Roma and what does roma roma have to do
+5:12 with India he noted that this name was derived from mosak the founder of the
+5:19 capid doans moso's name suggest some sort of sematic derivation there's a sematic derivation
+5:28 in the name Mosa it is of shim so right there man I mean you got a
+5:35 city named after a foundational Legend who is a
+5:42 shite not a moabite shite let's go and his reputation uh as the founder
+5:51 of the capid doans all right seems to hint at a foundation legend for the region that was older than the adoption
+6:00 adoption of Greek myths before Greek myths were even
+6:07 adopted the foundation the truth not the foundational Legend reality set in
+6:15 before they took reality away there was reality and its name was mosak
+6:25 mosak all right now we connected this before it's always good to see it you know with fresh
+6:35 eyes this is a great link left it before and I will leave it again definitely click all the links
+6:42 below so you can follow along man so you know you've seen this you've seen this maybe you have maybe you have not
+6:50 you see capid doia we're just talking mosac so right here they have jth because
+6:58 Joseph is uh very uh you know craftily hid this mesek in the lineage
+7:08 of japeth and kind of just came out of nowhere with it right I mean you remember how we got
+7:18 it Josephus Antiquity of the Jews and we're just getting right into
+7:25 that chapter 6 like we got last time some of this got cut off so make sure I get it we got this before man and U you
+
+## Chapter 3: Josephus and genealogies (7:34)
+7:34 know we're just talking about the genealogy man and Noah and all that so again we skip right here for Gomer
+7:40 founded Those whom the Greeks Now call Galatians GS but were then called
+7:48 gites Magog founded those that were from him were name m goes
+7:57 Mages who are now by the Greeks called skians so the skians are
+8:04 Mega now as to Javon and mad the sons of japet all right from M came the medians
+8:13 were the medes by the Greeks but from Javan jonia
+8:20 yonia Yia and all the grecians are derived from jabana all these are melanated people people don't care it
+8:29 twisted not for one second now tho founded the thoits which are now called the Iber Iber
+8:38 iberians and all right here's the here's the rump now look how this just comes out of left field from
+8:46 Josephus and the mosak mosak were founded by
+8:55 mosak moak now they are called the capid so again mosa the founder of the
+9:03 capian now listen up cuz Josephus know he's being you know you know what I'm saying a little uh a little silly here
+9:11 so he says there is also a mark a sign a symbol what does a mark is it like x
+9:18 marks the spot can it be denoted or you know uh you know connected to this cross
+9:25 at all this north south east west mark what's the sign what's the symbol what's the mark that of their ancient
+9:35 denomination so he says of these MOSI now called capid doans there's also a mark of their ancient denomination still
+9:44 to be showed we're talking futuristic people it's in the future it's still to
+9:50 be showed in the future it will be revealed it's still to be revealed this Mark on the ancient denomination of
+9:59 mosak mosak Moses Moses there is also a mark of ancient
+10:09 denomination still to be showed for there is even among them there is even now among them a city called
+10:16 mazaka right now called kazara which may inform those that are able to
+10:25 understand do you see the riddle Josephus is playing with this particular he don't talk about the Greeks this way he don't talk about Galatians and none
+10:34 of them he's going in on mosaka so we should go in on moaka and see what he is leading us to he says still to be showed
+10:45 this Mark for there is even now a city among them called mazaka which may inform those that are able to understand are you able to over understand drop
+10:54 Nation says Josephus that so was the entire nation once
+11:01 called so the city was called mozak and for those that are able to get the drop that those that able to get the drop the
+11:09 entire nation was once called mazaka that so was the entire nation once
+11:17 called I mean so that should make you dig into this mosac a little more off the backat and we pulled this link up
+11:25 this Tower of Babel the cultural history of our ancestors by bod HJ you get this uh joint right here page uh and I was
+11:35 going in I want to go more into this of course you got do hijack you already know but just this graph right here just
+11:42 kind of you know has so much water to keep coming back to now they say jath but Joseph just said there's an
+11:51 ancient there's a mark on their ancient denomination the whole entire nation was once called mosak now you have Poss possibly the
+12:00 Moshe m o c h e uhoh possibly the Moshe and
+12:09 cultures in South America and we said bang cuz we're connecting PR John in
+12:18 South America and they're saying right here that the cultures in South America are Moses and we're connecting him to the tribes of Moses and we're going to
+12:25 get that back in the Ronald Land Is Lost Tri promised lands back where we started so we can come back with fresh
+12:34 eyes go over some of those chapters we don't have to go at a million miles per hour this is our series we own this this
+12:41 is drop Nation we take our time we listen to flutes yeah man we dig
+12:49 flutes possibly the most Shay and cultures in South America in the now
+12:55 dead mashika languages in Peru you're R
+13:00 [Music]
+13:02 Jerusalem these Mika Moses language in perusal now it says much of Northern
+13:10 Russia Roose Rose Russia Moscow and the region mosavi fi
+13:19 Moscow is Moses is Moshe is mosaka mosaka
+13:27 mcow Moshe mashika languages that they're now saying are extinct in Peru that only went extinct about a 100 years
+13:35 ago when you look it up and if this Moses language only went extinct 100 100 years ago so-called
+13:44 negro in Peru what's the implications now it says here much of modern Russia
+13:52 Russia parts of modern Georgia Georgia
+
+## Chapter 4: Migrations and connections (13:59)
+13:59 [Music]
+14:01 rajer her Rah troller II Jon prestor John father of exilarch we're going to
+14:09 get back into these Babylonian exilarch these are the Israelite Kings during Babylonian captivity it says Exelon
+14:17 exarch David pressor John King David exarch David So this David has a son and he's
+14:25 also David called David Solin just titles of Babylon and
+14:37 Georgia oh yeah we just talking Georgia immediate family he's the son of
+14:46 prestor John the pandian Chola India pandia p p
+14:54 pan pandian India Indies
+15:01 [Music]
+15:04 Exar Israelite Kings son of pre John exilar Babylon and Georgia so was a
+15:13 simultaneous ruling of this Georgia this Roose modern Georgia so Roose is
+15:23 Roose is Ross is Clan Andrea
+15:32 Roose all throughout so-called Europe Asia jamming
+15:40 you know what I'm saying all of these hijack forces jamming up you know what I'm saying these uh you know Pope and them peoples
+15:49 man I mean these people these pics was given you know this this Empire over there all they could [ __ ] handle the
+15:56 Jacoby risings all this stuff was they was getting their asses kicked that's why they had to form an alliance
+16:04 against you you were scattered but you were whooping their ass even when you were scattered that's why they made a
+16:11 Confederacy Psalms 83 against my people now it's time to let my people go so you
+16:18 got modern Georgia the caucus regions Huns ancient mazaka mosak masi MCA mavi
+16:26 and capid doia M SC reflects the old name possibly migration as far as South
+16:36 American I mean are we the only ones connecting Moscow to South America are we the only ones connecting Moses to
+16:43 mosaka to Moscow to Rose Russia to South America and the mashika languages in
+16:51 Peru who surfing the wave with us what are we discovering what's the connection what's the Orient a
+17:00 remember we have to have an orientation so again if we just talking about South
+17:06 America North America and this is the uh projection the Asam muzzle equad Destin AE projection so-called Flat Earth
+17:14 projection AE map you can dig on it but you see in another perspective other than putting you on some type of square
+17:23 square you know map projection you know here's a a more accurate much more accurate comprehension of your land and
+17:32 your land masses in the perspective in between them uh research this map man um now you see how these land masses
+17:40 practically connect between Asia and America right up here people so they got you thinking you got to go from America
+17:47 to Asia like this the only way but look how close this land mass is and how is it that pre John could be
+17:56 emperor of the three Indies three indias one
+18:02 2 three the three indias the world the emperor of the world you think King
+18:09 David ain't ruler of king of the world when he's King okay all right we just talking
+
+## Chapter 5: The obscuring of history (18:18)
+18:18 mazaka we just talking Moses now with that reference let's
+18:27 go all right so when he mentioned mazaka the original name for the city that eventually became gazaria he noted that the name was
+18:36 derived from mozak the founder of the capid doans mok's name suggests some sort of semetic
+18:44 derivation South America Peru Mika mes
+18:49 Mexico mes Mexico yeah Mexico is
+18:56 Moses if moscal is named after Moses Mexico is
+19:04 too the founder of the capid doans they say all right moscow's name suggest some
+19:11 sort of moak's name suggest some sort of semetic derivation and his reputation as the founder of the capid Doan seems to
+19:19 hint at a foundational legend for the region that was older than the adoption of Greek myths so that's why it's just a
+19:27 foundational Legend is so old in the early Roman Empire people outside capus
+19:34 had heard of mosak too the Jewish historian Josephus we just got Josephus even tried to fit him into
+19:43 biblical Genies by equating him with meses one of the grandsons of
+19:52 Noah notice how this author put it he didn't say he is a jath a jaite
+19:59 even though he was put along that jath even right here they got him rocking in japheth but this tribe of Moses is being
+20:06 hidden in jath hijacked into jath so you don't know the true history of the
+20:13 Negro the last Noble image that was fighting for you when they signed that 1452 D
+20:21 diverses Papa boo man man
+20:29 wiped us out a coordinated strike a coordinated
+20:35 plan who was ruling who were the
+20:41 neus who's mosaka who's the foundational Legend although mosak is an intriguing
+20:49 Primal ancestor although mosak is a intriguing Primal ancestor
+21:01 and let's back up the Jewish historian Josephus even tried to fit him into biblical genealogies by equating him
+21:07 with Mees so he tried to fit him into biblical genealogies not that he successfully did it but he tried to
+21:15 squeeze him in somewhere and even Josephus said for those that have the understanding or the wisdom you'll
+21:23 understand that the whole nation was once called Moses so you don't think Mexico Mesi Mexico is Moses Moscow is
+21:31 Moses the whole nation was once Moses Moses the the law is named after
+21:40 Moses the law the creator of the earth you don't think they CAU all this Moses too if the law is named after
+21:50 Moses I think you need to get in touch with your foundational Legends because look what they're calling him a primal ancestor although mosak Moses is a
+21:58 intriguing Primal ancestor he unfortunately remains completely obscure he
+22:06 unfortunately remains completely obscure this foundational Legend has been hidden your books have been burned you don't
+22:14 know who you are you negro are completely obscure just like your Primal ancestor Mosa
+22:24 Mosa fil estrus in fact knew so little about about the legend of Moses that he could not match up the consonants and
+22:33 the vows in order to make sense of the postulated link between the city's name of mazaka and Mosa's name so he Shrugged
+22:41 and invented a makeshift phonetic transfer after the passage of time the city was called mazaka through a
+22:48 swerving so it was mosak but this Phil stro just couldn't get the vows right so it became mazaka
+22:56 through a swerving then it was Kazar here they just switch it all up but mosa is the Intriguing Primal
+23:06 ancestor Mosa Mosa is Moshe cultures of South
+23:13 America MOS mosak mosaka mosak MOSI
+23:22 MOSI Moscow South America mosika MOSI m sh
+23:29 meso come on come on with me oh we flying high today we vibrating up above
+
+## Chapter 6: Naming and myth-making (23:38)
+23:38 the static we above the barrier we all above the barrier that's the truth that's
+23:46 reality so this through a swerving became a zaka in the later Roman Empire all that's all that survived listen
+23:53 listen listen all that survived of Moses all that survived of whatever Legends
+24:01 there may have been about mosak MOSI were his name his
+24:07 reputation listen his reputation survived listen up in the later Roman
+24:15 Empire all that survived the only things that survived or what whatever Legends there may have
+24:22 been about Moses or mosak MOSI where his name his reput
+24:29 and his enigmatic connection with the name of the city back it up all that survived were his name and reputation
+24:37 well if this is some guy named mosak that you never heard of or isn't
+24:45 Moses then how in the world did his name and reputation survive in the later Roman Empire all that survived or whatever Legends they
+24:54 may have been about mosak were his name his reputation and his enigmatic connection to the name of the city I
+25:03 mean it it's a people trying to figure out the connection between Moses and
+25:10 turkey turkey and what's that connection with this so-called black Holy Roman Empire
+25:17 when you look at the bantine Empire what's the uh you know 1453 is when they say it ended 1453 now
+25:26 the papa bu is 145 2 and this Byzantine Empire is crushed in 1453 and now there's a new Holy Roman
+25:35 Empire in Italy when it used to be here so it seems like a Roman or a Romani or a Roma
+25:43 people were hijacked mosaka through the swerving so this mosak survived his name reputation
+25:51 so what we know Prince of Egypt we know Moses his reputation survived it says
+25:59 so this has to be the Moses that we know cuz or else they wouldn't say his name and reputation still survives but his
+26:06 connection to the city you know is still enigmatic they're still trying to connect it the myth of mosak the founder was a lost memory a fragment of an
+26:14 abandoned past a casualty of the adoption of Greek mythology now you got
+26:22 Zeus and all this other stuff but these people took everything from the foundational Legend the foundational
+26:31 truth reality they stole from reality to create their illusion the myth of mosak the founder
+26:38 was a lost memory it's a myth you don't know what we're talking about mosak
+26:45 what a fragment of an abandoned past everything that sounds like the so-called negro
+26:52 negro is you you've been fragmented blasted apart you look looking for yourself and everybody else's [ __ ] you
+27:01 got to go through the vadas and the history of the indias and all this stuff to find you cuz you've been
+27:08 fragmented a fragment of an abandoned past a casualty of the adoption of Greek mythology Moses is gone because of the
+27:17 Greeks and check this out the imposition of Roman rule these new
+27:23 Romans or the expansion of Christianity bang so Christianity killed Moses
+27:32 Christianity kills the laws of Moses today don't you get it Christianity is oh the Law's done
+27:39 away with we got Zeus we got is Zeus the Law's done away Moses law is nothing he's not a
+27:48 messiah Christ is the m Christ is Christ Moses is a messiah he's your
+27:54 Messiah he is your msia he's who the Creator
+28:03 used to break down the law and bring you into the promised land Joshua continued that he is a
+28:11 messia bringing you into the promis land now you got msia you just got to
+28:18 believe in they said they came thousands of years ago uh they said they going to come back thousands of years later they
+28:26 left me in Roman Greek captivity your eus left you in captivity your Christ left you in Roman
+28:33 Greek captivity he didn't take you out of Roman gek captivity he said I'll be back in 2,000 years we had real savior people real
+28:42 people that the that one of the creators our only savior so our Messiahs are only repping our only savior let's get that
+28:51 clear nothing stands beside our creator and our messia of always come
+28:58 the energy the laws been coming through coming through coming through and now thanks to the Greek mythology the
+29:07 imposition of Roman rule or the expansion of Christianity you are a fragment of an abandoned past theit the mosak the
+29:16 founder is a lost memory mosak the founder has become meaningless because of Roman in a
+29:25 society that defined itself in terms of greekness romanness or Christianity
+29:31 mosak Moses the founder the the founder the law has become meaningless the law
+29:39 your law has become
+29:51 meaningless oh baby baby let's get this man let's go to another book that's becoming Christian the conversion of
+29:58 Roman capid doia you know I I want to get this Moses I mean you know Moses is is the end game the law is the
+30:08 end game remembering Moses is the endgame remembering your foundation is the
+30:14 endgame so we're only talking moak the founder and this is out of the book The Making of Christian communities and late
+30:22 Antiquity in the Middle Ages by Mark F Williams let's get it like it's the first first time in the early 5th
+30:29 Century Phil estrus wrote another ecclesiastical history philus was a native of capid doia and grew up in the shadows of the great capian fathers
+30:38 despite their prominence philes did not embrace the Orthodox theology all right so we got some of this before
+30:50 now let me get it from right here a miniature version of this entire process was the changeing names of of
+30:58 kazara Basil's episcopal episcopal c c Basil's
+31:08 episcopacy the original name of the city had been mazaka some somehow derived from the name of mosak the founded
+31:17 During the helenistic period or the Greek hijack period all right the kings of capid doia had renamed the city with
+31:25 a respectable Greek name you usia after youus all right
+31:33 piety that's that's that's their way of being respectable they take away Moses and name it
+31:39 piety UIA all right so this renaming presumably reflected their goal of introducing Greek culture and the
+31:47 amenities of a proper Greek city wow so clearly we we're hearing from the mind
+31:54 of a hijack he's glad the law was gone he's happy to be Lawless at the end of the 1st Century BC arus arus the last
+32:04 capian king had renamed the city again as khazaria so it went from mosak to
+32:12 mazaka to uus to kazara now you go to the restaurant you say I want to see the
+32:20 salad and you only getting a Kazar salad a Kazar salad in order to honor the
+32:28 emperor Kazar or Caesar Augustus aralis himself was held as a
+32:35 Founder so he was the new founder not Moses right khazaria became a proper City in the Roman Empire in the
+32:44 fourth uh so now it's a proper City all right in the 4th Century Bishop basil founded a new city in the suburbs of
+32:51 Kazar that included a church a clerical residence a p house and a hospital rather than simply renaming khazaria
+32:59 Basel had found had founded a replacement settlement a Vatican outside the city's
+33:05 walls Right Here Comes their Vatican the name of this New Foundation not so surprisingly Bas
+33:13 alas Bas alas Basil's Place almost sounds like Brazil braz
+33:19 alas right mazaka Yia khazaria balias each new name was an entire
+33:27 history in one word and as a community change its name its Cults it changed his local history and
+33:37 local Legends so they're wiping out the foundation they're wiping out the Negro in Europe right the Renaissance The
+33:45 Rebirth of who and why did they take down the bantine empire in
+33:54 1453 one year after the part the papa bu D that veres which each new city the
+34:01 name had also to acknowledge a new founder or eamus hero mosak a helenistic king of
+34:12 capid doia a Roman Empire Emperor the next member of this series was a Christian Bishop by the latter 4th
+34:20 Century Basel was held as the second founder and protector and the guardian and the patron of the community legends
+34:26 about him now Define his community pH estrus deserves credit for breaking away from this powerful mythology about the
+34:34 significance of Basil his C his curiosity was a valuable attribute especially for historian since it made
+34:41 inquisitive as well as critical made him inquisitive as well as critical reinforcing this inherent skepticism was
+34:49 a sense of grievance about the treatment of eunomius basil and Gregory of
+34:55 nice had Reve bu nomius and his theological doctrines in contrast Phil
+35:02 philus made a pilgrimage to visit his hero and his retirement on a cidian estate philus then wrote his
+35:11 ecclesiastical history in part to defend unami nomus reputation and to criticize Basil's Behavior as one later bantine
+35:20 reader noted with both horror and Fascination this history was a eulogy for Heretics philr is was hence a
+35:30 herdox hetero heterodox heterodox all right you tell me heterodox Christian who wrote A
+35:39 heterodox history man I mean this is this is the hijack history man that replaced your foundation I'm going through it with you so let's go he had
+35:48 clearly not followed the new Orthodoxy either about theology or about history even when writing about his own whole of
+35:57 capid doia in adjacent regions he broke ranks all right so you got a rebel
+36:04 Gregory of nice Nissa had written the history of pontis in order to highlight
+
+## Chapter 7: The tribe of Moses (36:11)
+36:11 the significance of Gregory thar tagos philr seems not to have mentioned either
+36:18 Gregory thar tagus or Gregory of Nisa Basil's supporters had not been reluctant to rearrange the pass to
+36:26 correspond to their vision of a better future and they emphasize the significance of bazilus for khazaria and Basil's own reputation in capid doia all
+36:36 this happening on top of Moses for the stroes was simply a better historian than that realizing that the
+36:44 entire past was relevant for interpreting the present he preferred to mention mosak the founder and
+36:51 mazaka the Region's original founder and the city's original name even if the shards of the memories left him puzzled
+36:59 about the connections rather than wanting to forget old legends about capid doia philosia struggled to
+37:07 recollect Ed record him and he was still trying to remember the past so at least he's giving a dong
+37:15 gone at least he's giving a dang G at least he's trying to connect some foundational
+37:23 Legend oh man you know so sometimes they be skipping skipping all this man but all
+37:31 right let's just get that let's keep going so we just talking maaka we just talking M let's take that
+37:39 maaka those tribes of Moses let's go uh let's go let's
+37:46 go I want to kind of cover one particular chapter we got before but you already know we got to get it like it's
+37:54 the first time we in that Library get it man y'all get it Go in this
+38:02 Library head all down to Lost Tri and promis land I mean clearly we got so much more drop to get to but in this
+38:10 series man this book has been sort of you know what I'm saying you know our uh
+38:17 you know our anchor and so you know we always come back to it with new eyes fresh eyes so we're in part 26 and we still
+38:24 dropping uh you know what I'm saying some connectivity some electricity out of this so y'all pull it up let's go let go
+38:32 let
+38:35 [Music]
+38:41 go all
+38:44 [Music]
+38:47 right let's get it from here let's go 46 46 page 46
+39:00 a there so much other job too so much other job too oh man zaster
+39:09 we back into the zaster and as you know the Joseph's and the Abraham connection to Z man I didn't want to get it from the
+39:18 top but I
+39:19 [Music]
+39:21 might okay this is what I'm going to do I'm going get this piece here and I might go right just work backwards with
+39:31 it so 46 we have seen it functioning just this way in the prester John letter but the neighbors across the
+39:40 river in L dad's account are not prestor John and his Christian
+39:46 subjects or historian subjects let me get my water man yelling at
+39:56 people how many times you going to tell babies to go back to bed start losing your voice all right so we we have seen it
+40:04 functioning just this way in the Press John letter but the neighbors across the river from 's account are not Prest John
+40:11 and his so-called Christian subjects here rather in El dad's description of
+40:17 them listen up there is also a tribe of Moses you thought this was play play so
+40:26 we're not just talking talking Levites we're talking a sort of you know kind of of the tribe
+40:34 of Levites but on their own nomadic thing doing their own thing these were the tribes of Moses that was connected
+40:40 with uh you know Jethro his wife's um father you know what I'm saying their
+40:48 family and their move and how is this connecting to Prest John how is this connecting to pre John
+40:56 there's also the tribe of Moses our Just Master which is called the tribe of
+41:04 yanis Yannis yanis John Yannis is John tribe of
+41:14 John because it fled from idol worship and clung to the fear of
+41:21 God a river flows around their land for a distance of 4 days journey on every side they dwell in beautiful
+41:29 houses provided with handsome Towers which they have built themselves they seow and reap and have all sorts of
+41:37 gardens with all kinds of fruit and cereals namely beans melon gourds all right whatever that is onions
+41:46 garlic wheat barlic and they seed and the seed grows a h hundredfold they have faith they know
+41:54 the law now how is this connected with the
+42:02 wobots you remember that go back to that drop the kites the carriots press the John Wan Kong carriots connecting to the
+42:09 record bites connected to the kit how is this connected to the recab
+42:18 bites God's promise that the recordit shall not want a man to stand before me forever Jeremiah what's that
+42:27 19 19 is interpreted by R Jonathan to mean that they shall become scribes and members of the Sanhedrin other rabbis
+42:37 say recites married uh their daughters to priests and had grandchildren in the priesthood so you know we're dodging the hijack of
+42:45 the Jewish to get you know some Dr some babies of what these recites and what was talking about when we dealt with
+42:54 recites again we're just talking about recites it says the Bible refers to a family of men
+43:01 called recites Raab father of Jahan NADA belongs to belonging to the
+43:08 Canaanites and were connected with Israel through Moses's
+43:16 marriage so if these recites are connected with Israel through Moses's marriage and you're talking about a
+43:24 tribe of Moses with his his wife his father and their whole
+43:33 team not tribe of Levi tribe of Moses his own
+43:41 Squad now thus Herber and jail with Israel entered Canaan and shared their inheritance so they shared The
+43:50 Inheritance though remaining Nomads in tents though remaining Nomads intense
+44:00 wait love to Uno get to the root of it all man for this great book man ATL press John you know I got so much more
+44:09 great PDFs to dig through from the brother so you know uh Hey drop
+44:15 Nation uh get your rain uh rain boots uh nice and tight let's jump on into this
+44:22 drop we're just dealing with uh remember Nomads we're just talking nomads man that's all I'm
+
+## Chapter 8: Life in the tent (44:29)
+44:29 saying ah I haven't been here in a little bit what chapter was that y'all y'all remember what chapter we was in was it chapter
+44:38 7 prestor John at last where's prestor John at
+44:48 last looks kind of familiar let's go down this way hey press the John at last how about
+44:57 about that chapter 7 why why why pror John lived in a
+45:07 tent throughout the vastness of his Empire he had no fix Abode but perambulated his nomadic Court according
+45:15 to the exigencies or of politics of or War exigencies of politics or War now
+45:23 they're calling President John lebna Dango deit was the young ruler's name as it figures in Ethiopian Chronicles now
+45:31 you can follow uh lead dangle and the uh you know history of abisinia the whole
+45:38 situation EA Wallace bud I'm digging on that right now is this the same Lear dangles this um a a 1500's version of
+45:48 them later versus a 12th century or 13th century you know of course when it comes to tielines who knows right but that
+45:57 John lived in the tent is what I'm getting at there's also the tribe of Moses our
+46:05 Just Master which is called the tribe of yanis yanis John because it fled from idol worship
+46:14 and clung to the fear of God all right a river flows around their
+46:22 land all right so we got so a River's flowing around their land now it says these are Levites ites so they are Levites again but of the tribe of
+46:31 Moses and the priesthood and though not all of them are necessarily prophets or priests a
+46:40 whole nation of them implies an exalted religiosity indeed they were too exalted
+46:47 for the possession of territory in biblical times
+46:54 stop remember the recites who's the wab bites now you can follow the tribe of
+47:01 Moses now you can follow the tribe that pre John is rocking with of the carriots also called Wang KH these are K these
+47:10 are kenites these are kites kenites kites of the
+47:19 conate these are carriots the carriots cariot Mongolian they're hiding a
+47:27 remember gangas khanan the black gangas Khan and the Batu Khan you know stabbing the roots and the whole painting were one of the five dominant now they're
+47:36 going to call him Turco and Turco Magle and this this this and you know all this hijack hijack confederations
+47:45 conat they had converted they say so yeah some Mongolian tribes did some Mongolian you know SE pror John was
+47:53 going against his own peoples that was doing different things so they some had converted to what they're calling the Church of the East but what's that
+48:01 nestorianism and one more time like it's the first time when we do the atmology on that
+48:11 store Nestor the word play the word play Nestor it's just a name for Old King
+48:21 renowned for wisdom for wise counsel Nestor is a name for an Old King
+48:29 renowned famous reputation for being famous for
+48:37 wisdom Solomon what is the first king that comes to mind for me that's famous for
+48:46 wisdom who is pre John what is this nestorian situation they trying to bring on us we just talking neor Old King
+48:53 Renown for wise counsel we just talking president John lives in a tent
+49:01 nomadic throughout the vastness of his Empire he had no fix to bold leango de de David was his was the young ruler's
+49:10 name as it figures in Ethiopian Chronicles but his Portuguese contemporaries simplified it to David so
+49:18 prestor John is David pressor John is David prestor John
+49:24 is King David Emperor d David emperor of the abos abos
+49:33 ABIA you know n story and Old King renowned for the wi councel was abisinia it's the old name for Ethiopia
+49:41 so Ethiopia is a hijack name from the 1630s but abisinia from modern Latin abisinia says
+49:48 the name of the region said to be americ mixed mixture reference to different races or
+49:56 different is dwelling there and all that I'll be seen you have a seen you so what mix what mixed your you could have a
+50:04 fallen angel mix you could have a mixed multitude making an exodus which mix are we talking
+50:15 about we're just talking tribes of Moshe cultures in South America Mika languages
+50:22 in Peru everyone's name Mo Moscow everyone's named after this
+50:30 mashika the carriots and again we refer to carots we're just referring to Wong
+50:36 Kong and carriots in Mongol Empire Wong Kong as prester John gangas Khan called
+50:45 him Khan father he was taken out by gangas khanan they say but we also know he has the Fon of
+50:52 Youth h man we just surfing the way man the
+51:01 carriots kite kites kites kites they had converted they said to
+51:11 the Church of the east of theor ism in the early that story ISM all right Old King renowned for wise counsil 11th
+51:19 century so we know we had Canaanites and then there's Kites and is can
+51:27 KH or all kind of Canan of course not these are Rouses going back to the literally protecting the promised land
+51:35 you had tribes one and another one group of K and you had gangas KH cons against one KH
+51:43 K ruling Asia Moses mazaka mazaka is where
+51:51 Asia Asia so we just talk carots they say followers of the Bible a Jewish
+
+## Chapter 9: Defining the Carriots (51:59)
+51:59 sect professing in its religious observances and opinions to follow the Bible to the exclusion of rabic traditions and laws but kism in fact
+52:09 adopted a large part of rabic Judaism so now you're learning about a hijacked version of carots see they have these
+52:17 carots today that call themselves carriots but are they the real thing are they the real thing sad sees a scen
+52:27 isites isites isites isites as well as the muhammadans the founder of the sect of
+52:35 Anan his follower was a first called anit but as the doctrine of the sect were more fully developed and it
+52:43 gradually emancipated itself to anism and they took the name carots they took the name carots a term first used by
+52:51 Benjamin Al naha and in a quotation all right so they took the name carat but who were
+52:59 the original carots I just brought this up to let you know that there's people calling themselves carriots today that are Israel that that are claiming to be
+53:08 Jewish so the carots the real carots must be what the real
+53:18 carriots where is my where my w come
+53:26 say where my
+53:40 w oh there we go W all right so these are the carriers these are the original carriers and they called them Mongol
+53:47 just to throw some [ __ ] out there they said in 1203 teuan defeated the carrier
+53:53 teuan is gang is defeated the carrier who were distracted by the collapse of
+53:59 their own Coalition t t is pror John King David tried to escape to the non
+54:08 but was killed by a non Warrior who did not recognize him is it true or is it play play the
+54:16 remaining carry submitted to the timu Jean's rule but out of distress so if they're saying the real pressor John
+54:24 this happened in 123 then when you have the other ones popping up in 1500s and whatever the case is are they calling themselves
+54:33 pressor John or are they the actual descendants or are the actual descendants of this priest king the
+54:40 so-called Negroes of today that have no idea who they are not the ones calling
+54:47 themselves after this line This Solem in line but the ones who have no freaking
+54:53 clue who they are so when we get on these recites
+55:00 remember the Bible refers to a family of men called recites R all right now they were connected with Israel through
+55:07 Moses's marriage thus Heber and G with Israel they entered Canaan shared their
+55:16 inheritance though remaining Nomads and Tents though remaining no M's intents
+55:23 and that's when we brought out prestor John lived in a
+55:32 tent prester John lived in a
+55:39 tent though remaining Nomads intense these recites the athetic athetic rule
+55:47 against wine so they the rule against wine and living in houses and sewing I
+55:53 guess and planting Jeremiah 35 right was a safeguard against the corrupting
+56:00 license of The Phoenician cities and their idolatries their father jho nadav he is mentioned as meeting jeu and was
+56:09 invited to go with him to witness a r retribution of God on b 2 Kings
+56:16 10 their father in 2 Kings 10
+56:24 Raab as a man of God his presence was sanctioned to the Judgment of God
+56:31 as as executed by ju in Jeremiah 35 1-19 the prophet is told to invite the
+56:39 recites recites to come to the temple to meet with them he takes them into a special room called The Chamber the sons
+56:47 of Hanan the son of igalia a holy man of God as consecrated by his association with his name it was a fit seene for the
+56:55 divine communication their strict nazarit Nazareth V was the ground of their admission into one of the temple
+57:04 Chambers devoted to the sons of hanak sprung from igalia a man of God a
+57:10 prophet of special sanctity and then in Jeremiah 35:5 it
+
+## Chapter 10: Israelite exilarchs (57:18)
+57:18 says then I sat before the sons of the House of recab b b so Jeremiah saying that he set before
+57:26 the sons of the House of recites the tribe of Moses prestor John's Camp bowls full of wine and cups and I said to them
+57:35 drank wine they were invited by the holy prophet of God Jeremiah to partake of wine in a consecrated room in the very
+57:43 temple of God it was very easy to find people who would look at circumstances around them and say to themselves it must be all right to do this in this
+57:50 situation even though we would never do it elsewhere the recites had taken a vow to obey the command commands of their
+57:59 forefather and no matter the setting or circumstances they remain true to their commitment there is a common feeling
+58:06 today that times at times alter the standards by which we should live do times and should times Al alter the
+58:15 standards should Satan Saturn the their god of time time sin
+58:24 time alter the standards the law the foundational legend that we should live the fallacy is preposterous
+58:33 the law of gravity is still the same because it is the product of the Creator Universe ah I think we think differently
+58:40 about that I think we think gravity is the god of science which is not the product of the Creator universe but let go he has given us warnings of his word
+58:49 the Bible to keep us from harm the truth does not change because of time or circumstance all right a remembered
+58:57 people all right Jeremiah said to the house of recites thus says the Lord of hosts God of Israel why because you have obeyed the
+59:06 Commandment of Jonah your father so they're keeping a particular Commandment that was particular to Jonah D and they
+59:15 are keeping true to it and kept all his precepts and done according to all that he commanded you therefore thus says
+59:24 what they're calling the Lord the Creator the god of Israel jonadab the son of recab shall
+59:32 not lack a man to stand before me forever this prophecy was fulfilled now
+59:39 listen up about these exilarch we're getting into the Babylon the David sand of Babylon King David pre
+59:46 John after the return from captivity in Babylon all right the recites are
+59:53 mentioned in 1st Chronicles 2:55 as taking the profession of scribes an occupation almost exclusively
+1:00:01 that of the Levites a tradition that the recites married Levites and their children ministered in the temple youus
+1:00:10 every we back to youus all right that's who's hijacking this uh mosaka turning
+1:00:17 it into Yia and all that quotes heed CPUs CPUs as mentioning a reaby priest
+1:00:26 protesting the martyrdom in the temple of James the just half brother of Jesus
+1:00:33 the Temple of James now the brother Le will B kicking on his James and have we looking for a foundational
+1:00:40 Legend of Messiahs you look at James so heges heus reveals the
+1:00:50 existence of the recites as being involved in the temple right up to the line right up to the time of its
+1:00:58 destruction by the Romans so the recites or tribes of Moses or prester John and
+1:01:06 them were involved in the temple right up to the time of its destruction by the Romans now we got how these carriots are
+1:01:14 connected to these Scrolls of Kuman the Dead Sea Scrolls and how these Nomads and these
+1:01:21 carot groups are being connected to that and so you actually have a situation where these record bites this prestor John could be the one that is involved
+1:01:30 in leaving you those Scrolls that you got today this fulfills the prophecy of
+1:01:36 Jeremiah 35:19 Benjamin of tulla we got some of that who lived in the 12th century speaks of 100,000 recites living
+1:01:46 in Puma Babylonia now we're getting the
+1:01:53 connection to the Babylonian EX exilar David saon of Babylon and Georgia
+1:02:03 which is Rus Russia which Moscow mosaka
+1:02:10 Moscow musavi capid doia Moscow reflects the old name the old name
+1:02:18 mosac possibly possible migrations as far as South America Peru
+1:02:27 man this is so lovely don't you agree cuz we're just remembering the recites we're just remembering PR
+1:02:35 John so we got 1st Chronicles 2:55 we got Jeremiah 35:19 to dig on Benjamin
+1:02:42 tulla who lived in 12th century speaks of 100,000 record byes living in p
+1:02:47 p Babylon Babalon a major center of town mood scholarship all do to hijack and
+1:02:55 the late 3r Century abstaining from wine and meat and says that their Chief solom man
+1:03:04 hanasi was a descendant of David
+1:03:11 Solomon descendant of David that reminds me of something is uh
+1:03:18 forbidden man love to the love to the sister love to the queen uh s man for dropping this drop man she
+1:03:26 man I just ain't got it off my mind this forbidden history we will be getting back to part three Let's uh cover something that we covered and I believe
+1:03:35 part two a little bit um but how how it connects you know it connects everything connects pure water so I'm jumping right to page 62 it
+1:03:45 says in an article I found speaking of this F titled a Jewish actually let me back up
+1:03:55 actually actually that's cool that's cool that's cool let's just get that in an article I find found speaking
+1:04:03 of this fine titled a Jewish Catholic state in America Jewish Catholic state in
+1:04:09 America it tells some very interesting things that in my understanding brings
+1:04:17 many things into perspective concerning the rumors of early voyages to this land now this book is called forbidden
+1:04:23 histories of the Americas so we're talking America all day now look how it connects about these early voyages to
+1:04:30 this land in the article it tells of CIS meaning promised land so we're just
+1:04:37 talking about the promised land again dig on and click the link man page 62 let
+1:04:45 go kalis meaning promised land in one sense and or khik which is the land of America entails so we're just talking
+1:04:54 America Promised Land Cali and tells of
+1:05:02 septimania all right septo Mania which is lower France now I got a map that has lower
+1:05:12 France or New France in North America which became New France so you have upper and lower New
+1:05:20 France which is really just talking Canada we're only talking America so when you see lower France Canada Montreal
+1:05:28 Canada so the sep Mania in America all right then you have lower France Lower
+1:05:36 Canada which existed about 700 a interesting now what else happened
+1:05:43 around 700 AD you know what what Muhammad came on the scene all right so now you got PR John you know what I'm
+1:05:52 saying taking out that particular hijack that thought that Egypt freak frequency now the Calis record records speak of
+1:05:59 theodoris as the leader of many peoples remember his name Theodore
+1:06:06 theodoris now he's a leader of many peoples who's Le who leaves the Roman lands for kalus in
+1:06:15 775 so this theodoris is the leader of many
+1:06:22 people who leave the Roman lands for kalus in
+1:06:30 775 theodoris is none other than the Jewish or Israelite king of
+1:06:38 septimania which they're calling a Roman Jewish state or Israelite state in southern France or
+1:06:47 Canada Lower Canada he is the son of the first Israelite or they say Jewish
+1:06:55 Israelite king of septimania also called theodoric theodoric
+1:07:02 Theory um and Mary a Mary we're just talking Israelite Kings
+1:07:10 in America and now you got this guy theodoris actually being the son of
+1:07:15 another theodoric also called a mar
+1:07:26 KH a Mor KH a Mary KH KH W
+1:07:39 KH am Mar KH Wong Khan pror Chan am Mar
+1:07:47 KH so this am Mar is the father of this
+1:07:54 theodoris you know of madon Mari Todd rose rose rose R oos rose
+1:08:03 rose which gives me a hint that we're just talking ruses Israelite Kings remember the Roes
+1:08:10 and how they connect to the Israelite Kings quickly let
+1:08:22 go how do the Roes connect to the Israelite Kings man love to Jesse B lost
+1:08:29 tribes of an Rose R OS the same Rose todros
+1:08:36 Andros and get it quickly in House of Andreas from the race of St
+1:08:44 Andrew and the Kindred of the kings of Jerusalem so this connection between
+1:08:52 Clan Ross which is Clan seal and you have the ruses and the
+1:08:59 Rosses and the kings of Jerusalem being connected through Andrew
+1:09:06 Andrew we're talking about lady Andrew of Clan seal Andrea ancient and Noble House of Andrew
+1:09:14 Andreas in parenthesis they put pamy Egypt Greek Iberian Hebrews wow
+1:09:23 Hebrews who family named Andre Island uh gree agos Andreas Greek towns Brit
+1:09:31 Britain British island of man all right these are pxs in Britain ruler Andrew Island Cali Cali
+1:09:40 California andreos Islands California and we're just talking CES
+1:09:49 ciks California Israelite Kings Jewish king of sepia
+1:09:56 a Marie also known as Tod R Roose Rose the adore Rose the
+1:10:04 Ador the Ador the Ador Ro all right Real Talk Kings of
+1:10:13 Jerusalem Andreas Roose Roose House of Roose and Rose and
+1:10:19 Rose you remember the uh you know I mean look
+
+## Chapter 11: The promised land in America (1:10:26)
+1:10:26 family crest of andus Andrew
+1:10:33 Kings is it play play when we're just talking the Roes the Kings and this is
+1:10:40 on their sh people we got that I mean yeah we just talking Rose
+1:10:47 aie Theodore ruse the Ador more man
+1:10:55 a Ben theodorus Mary a m e r y
+1:11:03 Mary is also known as Theodor king of Saxony name is Duke of Bavaria and he
+1:11:12 his brothers were great warrior davidic princes meaning they were of the line of
+1:11:18 David Roose Israelite Kings of the time of Charlamagne
+1:11:25 on the death of his father mck theodoric in about 765 ad Nehemiah theodoric
+1:11:33 becomes the Western exilarch which is what leader of all the
+1:11:40 Jews or Israelites of the revised Western Roman Empire of
+1:11:49 charlam yeah Babylonian exilar exilar we just
+1:11:55 talking exilar David of Babylon Babylonian
+1:12:03 exilar so this theodoric he and his brothers were great warrior davidic David
+1:12:10 princes in charlamagne's time on the death of his father he becomes the western exilar
+1:12:19 western West West Western Cali Western exilar and leader of all
+1:12:28 Israelites in Western Roman Empire which is only speaking of this Roman
+1:12:38 lands only speaking of kalus with they're referring to the promised land the Israelite king or Jewish king of
+1:12:45 septo mania a Roman Jewish state in southern France which is Canada which is
+1:12:53 here remember the land of America in entails of
+1:13:02 septimia which is lower France which existed in 700 a we're just talking 700
+1:13:09 AD Roman lands for kalis and again we're actually you
+1:13:16 know we talk this Roman talk we just talking Roman talk
+1:13:23 man we talking Roman talk man European Roma descended from Indian
+1:13:34 Untouchables European Rome descended from Indian
+1:13:42 Untouchables roma roma gypsies in Britain and Europe the Brits the PS are they also
+1:13:50 Romas when we talk Britain and P we're talking Georgia we're talking B bonian exilar during the Babylonian
+1:13:58 captivity now they're coming out of this Babylon and Ethiopia Ethiopians were also calling
+1:14:05 themselves Babylonians everyone living in Babylon was calling themselves Babylonian just like American you're living in America you call yourself
+1:14:14 American now the tarot Babel situation happens and these people are you know coming to New you know spreading out in
+1:14:21 different ways different things but when we talk Roma don't just think Rome people when European Roma descended
+1:14:30 from Indian Untouchables and again you go to the site man you can uh we'll definitely get a piece of this Untouchable drop because we're going to
+1:14:38 connect this Hindu America these Indies pre the three Indies and now we have Roma connected to the Indies who they're
+1:14:47 calling Untouchables now these Untouchables are the people in their society who are on the bottom
+1:14:56 who have been put outside of the community where they don't even get nothing they've been
+1:15:02 persecuted they say gypsies his author here Dean Nelson in New Deli says gypsies have long believed that they
+1:15:10 have origins in India citing common Sanskrit words in their languages and photographs of
+1:15:18 Darker skin ancestors in South Asian clothes which early earlier research has offered
+1:15:27 some scientific support for the suspicions darker skin and Asiatic
+1:15:35 clothes so roma roma roma
+1:15:45 Aroma what is the aroma aroma how does it smell what does it
+1:15:52 feel we're just talking the Roman people oh man
+1:16:00 oh Romani Rome Rome Roman Romany Roman
+1:16:07 Indian Indies Indian negro the Romani Roma are a
+1:16:14 traditionally nomadic ethnic group Nomads
+1:16:21 Nomads prestor John lived in a t throughout the vastness of his Empire he
+1:16:29 had no fixed of B but perambulated his nomadic Court according to exigencies of
+1:16:35 politics of War leango dit pror John the emperor at this time was some 20 years
+1:16:42 of age old Queen Helena's toage was a thing of the past the Dowers still lived at court but in retirement young David
+1:16:52 like his name sake and edged ancestor King David had embarked early on a
+1:17:00 military career AIA predates Ethiopia mixed
+1:17:09 multitude oh man I get too excited sometimes I'm just talking about the Roman
+1:17:16 people now they're are nomadic Nomad ethnic group ethnic living mostly
+1:17:23 in Europe and the americ So when you say oh Rome was in Americas yeah
+1:17:31 Romani had Roman colonies so when you hear Roman colonies or Jewish Roman
+1:17:37 Colony don't think hijack think Roman cuz we're only talking
+1:17:45 what Romani are dispersed scattered with their concentration population in Europe especially central
+1:17:54 eastern and in South Europe including turkey including mazaka turkey Romani
+1:18:04 Rome this was the Roman Empire what they call the black Roman Empire the Eastern whatever it was you
+1:18:12 know we'll get into that man the bantine so you got this bantine turkey Rome
+1:18:21 India darker scare no mad Recco by Preston John tribe of
+1:18:29 Moses India Indies they originated in Northern India and arrived in Midwest Asia then
+1:18:38 Europe so originally they're from India back it
+1:18:49 up what's this about meet the Roma 2,000 years ago the first Indian
+1:18:56 oh come on man come on man now they going to give you some hijack images I'm sure but come on 2,000 years ago we
+1:19:03 ain't talking about nothing that's not melanated the first Indians to go to
+1:19:11 Europe I mean body bag the Indian
+1:19:18 Express so I hope we have a different perspective another perspective another way to serve this we don't have to be right but we can have ask this questions
+1:19:25 and say all right when you say Roman Empire are you talking Indian are you talking Asiatic
+1:19:34 Indian are you talking PR John Roman or are you talking European hijack
+1:19:42 modernday European hijack meet the Roma I'mma leave this article man y'all can check it out we're going to keep going
+1:19:49 but I want to establish the basis the basis the basis the Roma or Romani are a traveling
+1:19:57 people nomadic right who live mostly in Europe in America America the three Indies India that let
+1:20:06 you know India's right here uh Ethiopia Egypt soal this is North West axum right
+1:20:16 Africa West Africa the west of that Africa is West Africa this but what is it really
+1:20:25 what is it really preh hijack and whose origins of and whose Origins are widely accepted by anthropologists historians
+1:20:32 and geneticist as lying in North India all right so let's
+1:20:43 go a Roman Jewish State again you know this Jewish tallish
+1:20:50 blackish coolish are you cool man man I'm coolish are you straight man I'm
+1:20:58 straightish [ __ ] what's wrong there all right Jewish either it is or it ain't we're talking 775 man so these are Israelites
+1:21:09 Romani Indian Israelite you remember where we got into the
+1:21:15 uh uh the uh pre John manuscript what is it called you know I'm talking
+1:21:23 about you know so much goes on you know what I mean but the manuscript you know I mean the the unde
+1:21:30 undecipherable manuscript of the Theo thank you somebody just sent me that de and they said that it was written in a hebreo
+1:21:38 Indian styz Indian so you're talking Romani Indian India North India they say
+1:21:44 these are also the indias too Israelite State a Roman Israelite state in south
+1:21:51 of Canada here 775 he is the son of the first Jewish Israelite King right theodoric am
+1:21:59 Mari theodorus davidic Prince Warrior now in
+1:22:07 1775 Nehemiah theodoric reconquered the American Empire of kalis we're just talking Romani Roman
+1:22:16 Romani a Roman colony which was Roman Romani
+1:22:29 meet the roma
+1:22:36 roma from India Roma Romani right okay 2,000 years ago the first Indians
+1:22:45 to go to that part of Asia the first Indians to go to that part of Asia
+1:22:52 okay all right who was pror John so 775 Nehemiah
+1:23:00 theodori Mary KH Khan reconquered the American Empire of kalus which is the
+1:23:09 promised land right the callus was ruled by sylvanus Tolus
+1:23:17 texus now it says in parentheses Solomon the Builder the hereditary ruler of this former Israelite
+1:23:25 ruled romanc colony in America the promised land people when
+1:23:33 Columbus says he's coming to America to conquer the holy city we're talking about the promised land people kis Cali
+1:23:43 kalis kalis was founded in first century BC whatever that means now listen by the
+1:23:51 Babylonian exilarch known as sylvanus aam or sylvanus brao Solomon II
+1:23:59 Babylonian exilar I mean any questions we just
+1:24:09 talking America and it's saying right here that in America in 700 a people way
+1:24:16 before the 1200s 1300s and 1400s there was a Babylonian exilar mean
+
+## Chapter 12: Solomon and the fountain (1:24:23)
+1:24:23 the Babylonian captivity was recent it was happening around that time known as Solomon II Babylonian exilar Nasi of
+1:24:33 Mara ruler of Sumer Somerset and Brittan the pics of great
+1:24:41 Romani Jewish a Romani and Indian Israelite ruler Soldier and ancestor of
+1:24:49 the Swan Knights Knights Templar knights he also had a Fleet of trading vessels known as ships of Solomon didn't
+1:24:57 shomon have fleets now this is talking about Solomon thei and this right here is the brother
+1:25:06 of Solomon the first they say first exilar exilarch Babylonian Babylon
+1:25:13 Georgia son of Raja her Raja prester John your last Noble image negro now
+1:25:23 being Babylonian Exar means that he's the Israelite King The
+1:25:33 King and if we're only talking Babylonian exilar Babylonian exilar in the first
+1:25:40 century BC known as sylvanus aam sylvanus brao
+1:25:47 Soloman II Babylonian exilarch n of Mara ruler of Sumer summer said in Britain
+1:25:55 come on connected a great Roman Jewish ruler a Romani Soldier and ancestor of swan
+1:26:03 nightes barbar Barbara katzin he also had a fleet of trading
+1:26:11 vessels known as the ships of Solomon or the swan BS the ships are shaped like a swan and it sails like the wings of a
+1:26:18 beautiful gliding white swine after the defeat of sylvanus Tzus the members of the royal family
+1:26:24 were sent back to Europe the royal family look at the
+1:26:31 history in 700 here in America there was some you know what I'm saying so he was
+1:26:40 defeated and these Royals were sent back to Europe so which one is the hijack all
+1:26:47 right so if he's conquering or he's reconquering America of kalus the Promised Land this
+1:26:56 theodoric now it's a mar KH all right now he was fighting its
+1:27:05 ruler Solomon the Builder so he came to have beef with this Solomon now remember what preor John said about how old he is
+1:27:14 even in his 1100s or 12th century letters remember how old PR John said he
+1:27:22 is very very important this is very important man cuz the found the youth plays in this
+1:27:28 investigation of press John part 26 how about that oh yeah we got to get to the St
+1:27:35 Thomas too the St Thomas in India I'm sure that place I'm sure that place now he says about the found of Youth the
+1:27:42 realm of prester John this is all right the a slightly latter manuscript in silver in silverberg's book Robert
+1:27:50 silverberg writes in his 1972 book the rim of pror John here's the version transcribed from a light a slightly later manuscript so
+1:27:59 this is coming from PR John according to this Robert silverberg slightly later manuscript who now he says whoever
+1:28:07 drinks of its water three times having eaten will have no illness for 30
+1:28:15 without having eaten so you can't eat but you drink of the water three times you won't have no illness for 30 years now when he has drunk of it he
+1:28:24 will feel as if he has eaten the finest meats and spices man like the best meals for 30 years for it is full of God's
+1:28:32 grace a person who bathes in this Fountain whether he be a 100 or a thousand years will regain the age of
+1:28:40 302 so how many times did prent John or King David or Solomon bathe in this Fountain to regain the age of 32 he's
+1:28:50 going to tell you he says no that we were born and blessed in the womb of our mother
+1:28:58 562 years ago and since then we have bathed in the fountain of youth six
+1:29:08 times so he's telling you right there in the 12th century that he is over 500
+1:29:16 years old cuz he's bathed in the fountain of youth over or six times 562 in other words pressor John was
+1:29:25 letting readers know that by the miracle of the found of Youth he was 562 years old and going strong
+1:29:33 562 years old and going strong how old would he be today if this is in this in the 12th century if we're accurate with that but
+1:29:43 he's 562 years old then so when I come back to this and I get these dates 775
+1:29:50 and that letter is in the 12th century h we take it 500 years back and you got Prest John being right
+1:29:59 in the mix here according to his own words in this letter if it's authentic right so we're just you know digging it
+1:30:07 out so this sylvanus to texus to texus how you say the members
+1:30:15 of the royal family were sent back to Europe now we got the connection between the Royals there the royals here
+1:30:24 now there was a war happening even then between two dark groups and one was Solomon the Builder
+1:30:33 so which is the hijack I mean I'm I'm reading this with y'all I'm serving this with y'all so we got these royal families
+1:30:42 here being sent to Europe and were where they were under the protection of Nehemiah Thors and his
+1:30:50 family the legend of Oar the D son of godfred Ro and dun de M actually refers
+1:30:57 to the tuata de danan or dunan who are also known as the mananan or Maine of
+1:31:08 America Maine so we have Maine why is main Maine it's
+1:31:15 man the Irish Legend of reaman also alluded to this family all their Irish
+1:31:22 Legends and Scottish Legends are talking dark people now it says Israel III went South to the toltech lands of Mexico of
+1:31:31 course you have to connect that toex to texus to totech lands of Mexico now this
+1:31:38 was Solomon right and Solomon II and his grandson makir am Mari so even his
+1:31:46 grandson is a mer Amore KH am or you got to do is put a a
+1:31:54 in to get America put a a right here you get America if he's americ then it's
+1:32:03 America mer and the Welsh genealogies this Welsh Place mix CTO in the to text was the grandfather of tap tap
+1:32:12 tapel tapin who they're calling Israel the 7th
+1:32:18 Ed priest of K C who left k for OD in about
+1:32:26 1100 priest of kitot we got the fiery flying serpent the Moses connection with the staff of Moses the symbology of
+1:32:35 that who left for Cholula uh love to the brother preach and others bringing out the Cholula Ms you know I mean and
+1:32:43 different things so for Roda who he left Cholula so these were the people that were rocking the Cholula Cholula Mounds
+1:32:51 directly connected to Solomon the second or the nomadic tribes know who knows
+1:32:59 chalula for Roda what is that sound like Roda you got Maine you got Roda in the
+1:33:06 same place in about a th000 ad all right he rejoined the remnant of the rodents
+1:33:15 rodents who he led East and then back to Europe and some of the Latin Jewish rodents or Israelite rodents said
+
+## Chapter 13: Conclusion and wisdom (1:33:23)
+1:33:23 settled in Northwestern Spain ah the Jews in Spain where as trained Warriors they
+1:33:31 were welcomed in the fight to preserve the freedom of Northwestern Spain from the Muslims so of course pror John was
+1:33:40 against the sultan and that Morocco hijack the atlantan frequency he fought against the th he fought against all
+1:33:47 hijack they say they got him as an historian Christian but we know that's only Old King renowned for wisdom that's
+1:33:54 only Solomon don't get it twisted no hijacks allow man so check it we just talking
+1:34:03 America priest of kitot who left your Lula for Roa now we got Roden or Rhode Island right Rhode
+1:34:10 Island rad ends who he who he led East and back to Europe we're going back into
+1:34:17 Europe turkey we going back and some of the Latin or Israelite Jews rod and settled in Northwest Spain train Warriors they welcome the fight to
+1:34:25 preserve the freedom of Northwestern Spain from the Muslims Rodrigo Rodrigo Rodrigo El seed was Tapo zin's great
+1:34:35 grandson Tapo zin's son was called Lane Calo lelon lancelin Lancelot sir
+1:34:43 Lancelot King Arthur all these Knights knights in this protecting Solomon's Temple the secrets The Arc of the
+1:34:50 Covenant these were pressed John and his people's and you had the Templars and you had the treacherous Templars you got
+1:34:57 the Moors and who they call the dirty Moors family against family con against Khan Lancelot lancelin of kales Promised
+1:35:06 Land lancelin of Callin Lance lanchan Rodrigo ELC and his father Diego Lany
+1:35:15 Jacob his father's Jacob married into the davidic exilarch family married into the line of David in
+1:35:24 Spain Barcelona and E EST his daughter Mary Rodriguez Rodriguez so when you
+1:35:31 hear Rodriguez it's just Rod Rico or rad Rhoden Rhode Island so that road that
+1:35:38 Rodriguez is only keyword for Road raden Israelites was the wife of Raymond
+1:35:46 bettering J all right so we got the davidic family again we got the exarchs again and the Exar are always gonna be
+1:35:55 coming back to your man my man pre
+1:36:02 John press the John press the W Roger Trolla thei emperor of so Solon prestor
+1:36:12 John the pandion father of Solon so father of salon
+1:36:21 so President John father of Salan man so yeah you know I just wanted
+1:36:32 to get a little more into the record B get some of that carrier drop you know what I'm saying get back into that
+1:36:39 mazaka know that we're talking MOS mosaka M MOSI we're talking meshe we're talking
+1:36:46 Moses all around people Moses all around us we're talking presor John who is
+1:36:53 Lango David D David who lived in a tent who is a NAD right and we're only
+1:37:00 talking the uh recites man and you know it's very interesting you know getting into that Jeremiah 35 and uh 1st
+1:37:09 Chronicles
+1:37:10 [Music]
+1:37:12 255 matter of fact let's get that one make our Dismount the Clans tribes the
+1:37:18 Clans also of the scribes who lived in jab and and the
+1:37:28 shites and Su Suites these are the Canaanites who came from hamama the father of the House of
+1:37:36 re is this the drop on prestor John you know what I'm saying connecting right there in the
+1:37:47 script and when you get to S man and we get back into khed f califia
+1:37:54 and
+1:38:11 sheba the queen of
+1:38:21 MBA how the queen talked to the children of Israel let's get that how the queen talked to the children of Israel and the
+1:38:30 queen answered and said unto them not as servants as ye say but as a father and a teacher will we treat you so Queen Sheba
+1:38:40 MBA khalifia sakali chose up according to the
+1:38:49 nebra the Cabra nagash all right these these text here now you know here we go
+1:38:56 so for ye are the guardians of the law so how was prent John treated according to Sheba how was Sal
+1:39:05 man treated remember you know we back in the 700s I mean Salon is already rocking here remember Salon is already rocking
+1:39:13 here remember we already got Salan silvus to
+1:39:19 to to to to Salan Babylonian exile Babylonian
+1:39:25 exile so the queen Shea Ethiopia which is here answered and said unto them not
+1:39:33 as servants Israel as you say but as a father and a teacher will we treat you for ye are the guardians of the law of
+1:39:41 God and the Guides of the Commandment of the god of Israel and the men of the
+1:39:47 house of God and the garden of Zion the Tabernacle of the law of God and we do not wish to transgress your Commandments
+1:39:55 for ye shall be unto us a guide to the path of God the Creator ha why away from all evil at your words we will withdraw
+1:40:04 from the wherewith god the wherewith god the [ __ ] God is Not is not well pleased and we will draw nigh unto every
+1:40:14 good thing wherewith God is well pleased at your commandment only do ye instruct all this people so she gave all her
+1:40:23 people to the law and teach them the words of knowledge for neither never before have
+1:40:31 they heard such things my people ain't never heard of these things y'all this is what she's saying so teach them as
+1:40:38 they have heard this day it is only those who have understanding and them that wisdom and understanding illuminate like the light of the Sun as for me up
+1:40:46 to this PR up to this present I have not drunk deeply of the water of knowledge says the queen mying I
+1:40:55 Shea now it is sweeter than honey and quench The Thirst more than Wine and is satisfi and maketh wisdom to Bubble Up
+1:41:03 and it stimulate the understanding and maketh a man to pour forth words like a drunken man and maketh the unsteady man
+1:41:10 like one who flyth and maketh a man as hot as he that carrieth a heavy load on a difficult Roe and a parched bed land
+1:41:18 in a parched land that is burnt up by a blazing sun when the hearts of the wise are open to prophecy and to knowledge they do not fear the king because of the
+1:41:27 greatness of his glory if he turneth himself aside from the way of God and Mark this the word of the law which have
+1:41:35 been uttered is indeed understanding unto those who wish for and who drink it
+1:41:42 who drink it in and soak themselves therein I pray thee Oh Lord God of Israel thou holiest of the Holy Grant
+1:41:50 unto me that I may follow wisdom and may not become a Cast Away Grant unto me
+1:41:56 that I may make her a wall unto myself wisdom and may never fall down grant
+1:42:04 that I may make her a foundation for me and may never be overthrown grant that I may stand upon her as firmly as a pillar
+1:42:12 and may never Shake grant that I may hide in her and never have her stripped from me grant that I may build myself
+1:42:19 upon her and may not topple over grant that I may be vigorous through her and not suffer from exhaustion grant that I
+1:42:27 may stand through her and not fall grant that I may lay hold upon her and may not slip away grant that I may grasp her
+1:42:35 firmly wisdom and may not slide grant that I may dwell in her in peace in her peace grant that I may be satisfied at
+1:42:44 her table and may not vomit and drink her and not get drunk upon her and may be satisfied with her and not spit her
+1:42:52 out we are talking about the framer we talking about the shaper and we are talking about your last Noah image we're
+1:43:00 only talking about pror John the Fountain of Youth love to all y'all for surfing this
+1:43:08 wave we'll see y'all in part 27 treat each other with patience as we
+1:43:16 stay up choose up and suit up
+--- END OF TRANSCRIPT ---

@@ -2,12 +2,815 @@ n: 19
 title: kingdrop 2016 | Prester John #18 | Exilarch David VI Soslan of Georgia, Benjamin of Tudela
 video_id: ieJ70x1P6W0
 url: https://www.youtube.com/watch?v=ieJ70x1P6W0
-duration_seconds: 6258
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 6258 (1:44:18)
+published: Dec 27, 2016
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 3343
+likes_at_capture: 106
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-27 ~02:30-02:44 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 766 (750 verified from the saved panel PDF + 16 from the live-panel tail read, 2026-11-27 ~02:30-02:44 PST; single browser run, last segment not independently corroborated)
+first_segment: 0:03
+last_segment: 1:44:11
+fetched_date: 2026-11-27
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Skip-navigation repair 2026-11-27: 5 panel line(s) cleaned — YouTube 'Skip navigation' UI tokens stripped, 5 merged segment(s) split, 0 segment(s) whose text the panel print did not render (every split segment's text was present in the print). Split direction per line: text after 'Skip' goes to the following bare timestamp (same-layout precedent #012 1:45:32); #019 28:48 (~264 wpm) and 37:28 (~334 wpm) fail a speech-rate test if kept whole. #019 16:05, 51:06 and 1:39:05 are rate-NEUTRAL (whole-hypothesis 150/186/200 wpm, plausible) — the split follows the bare-timestamp precedent only, recorded as a judgment call, not a certainty. Known limit: the raw layout alone does not discriminate split direction — see PROGRESS.md 2026-11-27.
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/019_ieJ70x1P6W0.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 16 segments 1:42:13-1:44:11 from the live-panel tail read (same browser run as the PDF, 2026-11-27 ~02:30-02:44 PST). Tail text verified against the PDF-verified overlap (from 1:40:06): 16/16 exact matches, zero diffs. Seam 1:42:04-1:42:13: one segment may exist in the gap; not invented. Last segment NOT independently corroborated by a second browser run.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
+- The browser task quoted no segment count (the panel displays none); its first segment (0:03) and last segment (1:44:11) match this file. The panel print renders only the first ~770 segments, so the tail was captured separately as verbatim text. Counts above are from the PDF + tail.
+
+
+## Chapter 1: Columbus and the lost tribes (0:03)
+0:03 prestor John or the noble Ethiopian abian this is part 18 of the
+0:11 investigation of prestor John if you have not checked out the previous 17 drops the previous over 30 hours
+0:20 of reading and research look you know we're getting to a point where you know it's all to have
+0:28 a couple of uh you know good strong theories by this point I mean after 37 hours I mean drop Nation you've been
+0:35 doing this with me so I don't do this uh you know for the masses I do this for
+0:43 the few and you know who you are I do this for you know what I'm saying again my little homeboy with his headphones on in the
+0:52 corner somewhere just chilling just getting the drop quiet digging on it I do this for you
+1:00 and my uh you know young queens and my you know what I'm saying and my elders I do it for my elders you know what I'm saying so we're all together we all
+1:09 connected this is part 18 Columbus's golden world I had to go
+1:18 back to where we started had to go back to the Lost tribes and promised lands by Ronald
+1:25 Sanders had to get back in that drop Library I hope you guys are enjoying digging on it let's go we're going to connect some
+1:33 things um you know that should be right on time for us so so I want to go back to this cuz this is the part that had us
+1:41 uh you know puzzled you know from the very beginning from the very beginning it was like a
+1:50 riddle we do not know much concerning Columbus's crew of about 90 men aboard the three ships but at least one of them
+1:58 was an Israelite who presence as such was not merely accidental this was Louis
+2:05 dor D Torres a convert of possibly only that year so he had just converted so he
+2:12 wasn't an Israelite right he was a Jewish convert who had once held a position with the governor Mercia he was
+2:20 said to have known Hebrew Aramaic and some Arabic and had been brought along by
+2:27 Columbus specifically As an interpreter which gets you to the next question oh
+2:35 well why did Columbus know he would need a Hebrew interpreter this convert
+2:44 Torres when sailing west what was the Recon what was the
+2:54 information that Columbus was going on that said you know I'm going that way I need to be able to Comm communicate with those
+3:02 indigenous indigenous Americans so the best way I can communicate with them whether I land in
+3:10 Hispanola Haiti whether I land in the Dominica whether I land you know any anywhere in
+3:18 between as we know Columbus never made it to North America but oh boy was he looking for
+3:26 this India you know we always heard that oh you know he was looking for India now we realized he was looking for prestor John of the three
+3:34 indias and this America is India it's the third India which we're going to recap on right quick so he was said to
+
+## Chapter 2: Identifying Prester John (3:43)
+3:43 have known Hebrew this interpreter one of the purposes of the voyage as we have seen was to find the great
+3:53 Khan so I mean that kind of baffled me from the beginning of didn't you know see how that associated with this
+4:01 investigation for prestor John but I mean oh
+4:07 boy so now now that we know that press John is also called Wang Khan or Onan
+4:16 and he's called the uh emperor of the carriots of the Mongols he's also called
+4:24 leango David or King David so we realize now that there's a whole section section of Mongols that are literally
+4:34 Israelites and that we're being hid under these terms like mongle uh nestorian all these different
+4:41 ways so one of the purposes of the voyage as we have seen was to find the great
+4:49 KH and Torres was to be the mouthpiece for this encounter presumably
+4:56 on the basis of his he Hebrew so again toras was specifically coming to speak
+5:04 Hebrew to people in the Americas and you think I'm
+5:10 crazy for saying that Peru Salam that this is our Center that this
+5:19 was the old world is the old world that all these biblical towns are here and they they
+5:26 are authentically originate here authentically that this this land here
+5:34 predates that land that they're saying that we come from Columbus was coming to discover
+5:43 America right but he needed to speak Hebrew to do it again in the bibl de colomina and civilia Spain he says I'm
+5:52 Coming to America seiz the holy city at Mount Zion and now we have people today thinking that we're a myth well they
+6:00 think prestor John is a myth they think Khalifa is a myth so he's looking for the great Khan
+6:09 presumably on this basis of Hebrew perhaps Columbus and his supporters had decided that the great KH reported on by Marco
+6:17 Polo and others might be the Israelite King who dwelt across a river from prester John and now we gather that prent John
+6:26 is the Israelite King but what river are we
+6:35 talking this priest king is the Israelite King priest king prestor John John is a title priest is a title he
+6:44 didn't call himself prestor John he was called
+6:52 David man I don't think you understand man love again to Uno for this PDF man
+6:59 the land of pror John prestor John lived in a tent throughout the vastness of his Empire he had no fixed Abode but
+7:08 perambulated his nomadic Court according to the exigencies of of politics or War
+7:15 lebna Dango deit as you know in Hebrew deit is
+7:22 David prester John is lebna dango deit was the young ruler's name as it figures
+7:29 in the Ethiopian Chronicles but the Portuguese contemporar simplified it to
+7:35 David David King David so again we've come a long way so
+7:44 you know now we're on part 18 and we can say all right what are our top three theories you know I'll give you mine I won't hide them from
+7:53 you my number one that uh you know I'm building you know I don't need to convert nobody to my ideas but when
+8:03 we're you know when we're surfing and you know we get enough of these uh nuggets man to put a couple things
+8:09 together I would see that it is a very strong thesis to make a very
+8:17 strong uh you know possibility based on our timelines and I play the timelines that this is the
+8:25 actual King David or the actual King Solomon and that King David and Solomon was not
+8:33 in the BC's because there was no BC there was no Christ that was an invention to hijack
+8:41 you from your creator yes you have a messiah you have a Moshe you have a
+8:49 messiah those who are messengers those who are sent to literally save you out of captivity but you never worship them
+8:56 they only turn you to your creator they are not the Creator and that is the new doctrine and that's the difference
+9:03 between historian Christians and Christians is that nestorian Christians do not believe that Jesus is God nor
+9:11 that Mary is the mother of God but the new doctrine through the councils after the counsil the daa
+9:18 councils and all the other counsels that follow was that Jesus is God and Mary is the mother of God and that's what separated these nestorians from these
+9:28 traditional Christians today so preor John would be labeled an
+9:35 historian even though he's a David a King David because there's no way that he believes that his Messiah not Christ but
+9:44 his Messiah right Moses is God that's
+9:52 crazy so he would be an historian to not believe that his Messiah is God see that's how they play with their
+10:01 historian and their hijack but this is your pre John at PR Dewan emperor of the abos or Ethiopians again America is a
+10:11 Ethiopia it is a India you talking about the Moors man
+10:19 this is a Morocco Love Again Uno man and my man Isaac 4 had a great conversation about that you know how this is West
+10:27 Africa west of Africa a colony of
+10:34 Morocco but I don't enjoy being colonized by
+10:42 anybody when I am indigenous so lead Dango D was the young
+10:49 ruler's name as it figures in Ethiopian Chronicles but his Portuguese contemporary simplified it to David as
+10:56 for the fancy title bestowed on him by European imagin nation that died hard that died hard all right so the Moors
+
+## Chapter 3: The royal name and identity (11:05)
+11:05 the Moors and absans called him Emperor and not prestor John the Moors and
+11:12 absans called him Emperor and not prestor
+11:18 John El prestan emper emperador deos abinas Emperor
+11:27 King not Preston John so you know we're going on this investigation of press John but the more and more we get it
+11:35 he's not called you he's being called this but this is not at all doing our
+11:44 Elder any justice our ancestor any Justice by
+11:51 calling him prer John when a little Recon will pull you and get his name of lebna dangle D the
+12:02 David the Moors and absans called him Emperor and not preer John Albert kir seems to have been the
+12:10 first person to take note of this fact but mois and abini is not with standing to the Portuguese he had always been pre
+12:18 John and pre John he would remain so the hijacks the hijacks going to keep calling him pre John
+12:26 he the emperor at this time was some 20 years old or 20 years of age old Queen
+12:33 Helena toage was a thing of the past The Dowager still lived at court but in
+12:40 retirement young David Young David we're talking about prestor John Young David
+12:48 like his Nam sake an alleged ancestor all right so now they're linking him
+12:56 to an ancestor of David all right so with our timeline situation we
+13:03 can link him right to being that or you know like I said top three theories one
+13:10 he is King David literally two he is King Solomon literally cuz Solomon is still a
+13:18 David every son of David is a son of David David is a title being passed on so Solomon is still a David
+13:27 or the number three he's a descendant of King David literally of the lineage and
+13:36 of the line of the kings of Jerusalem and was recently taken down in either the 12th 13th or 14th you know
+13:47 1400s and that when Columbus said he's coming here to conquer the holy city in Mount Zion this is the kingdom they took down with the papa bu Dum
+13:55 diverses 1452 subjugate their Kingdom their empire take it
+14:04 all enemies of Christ they did not rock the hijack
+14:10 young David like his namesake an alleged ancestor had embarked early on a
+14:17 military career and it goes into this lead dangle and again we're just talking
+14:23 about this great KH president uh Columbus looking for this great
+14:31 KH all right so he has this Hebrew interpreter perhaps Columbus and his supporters had decided that the great KH
+14:38 reported on by Marco Polo and others might be the Israelite King who dwelt across the river from PR John so
+14:47 regardless if Prest John is the Israelite King they're talking about as we hear about the 10 tribes being in EX
+14:55 in Exile at the same time so they got their own King and certain Kings were still paying tribute to pres John even in his letters he say that 72 Kings were
+15:03 paying tribute unto him so if he's the king of Judah then yes the other tribes will be paying tribute unto
+15:14 him I mean his kingdom sounded like Eden right when we read that letter letter in
+15:21 1165 you know allegedly you know what I'm saying by this King David which is this prestor John
+15:29 all right so but either way we're talking about the great Khan being in America reported on by Marco Polo and others might be the Israelite King so
+15:37 either way there is an Israelite King here people either way with this author Ronald Sanders and lost tribes and
+15:46 promised lands is letting us know there is an Israelite King that Columbus knew about and brought a Hebrew interpreter
+15:55 to have this you know encounter have this to be the mouthpiece for this Encounter of Israelites
+16:05 here not just some scattered oh that's the tribe of God no the kingdom the whole
+16:15 pie this America is sandwiched by two enormous sunken
+16:24 continents so Egypt being here and all the OG history that's going on right
+16:32 here makes perfect sense when you look at the orientation of the Americans and for them just to get to
+16:41 this mystical place and for Columbus himself to say that the Orono River the Orono river flowing out of South America
+16:50 must be connected to the terrestrial Paradise or Eden that he's claiming eeden is here and now we have the other substanti evidence that he knows that
+16:58 the Israelite King is here and we're connecting that to King David
+17:07 himself so you know that's how we started this now I want to back up a little bit I want to back up a little bit you know we're just doing a quick
+17:16 recap and then we're going to get some uh tremendous uh you know food for our for our
+17:24 Quest let's continue our Quest okay so again we're just talking about
+
+## Chapter 4: Nature of the mystical realm (17:34)
+17:34 the Israelite King now in fact the prester John Letter we just talked about the letter May at
+17:42 least in part have Jewish roots so we're only talking about Israelites Israelite roots in the desert
+17:50 that separates the mountains from the Sandy C the writer tells us an underground
+17:57 rivulet turn turns into a large river in which an abundance of precious stones is to be
+18:07 found H let me get this let me just back up a little bit let me back up a little
+18:14 bit I ain't even ready for that
+18:22 yet let's just go here despite such miracles of nature the main
+18:31 feature of the landscape in prestor John's realm so the kingdom of King David lead dangle dewi seems to be
+18:41 desert it is dominated by a waterless Sandy Sea now we're going to get into you know we got into that sany we're
+18:49 going to get a little bit more into it's going to be beautiful beautiful I tell you it is dominated by a waterless Sandy
+18:55 Sea on which the sand moves and swells into waves like the sea and is never
+19:02 still this might sound crazy until you start youtubing sand Rivers all right after a
+19:10 desert journey of 3 days from this sea one reaches Mountains from which descends a waterless River of stones
+19:19 which flows through our country to the Sandy Sea 3 days in the week it flows and cast up Stones both great and small
+19:28 all and also carries with it wood to the sandy sea when the River Reach reaches the sea the stones and wood disappear
+19:37 and are not seen again while the river is in motion it is impossible to cross on the other four days it cannot be crossed the
+19:45 desert character of The Rim is further suggested by John's particular stress upon elephants drumar and camels among
+19:54 the many animals to be found there yet for all this aridity there is abundance the sandy sea for example contains all
+20:02 kinds of edible fish yeah man you got a sea a sandy sea
+20:10 with precious stones that has edible fish that apparently is magnificent to taste according to the letter from
+20:19 pressor John now where then is this remarkable country our magnificent writes prestor John dominates the three
+20:26 Indians and extends to the the India so we got some of this before we're just doing a quick recap where the body of St Thomas and the Apostle
+20:36 R it reaches the desert toward the place of the rising of the Sun and continues
+20:43 through the valley of deserted Babylon close to the Tower of Babel now get keep that Babylon in mind
+20:51 cuz we're going to go back to it suddenly the vague immensity takes on a Biblical tinge so now now we're just
+20:59 talking oh it feels like the Old Testament all right now again Columbus
+21:05 is over here looking for prester John he says this Israelite King is across the river from prester John and now we're
+21:13 hearing about this Sand River all right so when you get across the river from PR John now you know they're just talking
+21:21 about the sand ban River the Sand River in which you know according to you know a
+21:28 few different sources talk you know talks about the uh the Exile of the 10 tribes and how this River encircled them this Sand River encircled them now they
+21:38 called it the Sabbath River they said it ran you know 6 days and then didn't run on the Sabbath rested on the Sabbath and
+21:46 the tribes couldn't cross it because they had to rest on the Sabbath and you can't you can't cross the Sabbath River
+21:52 on the Sabbath it won't be good for you so they that River kept them in Exile but they can still
+22:01 see you know from across the river they can still see prestor John and his kingdom and pror John can can still see
+22:09 them so they can still communicate so pror John can still communicate with the exiled 10 tribes that were across the
+22:17 river that's why he probably said the Israelite King across the river from PR John who is also an Israelite King but he's the
+22:26 emperor and then you have the other the king of the 10 tribes right so you have a northern and southern
+22:33 Kingdom where then is this remarkable country our magnificent rights pror John dominates the three
+22:40 Indians they call you Indians for a reason and extends to farther India
+22:46 Columbus was looking for India which one which one did he find it which one
+22:54 where the body of the S St Thomas the Apostle rest it reaches through the desert towards the place of the Rising Sun and continues to the Valley of the
+23:02 deserted Babylon close to the Tower of Babel suddenly the vague immensity takes on a Biblical T this is deepened when
+23:10 John informs us that his territories comprise the pan which is one of the four rivers that rise
+23:17 up out of the terrestrial Paradise according to the second chapter of Genesis so again we're talking Eden
+23:25 Columbus mentioned the Orono River connecting to the TR terrestrial Paradise now we're hearing of this you know other uh you know River here this
+23:33 terrestrial Paradise according to the second chapter of Genesis furthermore like the land of hiala around the biblical pan flows John's Country
+23:43 contains gold and onx it also flows with milk and honey wow so pre John's Kingdom flows
+23:52 with milk and honey I mean how close is he to eeden and de black man and discover the
+24:00 Fountain of Youth so yeah don't you know we got this article before but it it just lays out the connection between PR
+24:07 John and the Fountain of Youth you know back to the Marco Polo situation that we're going to get into today did a black man discover the founding you so
+24:15 if PR John did he's about 30 something today he did so we're just talking King David remember King David is supposed to
+24:22 return and Reign it's not going to be any Strife over whose king of Israel when King David
+24:30 returns and if he has the F of Youth and if he's Prest the John then he's already here does it not connect for you this
+24:39 this David the Moors and absans called him emperor not prestor John le Dango
+24:47 de so we're just talking about three Indians all right all right furthermore let's get here so we got the milk and
+
+## Chapter 5: Defining the three Indias (24:56)
+24:56 honey a hint at the location of this realm is provided by Genesis 23 which tells us that another of the
+25:03 four rivers Eden of Eden the Gan gon com compasseth the whole land of Ethiopia
+25:11 which one there's multiple Ethiopians East and West they called you Ethiopians here Samuel Seawall called you Ethiopians
+25:20 here John tells us that the palace is in Susa the ancient capital of Persia but
+25:28 this also implied proximity to Ethiopia in the vague geographical imagination of medieval Europe as the centuries pass
+25:36 the con Continental rim of prestor John's letter clearly somewhat south of the original Tarter center of the legend
+25:44 was to be increasingly identified as Ethiopia but then they ended up back you know looking for it over there and then
+25:53 they started looking for it over here the zerro character zerra like
+26:00 character who thus begins to emerge can be perceived as deeply bound up in the imagery and mythology of the ancient
+26:08 east in some ways he's another version of the noble non-european non-european whose Western counterpart
+26:17 we have come upon in the fortunate Islands but there's a significant differences unlike the fortunate Islander the sophisticated Oriental
+26:26 knows both the value of money and and the necessities of war the Western idea was founded in a classically or
+26:33 classical Simplicity and closeness to a fresh and fertile nature whereas this Oriental one
+26:40 reposes in a natural environment that is hards forbidding an old and that yields up minerals and Miracles More readily
+26:49 than vegetation the way of life envisioned for the West for the West was essentially Democratic this Eastern one
+26:57 is the best of all possible monarchies the fortunate Islands began or beckon to
+27:04 Pioneers prestor John's domains to pilgrims and Saints while the noble savage seemings of a future far from the
+27:13 Clutter of decadent civilization our Noble Ethiopia makes a plea for the treasures both material and
+27:21 spiritual spiritual that may still be found among the rubble of sacred pth he represents a kind of archaeological
+27:30 rediscovery a digging up of helenistic Christians origins in the East oh yeah the origins are the
+27:39 line your seed the actual line of David the actual line of
+27:46 Moses not their you know spin-off their hijack of your energy
+27:53 that they're calling this Christianity with giving you a new test a new testament the most high said your New Covenant
+28:00 comes with a whole new energy and they act like it happened here's your new testament here it goes you're looking
+28:08 for it right the pre John Legend thus emerges as a Christian counterpart to those
+28:15 visions of a long forign ancient east that we have glimpsed among Jews Muslims and Jews on the Iberian Peninsula indeed
+28:25 it represents an assertion for Europe in general of that tolerant Spirit represented Above All by medieval Spain in acceptance of that East and some of
+28:33 its culture and racial complexity in fact pror John's letter May in part have Jewish roots all right then we're going
+28:41 to get into the San right quick we said the three indias again and we got this before let's get a little
+28:48 bigger when we get into this small print we get the three indas three indias
+28:58 all right the exploits of the Apostle Thomas Bartholomew and Matthew and each of the three indias this later concept became a standard one in the Middle Ages
+29:07 one of the three indias faced Ethiopia so here's your breakdown of the three
+29:15 indias and you are in one of them one face Ethiopia according to Pudo abdas the second fac Persia and the third
+29:23 occupi the ends of the Earth between the Ocean and the Realm of
+29:34 Darkness the ends of the Earth well Columbus you know remember they thought they were going to fall off the ends of the Earth so you're in the ends of the
+29:43 Earth to them to them you're in the ends of the Earth so the third India occupied the ends of the Earth Between the Ocean
+29:51 and the rim of Darkness the third India became especially fruitful for geographical imagination
+29:58 Eden the realm of Untold Islands California califia in which the plural
+30:06 term indias etymologically one and the same as Indies came to rest for once and for all
+30:14 so indiia or Indies prestor John of the Indies Indians they also have prestor John of the Indians I've seen it like
+30:23 that as well so and again we're talking about Ethiopia being a general term this small print right
+30:31 here says there were also were less mysterious less less mysterious more valid definitions of the three indias
+30:40 among medieval G geographers but for most Europeans even learned ones even the Smart Ones even smart
+30:49 Europeans so for most Europeans even learned ones the term covered a vast and distant region of dark skinned peoples
+30:58 [Music]
+31:00 so indiaia only covered a vast distant region of dark people dark skinned
+31:07 people culminating in a countless array of islands culminating in a countless
+31:13 array of islands in One Direction and in Ethiopia the biblical cush in the other
+31:20 so we have Islands In One Direction and then they what they're calling the biblical Kush over there in so-called Africa
+31:28 all right so you have One Direction Africa the other direction Americas both of them being indias both of them being
+31:39 Ethiopians so pres John of the three inded now let's get to this River in fact the Press John Letter May at least
+31:48 in part have Jewish roots Israelite roots and the desert that separates the mountains from the Sandy Sea the writer tells us of an underground Riv turns
+31:56 into a large river in which in abundance of precious stones precious stones is to be
+32:08 found now Beyond this River he goes on are 10 tribes of Jews
+32:17 okay okay so we got the 10 tribes all right so we have northern and southern Israel
+32:28 who though they are though they pretend to have their own kings are nevertheless our servants and
+32:37 tributaries and I ask you as the king of Judah as King David or as King
+32:45 Solomon are not the Kings or those pretending Kings of the Southern
+32:52 tribes tribute unto them do not the southern tribes the 10
+33:00 tribes pay tribute unto the king of Jerusalem the king of Judah the King
+33:09 David are nevertheless our servants and tributaries nothing more on the subject
+33:16 is said in the original version of the letter but then they have a later one which seems like it could be more of a
+33:24 hijack let's see but it is noteworthy that an embroidered virgins produced by later generations this passage is among
+33:32 the ones that underwent the greatest amplification so someone seriously amped this up later on could it be a
+33:41 hijack let's see so in 15507 there was an English version that said the weak
+
+## Chapter 6: The exiled ten tribes (33:49)
+33:49 Kings of the above passage or say or there Sanders is saying that the weak Kings of the above passage became quote
+33:58 and quote a great king of Israel whom prestor John
+34:05 concedes to be twice as strong as I am so now in the later version all right
+34:13 so in the original version these 10 tribes are paying are servants and
+34:19 paying tributary to this King David or pre in the later 1507 version there
+34:27 there's a there's a great king of Israel who they're saying pror John is is quoting as saying is twice as strong as
+34:36 he is his dominions are twice as great as all of Christendom in turkey and he had
+34:43 under him 300 Kings 4,000 princes and dukes and Earls and Barons and knights and Squires without number so it got
+34:50 amped up this was the most Amplified so now this makes prestor John look small there's somebody twice as big as him sudden
+34:59 but the funny thing is that even in the hijack they're still acknowledging that there is a great Israelite King
+35:11 here that since Columbus is is is is looking for this press John here he's bringing a Hebrew interpreter there's a river that se that separates this
+35:19 Israelite King so now this is the Israelite King that was being talked about later as the Israelite King that
+35:26 lives across the river from prestor John they're using the hijack version that's what it felt like right to say that
+35:34 there's an Israelite King who's greater than prestor John across the river what river the Sand
+35:41 River what river the sand Manan river
+35:50 right the sandy sea the Sand River all right so now this becomes you know this
+35:59 this other thing so very interesting how the plan is all right so let's go indeed it is very likely that some
+36:08 sort of identification between PR John and the king of Israel all right so we know preson is the king of Israel or
+36:17 Judah but maybe they're calling him the king of Israel and this is King David the king of Judah straight up so you have a king of Judah and the king of
+36:25 Israel right between the remote realm of Christians and final Refuge of the 10 lost tribes lies buried in various
+36:32 sources of this Legend This possibility seems very close to the surface in the early Central Asian
+36:40 version provided by Hugh of Jala with his intimations of Tartar and the king
+36:46 of the quazars only a generation after Bishop Hugh the celebrated Jewish traveler Benjamin of
+36:54 tulla describes a relationship he had heard between four of the Lost tribes in a nomadic group called kofar
+37:04 Alo to rock Kar out to rock on the Central Asian Steeps so he's talking about
+37:13 Benjamin tulla so we're going to get we're going to get into some of this tulla I've been meaning TOA so he's describing the relationship that he
+37:20 heard between four of the Lost tribes and a nomadic people called kuur on the Central Asian steeps
+37:28 the Cur alar Rock eventually were not Christians but their purported relationship with some of the Lost tries
+37:35 resembles that of prester John and could have had something to do with the making of the latter's
+37:43 Legend So this kafar to rock you know we're going to have to definitely dig on this because this author is
+37:51 saying that this seems to resemble presor John's people and they are In Cahoots with these lost tribes here
+38:01 but of course these are not just nomadic people if it's prent John's people and that you know is what we're bringing to
+38:08 the table based on our own research all right so but the most probable Jewish source for the Press
+38:15 John's letter that we know of is The Narrative of a curious figure of Jewish history elad the danite
+38:25 making his appearance toward the end of the 9th century all right all right we going let me get the rest of
+38:32 this this looks pretty good this look pretty good El at the D night man we got to dig on that all right making his appearance toward the end of the 9th
+38:40 century ELD traveled through Mesopotamia North Africa Spain s Journey with the Jewish communities in these places and telling them of astounding story that
+38:49 their rabbits rabbis and Scholars took quite seriously he said he was a member of the tribe of Dan which was now living
+38:57 with three of the Lost tribes beyond the rivers of Ethiopia Dan had left the Kingdom of Israel long before the
+39:05 conquest of the Assyrians what they're calling 722 BC all right what they're calling 722 BC
+39:14 but it had refused to participate in job Bond's revolt against Solomon's son Rabon and had gone into Exile instead
+39:22 the danites had thought at first of going to Egypt but it was forbidden them to return to the scene of their ancient
+39:32 servitude so let's just get this right quick I just want to jump right into
+39:41 Benjamin up to doua let's get into this Benjamin of tulla right quick right fast see if I
+39:50 can get this any bigger all right cool let's just get it let's just rock
+40:00 oh yeah you feel my heartbeat back there cuz something feels like it's about to go down in the investigation of
+40:09 press John man hope everybody staying hijack
+40:18 free being creative and digging on it
+
+## Chapter 7: Benjamin of Tudela's account (40:29)
+40:29 all right had to take a nice stretch cuz we're about to get busy let's go so they going to take us to Baghdad all right let's just flow with it in
+40:37 Baghdad there are about 40,000 Jews and they dwell in security and prosperity in honor under the great khif and amongst
+40:45 them are all great sages the heads of academis engaged in the study of the law
+40:53 in this city there are 10 I Dees at the head of the great Academy is the chief Rabbi R
+41:01 Samuel the son of Eli he is the head over the academy go on Goan Jacob he is
+41:09 a levite and traces his pedigree back to Moses our teacher the head of the second Academy is
+41:18 are hanania all right let me just skip ahead we're go into a couple things all right so let's go
+41:24 read and at the head of them all is Daniel the son of hisai who is
+41:32 styled our Lord the head of the Captivity of Israel he possesses a
+41:41 book again this is the itinerary of Benjamin tullah all right by Benjamin of
+41:49 tullah so they're calling the Daniel Son of his D our Lord
+41:57 the head of the Captivity of Israel he possesses a book of pedigrees he possesses a book of pedigrees going back
+42:06 as far as king as David king of Israel so we're still talking prent John we still talking
+42:13 David the Jews call him our Lord head of
+42:19 captivity okay and the muhammadans muhammadans
+42:26 call him son sadna b d and has been invested with authority
+42:34 over all the congregations of Israel at the hands of IM almumin the Lord of
+42:44 Islam let's just go I mean some of yall already are getting this I wish I had time to get out the small print I try to
+42:51 get some of it but remember we talked about these exarchs you know what I'm saying the head of Jerusalem which they're calling
+42:58 the head of captivity right but we're just talking about the kings of Jerusalem uh the first line of Exar
+43:07 which ended with heah in the year of 1040 Trace their descent from David
+43:15 through zerbel his dies all right continue somewhere but let's just go all right so for thus
+43:24 Muhammad commanded concerning him and his descendants and he granted him a seal of office over all congregations
+43:32 that dwell under his Rule and ordered that everyone whether muhammadin muhammadin or Jew or belonging to any
+43:40 other nation in his Dominion shall rise up before him the exilar and salute him and that anyone who should refuse to
+43:49 rise up should receive 100 Stripes right must be some you know lashes or something all right so after
+43:56 the fth day when he goes to pay a visit to the great khif Horsemen Gentiles as well as Jews escort
+44:04 him and Heralds Proclaim Him in Advance make way before our Lord the son of David as is due upon Him unto him the
+44:13 Arabic words
+44:15 [Music]
+44:18 being so they're just doing all this for David all right they doing all this with David he is mounted on a horse and is
+44:26 attired Robes of silk and embroidery with a large turban on his head from the turban is suspended a long white cloth
+44:35 aor with a chain upon which the cipher of Muhammad is
+44:41 engraved then he appears before the khif and kisses the hand and the khif Rises
+44:48 and places him on a throne which Muhammad had ordered to be made for him and all the muhammadan princes
+44:57 who attend the court of the Kalise rise up before him so this is during the Babylonian
+45:05 captivity now do you or do you not remember our exil Arts
+45:33 Exar David that's where we got it from and then we looked at the definition it said
+45:40 these were the heads or the kings of Jerusalem during the time of captivity in B Babylon so we got Babylon in
+45:49 Georgia all right you can trace all this back to King George you can trace all this back you what I'm saying we might get some more of it you know we've done it before
+45:57 we got the Rajah haaja we got the pandian all right Exar brother of
+46:06 Solomon father of haai H day haai wait a
+46:13 minute okay has died let's just go back right
+46:20 quick you know so we see our Exar we see how we rocking we see we're just talking about Raj her rer J II we're talking
+46:28 about Jaton emperor of soy prestor John all right we're only talking about
+46:34 prestor John and again he's being called David David David
+46:41 David you know haven't got to the bottom of what this saing means if y'all know let me know we're just talking about The
+46:48 exr Davids during the Babylon Babylonian captivity we just talked about it has
+46:56 died
+47:11 his that and at the head of them all is Daniel the son of his
+47:19 die so if Daniel is the son of his D and
+47:28 this David is father of axilar his
+47:36 die during the Babylonian captivity Daniel is the son of his
+47:48 D then that will make Daniel what according I mean you know let me I'm serfing the W with you
+47:58 the grandson of this David because this David is the father of his died and his
+48:04 D and Daniel is the son of his D I mean are we rocking on the same you know are we together with this and they
+48:12 say the estimated birth date is 1302 so if Daniel would be the grandson
+48:19 of him that's after 1302 whoa I mean
+48:27 I think I'm seeing but y'all let me know maybe I'm just going crazy you I
+48:32 mean the Jews call him our Lord head of captivity and at the head of them all is
+48:42 Daniel the son of his die who is styed our Lord the head of captivity of all
+48:51 Israel King David prestor John father of his
+48:58 died has died all right is it the same is it is it something else all right let's just go let's just
+49:05 go let us just go before I go crazy before I go
+49:14 crazy all right but again we're just talking about
+49:21 the Exar we're going to get back in this cuz as you see it gets interesting really really fast really really really
+49:28 fast let's get some more of this right quick all right all right okay
+49:37 okay let's jump back into
+49:53 it yeah this is good let me get it let me get it so he's mounting on a horse as David right and is attired in Robes of silk
+50:01 and embroidery large turban all right so we got that then he appears before the Khalif and kisses his hand the khif Rises and places him on the throne which
+50:10 Muhammad had ordered to be made for him and all the muhammadan muhammadin princes who attended the
+50:18 court of the khif rise up before him and the head of captivity is Seated on the throne opposite to the khif in compliance with the command of Muhammad
+50:27 to give effect to what is written in the law we're just talking about the law the scepter shall not depart from Judah nor
+50:36 a lawgiver from beneath his feet until he come to Shiloh and to him shall the Gathering of the people be so they're
+50:44 still recognizing the law even in Babylonian captivity interesting interesting M of
+50:52 tullah the authority of the head of the Captivity extends over all the
+50:58 communities of Shar Persia kisan and Shea
+51:06 Shea which is El Yen and diar kala and the land of Aram naram
+51:16 Mesopotamia so the authority of the head of captivity or this King David or this prester
+51:22 John extends all this place so he's still being treated as Emperor even in
+51:32 Babylonian captivity even during this time he still you know is being you know
+51:41 raised up now this is you know all right and over he still got authority over the Dwellers in the mountains of arat and
+51:49 the land of the islands that's very interesting as it ties to Georgia and these Israelites right which is a land
+51:56 surrounded by mountains and has no Outlet except by the iron gates which
+52:06 Alexander made but which were afterwards broken here are the people called Al Alani from the Allens his authority
+52:14 extends over the land of Siberia and the communities and the land of taram unto the mountains of Ash as as and the land
+52:22 of ggen and the inhabitants of which are so called called G ganian who dwell by
+52:29 the river guihan and these are the gites who follow the Christian religion or Nestor Christian
+52:37 religion further it extends to the gates of Samaran we're still talking about the
+52:44 authority The Authority that this head of captivity this exilar this King David
+52:52 had even during the Babylonian captivity when the 10 tribes were surrounded and
+53:00 encompassed by that Sabbath river that we're going to get some more out of get some more into you know I mean he's across from that and still as a king of
+53:08 Judah is a royal line now what does it say in the small
+53:15 print a nephew David became exilar a nephew David became
+53:23 Exar let's go back up the first line of Exar which extend from
+53:32 Hezekiah in the year of 1040 traced their descendant from David through zarab Babel his dies his
+53:45 dies his D pedigree was through helel who sprang from a female branch of the royal line which is interesting because
+53:54 when we get into the Raja her rajas when you follow this David sand they say he's also you know extending
+54:02 from um I think a nephew of Queen Tamar Tam Tamar so we're going to get that Tamar cuz we got that before and I told you that that's going to link right back
+54:10 in the pressor John all right okay it's all connected you know
+54:18 uh nephew David became Exar jointly with r Samuel the head of the great Academy I
+54:26 don't know exactly how that plays so if y'all know what that means head of the great Academy whose authority over all the communities in Asia became Paramount
+54:35 all the communities in Asia so now you got the you know what I'm saying those maps that show you know
+54:41 tarar or land emperor of of of you know Cham and Khan and this and all this kind
+54:48 of stuff you know that's Khan pre John Emperor you know land of pre John all that stuff became all these communities
+54:56 in Asia that's why prent John is on those Maps Samuel had only had an only daughter who was
+55:05 learned in the scriptures in the time she gave instructions through a window remaining in the house while the
+55:12 disciples were below unable to hear her okay I don't know where they're getting the office of
+55:20 exilar had not received had not recently been revived had not but re Rec been revived and
+55:28 Muhammad here referred to may have been Muhammad l mat
+55:34 Maki the khif mastan shed's predecessor mastan shed right the Allens throughout
+55:42 the Middle Ages occupi Georgia Georgia and the regions of the
+55:49 caucuses as to the iron as to the iron gates which Alexander made youu is commenting on Marco Polo text so the
+55:57 islands throughout the Middle Ages occupied Georgia how does that refer to King
+56:06 George how does that refer to the kings of Jerusalem and why are they over here and why is Columbus bringing a Hebrew
+56:13 interpreter over here looking for the great Khan Juan Khan preor
+56:20 John why is everybody looking for press John we going get into this voiding manuscript I know you see it keep popping up but remember this the
+
+## Chapter 8: The Voynich manuscript (56:27)
+56:27 manuscript that cannot be deciphered right cannot be deciphered and just right here it says the
+56:33 identification of several of the plants as new world specimens so they were identifying these
+56:42 plants in this indecipherable situation I mean they had all kind of pictures of you know people bathing
+56:52 and stuff I mean I don't know if they're in a tube these people being created and some type of tube or tunnel man I don't know what's going on here but they got
+57:00 these plants though and you know throughout you know some are linking
+57:08 this directly to the identification of several of these plants as new world this is the
+57:15 new world so they're identifying these plants in the voyant manuscript as
+57:23 American brought back to Europe by Columbus body
+57:31 bag so just in case you thought it was play play just in case you thought it was play play when we're talking about
+57:40 pressent John and we referring to you know Columbus bringing The Interpreter and all that just in case you thought it was play
+57:48 play just in case you thought it was play play hold up hold up moving too fast
+57:58 moving too fast slow down there we go just in case you thought it was play play the identification of sever the plants as new world specimens brought back to
+58:07 Europe by Columbus indicates that the manuscript could not have been written before
+58:19 1493 could not have been written before 1493 or does it simp simply
+58:28 indicate that prent John's in America man and if it happened if it if it
+58:37 didn't happen before 1493 and you know we got Scholars and researchers pointing this directly and
+58:45 saying pressor John himself did this that this is King David's code and they cannot Crack the
+58:53 Code scientific or magical text in an unidentified language and Cipher apparently based on Roman minuscule
+59:01 characteristics apparently they don't know the text is believed by some Scholars to be the work of who they're calling Roger
+59:08 Bacon Bacon since the themes of illustration seems to be representing topics known to have his interest of
+59:16 bacon all right that that's that's funny right because you know we got we got our drop right here this is the drop that uh
+59:25 it was actually deleted and someone else had copied just the page that I needed on another blog man so love to Franken
+59:32 land. Blogspot man dope so this Jaton right Jaton
+59:39 Jaron Jaron Raja har Raja Chola II Jaton emperor of so prester John the
+59:48 pandian okay
+59:50 [Music]
+59:52 Jaton so this Jaton prestor John was the legendary Jewish Christian
+1:00:02 King they won't just call him an Israelite King he has to be a Jewish Christian King Emperor called prester
+1:00:11 John so let's just call him King David So this King David all right so J Jadon was the
+1:00:19 legendary Jewish Christian King Israelite King called press John and he abdicated the throne in the 11 1174 so
+1:00:28 he abandoned this throne in 1176 78 in favor of his brother so that
+1:00:36 he could become a what they're calling Christian hermit monk but I like that term monk because
+1:00:44 then uh we have to think about monk Mounds chalula monk
+1:00:51 Mounds think about the monk mounds and think about what they're calling a Hermit Monk and how he left his throne to become a
+1:01:00 monk he was famous for his beautiful gardens and wrote a book on plants in
+1:01:07 hebreo georan oian
+1:01:14 language Georgian oian language
+1:01:26 Allens the Allens throughout the Middle Ages occupied Georgia
+1:01:34 Georgia exilarch David King David of Babylon during the Babylonian captivity
+1:01:41 Exar during the Babylonian captivity and
+1:01:44 [Music]
+1:01:47 Georgia he was famous for his beautiful gardens and wrote a book of plants on plants in the hebreo Hebrew Jo
+1:01:57 Orin oian language of his family this book is today called the voic manuscript body
+1:02:06 bad so this ain't no Robert bacon doing this this is 12th century
+1:02:13 work and if it wasn't 12th century if it was after the 1400s if it was in the 1500s
+1:02:19 man man then you got a King David or a lineage of King David in the 1500s
+1:02:27 Fully Alive and that is the kingdom your kingdom they took down Jaton married his
+1:02:33 first wife the gavet lady of the davidic house Hannah the daughter of the Babylonian Exar his
+1:02:42 died the fifth then jedon Mar secondly to a
+1:02:48 pandian Indian princess David laon was their eldest son
+1:02:56 David slaon was their eldest son all right so this David slaon is
+1:03:02 David slaon the six so which David lost you know what I'm saying one of them is their oldest son but you see we're all
+1:03:11 talking about the same family here all we got to do is put this in in order separate this David the 6 from
+1:03:19 David the fourth and second and the first and this is Roger her Roger thei Jaton pressor John
+1:03:27 father of has di the six of Babylon okay so you see how it's all coming together here now I want to get back to where I
+
+## Chapter 9: Georgian and Russian ties (1:03:36)
+1:03:36 was before I get too far out all right so let's just keep going right here with the Benjamin of Tula
+1:03:46 tulla all right further it extends to the gates of Sam sorry so we're still talking about you know all the extent of this uh
+1:03:55 David's kingdom here let me skip down remember Alexander how we connected this Alexander so
+1:04:03 you're going to keep hearing about Alexander's Expeditions Benjamin and Marco Polo both record the general belief current at the
+1:04:12 time of the path of Durban was traversed by Alexander it is still called
+1:04:18 Turkish deise Capi or the iron gate and the Persians designated Sadi is Dar the
+1:04:26 rampart of Alexander and again we have sources calling prester John Alexander as well again another title proves
+1:04:35 conclusively that the path through which Alexander's Army marched when pursuing Darius after the battle of arella could
+1:04:43 not have been at Durban Aran the historian of Alexander's Expeditions writes that this past was one day Journey from rages all right so they
+1:04:52 going go into that go to that go to that
+1:05:00 now in Baghdad here we go there are 28 Jewish synagogues they say all right situated either in the city itself or
+1:05:09 alar in the other side of the tigis for the river divides the Metropolis into two parts the great synagogue the head
+1:05:18 of the Captivity all King David has Columns of marble and various colors overlaid with silver and gold and these columns are
+1:05:26 sentences of the Psalms and golden letters and in front of the Ark are
+1:05:33 about 10 steps of marble on the topmost step are the seats of the head of the
+1:05:39 Captivity and the princess princes of the House of David the House of David
+1:05:47 the House of David leangle de simplified by the Portuguese to David Moors and absans
+1:05:57 call him prestor John Young David like his namesake and alleged ancestor young David we're just talking
+1:06:06 about David House of David the city of Bagdad is 20 mi in
+1:06:13 circumference situated in a Land of Psalms of Palms Gardens and Plantation plantations plants Gardens
+1:06:23 he's known for Gardens and plants this says he's known he wrote a book this
+1:06:29 Jaton all right prester John wrote a book wrote a book man on plants in hebo
+1:06:37 Georgian oian language plants Gardens plants and Gardens I can't make this up man all
+1:06:45 right I did not play or plan this I just pull some links up and we rock situated in the land of of Palms Gardens and
+1:06:53 plantations the like of which is not to be found in the whole land of shanal right no there there's no land like PR
+1:07:01 John's land people come neither with merchandise from all lands wise men live there wise men nestoris nestorian wise
+1:07:10 Kings renowned for wise Council Old Kings renowned for renowned famous for wise Council philosophers who
+1:07:18 know all manner of wisdom wisdom man man man man
+1:07:29 man come on let's tie this together y'all this is part 18 of the investigation all this is coming together we bringing all the old links
+1:07:36 out we taking it home taking it home taking it to the house n store nestorian Christian right
+1:07:44 nestoris name for Old King Renown for wise
+1:07:52 counsel so when they called King David a nestorian
+1:07:58 Christian or when they call him a uh you know what was that a Jewish
+1:08:08 Christian we're only talking about the Old Kings renowned for their wisdom their wisdom their
+1:08:17 wisdom wise men live their philosophers who know all manners of wisdom and magicians expert in all manners of
+1:08:25 witchcraft grab Enoch let's go D is said all right all all right so let's stop right there
+1:08:33 let's that right there now let's go back in this link all right so we're just talking back to the voic manuscript let's take
+1:08:40 it back let's take it back David sain so we're talking about
+1:08:49 David sing Exar David sing Babylon in Georgia Babylonian
+1:08:58 captivity I'm glad I found this link man so put it in y'all take it print it out man this thing might disappear like the
+1:09:05 other one let's Dodge the hijack they're going to bring up the kazars and that's just you know we're going to see how
+1:09:11 that fits into our our gr game let's go one of the greatest regnant regnant
+1:09:18 Queens of Georgia was known as Queen Tamar now this is the queen this is the the the female line that they were
+1:09:26 saying he um that this uh King you know is coming out of what you know whatever they're
+1:09:33 calling it so you know we'll see how this ties into to the actual King David or the descendant of David uh one of the
+1:09:41 great region or regnant Queens of Georgia was known as Queen Tamor or Tamara the great of
+1:09:48 Georgia I knew about this queen since I was a small boy as my sister was called tomorrow so this is the this is the
+1:09:56 researcher talking all right now Queen tomorrow belonged to the B bag
+1:10:03 red Dynasty that claimed to be of the descent from King
+1:10:10 David Queen Tamar was married to a very interesting historical figure called David slin who was the king of
+1:10:22 otia or elenia when he married tomor very interesting historical figure
+1:10:32 David sloin who was king of oia or elenia when he married tomorrow oia
+1:10:44 oia this voic manuscript was written in hebreo Georgian oan
+1:10:52 language Alan Allan Georgia all right in my research my
+1:11:01 researches um was to discover a very interesting origin of David sing David sain was the grandson of the edian king
+1:11:10 Aton baruni who was a son of Prince David of
+1:11:17 Georgia who fled with his father to oia after the failure of his father Prince Demetrius
+1:11:28 to take the Throne of Georgia Prince Demetrius father King George King George
+1:11:35 Georgie gorgin the first of Georgia so King George is the first of
+1:11:42 Georgia was also the ancestor of Queen Tamora George I first was the son of barrat III who was the grandson of
+1:11:51 another Tamar broken tuni who was a daughter of broke out the second of Carl
+1:11:57 Cartley they're saying in 976 and ab kazia ab kazia and remsi of
+1:12:09 Armenia sister of Asha the second the third as I have written elsewhere all right so this person is digging up some
+1:12:17 drop all these names for us to dig on uh you know take your pick and go there cuz you will find drop at this
+1:12:26 point for show for historians have confused brro II with his grandson brr III the son of empress Judith and
+1:12:34 georgius Su when gurgen brat II's natural father died in 2008 it was the
+1:12:44 grandson brat III who became the king of all Georgia and his grandfather brat II died soon after now
+1:12:54 when we talk Georg remember my people we're only talking Russia remember we're just talking about
+1:13:02 the Russian truth the Russian truth we're just talking about Roose R
+1:13:10 Us and we talk Roose remember remember we're talking about the land of Roose so when we
+1:13:19 talking about the kings of Georgia we're talking about the land of Roose this is the pick continuation these are
+1:13:29 Roose it shows that the Roose were part and parcel with the Franks in forming the Knights Templars whoa so these same
+1:13:38 Roost that's none other than and ruse and ruse Roose Clan
+1:13:47 Ross princess Tamar from these Offspring come Kings M micius and Princess scottia of EG
+1:13:55 Egypt remember scottia is where Scotland's coming from and she was the pharaoh's daughter that married
+1:14:03 Moshe King Heron and Princess Tamar
+1:14:08 Tamar Tamar All Right Tamor the great Tamor now they say Mary kesar King David
+1:14:19 so I don't know how they're you know putting this Kazar in there I don't know if we're trying to say that the original Kar are not the Kars we thinking of the
+1:14:28 kar or what hijack they're putting in there so that's to be you know determined you know what I'm saying in
+1:14:34 our research but we're talking toor we're linking toor all right all right all right with
+1:14:43 this Ross Ross Ross and Ross Alexander the
+1:14:49 Great all connected to the same Ross Kings of Georgia prestor John and that's
+1:14:56 why they called him Alexander lady Andros of cleano Andrea
+1:15:05 of the ancient and Noble House of Andrew Andreas with the calling balam Egypt Greek Iberian
+1:15:15 Hebrews whose family named The Andrews Island Greece Andrea Greek towns British
+1:15:22 aisle of man Andrew Island California in andrw Islands Bahamas is a relative of
+1:15:28 magas Alex Andros who is Alexander the Great Alexander the Great is an
+1:15:37 Andrew and so is pror John as it relates
+1:15:46 to princess Tamar and these six Kings which is Vikings Vikings is six Kings hick those
+1:15:55 kings Shepherd Kings look at your royalty people this is Roose and this is
+1:16:05 Georgia and the house of Andrea is from the race of St Andrew and the Kindred of the kings of
+1:16:13 Jerusalem bang and that like our last lesson you know what I mean we're only talking about the pics we're only talking about
+
+## Chapter 10: Lineage and royal descent (1:16:22)
+1:16:22 the pics so we're only talking about tomorrow
+1:16:30 right so you got Prince David of Georgia fled with his father to O after the failure of his father all right so we got
+1:16:38 that so this brti princess Tamar Mary with their saying Kazar King David of Taman and their son
+1:16:47 Georg zenobius who was also the king of the quazar how does this connect what does
+1:16:55 it mean are they kesar is this a different kesar just like we got realize that pre John is the Emperor
+1:17:04 ruler of these carriots carriots sect that's also being hidden as you
+1:17:11 know as King David and they're calling them Mongol cuz they're whooping up on all the you know King Darius and Persia and all that
+1:17:18 so King David of Taman was a grandson of kesar Kagan and King Aaron his daughter
+1:17:25 princess Zenobia princess Zenobia married the chief of Prince man of one
+1:17:32 of the Kazar ethnic or Clan groups and that's where it gets
+1:17:39 interesting with this Kar so princess xenobia married the chief or Prince Manny of one of the
+1:17:47 Kazar ethnic or Clan groups try all right that came from the
+1:17:54 the Siberian homeland of the cumans all right they were the descendants of the king check it they were the descendants
+1:18:04 of King Hosea the last king of Israel so is there something else to
+1:18:12 this ksr situation that we don't know about or they just just pulling this out they ask maybe I don't
+1:18:21 know you tell me and his Warrior Horsemen of the tribe of manasse who fled into the East and eventually established a manasi
+1:18:30 manite kingdom north of China China plays we going to get back
+1:18:38 into China then they want to put a happle group on it R1 a Z93 all right so David sain was also a cousin of
+1:18:48 Queen toor all right Tamor tomorrow we're just talking about from these
+1:18:56 Offspring come you know these these princes and kings and King Herman and princes tomorrow and all that so it's
+1:19:05 coming straight out of this you know the same family lost
+1:19:13 tribes all connected my people all connected let's get back into our rajer Roger trollers all right so according to
+1:19:22 uh the Georgian Chronicles all right all right Bird duon so all right let me get that back
+1:19:30 David sain was also a cousin of Queen Tamar through her oian mother beruk KH beru
+1:19:38 Khan according to the Georgia Chronicles Ban's father was kudan king of edia and
+1:19:46 her mother gun duuk Dua was a daughter of a Jewish Ethiopian princess Jewish
+1:19:55 Ethiopian princess or Israelite princess all right and the bantine and ambassador to
+1:20:03 Jerusalem and andronicus korus ducas doing my best King Aton was
+1:20:12 married to an Indian princess all right whose father just from the Indies or indiia just just preor John's people
+1:20:20 same thing whose father was a cholen emperor of three Indi Chola Chola
+1:20:27 Chola Rajah haraj Chola II Jadon emperor of so
+1:20:35 Salan prestor John pandian cholen Empire of the three
+1:20:43 Indians which we just got we're in the furthest India at the ends of the Earth their son Prince
+1:20:50 Jadon which they say Yan which is John pror John was to reign as trollen
+1:20:59 Emperor Raja Rajah tra II King atan also had an interesting
+1:21:06 religious background as his father Prince David was a Christian which I guarantee they mean
+1:21:14 nestorian Christian Nestor Christian Old King renowned for wise councel
+1:21:22 nestorian nestorian Christian all right and his mother a oian Jewish lady
+1:21:31 or a Hebrew Israelite HEB Jeron was the legendary Jewish
+1:21:39 Christian King Emperor called prestor John so we just got that so he just got how he just broke down in the forite
+1:21:46 manuscript now Jadon married his first wife uh goret Lady of the davidic house Hannah the daughter of the Babylonian
+1:21:53 Exar his di the fifth Jaton married secondly to the pan panan princess David panan princess David slin was their
+1:22:02 eldest son and the youngest brothers and his youngest Brothers Solomon and Hannon were the Jewish Kings of tahama and
+1:22:10 talas mentioned by Benjamin of tulla we just got that and his travelog of the
+1:22:17 first time his half brother by his father's second wife vicar pandian
+1:22:25 the king of pandan in India so again we got these pandan
+1:22:32 tribes the pans all right the cholas the pans we got a little bit of that but I definitely want to dig deeper
+1:22:41 and you know what I'm saying when it comes to this itinerary let me just do it like
+1:22:51 this let me do it from the top all right we're getting there you know
+1:22:58 this is prent John so you know we got to uppercut this thing we're getting close to our Dismount though so you know put
+1:23:05 on your uh rain boots and get ready for this drop if you know what I mean let me get my battery charged up so
+1:23:13 we don't got no excuses this time okay all right good good
+1:23:25 ah yeah oh yeah all right so this author had before mention this
+1:23:33 uh what they call a nomadic
+1:23:46 group it was either in this one or another text but yeah let's let's just get it right quick
+
+## Chapter 11: The river Euphrates in America (1:23:55)
+1:23:55 so yeah we'll get back into this but I just want to pull it up right quick this is in Benjamin tulla this is the tribe that you know was referred to as you
+1:24:04 know might be of a relation to this PR John I want to see where I got that out of so we
+1:24:14 got got so many links up man there we go the kafar AL Tariq
+1:24:25 eventually were not Christians but their purported relationship with some of the Lost tribes resembles that of Prest John
+1:24:33 and could have had something to do with the making of the latter's Legend all
+1:24:41 right so Ronald Sanders is connecting this group of what they're calling Nomads to the kingdom of press
+1:24:50 John and uh Benjamin tou goes into it a
+1:24:57 little bit let's get this page right
+1:25:06 here let's go
+1:25:17 back all right now it was time for the ripening of the fruit and they ate and cons consumed everything no man came forth to
+1:25:26 them but on the mountains they saw cities and many Towers then the king commanded two of
+1:25:33 his servants to go and inquire of the people who lived in the mountains okay here we go and to cross
+1:25:42 the river either in boats or by swimming and so they searched and found a large bridge on which there were three towers
+1:25:50 but the gates of the bridge was locked and on the other side of the bridge was a great City then they shouted in the
+1:25:58 front of the bridge till a man came forth and asked them what they wanted and who they were so they kept shouting
+1:26:05 at this bridge trying to find the people who live in the mountain that cross this River somebody finally came out and said who are you but they did not understand
+1:26:13 him till an interpreter came who underst still their language hm I wonder what language this is since Columbus is bringing Hebrew
+1:26:21 interpreters and when they asked him they said we are the Servants of the King of Persia okay and we have come to
+1:26:29 ask who you are and whom you serve to which the other replied we are Jews and we have no King and no Gentile
+1:26:39 Prince but a Jewish Prince rules over us then they question him with regard to
+1:26:47 the infidels the sons of goose of the kafar AL TQ trra and he answered truly
+1:26:55 they are in League with us and he who seeks to do them harm seeks our harm then they went their way
+1:27:04 and told the King of Persia who was much alarmed so this King of Persia had beef with these this group already and he's
+1:27:13 asking you know I'm saying these these Jews you know I'm saying the these the these Jews is letting them know these Israelites is telling them that they
+1:27:20 have an alliance with them but clearly they had issues with how they
+1:27:28 were already being dealt with by this particular group and as you know prent John was Notorious for dealing with these Persians and you know
+1:27:37 any of these uh any other these forces you know what I'm saying so-called Muslim forces so and on a certain day
+1:27:45 the Jews asked him to join combat with them but he answered I am not come to fight you but the kafar Alara
+1:27:55 all right so the Persian just wanted to fight these guys my enemy so this was enemies of the
+1:28:03 Persians and if you fight against me I will avenge On You by killing all the Jews in my Empire so if y'all Jews fight
+1:28:11 against me to get to these people I'mma kill all the Jews in in Persia Babylon how important were these people
+1:28:21 who are these people I know that you are stronger than I am in this place and my Army has come out of this Great
+1:28:28 Wilderness starving and a thirst deal kindly with me and do not fight against me but leave me to engage the kafar
+1:28:37 alarra my enemy and sell me also the provisions which I require for myself and my Army the Jews then took counsel
+1:28:46 together and resolved to Pro propitiate the King on account of the Jews who were in Exile in his Empire so
+1:28:54 they went with it so that their people don't get slaughtered in in Persia the king entered their land with his army
+1:29:03 and stayed there 15 days and then showed him much and they showed him much honor and also sent a dispatch to the cfar
+1:29:10 Tariq their allies reporting the matter to them so they took him in but they still told the told the homies about it
+1:29:16 right thereupon the ladder occupied the mountain passes and force with a large army composed of all those who dwelt in
+1:29:26 the desert and when the King of Persia went forth to fight with them they placed themselves in battle array against them the cfor alar Army was
+1:29:33 Victorious and slew many of the Persian hosts sounds like press John Ain there and the King of Persia fled with only a
+1:29:42 few followers in his C in his country all right so look at this it
+1:29:49 says the incidents here in the small print let me get it bigger about to make our Dismount the incidents here related
+1:29:57 are fully gone into by Dr nabir in the third of his valuable articles where are
+1:30:05 the 10 tribes there can be little doubt that the cfer alterat a people belonging to the tartar
+1:30:12 stop right pressor John King of the abinal you know king of the tartars king
+1:30:21 of all that he ruled the tartars he ruled all that so belonging to the tardar stock are identical with the
+1:30:29 so-called subjects of prester John bang my people I'm reading this for the
+1:30:37 absolute first time so I'm kind of excited that's pretty that's pretty cool I did not expect to just run right into
+1:30:43 the link between kafar Alara and pre John N that's though of whom so much was
+1:30:51 heard in the Middle Ages they defeated jar in the year 1141 this was however more than 15 years
+1:30:59 prior to Benjamin's visit to to judg them from the above passage where the allies of the Jews are
+1:31:06 described as infidels the sons of goose of the Kfar to rock Benjamin seems to be to confound the the GES with the
+1:31:15 tarar oh man hold up hello with the tarar hordes now the
+1:31:22 gooes belong to the sedr Clans or tribes sedr Clans who had become muhammadans
+1:31:30 more than 100 years before so they converted over to Islam as many of us did at that time and now and as such
+1:31:38 Benjamin would never have styled them infidels these kaho's waged war with
+1:31:46 sjar 1153 when he was significantly defeated and eventually made prisoner it is in this battle that Benjamin must
+1:31:54 have been reference all right all right all right all right all right all all all right all right so we just talking he said this confer Al Tariq a people of
+1:32:03 Tarter stock socalled are identified with the so-called subjects of prester John right there in our face right there
+1:32:11 in our face let's go let's go so we got this voic manuscript written right by preon John
+1:32:19 we're getting this Roger her Roger cholas we see it right here the identification of several of the plants as new world specimens brought back to
+1:32:28 Europe by Columbus indicates the manuscript could not have been written before
+1:32:35 1493 you know I mean I don't see that as conclusive evidence of that I just see as conclusive evidence that this manuscript has to do with the new world
+1:32:43 or old world or the Americas and that's what we really need to know what we really got to know but
+1:32:52 great information on that c far out to rap to rock somebody please dig somewh up on that maybe this will be a good place to
+1:33:01 make a Dismount here I think we got about 10 minutes all right so I want to get a piece of this am man and
+1:33:08 then you know I wanted to get deep into this San Bard man and get into this Exile
+1:33:15 man and remember when we talk you Freds and you say oh man America America what you talking about it's the old world yy
+1:33:23 yada y you know what I'm saying when you start yada yada it don't take much to dig up on it
+1:33:32 and understand that you know these captions man these old
+1:33:39 1700 captions advertisements 1,700 does not exist anywhere in the world it has been captured with great
+1:33:47 difficulty and cost in the river Euphrates in America the river Euphrates in
+1:33:54 [Music]
+1:33:56 America look this is their depiction of it these are these tapier animals that you know this was that this is what they
+1:34:03 were you know putting down and sending back to Europe when they were here and they were on the river Euphrates in
+1:34:10 America rather he paints a colorful Gorge gche of several tapers grazing peacefully in the waters of what is
+1:34:18 undoubtedly meant to be the river Euphrates river in America that is undoubtedly meant to be the Euphrates
+1:34:25 river in America and we're only talking about the land of PR joh now let's make a do our best to make
+
+## Chapter 12: Final reflections and summary (1:34:34)
+1:34:34 a double this Mount do it like this let do it like this do it like this all right let's
+1:34:42 jump right into it so we just talking about uh this is from aor shahan a prolific writer
+1:34:51 histori historian educator and embarked on the greatest journey of his life following the footsteps of the 10 lost tribes the ensuing Voyage culminated in
+1:35:01 a book elal San toward the San which is half a history half a history of tribes and
+1:35:09 half a travelog for the shahan had a deeply personal impetus as he explained
+1:35:17 all right so he's going to go into you know let's just get it I was 8 years old 1940s when a teacher traditional Jewish
+1:35:26 school told us with a trembling voice about the Exile of 10 tribes Reuben Simon Zebulon yakar danad Asher neptali
+1:35:35 ephra Manassa by the kings of Assyria and their cruel soldiers he describe the formidable River they crossed in their
+1:35:42 wanderings to San and the fearful fearsome mountains of Darkness behind which they disappeared he told us about
+1:35:50 the great country where they had a life of freedom and liberty the command bers of their armies alert and ready their swords sparkling and their Legions
+1:35:58 ordered in columns behind their banners and flags all right all right
+1:36:05 right that very day shahan and two younger friends Melle and leel set out themselves in
+1:36:13 search of the 10 tribes that decided that nearly that nearby the the ne or
+1:36:20 deny River was in fact the samon so look up this Den river right they undertook
+1:36:27 to leave karov but never got to cross even the limits of its Jewish quarter all right some some large black dog
+1:36:36 scared him off where I want to get to I'm going to go right to it all right all right all right
+1:36:59 okay so we're back into the Benjamin of tadah all right so a lot of people reference this Benjamin of tulla the
+1:37:06 famous Jewish traveler Benjamin of tulla came close or so he thought to finding
+1:37:12 the tribe somewhere in Asia the 17th century Jesuit missionary and Scholar
+1:37:20 Diego Andres Roa and in 16007 to 1688 that was his uh term was certain that
+1:37:29 the tribes were in south of America Body Bag Man so the 17th century
+1:37:40 Jesuit missionary and Scholar Diego Andreas Roka all right lived in the 1600s was
+1:37:47 certain that the tribes the Lost tribes were in South
+1:37:56 America the Irish nobleman Lord Edward Kingsboro all right 1795 1837 lost his
+1:38:05 fortune looking for them in pre-colombian Mexican art he died age 42 in Dublin de deis
+1:38:13 prison but he's his passion left us with a codex of meso American Art in nine massive volumes the Scots missionary
+1:38:21 Nicholas McLoud spent decades in Japan and Korea searching for the true Israelites and all that all that all right let's get to this
+1:38:30 uh man wish oh they skip pages on us man they be skipping pages on us
+1:38:36 [Music]
+1:38:43 sometime oh man I really want to get that fine print all right but y'all see it right here all right so we're going to keep going so the famous Jewish
+1:38:51 traveler Benjamin tullan came close they said but Diego Andreas Roa was certain
+1:38:58 that the tribes were in South America and again we have the Euphrates river in
+1:39:05 South America in America with Columbus at the Orono river running out of South America was connected to the terrestrial
+1:39:14 Paradise all right now when we're talking about this uh
+1:39:23 what and where is the saman the turn saman the heiz Distortion version of Sabbath so it was a Sabbath river that
+1:39:32 returned into Hebrew text appears in conjunction with the 10 lost tribes with striking frequency in Jewish folklore
+1:39:40 and Imagination as avidor Shan's testimony powerfully attest same person San plays the role of
+1:39:49 azareth this is for teach me to be Priestly man love to teach I know you going to have a fi day with this one this is our Dismount right here
+1:39:58 people according to Jewish folklore and Imagination as ADV door shahan's testimony powerfully attests sabatyan
+1:40:06 the Sabbath River plays the role of azareth the place that must be reached
+1:40:13 found and crossed at some point the Euphrates the Euphrates the Euphrates
+1:40:20 river in America at some point the Euphrates ceased to be simply the Euphrates and became instead as it
+1:40:30 sneaked into edc's Vision simply the river the
+1:40:37 river so the Euphrates then became an Ed's Vision just simply the river all right we're
+1:40:45 just talking about the role of azer the cedar the cedar the place of Cedar the
+1:40:53 place of reads also clear is that Josephus Josephus is beyond Euphrates look that
+1:40:59 up Beyond Euphrates by Josephus refers not so much to the actual river Euphrates instead itself but to a larger
+1:41:08 and on ontologically deeper place than the actual terrain on the river's far
+1:41:16 Fairbanks far BS just as the 10 tribes place of Exile becomes ever more removed
+1:41:23 the the literal marker that initially separated it takes on a more elaborate significance the samon yach becomes the
+1:41:31 river mentioned in ezis which God the Creator he he halted when the 10 tribes crossed
+1:41:40 over which he will break into seven channels when they come back whoa the
+1:41:47 saman marks the edge of the world naier Apple comments that but the river itself is as mysterious as the
+1:41:55 existence of the 10 tribes it would be lost time to trouble ourselves with the identification of the stream but the
+1:42:04 saan like azareth has allowed for Endless speculation virtually every river on Earth from Yang XI to the
+1:42:13 Amazon has at some point been identified as the real
+1:42:19 San Sam Yan appears at times as a river and others simply as a place name so it
+1:42:27 could be a river or a place name as aith simply there is ambiguity about its function with regard to the 10 tribes
+1:42:36 Exile in some passages we read that the tribes were exiled Beyond San and others we find them exiled to San a third
+1:42:44 instance uh posits that one Exile went beyond Sam while another went to it a
+1:42:51 local a locative s Mana appears in many passages in rabic literature when s Mana
+1:42:58 not only the River separate separating the 10 tribes from the rest of the world but also the site to which they were
+1:43:07 exiled the site to which they were exiled the rabic literature the latter mistress in particular speaks explicitly
+1:43:15 of saman as a place of concealment and separation concealment and protection this is true not only for the 10 lost
+1:43:22 tribes the first group to be admitted to S but also for all sorts of people who are concealed and remained in a
+1:43:30 protected State this has been part 18 of the
+1:43:38 investigation of your brother my brother your Elder my Elder preor John also known
+1:43:47 as King David Rajah Raja Chola II Jaton emperor of soy prestor John the
+1:43:56 pandan we're only talking about lead Dango De le nango de the
+1:44:04 Young Ruler David but by the mois and abans called
+1:44:11 Emperor I love y'all stay up suit up and choose up and stay hijack free your day
+--- END OF TRANSCRIPT ---

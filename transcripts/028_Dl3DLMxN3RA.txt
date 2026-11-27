@@ -2,12 +2,442 @@ n: 28
 title: khandrop 2019 | Prester John pt. 27 | Arthfael (Arthur) and Myrrdin (Merlin), King David and Moses
 video_id: Dl3DLMxN3RA
 url: https://www.youtube.com/watch?v=Dl3DLMxN3RA
-duration_seconds: 3125
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 3125 (0:52:05)
+published: Oct 16, 2019
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 4968
+likes_at_capture: 234
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-27 ~03:27-03:44 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 386 (377 verified from the saved panel PDF + 9 from the live-panel tail read, 2026-11-27 ~03:27-03:44 PST; single browser run, last segment not independently corroborated)
+first_segment: 0:02
+last_segment: 51:59
+fetched_date: 2026-11-27
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- BUILDER MIS-PARSE FIXED 2026-11-27: the panel print broke the 9:41 segment across a page boundary and the continuation line began with the spoken time '7:00 o'clock Pacific'; the builder had read it as a separate segment at 7:00. Merged back into 9:41 ('...catching every Sunday 7:00 o'clock Pacific man you know'). Segment total 387 -> 386 (PDF-region 378 -> 377). A scan of #026/#027/#028 for segments whose timestamp + first words form a spoken time expression found only this one, so #026 and #027 are clean of this error class.
+- CAPTION GAP (panel's own record, carried as a timestamp jump, nothing invented): 25:14 -> 25:35 (21s) with no segment in the PDF or the tail read.
+- Skip-navigation repair 2026-11-27: 3 panel lines cleaned — YouTube 'Skip navigation' UI tokens stripped, 3 merged segments split, 0 segment(s) whose text the panel print did not render (every split segment's text was present in the print). Split direction per line: text after 'Skip' goes to the following bare timestamp (same-layout precedent #012 1:45:32); #028 10:55 (~310 wpm), 14:50 (~403 wpm) and 39:59 (~263 wpm) fail a speech-rate test if kept whole. Known limit: the raw layout alone does not discriminate split direction — see PROGRESS.md 2026-11-27.
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/028_Dl3DLMxN3RA.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 9 segments 50:55-51:59 from the live-panel tail read (same browser run as the PDF, 2026-11-27 ~03:27-03:44 PST). Tail text verified against the PDF-verified overlap (from 47:09): 28/29 exact matches — the largest overlap region yet (this 52-minute video's panel print runs to 50:46, so only 9 segments lie past the cutoff). The 1 diff is SUBSTANTIVE: at 48:09 the PDF print gives the fuller text ('...but I've never got a Dodge a hijacking three two one dr.') while the live tail read gives the shorter '...but I'. The PDF governs for the overlap region; the tail text is used ONLY for segments after the PDF cutoff. Seam 50:46-50:55: one segment may exist in the gap; not invented. Last segment 51:59 'praise are created by what diatribe nation' is cut off mid-sentence as shown in the panel; not completed. Last segment NOT independently corroborated by a second browser run.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button is NOT a reliable caption check; the transcript panel is the source of truth.
+- The browser task quoted no segment count (the panel displays none); its first segment (0:02) and last segment (51:59) match this file. The panel print renders only the first ~770 segments, so the tail was captured separately as verbatim text. Counts above are from the PDF + tail.
+- CHAPTERS: the panel notes these chapters are auto-generated. DURATION: the player showed 52:04 vs the playlist's 52:05 (1s difference, the usual rounding). CC BUTTON NOTE CORRECTED: the builder's boilerplate said the player CC button read 'Subtitles/closed captions unavailable' on this video; the browser report for this run only says the CC button was ignored throughout and establishes no such reading for this video. The claim is removed. The CC button is NOT a reliable caption check in general; the transcript panel is the source of truth.
+
+
+## Chapter 1: Introduction to King Arthur (0:02)
+0:02 fair USand a caboose ball drop nation with it do I just want to fall back enjoy a little you know it's a couple little scenes at this movie it's a
+0:11 youtube it's one of those youtube free movies you know man so you can watch the movie for free on YouTube and it's good quality I'll leave the link below you
+0:19 know just just just just for the heck of it even though it's a youtube free movie you know we should we got to put out this fear use business you know fair use
+0:28 in your caboose bone it's all good we're just doing a little bit of criticizing a little bit of teaching you know a little bit of reporting you know
+0:37 I don't know scholarship you know I'm talking about so uh yeah man fair you seen your caboose Bo I want to dig on it
+0:43 man I want to dig on it man I'm a leading link you know me right below and
+0:51 you can dig on it yourself this is author and Merlin and I'm gonna see if you catch it i'ma see if you catch it right away you know there's a connection
+0:59 that we been connecting and is you know been making more and more sense obviously you got the King Arthur
+
+## Chapter 2: Geoffrey of Monmouth critique (1:07)
+1:07 Prestage on connection that we've you know left to tie battle she dropped this incredible PDF she did it herself is
+1:14 beautiful it isn't a drop live bearing but if you have a hard time fighting hit me up and I'll make sure you get it but
+1:21 uh this has a lot of great drop around Prestage on a lot original sources in the 1200 especially what the connection with Genghis Khan Genghis Khan also
+1:30 called himself King David also called himself Prestidge on after the you know war with Preston and Genghis Khan around
+1:40 1202 1203 right around the mid 1200 you got King David of India and all that all that his Genghis Khan you did so he
+1:48 stole the car he stole the priesthood now whistles King gone to business about this is in a book Prestage on alleged
+1:55 sources cost about $100 I think if you want to get it no it says but there was
+2:02 another relatively new school of British history quote-unquote handed by writers like John free of momment which created
+2:10 a false genealogy of Kingston line of a certain king author so with
+2:18 these scholars today they want to making on third you know this real figure but in reality they're fake historians
+2:26 creating a fake quote-unquote history that created a fake genealogy of kings through the line of King Arthur now is
+2:35 King Arthur fake or see a reflection a duplication of another priest king so
+2:45 you have Camelot which is a reflection of cuddle a loose curl a loose means promised land you dig you dig these
+
+## Chapter 3: Merlin, Moses, and David (2:53)
+2:53 histories were to be abhorred for their obvious falsehoods so when we're watching movie like King Arthur yeah you
+3:02 got the mythological perspective but you also got a foundational legend it's be reflected of something of someone and
+3:10 when you check out Merlin love to the Templar man loved it so many of you in drop nation have been connected Merlin
+3:17 with Moses and you got this wizard Merlin who's really a reflection of most che-hoo they would also call it a wizard
+3:24 they would also call a wizard he's turning his staff into dragons he would also be called a wizard
+3:30 so Merlin is Moses author is King David or let's get it right here these
+3:38 histories were to be up horn for their obvious falsehood according to William it was a historians duty William saying to prevent the spread of such fallacious
+3:47 nonsense being propagated by the likes of John for your man who had an uncontrolled passion for lying Geoffrey's methodology or methodology
+3:56 was also suspected for in writing his history all he was doing was taking up the infantile stories of British
+4:05 folklore adding them considerably from his own imagination and cloaking them
+4:11 reflections duplications cloaking them with the Honorable title of history by
+4:19 embellishing them in Latin tongue at the end of the lengthy refutation of Joffrey and his new school of all fairy and
+4:26 history so they had this category called all therian right history now who is it
+4:34 really talking about William posed the following question is he dreaming of another world containing infantile
+4:41 kingdoms where's the reflection coming from where's the duplication was the origin of this duplication right so is
+4:50 he dreaming of another world containing infant infinite kingdoms infinite kingdoms in which those things which he
+4:59 recounted earlier actually happened did this stuff really occur is there a foundational legend to this this is a
+5:08 question that must also be asked of the Prester John Legend this figure of
+5:16 Prestage on a Christian priest dies to hijack you're talking to Israelite
+5:22 Israel out Israelite car hot car you dig it we're talking about a copper color
+5:30 time king of the indians man king of the indians man priest chief however you want to break it down I'm talking to Z
+5:39 Keo 30 folk Ezekiel 37 one Shepherd you're talking David Prestidge ah you're
+5:48 talking Arthur you're talking President John you're talking King David so when you reach so we watch something like author and Merlin you're talking David
+5:56 and Moses now that they have rocked contemporary ously you help saying could they have been rocking contemporaneous
+
+## Chapter 4: Prester John legend (6:04)
+6:04 at the same time we dodged a hijack of the timelines you put it together and it's possible especially when you got a
+6:13 fountain of youth especially when you got a fountain of youth it's very possible that most shake and a day we
+6:19 could be rocking contemporaries at the same time this is a question that must be asked also as for the press the John
+6:29 Legend to figure Prestidge on a priest and king a priest and king who ruled over a marvelous oriental Empire
+6:39 and they're calling you the oriental in the Far East in the land of untold islands held a firm grip on the Middle
+6:46 Ages so Prestidge on this priest King held a firm grip on the Middle Ages
+6:53 that will tell us not to investigate the energy of you that held a firm grip when
+7:02 they're talking Dark Ages when the talking medieval times the talking Golden Horde golden order Golden Age
+7:10 just like the legend of King Arthur Prestage on held a firm grip on the Middle Ages just like King Arthur ain't
+7:18 that some the Prester John letter written by the European adopting the persona press to John okay well dodged a hijack - now they
+7:26 want to collapse the entire wave pattern into one possibility that this must be a European adopting the / son of press -
+7:34 Chuck but dodged a hijack what are you really saying hi jack city it's one of the most remarkable pieces of literature
+7:43 so before you discredit it by saying it was written by European adopting the persona of Prestidge on to discredit
+7:51 what comes next it is one of the most remarkable pieces of literature describing in detail press to John's
+7:59 incredible Kingdom which was said to be full of hybrid monsters and marvels are we talking dragons like the Fountain of
+8:07 Youth so when you talk alter you're talking this magical Camelot you're
+8:15 talking press - John you're talking America you're talking Calais lose you talking Fountain of Youth you're talking
+8:21 King David letting it die wait this is Ethiopia Jack this is the etherion world
+8:31 this is the land of the priests car the car wha and we just serve from the way
+8:38 you're talking Arthur you're talking Merlin it's a great link pull it up right quick it says holy Moses is that
+
+## Chapter 5: Spiritual parallels in film (8:47)
+8:47 Merle and it says you know this is another another recon er you know who's just putting a couple things together first
+8:55 they start connecting this author in Jesus connection like author has this Jesus connection huh phantoms
+9:03 duplications especially you know when you're talking author you're talking David and ain't there connection between
+9:10 David and the son of David phantoms duplications author as Jesus in the
+9:20 medieval legends it's here in the modern-day Merlin as well the great man who wants to do what's right and bring
+9:28 good into the world who will be betrayed and die young but who leaves us with
+9:33 hope Merlin uh Jesus huh duplications love to Yosef the real man he got me
+9:41 saying it man you gotta catch that Yosef the real even though we're gonna leave uh make sure you're catching every Sunday 7:00 o'clock Pacific man you know
+9:50 where they do talk F but not so this Merlin was also betrayed and died young
+9:57 but who leaves us with hope and it was has for has been foretold he will come again
+10:06 then came the final episodes under watching his merlin episodes we see Merlin strive to the top of the mountain carved in long flowing robes staff grasp
+10:15 firmly in his hand as he raises the staff to cast his spells his white hair and beard blow in the wind was I the
+10:23 only one who suddenly thought I was watching Moses in the Ten Commandments and is it not fitting imagery Merlin
+10:32 leads his people out from the Saxons and the evil of Morgana as Moses led the slaves out of Egypt Moses parted the Red
+10:41 Sea Merlin her hurls lightning bolts and repels the dragon even though when you
+10:48 washed it she will see that he has to drag it marked so he doesn't necessarily repel the dragon he commands the dragons
+10:55 even their name start with M and had the same number of syllables he he
+11:01 amen and it goes on it goes on so you see a connection between author and isus
+11:09 which you know author is David so you see how they're tying that in and you got this Merlin Moses wizard you know dragon controlling frequency
+11:18 you know I'm saying you know going to the mountaintop when it said strides to
+11:23 the mountain you say it leaves us people from the Saxons like Moses led the
+11:31 slaves out of Egypt parts the Red Sea pearls lightning bolts alright man so we're talking dragon flow dragon
+11:38 frequency man so we just kidding we just getting cozy a game in fair use in your caboose bone man fair uses for education
+11:47 purposes we're digging on a connection with author and David Merlyn and Moses dig on this click the link below to get
+11:56 the whole drop let's just watch the beginning and I'm gonna skip to a couple more parts and you can get on with your day man I I'm just over here just
+12:04 digging on it which I appreciate y'all for being here for me to you know get cozy and dig on it from time to time and continue to build you know something
+12:13 bigger than any of us you know saying could've imagined could we just talk about crater we're being framed to shake and it's all happening man it's all happening man
+
+## Chapter 6: Questioning historical narratives (12:21)
+12:21 we're surfing away with all possibilities so don't come over here to our investigation trying to collapse our wave pattern forming our investigation
+12:30 into one particular possibility when we're surfing the wave of all possibilities don't limit us and don't
+12:37 limit yourself let's go
+12:50 surf the ban all right so we just dug on
+13:00 this Jesus you know altar situation now look how they they even you know I'm saying even in that other link they were
+13:08 trying to also draw a link between Merlyn but they're saying what second one sec one sec one sec we got okay so
+13:16 we got the we got the Prestage on an altar connection right here they got the Ithorian studies we've got the presage on studies you got the same camera live
+13:25 we got the Lance and then we got the Lance a lot all right let's go you got the you got the Big Mac you got the big Mick right now they even also connect
+13:34 Moses way right here the talking isus right and it's here in the modern-day
+13:45 Merlin as well the great man who wants to do what's right and bring guns to world who will be betrayed and die young
+13:52 but who leaves us with hope as it has been foretold he will come again so in these fantasies and reflections
+14:00 sometimes they they you know saying cross cross over into other Fantas and reflection and sometimes it's all what
+14:08 because we've even served away and said is David also Moses right and that's even crazy that's crazy but you got
+14:17 David fighting Giants you know upsetting I mean I mean even with David and Josh
+14:24 you know it's it's Joshua and David you know I mean it's you got Moses I mean they're all slaying Giants and they're all you know these
+14:33 you know kind of save your fields to it but is this is this all one story that's been sort of you know put in different titles and different times and different
+14:42 things it's a crate when you expand King David to the press and John investigation you realize you're talking
+14:50 an immortal priest king and you go back into your script and you have this this prince forever in this and Israel waking
+14:57 up in Hosea three seeking Allah and David it's an immortal flow that you're seeking it's not one thing it's all
+15:05 possibilities but how will you observe will you observe the commandments of the Creator by observing them Commandments
+15:13 will it put us into a particular wave of a particular possibility of success a
+15:20 particular possibility of freedom by observing right remember that double-slit so be careful what you
+15:27 observe you know I choose to observe a while right the breath the flow observed the commandments of Allah because you
+15:36 know if I'm going to be collapsed into one possibility by observing I want to observe that you did because that's that's paradise you dig and that's
+15:44 paradise for us so what they've done with our paradise is reflected a bunch of times just to get us in loops and then we find ourselves disconnected in
+15:53 some some space loop you know I mean we got to find a way back to the water because the water belongs to us all
+15:59 yeah I mean so when we talk alter you talk priest-king you talk Prester you talk meteorite you talk comment you talk
+
+## Chapter 7: Search for Prester John (16:08)
+16:08 star with a tail you're talking most shame and this phantom and reflection is is Moses or or the same you know I'm
+16:18 saying you know Savior David figure you know I mean that we're talking about with that that they're reflecting into a
+16:26 Jesus Savior situation but remember they
+16:34 were searching for David for how long add up the Muse that's just on record
+16:42 searching for over 500 years so why were they searching for this brother we just
+16:50 talked about the fountain of you for I did a black man discover the Fountain of Youth why would they search him for this black
+16:58 man why did this kick off the Crusades man why did they need his help you know me so these people were searching for
+17:07 Savior you know especially in Europe they were dying of the plague they had the Moors on the ass they heard about this Hebrew priest king he said maybe we
+17:16 can convince of our Christian ways they tried to convert all the Genghis Khan's people all of the so-called bongos including
+17:25 the one Khan and the Carrie it's the car it's the car cat eye cat they Pure Land
+17:32 you try to convert everything because they wanted you to observe through you know their hijack you know Sam leans
+17:40 their hijacked perspective but you have been with there been searching for we're talking Prestidge on we're talking priest- king talk a fountain of youth and
+17:49 with the Fountain of Youth this definitely connects to the most che energy so it's not far-fetched to say is
+17:56 David Moshe and then its author Merlin at the end of the day you know I'm saying we can keep going with this
+18:04 because we're looking you know at the full wave pattern and you know it's not necessarily just one thing when you're
+18:10 surfing other way we're talking the way man you talking you talking impress this
+18:16 man talking to oriental right the Orient man we're just talking about you my Naga
+18:25 my noggin we just talking about you you're just talking about the time the
+18:32 cross sticks right across sticks right
+18:40 he's talking to cross sticks right so imagine these Knights in their shields in this town that is the last letter of
+18:50 the paleo picked all right the more
+
+## Chapter 8: Paleo-Hebrew symbolism (19:01)
+19:01 manners do it together we're gonna fall back and give this open and you know this it's just is you know that that
+19:10 rule walk just flowing through a song man yeah a statement playing when I play
+19:26 so you see at the bottom of this chart click the picture to enlarge on their
+19:35 Lord morning now there we go I get bigger okay I'll stay right there so this is the paleo-hebrew
+19:43 in case you know not not familiar you know I mean you got the modern Yiddish you know I'm saying you got the picked up a the old man so you know you got the
+19:52 high or the L right though she was became aa which they got to the I mean
+19:59 the I left which you know started as the L was to get the all or the day I left
+20:06 to the bot so you got the strong power at the tent peg whether the tent floor plan the family so the strong power
+20:14 enters the tent enters the family then there's gathering right after the strong power inches the family
+20:23 there's gathering then there's a doorway a doll which becomes an entrance or a portal so you know first that power
+20:31 enters enters you right into your tent into your house right and then you start
+20:37 to walk in the direction through a door first person to greet you is not a man with arms raised but your mama your high
+20:46 or your your revelation your breath your and then you got the waa waa waa waa
+20:55 however you flow ha wah they say hey we know it's uh oh it's a breath where I take a breath take
+21:03 a breath huh that's the feminine the breath that's mama that's the inhale is your feminine the
+21:10 exhale is the masculine so every time you inhale exhale you're literally giving yourself a secure breath a breath
+21:16 of security so every time you see Lord in the Bible you go back to the stronger coordinates is gonna lead you to heya h
+21:24 1 9 6 1 right all right that's that's been to click right so then you keep digging and you're gonna realize that
+21:32 before was heya it was hogwash it started with them wise before they changed it to the eyes
+21:40 and this is just fact in the picked up a wheel you know me now you got the high
+21:46 while like Hawaii or or the hwacha you know I'm saying in the wild to languages
+21:53 or Josh a while Josh how Wow so anybody trying to throw you off take
+22:00 him back to the picked up a Leo and just say I'm just talking about the fifth and the sixth letter after I got through that door after I started walking after
+22:09 you know I'm saying that strong power into my house and I started walking through that portal I got the breath of
+22:16 security Wow and then you got your cut off your food your nourishment you got
+22:24 the cut off from the hijack you got the mat Tots which really looks like an axe and he cut you off on it from the hijack
+22:34 for the negativity from the BS from the fake and now you got the real the hug whaaah
+22:41 you got the food you got designed and what's the last letter you got the tau
+22:49 this is where to get the cross it's just cross sticks mark sine signal monument
+22:56 monument Monument this is where they get the cross so this is want to keep
+23:03 bringing it back to the East Seuss dying on a cross cuz my ninety you've been put
+23:09 on cross sticks but in reality you are the mark my kid right you are the sign
+23:18 so this sign that you're looking for is you you are the mark and now you see the cross sticks in the diagonal form and
+23:28 you know saying that's the picked o then you got the paleo so in the paleo it's
+23:35 that X it right is that it's that it's it's that ruse right it's that X it's
+23:42 that time so you're seeing the Tau on the shields you're not seeing oh hi jack Christian
+23:49 right when you see either this towel right here this is not this is this is not the same towel that
+23:58 you see on the churches right this is you know all even right look at the same
+24:03 thing look at it right here the same thing it's just in two cross sticks or
+24:11 you can flip them diagonal in the Paleo and you're back to the same time the
+24:20 same time right here the same time but if you don't know the search for the
+24:26 town and King Davis looking at you like you the Mart you the town he's like
+24:32 really really for real for real yeah man for real for real we're just talking the time right just
+24:41 like on the Jamaican flag just like on the UH what's the other one on the Alabama flag right and over and over
+24:50 again you're gonna see the time right the tab even had it on the Confederate flag right but they're just getting the marking a sign from you because all
+24:59 they're doing is kicking depict oh paleo-hebrew so that's when we talk about the mark
+25:07 and aside so let's now get into this alter Maryland fair use in your caboose
+
+## Chapter 9: Identity and ancestry (25:14)
+25:14 man let's go his magic and in water but
+25:35 this ancient power has been forgotten by many in these lands by Celtic people are
+25:42 no longer under its protection automatically just know you're talking
+25:52 about the Celtic or the cells right and they try to flip them into these Goths and all this but all these are a bruise all these are powerful Hebrews man and
+26:00 they're at war with the Saxons remember Benjamin Franklin just told you and observations of mankind
+26:06 in 1751 that the Saxons in the English make up the principal White's on the
+26:13 face of the earth everybody else is what swarthy black dark-skinned malonate it the only whites he said are the Saxons
+26:22 in the English knowing that information knowing these cells are really swarthy people you have these whites rolling up
+26:29 on these soir these who they call the cells the Saxons are attacking the cells
+26:35 got it the coat Saxon would sweep to the
+26:43 grave counts it is not only the Saxon enemy the defeats them how treachery
+26:50 lurks at the heart of their resistance
+26:55 [Applause]
+27:02 [Music]
+27:08 wait you hear a baby being born and they're saying there's hope so you got a savior being born these people need a
+27:17 savior they got a Dark Lord command in their army it's all bad they got the Druids they're calling the Druids higher
+27:24 you know this and we know that this all these are reflections of us and they're just flipping them into this mangu barbarian history that they're reshaping
+27:34 just to hide their true identity right mainly to hide themselves but uh you get
+27:41 his baby right now watch this I'm just
+27:44 gonna let it play watch this is
+28:04 everything I was told you'd be a mark of
+28:12 the tour dawn the divine worse gift from
+28:17 them nothing more nothing to fear well you now reveal the Father I have told
+28:27 you it has none he came to me as his
+28:32 name did in a tree hunt any questions any questions man there's no father
+28:42 he's an immaculate conception
+28:48 [Music]
+28:52 now later you're gonna find out that that mark is the dragon mark they call it the three claws and he says the mark of the toward or something like that
+29:00 when you recon this this connects you back with the two whathe the Towada the net go back in the forbidden histories of america you're gonna see the two
+29:09 other dinair connection with the man in an or the Dan in an or main connect the main back with the whole whole column
+29:17 because that's where Maine really is right there in the four corners also called man and there and we showed that all maps the man in there so you got to
+29:25 walk that there than there who was all connected with what the dragon flow the dragon frequency so this is based in reality he's gotta know what the look
+29:34 could they changing the titles they're calling it author and Merlin not David and Moses you think but this - what that
+29:41 obviously connects directly with Israel and so hey this is an immaculate conception man
+29:54 but divineness gift from them nothing
+29:59 more nothing to fear would you now reveal the father I have told you how to
+30:07 make it has not it came to me as his
+30:12 named it in a dream in a dream a how
+30:19 many immaculate conception is do we got and if Merlin's an immaculate conception
+30:26 hmm oh boy we're just talking what Shay let's go man let's go
+30:35 [Music]
+30:42 [Music]
+30:44 Bearden so their pronunciation of Merlin's merely and he also got author as I thought file or something like that
+30:51 all right all right so we got Immaculate Conception right you got the mark of the Dragon man to skip ahead to the
+
+## Chapter 10: Dragons and the Orient (30:58)
+30:58 20-minute mark I told you we gonna add a cup of times and I'm gonna let you surf the wave in the high water now listen to
+31:06 this King right it's the Celtic King you're gonna talk about this the history of the salts and the Dragons man now
+31:13 he's talking about it from this highjack perspective you know I mean I want you to you know definitely dodged your own hijack and get the get the full wave a
+31:22 possibility did the last red dragon the
+31:35 plague our lands but they did not kill it they tamed it to fight at their side
+31:45 he with the beast in their midst their enemies fell and there was no one to
+31:54 challenge them no more do we have dragons to defend us either we stand
+32:03 alone to fight for our people for there survival against the savage enemy we
+32:13 preserved our way of life through Roman occupation now look at his career this
+32:21 is a dragon crown so these cells have everything to do with drag his man
+32:28 Chinese got all day dragging stories right but we know what the original Chinese Kanna connie's kind of Kanna
+32:36 Khan's we know what the cons are this ain't no play play no more but he's wearing his Celtic crown which is ivory
+32:45 tusk or something carved with the dragon on it man we shall not lose it now -
+32:52 these new intruders so we will fight
+33:00 like dragons we will face the enemy head-on
+33:06 we shall not power nor hide fight like dragons face the enemy hey at all so
+33:15 when your dragons is fighting just just know that they go head off you know I'm saying when his own is all one power but
+33:24 listen to what he said we no longer have dragons defending us so your ain't talking about no evil creatures and all
+33:32 this [ __ ] they were defending the kingdoms man and what side of you all which side do you choose you know I'm
+33:41 saying cuz Hawaa rocks with fire-breathing elements fire water they eat there the land the fire is all I
+33:50 mean I was all about that fire if you didn't know all about that water if you didn't know all about that air all about
+33:58 that earth man that's what the dragon is so you know what are you talking about one possibility one wave of you know one particular possibility or you talk about
+34:06 the full spectrum you talk my platonic solids left to Ervin Reed you're talking about the full frequency you know I'm saying
+34:13 but these dragons were defending the cells defending the Avery
+34:19 defeated the last red dragon the plagued our lands he's talking about my hijack
+34:27 perspective he has plagued our lands I'm sure the real self I'm sure the real real con wouldn't be talking about dragons plaguing it
+34:35 because when you get back in that book press the John the legends in the sources all that man don't about to make a dismount and I got
+34:44 things to do I got things to do too I got things to do too yeah then you get back into this let's uh skip ahead a
+34:53 little bit I'm a belly flop to around
+34:58 page seventy so that's belly flop for me
+35:12 yeah you know you got different translations you know I mean these this
+35:19 is the extended Presta John letter I mean we we only read a piece a small portion of the president John letter that's why this investigation must
+35:28 continue man form icons man you know Presta John King of Kings right Lord of
+35:35 lords how many Lord of lords is there and then they hijack it by the power and virtue of our Lord Jesus Christ to it
+35:42 man you mean don't don't hijack King David's letter man putting your eat Seuss in Jesus Christ Jesus Christ Jesus
+35:51 Christ creak creak creak not me you know this letter was written in Hebrew right I'm sure he wasn't calling
+35:57 on JC you're dead let's go man I'm just kicked this part right here man could we just talk in dragons man
+36:06 remember our magnificence dominates 2/3 India so when you talk King Arthur you're talking about the king of the world
+36:13 just on the talking King David you're talking king of the world the world Cray top flight king of the world man our land crosses
+36:22 from the farther Indian that's why my locker you're not just in India right you're not just in India
+36:30 it in the farther India the father India Menaka my Naga you're in India superior
+36:39 in America my Naga you're in the superior India come on man we're just
+36:47 talking about the tile you're in the farther India which rests the body of
+36:53 st. Thomas maybe through the desert and proceeds towards the sunrise towards and returns down into the Babylonian desert
+37:02 next to the Tower of Babel tower Babel remember this number this Devils Tower drive remembered as a Devil's Tower
+
+## Chapter 11: Devils Tower and Babel (37:11)
+37:11 drive man I won't you know I want to do a whole separate drop the whole separate drop-off
+37:25 [Music]
+37:28 come on man come on man died the hijack
+37:35 man trains Neverland
+37:37 [Music]
+37:49 this is in Wyoming this has got the devil's tower some related to the Tower of Babel it's interesting though because
+37:58 most people would call this a mountain until you have a 360 dragonfly perspective and you know you're talking
+38:05 about a giant tree a giant tree a tree stump a cut-off tree stump we talked our
+38:14 Batman you're just talking tall as trees that that they built into them and X Y & Z you start with the devil's tower huh
+38:23 The Devil's Tower
+38:35 many times when they stay dry when they see Devils right they're always trying to flip the whole dragon energy right it's a whole dragons but until we recon
+38:43 that we have survived and we got these highest orders of angels with six wings and we know when the most high sending
+38:51 fiery serpents down he's not sending snakes on fire he's sending fire-breathing dragons we know I saw him say teen the most I had smoke coming out
+38:59 of his nostrils fire out of his mouth this is how he flipped alibi thing right the devil so flip all this [ __ ] back
+39:08 what are you really talking about you
+39:23 okay so we got the whole series no you know we'll just call it the trees have eated you know I mean just dig off these
+39:31 mighty mighty tree stumps man across the plain we're just talking about the Tower of Babel right 72 Prince's serves us so
+39:41 then it became reflected you know I'm saying later where this this other character is this king of kings but when
+39:50 you have David and then you got this 72 you know Kings I have to come and dig on
+39:59 it now it says all this is found in presto John's land right yeah you know it might have a biblical tinge to it
+40:07 though they got horses man all right horned man okay flat-ass savage cows
+
+## Chapter 12: Manna and the Fountain of Youth (40:18)
+40:18 archers centaurs or savage man [ __ ] men falling sex satires women of the same race pygmies dog-headed mid Giants who
+40:27 say it is 40 cute I mean you might have a biblical proportion you know I have a biblical tinge to it cyclopses and a
+40:35 bird which has caught the Phoenix huh well you know you talk Phoenix fiery birds you start to talk dragons real
+40:43 fast I mean you start to talk to a car I check this part out man check it out I
+40:49 was just talking truck I and they said
+40:57 they they stuck real tight with their you know I'm saying Gardens you did in
+41:03 the farthest in the farthest parts of the world towards the Sun we have a certain grade in an uninhabitable island on which all the time
+41:11 a while rains manna it might sound biblical after a while impressed the Giants playing they got manna falling
+41:20 most abundantly twice a week which is collected and eaten by the people who live nearby and they do they do not feed
+41:29 on any other food but the manna ain't eatin animals that he'd mana indeed they do not plow sow or reap nor do they
+41:37 disturbed and land in any way to gain the most fertile fruit from it in fact this manna taste in their mouth the same
+41:44 as it tasted in the mouths of the sons of Israel on their departure from Egypt
+41:52 we're just talking fountain of youth right these men who lived us in heavenly nourishment each live for 500 years man
+42:02 he said what I said 500 years man in
+42:12 search of a present job of five out of years it's searching for this black man for 500 years and we're just talking to
+42:21 man fountain of youth let's go let's go man I mean really is a beautiful day now
+42:31 we're just talking dragons right so they have you know a whole land full of these dragons let's get it from here also
+42:40 there is towards the south in that region a certain place of ours at which the world ends they found you in the farther India where they thought the
+42:48 world indeed but it keeps going which is the cavern of dragons it is long and wide excessively difficult and most
+42:56 severe and severity and difficult and with the deepness and the death that is most deep and most cavinti in full of secret places indeed in this
+43:04 place there are infinite thousands of dragons which the residents of those surrounding provinces guard with the
+43:12 greatest diligence lest any weds are we talking Merlin lest any wizards from
+43:21 India or elsewhere are able to steal one of those dragons for in fact the princes or the cons of the Indians are
+
+## Chapter 13: Dragon masters and couriers (43:30)
+43:30 accustomed to having dragons at weddings and at other banquets of theirs and without dragons they do not consider the
+43:39 banquet to be complete without your Guardians without your guardian angels
+43:46 ride your dragons your banquets are not complete and just as cattle Moo who does
+43:53 are accustomed to humble and humanize the horses young to teach to maintain them and to call them by their own names to place brittle and saddle all them and
+44:02 to write them anywhere they wish so to these men these Nagas these Negroes
+44:09 right who have custody in command of the Dragons the dragon commanders the Dragon
+44:17 Riders who are you my not humble the same dragons by their incantations and
+44:25 magic humanize them teach them subdue them and call them by their old names plays brittle and saddle on them and
+44:35 ride them whenever and wherever they wish every year these dragon peoples are
+44:43 Maru Khan's release to our magnificence for tribute
+44:49 100 men dragon masters and 100 dragons humanizing this way which are like cows
+44:57 amongst these men and when the men play with a Dragons admirably by leading them
+45:04 here and there by the head and tail the Dragons are like dogs truly these men with their dragons are
+45:12 Corie years when it pleases our clemency desiring to know all the news from every
+45:19 part we send them with those dragons flying through the air man through every
+45:26 climate of the world top flight top
+45:33 flight security of the world Craig we sent them dragons flying all to get all
+45:40 the news from every part how to press the John how to King David had to drop his dragons connected the entire earth
+45:48 plane could you're talking sawed-off right you're talking highest orders of
+45:55 the Angels and when you're talking energy frequency vibration and you're dealing with the Fountain of Youth and the living water then you got the power
+46:05 man you got the drop you got the real this is why you wake up Sika wah and David but when you're talking David
+46:12 you're talking Krusty you're talking priest-king you talking priest-king you're also talking mache right or
+46:20 morally right and this is why this this particular recon is connecting you know this Merlin he raised his staff to cast
+46:29 his spell you know hair blowing and winds beard while I was one was I the only one who something he thought I was
+46:37 watching Moses in the Ten Commandments talking Merlin right let's get a little
+46:44 bit more man for the dismount right they
+46:54 be tamed fight up to the drag is now
+46:58 fighting with him enemies fell and there
+47:09 was no one to challenge them this is one dragon so we say free Feeny's free Feeny is free too big homie free knees man who
+47:18 was locked up in Fort Tryon state park state zoo and upper Manhattan right now they got a new dragon
+47:26 in 1972 one dragon kept all the enemies that Bank what will Phineas will with the big army
+47:35 Feeny's do for the nog of man free Phineas man my roar do we have dragons
+47:43 to defend us do we have dragons to defend us man do we have dragons to defend us today
+
+## Chapter 14: Closing reflections (47:51)
+47:51 that's the question now I told you they talked about you know real briefly is scar right the scar there's this
+48:00 birthmark on Merlin or Moses and let's get some more drop you know when he's finding out about this this drop that
+48:09 Merlin is still alive right can I thought most Shay was dead and he found out he's still alive but I've never got a Dodge a hijacking three two one dr.
+48:20 Knight Jack dies to hijack this man look what I gotta go through me look what I
+48:27 got it let's go go
+48:33 they go drop nation we did it again
+48:40 y'all get back to your day you know sometimes it's just important to stop by you know far back in the toy a nice
+48:48 little nice little move that's how we're doing I check the Sun come on
+48:57 [Music]
+49:01 so he's getting the message from this bird about about Moshe a still being
+49:09 alive and I just try to follow along and you know read along with this message
+49:13 you know I mean let's go so the marked
+49:21 man member that birthmark right they said it's the sign of the toward or or something but they're gonna break it down and you're gonna see how they
+49:28 connects right to to Arthur let's go
+49:36 [Music]
+49:39 he's looking at his book of secrets
+49:46 bang bang so you know you see a couple
+49:54 you see a couple missing you know I'm saying pieces and you know you see - wah dah dah and something I started I just
+50:02 thought - Arthur died laughs you know saying anything that you know it's a movie that they like to play what it's
+50:10 like that but just start recounting - other than an you know I mean you see how this really connect champion of the
+50:20 light the chosen one protect her against what dark alright so this is a savior the mark of the Dragon is the mark of
+50:29 this savior right to mark the tile right protector of the Celtics and not
+50:39 protector of the Hebrew people right so this is a savior being bore Immaculate
+50:46 Conception reflections duplication bang
+50:55 beware the child bearing the mark of the toward on or to other than the nine or
+51:01 not fear that then I the Tour de nada so you see this Dan drop in there right
+51:09 you know the dining in the serpent and Dan and the dragon is deep and you know right there you see that this is what we're talking about
+51:16 the dragon mark the dragon Guardian
+51:26 guarding right protector guarding and that's all we're digging on we talk fantasy duplications men y'all keep
+51:35 surfing away even though it's all about the time it's all about the mark man it's all about the sign you dig the sign
+51:42 you did his side man all praise I created live a while we're just talking to fit in the six let it
+51:51 man we talk a while we talk Jara we talk the revelation to secure revelation all
+51:59 praise are created by what diatribe nation
+--- END OF TRANSCRIPT ---

@@ -3,11 +3,9 @@ title: kingdrop 2017 | Prester John or The Noble Ethiopian | Return of The Drago
 video_id: 2Srba8fyPzI
 url: https://www.youtube.com/watch?v=2Srba8fyPzI
 duration_seconds: 5643
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+caption_source: NONE — verified 2026-11-27 ~03:48-03:59 PST in live browser: description fully expanded, no "Transcript" section and no "Show transcript" button present; page search for "transcript" found only the description link text "\"The Maya Were Israelites\" Transcriptions:". More actions menu contained only Report; player Settings menu contained only Sleep timer, Playback speed, and Quality; Chapters panel More actions menu contained only Learn more. (CC-button "unavailable" was NOT used as the check.)
+transcript_status: NOT TRANSCRIBED — no captions exist; Whisper-from-audio is the only route
+fetched_date: 2026-11-27
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+VERIFICATION: 1:34:02 player, 5,960 views, Oct 8, 2017, 159 likes. Chapters (from the Chapters panel): 0:00 Introduction; 2:50 Historical context and David; 6:29 The court and dragon kings; 12:53 Entourage and traveling courts; 15:22 The Portuguese witness; 22:41 Hijacked image of the negro; 26:27 Demystifying the East; 35:33 The mongol alliance; 46:01 Fountain of youth in Florida; 50:06 Letters from Prester John; 58:46 Immortality and Staying Power; 1:04:15 Dragons in America; 1:13:55 Revolutionary war aviation; 1:19:47 Breeding dragons; 1:29:19 Chinese mythology connection.
+No transcript text invented.

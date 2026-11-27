@@ -2,12 +2,810 @@ n: 35
 title: kingdrop 2018 | Prester John #34 | Rajadhiraja Chola II, Hebreo-Georgian Indian "Encrypted Hebrew"
 video_id: 2K3rrDCUqms
 url: https://www.youtube.com/watch?v=2K3rrDCUqms
-duration_seconds: 6360
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 6360 (1:46:00)
+published: Feb 25, 2018
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 5811
+likes_at_capture: 182
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-27 04:25-04:35 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 783 (773 verified from the saved panel PDF + 10 from the live-panel tail read, 2026-11-27 04:25-04:35 PST; single browser run, last segment not independently corroborated)
+first_segment: 0:02
+last_segment: 1:45:58
+fetched_date: 2026-11-27
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/035_2K3rrDCUqms.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 10 segments 1:44:48-1:45:58 from the live-panel tail read (same browser run as the PDF, 2026-11-27 04:25-04:35 PST). Tail text verified against the PDF-verified overlap (from 1:41:03): 27/28 exact matches. The 1 diff is trivial: 1:41:50, where the PDF print truncates at '...and though' vs the tail's '...and though in the sight of men they'd suffer' — the PDF governs. The tail text is used ONLY for segments after the PDF cutoff. Seam 1:44:35-1:44:48: one segment may exist in the gap; not invented. Last segment NOT independently corroborated by a second browser run.
+- CAPTION GAPS (panel's own record, carried as timestamp jumps, nothing invented): 37:04 -> 37:28 (24s), 43:46 -> 44:18 (32s); no segment in the PDF or the tail read at those points.
+- Skip-navigation repair 2026-11-27: 1 panel line cleaned — 1 merged segment split (1:04:28/1:04:35). Split direction: text after 'Skip' goes to the following bare timestamp (same-layout precedent #012 1:45:32). The split is rate-plausible (1:04:35 ~140 wpm) and rests on the bare-timestamp precedent only — recorded as a judgment call.
+- CHAPTERS: none — the first chapterless video in the series. The 'In this video' panel shows only Timeline and Transcript tabs, and the expanded description has no Chapters section. The builder was patched (analysis/build_transcript_from_pdf.py) to fall back to the first timestamped segment when no 'Chapter 1:' heading exists. DURATION: the player showed 1:45:59 vs the playlist's 1:46:00 (1s difference, the usual rounding). CC BUTTON: the browser report for this run establishes the player CC button read 'Subtitles/closed captions unavailable' on this video, so the builder's CC line stands.
+- This video has no chapters: the "In this video" panel shows only Timeline and Transcript tabs, and the description has no Chapters section.
+- The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
+- The browser task quoted no segment count (the panel displays none); its first segment (0:02) and last segment (1:45:58) match this file. Where the panel's list view truncated a long segment, the browser verified the full text by reading the individual transcript element, so the tail is the panel's complete segment text. The panel print renders only the first ~770 segments, so the tail was captured separately as verbatim text. Counts above are from the PDF + tail.
+
+0:02 [Music]
+0:05 who is Presta child we are yo ass press teacher welcome back
+0:15 to press the jaw 34 man we might just make it to 50 out
+0:23 the road yeah I just want to take it you know slow and easy man
+0:31 you know cause too much fuss behind I just wanna relax and flow through this was he pick it up as we pick it up okay
+0:38 big drop get all the drop on the website
+0:47 support system fee click the link below rock the drive support system v make
+0:55 sure you download the app so you know what's going on all the time you can get all the Prestidge eyes oh
+1:04 man Hyrum got the job man go getting Irish classroom right way yeah you get the full series here man sigh I got one
+1:12 through that thing 33 day right now you can get all that the full plate ladies you know enjoy it right there on the side
+1:20 it's just fallback life to get into a nice documentary oh man we're just talking about the Voynich manuscript a little more I mean we can't really stop
+1:28 talking about it once we start I mean MIT is trying to decode that Yale University is trying to decode in Oxford
+1:37 it seems like a race to me
+1:39 [Music]
+1:42 the calling it a Hebraic stylized indianized when we just forget last time
+1:49 about this what they call them is what they call this now
+1:58 [Music]
+2:05 scientists claimed to crack an elusive century-old cold cold cold Naga Naga
+2:12 cold and it's Ebru we're gonna watch the documentary they won't call it turkey and that's what
+2:21 they tried to call it it's a great drop pull up all these legs now because we will be cutting into
+2:29 these I wanted I just want to remember what we're talking about I mean look we were just talking about
+2:35 Prester John emperor of the three India
+2:40 [Music]
+2:42 press the job emperor of the three India
+2:48 Presta John was Raja here raja chola ii French jet jet or on rocket Unni right
+2:57 dodge the hijack emperor of the three MDS right he was the grandson to his
+3:06 mother of : boom da so lot a second
+3:12 shall I call and slogans smiles got the
+3:18 drive soley soley mom Sally my emperor of the three Indies his father was Braga
+3:27 2d prints at all a tone of the old sets he started taking on these they connect
+3:35 to the Allens islands are connected back to the Georgia the kingdom of Georgia right we did it man and get the job and
+3:44 I hope you caught up Magda's I'm gonna pick it up where we left off pretty much man so Roger Roger right
+3:53 bye Jerry Roger press the job was succeeded by his younger brother cool
+4:00 off hunger shoulder the third impressed John retired to be a monk
+4:06 Dada this so-called Christian hijack because you know they're trying to hijack him into what's called nestorian
+4:13 christian which goes back to an old king renowned for wise counsel so we know he is a beloved man we got
+4:22 amongst mouths I call a thunk I help press the John son Vicky Rama and Ian
+4:30 remember you're in India superior matter by its pandyan what pan pan pan hey
+4:40 we're just talking about the XLR David David all these are titles so sling Babylon of
+4:49 Georgia this is the Babylonian excellence these are the Israelite priests chief chief chief Kings man come
+4:59 on man priest cheese the excellent believe you look lovely son of Raja here
+5:07 raja chola ii David son of Raja here raja chola ii emperor of solely or
+5:16 prester john the Pandy Pandy is pandey
+5:29 and wife right the chola Raja Raja President John was Raja - Raja Chola so we haven't really dug that
+5:38 deeply on the shoulders and the panties and that's the corner we're about to turn
+5:47 is when you click on Prestidge on the pandey get the links below get to drop
+5:53 all those legs manages for you is give
+6:02 [Music]
+6:03 Rajah here Roger I told the second general emperor of soley soley my
+6:09 prestige on Pandey
+6:14 father of Solomon and Tehama and David's
+6:24 Austin so his son is a David he's a David and a chola or pandey raja raja solo
+6:35 Prester John I mean we stand on target with this Voynich manuscript right there's something just really got my teacher you
+6:44 can read more about David's loss than the Babylonian exile all right the putting at 1175 now you got clean
+6:52 tomorrow of Georgia up to my Queens man dragging Queens on
+6:59 quaint Amara is a dragon queen queen Miriam I mean we gotta keep going
+7:05 Khalifa keep going Sheba his son Annie and nine prince or King of
+7:14 the Jews a time I decide Sally mine okay
+7:20 do you know this again now here's when
+7:30 you're gonna have this karana poppin because remember he's one kind of the
+7:37 car it's right to carry it's the car that's right top car it's Wonka Wonka Wang means King
+7:49 Khan means priest priest king cards one
+7:55 card as Prester John 15 cent you talk rule wonk on who was the son of cool
+8:04 caucus see all these different times Lima Peru Qatar cartoon same time right
+8:12 11 sixties to 1204
+8:29 they say son
+8:32 [Music]
+8:33 so this is sudden 1302 so I must push it push him around the 1200 tried to remember they're taking baths and found
+8:42 view so age ain't nothing but a number over here were saying around that same
+8:49 time twelve before that it was like eleven sixty five for his son
+8:57 Raja Raja Chola okay so they're saying 1163 1178 the first Prester John
+9:04 [Music]
+9:06 so Raja Raja told us the first the first press teacher man we just heard from the
+9:16 way we're talking to khari to toughen la cresta job Genghis Khan called him Khan
+9:25 father like you got Godfather Genghis Khan called him kind fun
+9:33 I talk to Mellon 80 people and a melon native whoa
+9:48 get that one later just making sure every time right so let go man we talked to Melanie people in a melon ated walk when we talked to the
+9:57 car it's Genghis Khan called him Codfather name comes the invasion he backing up before monk on you got Marcus
+10:06 baruk car so the only mark did you thought was what Marcus Garvey
+10:16 Marcus Baruch Khan was a carrot leader carried leader the tiny spelling ke are
+10:31 just talking the car its people
+10:41 [Music]
+10:45 it is talking Colorado right Katie are
+10:51 the car is the Corallo Corolla or what the cara dynasty love to the drop drop
+11:01 Chatham and all the family dropping these links in the drop drop shadow box we digging on this five nights a week
+11:07 we're talking the press down so you got the Cara dynasty were the ruling dynasty
+11:14 at the present-day state of core alive and to a lesser extent parts of the time male nah dude
+11:23 the to mailman in southern India along with the a love the ad kingdom in the
+11:31 south and the ESMA mala kingdom in the north they ruled the ruling kingdoms of Kerala
+11:39 together with the Cholas and the pandyas they were known as one of the three major kingdoms of the time a like are
+11:49 the time a la carte refers to the geographical region inhabited by the
+11:55 ancient to meal people tomorrow man
+12:07 just talking to two male people were just talking to each other the Pantheon's are the tip meal people
+12:17 look at that Patel mines the king of tell my tell mine and they had mentioned
+12:29 the point of getting here I'm trying to see cuz they take you know they keep
+12:35 changing these links so you'll be surprised they took some stuff out we're
+12:46 just talking karate man and look at this
+13:06 fryer says the Padilla handiest Sidora sadar e empress region training of the
+13:14 three Indian side she marries King Joseph blue Bonnie daddy and money
+13:25 kingdom of rolled on Ebert Ebert wrote on Eber
+13:34 [Music]
+13:37 sub R is Ebert or the road dots or Rhode Island we got all that drop about the
+13:45 road dogs and it forbidden histories of America series go get that dropping the library big mysteries America you're gonna see how
+13:54 they got the whole road in Rhode Island the road green the Rodri the robbery all
+14:01 these Israelite titles that already all the death of her mother around thirteen
+14:07 seventy she became the Amazon Queen and she had a son Solomon man you're just
+14:14 talking sheba and solid who has son solomon and david's who are david's they
+14:22 have titles that they pass on to david's that woo all the way back nothing attempt to anand and they became
+14:29 the prester john emperor of the three india's her son Solomon became the
+14:37 Prester John Emperor her son Solomon became the Prester John emperor of the
+14:44 three Andes and her daughter rod hi raha the clean consult of Maha feet high heat
+14:54 wife of King where boon Bhumi eventually succeeded her as the Amazon hi Queen you
+15:03 talking Khalifa
+15:06 [Music]
+15:11 Solomon the third became the Prester John Emperor the three India's in 1370
+15:17 and married his cousin Princess sore raw honey and matcha tawheed k-dog the
+15:27 daughter of Prince sing hard ah honey the Duke of pakka ooh and Princess is War II and Maha potty
+15:35 and the Duchess look man this is you these are titles this his nobility we're
+15:42 talking about this is the noble regal Negro a daughter of Queen treble Huan er
+15:50 Huan er and redeem King David of Eber or
+16:01 khaybar khaybar is Heber Solomon succeeded his father Joseph the second
+16:09 king of rotten or rohban Eber Kemal man all right man we're gonna keep
+16:19 it going read this you gonna get all the Amazon high queens you're gonna get all the connection to David Solomon the Amazon
+16:29 high clean who could only be the Khalifa
+16:33 [Music]
+16:37 you know some of the backstory between the cholos up and ian's how the Empire's are you know fighting each other at
+16:45 times you're just talking to tamil nadu right during his reign he provides a golden
+16:53 rule for the temple of Kedah Kadam baram and shri younger from the wealth
+17:01 acquired in his conquest he also gives many grants to the temples and tri ki or
+17:07 don Java and con cheaper on purer and purer in around 3 to the lines he builds
+17:17 a temple at Oracle or for the merit of kulusuk ara around 12 59 he a kawaii acknowledges
+17:26 the contributors of other dynasties to to male not due to the 2 mil dynasty
+17:37 we're just talking to me like I'll write to me like arm covers today's tell me
+17:45 LLL not do tamil nadu by building a gate at the shri Rob God
+17:54 not by swami temple of sri rangam in which he engraved his name of all four
+18:01 great emperors of tamil nadu the Cholas all of us handiest in karate
+18:09 this is where its act garage garage
+18:17 garage oh man we just getting started we're just talking to me like am or the
+18:27 Corolla the Corolla or the car Allah in
+18:35 melee Allah where Kerala is the adjective form is a state of southern
+18:42 India Malabar Coast the car our dynasty did would you say Carra
+18:49 yeah we just say but a car us the Cholas you got the car as I hear you got the
+18:58 chorus took my life you got the kora dynasty that's what we
+19:06 were just covered man we're just talking to Korra or the car it's the car yet leader Marcos Baruch Khan Marcos Baruch
+19:15 Khan was a Korean leader who also led the zoo boo or Zulu Zulu Confederacy in
+19:24 1100 these are Negroes man these are not as man this is your ancestors man they're not gonna teach you about you
+19:32 are they at 1100 he was killed by the Lyle dynasty Kaka's Baruch Cod was a son
+19:40 of successor Baruch Marcus among whose wives were toric we Mishka turn daughter
+19:47 of korchi but root card of the name and it goes on and on he isn't and he has notable sons who was top guru top
+19:56 crew is Prestidge on the one that we're digging on who was wongkom but this is his grandfather and then you got EULA
+20:04 and we dealt with the you loo da Shi which is another key word to follow the you Luda see after kuru coos Baruch died
+20:14 condi Leamas servant Elijah Elijah from
+20:22 tartar became the de facto Regent oh man
+20:28 you're just talking to carnate and real talking me you really you're really just
+20:36 talking you really just talking to Jedi but don't don't tell nobody we're just talking to Jedi you deal with the Khazar
+20:45 Empire or the original kazar Zack Azaria or Messiah or Mossad or Moses you're
+20:52 talking about the Khazar orcas Aria or mo Zack Mossad the founder moussaka
+21:02 Jedi caria Jedi carried Jedi's Corallo
+21:09 Jedi's you need to think bigger when you talk about your history Negro Jenna
+21:17 Jenna Jenna we're talking car isms and
+21:23 Caria Jews right Hebrews right yeah bad
+21:30 we just talk in the Amazon hi Queen which means we're just talking Joseph
+21:41 and we're just talking Crestor child of the three Indians Wow
+21:50 so we take all this into effect I mean when we talk David we take it all into effect
+21:56 [Music]
+21:59 and yeah this is a little bit different than the one I had before because actually had a section on the avoiding
+22:04 it just says I've done it looks like they snatched that thing down
+22:17 oh wait a minute indianized juice oh
+22:26 here we go Raj I hear raja chola ii right right or or
+22:40 or say it with me Prester John who is
+22:50 pressed to judge is he King David of course but there's many David's even
+22:56 Genghis Khan took the title David is the lineage the priests Keys called David
+23:06 awoo one title of many you also got the raja raja strollers the David's auslan solely
+23:15 mine the XL arcs man
+23:23 so when you talk Roger Hill raja chola ii chattel ride emperor sally mine
+23:31 you're talking Prestidge on the parody press the job come on man let's go man
+23:41 hey remember man when you look at that 18:28 definition of Preston
+23:57 it's doing with me presto Wester 1828 a
+24:07 meteor a meteor thrown from the clouds
+24:14 so when you talk to a cons and dragons you're talking Preston because when you look up the definition of a dragon in
+24:23 1828 a fiery shooting meteor stop so a dragon
+24:33 is a meteor or Naga a dragon is you of fierce violent person male or female
+24:42 this man or woman is a dragon are you fierce and violent towards the
+24:49 hijack or you just a good old boy dragon
+24:58 seems sometimes the signified large marine fish or surf in Isaiah 27 and Psalm 74 I mean we we went there before right
+25:06 a fierce violent person a meteor Oh a Prester got it
+25:20 Preston Roger here Roger i troll in a second Roger here raja cholan a second click
+25:28 all these links you're gonna need them the first prester john and emperor of
+25:37 the three one two three India's America is India's superior the
+25:45 superior India they called the so called Voynich manuscript is a 15th century
+25:53 copy of the original what a 15th century
+26:03 copy of the original that means it's a copy well we need the original so that
+26:14 means this Yale University have the actual joint whether they got a copy they got the 15th century copy the one with all that little white lady's
+26:24 drawing inside of it and stuff I kind of class the so called morning manuscript
+26:33 so it's not even called the Voynich manuscript is named after somebody with the last name Zbornak who's rich right
+26:39 is a 15th century copy copy copy of the original which was written by him ooh
+26:50 ooh the first Prester John Roger hey Raja Chola the second man chat
+27:00 a ride man Jedi ride we're just talking press to
+27:07 the media thrown from the clouds with such violence that by collision it is
+27:12 set on fire oh you mean like dragon they go there go
+27:21 I mean look man it's a it's a hard to do
+27:25 we just search for the way generai the
+27:34 first Prestidge on three india's the sole carvanha in manuscript 15 such a copy of the original just written by him
+27:41 generai impressive job in the 12th century bodybag Danny
+27:49 Oh Daniel it's a body bag so if it's
+27:57 written by President John of the 12th century then this 15th century is [ __ ] is not the real [ __ ] so we're gonna
+28:04 watch a documentary of course we got to get our foundation and watch it they think they got the real [ __ ] they're gonna call it something written
+28:11 in Turkish Turkish that they're decoding they're hiding the truth because we know
+28:17 the secret scientists claim to crack an elusive centuries-old code and it's in
+28:25 Hebrew oh man not so fast a leg which medieval computer scientists scholars
+28:33 who break down the so called decription breakthrough
+28:39 [Music]
+28:41 canadian computer scientists claimed to have crafted centuries old code manuscript after using artificial
+28:48 intelligence sophisticated algorithms and a little help from google translate mmm they did all that help to crack
+28:56 something that you got inside of you the university of alberta researchers hypothesized that be long a loose of 600
+29:05 year old text is written in encrypted hebrew over 600 years old and we're in the year 2000 that takes us to about 1,400 1,500
+29:14 that's 15th century we're learning because we're digging deeper that this is this manuscript don't go back to the
+29:21 15th century you're gonna have to take it all the way back to the 12th century
+29:28 this is a 15th century copy of the original written by him the
+29:37 first president I back in the 12th century and they go
+29:46 it's time to instill the books don't you know don't you know are you still
+29:53 worried about mom let you know 600 year old written in encrypted Hebrew so
+30:02 they're decoding all this stuff they said its documents in Yale it's as high level everything we did on his high level after Divya Prester John Voynich
+30:12 manuscript dragonology high level academia we're not supposed to be
+30:19 digging on it it must be in us to wake up search for our creator and David our priests key
+30:26 [Music]
+30:30 when we search for our creator we wakey-wakey when we wakey-wakey Hosea
+30:42 3 & 4 this is the NASB version for the
+30:49 sons of Israel will remain for many days without a king or Prince without
+30:57 sacrifice were sacred pillars without effort or high school household idols
+31:09 afterwards the son of Israel will return the sons and daughters of Israel
+31:15 kua yes rather we'll return and seek
+31:20 their creator a why and David
+31:34 we're just topping David's Auslan we're just talking Davey
+31:41 we're just talking Dabu I mean we've got
+31:48 to drive we got the drop on the David's
+31:53 the cholos the pandas mmm got the drop
+32:00 on the eggs are larks David
+32:05 [Music]
+32:07 afterwards the sons of Israel will return man wake up be aware returned to
+32:17 you return to your land and seek your Creator and David why does it go ahead
+32:23 and and and Hosea 3 & 5 VG way had a
+32:30 priest king and hundreds of years but you will return you will seek your creator and you would seek your order
+32:39 [Music]
+32:43 you seek your order love the temple are
+32:58 America's beautiful yeah pie illustration of water
+33:09 [Music]
+33:11 afterwards saw the children wakey-wakey man
+33:23 and seek their curator and David the key Raja - Raja told her the second Presta child priest cave and we don't you
+33:32 wonder why why this drought right here looks so similar
+33:47 each other you try to jab up all my legs man just ask yourself did a black man
+33:56 discover the file of you I look at the
+34:03 picture they got did a black man discover the Fountain of Youth and what
+34:11 do they call him el threats the why one
+34:19 walk like what like wongkom
+34:28 for us to join the meteorite the fire immediately dragon right you see just
+34:38 look at his ropes look at his rope let's put a side-by-side is it play play
+34:48 [Music]
+35:07 the last noble image of the needler before was substituted with it love
+35:18 [Music]
+35:28 who is press teacher so you got this boiling manuscript 12
+35:37 centuries I listen the languages and they calling it he Braille Georgian remember the kingdom of Georgia Indian
+35:45 language of the royal house the royal
+35:58 house is pandiyan wife hi so it goes on
+36:04 so it's calling it a he Braille Georgian Indian language and we just got it here call it the scholars are calling it what
+36:12 and University of Alberta the University Alberta's calling it what encrypted
+36:20 Hebrew so with that man you know we surfed a wave you can pull it up man anytime in the library go surf the wave
+36:29 and get the drive
+36:32 [Music]
+36:49 get the drive get the drive man pull it off man meditate fall back man and just
+36:58 you know flip through it man put some flutes on and just fall back and vibe
+37:04 out by morning
+37:28 [Music]
+37:45 [Music]
+37:53 [Music]
+38:04 they can't crack the cold man when they call it a encrypted Hebrew
+38:09 [Music]
+38:16 [Music]
+38:23 [Music]
+38:35 [Music]
+38:44 the books are being done see see it's a
+38:58 lot to dig on you talk to morning master
+39:01 baby let go let go let go
+39:17 we got some digging to do oh praise Allah
+39:25 [Music]
+39:33 surf the way run I do run quite a battle
+39:52 got drive man
+39:58 [Music]
+40:08 [Music]
+40:11 sit not quite I got to drive man give a
+40:19 little applause man keep it going aqua star bail
+40:25 [Music]
+40:27 that's not the way to get this beautiful poetry every night Ron Naga run for a
+40:35 wanted applause just keep running to support their car run not gonna run just
+40:42 as fast as you can just keep letting write off your own land run not go wrong and do not look back just keep running
+40:51 around and set your trap man run Naugle
+40:57 run keep going on and on just keep
+41:02 running until all your land is gone run not go run and get out the way just keep
+41:11 running so your invaders can stay run not run till there is no land left just
+41:19 keep running you victim of grandpa run a garage do
+41:28 you feel like a winner just keep running like fleeing from a sinner run now go
+41:35 run like it is hide-and-seek just keep running - you are tired and weak run like a run - you're out of breath just
+41:43 keep running like you're avoiding yeah run Naga run like bullets of [ __ ] par
+41:51 shout out just keep running while looters roam about run like a rung
+41:58 if you are in the race just keep running while they take your place run I don't
+42:05 run do you get across the line just keep running happily like it's all just fun
+42:11 run neither run till home is out of sight just keep running away from your
+42:19 birthright run Wow keep it steady nice we've got it
+42:32 every night
+42:33 [Music]
+42:37 now we ready to sketch this morning job they go hey I got y'all better like you
+42:48 live and Ethan man time battle got to drop man alive in the ether pecan drops
+42:57 I'm con job over there man evening you know they know me it's color you know you got to get over their self away as
+43:05 the ether baby is to eat why we just keep viber not that song we just
+43:14 liven up man so let's get cozy let's get into it man - hop - everyone surfing away from joining we live right now man
+43:22 car - click on it man they go so yeah just drop man you know the
+43:29 interesting drop you know just kind of popped up so I just clicked on it I think was just dropped today so it was very new it hasn't been sitting around
+43:38 for years this this is just dropping this is their you know updated research you know I'm saying so of course we gotta roll let's let's let's compare
+43:46 contrast as you know dodge your own damn hijacks many time battle told you that and just start away man is fallback
+44:18 leggo join a new manuscript for years this mysterious document has perplexed
+44:26 scholars it's these studies weird-looking paintings but remember or you know depictions this is the 15th
+44:34 century copy even they're gonna say 15th century and we just got what the 12th century so what happens in 300 years
+44:42 everything let's go ten researchers who have all failed at deciphering the handwritten book there appear at first
+44:51 glance to be six sections purple astronomical biological cosmological
+45:01 pharmaceutical and recipes so they got herbal pharmaceutical they got recipe let's get that one more time it's six
+45:09 sections write them down if you want may I get to drop the link is in a description is given o cosmological
+45:19 astronomical biological cosmological pharmaceutical and recipes imagine was
+45:29 the first herbal herbal astronomical
+45:35 biological cosmological pharmaceutical and recipes matching illustrations help
+45:44 to hint at what the writing could signify with no proper translation of
+45:51 the manuscript yet completed that is so far been impossible to say for sure where it came from well we just got some digging on our own
+46:00 well yeah and can't nobody cracked your code nada but the mystery may have
+46:07 finally been solved City captured my
+46:16 interests the thing that got my initial attention I noticed that there was a significant
+46:25 number of work that started with the same characters but ended with different characters this pattern was quite
+46:34 familiar to me since I'm originally Turkish the Turkish language is an aggregate of one we typically the words
+46:42 contain a root at the beginning and the appreciations are added to the root word to create derivative words and sentences
+46:51 essentially this structure was visually very similar to my native tradition language I'm an electrical engineer by
+46:59 educational trait however reaching an ancient Turkish languages has been a passion of mine for five years
+47:07 I initially identified seven characters by relating them to previously
+47:14 deciphered languages I first introduced the manuscript to my oldest son Azam and
+47:24 younger side both of them seemed interested in the topic to us we decided
+47:31 to work on the manuscript as a family project now a language and writing
+47:39 structure the morning master script was written in a Turkic language which essentially is an agglutinative one and the way that works is essentially an
+47:47 agglutinative language is one that has words that are competitive roots and hour later affixed through either
+47:55 prefixes or suffixes and or other roots now by doing this you can either completely vary the definition of the
+48:04 original work or you can create variations upon it and what the author did was just that now the author of the
+48:11 manuscript was actually writing in phonemic orthography phonemic orthography which essentially just means that he would spell things essentially
+48:19 just as you would hear them now the text was written from left to right it just as we would read it and furthermore once
+48:29 actually read it becomes quite evident the author's use of language demonstrates that the language he used
+48:37 was quite poetic in a sense because there's also a rhythmic structure for example on folio 33 V sunflower horrible
+48:44 if you really follow the text each and every lion is rhythmically matching so
+48:51 the first thing we did was try and identify the characters that were common between the Voynich manuscript and old
+48:59 Turkey some of the only characters are also used in several proto European and
+49:05 early Semitic languages after making the first seven characters our next step was
+49:14 to identify dog figures and illustrations with unit world labelled
+49:21 next to them here is an example from the a spherical section of the water script
+49:27 first you will notice in folio 67 R is that there were two lap segments in this
+49:34 illustration so the obvious logic was that each of these segments must be
+49:42 representing the months of a year our next step was finding all the names of
+49:49 the month then we plugged in the characters that we have deciphered if
+49:59 you are able to match five of these corresponding to the applied to schedule
+50:06 a visit with the other registrations and doing so we were able to decipher
+50:13 three new characters know the alphabet that was used to write the Voynich manuscript was comprised of 24 basic
+50:21 letters and over 62 combined letters Anton Gus the sum of these characters would actually have numerical value and
+50:29 will be used as numbers now remember remember remember I mean we
+50:40 member who you are that remembered man
+50:54 he cryptid encrypted Hebrew its Hebrew encrypted Hebrew its Hebrew encrypted
+51:02 Hebrew I remember man when we talked the
+51:09 Voynich manuscript the first Prestidge on the three india's we're just talking
+51:20 to be original in the 12th century the language is the Hebraic Georgie an
+51:27 Indian language of the royal house his
+51:36 son by his black panting wife was King pickle Rama
+51:42 the pandan you can dig on lady Hanna you can dig on David sauce Auslan his son
+51:50 his son the Babylonian exile are 1175 or
+51:57 you can definitely dig on Queen tomorrow Georgia who held it down all the way
+52:04 down we're just talking Sally mine right they go we're just talking he Braille in
+52:12 deal Indian language Georgian language or simply encrypted Hebrew it's Hebrew I
+52:22 mean you know I'm saying we just talk to press a giant we just talk to present job this is present time 30 oh man and
+52:30 they go oh over here I want to demonstrate it a couple of combined letters on the way to work if we take a look at the character chip which is
+52:39 demonstrated here and the numerical value 7 which is pronounced unit there's nothing with use combined letters such
+52:47 as this one and it will be pronounced either one of these ways so it could be pronounced Chui she she
+52:56 or Chile now that would have to depend on the way this letter is actually
+53:03 placed within the word now here's another example of how the author was
+53:09 actually demonstrating combined letters three illustrations and imagery now over here we have a combined letter of P
+53:18 which is seen right here and it's inverted sideways and plus this beside
+53:26 an eye which is a sound so together or eat together the sound would make peep now EEP is translated in Turkic and to
+53:35 this day it still remains ourself as rope and oddly enough the author actually drew this character in a shape
+53:43 of a rope and here it says for Chola it just essentially means measurement it says Rob measurements during this
+53:52 process we noticed that other than the base 24 letters there are also combined letters that are
+54:00 a derivative of the base 24 furthermore the manuscript also contains numerical
+54:08 values on to bind and we also notice that first letter of the corresponding
+54:15 Turkish words of each number is also used phonetically to represent the
+54:22 combined data now going back to my astronomical example it turned out that at the top it was the amount of the
+54:32 December and the month were ordered clockwise starting from January all the way to December
+54:40 for example the 10th month is October and in the manuscript it it's as over
+54:49 Josh and using the whole Turkish dictionary is it translated as his life
+54:57 modern Turkish Guzman's autumn I means month to work I in Turkish as two
+55:06 meanings month and here it is translating as the amount of hotter than
+55:15 the 11th month which is November in the Voynich can be several and savory which
+55:26 translates as superb and bar which
+55:34 translates as Shepherd shepherd Hey look
+55:41 we don't gotta know much we just gotta put some stuff together now suffer
+55:48 you're dealing with like these suffer that we read out of which only means to make a connection or a book that makes
+55:56 connections you know it doesn't it doesn't just mean a book and suffer it means the connecting of what's in the
+56:05 book the energy connected now you got
+56:08 that I or a why this city I let's say
+56:27 moon but they don't know they don't know I just want to see what's popping up so
+56:33 you see that a why watch this let's see where we just get that a why dynasty
+56:41 drop man was it in the Kerala here we go they're a dynasty so when you
+56:49 talking about the car or the car it's right Hong Kong Prester John you got the Cara Dynasty was the first prominent
+56:58 Kingdom based in Kerala the I a why dynasty in the deep south and the egg
+57:07 mala kingdom in the north on the other in the early years a dynasty ie dynasty
+57:18 a AI artificial intelligence later known as the Vinod or subsequently that
+57:26 thoroughly I'm curved mmm dynasty ruled parts of
+57:33 India southern India in the early Sun dime age Wow and we just were digging on
+57:44 the Sun that we did on so much stuff we don't want to sign something but watch
+57:51 this the Sun calm period I'm surfing with my job right now is the period of
+58:01 the history of the ancient Tamil Nadu and Kerala so this period or history
+58:07 they're calling Sun God now remember Horus bothered that the one letter rule all right I put it like this you know
+58:17 how there's a Zion and a saya right the z io n is not the same as the s io and
+58:25 we got that before out of the wasn't the behold a pale horse we did all that it's
+58:32 in library about the Zion the wisdom the protocols of the wise man is ion which is the s io n first to mount Hermes or
+58:40 thought right but the Z is different than the s and I would just beg did I
+58:50 would just reckon to say that this side is not Sun but Zhong Zion Zion period
+59:00 and this God remember how horse Butler says the GS and C's are interchangeable
+59:06 becomes calm or con con design kind
+59:12 period you can surf the wave you know oh you're wrong but from what I'm looking
+59:20 at this is design time period and when you're talking about design remember oh remember we just
+59:30 talked to press the John did a black man discovered found you el press the one
+59:37 press the chime and don't get it twisted
+59:41 we're just talking to desire why
+59:56 let's count together one eye left and
+1:00:05 bet House floor plan intent god mm okay
+1:00:15 oh yeah oh I didn't expect to run into God ah so check this side is another
+1:00:25 wave seem an appraisal ah Wow so you can take you can get the con out of that or you can just keep the GAR
+1:00:33 man now when you go back we gonna go back man and I want you to remember
+1:00:40 what's here and you see this foot right he's gonna call it a seven and he's
+1:00:47 gonna translate it as a head right or something sounds like a yoke but he translates it as a yet and it's the same
+1:00:57 symbol and you're looking at the Pictou saying no that's a gun like the sun-god
+1:01:06 period in the Pictou is telling you that the gun is a foot a gathering and
+1:01:14 walking together walking gathering walking gathering walking gathering
+1:01:21 design is the seventh letter of the Pictou paleo-hebrew you're a food cut
+1:01:28 off nourishment not Zion it became as I mean later right it's yours on and when
+1:01:36 we say a why we say the ha look reveal your breath so it's not an outer ha it's
+1:01:45 really an inhale it's an inner ah how you say I have if I say not gonna take a breath are you gonna say oh no you're
+1:01:54 gonna say take a breath if you a boxer you get hit in the kidneys you need to breathe take a breath you gonna say hmm no you're
+1:02:03 gonna say only when you take that breath do you have revelation revealed look to see the
+1:02:11 etymology of Dragon is what to see clearly the etymology of Dragon is to
+1:02:18 see clearly look reveal you take a breath uh ah and
+1:02:26 then you exhale the wah wall of protection security security what are
+1:02:37 you adding are you adding to your security when you take a breath and wha
+1:02:45 burn that burn that damn a hijack down right mom down not until you get your
+1:02:51 high and why do you get your Sun and all praise the Creator I know everybody rock out a rock but you ask me why Rock why
+1:03:00 rock is because if I ain't got my high why by the time I get to my design or Zion by the time I get to my nourishment my
+1:03:08 cutoff my separation my rest if I ain't got my hot wife if I got my Creator by the time I walk through the door after
+1:03:17 walking through the door because the Creator the powerful leader came into my
+1:03:24 tent my house my family and we walked together drop nation Shabbat time
+1:03:30 through a door ha and entrance and the first day night Croesus is our momma Big
+1:03:37 Momma we take a breath that's our wisdom wisdom of Solomon right and then we say why and you got
+1:03:45 that York on fire the meteorite the Prester the truck died media preston then you get yours on so there's no yah
+1:03:55 before you get yours on that's why I don't say hey yeah oh yeah cuz if you ain't got your yah by the time you got yours odd what are you doing you ain't
+1:04:03 you ain't weaponized you ain't ready for the rest of the journey till you get to your water so our heart and our walk is
+1:04:12 there present before our Sun now we got our wet Bay or wet Bay our MA
+1:04:21 which is a weapon to Shabbat yours on is a weapon but you need your Creator you need your mother your father your family
+1:04:28 shaper your ha Y or your Y now you're ready for your rest that's how I know
+1:04:35 the creator's name and frequency is this breath every breath I take is the creator's name every breath you take is
+1:04:44 the Creator every breath you exhale why is the Creator then you get your rest
+1:04:52 your food your cutoff day your nourishment your separation your freedom your weapon you resigned I'm just talking Sahni or
+1:05:01 sound right Zion Zion Zion or Zion right
+1:05:07 I take the sign and then we have a god which is a what a gathering god foot
+1:05:18 gather walk now pay attention to the symbol and let's take it back we're just talking Sun God period of the
+1:05:26 Tamayo or telecom or God go to Jesus and C's are interchangeable which means the
+1:05:35 caves and G's are interchangeable we're just surfing away so zon gum or
+1:05:42 the sign con however you surfing now that we know this gum is just talking about the third love letter of the picked oh well damn how come they're not
+1:05:50 figuring this [ __ ] out now pay attention to this letter let's go back we just
+1:05:56 surf from the way oh wow now we're just talking to a and how do we get all the
+1:06:05 way to the Sargon let's back up because we're just talking about the a kingdom
+1:06:11 up to AD y'all check out that hour of truth man you dropped the DubLi on this
+1:06:18 man every Saturday 7 o'clock Pacific download that app you know right there man and surfed away who's going to be
+1:06:26 super dope we will drop our drop sponsorships pretty soon so you'll know how to sponsor each of these shows man each of the tribal members man
+1:06:34 dropping the shows and ether you can sponsor them support their GoFundMe is you know many different things because they're reading books to you weekly and
+1:06:43 it's a beautiful thing man you're talking to a kingdom which means you're talking the nagas coil man what the
+1:06:51 Nagas coiled an auger [ __ ] coil yeah man the NACA coil the temple of the
+1:06:57 Nagas man come on man can't make this [ __ ] up the a kingdom the Sun Commerce and calm
+1:07:07 gatherings on gathering as on gathering foot right walking assigned gathering
+1:07:14 almost sounds like an exodus right the AE Dynasty later known as the vinod
+1:07:22 subsequently thorough vite Dom Kurt dynasty ruled parts of southern India
+1:07:28 early sign Khan age span third century are so ruled extending tera vaada adorn
+1:07:37 and the north to nagercoil the temple in the Nagas in the south including the naturally rich Western
+1:07:46 gods gods skies sad way to get the golf's man we're just talking to cars
+1:07:53 the car yet the Corolla let go man ago let's take it back we're just talking to
+1:07:59 a man we've digging on it how we digging on it and we ain't waiting over there at the University Alberta are we waiting
+1:08:09 over there let's back it up a little bit we ain't over there with damn right you don't have you plugged in the characters
+1:08:17 that we have deciphered you are able to make a life of these months which the
+1:08:23 corresponding turkish words he applied to schedule related to the cause of the situations and in doing so they were
+1:08:31 able to Seifer really character softer I permit know the alphabet that was used to write
+1:08:38 the Voynich manuscript was comprised of 24 basic letters and over 62 combined letters and Tonga's the sum of these
+1:08:47 characters would actually have numerical value and will be used as numbers now over here I wanted to demonstrate a couple of combined letters and the way
+1:08:55 they work you dude if we take a look at the character chip which is demonstrated here and the numerical value set stop
+1:09:06 stop stop stop did you say Yeti I say Jedi you say Yeti
+1:09:16 I say Yoda [ __ ] you say Yeti I say Star
+1:09:24 Wars man you say Yeti I say uh Jedi
+1:09:33 oh you mean yeah D come on man come on
+1:09:40 man can't make this [ __ ] up just talking
+1:09:50 the car it's wrong car talking Marcus
+1:09:55 darling I'm talking the one car man
+1:10:01 Prester John man I'm just talking to
+1:10:08 Jedi or Yeti let's go
+1:10:14 Lego yeah D that's what they're calling this number that looked like a number
+1:10:22 seven right let's go back to the picked up a Leo I didn't even mean to start deciphering [ __ ] I just wanted to watch
+1:10:30 the dad documentary Richie but the books will be unsealed right he's out of seven
+1:10:37 is that a seven or is it a gone
+1:10:51 is it a gimel are we talking foot gathering walking Jedi type it Exodus
+1:11:00 with the Jedi a Jedi movement
+1:11:04 Jedi gathering is that a seven is that a
+1:11:11 seven huh
+1:11:18 is that a seven or is that a foot
+1:11:31 gathering walking yet I a Yeti or a Jedi
+1:11:37 khari wonka priest king
+1:11:43 Prester John just surfing the way ever
+1:11:50 which is pronounced UD now if you often would use combined letters such as this one and it will be pronounced either one
+1:11:58 of these ways so it could be pronounced Chewie Chia shi'ite or chili
+1:12:05 now that would have to depend on the way this letter is actually placed within
+1:12:12 the word now here's another example of how the author was actually
+1:12:19 demonstrating combine letters three illustrations and imagery now over here we have a combined letter of P which is
+1:12:26 seen right here and it's inverted sideways and plus beside an eye which is
+1:12:34 good sound so together or eat together the sound would make peep now eeep is translated in Turkic and to this day it
+1:12:43 still remains ourselves as rope and oddly enough the author actually drew this character in a shape of a rope and
+1:12:52 here it says or Chola which just essentially means measurement this has Road measurements to read this
+1:12:59 process yeah believe it it's Hebrew band don't you see the tie
+1:13:07 is right in your face ball man let's go man there are also combined letters that are a derivative of the base 24th
+1:13:17 furthermore the manuscript also contains numerical values on tonight and he also
+1:13:25 noticed that the first letter of the corresponding Turkish words of each number is also used phonetically to
+1:13:34 represent the combined letter now going back to my astronomical examples it
+1:13:41 turned out that at the top it was the amount of the December and the month we are ordered clockwise starting from
+1:13:50 January all the way to December for example the tenth month is October
+1:13:57 and in the manuscript it it's as over Josh and using the old Turkish
+1:14:05 dictionaries it translated as jews i modern Turkish Jews means autumn i means
+1:14:15 month to work I in Turkish has two meanings month and in Turkish right so
+1:14:23 you know however they flip in the sea ain't that encrypted Hebrew translation you know this is not the encrypted
+1:14:31 Hebrew translation which is talking that I a dynasty here it is translating as the mount of
+1:14:40 Alton then the 11th month which is November in Voynich it can be read as
+1:14:50 Saburo and safari which translates as support area and with the Zebras Everman
+1:14:59 you know it's all aboot modern Turkish
+1:15:06 EBU superb meaning sprinkling and raining another example could be from
+1:15:14 the seventh month of July which is read as shallow rock in Waikiki and as cholo
+1:15:23 rock in modern Turkish in addition to that the world Oregon Shorrock are both
+1:15:32 related as they both refer to the harvesting period of the year you know
+1:15:40 Turkish one of the meanings Iraq straightly translates to July as well as
+1:15:48 harvesting the work numbers not like those guys like it alright let's go truck means erotism in
+1:15:57 other words are resting in during a season similarly we have identified around 30 words with illustrations
+1:16:09 that's an interesting illustration almost like a team a tree man some type
+1:16:15 of see the arms coming out around 30 volts with illustrations now we were
+1:16:23 convinced that this is simply playing Turkish we change ourselves by
+1:16:31 translating a full page of text
+1:16:36 [Music]
+1:16:41 all right yeah so this is their turkish translation into English so I know
+1:16:50 you're excited but don't take this [ __ ] we're for work I just surf the wind let's go if you were to cleave it this
+1:16:59 harvestable sunny motel and it flower with its flat oval like loose and sticky
+1:17:06 seeds will be split and scattered the
+1:17:16 crown looking flower if most is easy to carve and has many curves and looks like
+1:17:23 it has lines of hollow black bubbles in the form of a hair like world the shrub
+1:17:31 size stalk has yellow pendulum like Fanny flower on top and a honeycomb like
+1:17:37 pattern in the center and if on a muddy watery base the plant branch collapses
+1:17:51 as the kernels inside the honeycomb pattern Center fill up with oily halva like substance the head of the plant
+1:18:00 becomes heavy and bends its head to a side and might surprisingly split the stock if the plant has to be black
+1:18:08 branches in one of the branches becomes small dwarf like a big button and shrinks and the juice inside the dying
+1:18:15 branches sucked by the tailor created and is transformed towards the 2lt
+1:18:21 branches which becomes larger healthy
+1:18:25 [Music]
+1:18:30 the yellow is too many yellowish arrow like tips of the kernel nut can be eaten consumed by a kissing motion action the
+1:18:40 weight of the harvest is such that it will benefit pay very well profitable you the shoemaker the losers - hammer worker
+1:18:49 blacksmith the scale worker partners business partners many others the happy crowd even the landscaper stock ticker
+1:18:57 man look man died you know me I don't you know I it sounds cool but I'm
+1:19:05 thinking what you think yeah I mean they these not mean anything got it
+1:19:09 yeah meaning don't got to drive the
+1:19:20 taste of the first fruits nuts and the attractive appearance of the ornamented crown captivates those buying the plant
+1:19:28 in takes full control of the buyer impressing or even the dying person will remain impressed okay
+1:19:36 the stock in the grain all together are shoveled with the wide and deep basket and the Swift motion filling you once
+1:19:43 the flowers are removed the skin of the stock can be used to braid a both sides flowers as valuable as gold
+1:19:54 the harvester farber cuts the spikes and fills the bag and bar and the buyer weighs it and feels horrible to satisfy
+1:20:02 you know we got to get the drive layout we need to get the job they don't bother Oh something interesting to note in this
+1:20:11 translation is the mention of the dying branch a third branch without the
+1:20:19 translation it's actually not easy to notice this branch but you can see it
+1:20:24 in the photo here another example of us testing this theory will be found on
+1:20:34 page 58 are we selected that page of a random and we select the first part that part of it which contained 131 words and
+1:20:41 out of those 131 words using this method we derived 28 of them if I just direct translation as a result we currently
+1:20:50 have found over 300 different words and who deciphered sufficient vocabulary
+1:20:58 that enabled us to reach 30% of entire manuscript we have just submitted a
+1:21:07 publication to the digital medieval philology Journal of John Hopkins University we invite all the other
+1:21:14 academics interested in the matter to join us in decoding the rest of the my
+1:21:20 script property of yeah
+1:21:30 [Music]
+1:21:39 I'm an just surfing way making a dismount and get to drop again we would
+1:21:47 like to thank yellow University so what we're digging on is it's highly sought after drop that's why we're over there
+1:21:54 in the ether I mean that's why we are in the EP you feel me
+1:22:00 that's why we live man rest in them in him for grace and peace the game is to
+1:22:08 his elect that's your that's yours as we
+1:22:16 take on this tie battle poetry as once you know it's yours whose world is world
+1:22:26 you to eat them is your tie battle poultry
+1:22:34 is yours because it sister gives it to you five nights a week and flashback tie
+1:22:41 battle boat that went off beautifully tonight man dig on in every every Friday
+1:22:48 at six o'clock Pacific man six o'clock Pacific we have a whole hour dedicated
+1:22:55 to Tata and battle poetry to get back to pay our minds to pay honor to the Queen
+1:23:01 in time hey come on the side we come
+1:23:14 back in the creek go ahead and click on battle poetry
+1:23:24 let's go
+1:23:35 do it a couple ways to get here drop potion you're not to take it to a lot of poetry that's been getting dropped man
+1:23:41 we got some drop from Aboriginal Hebrew dropped this week man is being a copper color awaking it has a job you know the
+1:23:50 Templar and hit it with some dry and a hop - I have a dragon man miss you
+1:23:57 bruh definitely had some beautiful poetry drop drag and drop all day I'm saying
+1:24:05 homicide five voting what'd he do we got
+1:24:12 that great run run knock around
+1:24:14 [Music]
+1:24:15 [Applause]
+1:24:19 [Music]
+1:24:25 I'm gonna go way back I'm gonna go way back Hey
+1:24:32 I'll go away back I'm click I'm clicking on cattle laughs I'm going to go to the top of
+1:24:40 this we go into the top
+1:24:55 yeah you're going to the top you know going all the way back back to
+1:25:06 [Music]
+1:25:09 Allah here we go here we go I'm going
+1:25:15 back to the real American class but I've battled I don't know if you
+1:25:23 remember this was so long ago ladies this is right when we started
+1:25:31 this is around August August 2017 but you know it doesn't mean I battle got
+1:25:42 drunk get that drive get that drive pull it up Douglas sister some love so I said hi
+1:25:51 here's the thing is the lake too
+1:25:55 [Music]
+1:25:58 i'ma drop that drop on you like this really very calm Claire
+1:26:08 thank Oh real American class but I walked I've battled take it down
+1:26:17 [Music]
+1:26:20 I pull up a seat let's go pull up a seat table out of poetry this is taya battle
+1:26:29 poetry I know you go crazy
+1:26:31 [Music]
+1:26:36 they go I respect the poet let's take it down to the steps
+1:26:45 Wow the real America Claire
+1:26:56 [Music]
+1:27:03 the ones that represent the real meaning of tribe
+1:27:10 the ones the invaders met at the time of their arrived the coat of arms shows the
+1:27:21 picture of Abraham and Sarah's kin the ones they so freely called by the
+1:27:29 corrupted word sara-san it has a swarthy brother had depicted on a red family
+1:27:38 crest it is divided with green and yellow X
+1:27:44 and shows royalty at its best
+1:27:49 [Music]
+1:27:52 the ones that are strong and always will sit and stand true like the fearless
+1:27:59 Chiefs and rulers of the noble clan and rules
+1:28:06 the ones we call warriors that you don't wanna come across was that ride-or-die
+1:28:15 like the members of Clan Ross
+1:28:22 the Queen of Sheba is really the
+1:28:27 gorgeous queen Callie the original one
+1:28:35 who reigns from the expanse of California lab they are of King David's
+1:28:45 blood and are also known as Conor the title that carries on through the
+1:28:53 lineage of King so the mine the real
+1:28:58 American Claire I've been going to turn
+1:29:06 up a knock down turn up at over here any
+1:29:23 justice but this is how we get the way to justice man attire battle got too drunk much of hi sir from the way
+1:29:33 tonight this is pleasant job 34 man we gotta keep the fire burning that's all
+1:29:40 we require of all you you know when it comes to try man it's just keep the fire
+1:29:46 burning keep the fire burning man keep throwing logs in the fire you see drop nation building you seen when we building you seeing me over here
+1:29:55 just digging on it may see the Templar get get higher March last drop man get into class world we just talking
+1:30:04 Prestage are very much out there work in the classroom and is the dojo look man
+1:30:11 what up man oh yeah oh yeah yeah man
+1:30:17 it's the dojo you know how to do it man when you come through the dome you know how you doing man watch out to everyone drop in great comments man Jack
+1:30:25 you Anthony keeps on dropping great comments man let's go man Jackie and he got the job
+1:30:33 native words suits so get these legs man click on anything she drive it's gonna make sense
+1:30:40 we're just talking what kind I man Henry William says keep dropping damn gems bro what it do Henry woods not you're a
+1:30:48 bunch of hi can universe to fit me 365 day says drop cold just talking aborted
+1:30:55 now you're scared man what it do peculiar people says I've registered I still can't get it library I say one two three four he said thank you can't wait
+1:31:04 bro there we go get you did it though one two three folk get you through the dumped into the word
+1:31:11 into the adult Joe into the dojo we're not saying waka flocka man with it
+1:31:18 really do Natasha Robinson copper-colored rack Don says man there's a another Walker Indian tribe area
+1:31:26 northwest and washing tear so you got the walkers walkers everywhere Devin that in the nature part dare to copper- colored dragging is supposed to
+1:31:34 reside at and have breeding grounds we just talking Feeney's man free Feeny's Sheila born since the wife died when it
+1:31:43 do you see the ball ray as far as he said we got dies to hijack talk to the hand Kelly Templar order the black road
+1:31:54 yeah that professors name is George Kahn drug God he said I can't make this stuff up not at all
+1:32:03 Aboriginal Jim finder says piece of like just what I need the grand rising today great drop man my doctor everybody man
+1:32:11 Anthony quick area man Sheila miles man Ryan Dickerson tell Lisa moon and all
+1:32:18 and all week old man much I fall beautiful comments surfing away with us man surfing away with me we're just
+1:32:25 talking to exit locks man you're just talking job nation we come together we
+1:32:31 shop about up man swing whatever you do man keep on Shibata man keep on vibing up keep on rocking keep on surfing away
+1:32:40 get the drive see what's going on see what's happening next I look forward to getting into Toussaint L'Ouverture with job and we had
+1:32:48 good time dropping it last night on the Shibata show they get on that Tucson the overture and he's talking to Franks and
+1:32:55 the ruse the Franks and the rooster French the Franks - French - Frank's you talking to Templar he talking to ruse
+1:33:03 and Frank's forming the Knights Templar at the French the Franks Prestage on keep the trap man keep on digging on it
+1:33:12 keep all David man we out of here man remember it's already here for you you know I mean you can dig on it you can
+1:33:20 decipher on your own you don't need no degree you need nobody you know give you a magical handshake to do it you talk about the Voynich manuscript you're
+1:33:29 talking about the rhythm you're talking about the flow man you're talking about the rhythm and the flow man which means
+1:33:36 you just talking what you're just talking drop nation we gather man we get to our rhythm we get our flow going and
+1:33:44 say look at him I'm gonna try to hijack the void you can't hijack the point you gotta decipher it man you gotta get the
+1:33:51 truck you got to decide for the void man you talk to soli minds he was talking to wisdom of Sally mind and I know you
+1:34:01 going through a few things my people I know you diggin on a few things man but remember man afflicted in a few things
+1:34:07 and many they shall be well rewarded I'm talking about the wisdom of Solomon chapter 3 get the link I'm dropping this
+1:34:16 - as gold in the furnace he had proved him and as a victim of Holocaust
+1:34:22 Holocaust means what it means it means a burnt offering a hole burning you've
+1:34:29 been holy burned a hole burning you've been holy burned a destruction of many people you've been destroyed but have
+1:34:39 you really been destroyed but in the souls of the just of the hands of a while and the torment of death shall not
+1:34:47 touch them but you said well we die drop we were destroyed job what about our
+1:34:53 destruction drop in verse 2 wisdom of Solomon says in the sight of the unwise
+1:35:00 they seemed to die in the sight of the unwise and their departure was taken for
+1:35:09 misery but we're miserable drop we're dying drop in the sight of the unwise
+1:35:18 they seem to die and their departure is taken for misery or mistaken for misery
+1:35:25 and their going away from us for utter destruction we were destroyed at truck it looked
+1:35:33 like it right it looks like it right it looks like it in the sight in the sight of the unwise but what's the wisdom of
+1:35:43 Solomon talking about what's the wisdom of Solomon talking about the book of the
+1:35:49 wisdom of Solomon in the sight of the unwise they seem to die we were talking
+1:35:57 about wearing some type of simulation drugged and their departure was taken from misery and their going away from us for other destruction for it they are in
+1:36:06 peace and reality and though in the sight of men they suffer torments in the
+1:36:12 sight of men but you are the Nagas their hope is full of immortality Naga in
+1:36:22 mortality afflicted in a few things in many they shall be well rewarded because Hawaii has tried them and found them
+1:36:30 worthy of himself and as gold go dragon gold in the furnace he has
+1:36:38 proved their gold you don't have to be afraid of the fire you pure gold
+1:36:44 you just get refined by the fire when you realize your pure gold you're not afraid of the hijack but on being
+1:36:52 hijacked with a bunch of static you say bring it on bring it on give me more because I'm being refined
+1:36:59 I'm pure gold as gold and the furnace he has proven and as a victim of a
+1:37:08 Holocaust he has received them holy burn burnt offering and in time there shall be respect add
+1:37:16 to them these people these Nagas will be respected again these Gold's of times
+1:37:21 will be respected again in time there
+1:37:28 shall be respect had to live why the
+1:37:35 just shall shine and shall run to and fro like sparks among the reed love to earth Reed they shall shine and run to
+1:37:45 and fro like sparks fire we're just talking immortality which means what
+1:37:53 there's only one question you ask when you're talking about immortality you say
+1:38:00 what say with me did a black man
+1:38:08 discovered the Fountain of Youth we're just talking immortality and mortality
+1:38:17 this is President John 34 and we're just talking in mortality and mortality
+1:38:26 [Music]
+1:38:36 to account for Presta John's age and work around it Robert Silverberg in the 1972 book the realm of Prester John
+1:38:44 wrote that the legend of pressed of the Fountain of Youth in Ethiopia which one
+1:38:50 was blended in an interpolation is the Virgin transcribe a slightly later
+1:38:57 manuscript and superbirds book here's a version of the press to John letter we're just talking press to time we're
+1:39:04 just talking about the exit locks Raja Raja we just talked people wild card press the charm
+1:39:13 whoever drinks of its water three times without having eaten will have no illness for 30 years and when he has
+1:39:22 drunk of it he will feel as if he has even the finest meat and spices for it is full of God's grace a while
+1:39:30 a person who bathes in this fountain this is the original baptism it was living water not a sprinkle and not an
+1:39:38 ocean living water a person who bathes in this fountain of
+1:39:45 youth' whether he be of one hundred or a thousand years will regain the age of 30 to know that we pressed a child is
+1:39:54 saying we in my tribe we in my people we were born and blessed in the womb of our
+1:40:02 mothers five hundred and sixty-two years ago nada we know that we were born and
+1:40:11 blessed in the womb of our mother five hundred and sixty two years ago and since then we are bathed in the Fountain
+1:40:18 of Youth six times in mortality the
+1:40:27 whole tribe was born over five hundred and sixty years ago the whole tribe has bathed six times in the living water in other words Presta John was letting
+1:40:36 the readers know that by the miracle or the found of youth he was five hundred and sixty-two years old and going strong
+1:40:45 [Music]
+1:40:47 as a result of this interpolation building on the Fountain of Youth herodotus and identified the Ethiopian 1,500 years before Europe's difficulty
+1:40:54 in making contact with Prestage on Dan was in no moment Silverberg harvest for he was and more tall and could wait a
+1:41:03 while longer to be discovered President John was in the most exclusive club exclusive club of personalities who had staying power for centuries not years
+1:41:13 they were looking for treasure for centuries not years centuries not years
+1:41:20 or minutes centuries he's immortal
+1:41:25 immortal Dragon King he Brea you're G
+1:41:32 press the giant right just talking immortality Wow
+1:41:42 so we digging all these man and you wondering what we're talking about and why we dig our present job when we talk
+1:41:50 about immortality we're just talking the wisdom of Solomon and though in the sight of men they'd suffer torments
+1:41:58 their hope is full of immortality Dragon Kings Dragon Queen's lady Anna lady
+1:42:07 Hellena lady Marian lady khalifa sheba lady -
+1:42:13 male tomorrow let go immortality
+1:42:21 afflicted in a few things but in many they will be well rewarded because allah has tried to and found him worthy of
+1:42:28 himself as gold in the furnace he has proved them and as a victim of a holocaust he has received them and in
+1:42:37 their time in time shall be there shall be there shall be respect had to them
+1:42:48 Wow Wow appreciate y'all for Diggler impressive John 34 keep surfing the wave
+1:42:55 and know that we are already impressed John the press - our number 23 so why are you waiting on Preston John 35 take
+1:43:04 on the press to our go to the site made if you're serious about Preston chart
+1:43:10 heat up the site man hit up the search
+1:43:16 box man talk about the Voynich manuscript Mary
+1:43:24 [Music]
+1:43:29 if you just want to get it fast go to the search box that works really good type impressed ajar yeah press the giant
+1:43:38 hour you want the specific drop Wow
+1:43:48 get that press to drop that they go at a
+1:44:04 game in five days a week man surfed away five days a week man he gave it to the press to our Manos
+1:44:12 [Music]
+1:44:14 I'll bet my back I just put Presta out with everything and then you got
+1:44:22 depressed out yeah dig on it look at all that all these are about an hour long
+1:44:29 and suppress the island goes down every Monday through Friday 9 p.m. Pacific
+1:44:35 time you got depressed out Monday through Friday 9 p.m. Pacific time
+1:44:48 you can dig on all the press the house surf the way man all the way down all the way down all the way dad all over
+1:44:56 the town all the dad man there's lots of Prester John drop through the Dagon before you wait for press to turn 35 but
+1:45:04 just go up here better type in the press the hour get the drive man and you know we gonna fly together family you gonna
+1:45:13 dig on it together man y'all keep staying keep it sunny man keep that time God write that God it's on God never who
+1:45:23 you are we're just talking the Sun God what the a dynasty man design gone
+1:45:32 period get yours on get your gum get your foot blue the dog and surfed away
+1:45:40 Wow
+1:45:44 [Music]
+1:45:50 [Music]
+1:45:58 you
+--- END OF TRANSCRIPT ---
