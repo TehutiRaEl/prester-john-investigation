@@ -68,20 +68,23 @@ Prester John myth across 169 long-form videos (471.1 hours). This repo collects:
 - No channel claim is ever restated as fact. No belief, narrative, or theme is
   adopted without evidence. Where the evidence is thin, say so.
 
-## Status (2026-11-26 evening — full workspace pushed)
+## Status (2026-11-27 morning — full workspace pushed, overnight run)
 
-- Transcripts: **1 of 169 real transcripts on file** — video #1
-  (768 segments, 12,492 words, `transcripts/001_CmJBFdpvS1s.txt`).
-  The other 168 files in `transcripts/` are stubs marked NOT TRANSCRIBED;
-  they are included so the inventory is complete, and they are NOT
-  transcripts — a stub is never presented as a real transcript.
-  Captions exist for video #1 only (of 7 checked); videos #2–#7 have none.
-  Whisper is ready but audio acquisition is blocked.
-- Descriptions: **147 of 169 with description text on file**, 21 failed
-  (HTTP 429 rate limit, plus n=55 placeholder) and queued for re-fetch by the
-  overnight cron (12:00 AM–7:00 AM Pacific nightly, from Fri Nov 27).
-  See `PROGRESS.md` for the exact 21-video queue.
-- Links: **4,949 occurrences, 1,217 unique URL strings, 547 normalized
+- Transcripts: **35 of 169 real transcripts on file** — #1, #4, #6–#15,
+  #17–#28, #30–#37, #38–#40. The other 134 files in `transcripts/` are stubs
+  marked NOT TRANSCRIBED; they are included so the inventory is complete, and
+  they are NOT transcripts — a stub is never presented as a real transcript.
+  Caption coverage: 35 of the 40 videos checked have captions; 5 confirmed
+  without captions (#2, #3, #5, #16, #29 — all panel-verified). Captions are
+  the rule, not the exception — the early "most videos have no captions"
+  assumption is overturned. Whisper is ready but audio acquisition is blocked.
+- Descriptions: **165 of 169 rows hold description text**, 3 failed
+  (n=144, 145, 146) and queued for re-fetch by the overnight cron
+  (12:00 AM–7:00 AM Pacific nightly). See `PROGRESS.md` for the queue.
+  Note: n=1's description text lives in
+  `analysis/template_description_video001.md`; its descriptions.jsonl row
+  holds the extracted links but no description_text.
+- Links: **5,746 occurrences, 1,282 unique URL strings, 568 normalized
   domains** — see `analysis/all_links.md`. Top domains: en.wikipedia.org (435),
   432thedrop.com (386), books.google.com (221), geni.com (174), gofundme.com (151).
 - Template finding: only video #1 matches the video #1 template exactly;
@@ -93,8 +96,12 @@ Prester John myth across 169 long-form videos (471.1 hours). This repo collects:
   0 lines), NoteGPT stopped at a sign-in wall on #2. Neither produced
   text. The rotation's other caption tools must each be live-tested
   before they are trusted.
+- Compound analysis (`analysis/COMPOUND.md`) is v0.2: counts corrected after
+  the overnight run; term-count, top-domain, and format sections are still
+  on the old 147-description base and are labelled as such. The
+  transcript-based compound is still pending.
 
-## Repo layout (217 files, full workspace inventory)
+## Repo layout
 
 - `PROGRESS.md` — the checkpoint log: every batch, every blocker, every
   decision, in order.
@@ -102,7 +109,7 @@ Prester John myth across 169 long-form videos (471.1 hours). This repo collects:
   (n, video_id, title, duration).
 - `playlist.err` — the yt-dlp error log from the index pull.
 - `batches/batch_01.txt` … `batch_10.txt` — the 10 batch work lists.
-- `transcripts/` — 1 real transcript + 168 stubs marked NOT TRANSCRIBED,
+- `transcripts/` — 35 real transcripts + 134 stubs marked NOT TRANSCRIBED,
   one file per video (`NNN_<video_id>.txt`).
 - `transcripts/COVERAGE.md` — caption coverage log and the block record.
 - `analysis/descriptions.jsonl` — one JSON object per video (description + links).
@@ -114,7 +121,7 @@ Prester John myth across 169 long-form videos (471.1 hours). This repo collects:
 - `analysis/link_stats.json` — link statistics.
 - `analysis/template_description_video001.md` — the channel's reused link-dump
   description (video #1), used as the diff baseline.
-- `analysis/COMPOUND.md` — running compound analysis (v0.1, descriptions-only),
+- `analysis/COMPOUND.md` — running compound analysis (v0.2, counts corrected),
   bias-separated: Verified / Channel claim / Inference / Unverified.
 - `analysis/PERIPHERAL_VISION.md` — what the repo can be used for, and what
   the edges of the data show.
@@ -122,7 +129,9 @@ Prester John myth across 169 long-form videos (471.1 hours). This repo collects:
   transcripts, with live-test results.
 
 Not in the repo (tooling, not research): the Python venv and the 464 MB
-Whisper model — they are tools, not sources.
+Whisper model — they are tools, not sources. Panel PDFs (`analysis/panel_pdfs/`,
+34 files, 74 MB) are binary proof artifacts kept in the local workspace only;
+the snapshot push supports UTF-8 files only, so they are not in this push.
 
 ## License / visibility
 
