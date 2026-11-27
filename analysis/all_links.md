@@ -1,0 +1,1270 @@
+# All links — Priest King Prester John playlist (deduplicated)
+
+Channel: 432 The Drop Radio (@432thedropradio). Playlist: "Priest King Prester John" (169 videos).
+Source: video descriptions fetched 2026-11-26 via text-fetch of each video page (youtu.be short URLs; the fetcher strips `?v=` from watch URLs).
+Coverage: 148 of 169 videos fetched. NOT fetched (21): n=19, 20, 21, 55, 80, 81, 82, 83, 84, 85, 91, 92, 93, 94, 112, 113, 114, 115, 144, 145, 146 — re-fetch pending (overnight cron).
+
+## Totals (computed from descriptions.jsonl, 2026-11-26)
+
+- Total link occurrences: **4949**
+- Complete URLs (as fetched, not ending in `...`): **1078**
+- Truncated URLs (ending in `...`, as fetched): **3785** — NOT complete working links; do not present them as such until re-resolved in a live browser.
+- YouTube video/playlist references with no URL exposed in the fetch: **86** (title only, url null in the JSONL)
+- Unique URL strings as fetched: **1217** (truncated variants of the same target count separately — the true unique-target count is lower and can only be settled once truncated URLs are re-resolved)
+- Unique domains, normalized (www. stripped; truncated hosts bucketed together): **547**
+
+## Top 20 linked domains (by occurrence; www. stripped)
+
+| Rank | Domain | Occurrences |
+|---|---|---|
+| 1 | `en.wikipedia.org` | 435 |
+| 2 | `432thedrop.com` | 386 |
+| 3 | `books.google.com` | 221 |
+| 4 | `geni.com` | 174 |
+| 5 | `gofundme.com` | 151 |
+| 6 | `biblehub.com` | 138 |
+| 7 | `<no-host / relative / fragment>` | 111 |
+| 8 | `<truncated host>` | 107 |
+| 9 | `paypal.com` | 103 |
+| 10 | `britannica.com` | 99 |
+| 11 | `webstersdictionary1828.com` | 98 |
+| 12 | `google.com` | 87 |
+| 13 | `streaming.radio.co` | 78 |
+| 14 | `upload.wikimedia.org` | 76 |
+| 15 | `jstor.org` | 57 |
+| 16 | `etymonline.com` | 53 |
+| 17 | `serenityhome.wordpress.com` | 51 |
+| 18 | `archive.org` | 50 |
+| 19 | `jewishencyclopedia.com` | 48 |
+| 20 | `case.edu` | 47 |
+
+Notes on the top 20: `<no-host / relative / fragment>` (111) covers relative paths and bare fragments pasted in descriptions (e.g. `/ membership`, `/ 511017888949917088`) plus local `file:///` paths; `<truncated host>` (107) covers URLs whose hostname itself was cut off by the fetcher (e.g. `warlockasyluminternationalnew...`) — the full host is unknown, not guessed.
+
+## Deduplicated URLs (all 1,217 as-fetched strings, most frequent first)
+
+Format: `count × URL` — `TRUNCATED` means the fetched text ends in `...` and the URL is incomplete.
+
+- 78 × `https://streaming.radio.co/s96609da25...` TRUNCATED
+- 76 × `https://upload.wikimedia.org/wikipedi...` TRUNCATED
+- 68 × `http://432thedrop.com/NewDrop/drop-shop/`
+- 63 × `http://webstersdictionary1828.com/Dic...` TRUNCATED
+- 61 × `https://www.paypal.com/donate/?cmd=_s...` TRUNCATED
+- 51 × `https://serenityhome.wordpress.com/20...` TRUNCATED
+- 51 × `https://www.gofundme.com/2q4bwxks`
+- 50 × `http://432thedrop.com/`
+- 50 × `http://432thedrop.com/NewDrop/6510-2/`
+- 47 × `http://432thedrop.com/uploads/3/3/8/9...` TRUNCATED
+- 47 × `http://www.case.edu/affil/GAIR/cba/ru...` TRUNCATED
+- 46 × `http://freesalim.net/content/censorsh...` TRUNCATED
+- 43 × `https://www.gofundme.com/f/help-us-bu...` TRUNCATED
+- 42 × `http://realhistoryww.com/world_histor...` TRUNCATED
+- 42 × `https://www.mhoe.clothing/`
+- 41 × `http://grimfinger.net/AurelianNPKMap.png`
+- 40 × `https://itunes.apple.com/app/id132730...` TRUNCATED
+- 40 × `https://play.google.com/store/apps/de...` TRUNCATED
+- 37 × `https://books.google.com/books?id=4v5...` TRUNCATED
+- 36 × `http://432thedrop.com/uploads/3/5/3/3...` TRUNCATED
+- 36 × `https://www.britannica.com/biography/...` TRUNCATED
+- 35 × `https://webstersdictionary1828.com/Di...` TRUNCATED
+- 34 × `https://cash.app/$432TheDropRadio`
+- 34 × `https://www.jstor.org/stable/201238?s...` TRUNCATED
+- 33 × `https://moorishnews.wordpress.com/201...` TRUNCATED
+- 32 × `https://www.geni.com/people/Exilarch-...` TRUNCATED
+- 31 × `http://piedmontvahistory.org/archives...` TRUNCATED
+- 30 × `https://biblehub.com/jps/hosea/3.htm`
+- 30 × `https://en.wikipedia.org/wiki/Chileab`
+- 30 × `https://the-red-thread.net/genealogy/...` TRUNCATED
+- 29 × `http://amerique-latine.com/ala/en/cus...` TRUNCATED
+- 29 × `http://www.fiaah.org/content/view/24/59/`
+- 29 × `https://archive.org/stream/nationsame...` TRUNCATED
+- 29 × `https://www.britannica.com/place/Cuzco`
+- 28 × `http://432thedrop.com/NewDrop/drop-li...` TRUNCATED
+- 28 × `http://www.crystalinks.com/emerald8bw...` TRUNCATED
+- 28 × `http://www.gizapyramid.com/Leone1.htm`
+- 28 × `http://www.moorishnationpublicrecords...` TRUNCATED
+- 27 × `https://www.geni.com/people/David-I-D...` TRUNCATED
+- 25 × `/ membership`
+- 25 × `https://www.ancient-hebrew.org/alphab...` TRUNCATED
+- 25 × `https://www.davidrumsey.com/luna/serv...` TRUNCATED
+- 25 × `https://www.geni.com/people/Rajadhira...` TRUNCATED
+- 25 × `https://www.paypal.com/cgi-bin/webscr...` TRUNCATED
+- 24 × `http://eepurl.com/bDI7Tj`
+- 24 × `http://www.jewishencyclopedia.com/art...` TRUNCATED
+- 23 × `http://432thedrop.com/drop-library.html`
+- 23 × `http://www.asis.com/stag/starchiv/tra...` TRUNCATED
+- 23 × `https://www.digitalcommonwealth.org/s...` TRUNCATED
+- 23 × `https://www.gofundme.com/stewartbabyfund`
+- 22 × `http://2.bp.blogspot.com/-ZA4USbu_V30...` TRUNCATED
+- 21 × `http://allpeace.blogspot.com/2005/08/...` TRUNCATED
+- 21 × `http://www.ancientegyptonline.co.uk/t...` TRUNCATED
+- 21 × `http://www.atlantismaps.com/forum/ind...` TRUNCATED
+- 21 × `http://www.theoi.com/Phylos/Atlantes....` TRUNCATED
+- 21 × `https://earth.nullschool.net/#current...` TRUNCATED
+- 20 × `/ 432thedrop`
+- 20 × `http://www.nasa.gov/centers/dryden/pd...` TRUNCATED
+- 20 × `https://www.theroot.com/did-a-black-m...` TRUNCATED
+- 19 × `https://stolenhistory.net/threads/con...` TRUNCATED
+- 19 × `https://trumpet-call.org/2017/08/15/i...` TRUNCATED
+- 18 × `https://rumbletalk-images-upload.s3.a...` TRUNCATED
+- 18 × `https://www.432thedrop.com/`
+- 18 × `https://www.globalresearch.ca/america...` TRUNCATED
+- 17 × `https://doctrineofdiscovery.org/dum-d...` TRUNCATED
+- 17 × `https://www.gofundme.com/VanessaPerkins`
+- 17 × `https://www.lhup.edu/~dsimanek/febibl...` TRUNCATED
+- 16 × `https://books.google.com/books?id=N60...` TRUNCATED
+- 15 × `http://www.walkinginplace.org/march/0...` TRUNCATED
+- 14 × `https://en.wikipedia.org/wiki/Chickam...` TRUNCATED
+- 14 × `https://en.wikipedia.org/wiki/Little_...` TRUNCATED
+- 14 × `https://www.jewishencyclopedia.com/ar...` TRUNCATED
+- 13 × `https://books.google.com/books?id=MSM...` TRUNCATED
+- 13 × `https://cepuckett.com/inventory/index...` TRUNCATED
+- 13 × `https://drive.google.com/drive/folder...` TRUNCATED
+- 13 × `https://www.dralimelbey.com/the-offic...` TRUNCATED
+- 13 × `https://www.solbones432.com/`
+- 12 × `http://www.rogerlouismartinez.com/wp-...` TRUNCATED
+- 12 × `https://biblehub.com/jps/jeremiah/30.htm`
+- 12 × `https://en.wikipedia.org/wiki/Anan_be...` TRUNCATED
+- 12 × `https://en.wikipedia.org/wiki/Quivira`
+- 12 × `https://en.wikipedia.org/wiki/Tangut_...` TRUNCATED
+- 12 × `https://www.chapatimystery.com/archiv...` TRUNCATED
+- 12 × `https://www.google.com/search?sca_esv...` TRUNCATED
+- 12 × `https://www.paypal.com/donate/?token=<redacted>`
+- 11 × `/ @432thedropradio`
+- 11 × `https://2.bp.blogspot.com/-T0PAwm-Nzn...` TRUNCATED
+- 11 × `https://books.google.com/books?id=s4O...` TRUNCATED
+- 11 × `https://en.wikipedia.org/wiki/Daniel_...` TRUNCATED
+- 11 × `https://www.etymonline.com/search?q=d...` TRUNCATED
+- 10 × `/ discord`
+- 10 × `/ tdr432`
+- 10 × `http://www.viewzone.com/phoenician.html`
+- 10 × `https://biblehub.com/jps/psalms/89.htm`
+- 10 × `https://ctruth.today/fomenkos-new-chr...` TRUNCATED
+- 10 × `https://en.wikipedia.org/wiki/Toghrul`
+- 10 × `https://en.wikipedia.org/wiki/Treaty_...)`
+- 10 × `https://jesseben.wordpress.com/2011/0...` TRUNCATED
+- 10 × `https://www.chabad.org/library/articl...` TRUNCATED
+- 10 × `https://www.dropbox.com/home/Antarcti...` TRUNCATED
+- 10 × `https://www.gofundme.com/f/emergency-...` TRUNCATED
+- 10 × `https://www.jewishencyclopedia.com/ar....` TRUNCATED
+- 9 × `http://432thedrop.com/NewDrop/2018/04...` TRUNCATED
+- 9 × `https://books.google.com/books?id=Meo...` TRUNCATED
+- 9 × `https://www.biblegateway.com/passage/...` TRUNCATED
+- 9 × `https://www.google.com/search?rlz=1CA...` TRUNCATED
+- 9 × `https://www.holybooks.com/wp-content/...` TRUNCATED
+- 8 × `http://www.podsnack.com/432TheDrop/`
+- 8 × `https://books.google.com/books?id=jV1...` TRUNCATED
+- 8 × `https://en.wikipedia.org/wiki/Keraites`
+- 8 × `https://en.wikipedia.org/wiki/Prester...` TRUNCATED
+- 8 × `https://founders.archives.gov/documen...` TRUNCATED
+- 8 × `https://marvel.fandom.com/wiki/Preste...)`
+- 8 × `https://www.etymonline.com/search?q=y...` TRUNCATED
+- 8 × `https://www.geni.com/people/Princess-...` TRUNCATED
+- 8 × `https://www.historytoday.com/miscella...` TRUNCATED
+- 8 × `https://www.researchgate.net/publicat...` TRUNCATED
+- 7 × `http://2.bp.blogspot.com/-T0PAwm-NznE...` TRUNCATED
+- 7 × `http://432thedrop.com/NewDrop/drop-chat/`
+- 7 × `http://penelope.uchicago.edu/josephus...` TRUNCATED
+- 7 × `http://www.hvk.org/2004/0304/123.html`
+- 7 × `http://www.wikinoah.org/en/index.php?...` TRUNCATED
+- 7 × `https://biblehub.com/jps/psalms/83.htm`
+- 7 × `https://blogs.bl.uk/digitisedmanuscri...` TRUNCATED
+- 7 × `https://eliyahuproject.blogspot.com/2...` TRUNCATED
+- 7 × `https://en.wikipedia.org/wiki/Caddo_l...` TRUNCATED
+- 7 × `https://fliphtml5.com/uymh/zaye`
+- 7 × `https://gofund.me/fe01e191`
+- 7 × `https://ia800908.us.archive.org/2/ite...` TRUNCATED
+- 7 × `https://link.springer.com/chapter/10....` TRUNCATED
+- 7 × `https://www.432thedrop.com/the-gate-o...` TRUNCATED
+- 7 × `https://www.catholic.org/encyclopedia...` TRUNCATED
+- 7 × `https://www.encyclopedia.com/religion...` TRUNCATED
+- 7 × `https://www.etymonline.com/word/Abyss...` TRUNCATED
+- 7 × `https://www.geni.com/people/Anan-bar-...` TRUNCATED
+- 7 × `https://www.gofundme.com/f/xp6mzv-tex...` TRUNCATED
+- 7 × `https://www.latimes.com/nation/la-na-...` TRUNCATED
+- 7 × `https://www.paypal.me/432thedrop`
+- 7 × `https://www.sacred-texts.com/earth/am...` TRUNCATED
+- 6 × `http://432thedrop.com/NewDrop/drop-tu...` TRUNCATED
+- 6 × `http://432thedrop.com/NewDrop/wp-cont...` TRUNCATED
+- 6 × `http://www.theroot.com/did-a-black-ma...` TRUNCATED
+- 6 × `https://biblehub.com/jps/deuteronomy/...` TRUNCATED
+- 6 × `https://books.google.com/books?id=Ecu...` TRUNCATED
+- 6 × `https://books.google.com/books?id=sBE...` TRUNCATED
+- 6 × `https://en.wikipedia.org/wiki/Hydroge...` TRUNCATED
+- 6 × `https://en.wikipedia.org/wiki/Quantum...` TRUNCATED
+- 6 × `https://michaelruark.blog/2019/11/21/...` TRUNCATED
+- 6 × `https://script.google.com/macros/s/AK...` TRUNCATED
+- 6 × `https://www.biblicalcyclopedia.com/J/...` TRUNCATED
+- 6 × `https://www.britannica.com/topic/Pres...` TRUNCATED
+- 6 × `https://www.encyclopedia.com/people/p...` TRUNCATED
+- 6 × `https://www.etymonline.com/search?q=utah`
+- 6 × `https://www.geni.com/people/Davit-Sos...` TRUNCATED
+- 5 × `/cdzrn24o-g8`
+- 5 × `http://432thedrop.com/NewDrop/2017/11...` TRUNCATED
+- 5 × `http://432thedrop.com/NewDrop/2017/12...` TRUNCATED
+- 5 × `http://globalchristiancenter.com/chri...` TRUNCATED
+- 5 × `http://images.shulcloud.com/618/uploa...` TRUNCATED
+- 5 × `http://www.zionism-israel.com/dic/Kar...` TRUNCATED
+- 5 × `https://432thedrop.com/NewDrop/2017/1...` TRUNCATED
+- 5 × `https://432thedrop.taplink.ws/`
+- 5 × `https://archive.org/details/TheVoynic...` TRUNCATED
+- 5 × `https://archive.org/details/bub_gb_Yc...` TRUNCATED
+- 5 × `https://avalon.law.yale.edu/18th_cent...` TRUNCATED
+- 5 × `https://biblehub.com/jps/daniel/1.htm`
+- 5 × `https://books.google.com/books/about/...` TRUNCATED
+- 5 × `https://books.google.com/books?id=iSY...` TRUNCATED
+- 5 × `https://books.google.com/books?id=k7X...` TRUNCATED
+- 5 × `https://books.google.com/books?id=mhK...` TRUNCATED
+- 5 × `https://books.google.com/books?id=z9g...` TRUNCATED
+- 5 × `https://books.google.com/books?id=zel...` TRUNCATED
+- 5 × `https://conspiracy-cafe.com/apps/blog...` TRUNCATED
+- 5 × `https://devdutt.com/articles/when-pre...` TRUNCATED
+- 5 × `https://en.wikipedia.org/wiki/Amazons`
+- 5 × `https://en.wikipedia.org/wiki/Draggin...` TRUNCATED
+- 5 × `https://en.wikipedia.org/wiki/Ossetians`
+- 5 × `https://en.wikipedia.org/wiki/Qara_Kh...` TRUNCATED
+- 5 × `https://en.wikipedia.org/wiki/Sosruko`
+- 5 × `https://en.wikipedia.org/wiki/Strait_...` TRUNCATED
+- 5 × `https://findwords.info/term/nestor`
+- 5 × `https://mailchi.mp/432thedrop/tribe-u...` TRUNCATED
+- 5 × `https://mhoe.clothing/`
+- 5 × `https://newafrikan77.files.wordpress....` TRUNCATED
+- 5 × `https://pontificates54.rssing.com/cha...` TRUNCATED
+- 5 × `https://study.com/academy/lesson/batt...` TRUNCATED
+- 5 × `https://warlockasyluminternationalnew...` TRUNCATED
+- 5 × `https://www.abarim-publications.com/D...` TRUNCATED
+- 5 × `https://www.alamy.com/stock-photo/ama...` TRUNCATED
+- 5 × `https://www.ancient-origins.net/artif...` TRUNCATED
+- 5 × `https://www.bible.com/bible/316/GEN.1...` TRUNCATED
+- 5 × `https://www.catholicity.com/encyclope...` TRUNCATED
+- 5 × `https://www.chabad.org/blogs/blog_cdo...` TRUNCATED
+- 5 × `https://www.definitions.net/definitio...` TRUNCATED
+- 5 × `https://www.ebay.com/itm/Map-world-ma...` TRUNCATED
+- 5 × `https://www.etymonline.com/search?q=a...` TRUNCATED
+- 5 × `https://www.geni.com/people/Djadaron-...` TRUNCATED
+- 5 × `https://www.geni.com/people/Judah-I-R...` TRUNCATED
+- 5 × `https://www.geni.com/people/Lady-Hana...` TRUNCATED
+- 5 × `https://www.geni.com/people/Solomon-I...` TRUNCATED
+- 5 × `https://www.hebrewpod101.com/blog/201...` TRUNCATED
+- 5 × `https://www.kingjamesbibleonline.org/...` TRUNCATED
+- 5 × `https://www.newworldencyclopedia.org/...` TRUNCATED
+- 5 × `https://www.paypal.com/paypalme2/432t...` TRUNCATED
+- 5 × `https://www.raremaps.com/gallery/deta...` TRUNCATED
+- 5 × `https://www.shavei.org/blog/2011/05/2...` TRUNCATED
+- 5 × `https://www.state.gov/u-s-relations-w....` TRUNCATED
+- 5 × `https://www.stolenhistory.org/article...` TRUNCATED
+- 4 × `$432TheDropRadio`
+- 4 × `http://chronologia.org/en/how_it_was/...` TRUNCATED
+- 4 × `http://chronologia.org/en/seven5/empi...` TRUNCATED
+- 4 × `http://grahamhancock.com/phorum/read....` TRUNCATED
+- 4 × `http://the-red-thread.net/genealogy/a...` TRUNCATED
+- 4 × `http://uswildflowers.com/detail.php?S...` TRUNCATED
+- 4 × `http://www.blackdrago.com/topics/alch...` TRUNCATED
+- 4 × `http://www.jewish-history.com/occiden...` TRUNCATED
+- 4 × `https://432thedrop.com/NewDrop/drop-c...` TRUNCATED
+- 4 × `https://432thedrop.com/drop-chat/`
+- 4 × `https://archive.org/details/ancientmy...` TRUNCATED
+- 4 × `https://bibleatlas.org/arnon.htm`
+- 4 × `https://biblehub.com/jps/ezekiel/37.htm`
+- 4 × `https://biblia.com/books/kjvapoc/2Esd...` TRUNCATED
+- 4 × `https://books.google.co.cr/books?id=i...` TRUNCATED
+- 4 × `https://books.google.com/books?id=SFQ...` TRUNCATED
+- 4 × `https://books.google.com/books?id=VHc...` TRUNCATED
+- 4 × `https://calalus.blogspot.com/2021/08/...` TRUNCATED
+- 4 × `https://dictionnaire.sensagent.lepari...` TRUNCATED
+- 4 × `https://en.wikipedia.org/wiki/Battle_...` TRUNCATED
+- 4 × `https://en.wikipedia.org/wiki/Captain...` TRUNCATED
+- 4 × `https://en.wikipedia.org/wiki/Cathay`
+- 4 × `https://en.wikipedia.org/wiki/Fountai...` TRUNCATED
+- 4 × `https://en.wikipedia.org/wiki/Moses_t...` TRUNCATED
+- 4 × `https://en.wikipedia.org/wiki/Schr%C3...` TRUNCATED
+- 4 × `https://en.wikipedia.org/wiki/Treaty_....` TRUNCATED
+- 4 × `https://en.wikipedia.org/wiki/Western...` TRUNCATED
+- 4 × `https://texashistory.unt.edu/ark:/675...` TRUNCATED
+- 4 × `https://warhammerfantasy.fandom.com/w...` TRUNCATED
+- 4 × `https://www.020mag.com/en/news/207/us...` TRUNCATED
+- 4 × `https://www.bibliotecapleyades.net/so...` TRUNCATED
+- 4 × `https://www.dropbox.com/s/6q56qkid0mp...` TRUNCATED
+- 4 × `https://www.etymonline.com/search?q=p...` TRUNCATED
+- 4 × `https://www.facebook.com/profile.php?...` TRUNCATED
+- 4 × `https://www.geni.com/people/%CA%BF%C4...` TRUNCATED
+- 4 × `https://www.geni.com/people/Hanan-Jew...` TRUNCATED
+- 4 × `https://www.geni.com/people/Rabbi-Mos...` TRUNCATED
+- 4 × `https://www.geni.com/people/Rusadan-o...` TRUNCATED
+- 4 × `https://www.geographicus.com/P/Antiqu...` TRUNCATED
+- 4 × `https://www.google.com/search?q=negat...` TRUNCATED
+- 4 × `https://www.haaretz.com/2013-09-04/ty...` TRUNCATED
+- 4 × `https://www.instagram.com/p/Chi6Wmho9...` TRUNCATED
+- 4 × `https://www.mapmania.org/static/map/o...` TRUNCATED
+- 4 × `https://www.stolenhistory.org/threads...` TRUNCATED
+- 4 × `https://xrysostom.blogspot.com/2005/0...` TRUNCATED
+- 3 × `/ was_salazar_slytherin_a_spanish_moor`
+- 3 × `http://432thedrop.com/NewDrop/2017/10...` TRUNCATED
+- 3 × `http://altaica.ru/LIBRARY/rachewiltz/...` TRUNCATED
+- 3 × `http://archive.nswiki.org/index.php?t...` TRUNCATED
+- 3 × `http://aronbengilad.blogspot.com/2021...` TRUNCATED
+- 3 × `http://frequencyoflearning.com/`
+- 3 × `http://hyperionhistory.blogspot.com/2...` TRUNCATED
+- 3 × `http://i.imgur.com/pZ0WtGq.jpg`
+- 3 × `http://joyreactor.cc/post/2958132`
+- 3 × `http://neverfearknowledge.com/wp-cont...` TRUNCATED
+- 3 × `http://read.upcolorado.com/read/go-ea...` TRUNCATED
+- 3 × `http://targum.info/pss/ps5.htm`
+- 3 × `http://www.blbclassic.org/Bible.cfm?b...` TRUNCATED
+- 3 × `http://www.freedomportal.net/forum/in...` TRUNCATED
+- 3 × `http://www.google.cat/books?id=aXM4AA...` TRUNCATED
+- 3 × `http://www.hinduwisdom.info/Glimpses_...` TRUNCATED
+- 3 × `http://www.historyguide.org/earlymod/...` TRUNCATED
+- 3 × `http://www.marvunapp.com/Appendix/pre...` TRUNCATED
+- 3 × `http://www.myjcpl.org/blogs/between-t...` TRUNCATED
+- 3 × `http://www.newadvent.org/cathen/12400...` TRUNCATED
+- 3 × `http://www.rvbeypublications.com/id76...` TRUNCATED
+- 3 × `http://www.theroot.com/articles/histo...` TRUNCATED
+- 3 × `http://www.vexillumjournal.org/wp-con...` TRUNCATED
+- 3 × `https://5a45a6f9-a-62cb3a1a-s-sites.g...` TRUNCATED
+- 3 × `https://aplanetruth.info/2022/12/13/s...` TRUNCATED
+- 3 × `https://biblehub.com/topical/r/rechab...` TRUNCATED
+- 3 × `https://blackcentraleurope.com/source...` TRUNCATED
+- 3 × `https://books.google.com/books?id=DvY...` TRUNCATED
+- 3 × `https://books.google.com/books?id=Isp...` TRUNCATED
+- 3 × `https://books.google.com/books?id=_lL...` TRUNCATED
+- 3 × `https://books.google.com/books?id=gg0...` TRUNCATED
+- 3 × `https://content.ucpress.edu/chapters/...` TRUNCATED
+- 3 × `https://courses.lumenlearning.com/sun...` TRUNCATED
+- 3 × `https://digitalcommons.unl.edu/cgi/vi...` TRUNCATED
+- 3 × `https://en.wikipedia.org/wiki/Caddoan...` TRUNCATED
+- 3 × `https://en.wikipedia.org/wiki/Clingma...` TRUNCATED
+- 3 × `https://en.wikipedia.org/wiki/Kankake...` TRUNCATED
+- 3 × `https://en.wikipedia.org/wiki/Morocca...` TRUNCATED
+- 3 × `https://en.wikipedia.org/wiki/Moroni_...)`
+- 3 × `https://en.wikipedia.org/wiki/Rimmon`
+- 3 × `https://en.wikipedia.org/wiki/SWEAT_(....` TRUNCATED
+- 3 × `https://en.wikipedia.org/wiki/Sasania...` TRUNCATED
+- 3 × `https://en.wikipedia.org/wiki/Shlomo`
+- 3 × `https://en.wikipedia.org/wiki/Simon_N...` TRUNCATED
+- 3 × `https://en.wikisource.org/wiki/Curiou...` TRUNCATED
+- 3 × `https://en.wikisource.org/wiki/The_Tr...` TRUNCATED
+- 3 × `https://encyclopediavirginia.org/entr....` TRUNCATED
+- 3 × `https://fdocuments.in/document/the-jo...` TRUNCATED
+- 3 × `https://forgottenrealms.fandom.com/wi...` TRUNCATED
+- 3 × `https://fph.fandom.com/wiki/Kara_Khitai`
+- 3 × `https://michaelruark.wordpress.com/20...` TRUNCATED
+- 3 × `https://openresearch-repository.anu.e...` TRUNCATED
+- 3 × `https://sceptreofjudah.org/2021/07/23...` TRUNCATED
+- 3 × `https://sites.google.com/site/picture...` TRUNCATED
+- 3 × `https://study.com/learn/lesson/battle...` TRUNCATED
+- 3 × `https://thenewinquiry.com/a-1787-trea...` TRUNCATED
+- 3 × `https://wikivisually.com/wiki/Karaite`
+- 3 × `https://www.abarim-publications.com/M...` TRUNCATED
+- 3 × `https://www.academia.edu/6453255/_The...` TRUNCATED
+- 3 × `https://www.amazon.com/dp/B0F5KCNPMG?...` TRUNCATED
+- 3 × `https://www.americaistheoldworld.com/...` TRUNCATED
+- 3 × `https://www.angelfire.com/in2/oahspe3...` TRUNCATED
+- 3 × `https://www.britannica.com/event/Trea...` TRUNCATED
+- 3 × `https://www.britannica.com/place/Illi...` TRUNCATED
+- 3 × `https://www.britannica.com/topic/Karaism`
+- 3 × `https://www.britannica.com/topic/Samb...` TRUNCATED
+- 3 × `https://www.csu.edu/cerc/researchrepo...` TRUNCATED
+- 3 × `https://www.daily-journal.com/news/lo...` TRUNCATED
+- 3 × `https://www.digitalhistory.uh.edu/act...` TRUNCATED
+- 3 × `https://www.dropbox.com/sh/ke3rcr050j...` TRUNCATED
+- 3 × `https://www.etymonline.com/search?q=r...` TRUNCATED
+- 3 × `https://www.fairlatterdaysaints.org/a...` TRUNCATED
+- 3 × `https://www.geni.com/people/Hana-Jewi...` TRUNCATED
+- 3 × `https://www.geni.com/people/Prince-Da...` TRUNCATED
+- 3 × `https://www.geni.com/people/Toghrul-O...` TRUNCATED
+- 3 × `https://www.globalsecurity.org/milita...` TRUNCATED
+- 3 × `https://www.google.com/search?q=danie...` TRUNCATED
+- 3 × `https://www.google.com/search?q=moroc...` TRUNCATED
+- 3 × `https://www.google.com/search?q=prest...` TRUNCATED
+- 3 × `https://www.google.com/search?q=terra...` TRUNCATED
+- 3 × `https://www.heritage-history.com/inde...` TRUNCATED
+- 3 × `https://www.history.com/this-day-in-h...` TRUNCATED
+- 3 × `https://www.historytoday.com/alastair...` TRUNCATED
+- 3 × `https://www.infolink-islam.de/Authors...` TRUNCATED
+- 3 × `https://www.isws.illinois.edu/pubdoc/...` TRUNCATED
+- 3 × `https://www.jstor.org/stable/23568485...` TRUNCATED
+- 3 × `https://www.loc.gov/resource/gdcmassb...` TRUNCATED
+- 3 × `https://www.oxfordreference.com/displ...` TRUNCATED
+- 3 × `https://www.pinterest.com/pin/3823838...` TRUNCATED
+- 3 × `https://www.piquashawnee.com/apps/blo...` TRUNCATED
+- 3 × `https://www.smithsonianmag.com/blogs/...` TRUNCATED
+- 3 × `https://www.themaparchive.com/battle-...` TRUNCATED
+- 3 × `https://www.thescottsmithblog.com/201...` TRUNCATED
+- 3 × `https://www.tiktok.com/@adeeb.ben.ele...` TRUNCATED
+- 3 × `https://www.timelessmyths.com/mirrors...` TRUNCATED
+- 3 × `https://www.visitkankakeecounty.com/O...` TRUNCATED
+- 2 × `/ 187532771962205677`
+- 2 × `/ 40673202861112479`
+- 2 × `/ 432thedropradio`
+- 2 × `/ 437412182530092184`
+- 2 × `/ 540783867727649476`
+- 2 × `/anatoly_fomenko_history_fiction_or_science...` TRUNCATED
+- 2 × `file:///home/chronos/u-a47477c65c91b669ed7f7ff34b6ad2fa33b93987/MyFiles/Downloads/Scientific%20American%20Volume%2049%20number%201%201883%20-%20Bolivian%20Saurian%20(dragon)%20page%203.pdf`
+- 2 × `http://432thedrop.com/NewDrop/2017/08...` TRUNCATED
+- 2 × `http://chronologia.org/en/articles/ma...` TRUNCATED
+- 2 × `http://digitalcommons.law.villanova.e...` TRUNCATED
+- 2 × `http://dragonball.wikia.com/wiki/Supe...` TRUNCATED
+- 2 × `http://expositions.nlr.ru/eng/ex_map/...` TRUNCATED
+- 2 × `http://gnosis.org/naghamm/silvanus.html`
+- 2 × `http://id.loc.gov/authorities/names/n...` TRUNCATED
+- 2 × `http://israelect.com/reference/Willie...` TRUNCATED
+- 2 × `http://jewishbubba.blogspot.com/2015/...` TRUNCATED
+- 2 × `http://mkjf.org/joomla/index.php/abou...` TRUNCATED
+- 2 × `http://naturalactives.com/the-legend-...` TRUNCATED
+- 2 × `http://nulll-void.com/games/wiki/doku...` TRUNCATED
+- 2 × `http://sambali.blogspot.com/2009/04/a...` TRUNCATED
+- 2 × `http://sambali.blogspot.com/2009_05_0...` TRUNCATED
+- 2 × `http://solarey.net/published-in-1510-...` TRUNCATED
+- 2 × `http://strangeside.com/sambatyon-river/`
+- 2 × `http://tanata.squarespace.com/kubla-k...` TRUNCATED
+- 2 × `http://targum.info/targumic-texts/tar...` TRUNCATED
+- 2 × `http://thebibleforstudents.com/ii-kin...` TRUNCATED
+- 2 × `http://uswildflowers.com/images/full/...` TRUNCATED
+- 2 × `http://war1812trails.com/Pushmataha.pdf`
+- 2 × `http://www.archipelago-of-strategy-ga...` TRUNCATED
+- 2 × `http://www.ats.aq/e/ats.htm`
+- 2 × `http://www.beit-nitzachon.nl/wp-conte...` TRUNCATED
+- 2 × `http://www.blackdrago.com/history/rai...` TRUNCATED
+- 2 × `http://www.britam.org/Proof/Attribute...` TRUNCATED
+- 2 × `http://www.dailymail.co.uk/news/artic...` TRUNCATED
+- 2 × `http://www.dbnl.org/tekst/putt011wale...` TRUNCATED
+- 2 × `http://www.etymonline.com/word/Nestor`
+- 2 × `http://www.genesispark.com/exhibits/e...` TRUNCATED
+- 2 × `http://www.historyguide.org/ancient/l...` TRUNCATED
+- 2 × `http://www.jewishvirtuallibrary.org/j...` TRUNCATED
+- 2 × `http://www.marvunapp.com/Appendix2/bl...` TRUNCATED
+- 2 × `http://www.mesoweb.com/publications/C...` TRUNCATED
+- 2 × `http://www.naominovik.com/wiki/Dragon...` TRUNCATED
+- 2 × `http://www.spiritandtruth.org/teachin...` TRUNCATED
+- 2 × `http://www.tuscoro.com/p/books.html`
+- 2 × `http://www.yahwehswordarchives.org/bo...` TRUNCATED
+- 2 × `https://432thedrop.com/uploads/3/5/3/...` TRUNCATED
+- 2 × `https://alexaanswers.amazon.com/quest...` TRUNCATED
+- 2 × `https://americaistheoldworld.weebly.c...` TRUNCATED
+- 2 × `https://archive.org/stream/HinduAmeri...` TRUNCATED
+- 2 × `https://archive.org/stream/pdfy-pfKeh...` TRUNCATED
+- 2 × `https://argenta-2008customs.blogspot....` TRUNCATED
+- 2 × `https://ascensionglossary.com/index.p...` TRUNCATED
+- 2 × `https://atalia.fandom.com/wiki/Atalia...` TRUNCATED
+- 2 × `https://avalon.law.yale.edu/19th_cent...` TRUNCATED
+- 2 × `https://biblehub.com/deuteronomy/32-2...` TRUNCATED
+- 2 × `https://biblehub.com/deuteronomy/34-7...` TRUNCATED
+- 2 × `https://biblehub.com/ezekiel/37-24.htm`
+- 2 × `https://biblehub.com/genesis/10-23.htm`
+- 2 × `https://biblehub.com/genesis/8-4.htm`
+- 2 × `https://biblehub.com/jps/2_samuel/22.htm`
+- 2 × `https://biblehub.com/jps/daniel/2.htm`
+- 2 × `https://biblehub.com/jps/exodus/20.htm`
+- 2 × `https://biblehub.com/jps/genesis/6.htm`
+- 2 × `https://biblehub.com/jps/joshua/1.htm`
+- 2 × `https://biblehub.com/jps/proverbs/8.htm`
+- 2 × `https://biblehub.com/jps/psalms/132.htm`
+- 2 × `https://biblehub.com/jps/psalms/74.htm`
+- 2 × `https://biblehub.com/lexicon/deuteron...` TRUNCATED
+- 2 × `https://biblescan.com/searchhebrew.ph...` TRUNCATED
+- 2 × `https://bibletruthpublishers.com/arno...` TRUNCATED
+- 2 × `https://biblioblogaroni.wordpress.com...` TRUNCATED
+- 2 × `https://bigthink.com/strange-maps/434...` TRUNCATED
+- 2 × `https://books.google.com/books?`
+- 2 × `https://books.google.com/books?id=-fC...` TRUNCATED
+- 2 × `https://books.google.com/books?id=17L...` TRUNCATED
+- 2 × `https://books.google.com/books?id=1jT...` TRUNCATED
+- 2 × `https://books.google.com/books?id=4Lw...` TRUNCATED
+- 2 × `https://books.google.com/books?id=GUA...` TRUNCATED
+- 2 × `https://books.google.com/books?id=GiT...` TRUNCATED
+- 2 × `https://books.google.com/books?id=KFv...` TRUNCATED
+- 2 × `https://books.google.com/books?id=Mg2...` TRUNCATED
+- 2 × `https://books.google.com/books?id=SD7...` TRUNCATED
+- 2 × `https://books.google.com/books?id=UVI...` TRUNCATED
+- 2 × `https://books.google.com/books?id=VRS...` TRUNCATED
+- 2 × `https://books.google.com/books?id=VqA...` TRUNCATED
+- 2 × `https://books.google.com/books?id=YFR...` TRUNCATED
+- 2 × `https://books.google.com/books?id=_gg...` TRUNCATED
+- 2 × `https://books.google.com/books?id=hWk...` TRUNCATED
+- 2 × `https://books.google.com/books?id=iPt...` TRUNCATED
+- 2 × `https://books.google.com/books?id=muf...` TRUNCATED
+- 2 × `https://books.google.com/books?id=rbg...` TRUNCATED
+- 2 × `https://books.google.com/books?id=sjD...` TRUNCATED
+- 2 × `https://books.google.com/books?id=tol...` TRUNCATED
+- 2 × `https://brill.com/display/book/edcoll...` TRUNCATED
+- 2 × `https://cgacoursemodule.hosting.nyu.e...` TRUNCATED
+- 2 × `https://chronologia.org/en/articles/m...` TRUNCATED
+- 2 × `https://collections.library.yale.edu/...` TRUNCATED
+- 2 × `https://comicvine.gamespot.com/preste...` TRUNCATED
+- 2 × `https://commons.wikimedia.org/wiki/Fi...` TRUNCATED
+- 2 × `https://content.lib.washington.edu/ma....` TRUNCATED
+- 2 × `https://core.ac.uk/download/pdf/21059...` TRUNCATED
+- 2 × `https://core.ac.uk/download/pdf/60546...` TRUNCATED
+- 2 × `https://core.ac.uk/download/pdf/72852...` TRUNCATED
+- 2 × `https://d-nb.info/1122347901/34`
+- 2 × `https://d1wqtxts1xzle7.cloudfront.net...` TRUNCATED
+- 2 × `https://definithing.com/define-dictio...` TRUNCATED
+- 2 × `https://depts.washington.edu/silkroad...` TRUNCATED
+- 2 × `https://docs.google.com/document/d/1u...` TRUNCATED
+- 2 × `https://drive.google.com/file/d/0B4Ri...` TRUNCATED
+- 2 × `https://drive.google.com/file/d/0By9v...` TRUNCATED
+- 2 × `https://en.m.wikipedia.org/wiki/Kingd...` TRUNCATED
+- 2 × `https://en.m.wikipedia.org/wiki/Rodinia`
+- 2 × `https://en.wikipedia.org/wiki/Akkadia...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Al-Masi...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Anno_Mundi`
+- 2 × `https://en.wikipedia.org/wiki/Aram,_s...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Ararat`
+- 2 × `https://en.wikipedia.org/wiki/Ararat,...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Arpachshad`
+- 2 × `https://en.wikipedia.org/wiki/Bagrati...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Balsam`
+- 2 × `https://en.wikipedia.org/wiki/Calafia`
+- 2 × `https://en.wikipedia.org/wiki/Chicora`
+- 2 × `https://en.wikipedia.org/wiki/Chiefs_...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Double-...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Feirefiz`
+- 2 × `https://en.wikipedia.org/wiki/File:Ge...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Fort_Tr...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Grand_R...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Great_C...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Gwinnet...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Jacob_Q...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/John_Ga...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Kaffir_...)`
+- 2 × `https://en.wikipedia.org/wiki/Kafir`
+- 2 × `https://en.wikipedia.org/wiki/Kang_th...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Magmati...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Mongol_...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Mooresv...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Morgan_...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Mountai...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Name_of....` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Obi_(ruler)`
+- 2 × `https://en.wikipedia.org/wiki/Prester...)`
+- 2 × `https://en.wikipedia.org/wiki/Qahtanite`
+- 2 × `https://en.wikipedia.org/wiki/Quantum....` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Queen_o...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Sambation`
+- 2 × `https://en.wikipedia.org/wiki/Searche...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Soslan`
+- 2 × `https://en.wikipedia.org/wiki/Stephan...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Terra_A...` TRUNCATED
+- 2 × `https://en.wikipedia.org/wiki/Tishbite`
+- 2 × `https://en.wikipedia.org/wiki/Yuan_dy...` TRUNCATED
+- 2 × `https://en.wikishia.net/view/Dajjal`
+- 2 × `https://en.wiktionary.org/wiki/prete`
+- 2 × `https://etymology.en-academic.com/269...` TRUNCATED
+- 2 × `https://everything-everywhere.com/the...` TRUNCATED
+- 2 × `https://forums.mmorpg.com/discussion/...` TRUNCATED
+- 2 × `https://geolines.ru/netcat_files/18/1...` TRUNCATED
+- 2 × `https://gershayim.wordpress.com/2015/...` TRUNCATED
+- 2 × `https://global.oup.com/us/companion.w...` TRUNCATED
+- 2 × `https://grahamhancock.com/phorum/read...` TRUNCATED
+- 2 × `https://gramhir.com/media/20381541413...` TRUNCATED
+- 2 × `https://grimfinger.net/HWKingdomMaps/...` TRUNCATED
+- 2 × `https://history.state.gov/milestones/...` TRUNCATED
+- 2 × `https://i.pinimg.com/originals/52/14/...` TRUNCATED
+- 2 × `https://ia801905.us.archive.org/8/ite...` TRUNCATED
+- 2 × `https://ia802707.us.archive.org/15/it...` TRUNCATED
+- 2 × `https://img1.wsimg.com/blobby/go/89e5...` TRUNCATED
+- 2 × `https://islam.fandom.com/wiki/Masih_a...` TRUNCATED
+- 2 × `https://journals.lib.unb.ca/index.php...` TRUNCATED
+- 2 × `https://juchre.org/nor/leviatha.htm`
+- 2 × `https://kingjamesbibledictionary.com/...` TRUNCATED
+- 2 × `https://manuscriptminiatures.com/5429...` TRUNCATED
+- 2 × `https://marvel.fandom.com/wiki/Stone_...` TRUNCATED
+- 2 × `https://mechon-mamre.org/e/et/et35b10...` TRUNCATED
+- 2 × `https://michaelruark.blog/2015/12/15/...` TRUNCATED
+- 2 × `https://moguldom.com/370401/the-real-...` TRUNCATED
+- 2 × `https://ncpedia.org/gazetteer/search/...` TRUNCATED
+- 2 × `https://newmexiconomad.com/esteban-th...` TRUNCATED
+- 2 × `https://northcarolinaroom.wordpress.c...` TRUNCATED
+- 2 × `https://nralego8.com/apwh/chapter14.pdf`
+- 2 × `https://nulll-void.com/games/wiki/dok...` TRUNCATED
+- 2 × `https://oldprintgallery.files.wordpre...` TRUNCATED
+- 2 × `https://peoplepill.com/people/ong-khan/`
+- 2 × `https://pmc.ncbi.nlm.nih.gov/articles...` TRUNCATED
+- 2 × `https://publicdomainreview.org/essay/...` TRUNCATED
+- 2 × `https://realhistoryww.com/world_histo...` TRUNCATED
+- 2 × `https://res.cloudinary.com/dmqxvrj5r/...` TRUNCATED
+- 2 × `https://rumble.com/v3nsqbg-prester-jo...` TRUNCATED
+- 2 × `https://s3.amazonaws.com/arena-attach...` TRUNCATED
+- 2 × `https://scholarworks.iu.edu/journals/...` TRUNCATED
+- 2 × `https://scifi.stackexchange.com/quest...` TRUNCATED
+- 2 × `https://sg.news.yahoo.com/marco-polo-...` TRUNCATED
+- 2 × `https://static1.squarespace.com/stati...` TRUNCATED
+- 2 × `https://thedailyadventuresofme.com/ho...` TRUNCATED
+- 2 × `https://thekeyofknowledge.net/lib/Rel...` TRUNCATED
+- 2 × `https://timesofmalta.com/articles/vie...` TRUNCATED
+- 2 × `https://trivent-publishing.eu/home/14...` TRUNCATED
+- 2 × `https://ultradragonball.fandom.com/wi...` TRUNCATED
+- 2 × `https://vovatia.wordpress.com/2020/03...` TRUNCATED
+- 2 × `https://voynichlanguage.fandom.com/wi...` TRUNCATED
+- 2 × `https://web-japan.org/nipponia/nippon...` TRUNCATED
+- 2 × `https://wikipedia.johncave.co.nz/inde...` TRUNCATED
+- 2 × `https://wordincontext.com/en/kofar-al...` TRUNCATED
+- 2 × `https://www.amazon.com/Khyber-Kheeber...` TRUNCATED
+- 2 × `https://www.angelfire.com/realm3/oahs...` TRUNCATED
+- 2 × `https://www.answering-islam.org/Respo...` TRUNCATED
+- 2 × `https://www.answering-islam.org/Silas...` TRUNCATED
+- 2 × `https://www.bibleodyssey.org/HarperCo...` TRUNCATED
+- 2 × `https://www.biblestudytools.com/dicti...` TRUNCATED
+- 2 × `https://www.biblestudytools.com/genes...` TRUNCATED
+- 2 × `https://www.biblestudytools.com/histo...` TRUNCATED
+- 2 × `https://www.bibliotecapleyades.net/ci...` TRUNCATED
+- 2 × `https://www.blackdrago.com/topics/alc...` TRUNCATED
+- 2 × `https://www.blbclassic.org/Bible.cfm?...` TRUNCATED
+- 2 × `https://www.britannica.com/place/Hind...` TRUNCATED
+- 2 × `https://www.britannica.com/place/Moun...` TRUNCATED
+- 2 × `https://www.cabq.gov/artsculture/kimo...` TRUNCATED
+- 2 × `https://www.californiabeaches.com/wp-...` TRUNCATED
+- 2 × `https://www.californiaindianeducation...` TRUNCATED
+- 2 × `https://www.citizensoversightmaryland...` TRUNCATED
+- 2 × `https://www.cosmic-core.org/free/arti...` TRUNCATED
+- 2 × `https://www.csmedia1.com/delreychurch...` TRUNCATED
+- 2 × `https://www.davidrumsey.com/uv/index....` TRUNCATED
+- 2 × `https://www.eliyah.com/cgi-bin/strong...` TRUNCATED
+- 2 × `https://www.enagic.com/en_US/about-en...` TRUNCATED
+- 2 × `https://www.enagic.com/en_US/what-is-...` TRUNCATED
+- 2 × `https://www.etymonline.com/search?q=s...` TRUNCATED
+- 2 × `https://www.etymonline.com/word/germa...` TRUNCATED
+- 2 × `https://www.familyeducation.com/baby-...` TRUNCATED
+- 2 × `https://www.franklintempleton.com/for...` TRUNCATED
+- 2 × `https://www.geni.com/people/Hanan-II-...` TRUNCATED
+- 2 × `https://www.geni.com/people/John-Garl...` TRUNCATED
+- 2 × `https://www.geni.com/people/King-Jose...` TRUNCATED
+- 2 × `https://www.geni.com/search?search_ty...` TRUNCATED
+- 2 × `https://www.google.com/search?q=%22Mt...` TRUNCATED
+- 2 × `https://www.google.com/search?q=arara...` TRUNCATED
+- 2 × `https://www.google.com/search?q=black...` TRUNCATED
+- 2 × `https://www.google.com/search?q=icono...` TRUNCATED
+- 2 × `https://www.google.com/search?q=kara+...` TRUNCATED
+- 2 × `https://www.google.com/search?q=katai...` TRUNCATED
+- 2 × `https://www.google.com/search?q=marco...` TRUNCATED
+- 2 × `https://www.google.com/search?q=sweat...` TRUNCATED
+- 2 × `https://www.google.com/search?q=zerub...` TRUNCATED
+- 2 × `https://www.gotquestions.org/Daniel-B...` TRUNCATED
+- 2 × `https://www.gutenberg.org/files/67330...` TRUNCATED
+- 2 × `https://www.heyalma.com/the-black-jew...` TRUNCATED
+- 2 × `https://www.ictj.org/sites/default/fi...` TRUNCATED
+- 2 × `https://www.in.gov/dnr/state-parks/pa...` TRUNCATED
+- 2 × `https://www.isu.edu/digitalgeologyida....` TRUNCATED
+- 2 × `https://www.jewishvirtuallibrary.org/...` TRUNCATED
+- 2 × `https://www.jomeokeecampground.com/`
+- 2 × `https://www.journals.uchicago.edu/doi...` TRUNCATED
+- 2 × `https://www.jstor.org/stable/1450216?...` TRUNCATED
+- 2 × `https://www.jstor.org/stable/24619141...` TRUNCATED
+- 2 × `https://www.jstor.org/stable/27786040...` TRUNCATED
+- 2 × `https://www.jstor.org/stable/2847020`
+- 2 × `https://www.jstor.org/stable/2847020?...` TRUNCATED
+- 2 × `https://www.jstor.org/stable/4421898?...` TRUNCATED
+- 2 × `https://www.legendsofamerica.com/wp-c...` TRUNCATED
+- 2 × `https://www.librarything.com/characte...` TRUNCATED
+- 2 × `https://www.marvel.com/characters/wan...` TRUNCATED
+- 2 × `https://www.moroccotomorrow.org/how-t...` TRUNCATED
+- 2 × `https://www.mtairynews.com/news/90111...` TRUNCATED
+- 2 × `https://www.mtgileadnc.com/`
+- 2 × `https://www.myjewishlearning.com/arti...` TRUNCATED
+- 2 × `https://www.newadvent.org/cathen/1240...` TRUNCATED
+- 2 × `https://www.nps.gov/moja/learn/histor...` TRUNCATED
+- 2 × `https://www.oldworldauctions.com/cata...` TRUNCATED
+- 2 × `https://www.pinterest.com/pin/5110178...` TRUNCATED
+- 2 × `https://www.polygon.com/23602923/who-...` TRUNCATED
+- 2 × `https://www.printables.com/model/1133...` TRUNCATED
+- 2 × `https://www.quora.com/Does-the-Quran-...` TRUNCATED
+- 2 × `https://www.quora.com/What-is-the-dif...` TRUNCATED
+- 2 × `https://www.rejectedprincesses.com/pr...` TRUNCATED
+- 2 × `https://www.reuters.com/world/europe/...` TRUNCATED
+- 2 × `https://www.revolvy.com/main/index.ph...` TRUNCATED
+- 2 × `https://www.roadsideamerica.com/story...` TRUNCATED
+- 2 × `https://www.sacred-texts.com/chr/apo/...` TRUNCATED
+- 2 × `https://www.sacred-texts.com/sro/hchg...` TRUNCATED
+- 2 × `https://www.sciencealert.com/there-s-...` TRUNCATED
+- 2 × `https://www.sciencedirect.com/science...` TRUNCATED
+- 2 × `https://www.strangerdimensions.com/20...` TRUNCATED
+- 2 × `https://www.superstock.com/asset/king...` TRUNCATED
+- 2 × `https://www.taotv.org/wp-content/uplo...` TRUNCATED
+- 2 × `https://www.thevintagenews.com/2018/0...` TRUNCATED
+- 2 × `https://www.wisdomlib.org/hinduism/bo...` TRUNCATED
+- 2 × `https://www.worldhistory.org/akkad/`
+- 2 × `https://www.wshu.org/off-the-path-fro...` TRUNCATED
+- 2 × `https://www.wsj.com/articles/what-the...` TRUNCATED
+- 2 × `https://www.wta.org/go-hiking/hikes/m...` TRUNCATED
+- 2 × `https://www.yahwehswordarchives.org/b...` TRUNCATED
+- 2 × `https://yandex.com/search/?text=aethe...` TRUNCATED
+- 1 × `/ 1600529866647991`
+- 1 × `/ 402284100136896`
+- 1 × `/ 511017888949917088`
+- 1 × `/ 637963103443392812`
+- 1 × `/ 735671279785751`
+- 1 × `/ balsam-for-priests-kings-and-everyday-people`
+- 1 × `/ c2e32allswm`
+- 1 × `/ chasing-path-killer`
+- 1 × `/ has_anyone_seen_these_pictures`
+- 1 × `/ sara-kali-goddess-saint-of-travellers-and-...` TRUNCATED
+- 1 × `/ the-mad-stroke-of-fortune-that-was-charles...` TRUNCATED
+- 1 × `/ the_saltair_pavilion_19001925`
+- 1 × `chrome-extension://mmeijimgabbpbgpdklnllpncmdofkcpn/app.html#/files/5a16fe86-e152-46fc-y03d-2e597838a12d`
+- 1 × `file:///home/chronos/u-b1f5932899746e83fa0f5a2f99df1e0d02a95baa/Downloads/Short_History_of_Christian_Missions_from_Abraham_and_Paul_to_Carey_1000275278.pdf`
+- 1 × `http://432thedrop.com/NewDrop/2018/02...` TRUNCATED
+- 1 × `http://alternativegenhist.blogspot.co...` TRUNCATED
+- 1 × `http://amazonwaters.org/basins/great-...` TRUNCATED
+- 1 × `http://anodyneeng.com/`
+- 1 × `http://archive.is/iq2QO#selection-531...` TRUNCATED
+- 1 × `http://bible.ort.org/books/pentd2.asp...` TRUNCATED
+- 1 × `http://biblehub.com/topical/r/rechabi...` TRUNCATED
+- 1 × `http://blogs.reuters.com/photographer...` TRUNCATED
+- 1 × `http://byustudies.byu.edu/wp-content/...` TRUNCATED
+- 1 × `http://chroniclesofmalabar.blogspot.c...` TRUNCATED
+- 1 × `http://chronologia.org/en/nch6_1_bibl...` TRUNCATED
+- 1 × `http://dsr.nii.ac.jp/toyobunko/III-2-...` TRUNCATED
+- 1 × `http://ekrembugraekinci.com/makale.as...` TRUNCATED
+- 1 × `http://files.eshkolot.ru/schwartz.pdf`
+- 1 × `http://franckenland.blogspot.com/2014...` TRUNCATED
+- 1 × `http://grandpoohbah.blogspot.com/2013...` TRUNCATED
+- 1 × `http://gumilevica.kulichki.net/Englis...` TRUNCATED
+- 1 × `http://indianexpress.com/article/expl...` TRUNCATED
+- 1 × `http://kalamu.com/neogriot/2014/10/31...` TRUNCATED
+- 1 × `http://lellimecnar.blogspot.com/2010/...` TRUNCATED
+- 1 × `http://marvel.wikia.com/wiki/Prester_...)`
+- 1 × `http://onlinebooks.library.upenn.edu/...` TRUNCATED
+- 1 × `http://ossetians.com/eng/news.php?new...` TRUNCATED
+- 1 × `http://pancocojams.blogspot.com/2016/...` TRUNCATED
+- 1 × `http://planetoftheapes.wikia.com/wiki...` TRUNCATED
+- 1 × `http://samples.sainsburysebooks.co.uk/9781317649151_sample_660684.pdf`
+- 1 × `http://targum.info/pss/ps1.htm`
+- 1 × `http://targum.info/pss/ps3.htm`
+- 1 × `http://the.heraldry.ru/text/bagratide...` TRUNCATED
+- 1 × `http://theology101.org/afr/we/we17.htm`
+- 1 × `http://thewholeannechilada.blogspot.c...` TRUNCATED
+- 1 × `http://weeklyworldnews.com/headlines/...` TRUNCATED
+- 1 × `http://wikipedia.nd.ax/wiki/Tamil_people`
+- 1 × `http://window2thepast.blogspot.com/20...` TRUNCATED
+- 1 × `http://ww1.antiochian.org/node/18335`
+- 1 × `http://www.aboutlubar.com/`
+- 1 × `http://www.badeagle.com/2011/09/21/am...` TRUNCATED
+- 1 × `http://www.bhutanstudies.org.bt/publi...` TRUNCATED
+- 1 × `http://www.blackpast.org/gah/prester-...` TRUNCATED
+- 1 × `http://www.calledoutbelievers.org/wp-...` TRUNCATED
+- 1 × `http://www.camelot4colors.com/whoswho...` TRUNCATED
+- 1 × `http://www.cas.umt.edu/facultydatabas...` TRUNCATED
+- 1 × `http://www.dot-domesday.me.uk/picts.htm`
+- 1 × `http://www.eifiles.cn/dp-en.htm`
+- 1 × `http://www.federationmsta.org/IMAGES/...` TRUNCATED
+- 1 × `http://www.glendiscovery.com/dalriada...` TRUNCATED
+- 1 × `http://www.godrules.net/library/stron...` TRUNCATED
+- 1 × `http://www.graal.boo.pl/ebooks/parziv...` TRUNCATED
+- 1 × `http://www.hackerhouse.com/legend1.html`
+- 1 × `http://www.jasoncolavito.com/blog/rev...` TRUNCATED
+- 1 × `http://www.jqjacobs.net/andes/tupac_a...` TRUNCATED
+- 1 × `http://www.marvunapp.com/Appendix/ear...` TRUNCATED
+- 1 × `http://www.marvunapp.com/Appendix9/cr...` TRUNCATED
+- 1 × `http://www.naominovik.com/wiki/Jacob_...` TRUNCATED
+- 1 × `http://www.naominovik.com/wiki/Tswana...` TRUNCATED
+- 1 × `http://www.popflock.com/learn?s=Rajad...` TRUNCATED
+- 1 × `http://www.raceandhistory.com/histori...` TRUNCATED
+- 1 × `http://www.realhistoryww.com/world_hi...` TRUNCATED
+- 1 × `http://www.rogerebert.com/reviews/bla...` TRUNCATED
+- 1 × `http://www.romanization.com/books/man...` TRUNCATED
+- 1 × `http://www.sacred-texts.com/chr/kn/kn...` TRUNCATED
+- 1 × `http://www.sciencemag.org/news/2016/0...` TRUNCATED
+- 1 × `http://www.southafrica.net/za/en/arti...` TRUNCATED
+- 1 × `http://www.stateoftheunionhistory.com...` TRUNCATED
+- 1 × `http://www.thewrap.com/marco-polo-who...` TRUNCATED
+- 1 × `http://www.viewzone.com/baboquivari.html`
+- 1 × `http://xroads.virginia.edu/~Hyper/HNS...` TRUNCATED
+- 1 × `http://xroads.virginia.edu/~hyper/hns...` TRUNCATED
+- 1 × `http://zoom-maps.com/page/south-ameri...` TRUNCATED
+- 1 × `https://50yearoldcomics.com/2023/07/0...` TRUNCATED
+- 1 × `https://aelarsen.wordpress.com/2014/0...` TRUNCATED
+- 1 × `https://allthingsliberty.com/2015/11/...` TRUNCATED
+- 1 × `https://amgalant.com/genghis-khan-and...` TRUNCATED
+- 1 × `https://anaotero.com/post/sarah-tamar...` TRUNCATED
+- 1 × `https://ancestors.familysearch.org/en...` TRUNCATED
+- 1 × `https://ancientherballovesong.com/`
+- 1 × `https://aoc.fandom.com/wiki/Pictish_W...` TRUNCATED
+- 1 × `https://ap.gilderlehrman.org/essay/in...` TRUNCATED
+- 1 × `https://archive.org/details/parzivala...` TRUNCATED
+- 1 × `https://archive.org/stream/TheVoynich...` TRUNCATED
+- 1 × `https://archive.org/stream/pdfy-Uy_BZ...` TRUNCATED
+- 1 × `https://arkeonews.net/georgias-queen-...` TRUNCATED
+- 1 × `https://aronbengilad.blogspot.com/202...` TRUNCATED
+- 1 × `https://atlantica.fandom.com/wiki/Wor...` TRUNCATED
+- 1 × `https://beinecke.library.yale.edu/col...` TRUNCATED
+- 1 × `https://bi.hcpdts.com/reflowable/scro...` TRUNCATED
+- 1 × `https://bible.oremus.org/?passage=2%2...` TRUNCATED
+- 1 × `https://bible.oremus.org/?passage=Gen...` TRUNCATED
+- 1 × `https://bibleapps.com/hebrew/6966.htm`
+- 1 × `https://biblehub.com/csb/hosea/3.htm`
+- 1 × `https://biblehub.com/hebrew/1404.htm`
+- 1 × `https://biblehub.com/hebrew/5401a.htm`
+- 1 × `https://biblehub.com/hebrew/5401b.htm`
+- 1 × `https://biblehub.com/hebrew/6965.htm`
+- 1 × `https://biblehub.com/jps/1_samuel/20.htm`
+- 1 × `https://biblehub.com/jps/2_kings/2.htm`
+- 1 × `https://biblehub.com/jps/2_samuel/11.htm`
+- 1 × `https://biblehub.com/jps/daniel/4.htm`
+- 1 × `https://biblehub.com/jps/daniel/5.htm`
+- 1 × `https://biblehub.com/jps/ezekiel/34.htm`
+- 1 × `https://biblehub.com/jps/genesis/10.htm`
+- 1 × `https://biblehub.com/jps/isaiah/14.htm`
+- 1 × `https://biblehub.com/jps/jeremiah/23.htm`
+- 1 × `https://biblehub.com/jps/jeremiah/31.htm`
+- 1 × `https://biblehub.com/jps/jeremiah/33.htm`
+- 1 × `https://biblehub.com/jps/jeremiah/50.htm`
+- 1 × `https://biblehub.com/jps/job/2.htm`
+- 1 × `https://biblehub.com/jps/nehemiah/2.htm`
+- 1 × `https://biblehub.com/jps/proverbs/4.htm`
+- 1 × `https://biblehub.com/jps/psalms/51.htm`
+- 1 × `https://biblehub.com/kjv/jeremiah/30.htm`
+- 1 × `https://biblehub.com/kjv/jeremiah/7.htm`
+- 1 × `https://biblehub.com/kjv/malachi/4.htm`
+- 1 × `https://biblehub.com/kjv/matthew/11.htm`
+- 1 × `https://biblehub.com/kjv/matthew/28.htm`
+- 1 × `https://biblehub.com/kjv/psalms/83.htm`
+- 1 × `https://biblehub.com/lexicon/1_samuel...` TRUNCATED
+- 1 × `https://biblehub.com/lexicon/jeremiah...` TRUNCATED
+- 1 × `https://biblehub.com/lexicon/leviticu...` TRUNCATED
+- 1 × `https://biblehub.com/nlt/hosea/3.htm`
+- 1 × `https://biblehub.com/ojb/isaiah/29.htm`
+- 1 × `https://biblia.com/bible/csb/psalm-74...` TRUNCATED
+- 1 × `https://books.google.com/books?id=013...` TRUNCATED
+- 1 × `https://books.google.com/books?id=3R8...` TRUNCATED
+- 1 × `https://books.google.com/books?id=43l...` TRUNCATED
+- 1 × `https://books.google.com/books?id=5Sn...` TRUNCATED
+- 1 × `https://books.google.com/books?id=9hI...` TRUNCATED
+- 1 × `https://books.google.com/books?id=9lt...` TRUNCATED
+- 1 × `https://books.google.com/books?id=A10...` TRUNCATED
+- 1 × `https://books.google.com/books?id=BQ5...` TRUNCATED
+- 1 × `https://books.google.com/books?id=DPV...` TRUNCATED
+- 1 × `https://books.google.com/books?id=G3b...` TRUNCATED
+- 1 × `https://books.google.com/books?id=Gqx...` TRUNCATED
+- 1 × `https://books.google.com/books?id=NnM...` TRUNCATED
+- 1 × `https://books.google.com/books?id=RYh...` TRUNCATED
+- 1 × `https://books.google.com/books?id=bfS...` TRUNCATED
+- 1 × `https://books.google.com/books?id=e8o...` TRUNCATED
+- 1 × `https://books.google.com/books?id=fAI...` TRUNCATED
+- 1 × `https://books.google.com/books?id=gaB...` TRUNCATED
+- 1 × `https://books.google.com/books?id=iEu...` TRUNCATED
+- 1 × `https://books.google.com/books?id=jcQ...` TRUNCATED
+- 1 × `https://books.google.com/books?id=nln...` TRUNCATED
+- 1 × `https://books.google.com/books?id=q2B...` TRUNCATED
+- 1 × `https://books.google.com/books?id=uqj...` TRUNCATED
+- 1 × `https://books.google.com/books?id=ymr...` TRUNCATED
+- 1 × `https://bridwell.omeka.net/exhibits/s...` TRUNCATED
+- 1 × `https://brill.com/view/book/edcoll/97...` TRUNCATED
+- 1 × `https://callingourmothersnames.wordpr...` TRUNCATED
+- 1 × `https://cdn.britannica.com/42/3042-05...` TRUNCATED
+- 1 × `https://celt.ucc.ie/published/T600030...` TRUNCATED
+- 1 × `https://chesnuthouse.wordpress.com/20...` TRUNCATED
+- 1 × `https://chroniclingamerica.loc.gov/da...` TRUNCATED
+- 1 × `https://chronologia.org/en/how_it_was...` TRUNCATED
+- 1 × `https://colchianstudies.files.wordpre...` TRUNCATED
+- 1 × `https://commons.m.wikimedia.org/wiki/...` TRUNCATED
+- 1 × `https://dictionary.university/Nestor#...` TRUNCATED
+- 1 × `https://digicoll.library.wisc.edu/cgi...` TRUNCATED
+- 1 × `https://dragonball.fandom.com/wiki/Ki`
+- 1 × `https://drive.google.com/drive/u/0/se...` TRUNCATED
+- 1 × `https://drive.google.com/file/d/0Bxkc...` TRUNCATED
+- 1 × `https://drive.google.com/file/d/0Bye0...` TRUNCATED
+- 1 × `https://ebible.org/pdf/eng-kjv/eng-kj...` TRUNCATED
+- 1 × `https://ebible.org/pdf/eng-web/eng-we...` TRUNCATED
+- 1 × `https://ebin.pub/the-one-world-tartar...` TRUNCATED
+- 1 × `https://en.m.wikipedia.org/wiki/Drake...` TRUNCATED
+- 1 × `https://en.m.wikipedia.org/wiki/SWEAT...)`
+- 1 × `https://en.numista.com/catalogue/piec...` TRUNCATED
+- 1 × `https://en.ultimasnoticias.com.ve/sce...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/2015_Go...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Afghana`
+- 1 × `https://en.wikipedia.org/wiki/Afghana....` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Alania`
+- 1 × `https://en.wikipedia.org/wiki/Albany,...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Algiers...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Anna_(n....` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Aruba`
+- 1 × `https://en.wikipedia.org/wiki/Ashur`
+- 1 × `https://en.wikipedia.org/wiki/Balthaz...)`
+- 1 × `https://en.wikipedia.org/wiki/Benjami...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Black_R...)`
+- 1 × `https://en.wikipedia.org/wiki/Black_Robe`
+- 1 × `https://en.wikipedia.org/wiki/Byzanti...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Cabool,...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Caesare...)`
+- 1 × `https://en.wikipedia.org/wiki/Caranca...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Chera_d...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Cheroke...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Civil_r...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Cophen_...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Council...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Coxcox`
+- 1 × `https://en.wikipedia.org/wiki/Dahomey....` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/David_S...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Dead_Sea`
+- 1 × `https://en.wikipedia.org/wiki/Dinah`
+- 1 × `https://en.wikipedia.org/wiki/Dracore...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Emperor...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Fall_of...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Francis...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/George_...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Gevurah`
+- 1 × `https://en.wikipedia.org/wiki/Great_B...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Great_S....` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Greenwo...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Hana_(name)`
+- 1 × `https://en.wikipedia.org/wiki/Hannah_...)`
+- 1 × `https://en.wikipedia.org/wiki/Harvard...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Havilah`
+- 1 × `https://en.wikipedia.org/wiki/History...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Indian_...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Indian_Act`
+- 1 × `https://en.wikipedia.org/wiki/Jesse`
+- 1 × `https://en.wikipedia.org/wiki/Jokshan`
+- 1 × `https://en.wikipedia.org/wiki/Joktan`
+- 1 × `https://en.wikipedia.org/wiki/Jordan_...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Kabul`
+- 1 × `https://en.wikipedia.org/wiki/Karaite...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Karanka...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Kayseri`
+- 1 × `https://en.wikipedia.org/wiki/Kazakhs`
+- 1 × `https://en.wikipedia.org/wiki/Keturah`
+- 1 × `https://en.wikipedia.org/wiki/Khazar_...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Kingdom...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Lake_Bo...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/List_of...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Little_I`
+- 1 × `https://en.wikipedia.org/wiki/Mara%C3...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Mary_of...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Moor%27...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Musta%2...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Mystery....` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Names_o...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Nart_saga`
+- 1 × `https://en.wikipedia.org/wiki/Nimrod`
+- 1 × `https://en.wikipedia.org/wiki/O%CA%BC...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Olmsted...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Ophir`
+- 1 × `https://en.wikipedia.org/wiki/Or_(her...)`
+- 1 × `https://en.wikipedia.org/wiki/Pacaya-...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Phinehas`
+- 1 × `https://en.wikipedia.org/wiki/Potawatomi`
+- 1 × `https://en.wikipedia.org/wiki/Psalm_110`
+- 1 × `https://en.wikipedia.org/wiki/Quetzal...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Rajadhi...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Robert_...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Saint_Anne`
+- 1 × `https://en.wikipedia.org/wiki/Saint_S...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Salome_...)`
+- 1 × `https://en.wikipedia.org/wiki/Sangam_...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Shadrac...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Suwanne...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Swan_song`
+- 1 × `https://en.wikipedia.org/wiki/Tamar_o...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Tehom`
+- 1 × `https://en.wikipedia.org/wiki/Testame...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/The_Kni...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Thomas_...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Tishbit....` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Tohono_...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Tuatha_...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Vasco_d...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Viceroy...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Voynich...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Weber_R...` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/White_g....` TRUNCATED
+- 1 × `https://en.wikipedia.org/wiki/Xia`
+- 1 × `https://en.wikipedia.org/wiki/Yellow_...` TRUNCATED
+- 1 × `https://en.wikisource.org/wiki/Easton...` TRUNCATED
+- 1 × `https://en.wikisource.org/wiki/Tecums...` TRUNCATED
+- 1 × `https://en.wiktionary.org/wiki/Terra_...)`
+- 1 × `https://en.wiktionary.org/wiki/cresce...` TRUNCATED
+- 1 × `https://erinrac.com/bites-occlusion-i...` TRUNCATED
+- 1 × `https://evangelicalfocus.com/zoe/9877...` TRUNCATED
+- 1 × `https://exploration.marinersmuseum.or...` TRUNCATED
+- 1 × `https://explorersweb.com/exploration-...` TRUNCATED
+- 1 × `https://exploretraveler.com/free-trav...` TRUNCATED
+- 1 × `https://feel-planet.com/stone-spheres...` TRUNCATED
+- 1 × `https://files.eric.ed.gov/fulltext/ED...` TRUNCATED
+- 1 × `https://forum.paradoxplaza.com/forum/...` TRUNCATED
+- 1 × `https://geology.utah.gov/map-pub/surv...` TRUNCATED
+- 1 × `https://geotargit.com/called.php?qcit...` TRUNCATED
+- 1 × `https://gods-and-demons.fandom.com/wi...` TRUNCATED
+- 1 × `https://graceintorah.net/2018/09/01/a...` TRUNCATED
+- 1 × `https://greekreporter.com/2022/05/29/...` TRUNCATED
+- 1 × `https://gurps.fandom.com/wiki/Mandeville`
+- 1 × `https://hobbylark.com/fandoms/The-Epi...` TRUNCATED
+- 1 × `https://homegrown.co.in/homegrown-voi...` TRUNCATED
+- 1 × `https://humancircuspodcast.com/podcas...` TRUNCATED
+- 1 × `https://i.pinimg.com/564x/70/5c/65/70...` TRUNCATED
+- 1 × `https://i.pinimg.com/originals/d9/e6/...` TRUNCATED
+- 1 × `https://ia601905.us.archive.org/8/ite...` TRUNCATED
+- 1 × `https://illustrious-divinity.tumblr.c...` TRUNCATED
+- 1 × `https://images.shulcloud.com/618/uplo...` TRUNCATED
+- 1 × `https://img1.wsimg.com/blobby/go/d091...` TRUNCATED
+- 1 × `https://indianajones.fandom.com/wiki/...` TRUNCATED
+- 1 × `https://infogalactic.com/info/Basmyl`
+- 1 × `https://information.enagic.com/login`
+- 1 × `https://isaaa.org/kc/inforesources/pu...` TRUNCATED
+- 1 × `https://israelforever.org/interact/bl...` TRUNCATED
+- 1 × `https://japanesemythology.wordpress.c...` TRUNCATED
+- 1 × `https://jwa.org/encyclopedia/article/....` TRUNCATED
+- 1 × `https://kasifiz.com/english/americas-...` TRUNCATED
+- 1 × `https://knowablemagazine.org/article/...` TRUNCATED
+- 1 × `https://laskon.fandom.com/wiki/Arawak...` TRUNCATED
+- 1 × `https://lavraienaturedujudaisme.blogs...` TRUNCATED
+- 1 × `https://m.blog.naver.com/PostView.nav...` TRUNCATED
+- 1 × `https://marvel.fandom.com/wiki/Concor...` TRUNCATED
+- 1 × `https://marvel.fandom.com/wiki/First_...)`
+- 1 × `https://marvel.fandom.com/wiki/John_P...)`
+- 1 × `https://marvel.fandom.com/wiki/Richar...)`
+- 1 × `https://marvel.fandom.com/wiki/Tyannans`
+- 1 × `https://mb.com.ph/2018/11/11/king-sol...` TRUNCATED
+- 1 × `https://meet.jit.si/`
+- 1 × `https://michaelruark.blog/2015/05/14/...` TRUNCATED
+- 1 × `https://mightyavengers.net/characters...` TRUNCATED
+- 1 × `https://odysee.com/@AtlanteanRealm:e/...` TRUNCATED
+- 1 × `https://ohr.edu/explore_judaism/ask_t....` TRUNCATED
+- 1 × `https://olivercowdery.com/texts/1775A...` TRUNCATED
+- 1 × `https://opensiuc.lib.siu.edu/cgi/view...` TRUNCATED
+- 1 × `https://operascribe.com/2017/05/20/vo...` TRUNCATED
+- 1 × `https://owlcation.com/humanities/The-...` TRUNCATED
+- 1 × `https://parks.hamiltontn.gov/201/Chic...` TRUNCATED
+- 1 × `https://pdfs.semanticscholar.org/b73a...` TRUNCATED
+- 1 × `https://pedigreedogsexposed.blogspot....` TRUNCATED
+- 1 × `https://philsoperaworld.music.blog/20...` TRUNCATED
+- 1 × `https://portelizabethdailyphoto.blogs...` TRUNCATED
+- 1 × `https://rainforests.mongabay.com/mata...` TRUNCATED
+- 1 × `https://religion.wikia.org/wiki/Ladino`
+- 1 × `https://repository.duke.edu/dc/hasm/c...` TRUNCATED
+- 1 × `https://s-media-cache-ak0.pinimg.com/...` TRUNCATED
+- 1 × `https://sacredmysticaljourneys.com/th...` TRUNCATED
+- 1 × `https://sakshizion.com/?tag=queen-of-...` TRUNCATED
+- 1 × `https://scholarsarchive.byu.edu/cgi/v...` TRUNCATED
+- 1 × `https://signal.org/`
+- 1 × `https://sites.google.com/site/greenla...` TRUNCATED
+- 1 × `https://slaveryandjusticereport.brown...` TRUNCATED
+- 1 × `https://southernspaces.org/2017/all-r...` TRUNCATED
+- 1 × `https://star981.com/ancient-prophecy-...` TRUNCATED
+- 1 × `https://studylib.net/doc/8455183/sham...` TRUNCATED
+- 1 × `https://supernatural.fandom.com/wiki/...` TRUNCATED
+- 1 × `https://the-karaite-press.myshopify.c...` TRUNCATED
+- 1 × `https://thelibrary.org/lochist/period...` TRUNCATED
+- 1 × `https://thinkafrica.net/esteban-the-e...` TRUNCATED
+- 1 × `https://tngenweb.org/campbell/hist-bo...` TRUNCATED
+- 1 × `https://todayscatholic.org/priest-to-...` TRUNCATED
+- 1 × `https://undark.org/2020/02/12/decodin...` TRUNCATED
+- 1 × `https://usclancaster.libguides.com/Ar...` TRUNCATED
+- 1 × `https://users.ox.ac.uk/~ball2185/Mink...` TRUNCATED
+- 1 × `https://uswildflowers.com/detail.php?...` TRUNCATED
+- 1 × `https://voynichslovenianmystery.com/?...` TRUNCATED
+- 1 × `https://waterrights.utah.gov/docSys/v...` TRUNCATED
+- 1 × `https://web.archive.org/web/200206091...` TRUNCATED
+- 1 × `https://web.archive.org/web/202005291...` TRUNCATED
+- 1 × `https://web.mit.edu/mjperson/Desktop/...` TRUNCATED
+- 1 × `https://wikiislam.net/wiki/Mary,_Sist...` TRUNCATED
+- 1 × `https://www.academia.edu/354590/The_E...` TRUNCATED
+- 1 × `https://www.academia.edu/37434189/Dan...` TRUNCATED
+- 1 × `https://www.academia.edu/43490170/The...` TRUNCATED
+- 1 × `https://www.academia.edu/45572227/Ado...` TRUNCATED
+- 1 × `https://www.academia.edu/6570723/A_Ne...` TRUNCATED
+- 1 × `https://www.adathjeshurun.org/uploads...` TRUNCATED
+- 1 × `https://www.alamy.com/an-imaginary-ma...` TRUNCATED
+- 1 × `https://www.alexanderroberts.com/blog...` TRUNCATED
+- 1 × `https://www.alternatehistory.com/foru...` TRUNCATED
+- 1 × `https://www.amazon.com/Books-Gene-Mat...` TRUNCATED
+- 1 × `https://www.amazon.com/Journey-Styles...` TRUNCATED
+- 1 × `https://www.amazon.com/Lands-Mars-Wor...` TRUNCATED
+- 1 × `https://www.americanheritage.com/was-...` TRUNCATED
+- 1 × `https://www.amnh.org/content/download...` TRUNCATED
+- 1 × `https://www.ancient-origins.net/news-...` TRUNCATED
+- 1 × `https://www.ancientaurajewelry.com/bl...` TRUNCATED
+- 1 × `https://www.ancientportsantiques.com/...` TRUNCATED
+- 1 × `https://www.askaboutireland.ie/learni...` TRUNCATED
+- 1 × `https://www.behindthename.com/name/is...` TRUNCATED
+- 1 × `https://www.bellinghammuse.com/dragon...` TRUNCATED
+- 1 × `https://www.biblegateway.com/resource...` TRUNCATED
+- 1 × `https://www.biblegateway.com/verse/en...` TRUNCATED
+- 1 × `https://www.bibleodyssey.org/en/passa...` TRUNCATED
+- 1 × `https://www.biblestudytools.com/lexic...` TRUNCATED
+- 1 × `https://www.blueletterbible.org/lang/...` TRUNCATED
+- 1 × `https://www.britannica.com/place/Ange...` TRUNCATED
+- 1 × `https://www.britannica.com/place/Grea...` TRUNCATED
+- 1 × `https://www.britannica.com/place/Lumb...` TRUNCATED
+- 1 × `https://www.britannica.com/place/Mara...` TRUNCATED
+- 1 × `https://www.britannica.com/place/Sout...` TRUNCATED
+- 1 × `https://www.britannica.com/science/or...` TRUNCATED
+- 1 × `https://www.britannica.com/topic/Hala...` TRUNCATED
+- 1 × `https://www.britannica.com/topic/Judaism`
+- 1 × `https://www.britannica.com/topic/Rech...` TRUNCATED
+- 1 × `https://www.britannica.com/topic/The-...` TRUNCATED
+- 1 × `https://www.britannica.com/topic/ogha...` TRUNCATED
+- 1 × `https://www.britannica.com/topic/rabbi`
+- 1 × `https://www.caller.com/story/news/loc...` TRUNCATED
+- 1 × `https://www.catholictradition.org/Tra...` TRUNCATED
+- 1 × `https://www.census.gov/topics/populat....` TRUNCATED
+- 1 × `https://www.christiancourier.com/arti...` TRUNCATED
+- 1 × `https://www.churchofjesuschrist.org/s...` TRUNCATED
+- 1 × `https://www.crystalwind.ca/mystical-m...` TRUNCATED
+- 1 × `https://www.degruyter.com/document/do...` TRUNCATED
+- 1 × `https://www.dia.org/art/collection/ob...` TRUNCATED
+- 1 × `https://www.ebay.com/itm/272962306390`
+- 1 × `https://www.eh-resources.org/little-i...` TRUNCATED
+- 1 × `https://www.encyclopedia.com/people/h...` TRUNCATED
+- 1 × `https://www.escholar.manchester.ac.uk...` TRUNCATED
+- 1 × `https://www.etsy.com/listing/13311629...` TRUNCATED
+- 1 × `https://www.etymonline.com/search?q=w...` TRUNCATED
+- 1 × `https://www.etymonline.com/search?q=yah`
+- 1 × `https://www.etymonline.com/word/Ethio...` TRUNCATED
+- 1 × `https://www.everand.com/audiobook/688...` TRUNCATED
+- 1 × `https://www.everand.com/search?query=...` TRUNCATED
+- 1 × `https://www.evidenceunseen.com/bible-...` TRUNCATED
+- 1 × `https://www.facebook.com/159307198405...` TRUNCATED
+- 1 × `https://www.facebook.com/karankawanat...` TRUNCATED
+- 1 × `https://www.familyeducation.com/baby-....` TRUNCATED
+- 1 × `https://www.firekeepersinternational....` TRUNCATED
+- 1 × `https://www.flaska.eu/roraima-mother-...` TRUNCATED
+- 1 × `https://www.franciscansisterstor.org/...` TRUNCATED
+- 1 × `https://www.galeriearyjan.com/en/-sel...` TRUNCATED
+- 1 × `https://www.geni.com/people/%E1%B9%A2...` TRUNCATED
+- 1 × `https://www.geni.com/people/At-on-Kin...` TRUNCATED
+- 1 × `https://www.geni.com/people/Burdukhan...` TRUNCATED
+- 1 × `https://www.geni.com/people/Capt-Edmu...` TRUNCATED
+- 1 × `https://www.geni.com/people/Chileab/6...` TRUNCATED
+- 1 × `https://www.geni.com/people/David-IV-...` TRUNCATED
+- 1 × `https://www.geni.com/people/Exilarch-David-VI-Soslan-of-Babylon-and-Georg...` TRUNCATED
+- 1 × `https://www.geni.com/people/G%C3%BCrc...` TRUNCATED
+- 1 × `https://www.geni.com/people/Giorgi-II...` TRUNCATED
+- 1 × `https://www.geni.com/people/Kileab-Da...` TRUNCATED
+- 1 × `https://www.geni.com/people/King-Davi...` TRUNCATED
+- 1 × `https://www.geni.com/people/Maimonide...` TRUNCATED
+- 1 × `https://www.geni.com/people/Prince-Jo...` TRUNCATED
+- 1 × `https://www.geni.com/people/Prince-Yu...` TRUNCATED
+- 1 × `https://www.geni.com/people/Sir-Edmun...` TRUNCATED
+- 1 × `https://www.geni.com/people/Tamar-Que...` TRUNCATED
+- 1 × `https://www.google.com/maps/place/%D9...` TRUNCATED
+- 1 × `https://www.google.com/search?q=%22an...` TRUNCATED
+- 1 × `https://www.google.com/search?q=%22da...` TRUNCATED
+- 1 × `https://www.google.com/search?q=%22mi...` TRUNCATED
+- 1 × `https://www.google.com/search?q=%22pr...` TRUNCATED
+- 1 × `https://www.google.com/search?q=%22wi...` TRUNCATED
+- 1 × `https://www.google.com/search?q=Sasan...` TRUNCATED
+- 1 × `https://www.google.com/search?q=anian...` TRUNCATED
+- 1 × `https://www.google.com/search?q=arnon...` TRUNCATED
+- 1 × `https://www.google.com/search?q=austr...` TRUNCATED
+- 1 × `https://www.google.com/search?q=azani...` TRUNCATED
+- 1 × `https://www.google.com/search?q=barbu...` TRUNCATED
+- 1 × `https://www.google.com/search?q=bowli...` TRUNCATED
+- 1 × `https://www.google.com/search?q=caper...` TRUNCATED
+- 1 × `https://www.google.com/search?q=dead+...` TRUNCATED
+- 1 × `https://www.google.com/search?q=defin...` TRUNCATED
+- 1 × `https://www.google.com/search?q=fort+...` TRUNCATED
+- 1 × `https://www.google.com/search?q=genti...` TRUNCATED
+- 1 × `https://www.google.com/search?q=hebre...` TRUNCATED
+- 1 × `https://www.google.com/search?q=in+th...` TRUNCATED
+- 1 × `https://www.google.com/search?q=king+...` TRUNCATED
+- 1 × `https://www.google.com/search?q=lady+...` TRUNCATED
+- 1 × `https://www.google.com/search?q=large...` TRUNCATED
+- 1 × `https://www.google.com/search?q=marve...` TRUNCATED
+- 1 × `https://www.google.com/search?q=peru+...` TRUNCATED
+- 1 × `https://www.google.com/search?q=portu...` TRUNCATED
+- 1 × `https://www.google.com/search?q=quivi...` TRUNCATED
+- 1 × `https://www.google.com/search?q=riman...` TRUNCATED
+- 1 × `https://www.google.com/search?q=rimon...` TRUNCATED
+- 1 × `https://www.google.com/search?q=river...` TRUNCATED
+- 1 × `https://www.google.com/search?q=russi...` TRUNCATED
+- 1 × `https://www.google.com/search?q=state...` TRUNCATED
+- 1 × `https://www.grunge.com/302090/the-cra...` TRUNCATED
+- 1 × `https://www.haaretz.com/.premium-word...` TRUNCATED
+- 1 × `https://www.healthline.com/health/mon...` TRUNCATED
+- 1 × `https://www.hebrewpod101.com/blog/201...)`
+- 1 × `https://www.houseofnames.com/andrews-...` TRUNCATED
+- 1 × `https://www.iflscience.com/editors-bl...` TRUNCATED
+- 1 × `https://www.imperial-library.info/con...` TRUNCATED
+- 1 × `https://www.independent.co.uk/climate...` TRUNCATED
+- 1 × `https://www.ioamogesu.com/en/devotion...` TRUNCATED
+- 1 × `https://www.israelnationalnews.com/Ar...` TRUNCATED
+- 1 × `https://www.israelrevealed.com/old-te...` TRUNCATED
+- 1 × `https://www.jaks.sk/dokumenty/fomenko...` TRUNCATED
+- 1 × `https://www.jstor.org/action/doBasicS...` TRUNCATED
+- 1 × `https://www.jstor.org/stable/1449971?...` TRUNCATED
+- 1 × `https://www.jstor.org/stable/20467155`
+- 1 × `https://www.jstor.org/stable/23319572...` TRUNCATED
+- 1 × `https://www.jstor.org/stable/24273622...` TRUNCATED
+- 1 × `https://www.jstor.org/stable/40326552...` TRUNCATED
+- 1 × `https://www.jstor.org/stable/40586712...` TRUNCATED
+- 1 × `https://www.jstor.org/stable/4131639?...` TRUNCATED
+- 1 × `https://www.kilkennyweather.com/index...` TRUNCATED
+- 1 × `https://www.ldsscriptureteachings.org...` TRUNCATED
+- 1 × `https://www.lehman.edu/academics/arts...` TRUNCATED
+- 1 × `https://www.livescience.com/51802-med...` TRUNCATED
+- 1 × `https://www.livescience.com/planet-ea...` TRUNCATED
+- 1 × `https://www.loc.gov/item/2019705561/`
+- 1 × `https://www.marquette.edu/maqom/Allis...` TRUNCATED
+- 1 × `https://www.marvel.com/comics/issue/1...` TRUNCATED
+- 1 × `https://www.matsati.com/wp-content/up...` TRUNCATED
+- 1 × `https://www.media.evolveconsciousness...` TRUNCATED
+- 1 × `https://www.mentalfloss.com/article/6...` TRUNCATED
+- 1 × `https://www.mountvernon.org/george-wa...` TRUNCATED
+- 1 × `https://www.myheritage.com/names/azur...` TRUNCATED
+- 1 × `https://www.narconews.com/Issue46/art...` TRUNCATED
+- 1 × `https://www.neworleans.com/plan/neigh...` TRUNCATED
+- 1 × `https://www.newyorker.com/magazine/20...` TRUNCATED
+- 1 × `https://www.nobility-association.com/...` TRUNCATED
+- 1 × `https://www.norakovats.com/blog/2023/...` TRUNCATED
+- 1 × `https://www.nps.gov/articles/tecumseh...` TRUNCATED
+- 1 × `https://www.onlyinyourstate.com/louis...` TRUNCATED
+- 1 × `https://www.onlyinyourstate.com/natur...` TRUNCATED
+- 1 × `https://www.peta.org/blog/two-whales-....` TRUNCATED
+- 1 × `https://www.potawatomiheritage.com/en...` TRUNCATED
+- 1 × `https://www.quora.com/Did-Genghis-Kha...` TRUNCATED
+- 1 × `https://www.quora.com/Is-the-fact-tha...` TRUNCATED
+- 1 × `https://www.quora.com/What-does-the-n...` TRUNCATED
+- 1 × `https://www.redbubble.com/people/sere...` TRUNCATED
+- 1 × `https://www.sacred-texts.com/eso/cdg/...` TRUNCATED
+- 1 × `https://www.sbadventureco.com/blog/ho...` TRUNCATED
+- 1 × `https://www.slchistory.org/2021/09/`
+- 1 × `https://www.slchistory.org/2022/08/mo...` TRUNCATED
+- 1 × `https://www.ssplprints.com/image/1305...` TRUNCATED
+- 1 × `https://www.stcharlesschoolsc.org/cms...` TRUNCATED
+- 1 × `https://www.stmaron.org/miriam-mary-a...` TRUNCATED
+- 1 × `https://www.svsugarshack.com/2017/12/...` TRUNCATED
+- 1 × `https://www.swartzentrover.com/cotor/...` TRUNCATED
+- 1 × `https://www.thecanadianencyclopedia.c...` TRUNCATED
+- 1 × `https://www.thenationalnews.com/arts-...` TRUNCATED
+- 1 × `https://www.thewrap.com/marco-polo-wh...` TRUNCATED
+- 1 × `https://www.thoughtco.com/who-were-th...` TRUNCATED
+- 1 × `https://www.tiktok.com/@cepherivrit/v...` TRUNCATED
+- 1 × `https://www.tiktok.com/@mr.creek7/vid...` TRUNCATED
+- 1 × `https://www.tiktok.com/@taniatheherba...` TRUNCATED
+- 1 × `https://www.timesofisrael.com/scienti...` TRUNCATED
+- 1 × `https://www.tshaonline.org/handbook/e...` TRUNCATED
+- 1 × `https://www.utoronto.ca/news/medieval...` TRUNCATED
+- 1 × `https://www.washingtonpost.com/outloo...` TRUNCATED
+- 1 × `https://www.wikidoc.org/index.php/Inb...` TRUNCATED
+- 1 × `https://www.wikitree.com/wiki/Choctaw-10`
+- 1 × `https://www.wikiwand.com/en/Dead_Sea`
+- 1 × `https://www.williamturnergallery.com/...` TRUNCATED
+- 1 × `https://www.wordsense.eu/Tennessee/`
+- 1 × `https://www.worldhistory.org/Queen_Ta...` TRUNCATED
+- 1 × `https://www.writeups.org/prester-john...` TRUNCATED
+- 1 × `https://www.wwltv.com/article/news/lo...` TRUNCATED
+- 1 × `https://www.yeshiva.co/midrash/5896`
+- 1 × `https://www.youtube.com/watch?v=PpQTF...` TRUNCATED
+- 1 × `https://www.youtube.com/watch?v=jVATl...` TRUNCATED
+- 1 × `https://www.youtube.com/watch?v=tZ-uz...` TRUNCATED
+- 1 × `https://www.youtube.com/watch?v=wzg3r...` TRUNCATED
+- 1 × `https://yandex.com/images/search?from...` TRUNCATED
+- 1 × `https://yandex.com/search/?text=%22co...` TRUNCATED
+- 1 × `https://yandex.com/search/?text=%22ki...` TRUNCATED
+- 1 × `https://yandex.com/search/?text=%22ne...` TRUNCATED
+- 1 × `https://yandex.com/search/?text=%22sa...` TRUNCATED
+- 1 × `https://yandex.com/search/?text=%22sw...` TRUNCATED
+- 1 × `https://yandex.com/search/?text=%22te...` TRUNCATED
+- 1 × `https://yandex.com/search/?text=%22th...` TRUNCATED
+- 1 × `https://yandex.com/search/?text=eber+...` TRUNCATED
+- 1 × `https://yandex.com/search/?text=kara+...` TRUNCATED
+- 1 × `https://yandex.com/search/?text=the+l...` TRUNCATED
+- 1 × `since-1776/5565946`
+- 1 × `www.baytephraim.com/Book%20of%20Jubilee.pdf`
+
+## Method / caveats
+
+- Per-video records (including full differing description text and per-link truncated flags) are in `descriptions.jsonl`.
+- The video #1 template description is in `template_description_video001.md`. Only n=1 matches it exactly; n=125 and n=126 reuse its tail. All other fetched videos have per-video descriptions.
+- PayPal donate URLs arrived with the token redacted by the fetcher (`?token=<redacted>`) — recorded as fetched, not usable as complete links.
+- No URL in this file was completed, guessed, or invented. Anything marked TRUNCATED needs a live-browser re-fetch to resolve.
