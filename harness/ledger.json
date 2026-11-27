@@ -156,11 +156,11 @@
     {
       "id": "pj-no-invented-rules-skill",
       "title": "Internal skill no-invented-rules: every rule cites its source, corrections quoted verbatim, repairs confirmed only by Mac",
-      "status": "in_progress",
+      "status": "closed",
       "owner": "parent agent (Prester John side chat)",
       "close_condition": "SKILL.md written at ~/workspace/custom-skills/no-invented-rules/ AND pushed to the repo's skills/ AND verified on GitHub",
-      "closed_evidence": null,
-      "next_step": "Push agent running; close with SHA on verification",
+      "closed_evidence": "SKILL.md written at ~/workspace/custom-skills/no-invented-rules/; pushed to repo in commit 9b1750f5 (2 files, with skills/README.md), verified by agent via list_commits + blob SHA match (2cba9dc5…). Repo head then moved to efd6191c (another writer pushed the remaining 14 skills); parent verified head + skills/README.md at head lists all 18 skills.",
+      "next_step": null,
       "blocked_reason": null,
       "question_asked": null,
       "unblocker": null,
@@ -172,21 +172,21 @@
     {
       "id": "pj-push-all-skills",
       "title": "Push all 18 custom skills + current harness files into TehutiRaEl/prester-john-investigation (Mac's order: no skill/harness file left in workspace)",
-      "status": "in_progress",
+      "status": "closed",
       "owner": "subagent dc4ebc0c-896d-4e83-9dec-d4ab97358fc9 (skill+harness push)",
       "close_condition": "All 18 skills' SKILL.md + HARNESS.md, LEDGER.md, PROOF.md, STAGE.md, close_check.py, ledger.json present in repo main, verified by blob SHA read-back",
-      "closed_evidence": null,
-      "next_step": "Push missing 14 skills + stale harness/LEDGER.md + harness/ledger.json + updated skills/README.md; verify by read-back",
+      "closed_evidence": "Pushed to repo main in commit efd6191c1053f39b941d9c4f21fd8f5a42e23f0b (17 files: 14 skills + skills/README.md + harness/LEDGER.md + harness/ledger.json); verified by agent via blob SHA read-back — all 17 MATCH; repo head efd6191c.",
+      "next_step": null,
       "blocked_reason": null,
       "question_asked": null,
       "unblocker": null,
       "parked_reason": null,
-      "revisit": "on push verification",
+      "revisit": null,
       "created": "2026-11-27",
       "updated": "2026-11-27"
     }
   ],
   "ledger": "MUSE HARNESS — single source of truth for started items. LEDGER.md is generated from this file by close_check.py; never edit LEDGER.md by hand.",
-  "updated": "2026-11-27T10:09:00-08:00",
+  "updated": "2026-11-27T10:13:00-08:00",
   "version": 1
 }

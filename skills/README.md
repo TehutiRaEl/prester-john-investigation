@@ -4,7 +4,9 @@ A skill is a **procedure to follow**, not a claim about the world. Following
 one does not make its content true. All 18 skills from the operator's
 workspace (`~/workspace/custom-skills/`) are in this repo, per Mac's order
 (2026-11-27): no skill or harness file is ever left sitting in the workspace.
-The workspace is staging; the repo is delivered.
+The workspace is staging; the repo is delivered. A 19th skill,
+`no-invented-rules/`, was added directly in the repo by the side chat the
+same day (it is not in `~/workspace/custom-skills/`).
 
 - **`absorption/`** — when Mac provides material, classify how it is to be
   absorbed, absorb it that way, and report the absorption. Filing without
@@ -44,6 +46,17 @@ The workspace is staging; the repo is delivered.
   exactly one question to the founder immediately. Run
   `python3 harness/close_check.py` — it must exit 0 before any reply claims
   the work done.
+- **`no-invented-rules/`** — stop inventing rules. Every rule operated
+  under must have a named source (Mac's words, the harness, the Council
+  charter, or the system prompt); a rule with no source is a guess, flagged
+  and never silently followed. Never fill a gap with a comfortable default —
+  a block is an opportunity to build, create, and ask, never a reason to
+  wait silently. Never paraphrase Mac's corrections — his words go into the
+  record verbatim. A repair is resolved only by Mac's confirmation, after
+  reporting what was supposed to be done, what was done, what was not done,
+  what was resolved, and what was not. A "go" covers exactly what was said,
+  nothing more. Created 2026-11-27, after Mac went through the 16 invented
+  rules one by one; the 16 are listed inside it.
 - **`read-back/`** — read back your understanding in your own words before
   acting, so a misunderstanding is corrected while it is still cheap.
 - **`recurring_research_loop/`** — run a recurring research loop that
