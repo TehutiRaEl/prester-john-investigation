@@ -1,9 +1,9 @@
 # Skills in this repo
 
 A skill is a **procedure to follow**, not a claim about the world. Following
-one does not make its content true. These four were copied from the
+one does not make its content true. These five were copied from the
 operator's workspace (`~/workspace/custom-skills/`) because they govern how
-this investigation is run. Only these four are in the repo — the operator's
+this investigation is run. Only these five are in the repo — the operator's
 full set (17 skills) lives in their workspace, not here. Do not copy the
 whole set in; these are the investigation-relevant ones.
 
@@ -30,6 +30,17 @@ whole set in; these are the investigation-relevant ones.
   workspace" is not "done." Created on Mac's order, 2026-11-27, after 17
   skills and the whole harness were found sitting in the workspace while
   the repo held zero of them.
+- **`no-invented-rules/`** — stop inventing rules. Every rule operated
+  under must have a named source (Mac's words, the harness, the Council
+  charter, or the system prompt); a rule with no source is a guess, flagged
+  and never silently followed. Never fill a gap with a comfortable default —
+  a block is an opportunity to build, create, and ask, never a reason to
+  wait silently. Never paraphrase Mac's corrections — his words go into the
+  record verbatim. A repair is resolved only by Mac's confirmation, after
+  reporting what was supposed to be done, what was done, what was not done,
+  what was resolved, and what was not. A "go" covers exactly what was said,
+  nothing more. Created 2026-11-27, after Mac went through the 16 invented
+  rules one by one; the 16 are listed inside it.
 
 The harness files live in `harness/` next to this directory
 (`HARNESS.md`, `STAGE.md`, `ledger.json`, `LEDGER.md`, `close_check.py`,
