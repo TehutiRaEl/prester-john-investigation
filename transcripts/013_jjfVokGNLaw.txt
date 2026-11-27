@@ -2,12 +2,843 @@ n: 13
 title: kingdrop 2016 | Prester John pt. 12 | or King David, the Great Khan, Musa, Alexander?
 video_id: jjfVokGNLaw
 url: https://www.youtube.com/watch?v=jjfVokGNLaw
-duration_seconds: 6521
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 6521 (1:48:41)
+published: 2016-11-10
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 4548
+likes_at_capture: 163
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-27 ~01:20-01:27 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 798 (783 verified from the saved panel PDF + 15 from the live-panel tail read, 2026-11-27 ~01:20-01:26 PST; single browser run, last segment not independently corroborated)
+first_segment: 0:03
+last_segment: 1:48:36
+fetched_date: 2026-11-27
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Skip-navigation repair 2026-11-27: 6 panel line(s) cleaned — YouTube 'Skip navigation' UI tokens stripped, merged segments split, and 2 segment(s) whose text the panel print did not render marked '[segment text not captured in panel print]'. Genuine caption words kept (e.g. 'navigation barrier'). Split/placeholder assignments verified against the raw pdftotext layout.
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/013_jjfVokGNLaw.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 15 segments 1:46:42–1:48:36 from the live-panel tail read (same browser run as the PDF, 2026-11-27 ~01:20-01:26 PST). Tail text verified against the PDF-verified overlap (from 1:40:00): exact match on the overlapping segments except wrap-truncation diffs and the Skip-navigation splits (see repair note). Seam 1:46:33→1:46:42: one segment may exist in the gap; not invented. Last segment NOT independently corroborated by a second browser run.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
+- The browser task's summary quoted a higher segment count and a later last segment than this PDF shows; those figures are NOT used here. The panel print renders only the first ~770 segments, so the tail is captured separately. Counts above are from the PDF itself.
+
+
+## Chapter 1: Investigating Prester John (0:03)
+0:03 by now there's only two questions you should be asking yourself did a black man discover the
+0:10 Fountain of Youth and who oh who is Prest the
+0:19 John I mean hey what have we discovered so far Dr
+0:27 Nation is preor John on
+0:35 Kong is he the great KH I've been messing with this idea in
+0:43 my head and y'all might think I'm crazy if y'all don't think I'm crazy already y'all going to think I'm crazy I told
+0:49 you this might be a 34p part series and it's not more it's not my fault it's your fault cuz y'all keep sending me
+0:58 more links and more links and more links and I got to look at them cuz y'all know I'm hot on the trail man I'm on your ass
+1:05 PR the John we on your ass oh pror John when we figure you out we going to figure us
+1:13 out who is pror
+1:18 [Music]
+1:20 John Elan yan yan
+1:26 yanes this yanes this priest
+1:31 prore this patriarch this priest priest king this is part 12 of the
+1:40 investigation of pre joho the noble Ethiopian
+1:46 abini this abisinia stuff man is so deep I mean just reading uh the little bit that we read last time with the EA
+1:54 Wallace budge breaking it down man about you know just the
+2:00 the correlation between abisinia and how you know some prefer
+2:08 Ethiopia and how this you know either one one is not truly the same abisinia is not truly
+2:16 Ethiopia yet abisinia predates Ethiopia or ethia this Greek
+2:24 hijack is AEO AO all right who's PR I mean this is going
+2:32 to be action pack we going to go there that's why I got some nice you know smooth
+2:40 guitar y'all check it out man y'all got to subscribe to uh music this called music 432 Herz they got some cool jams man we
+2:49 going to start putting some more of these guitars and posan in our vibu Gara
+2:56 Espanola canion papes 432 Herz all right it's beautiful thing beautiful thing so
+3:04 we going to stay in that frequency as we go let's get
+3:10 them this is a uh blog called new advent this is incredible article man all this
+3:17 stuff will be linked for you the name of the legendary Eastern priest and King are y'all
+3:25 ready y'all ready to see what they have to say I mean what do they have to say about
+3:34 this we're just trying to get cozy all right here we
+3:45 go you know suddenly reading became fun to me I know it's becoming fun to
+3:52 you press the joh on your ass man first stage all right let's see what this uh
+4:00 this particular you know Scholars trying to break down on Preston John the mythical journey to
+4:06 Rome of a certain patriarch John of India press the John of the three
+4:14 indias remember the India drop how you're in the third India and how that goes to the the ends of the Earth the
+4:21 further of the ends of the Earth is the third India all right man we going to get into that Hindu India dve and see how all
+4:29 this stuff is coming together all the way back to Atlantis but let's go patriarch John of India in 11:22 and his
+4:38 visit to kestas II cannot have been the origin of the legend not until much later in the manuscript dating from the latter part
+4:47 of the 15th century so now we're in the 1400s tractus pimus uh do we find the patriarch and
+4:56 priest priest and patriarch priest king united in one person the first combination of the two legends appears at the end of
+5:04 the 12th century in an Apocrypha book of the devotions called The Narrative of elisius the first authentic mention of
+5:12 Pastor John is to be found in the chronicle of Oto Bishop of Fring in 11:45 Otto gives as his authority Hugo
+5:20 Bishop of cabala cabala the latter by order of the Christian Prince we're going to get into
+5:27 the next story we already got lot that so you know Old King Renown for wise counsel who's an Old King you know
+5:34 that's Renown meaning everyone knows this King everyone knows this King to be wise who's the wise King we all
+5:43 know is it not King Solomon is there a wiser King you know than King
+5:49 Solomon we're going to get into our timelines come on everything plays in this
+5:57 investigation of priest king John all right so this uh the latter by
+6:05 the order of this Christian Prince Raymond of Antioch went in 1144 after the fall of adessa to Pope Eugene III to
+6:13 report the Grievious position of Jerusalem and to induce the West to send another Crusade ad met the Syrian
+6:21 prelate at vertibo where in the Pope's presence he learned that a certain John who governed as priest and King in the
+6:30 Far East had with his people become converted to nestorianism we looked at the atmology
+6:37 of Nestor Old King renowned for wise counsel a few years earlier he had
+6:44 conquered the brother monarchs of media and Persia so he's whooping Muslim ass around this time he's whooping through
+6:52 media and Persia Persia Sam Sam samity pre John had emerged
+7:01 Victorious from the terrible battle that lasted 3 days and ended with the conquest of ebana after which the Victor started for
+7:10 Jerusalem to rescue the Holy Land H but the swollen Waters of the tigrat compelled him to return to his own
+7:18 country he belonged to the race of the three Magi all these magicians who had the
+7:26 magic this Enoch magic this Solomon Magic these all right there former kingdoms being
+7:35 subject to him their former King kingdoms are all subject to him this prestor John his
+7:45 enormous wealth was demonstrated by the fact that he carried a scepter of pure
+7:52 emeralds who else carried a scepter of pure emeralds did Solomon have a scepter did we not bring the bring out the
+8:01 scepter you know that's connecting Solomon I mean David Solomon all that they had a separ scepter of
+8:08 emeralds pre John has a scepter of emeralds what's going on with our
+8:15 timelines oh we're going to get back into our timelines and history and how they are parallel and duplicates and
+8:22 copies and Phantoms everything projected out of this medieval time they call this 12th
+8:31 century 13th century and then projected and dropped off in the past 300 years 1,000 years 1,800 years keep going let's
+8:40 go we've been given a lie we have to put ourselves back together
+8:47 again it is doubtful if the West gave unreserved Credence to this taale judging from the long Silence of his
+8:55 Chronicles some 20 years later there came came to light in unaccountable ways
+9:03 letters from this mysterious personages to be bantine Emperor Manuel Barbosa and
+9:11 other princes which Rouse extravagant hopes about a 100 manuscripts of this letter to man to Manuel of
+9:19 Constantinople are still extent extant with many variants and afford an interesting insight into this
+9:28 exceedingly complicated fiction this wild medieval tale of prent John of the last Noble image of the
+9:37 Negro what they call a wild medieval tale that's what they call you that's
+9:44 what they call your actual history a myth a wild medeval tale is who you are today contains the principal incidents
+9:53 of the long Alexander Legend whoa I know what you're
+10:02 thinking J where where you going where you taking us look at this thing
+10:10 man look how this Alexander Legend connects to pror John connects to gangas
+10:18 [Music]
+10:20 Khan we're going to have to step way back on this one to see the pattern the design
+10:30 this medieval tale contains the principal incidents of the long Alexander Legend this letter is probably
+10:36 a neoran forgery probably but we don't really know but let's just put forgery out there from that time it was believed
+10:46 that a Christian atorian Christian Old King renowned for wise counsil remember they making King David a Christian
+10:54 they're making King Solomon a Christian they're just trying to connect certain to say see look he's technically
+11:01 a Christian why would King David need to be a Christian why would an Israelite need to be a
+11:09 Christian only if they told you you need to be hijacked something needs to come between you and your creator is the only
+11:18 way you think you need to be a Christian is if you think something has to come between you and your
+11:26 creator Kingdom exists in the Far East or in the heart of Asia The King The Legend furnished a wealth of material
+11:34 for The Poets writers and explorers of the Middle Ages in Europe Sir John
+11:40 mandaville we're going to get into some of the travels of Sir John Manderville we got
+11:51 that the travels of ser John Manderville and if you don't think it's drop drop
+12:02 of the pilgrimages in Jerusalem the holy places thereabout what do you
+12:12 mean of the lands of Albania and liia of the wishing for the for the watching of the sparrow hawk and of Noah's ship what
+12:21 do you mean what's this guy talking about
+12:30 wherefore he has clpt the great Chan the great Chan the great KH so you switch
+12:36 that K to a c and now it's
+12:40 [Music]
+12:43 Chan remember this this is all the drop that's been piling up with all these great you know
+12:50 wonderful teachers man and you know everyone who's you know decides to be Fearless man pick up a camera and just start teaching the people man we love
+12:59 you for that of his style of his letters and of the prescription about his great seal
+13:07 and his privy seal what what is he talking about Sir John of the governance
+13:15 of the great chance court and when he maketh solemn Feast solemn Feast the great chance making
+13:23 solemn Feast what do you mean of the law and the customs of the Taran Arian what do you mean the law what do you mean the
+13:32 law and customs of the tartarians dwelling in C what do you
+13:40 mean of the Royal Estate of prester John oh you even have the drop on pre
+13:49 John and of a rich man that made a marvelous castle and clept in Paradise
+13:56 he lived in paradise and of his of his subtlety all right so this rich man in
+14:04 Paradise this prestor John the last Noble kingly image to remind you of your
+14:12 actual Royal lineage that just got taken
+14:18 recently in the 1400s and 1300s and 1500s they erased you my people they
+14:27 erased you and now you're a myth now you're just a medieval tale of the kingdoms of the customs of
+14:36 kings and others that dwell in the AIS coasting to prestor John's land and of the
+14:43 worship that the son death to the father when he is dead interesting what
+14:52 do you mean so we got this you going to have this link you can click on it come back to it pause the video go through it
+15:01 you can hit all these chapters up I'mma put this in the library you already know I'm just showing you that this ain't play play the investigation of preor
+
+## Chapter 2: Uncovering the Holy Grail (15:09)
+15:09 John ain't play play what do you
+15:22 mean so when we get to oh in England sir J mandville so
+15:30 that's that's the drop that we going to get to exploited it to exploited it to
+15:38 excess in Germany wam V asbach in persal was the first to unite the legend of the
+15:47 Holy Grail with this history of presor John whoa so all that Indiana Jones [ __ ] is about prestor
+15:56 John Theo prestor John got the hold of Gill pror John got the found Of You pror John
+16:03 seems to have the keys people haven't why haven't you heard about prestor John history why aren't our brothers yelling on every corner
+16:11 about prestor John who is pror
+16:20 John me we all want to know now watch how we go back to
+16:27 Alexander Alexander so was the first to unite the legend of the Holy Grail with the history of pror John he found many and
+16:36 more extravagant imitators all right it is questionable whether the letter of Pope Alexander III dated from
+16:45 the Rialto in Venice 1177 and beginning with the words
+16:51 Alexander EP EP Esopus or Papa service serum de
+17:00 inist uhy they getting kind of Christy
+17:06 filio W Johnny is that John John Juan
+17:12 elro all all that has anything to do with prester John
+17:20 maybe the pope had heard many rumors of a powerful Christian ruler in the East
+17:27 his physician in ordinary philippus philippus now check out Urban Reed man
+17:34 who's dropping on his felo and I'm sure Irving's already on this man so love to you love what you're
+17:42 doing love your presentations man you know what I'm saying appreciate you uh keeping the cipher going man with this energy so uh his position in ordinary
+17:51 philippus on returning from those parts brought him further information the pope sent his Confidant
+17:58 to the the king with the much discussed letter and an invitation to enter the Roman Church also a caution against
+18:07 boastfulness about his vast power and wealth all right so let me see make sure so this this Pope sent this letter to
+18:16 the king with the much discussed letter all right so we must be talking about pres
+18:22 John's letter also caution against the boastfulness about his vast power and wealth provided that he listened to this
+18:31 warning the pope would willingly Grant his two requests apparently to seed him a church in Rome and to Accord him
+18:39 certain rights in the Church of the Holy sepur in Jerusalem so everybody wants your
+18:50 drop everybody wants to take down your Turf it seems that you're the endgame negro so called negro it seems
+19:00 that you're the endgame it seems that taking down the so-called negro hebo coer colet race right here that Columbus
+19:08 said he's coming to seize the holy land holy city Mount
+19:15 Zion the rest of this mission is not known but judging from the details in this letter it is certain that the
+19:23 recipient was no mythical personage the pope may have recognized him him as
+19:29 presor of the legend but this is uncertain so who's PR the
+19:38 John now ovon freezing does not mention the exact year of the battle between the Eastern conqueror of the Persian Sultan
+19:46 he only remarks that 1155 had taken place called The Anton MOS anos on the other hand there is found in the anos of
+19:55 adma all right so we're going to get into oh yeah okay good good we're on track
+20:04 we're on track all right so as far as 11:41 are a continuation of 's
+20:13 Chronicles the following note yanes preser all right so this yanes and we're going to get into how
+20:21 [Music]
+20:23 they you know presor yanes so This Is How They falsely what you'll read later is how you know
+20:31 they admit that they falsely were putting his kingdom right here and in reality they never found it
+20:38 so they keep they kept pushing back they didn't actually find it until Columbus discovered America that's when they knew they found
+20:46 where prestor John they just took you out now if this is linoln to an
+20:54 Israelite King and if this is the reason why and lost tries in Promised Land rud
+21:02 Rudolph Sanders says that you know prent John is you know Columbus took the H the Hebrew interpreter
+21:10 Tores possibly because he thought the great Khan was the Israelite King who lived across from PR John who was across
+21:18 the river from prent John which of course is the S ban the Sabbath river that rest only on the
+21:25 Sabbath so why would Rudolph Sanders and lost tribes and promised lands and we going to pull it up be saying the great Khan is the
+21:34 Israelite King so that was the first relation or the first hint I really got to okay this
+21:42 great KH why would he be calling a KH an Israelite King then we find out that press John is
+21:51 also called on all right so okay I'm just catching this up to
+22:01 speed we got a long way to go so independently of the much earlier
+22:13 work of the aak oper thinks that Kon I don't know why that sounds like
+22:22 the K cucks CL you know what I'm saying you know all right
+22:29 K Coran or Coran or Coran as the East Asian conquer is
+22:38 called in as the East Asian conqueror is called in the Chronicles could easily have been
+22:48 Jan Jo chanan or in Western parlament
+22:56 John this name was then very popular it was often given to Christian or muhammadan
+23:03 princes so it was often given a name or a title this John is a name of a title of
+23:11 princes often given to Christian or Muhammad and princes
+23:17 KH KH it's just a title for the prince history knows nothing about
+23:26 Christianity of yeah ah we got to get into this yet it
+23:34 is clear that the league of the West against the muhammadans stirred up the oppressed Christians on the borders of
+23:43 tartar Asia to look for a deliverer so they needed a
+23:50 deliverer pay attention
+23:52 [Music]
+23:54 people so these Christians was getting their ass whooped by these these these Moors these Muslims right these Moors these Islam this Moors that they're
+24:03 fighting and they finally boot the Moors out supposedly right that's what that's that's what we're told that the Moors
+24:11 were expelled out of Spain January 1492 then in October the same
+24:19 year you get ran up on right after they got kicked out there according to our
+24:26 history these more these our dark family right our melanated family our cousins our
+24:36 family they get booted there and then they get we get rolled up on the same
+24:44 year now first you might think oh well yeah it makes sense everyone you know they just started whooping all melanated
+24:51 ass everywhere but how can they do that all by themselves as we know these same Moors on the boats
+24:59 showing them where to go giving them the drop on us here as we know this land
+25:09 Tam Tam Tam Tam
+25:16 Taman love to the brother Uno hit me up like you know is America
+25:22 ameran a Mary Khan Khan KH Tam Mar
+25:29 KH princes Nobles cons the land of the K and have we been giving this stuff
+25:37 upside down as usual in history who really are these people cuz we don't know much about them we don't know much
+25:46 about them at all and it looks like they might be us but that's why we're surfing way
+26:02 [Music]
+26:03 Jaron right quick I just see a familiar name I just want to see if I can find it
+26:13 [Music]
+26:22 here h no let's see let's see
+26:40 excuse
+26:45 [Music]
+26:52 me all right jar done looking for
+27:00 something that makes sense to me
+27:23 [Music]
+27:47 how you spell this let me get
+27:54 it how you spell this man one more
+28:02 [Music]
+28:04 time J
+28:26 roll all right right we found it another way oh they made us work for
+28:33 that y'all got to you know y'all got to give us some love man on This research stuff cuz it takes I'm doing this right
+
+## Chapter 3: Davidic Dynasty and Exile (28:40)
+28:40 before you so you see that it it ain't like we just pull this stuff up we got to like we got to find this stuff we got
+28:47 to find it all right who is David soland of
+28:55 Georgia who is this King this David Son of Prince jaran of
+29:03 alenia who's Prince who's Prince Jaron it's a simple
+29:10 question husband of Princess Russon mother of David sain King of
+29:19 Georgia Jaron husband of this
+29:25 princess who's the mother of David sand king of Georgia look at the
+29:33 dates so what you're going to find is that we're
+29:36 [Music]
+29:39 tracing the same King David line that they're hiding they don't have any pictures
+29:48 up husband of tamarrow queen of Georgia this Georgia this Russia this roof remember Moscow Moshe mosa Moscow is
+29:56 named after Moses deal with it look it up mcow moak mosak
+30:03 mascow Roose Ross Clan Ross all that is Russia so this Georgia is tying into
+30:10 that Asia Russia is Asia mother of David slaon King of Georgia so this Prince
+30:19 jaran and this King all this is the same boom now I found him a different way ear
+30:27 ear I just wanted to show you so this is called the exilar David the six or sa sain of Babylon and
+30:37 Georgia okay so now you're not just getting Georgia you're getting
+30:44 babyon but now we're going to get into what does this exilarch mean so just look it up right quick Exar
+30:53 plural Exar the leader of the Jews of the Babylon in
+31:00 Exile so this King David was leading Jews during the Exile of
+31:08 babyon I'm not making this [ __ ] up we just found that by looking up the
+31:16 the uh definition of Exar the leader of the Jews or leaders of the Jews of Babylonian exile the term
+31:25 applied by Greeks so the the Greeks called these leaders these Israelite leaders these Kings right what's a
+31:34 leader a king so we're talking about the Kings the Israelite Kings during the Babylonian
+31:45 exile the term applied by Greeks to the head of a community of Jews in the diaspora so the head of the community
+31:52 the king the chief a grand rabbi the chief exilar leader of the Jews of the
+32:00 Babylonian exile all right so this is happening right before your eyes now remember this name over here
+32:07 they called him son of Prince jedan
+32:15 Jadon okay over here they call him son of rajaa Chola so clearly this Raja haraj
+32:24 Chola and the link that we found Chola in they took off you know it's no longer exists we can't even get that no more
+32:32 but we got it still in the previous drops so if you go up the earlier you know Parts you'll find it we're on part of we're on Part 12 man we've been
+32:41 surfing the way so this Raja haaja they're also calling here jedon emperor of
+32:50 so so he's the son this David sing of Babylon this exilar
+32:58 this King he's a king Israelite King that they're hiding they're hiding his face he's an Israelite
+33:07 King we'll get into this title sing but during the Babylon Exile he's not Babylon Babylonian he's not a Babylonian
+33:16 King he's leading them during the Babylonian exile right exilar the leader of the Jews of
+33:25 the Babylonian exile head of the the community over here Prince Jaron so he's
+33:35 son of Prince jaran so this jaran is also Raja haaja Trolla
+33:42 II who they call emperor of so and then it says prestor John
+33:53 bang oh we on your ass prestor John we on his ass Mr post
+34:01 man oh man so this Raja here Raj cha II is
+34:09 jedon emperor of so Salon prestor John panion oh we got we
+34:18 got to dig up the panions then now here it says he's the father of Solomon in parentheses solely Jewish
+34:27 King king of of telas so we got to get on to I mean this is all we got to start digging up so this
+34:34 telas so he's the father of Solomon this Raja here Raja jedon prestor John
+34:41 prestor John prestor John PR J remember he's also the father of this
+34:48 exilarch this King David prestor John also has a son who's
+34:58 David remember we're also calling him let nango David which makes sense that he'll also have a David as a
+35:09 son so which David is he we we're starting the corner prestor John he seems to be called
+35:18 here by these King David Lions this Solomon L these Israelite all of his
+35:26 sons are Kings all of prester John's
+35:31 son all of Jared jeron's son emperor of so King
+35:39 Solomon Solomon Jewish king of Tas Hanan Jewish king of tahama exilar leader
+35:48 right in Babylon David sashin Babylon and
+35:56 Georgia so who oh who is pre J we'll get back there in a
+36:04 second cuz when you get into these exal Arts there's Great Links like this page.org the exal Arts this list is an
+36:13 excert of this page uh acknowledgement to the author David Hughes man who du who dug up these
+36:21 Exar man he got the first dynasty these are all the
+36:29 leaders all the way up into I mean all right we got we got a whole table we got a timeline of these
+36:38 exarchs they got it all the way to
+36:41 [Music]
+36:42 1270 so my people I'm asking you if they got the exal Arts all the way to 1270 and if Columbus is saying I'm going to America to seize the holy city in Mount
+36:51 Zion and if they all they did was take down Jerusalem and now you see the list of the
+36:58 Kings of Israel going up into the 1200s the 13th century do you see that they went to war against
+37:08 Israel and they took the holy city like Columbus say he's going to come here and take the holy city sees the holy city of
+37:15 Mount Zion in the bibla de Colina and civilia
+37:23 Spain David schomo Shaya David IAH Hezekiah shalan Nathan it's this play
+37:32 play these are all the kings my
+37:46 [Music]
+37:49 people Patriarchs so this here goes into Shalom
+37:57 and that in 1365 to 1401 deposed by tartar King tamarlane so
+38:06 he was killed by a tarar king named tamarlane this King
+38:14 Shalon however his descendants continued to be recognized by the Jews of the diaspora as their kings unto the
+38:21 extinction until their Extinction until their Extinction so-called NE
+38:28 upon the death of Pasha called King of the Jews by the Baghdad ghetto in
+38:36 1825 so this is going on man it's Deeper Than Rap Man 1825 the last Prince of the
+38:45 Dynasty's M life upon which the title to the throne devolved to another davidic desent line what other what other lines
+38:55 of David do we know popping up the one that's very popular of course is the abian
+39:02 Ethiopian situation with Solage Solomon and sheba all that
+39:09 situation but that's one line that's one davidic line do you know about the other lines do you know about the other ex
+39:18 alars the other kings the dynasties not the abian
+39:25 drop all the drop the whole picture but I ain't even gotten started
+39:32 I got to go back to the first link cuz all we got to that
+39:42 was let's just go down all right yeah yeah yeah gean
+39:48 joaan John
+39:53 [Music]
+40:02 Jadon so just pay attention to these John's Johns and right here they say Jadon
+40:14 Jadon jadan
+40:21 Joan Joan Joan Janan all right the same name is very popular and was often given to Christian
+40:30 or mahaban princes history knows nothing about the Christianity of the
+40:39 yashi man I mean I just what's going on with that right quick I just want to put it in and see
+40:46 what we get this is just called man keeping the dice rolling sometimes we just got to yell out
+40:54 yi yi
+41:10 man it's some drop that popped up in German man wish I spoke German look like some
+41:20 drop so this is some German drop huh
+41:27 all right let's just get to it man y see this is a good time for us cuz
+41:36 there's so many Avenues here all right the political aspect of the legend again came forward in the
+41:44 13th century in November 1219 detia was conquered by the Crusaders in the spring of 1221 the report was
+41:52 circulated among the victors that in the East King David either the son or nephew of the
+42:01 preser King David either the son or now we're doing independent research so we got an independent link over
+42:11 here so that King David is either the son or nephew of prestor John this
+42:18 prestor John has a son named King David so are we fools to say that this
+42:25 son Exar David sain of Babylon during the Babylonian exile and if it's
+42:32 matching up right here is it are we saying that we're matching up this Babylonian exile as
+42:40 recent as the 1200s are we putting this together my
+42:51 people do you understand the value and the weight of this information look how we're putting praise the most
+42:59 high hey hey rajaj Chola J jadan emperor of so pror John py
+43:07 and all this man praise the most high for this drop on Rajah her Raja
+43:15 Jaron because he has a son named exilar David sand of Babylon and Georgia and we
+43:24 don't have to go far to understand that EX exarchs are leaders of Jews
+
+## Chapter 4: Prester John is Genghis Khan (43:30)
+43:30 Israelites of the Babylonian
+43:36 exile specifically of the Babylonian
+43:44 exile of the Babylonian exile Babylonian and the Assyrian Exile happened recently
+43:51 it looks like because the exal Arts of that time those that were leading the Jews of of the Babylonian
+44:05 exile these guys his he's he's the son of pror John whoa so we're putting the
+44:14 Babylonian exile and the sons of pror John who is the leader the
+44:23 king during this Babylonian exile named King David who's the son of PR just like
+44:30 we're getting separately over here this occurred in
+44:39 1222 and many expected expect and many expected that King David and his host would offer their support to the long
+44:47 aweighted Army of Frederick II so they were hoping to get support from King David in 1222 now you read the letters
+44:55 of King David and all that d but this David is the son of another David leango de the
+45:05 first which means that this son is I mean you know we're trying to put this together but we're at 1200s 13th century
+45:14 in the Babylonian exile let's back it
+45:21 up in the spring of 1221 the report was circulated among the victors that in the
+45:27 East King David either the son yep or nephew uhhuh of prestor John had placed
+45:36 himself at the head of three powerful armies whoa and was moving upon the muhammadan countries he was whooping
+45:44 Muslim muhammadan ass and the Christians were trying to recruit him which means that he was against both hijacks Christians and
+45:52 Muslims none of them had to drop the Christians had to try to recruit him in history by labeling him a nestorian Christian but we research Nest only goes
+46:01 back to the atmology of an Old King who is renowned for wise counsel and now we're getting back to Solomon and David
+46:10 you see the cycle you see the repeated history in time let's see how deep this [ __ ] goes watch this this occurred all
+46:18 right so all right so fed the second thought they were going to get some help King David is no other okay I mean let's
+46:26 just just go there let's just go there let's just go there the enthusiasm that this announcement created in the camp of
+46:35 DEA led to a premature outbreak of the Franks against Cairo and the defeat All
+46:43 right so now we got the Franks going against CYO because they think they got some help from this King David who's not a
+46:51 Christian but an Israelite and the defeat of the army the
+46:58 historical germ is easily discovered the historical germ is easily discovered the
+47:07 historical germ is easily discovered King David listen up everybody stop what you doing and
+47:16 listen up what is this particular researcher saying King David is no other than the
+47:25 Mongolian conqueror JIS Khan I
+47:36 know I know you said uh drop man did you just
+47:45 call King David prester John and then you called
+47:52 him jangus jangus jangus Khan zingis
+48:00 Cham Cham King David is gang is gone what you
+48:07 talking about man look man I told y'all going to think I'm crazy and I'm not saying I'm right I'm
+48:16 asking you to look this
+48:25 up this UR in 12:22 and as many expected King David and his host would offer their support to the longer waited all
+48:32 right so they hope for support King David is no other than the Mongolian conqueror
+48:38 jenus Khan who at this time with three Legions pushed forward towards the west
+48:46 and in a most s sang s sanguinary battle annihilated the power of Islam in
+48:55 Central Asia he and many of his successors were favorable to the Christians so they tried to recruit them because they were
+49:03 whooping up on the muhammadans muhammadans now listen the Mongol
+49:10 Kingdom also surpassed all Asiatic principalities by its
+49:17 display but the name David given to the Eastern conqueror Still Remains
+49:23 unexplained well yeah because it's been projected in Phantom
+49:30 history and all these stories seem to have been dropped on top of each
+49:37 other and it gets on and it gets even deeper we're going to get into this but in case y'all think I'm [ __ ] out of my
+49:45 mind I mean let's just put it all out there we got prestor John he's been called tagro an
+49:55 Kong he's now being being called jangus Khan King David Raja haraj
+50:04 Chola manam Musa
+50:12 monuma Le nango deit I'm not saying these are all exactly the same
+50:20 people but all these seem to sound very similar this monuma and monum we already
+50:27 started connecting the similarities now they've given us different versions of this monuma we
+50:36 we're getting different versions but this Musa and the Musa according to man I wish I had that
+50:43 daa but uh it was breaking down different enmies but the Musa was breaking down to Moses Moses was
+50:49 breaking down to mus mus Moses Moses Musa monuma M the dle Press David pror
+50:58 John on Kong King Davis gangas Khan all these people whooping ass against the
+51:06 muhammadans and then you had the wild card where they're always calling the Mongols but they're not really giving clear you're not really clearly understanding who these people really
+51:14 are then you're looking like oh some some you know Chinese Asian thing but then these people are jacking
+51:22 titles of this and titles of this and everyone's been jacking these titles of the original astics and these people that are connected here and
+51:31 there all right in case y'all think I'm crazy cuz I know you do I know you
+51:38 do let's get it we going to get it from the top I know this is part 12 we seen I kept coming back here but now that we
+
+## Chapter 5: Alexander the Great Parallel (51:46)
+51:46 got more drop I want to get it from the top and I want you to
+51:54 listen closely as we get it from the top and we're going to tie this History of
+52:00 Rome we're gonna tie some history of Alexander as we go in
+52:08 this where we go
+52:21 Alexander oh yeah oh yeah we're going to tie some history of Alexander
+52:29 man we're going to go right into the romance of Alexander and the origin of the circulation of his Hebrew letters in
+52:37 Europe India or Ethiopia PR joh don't get me started with this
+52:45 Alexander and remember man who was back in the land of PR John man left the Uno man for this wonderful
+52:53 link and before I get back into this he visited
+53:03 jida while he was about it to Mecca and Med and Medina then to T and after down
+53:12 to zelia where he plunged in L and up the mountains as it is so in
+53:20 1494 he reached the court of prestor John all right so we got prestor John this is a title so we're just talking
+53:28 about the line of David these King Davids so every time we see pred John if we follow this theory that you know by
+53:36 Part 12 you know we can pretty start you know we can start to kind of get a theory about this if this pre John is
+53:43 King David or the line of King David either way is very significant but is he the King David or
+53:52 a king ruling in that name in his name sake in his
+54:01 ancestry Alexander Lion of Judah King of Kings what Alexander Lion of Judah King of Kings huh
+54:10 Alexander Lion of Judah King of Kings receed the foreigners with open arms so they're calling him Alexander here and I said why would they call him Alexander
+54:19 why would they call pror John Alexander are we also linking pror John
+54:27 you see where we going man it's dropped crazy it's dropped out of his G is he
+54:34 out of his mind are we linking prestor John with Alexander prestor John the romance of
+54:43 Alexander I mean this this person this this scholar thinks so I mean they got the fighting with elephants they linking
+54:50 that up with the cannibals and the Amazons and the rivers that flow from Eden and people from from Alexander sealed in the mountains the pig me Fountain of Youth how
+54:59 Alexander supposed to have the Holy Grail Fountain of Youth pror John got the Holy Grail Fountain you King Solomon
+55:06 got the I mean uhoh is it all one thing is it all one thing I mean I never would
+55:13 have linked Alexander to pressor John but somebody linked Alexander to pressor John Lion of Jew the King of
+55:21 Kings what has happened to our time and our timelines matter of fact we going to start with this one and then we're going
+55:28 to go back to this one and yeah you know what I mean let's start right here man and you know I'm just going to let it go
+55:36 I'm going let it R matter of fact audible audible audible
+55:47 I know what I want to do I know what I want to do audible we're going to start with this because trust me there's a method
+
+## Chapter 6: Phantom Timelines in History (55:57)
+55:57 to the madness I ain't crazy parallel timelines in history from the top listen to every word and let's line
+56:06 this [ __ ] up let go to use paleography to verify chology um although people use it then
+56:15 to make comparisons we have an obvious circular argument here what you need to always bear in mind is how things get dated and particularly in ancient times
+56:22 I mean in modern times we know to some extent how things get dated but imagine you're you're a you're a a
+56:29 historian okay from say 300 ad or to 500 AD possibly even 1200 ad or later first
+56:36 of all it's not entirely clear that your intention in writing history is the same as the intention of a modern historian
+56:43 to a faithful big Point intention is everything so if who what's the intention of those in the 12 and 13th
+56:50 and 14th century other than conquering everything that belongs to you so-called negro so the intention is all [ __ ]
+57:00 up so you're getting your history from the intention of that which invaded
+57:08 you and they hid your history and your nobility and you never heard of Prest John uh Chronicle of events we cannot
+57:17 take this for granted at all as a matter of fact it's a fair assumption that many ancient writings were had a sort of moralistic purpose they were much more
+57:25 uh in keeping with you know you like Roman history is with showing you know the Grandeur of certain figures being giving uplift uplifting accounts and so
+57:33 forth this is very very important because because the results that we're talking about are in some cases are going to look and seem so Preposterous
+57:40 to you that that you're just you will be very tempted to just turn your you know turn your mind off or turn your back to the whole thing and and what ell and I
+57:49 are above all trying to do is not make you throw out the data you may discard those interpretation of the data you may
+57:58 discard the interpretations that we have of the data but you shouldn't throw out the data in my opinion the data is
+58:06 incontrovertible you see on the the right hand side this is the Roman Empire from 82 BC to the 3r century ad on the
+58:14 left hand side we have the Roman Empire from the 3rd Century through the 6th Century ad and we are writing the Roman emper in the order in which they occur
+58:23 um according to the Chronicles and according to the history even according to modern history to read the diagram the spaces say from here to here
+58:31 represent the length of rain of that Emperor so in other words here's 41 years a long range this diagram is
+58:38 supposed to show a kind of symmetry between a period of time in which you have a sequence of of Roman rulers and
+58:45 then a period of time more than 300 years later in which you have another sequence of Roman Roman emperors now
+58:53 let's start here with with Augustus okay He reigns for 41 years and Constantine the Great Augustus Reigns for 31 years you say well big deal I agree that's 10
+59:01 years difference but follow what happens after here you have Tiberius um compared to constantius II
+59:09 23 and 24 when we come to Caligula it's 4 years and 2 years he um collegial is pared to Julian the apostate uh then we
+59:17 have Claudius 13 years and valentinian 11 years and so forth now so you understand the principle behind the
+59:24 figure it is meant to show the symmetry between lengths of rign of Emperors who are understood to have rained more than 300 years apart toward the end of the
+59:34 this period in Roman history uh we have a sequence of four Emperors who all reigned for less than one year okay they were died or they got off by the you
+59:42 know the legions or whatever it was and that's paired by a sequence of rulers who all reigned less than one year on the other side okay very very
+59:50 conspicuous now the other thing that's interesting is this period sort of in Roman history ends with an invasion by the Goths where you have
+59:59 kacala oddly enough exactly on the other side you have a second let's put put this way quote unquote second invasion
+1:00:06 of the Goths okay on the left we have the Roman the Roman Empire from the first century BC to the 3r century ad
+1:00:13 then we have the Holy Roman Empire from the 10th Century to the 13th century in other words on the left here we have largely the same people um who are uh
+1:00:22 that we had on on the right hand side in the previous one but now they're being compared to rulers of the Holy Roman Empire okay uh basically about 1,50
+1:00:31 years later and you see we have another Symmetry and this is how it's reported but remember we have to bracket almost
+1:00:39 everything of this kind that we here because we don't know what what the the veracity of The Chronicles is what the intention of The Chronicles was or even
+1:00:47 what the people really understood by it I don't think anybody is any position really to make a hypothesis you get a million ideas occurring when you really
+1:00:56 look into this many people I talk to they want to get a hypothesis they want to go off and run with it you know to the exclusion of everything else before
+
+## Chapter 7: Fomenko's Chronology Method (1:01:03)
+1:01:03 they understand anything about really what's going on and I think that people have no business making hypothesis about this until they really understand the
+1:01:12 extent and the depth and the weight of what he has done I mean like any I mean any like really nailed down hypothesis you know I mean obviously lots of crazy
+1:01:20 ideas are going to occur to you but you know because they occur to me all the time you know and I try to follow them out as much as I can but I mean we are not making hypotheses here because
+1:01:28 really we're not in a position to remember the little pattern up here okay where we have a little block of History here then we shift it back and Shi it
+1:01:35 back and so forth feno's opinion is the only legitimate history now this doesn't mean that nothing happened before this the only history that our documents
+1:01:43 address themselves to um is from the period of 300 ad up till modern times everything else it is a projection
+1:01:52 of that material that historical material back in time due to the errors that Scholars made in trying to synchronize relative blocks of
+1:02:01 History remember there are three shifts that one's 333 years one is 1,53 years and the other one is 1,778 years he has an account of each
+1:02:10 one of these and how these could have happened historically to produce those shifts but his is what we might call one radical interpretation now before you
+1:02:18 say this guy's out of his mind what FCO does given one pair of duplicates what FCO does it says well can we EST L
+1:02:26 astronomically which one is valid so take for example thus pelian Wars there
+1:02:33 are three eclipses mentioned in the pelian wars they they're described with great fullness there's an lunar eclipse
+1:02:41 an annular solar eclipse and another another lunar eclipse um you can infer what the path of totality was and a whole deal from these from this these
+1:02:50 descriptions the creators of modern chronology namely scaller and cavius trying to astronomically solve the
+1:02:58 problem of those eclipses were not able to do it without leaving out some of the data provided by hdes who by the way says he was a first a witness of this so
+1:03:06 what FCO did he said let's make no presuppositions about this where are the exact astronomical solutions for
+1:03:14 anatol so now we're tying it together the fanco he's talking about is the anatol that we dropped into uh part one
+1:03:22 of the uh timelines and parallel history you know the whole timeline true chronology ancient knowledge drop so
+1:03:29 look out for part two so we're going to have multiple series I'm going do a wonderful Dismount as we transition into our our situation
+1:03:38 over there at 432 man so while we're here we're going to go real hard and strong man hang in there hang in there surf this with us man so we're just
+1:03:47 talking about anatol let's go Triad of eclipses and they turn out that turns out to be one in the 11th century ad and
+1:03:55 one in the 12 Century ad and no others so what FCO does quite regularly is he will appeal to astronomical arguments to
+1:04:04 try to determine which is the principle one and and his his conclusion and however crazy it may sound is extraordinarily well argued is that the
+1:04:12 only legitimate history is the modern history from about 300 on and most of that by the way um is from 900 on from
+1:04:20 300 on we got like statuary documents things like that so you heard it right most of it from the 900s
+1:04:29 on one more time South is extraordinarily well argued is that the only legitimate
+1:04:37 history is the modern history from about 300 on and most of that by the way um is from 900 on from 300 on we got like
+1:04:45 statuary documents things like that most he thinks most of the things that we think of as historical events really did happen but the question is when and
+1:04:53 where and maybe of course how many times Hees didn't 10 times it only happen once and most of that stuff happen after
+1:05:02 900 happened after the 900s all right so let's jump to there from there from there to there let's
+1:05:11 go now we're talking about the same fanco anat see how we're linking this up let's go hey hey so he decided to find
+1:05:20 out how the world really looks as a story to this end he achieved a
+1:05:26 tremendous feat what anat to
+1:05:39 accomplished he stud he studying hundreds of ancient texts tables Records books reviewed the ancient and medieval
+1:05:46 history of Europe Egypt Middle East and the Met
+1:06:02 study most of the most of the documents which describe the major events of human history which allegedly occurred over the course of 6,000 years
+1:06:11 allegedly so we've been stretched out in this timeline oh that was 6,000 years ago oh the Samaran this the Egyptian
+1:06:19 this 12,000 14 million years ago from four
+1:06:26 4,000 BC to 2000 ad all right you know you can't carbon date anything that anything saying it
+1:06:36 before 2000 BC can't no carbon Daye you already know that [ __ ] man you already
+1:06:42 know so 4,000 BC
+1:06:50 [Music]
+1:06:58 [Music]
+1:07:05 to provide all this information visually anatol foro made a document for which there had been no precedent he worked on it for six years so six years of
+1:07:13 research
+1:07:26 all the information collected he depicted on a large chronological scale elongated along the horizontal horizontal time
+1:07:35 AIS all right so I'm getting this I'm reading this for those that have trouble reading you know what I'm saying might have eye problems you know I mean and we got a few people out there with eye
+1:07:43 problems so I do my best to read as much and those that are at work they might have the earphones in they can't really see the screen so I'm thinking about
+1:07:50 yall drop Nation let's go
+1:07:56 [Music]
+1:08:00 it consisted of the precise dates on which the founders of our traditional version of History insisted scaller and
+1:08:08 pavus so this consisted of the precise dates so these are the documents are
+1:08:17 stud watch
+1:08:19 [Music] thisit first masks were drawn on the graph paper then scann images were transferred to a special
+1:08:20 [segment text not captured in panel print]
+1:08:28 material just the method we're just talking about this scientific method this unique method affects its
+1:08:37 size the length of the map is 19 M and it was the first to geographically depict the history that is taught in schools and
+1:08:45 universities so they put this math it's 19 M this is how long they stretched your history out now watch what he does
+1:08:52 with this long elongated stretch of History
+1:09:01 [Music]
+1:09:13 this man contain tens of thousands of names several thousand dates information about a disturbance the main books of the
+1:09:20 original sources what disturbance was going on
+1:09:27 [Music]
+1:09:31 The Chronicles of their dating the author Chronicles the author occurrences in astronomy and so
+1:09:47 on then this material was evaluated using the techniques developed by me and my colleagues
+1:09:57 evaluations what happened man and I noted on this map where there were
+1:10:05 duplicates now you just heard it all right from the other chronographs studying the maps and they breaking down
+1:10:13 chronography chronology that is periods that were shown to be similar by these methods so
+1:10:20 we have duplicates is what we're saying gang is KH preor John Raja haraj King
+1:10:30 David Alexander the Great what are we saying Musa what do we saying
+
+## Chapter 8: False Histories Identified (1:10:45)
+1:10:45 monuma how was this done an told from MCO divided the history of the world at certain points then every era's detail
+1:10:54 was displayed on the time axis pay
+1:11:01 [Music]
+1:11:06 attention periods which had similarities were moved to be simultaneous on the time scale pay
+1:11:16 [Music]
+1:11:21 attention to show how much overlap there is in the tradition of Chron ology of the historical events from mangle assign
+1:11:28 each time interval a
+1:11:38 [Music]
+1:11:39 letter for example the era of the second Roman Empire just like you just got from the other chonograph
+1:11:46 breaking it down was marked by the letter K the same letter was used to Mark its duplicates from Mano had discovered
+1:12:04 other historical periods as well as their duplicates were identified by other letters for example C and P were also marked on the
+1:12:19 [Music]
+1:12:20 map so a structure emerges that shows both the time Act and repetitions of
+1:12:27 historical events this map was named Global chronological
+1:12:43 map that is it shows what should be the true chronology of historical events so
+1:12:49 we're teaching you my people they called us Negroes they called us IND Indians
+1:12:56 they call us black and African Americans the toe we're to we not from here we don't know our place what's our place
+1:13:03 what's the true chronology of historical events whose history are we
+1:13:13 learning it became apparent that in the traditional chronology there are three major time shifts this is what we're talking this is what I'm saying there
+1:13:22 are three major time shifts by approximately 300 years 1,000 years and
+1:13:31 1,00 years shifts of time projections duplicates Phantoms wake up
+1:13:49 people and lots of real historical events of the so-called Middle Ages were copied on paper by so-called medieval
+1:13:57 chronograph chroniclers and sent into the past man now I know we got this before but we got to repeat this [ __ ]
+1:14:05 cuz we've been repeated on with lies so we got to repeat the real spill and lots of real historical events
+1:14:14 of the Middle Ages were copied on paper by mid evil Kon chroniclers so we're talking about
+1:14:22 what the Medieval Times 1100s 1200 1300s those people copied this on paper
+1:14:29 and sent the real his the real history into the past lots of real historical events the
+1:14:38 real history of the Middle Ages were copied on paper by medieval chroniclers
+1:14:45 and sent into the past
+1:14:51 Focus get out the illus how could this happen if the chroniclers
+1:14:58 of the Middle Ages made unintentional mistakes all right now let me skip ahead a little bit I'm just
+1:15:10 [Music]
+1:15:14 let take the four ancient Chronicles they all describe the same events that occur for
+1:15:25 chroniclers were living not only in different countries but even at different times they spoke all in different languages and used a different
+1:15:31 [Music]
+1:15:35 c not surprisingly tell the same King
+1:15:42 whoa so we got Alexander the Great Kangas Khan all these Kings Raja Hera Chola
+1:15:50 jaran King David pre John all these priest king priest king priest king man Musa montis all these Kings not
+1:15:59 surprisingly in telling of the same King City or battle they gave them totally
+
+## Chapter 9: Columbus and the New World (1:16:08)
+1:16:08 different names body bag for the
+1:16:16 illusion not surprisingly in telling you of the same
+1:16:22 King Kangas Khan King David saying Jam City or battle they gave them
+1:16:30 totally different names
+1:16:33 [Music]
+1:16:40 man therefore chroniclers in the 15 and 1600s read these accounts they decided that they were talking about very different
+1:16:50 errors because they're trying to Chronicle this stuff in the 15 and 1600s the 17th century and they assumed they
+1:16:58 were talking about different errors or did they know that that was the hoax of History let's just give him the same
+1:17:06 thing but let's put it back in time shifts 300
+1:17:19 1,800 and instead of putting these accounts simultaneously on the time axis they arranged them in sequence that is one after
+1:17:28 another oh my goodness I had to get this again I had to I had to because it's
+1:17:35 it's absolutely relevant to this investigation of PR John wouldn't you say wouldn't the jurry
+1:17:42 say they left one Chronicle in the 1400s oh we got pressed the John all
+1:17:50 over that a second they pushed back in three they pushed back 300 years here so now we can look to the
+1:17:59 1100s a third so we got ah man oh man and that's why this stuff's popping up
+1:18:06 in the 1400s and the 1100s a third back a, years and a fourth
+1:18:14 back 1,800 years these are all the same story of the same King they might have been written in
+1:18:22 different languages and a different you know whatever called different names and titles and put back so they left one in
+1:18:30 the 1400s that's the real one this one here in the 1400s is the drop but then they projected the history
+1:18:39 of the same situation back
+1:18:53 [Music]
+1:18:59 so only with the help of mathematical statistics can we have a truly objective analysis of old text without them unfortunately it is impossible to construct a chronology so don't let
+1:19:08 people fool you and come to you with BS and jargon talking about chronology and timelines you let them
+1:19:15 know that there are true or chronologies and that there are projections in Phantoms and when we come back here we
+1:19:23 talking about you know King David King David King
+1:19:30 David either the son or nephew presor King David had placed himself the
+1:19:38 head of three powerful armies and then they said oh well King David is no other than the Mongolian conqueror jangus J
+1:19:48 Khan some spell it with a c some with a K King David murdering both of all right
+1:19:56 man the horrible Slaughter committed by the Mongols soon now who they're calling Mongols remember King David is no other
+1:20:03 than Mongolian conqueror so when we say Mongols we're now talking about Israelites which makes sense because now
+1:20:11 we're talking about Savages which makes sense because they always call you Savages so-called negro they always call
+1:20:18 you C look how they painted the [ __ ] look how they painted the Aztec and look how they paint the Negro
+1:20:25 look at the savagery of the Negro that they painted the media and movies and all that [ __ ] so it's the same trick King David is no other than the
+1:20:33 Mongolian conqueror jenus Khan Jan who at this time with
+1:20:40 three Legions pushed forward towards the West all right and in the most sang
+1:20:47 sanguinary battle annihilated the power of Islam in Central Asia he was taking out
+1:20:54 to Persia medes all that he and many of his successors were favorable to the Christians cuz they were whooping up on
+1:21:02 Islam and averse to the muhammadin or muhammadans the Mongol Kingdom also surpassed all Asiatic
+1:21:11 principalities so when they when you're dumb diverses 1452 says subjugate these
+1:21:18 kingdoms the principalities the Dukes and Dutch all that [ __ ] they're talking about the king Kingdom of King
+1:21:26 David when when when Columbus says I'm coming to America to seize the holy city he's talking about the kingdom the
+1:21:35 kingdom everybody wants the keys the keys I got the keys the keys the keys everybody wants the keys to the kingdom
+1:21:42 we're going to get ready for hopefully one of the best Dismounts we ever made man one of the best Dismounts we ever
+1:21:52 made I'm I'm updating the library you know with a nice uh nice slow pace man just put four new
+1:22:01 uh downloadable PDFs for you in the library of the
+1:22:09 drop which we call the drop Library you already know
+1:22:26 and again I have to get it like it's your first time I got to love you like it's the first time
+1:22:39 baby when I say Columbus came here for the holy city among the earliest and Most Fascinating
+1:22:46 witnesses to the latter is a manuscript of 84 folios dated between September 13501
+1:22:54 this is when Columbus did this right so we got the 1400s the take down of King David pror John the great
+1:23:02 Khan March 23rd and now preserved in the bibl of colomina in sevilia it begins this is the book it's the beginning of
+1:23:10 the book or collections of auor sayings these authori sayings opinions and prophecies concerning the need to
+1:23:17 recover the holy city oh [ __ ] oh [ __ ] Columbus what do you mean you're coming to
+1:23:25 here this is where you're coming you're going to discover America in 1501 this so we're all talking about
+1:23:33 America you mean prophecies concerning the need to recover the holy city in Mount Zion Columbus and Discovery and
+1:23:42 conversion of the islands of the Indies the three indias pror John of the three indias and
+1:23:51 of all peoples and Nations Columbus for Ferdinand and Isabella our Spanish rulers
+1:23:58 Columbus then it says this manuscript commonly known as elbro de laas the book of prophecies was compiled by
+1:24:06 Christopher Columbus himself in the bibla de colomina in sevilia
+1:24:14 Spain is this play play and now we're being called this Mongol this King David is no other than
+1:24:22 the Mongolian conqueror is KH I mean that's really all the drop right there I mean from there we can peel back all the layers of this parallel timelines we can
+1:24:32 get into the anies and the fanos and when we get back here and we read this again in the the land of pre
+1:24:40 John he visited jidi while he was talking about in Mecca Medina and At Last In N in
+1:24:48 1494 all right so we just read in 1501 September
+1:24:55 13501 they're taking down the islands of the Indie pre John of the three Indians let's get back to the land of pre
+1:25:04 John and so at last 1494 he reached the court of prestor John Alexander Lion of
+1:25:12 Judah King of Kings Alexander so let's get into this Alexander let's make a dismount
+1:25:29 I'mma get it from right here apparently the confusion
+1:25:36 persists as a result of the fact that both in India and Ethiopia ABIA Eastern
+1:25:42 Christians lived in their own kingdom surrounded by pagans H and in this it is not enough to confuse any medieval man
+1:25:51 who Geographic whose geographical knowledge was limited anyhow there was another fact that odds that adds to the
+1:25:59 confusion the letters of prestor John tell about black priest black priest black priest black priest Pastor John
+1:26:09 black priest King David black priest king King Solomon black priest king for example about the Jews as we heard all
+1:26:18 the time from the black priests who had come and are coming daily any Layman might associate these black priests with
+1:26:26 Africa oh [ __ ] here we go with a Dismount any layan might associate these
+1:26:33 black priests with Africa without knowing that a major part of the population in Southern India is
+1:26:40 black since Christians live there uhoh it would not be unreasonable to assume that black black priests live there as
+1:26:49 well it should be kept in mind that the Jewish community in coochin on the coast of balibar was divided into white and
+1:26:56 black Jews here are a few reasons why pror John was searched for in Africa though as claimed above a careful
+1:27:04 reading of the text reveals that the search should have been made in India not Africa which even in which India we
+1:27:12 are also in the three indias right so now we're at which India which even in medieval Europe could have been
+1:27:21 known however in the Middle Ages it was not known where PR John lived and adventurers went looking for him in the 13th century Marco Polo identified
+1:27:30 prester John with the
+1:27:32 [Music]
+1:27:35 con so Marco Polo identified prestor John with the con the great
+1:27:41 KH of Harriet a tribe in
+1:27:48 Mongolia hold up man can up
+1:28:00 already got to get this got to get this
+1:28:35 all
+1:28:52 right a man this there's so much Dro in this Rudolph Sanders book lost tribes it's impossible not to go to it every
+1:28:59 time um you know this is what we started with so we got to keep going back to it cuz you know this is one of the major
+1:29:08 veins you know and the arteries of this thing that we're surfing here so let's get it right here in
+1:29:15 chapter uh 8 so much drop I don't want to stop got to
+1:29:26 make a
+1:29:29 [Music]
+1:29:31 Dismount all right so we just heard about this Marco Polo we just read about this Marco
+1:29:43 Polo in the 13th century Marco Polo identified pre John with the con of corate we got to get this corate a tribe
+1:29:52 in Mongolia so there's a certain tribe in Mongolia they're calling carry it k e r e i t now we go here in Lost tries and
+1:30:02 Promised Land we're talking about Columbus let's get it
+1:30:10 bigger all right one of the purposes of the voyage Columbus he specifically brought this
+1:30:18 interpreter one of the purposes of the voyage as we have seen was to find the great KH
+1:30:25 prestor John but look how he splits him up and Torres was to be the mouthpiece for this encounter presumably
+1:30:34 presumably on the basis of his Hebrew on the basis of Torah speaking Hebrew he was to be the mouthpiece for
+1:30:41 this encounter presumably on the basis of his Hebrew perhaps Columbus and his
+1:30:48 supporters had decided that the great KH reported on by Marco Polo and others
+1:30:55 might be the Israelite King who dwelt across the river from prestor John now they're splitting them
+1:31:02 up but he also is an Israelite King King David so is this all the same person is the great Khan the Israelite King
+1:31:11 prestor John from the tribe this Mongolian tribe
+1:31:20 of kerit we get we got to get into that all right which was the which was then n story and Christians so they went back
+1:31:29 to the N story others continued searching for him in China so all the asiatics that were there
+1:31:37 first in the 15th century the Portuguese look for PR John all over Africa when others were sure that the legendary King was living in Ethiopia the middle of the
+1:31:45 16th century king of Ethiopia was nicknamed pre John by the Europeans and it should be noted that the descriptions of the search of pressor John reads like a detective story is this not a
+1:31:54 detective story are we not Sherlock Holmes on his ass of Preston John in part 12 apparently in the 17th century after the Europeans had learned it was
+1:32:03 no one by the name of prestor John living in Ethiopia the story was abandoned and considered a legend then they just said it's a myth until the
+1:32:11 beginning of the historical research in the 19th century so they just picked this back up in the 1800s negro whatever the facts were is
+1:32:19 important to stress that according to the Hebrew letters of prestor John huh Focus whatever the facts were it is
+1:32:28 important to stress that according to the Hebrew letters of prestor John there is no doubt that he lived in India the
+1:32:35 three indias we're connecting this India here it is it if it was not known until
+1:32:43 then probably because experts in the subject concentrating on retracing the M evil search for press John thus disregarded the geographical facts
+1:32:51 appearing in the letters failing to anal Iz the Hebrew letters with the necessary care
+1:32:58 remember this vonic manuscript which is said to be written in the hebreo indianized right hebreo
+1:33:07 indianized hebreo
+1:33:09 [Music]
+1:33:17 indianized hebreo indianized right that's what they're telling you that this writing is
+1:33:25 that's what they're telling you that this writing is a hebreo indianized all right and remember this is the
+1:33:32 undecipherable no one can decipher this thing no one can decipher this is this
+1:33:39 hebreo indianized all right so this is devonic manuscript we got some of that Israelite King great Khan reported on by
+1:33:47 Marco Polo whatever the facts were is important to stress that according to the Hebrew letters Su pressor John there
+1:33:54 is no doubt that he lived in India is not known until then probably because Experts of the subject concentrating arbitration and Med search of pres John
+1:34:02 that's disregarding the geographical facts according to the letters felling to analyze the Hebrew letters with necessary care the romance of Alexander
+1:34:10 and press John one of the subs subjects in the study of the letters of press John is their relationship with the romance of Alexander the story of Alexander the Great the story The
+1:34:18 Avengers and conquest of Alexander the Great was well known in helenistic times it is important to mention here here that the story had several Hebrew
+1:34:26 adaptations and translations that were widespread among medieval Jews so there were Hebrew adaptations Israelite
+1:34:33 adaptations to this Alexander some have already connected this Alexander to being an Israelite and now we're saying
+1:34:41 is this Alexander also prestor John remember he was just called Alexander Lion of Judah King of Kings in
+1:34:49 a separate Source by elain Saku the land of pre huh man all right however the
+1:34:57 point is to the story all however the point is that to the story is that the letters of press John had several motifs in common and the
+1:35:06 resemblance that reflect some kind of relationship though partial needs to be dealt with so we're now connecting a
+1:35:14 relationship in the timelines of these kings are now being connected in the timelines and look how they're connecting these parallels here are a
+1:35:22 few parallels between both stories so I'll leave this link and we're going to get into this connection between pre
+1:35:29 John Alexander the Great we'll get back on this man it's going to be a 34p part series the travel of Sir John
+1:35:38 mandaville uh remember he's called Raja haaja Chola now this person is 1166 1178 same time 12th century reigned
+1:35:47 as cha king succeeding Roger haraj Chola II according to historian all right Roger haraj was not the direct
+1:35:54 descendant of rajer Raja Chola but the son of his sister rajer rajola the second who rajer Raja as his Heir 1166
+1:36:02 so she chose rajer Roger as her Heir 1166 as he did not have any sons of his own so this this is a story of the dispute of the pandia
+1:36:10 country led to the invention or intervention of the Chola and the seal rulers on opposite sides which brought
+1:36:20 misery to both so here's two kingdoms going against each other one of these Chosen and then these pandian then you got the pandia Civil War and I ask you
+1:36:28 if this is play play have you read about the pandia Civil War and why they calling pre John Rajah haraj King David
+1:36:36 the Israelite King a pandian which means are you a pandian so-called negro after the conquest of the pandan country of K
+1:36:45 kulua Chola the first conquered it so all these conquerors and these Christians are scared shitless and it seems like the same people that they
+1:36:53 scared of is always you the local pandian princes were allowed to rule as they like subject to the vague suery of
+1:37:01 the trolas so we're going to get into the cholas I just want to introduce you to it who we're calling the cholas who we're calling the
+1:37:08 pans the pandian dynasty was an ancient Tamil Dynasty so get into the tamils one of the three Tamil dynasties and the
+1:37:17 other being the Chola and the chera Chola and chera the pandian King along the chera King and en Chola King were
+1:37:24 referred to as the three Crown Kings the three Magi H are these three Crown Kings the same as the three Magi related to
+1:37:33 prestor John and this is why they're calling him the pandian prestor John Raja haraj cha
+1:37:40 II huh who's the Emperor of so father of Solomon and the exilarch David and
+1:37:47 exilar is just the leader of the Jews during the Babylonian exile and then we have a whole list of these
+1:37:55 exarchs that we're going to get back to we're going to get back to this King
+1:38:02 V vad mered man love to everybody sending this great drop man prestor John relates that at other
+1:38:11 times we sent you an embassy and we did not receive an answer and more importantly refers to himself as your brother King
+1:38:19 vad vad marad son of the most excellent king of Ethiopia ABIA here's another name King vad Mar
+1:38:28 all right oh man what a beautiful dismil what a beautiful miss just in case you thought we was just tripping and
+1:38:36 slipping with this manusa remember calinda's depiction of manam Musa seem strangely to coincide and resonate with
+1:38:44 the 14th century wish for an African pror John so they connected as manam Musa with this wish for an aage they
+1:38:52 wished him to be from Africa but he is the Emperor of the three indias and here's the source here the Emperor of magic Empire of magic Magi Empire of magic Magi what are we saying what are we saying I mean at the end of the day just
+1:39:01 [segment text not captured in panel print]
+1:39:11 remember we're only talking about preon John I said we're only talking about preon
+1:39:18 John I mean if we're only talking about pressent John then it got to make sense we can't go too far off and too far
+1:39:26 wrong if we're only talking about pres John or Alexander or the lion of Judah the King of Kings what are we saying man
+1:39:34 so ah you know let's just make a Dismount hope you guys are surfing the
+1:39:43 wave I just added uh the land of pre the John is right here in the library the OSB is right
+1:39:50 here in the library the short history of Chris missions Abraham the Paul is right here in the library the vonic manuscript
+1:39:57 is right here in the library if you can decipher it I'll give you $5 $5 make you
+1:40:04 holler $5 on M man so love to everybody man we'll be
+1:40:12 back man for that part 13 and part two of the ancient knowledge series as well remember Columbus came here to discover
+1:40:19 the holy city of Mount Zion and Discovery and conversion of the islands of the Indies you my so-called negro he took Jerusalem from you in the 1500s
+1:40:28 1400s these things have been repeated on on you so who's the joke of the
+1:40:36 party who's it going to be who's the fool who's going to play the fool not us man not drop Nation man love to October
+1:40:46 Scorpio yo man right quick man love to uh love to the family man uh don't all
+
+## Chapter 10: Indigenous Roots Revealed (1:40:53)
+1:40:53 snap me man oh they going to all snap me gotta get it
+1:41:02 back up to the family man uh Tiana and Chris battle they just went um you know just
+1:41:12 connecting with their indigenous Roots man they took a trip what they said they took it to
+1:41:19 uh I forgot how to say it but I know it's in Oklahoma and he just gave us a quick a quick picture man just to see what time it is
+1:41:29 man and how beautiful is this man love to the family they out there connecting to the indigenous roofs they just took a trip they were going to connect to J St
+1:41:37 but they're going to do it on the next time but you see my brother Chris and my sister Ty man rocking the drop you see they beautiful beautiful family man so
+1:41:46 love to the family love the drop Nation man connecting to your roots man getting to the root of it all love to you guys man and thank thank you so much for
+1:41:53 keeping us plugged in you know letting us know what time it is and who got the job man and let's get to this October Scorpio make our Dismount hey
+1:42:03 hey say up Su up choose up going on to everybody putting in that
+1:42:12 uh putting that indigenous truth out there and this brother man subscrib man he's been he's a truck driver man put in that work on the road taking these
+1:42:19 pictures himself so look at these steals or these tree stumps look at the indigenous TR made a video just wanted
+1:42:26 to share uh some pictures with you of some tree stumps and then uh my letter
+1:42:33 uh video play that I came across today tonight rather uh saw it on the Facebook
+1:42:40 page 1828 definition of American um it's a Facebook page that's dedicated to the indigenous truth all
+1:42:49 right it's a video that was put on there by uh I think the author is AB The
+1:42:57 Legend check that out check it out just gonna let it play I think it's about 35 40 minutes long or something like that
+1:43:04 you know uh a lot of you know the information a lot of you don't
+1:43:11 um you know uh as king drop says you know there plenty of babies in the bath
+1:43:18 water there you go uh you know get the babies out the bath water uh you know a lot of you have some
+1:43:27 puzzle pieces you know watching this video may give you some more pieces so you can put your puzzle pieces together and make a bigger
+1:43:35 picture you know a lot of you may not agree with some of the information you know uh it's totally up to you you know again I'm just passing the information
+1:43:43 along that's all it is but let me start off with these pictures and I'll go ahead and let the video play and then uh
+1:43:52 you know again you know all praise and glory to the most high ha I want to thank everybody for what you do you know thank you for putting in your time
+1:43:59 effort and energy and as always as I like to say May the most high bless you your households your path and everything
+1:44:06 that you do hey hey hey hey all right so let's see uh originally uh when I came across
+1:44:16 that information no Forest on Flat Earth uh courtesy of king drop you know I did a video
+1:44:23 uh called uh mountains or stumps and I posted it on my YouTube channel and uh
+1:44:31 you know at that time I was using my um iPhone and my iPad and you
+1:44:41 know I just was not satisfied with the uh visually because you know not knocking the iPhone
+1:44:49 iPad you know they they're good for what they are but you know bringing this type of information man you know to really
+1:45:01 get you know it it they were not doing this stuff any gested so I went out and bought me a decent DSLR got some decent
+1:45:08 lenses you know so I can bring you uh better visuals and better clar Cris Clarity and so on and so forth but
+1:45:16 anyways uh this tree stump here uh you know we've been talking they
+1:45:23 were M they mountains but clearly just looking at it I mean you know um this is
+1:45:29 uh in the state of New Mexico and tukari New Mexico Interstate
+1:45:35 40 uh East or West exit 3:33 all right now originally when I did the video I
+1:45:43 showed you a front view uh I was at a truck stop across the street from this at Exit 333 and I showed you the front view of
+1:45:52 it but this is about 5 miles away from that exit uh I stopped on the side of the
+1:46:00 road and uh zoomed in and got this picture so you can really see how massive this thing is this tree stump
+1:46:10 is all right again that's Interstate 40 I was heading west at the
+1:46:18 time uh tuari New Mexico Exit 3 33 dang all
+1:46:25 right now that's again that's the same tree stump okay you can see that little bitty
+1:46:33 car but you know you can get an idea how huge that thing is again I'm 5 miles away from the exit all
+1:46:42 right all right now when I originally put posted this in that
+1:46:49 video this one I didn't even know this was behind it this one sits behind it okay all right
+1:46:56 now it's not as big as that one but it's huge you know clearly you can see that you see buildings little structures
+1:47:04 there oh that's a tree one tree big tree and that sits behind that
+1:47:11 one all right now that's you know maybe this will help you get a better idea now I'm on the westbound side of
+1:47:20 the interstate on the side of the road I'm standing uh behind the speed limit sign
+1:47:28 here in front of my truck now see the telephone poles you know again you can get an idea
+1:47:37 how huge that thing is all right then we got the two little ones
+1:47:44 next to it again you know just look at the the the buildings that the little structures you know and you can compare
+1:47:53 now like I said I didn't even know these were sitting behind that big one
+1:48:00 okay all right and that's uh if you're traveling uh the state of New Mexico uh
+1:48:09 Interstate 40 exit 333 in tukum Kari New Mexico there's a Love truck stop across the
+1:48:18 street from these it if you want to check them out you know if you're in the car you probably be able to find some type of access road that goes back there
+1:48:27 to check them out uh if you're in a truck you know the truck stops right there L truck stop all
+1:48:36 right and this one is my favorite one
+--- END OF TRANSCRIPT ---

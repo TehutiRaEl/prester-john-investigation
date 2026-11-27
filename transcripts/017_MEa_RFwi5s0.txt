@@ -2,12 +2,820 @@ n: 17
 title: kingdrop 2016 | Prester John #16 | Zarathustrian King Gushtasp, Wang Khan, Letter of Monte Corvino
 video_id: MEa_RFwi5s0
 url: https://www.youtube.com/watch?v=MEa_RFwi5s0
-duration_seconds: 6258
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 6258 (1:44:18)
+published: Nov 26, 2016
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 3417
+likes_at_capture: 92
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-27 ~02:30-02:44 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 755 (744 verified from the saved panel PDF + 11 from the live-panel tail read, 2026-11-27 ~02:30-02:44 PST; single browser run, last segment not independently corroborated)
+first_segment: 0:05
+last_segment: 1:44:13
+fetched_date: 2026-11-27
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Skip-navigation repair 2026-11-27: 1 panel line(s) cleaned — YouTube 'Skip navigation' UI tokens stripped, 1 merged segment(s) split, 0 segment(s) whose text the panel print did not render (every split segment's text was present in the print). Split direction per line: text after 'Skip' goes to the following bare timestamp (same-layout precedent #012 1:45:32); #017 45:54 fails a speech-rate test if kept whole (38 words in 6s = ~380 wpm vs ~250 max clean-segment rate). Known limit: the raw layout alone does not discriminate split direction — see PROGRESS.md 2026-11-27.
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/017_MEa_RFwi5s0.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 11 segments 1:42:54-1:44:13 from the live-panel tail read (same browser run as the PDF, 2026-11-27 ~02:30-02:44 PST). Tail text verified against the PDF-verified overlap (from 1:40:06): 21/21 exact matches, zero diffs. Seam 1:42:45-1:42:54: one segment may exist in the gap; not invented. Last segment NOT independently corroborated by a second browser run.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
+- The browser task quoted no segment count (the panel displays none); its first segment (0:05) and last segment (1:44:13) match this file. The panel print renders only the first ~770 segments, so the tail was captured separately as verbatim text. Counts above are from the PDF + tail.
+
+
+## Chapter 1: The giant tree mystery (0:05)
+0:05 falling a big red cedar falling a big red
+0:15 cedar okay
+1:21 this is like w watching a surgery take place you know if you understood the importance of your
+1:28 Cedars you know thousands of years you live with your trees and
+1:35 [Music]
+1:57 [Music]
+2:09 he has something to say well I cut it up as fast I can so I guess I'll just have to get another
+2:20 train okay
+2:38 [Laughter]
+2:49 hijack USA when mountains were trees
+3:11 meses red cedar
+3:32 man yeah one of the fam sent us this you know for us to check out you know cuz this is what's happening and this gives
+3:39 you an idea of uh you know the enormous uh size of of the
+3:47 original ones that were cut down you know what I mean so hey get this giant drop get this
+3:54 giant drop it correlates it goes you know you're talking about living organisms you know where talking about
+4:00 trees or giant mushrooms or or living you know Beast or Giants or all these
+4:07 things living organism every Rock every rock is alive or was alive nothing is just a rock it used to
+4:16 be something seed drop you might get some dismount on this man so let's just go man you know what I'm saying I mean they
+4:24 got me seeing that tree fall you know what I mean got me ready man you
+
+## Chapter 2: Prester John investigation (4:33)
+4:33 know this is part 16 of the investigation of pror John pror John he's been called all kinds of
+4:41 things he's been called King David some call him
+4:48 s some even call him jingus
+4:56 KH some call him the Foster father gang is G on Kong or Wong
+5:07 Kong some call him Roger here Roger troller II lebna dangle dit David the
+5:17 first some even call him Alexander love to ad man he hit me with
+5:27 this great link man uh the classical tradition and the Americas
+5:34 volume one Wolf Gang Hasty and Meer rhle you know just dropping on that pres
+5:43 John I mean you know we just in the Google book version of it you can kind of just uh click on PR the John and see
+5:51 what's in here the Venetian who among so many other Marvels conjured up the mythical
+5:58 figure of pror John of the Indies had a decisive influence on Christopher Columbus there is no need to
+6:04 emphasize this fact which is so amply proved by the notes the future Admiral
+6:11 made in the margins of his copy of the book of Marvels which he knew in every detail the Asia he expected to find on
+6:19 his Westward Voyage might conceal the celebrated Palace of prestor John described in detail in the Apocrypha
+6:27 letter supposedly sent by preor done all right skip ahead a few
+6:36 pages the rich palaces the crystal columns covered with gold and silver that he claimed to be seen May simply
+6:43 have been a clever adaptation of older tales in particular of a famous voyage
+6:49 of St Brendan to his edenic owl or Eden
+6:55 Island where there was an immense Fortress with with Crystal walls or he may have been thinking of the wonderful
+7:04 abod of prestor John of the Indies about what Europeans had dreamt
+7:11 in the Middle Ages but North America did not have the exclusive claim to these fabulous cities so we're just talking
+7:20 about North America my people we're talking North America we're talking President John H
+7:29 we're talking the Indies we're talking North America North America is considered the Indies the three
+7:37 indias to the edge of the Earth beyond beyond beyond the far realm
+7:46 of prean let's keep going cuz we're only going to talk that zoas or that Zorra
+7:55 Zorra and how this correlates to some of that same Foundation of Legend of we getting this price we got some of that ISU in the
+8:04 previous drive a different way of looking at it with this pan language or these tablets you know this this Sue
+8:11 this enlightened man or this child Prophet is Sue and now by reaching that that level
+8:18 or that that prophetic level that were being called isus or Su or
+8:26 enlightens and this is your origin of this Jesus which is just a title for an enlightened man or child
+8:35 Prophet ISU but this predates this hijacked version of what we're hijacked with
+8:43 under these spells this lar but North America did not have an exclusive claim to these fabulous cities
+8:53 we can readily find traces of them in the southern continent as well North America and South America let's
+9:02 keep going man love to ad this is great drop man subscribe to Al Davis get that drop
+
+## Chapter 3: Foundational myths and Persia (9:09)
+9:09 pror John first mentioned in 1145 the three paragraph account States at a man
+9:15 named John a priest king King David live beyond Persia and Armenia so we're going to get into Persia when we get into Z
+9:24 sasra zra and Armenia so remember this Persia and how prestor John just pops up with
+9:31 this Persia situation right away but we're going to connect it all the way back from zoat from zoraster all the way
+9:38 back to prestor John let's go he was a descendant of the Magi and his land was extraordinary prosperous extraordinarily
+9:47 prosperous prestor John it's next mentioned in 1165 he is the king of the
+9:54 Indians okay again you get the Indies India North America Indians King of the
+10:03 Indians do we have to back up to North America we said that St Brennan had had this famous voice to his
+10:12 edenic Island his Eden they thought they knew Eden was here where there was an immense Fortress with Crystal walls or
+10:21 he may have been thinking of the wonderful Abode of prestor John of the Indies about Which Europeans had Tred in
+10:29 the middle AG so they were just dreaming about you rich copper color people you Israelites when they came and
+10:37 Columbus said I came to America to capture the holy city of
+10:43 Jerusalem and Mount Zion but North America did not have the
+10:51 exclusive claim so we're just talking North America again and again we're just saying King of the Indians so when you think Indians
+10:59 you think what North America King of the Indians who has sent letters full of
+11:06 marvelous things to different Kings of chrisom okay okay okay okay so man love to ad we even got the Amazon some Amazon
+11:15 drive so we know we talking South America as impr pressor John these Amazon live on an island thus their
+11:24 accessibility is limited two centuries later the conquistadors were search for Amazon's on islands along rivers the
+11:31 kisad doors along South America the ideas found in the travels I'm just skipping ahead of different pages we're just surfing the W you know
+11:39 you I mean don't don't don't mind us the ideas found in the travel books and lying histories were significant for the
+11:47 development of the Amazon myth with reference to South America due to EST steem for the authority of the book
+11:56 prestor John was described as king of of the Indies or India his land was close
+12:03 to the terrestrial Paradise Eden edenic Islands Eden islands North America King
+12:13 of the Indian Indians Amazon myth South America King of the Indians due to
+12:22 esteem for the Authority for this book prestor John was described as king of the Indies or India his land was close
+12:32 to the terrestrial Paradise who is
+12:39 PR this is only part 16 of what could be a 34p part series man who knows how long this is going to
+12:48 go man so we're talking North America we're talking President John we're talking ad love the ad man so let's get
+
+## Chapter 4: The birth of Zarathustra (12:55)
+12:55 right into zaras thra all right so we're going to get back into the mind of a hijack the OSB all right we don't know if they're
+13:04 hijacking we don't know they say son of Jehovah what are they talking about fragipan Fraga Pati who is this guy
+13:10 these all this demon Spirits even demons got to tell the
+13:16 truth sometimes and if we got foundation and we're searching for a foundational Legend do we have the foundation the
+13:24 frequency to get the babies out to know when they are telling the truth so let's see when they are telling the
+13:32 truth we're just talking about uh you know it is called the book of God's word because it is the first Descent of God to the Earth to establish
+13:41 his word with man okay through zaras thra so who's theas thra another foundational Legend let's see how he
+13:49 links to this false Christ situation all right so hear my word oh man sayth in
+13:59 again check out uh NW truth my brother man who got this Miler drop and let's see how this connects cuz they're
+14:06 calling this moner their version of the Creator is this a hijack most
+14:15 likely but let's see I mean let's just go right here to the fine print I already see some drop God's word is an important book
+14:24 because it is the father and mother of all other religions in the world the best historical accounts played
+14:33 saster about 6,000 years before Moses's time okay so they saying that this
+14:42 zaster was 6,000 years before Moses's time you're going to also get some drop that say zaster was maybe
+14:51 like 300 BC you know what I'm saying some I mean you know so let's not get too caught up
+14:59 in these numbers let's go all right that the Persians and Indians were far advanced in learning in
+15:08 those days okay we have the proof that the stars and planets were then named and mapped as much as the astronomy in
+15:17 that period blended with our astronomy today so is the zorran religion the framework and foundations of modern Buddhism and
+15:25 Christianity so this zard is saying it's the foundation of BU Buddhism and Christianity
+15:34 okay so let's go I'm skip ahead a little bit cuz you
+15:43 know it's going it's going to be sort of a weird read cuz they do sort of a double book on us they're doing a double
+15:50 book drop so they got the book of frag poy son of Jehovah then they got the book of God's word so we got to always
+15:59 go to the middle of the page to continue so all right
+16:06 now I just want to get down to the birth of zaster
+16:20 here all right good so let's start here we're going to start in Chapter 2 we going to skip right here
+16:31 so in those days when an army captured a large city slaying the people they Carri back the
+16:39 spoil to saki king of ois capital of
+16:46 Pari and received towards rewards according to the amount of plunder the wars were between the different nations
+16:55 of e wins ewans the sacred people the ehin had nothing
+17:02 they were unmolested had nothing so they had nothing they were unmolested I
+17:10 said whosoever lith up Treasures in this world shall find no peace but ye have built so great a city ye hope nothing
+17:19 can break it down now I will show thee Oh King thy City shall prove the weakest
+17:26 of the Cities I will raise up one man out of the seed of the ehen so these ehin are being referred to as the
+17:33 Creator's children and Os the mighty City shall fall before his
+17:39 hand ehui Mazda God Of Heaven Sent certain
+17:46 Louise highly learned angels to look around and and afterward he called them and asked what they saw they said work
+17:56 work Yu MAA said work it shall be go ye holy masters of generations down to
+18:04 Mortals close around the city of OAS and search ye out seed of the ehin race and
+18:11 by inspiration lead them to the fairest Daughters of ehua and in the cities of
+18:17 OAS and they shall be tempted and Aon a Quicken fruit shall ripen in the city
+18:26 Sons and Daughters huh so this is a God that's saying to do
+18:32 what he said go down go to The Mortals all right and search out a seed of the
+18:40 ehin race and by inspiration lead them to the FIS Daughters of the eh in the city of of OAS and they shall be tempted
+18:49 and a n a Quicken fruit shall ripen in the city sons and daughters again go ye to the ehem and by
+18:59 Inspirations bring others and have them tempted by improved fruit and yet again repeat this method
+19:09 and in the sixth generation you shall raise up a son having the gifts of Sue e
+19:16 again this Sue is being referred to as an enlightened man this e ISU Su
+19:25 Jesus now this is supposed to be 6,000 years before
+19:32 Moses so nothing is new Under the
+19:39 Sun the gifts of suis and sares and ye shall call him Zas so however they doing
+19:46 this improved fruit you know FIS daughter situation I don't know but let's just keep going the Louise the
+19:54 Angels who were Guardians over Mortals for such purpose when and accomplish what had been commanded by God again God
+20:03 in this text is not the Creator they call God the son of Jehovah in this text
+20:10 so we're just getting the babies out I know it's freakishly confusing at times you know but I'm with y'all but you see
+20:18 that we tying something right now and the child's mother name was touche and the father's name was luab
+20:27 all right tou was su's was suis born herself and was by sa
+
+## Chapter 5: Virgin birth and prophecy (20:36)
+20:36 moin an angel obsessed before she conceived and during the time of maturity not suffered to wake from her
+20:45 unconscious TR and by the Louise her soul was off taken to the high heaven to behold his glories and then returned and
+20:53 inhabit her own body thus the child was born of all light and in the same
+21:01 day the you see what this is going in the same day the obsession fled and to she proclaimed within the city that no
+21:09 man was father to the child oh oh this is getting this is getting
+21:18 interesting yes no no so it looks like you have a virgin birth on the
+21:27 horizon dealing with they son on the horizon 6,000 years before Moses they
+21:36 say I mean whatever it is we know it predates Jesus Christ so another virgin
+21:45 story I we know about the Horus Egypt connection with all that all
+21:54 right Osiris right but nothing is new Under the Sun I mean that's pretty much the theme for this pror John you see how
+22:03 this zaster is going to tie let's go you don't even see it yet you don't even
+22:11 know all right so all right so to Proclaim within the city that no man was
+22:18 father to the child but that she can see from all light believing because unconscious in gestation because she was
+22:25 unconscious in gestation she was in a trance so if she was in a trance how did she
+22:34 know that no one went up in it I just want to ask she was in the
+22:42 trance you know like a date rate drug type thing like she was drugged you
+22:49 know that's a horrible thing so why does she had to be in the trance during the time of maturity of maternity not
+22:58 suffered to wake from her unconscious trance by the Louise her soul was off taken to the high heaven to behold its
+23:07 glories and then to return and inhabit her own body thus the child was born of all light and in that same day the
+23:15 obsession fled and to CH Proclaim within the city that no man was fathered to the child but that she conceed from all
+23:24 light believing because unconscious in gestation the Learned Man cast the horoscope but
+23:31 found nothing in the stars to alarm the kings are worthy of of credence Credence to the maiden story The Louise went
+23:38 before God saying Behold a child is born capable of all light Behold a child is born capable of
+23:48 all life so who is this zra
+23:59 SRA zerra a child born capable of all
+24:17 life let's go then spake God saying I will come go
+24:24 ye and lead the way when yet yet the child nurse ye who Mazda spake through the child while his own Spirit slept
+24:33 then again came the Learned man chief of whom was Asha son of zista learned in a thousand stars and
+24:42 all living creatures and in the bones of animals no longer living so ASI spake to T saying can't th suckling talk
+24:51 whereupon God answered him saying not the child but I even so Asha is like KY
+25:01 suckling talk like is your baby talking man and it said not the child but I even
+25:07 e ma think not oh man these small lips utter words prompted by the child so I
+25:14 am come to stay the cruel hand of War to make man know there is an unseen Master
+25:23 behold the child hath no sex all right so this is you know where we
+
+## Chapter 6: The concept of ISU (25:34)
+25:34 get into the mind of a hijack what do they mean he means what oh he he he has no
+25:40 passion he has no passion for a woman he has no sex you know this seems to where they go
+25:48 off on the whole Catholic situations and you know this you know I mean priest in their version of priest priesthoods a
+25:57 priesthood to them must be sexless right so you know journey into the mind of hij
+26:05 behold this child had no sex he is a Yeshua an
+26:13 ISU a passionless birth we're only talking
+26:21 zaster we're only talking zerra 6,000 years before Moses so this
+26:29 child is born you know follow me now follow me
+26:35 now this child is born sexless ISU
+26:43 yesu Yeshua before the Yeshua that some are
+26:49 calling on today there is a yesu and ISU a sexist
+26:59 journey into the mind of aah but this ISU can be broken down just
+27:09 to Enlighten child Prophet Moses wasn't ISU pror John wasn't
+27:19 ISU ISU okay to which Asha said can it be this
+27:29 woman wait this is back up if you're a Christian today and you understand that
+27:36 before Jesus Christ they were the it was a common title to be called an
+27:43 ISU this this this this prophetic title this this this Prophet this this enlightened
+27:51 title he is a Yeshua and you think you have an a original
+28:02 now representing a passionless birth you think you need to go through
+28:12 this Yeshua to get to your creator this is what the hijack is
+28:22 already on we're in the mind of a hijack this stuff is the foundational Legend of
+28:31 what they syncronized and gave us later in these religions and then we get out of them and then we hang on to their
+28:38 Doctrine and their new testament hijack not understanding or over understanding that our new test our New Covenant comes
+28:46 with salvation it comes with Redemption people you get a new covenant you get a new
+
+## Chapter 7: The king's decree (28:56)
+28:56 covenant to which Asha said can it be this woman have a man hidden under her cloak she lying she can't be a virgin
+29:06 and hopes to evade the just punishment of the king oh thou Harlot wasn't Mary called a
+29:15 harlot a Mary Magdalene Jesus
+29:25 yesu yesu yesu 6,000 years before
+29:31 Moses that t that told us a shameful tale of conception without a man don't
+29:39 they call Mary shameful the Vatican church oh she's a shameful
+29:45 shameful tale of conception without a man this is who they're calling
+29:53 touche thy lies are now added to others to make good the first out of the city
+30:00 wretch out of the city wretch or Thou shalt be stoned to death oh another
+30:07 stoning what does this remind you of people this is just the book of God's word this is just the zerra story zerra
+30:17 we're going to get more confirmation on zerra zerra look it up and thy child with thee tou made no answer save a
+30:25 flood of Tears then spoke e th saying hold thy hand on these lips and perceive thou how I gesticulate with these lip
+30:35 these little hands yay take thou the little form in thy own hand and Ash of
+30:42 fear but Fain would hide his fear and so took the child while
+30:49 ehua while ehus M spake saying oh man that thou
+31:00 could couldest behold the spirit and would temper the Judgment down to patience and wisdom as said if it be in
+31:07 truth thou are the Mazda of the Yuan race why hast Thou come and so
+31:14 unquestionable or so questionable weakness what can a child do what uh
+31:22 Wiest thou a sword with these little hands so is the child going to wield a sword I had hoped to see see a God come
+31:28 in a stronger shape and in Majesty of a Thousand Angels winged and in flames of fire IMA said my wisdom is not man's
+31:37 Wisdom my weapons not arrows and sharp swords what is great in man's judgment is as nothing to me what is as nothing
+31:45 to man I will make great for I shall overturn this Mighty City because I am come in peace and love the city shall be
+31:54 divided man against man the blood War run in the walled Kingdom Asha said to
+32:01 what end Art Thou come for if it be true thou are a God born in this questionable shape thou Hast some motive more than
+32:10 more than to overflow the town I charge thee then most procurious youth tell me what thy
+32:18 purpose is that Justice may be done eaza said the cities of man are as nothing in my sight I come to teach man of other
+32:27 world and that the souls of the righteous shall live forever I come to deliver man from Darkness into Everlasting Light I
+32:36 should said thy words are wisdom or else my sudden surprise ha unfitted my judgment I will go now that I might
+32:45 reflect on this Wonder tomorrow I will come again keep this matter quietly for if it be known that I of so high a state
+32:53 have talked in Temperance on spiritual things I will be doomed to death man all
+33:01 right do y'all see any semblance you know we're just getting some semblance you know what I'm saying some
+33:10 correlation with this zoraster all right this virgin and child they're calling her right here a virgin so you got the
+33:19 virgin virgin and child all right let me get to this AR raster
+33:32 all right okay so let's go from uh this is chapter
+
+## Chapter 8: Zarathustra's maturation (33:41)
+33:41 5 verse 14 so it came about that the Virgin touche right and her son dwelt in the
+33:51 forest of goats until Z Austra was a large man
+33:58 and of mature years all right all right so in the Jesus
+34:06 story where was Jesus between ages uh 12 and and 30 I'll
+34:14 wait no one knows right it's it's 18 Missing Years of of The Greatest Story Ever Told all right but now we're getting the
+34:22 foundational Legends of this story through the kit of CTO drop the True
+34:28 Cross the orientation of it all the ISU the sue the cross all this predating any
+34:36 of this Christianity so you see how they syncronized to get this version of what they did and they came back and they use
+34:43 their sorcery and put it all with it with these symbols that you are already familiar with and they use those symbols to get into your psyche cuz you already
+34:52 knew the symbols the cross you already knew the
+34:59 cross kitoto already you already knew the cross you already knew these simple things it's just two lines how you not
+35:06 know two lines they just hijacked
+35:13 it so it came about that the Virgin and her son dwelt in the forest of goats
+35:20 until zaras thra was a large man and of mature years and his stature was equal
+35:27 to three ordinary
+35:37 men well if his stature was equal to three ordinary men would he be called a
+35:46 wait for it Giant and would it be called a giant
+35:56 because he was literally conceived in a heaven now could this Heaven be a lower
+36:04 Celestial heaven so this is more of a angel hybrid situation remember she was in a trans it didn't mean that she
+36:13 didn't you know receive if you know what I mean so could she just be having Angel
+36:20 seed and could this be a hybrid Angel seed and could this hybrid Angel seed be a
+36:30 giant now I just want to tie all this stuff in you're like where's this going are you saying Zer Thruster is pror John
+36:38 just say it man say it no no I'm not saying Zer Thruster is preor John but I just want to take the ride of
+36:46 zerth roer because it is a nice Journey that correlates with some of our prestor
+36:52 John foundation and gets to the bottom of that
+36:58 zaratustra was a large man and of mature years and his stature was three was
+37:07 equal to three equal to three equal to three ordinary
+37:13 men nor could any number of men lay him on his back but because of
+37:21 his gentleness like a young goat the tribes of the forest called him the lamb of
+37:29 God oh damn oh damn I said oh
+37:39 damn that's worthy of a water break so you got the Lamb of God you got
+
+## Chapter 9: Law vs. sympathy (37:49)
+37:49 the Virgin Mary touche excuse me Touche
+38:02 what else uh correlates to the Jesus story in the New Testament since you need a new testament
+38:11 a New Covenant your law is done away with chapter number
+38:19 four so that was uh chapter three all right so it's chapter 4 when SOI the king issued the decree to
+38:29 have zarat to found and brought before him otherwise all the male infants of
+38:39 oaz to be slain oh oh oh
+38:46 are you saying that just like the king Herold who issued a decree to have all
+38:53 the infants slain and all the Egypt you know are you saying the same thing happened previously with
+39:02 zuster when SOI the king issued the decree to have zth rra found and brought before him otherwise all the male
+39:11 infants of OAS to be slain the Lords sent
+39:20 travail on the king's wife and on the King's Daughter
+39:28 wife and Asha the philosopher and the two women gave birth that same day to two sons among before their time but
+39:36 nonetheless until life and strength and beauty now according to the laws of OAS a king could not resend or change his
+39:44 own decrees for he had assumed the position of infall infallibility
+39:52 whereupon he had doomed to death kin of his kin flesh of his
+39:59 flesh accordingly after search had been made in vain to find Z
+40:06 thra the king repented of his decree but knew no way to justify a change of
+40:13 commandment aser hearing of this came out of concealment saying to himself now will I go to the king and hold him to
+40:22 his decree even demanding that he slay me so Asha came came before SOI and
+40:29 after saluting said oh King I have heard of thy of thy straight and am come to thee that I may counsel Thee the King
+40:38 was angered and said Asha my friend here
+40:45 Thor looks like th th thy King Thor cameth before me relating a marvelous
+40:52 story regarding an infant son of the Virgin an infant son son of the Virgin
+40:59 who saith she never knew a man now according to the laws of the city of the Sun City of the
+41:10 sun all right so in the other story you have Egypt right all right that's the city of the
+41:18 Sun as you in right now you have this story with this other virgin and infant
+41:25 son the king wants to kill the infant son and the you know born of a
+41:32 virgin hiding out for you know damn near 20 years 18 years one's 18 one's
+41:42 20 what else are we connected he's called the Lamb of God what else octopus what else koi
+41:53 fish now this Z through zarra through still supposed to supposed to be a large
+41:59 man equal to three ordinary men and he's being searched for that can't find this big ass man all
+42:08 right the King was angry so he said relating a marvelous story regarding an
+42:15 infant son of the Virgin who said she never knew a man now according to the laws of the city of the son any man
+42:24 stating for true that which he cannot prove is already a judge to
+42:35 Death Shall Not the law be be fulfilled because for Soo Thou Art near me in
+42:43 blood hasha said most assuredly oh King the laws must be carried out are they
+42:49 not the all highest for it followeth that man being the all highest person
+42:56 his laws above all else must never be set aside therefore Thou shalt have me slain
+43:03 think not I am come before thee to plead an excuse in order to save myself rather let all men
+43:11 perish then that the king's decree go am miss the king said thou are wise oh as the laws cannot he for they are the
+43:20 standard by which to judge all else and he who hath risen to be king standeth by Nature the infallible highest of all
+43:29 things history hath proven this but yet hear me thou who H has wisdom from the movements of the sun and the moons and
+43:37 the stars the king being the all highest how can he be bound Cann not he decree
+43:44 new decrees forever AA says I will not deceive thee Oh King I knew Thou Art
+43:50 arguing not for me but for thine own infant son and for thy daughter infant
+43:59 son now have I come before thee in prowess thou I love life though I love
+44:08 life but here is the matter if thou charge one law thou admitt us that all laws made by man may also need changing
+44:16 which is to say wisdom is folly how then shall the judge judge Any Man by the laws is it not setting up error and
+44:24 order to find truth the king said thou this is a good conversation so let's just get this this last little paragraph
+
+## Chapter 10: Prophecy and anarchy (44:31)
+44:31 man I can't let it go thou reason thou reason well me thought this morning in my walk in the market Gardens when the
+44:38 soldiers were spreading the scalps of their enemies in the sun to dry whether or no in the ages to come the weaker Nations and tribes of men might not
+44:47 attempt to justify their right to life and were the Kings to admit fallibility in the decrees and laws no man can foresee the end for even slaves and
+44:56 servants and women will raise up against the laws and claim their right to life wherein then would the Earth be large
+45:04 enough for all the people yet wherefore oh as cometh this heartache of mine against killing my own
+45:13 son all right just the last part it a said what are thy sympathies oh King if thou were
+45:22 to justify The Escape of the child's death for sympathy so we got this child death and this Escape would not be my
+45:30 would not my wife my children justifi the third grade of p p from the Earth's
+45:37 surface called harot oh no no no hold up justify there
+45:45 you know they hijack me I forgot I got to go to the midle to justify the sympathy in Desiring me to live nay
+45:54 sympathy is the enemy of Law and Justice it is the evil of our Natures that crith
+46:00 out for evil the laws must be maintained the decrees must be maintained the king's word must be maintained no matter
+46:08 no matter must suffer the judgment to go higher than the law or the decree or or the
+46:15 keing and Asha said this is the city of the sun if this city goeth back on its own
+46:22 laws what will not the tributary cities do will not they also begin to disrespect the laws or say perhaps the
+46:30 laws are in error thus will come to Anarchy to one to one purpose only can a
+46:37 great City be maintained to divide the purpose and Judgment of men is the scattered to the Four Winds the
+46:44 glory of the civil liberty was it not disrespect of the laws combined with the Superstition that caus the nations of
+46:52 ancients to perish disrespect of laws
+47:01 Superstition the king said what shall I do oh aser my son Has Smiled in my face Asha said Thou shalt send me and thy son
+47:10 and thy daughter's son and all male inant to the Slaughter's pen and have us
+47:17 all beheaded and cast Into the Fire otherwise it would come true what the
+47:23 infant Zarah thra has said behold my hand shall Smite the city of O and it
+47:30 shall fall as a heap of straw all right so this King was afraid of the
+47:38 prophecy of Z of zerra same way as this JC right so let's
+47:45 get this last part think let's go right right here right here right here while
+47:52 these matters were uh maturing the Lord went to kaan and inspir him to make
+47:59 songs about zerra the infant that was stronger than the
+48:06 king the infant that was stronger than the king all
+48:14 right where have you heard this story before are we getting warmer so let's just keep
+
+## Chapter 11: Conversations with Ahura Mazda (48:20)
+48:20 going so when we talk zerra
+48:30 all right so this is a little paper on zerra by far God for G in the avesta
+48:38 aesta excuse me so this is a translation here but it goes into the what they call the avesta
+48:46 which is the zarrian or zarrian you know doctorine you know all that so you heard
+48:55 about this Ma so Master as a hor Master oh a hor Master most beneficient Spirit
+49:02 maker of the material world thou holy one who is the first mortal before myself said
+49:09 rrra get we're going right in it we jumping right into the investa so this is the uh
+49:18 zarrian or zerran you know some you know we're just jumping into the mind of a hijack we just but we're trying to get the
+49:25 foundational Legend so let's just rock it before my Z thra
+49:32 with whom thou a ma de Converse All right so this is RR is
+49:39 asking apparently he's asking this who he's calling the Creator this aora Ma so
+49:47 he's asking his version of the Creator who was the first Mor mortal before myself
+49:55 zerrer with whom whom thou you a hor ma did Converse so who did you converse
+50:02 with before me man whom thou D teach the religion of aora the religion of zaras
+50:10 who did you uh give the drop before me man ma the answered the fair yea the
+50:17 Good Shepherd oh holy Zer through Str he was the first mortal before zerra so this is a prophet talking to
+50:27 his version of the Creator the Creator says I gave the drive to Ima first all
+50:34 right with whom I aaza did Converse whom I taught the religion of aora the
+50:40 religion of zerra unto him o zerra i aor
+50:47 Mazda spake saying well Fair yima son of Viva be thou the preacher and bearer of
+50:55 my religion and the faira oer thra replied unto me saying I was not born I was not taught
+51:03 to be the preacher and bear of thy religion then iaz said unto him oh zerra
+51:10 since thou does not consent to be the preacher and Bearer propagator My Religion then make thou my world
+51:18 increase make my world grow consent thou to nourish to rule and to watch over my world and the fima replied unto me oerr
+51:27 saying yes I will make thy world increase I will make thy world grow yes I will nourish and Rule and watch over
+51:35 thy world there shall be while I am King neither could win not hot wind neither
+51:44 disease nor death then I oras brought two implements unto him a golden seal
+51:52 and a ped ped inlad with gold behold here yima Bears the Royal sway thus
+52:00 under the sons of yima 300 Winters passed away and the Earth was replenished with flocks and herds with
+52:07 men and dogs and birds and with red blazing fires and there was room no more for flocks herds and
+
+## Chapter 12: The pale criminal (52:18)
+52:18 Men all right so then it's going to go into more of this drops so I just wanted to kind of you know jump in here right
+52:25 quick that this aora of Mazda this Mazda all right so you know about the Mazda cars and you're driving around the
+52:33 Saturns mes all these are referencing you know some part of their entity so
+52:40 let's keep it going with the zerr all right this is another document
+52:47 this is arrianismo
+52:54 zra this is by Frederick Nick Z all right German breaking down
+53:01 now he's breaking down some drop from zero Thruster he gets it right here something
+53:09 called the pel criminal so what zero ther writing about the pale criminal you do not mean to slay you
+53:18 judges and sacrifices until the animal has bowed its head low the pale criminal has bowed his head
+53:26 who is the pale criminal who's the first pale criminal that pops in your
+53:34 mind rolling up on the king of the Indians Lo the pale criminal has bowed
+53:41 his head out of the eye speaks the great contempt my ego is something which is to be surpassed my ego is to me the great
+53:50 contempt of humanity so speaks it out of that eye when he judged himself self that was his Supreme moment let not the
+54:00 exalted one relapse again into his lowest state so when you get filled with the Creator let not the exalted one
+54:08 relapse again until his lowest day there is no salvation for him who
+54:16 thus suffers from himself unless it is Speedy death your slain your you judges shall be pity and not revenge and in
+54:25 that you slay see to it that you yourselves justify life is it not enough that you should reconcile with him who
+54:34 you slay let your sorrow be loveed to the Overman thus will you justify your
+54:40 own Survival enemy shall you say but not villain invalid shall you say but not
+54:48 wretch fool shall you say but not sin it and you red judge if you would say audibly all you have done and thought
+54:57 then you whatever everyone cry away with the nastiness and the virent reptile but
+55:05 one thing is the thought another thing is the deed another thing is the idea of the deed the will of the casualty does
+55:13 not roll between them the idea made by this pale human more
+55:21 pale an idea made this pale human more pale
+55:29 an idea made this pale human more pale adequate was he for his deed when he did
+55:36 it but the idea of it he could not endure when it was done ever more did he
+55:44 now see himself as the door of one deed Madness I call this the exception
+55:51 reversed itself to the rule in him
+55:58 the streak of chalk Bewitched the hand the stroke he struck Bewitched his weak
+56:05 reason Madness after the dead I call this hearken you judges there is another Madness and it is before the
+56:15 deed ah you have not gone deep enough into the soul thus speaks the red judge
+56:21 why did this criminal commit murder what criminal the pale Criminal so why did the pale criminal commit murder he meant
+56:29 to Rob I tell you however that his soul wanted blood not
+56:38 booty he thirsted for the happiness of the knife so oh he meant to Rob no he
+56:44 just meant to slay to murder to kill but his weak reason understood not this
+56:52 madness and it persuaded him what matter about blood it said wish you not at least to make
+57:00 booty thereby to Rob or to take Vengeance and he hearkened to his weak
+57:06 reason like lead like lead lay its words upon him thereupon he robbed when he
+57:14 murdered he did not mean to be ashamed of his Madness and now once more lies
+57:22 the lead of his guilt upon him and once more is his weak reason so benumbed so
+57:30 paralyzed and so dull could he shake his head then would he his burden roll off
+57:37 but his but but who shakes that head what is this Humanity a mass of diseases
+57:44 this pale criminal brings a mass of diseases that reach out into the world through the spirit through the
+57:53 spirit there they want to get there pray you celebrate their holy days and
+58:00 this Humanity brings you disease that reaches through the spirit there they want to get their prey what is this
+58:09 Humanity a coil of wild serpents that are seldom at peace among themselves so they go forth about and
+58:17 seek prey in the world look at the poor baby look at that poor body what it
+58:24 suffered and craved the the poor soul interpreted to itself it interpreted it as murderous desire and eagerness for
+58:32 the happiness of the knife him who now turn sick the evil
+58:39 overtakes which is now the evil he seeks to cause pain with that which causes him
+58:46 pain but there have been other ages and other and another evil and good once was
+
+## Chapter 13: Legacy of the legend (58:54)
+58:54 thou evil and the will to self then the invalid became a heretic or sorcer
+59:01 sorcery as heretic or S as sorcery he suffered so once was th evil and the
+59:09 will to suffer then the inval became a heretic or sorcerer as heretic or sorcerer he
+59:17 suffered and sought to cause suffering wow say that 10 times but this will not
+59:24 enter your ears it hurts your good people you tell me but what does it matter to me about your good
+59:33 people many things in your good people cause me disgust and verily not their evil I would that they
+59:41 had a Madness by which they succumb like this pale
+59:48 criminal verily I would that their Madness were called truth so I wish they mad I wish these good people had a
+59:56 Madness like these pale people and I wish that Madness was called Truth or Fidelity or justice but they have their virtue in
+1:00:05 order to live long and en wretched self-complacency
+1:00:11 I am railing alongside the torrent whoever is able to grasp me May
+1:00:19 grasp me your crutch however I am not Thus Spoke zaratustra
+1:00:30 let's keep it going so on that note this pale criminal what's going on so you guys
+1:00:39 ustra you know what I mean do a quick Wiki on them you know you can look it up you got the Ashu Zoran zor asrian ISM
+1:00:49 inaugurated movement that eventually became dominant religion in Iran so we get into this Iran
+1:00:56 up into the Triumph of Islam he was a native speaker of old avestin and lived in the eastern part of
+1:01:04 the Iranian all right so we got this Iranian but remember where we
+1:01:20 started all right remember where we just came from the first mention of press John appeared 11:45 this three paragraph
+1:01:28 account states that a man named John a priest king lived in Liv Beyond Persia and
+1:01:36 Armenia shout out to ad so the classical tradition and the and the Americans volume
+1:01:47 one so we still get this Persian situation all right so I didn't leave
+1:01:53 pror John my says twist PR John just trying to see what's going on what is
+1:02:00 going on with pre John what's going on with Zer and clearly you see they hijacking the foundational Legend that's going into this Jesus in
+1:02:09 Christ but we just died this Moses with this kitsy cotu this you know flying
+1:02:15 fiery serpent so Moses is tying to this kitsy kitsy Cotto and the the True Cross
+1:02:23 of what they're rocking as north south east and west the sacred points of north south east and west just rocking the
+1:02:32 habitat so when pror John is rocking a cross he's not talking about their version of what became Christianity
+
+## Chapter 14: King of the Indies (1:02:40)
+1:02:40 through the zarrian sun hijack they were called nestorian
+1:02:47 Christians right now this uh site Dan shefel blog
+1:02:54 this blogger zaster pre John I all right he talking about a zarrian preor
+1:03:10 John King G bman of c and cortan the zarrian pre
+1:03:18 John all right so I'm not going crazy I'm just trying to serve the way
+1:03:25 and you see there is a zarri and prestor John link that is worth taking a look at in
+1:03:33 this part of the
+1:03:47 investigation where you want to all right so again King G up B man of
+1:03:56 Cath and Zan a and PR of John so here's another king of cath we heard about the
+1:04:05 Taran King this is all the great the great Khan the great Cham pror John C
+1:04:12 tartaria all the same thing right kotan so now they're calling him g b man
+1:04:20 B man B man all right we don't know so in the course of my research I have often come across episodes and antidotes
+1:04:28 that I find very striking but difficult to convey in the academic format such was the case with the fake
+1:04:35 srans of c and kotan it was while reading the autograph Auto
+1:04:42 autobiography autobiography she of Zia all right that's the hard
+1:04:48 right there m ml Dalia I first came across a reference in the Kingdom of K and Katan as a student of
+1:04:57 oor how you say that one of the greatest living authorities of the ancient coton I have a degree in familiarity with
+1:05:04 these kotan however the kotan that dala described had virtually nothing to do
+1:05:12 with the cotan that I was acquainted to according to Dollar a Muslim traveler named sahed Hussein had come to bmay in
+1:05:20 1840 claiming to Hell from Land of K and koutan sensationally S Hussein claimed that his homeland was ruled by a arrian
+1:05:29 king gas ban and his people there spoke Zan and
+1:05:36 pazan though they knew a little Turkish too needless to say this immedately attracted the attention of crowds of
+1:05:45 parsy now when talking with parsy friends I have been told many times of in hundreds of tone in hush tones that
+1:05:54 there existed large serrian communities in addition to the familiar communities
+1:06:02 in India and Iran we're just talking about the
+1:06:08 Indies supposed hordes of crypto zans in takistan so keeps
+1:06:16 going he guys the arrian kingdoms in western China all right so this is after Dion's
+1:06:26 short description of the incident I turned to Pary pcas to see what I can find out sure enough Pary bras PB
+1:06:35 describes the incident in detail according to Pary bras sah Hussein was internet Muslim
+1:06:46 internet iant itinerant y'all tell me what that is
+1:06:54 itiner Muslim in the house of a well-known Iranian Merchant haah Muhammad
+1:07:00 a all right so he related to them I have traveled far and wide to many kingdoms my
+1:07:07 homeland Katan is Kate and Katan it is ruled by zans the people do not worship
+1:07:14 fire they are by cast monotheist but they recognize the fire
+1:07:21 to be the gibla and thereby have built many fire temples the king's name is BU
+1:07:28 B men and his capital city is called
+1:07:35 kbal con bik I said here goes the K again we can't ever escape the K it's
+1:07:43 always about the K so of course we got the gang is KH we also have Wong Kong or H Kong which is pric
+1:07:52 John all right which is also called um you know what I'm saying this jedon and all this other stuff so this Kong or
+1:08:01 Wang Kong they're calling him the FSE father of gasan but we'll get it right you know we'll get to it so the king's name is kab Brahman and his capital city
+1:08:10 is City in KH balik the Turkish name for Beijing so we just talking about Beijing
+1:08:19 China used to be called Khan balik his kingdom is very large
+1:08:27 right remember we're only talking about the zarrian prestor John okay his kingdom is very large and
+1:08:36 his sultanate is more Majestic than I've ever seen even for the king of Iran The zarrian Who live there are very
+1:08:46 industrious and the King possesses a large army they have dark moss on
+1:08:52 mountains and put dead people there as though it were a burial ground when someone dies they dress him
+1:09:00 in worn out clothing they do not eat meat they do not eat meat they take
+1:09:09 jza jiza from whatever Muslim live in that Kingdom their language is
+1:09:17 zandan zandan Bes that they speak Turkish too all right so what must it have been
+1:09:26 like to have been a Pary hearing these words 1210 years since the Ascension of known
+1:09:32 soran zarrian mod so we're just talking about the kind
+1:09:41 we're going back into the kind so you know they're going to give you their their joints and these king of kings and
+1:09:48 how they perceive these things to be these are recent dates right here right we're only talking recent dates
+1:09:59 all right so let's go let's go oh let's get this right
+1:10:06 quick so V China was connected to All Things
+1:10:16 fantastic and amazing Legends of the
+1:10:19 [Music]
+1:10:21 Kato Shino ma Chino Ma intertwin with stories of Alexander the
+1:10:29 Great all we'll got to get more into that Alexander the Great in the but you got the previous drop you know what I'm saying with that also being called
+1:10:38 prestor John also Alexander gazir and go and MOG and fantastic Kings and fairy princesses so
+1:10:47 you're getting all this had entrance and entertain Persian audiences for many generations now listen stories of Z
+1:10:55 asrian Monarch in conik Beijing right so we got China the
+1:11:03 asiatics how that's connected to Moses and mosak and mosaka and khazaria C
+1:11:12 ceria all that in Turkey how does that connect to the what they were calling the Roman Empire there
+1:11:22 this bantine situation Khan balik are strongly reminiscent of the medieval
+1:11:31 Christian prestor John Legend So again stories of a zarrian monarch in
+1:11:39 conik zarrian Monarch and KH bik are strongly remniscent of the of
+1:11:48 the medeval Christian Astorian Christian prestor John Legend the powerful
+
+## Chapter 15: Genghis Khan's connection (1:11:56)
+1:11:56 nestorian Christian Monarch right they said Christian but we know they're going to call him nestorian now listen ruling
+1:12:03 in the land of the infidels near Earthly Paradise Eden Islands terrestrial
+1:12:12 Paradise Earthly Paradise memorably captured iner Umberto echos bino so look up the
+1:12:22 bino we're just talking about kulah stories of a zarrian monarch in
+1:12:29 kulot that reminds them of this pror John let's go now remember you know we're just
+1:12:39 talking about press John and we got here before you know got here before they just jump right into it you
+1:12:48 know we're talking about prestor John they of course go into the Davids and we got that link with the Le of
+1:12:56 David they go right into King David as prestor John they say either the son or
+1:13:04 nephew of prester so we're just talking about a line a lineage of Davids is no other than the Mongolian conqueror
+1:13:16 genas so could genas Khan also be a David I mean you know we're going to get
+1:13:23 how you know what this is is the some say Foster father but others say he was the blood Uncle so if he's the blood
+1:13:31 Uncle then that means that's his nephew I mean if Preston John is a dark skinned man then so his gang is
+1:13:43 come I mean remember no matter what we do and where we
+1:13:50 go no matter how far we dig into this I want you all to remember one thing and one thing
+1:13:59 only okay two thing well ask yourself two questions is all I'm trying to say did a black man
+1:14:08 discover the found of you and who was pre John El PR John Juan you're going to hear about the Juan
+1:14:16 Dynasty but they spell it with a why right Yu in so research the WAN
+1:14:23 Dynasty with they calling Mongol and the carriots but of course they hide you in the Mongols too asz the Mongols are a
+1:14:31 multitude of these EMP Empires around this China region and we talk China
+1:14:38 we're only talking about KH balik which is the Turkish name for Beijing Khan believe they say the stories of the zor
+1:14:47 asrian Monarch and Khan Bel are strongly reminiscent of the medieval Christian
+1:14:53 prestor John or the pr John King
+1:15:01 David this King David this pror John who's also called King David is no
+
+## Chapter 16: Letters from China (1:15:10)
+1:15:10 other than the Mongolian conqueror G jangus Khan genas Khan who at this time with three Legions pushed forward from
+1:15:18 towards the West in his most sangu sangary battle annihilated the power of Islam so why were they being recruited
+1:15:26 by the pope and Christianity because they were annihilating the power of Islam he and his successors were
+1:15:34 favorable to the Christians yes because they were annihilated the power of Islam the th
+1:15:42 frequency the Mongol Kingdom also surpassed all Asiatic principalities so you see his
+1:15:50 connection all right just going to go deeper into the connection with this King David who they calling
+1:15:57 this historians who they're calling this priesthood all right all backed up by Marco
+1:16:06 [Music]
+1:16:08 poo gets more gets more gets more so we're only talking KCK so I said
+1:16:19 all right let's check this out now this is a letter from China from John of Monte
+1:16:27 Corino John of Monte Corino shortly after Marco Polo made his trip to China we're only talking China right
+1:16:37 Beijing Khan balik Turkish name for Beijing we're only talking this
+1:16:44 king of zri
+1:16:50 PRN so I frier John of Monte Cino in order of the friers M
+1:16:59 franciscans departed from Tes a city of the Persians in the year of the Lord 1291 and proceeded to India I remain in
+1:17:08 that country of India where in stands the church St Thomas the first or St Thomas the Apostle get into St Thomas
+1:17:16 because he keeps being linked to President John man for 13 months in that region baptized our all these things
+1:17:23 let's get to the drop let's get to the Dr so I proceeded in my further journey
+1:17:31 and made my way to Cath China so China is also called cath the realm of the
+1:17:37 Empire Emperor of the tartar who was called the Great Khan all right so are we talking genas
+1:17:46 Khan or PR John I mean of course according to this researcher here King David is no other than than the
+1:17:55 Mongolian conqueror gang is K either that or we're just talking
+1:18:02 about his his nephew but if we're talking about the nephew of David we're still talking about someone who's probably still claiming lineage to David
+1:18:11 and is probably being called David So Kangas Khan could be called David and PR John could be called David
+1:18:19 honestly if you want to look at it that way so check it so here's this uh source of
+1:18:30 this John of Monte Corino letter from China he's saying straight up that this emperor of tardus is called the Great
+1:18:38 Khan to him I presented the letter of the Pope remember they wanted to recruit because they were annihilating
+1:18:46 annihilating Islam right and invited him to adopt the Catholic Fai of Faith of Our Lord Jesus Christ so they tried to convert
+1:18:55 this Emperor this great con to Christ but he had grown too old in idolatry so
+1:19:03 he said that I rock with the Creator only they said oh well you're an idol you worship Idol however he
+1:19:12 bestowed many kindness upon the Christian so he was cool the nestorians remember they going to call pror John in that story and you keep you keep seeing
+1:19:20 it a certain body who professed to bear the Christian
+1:19:27 name okay but who deviat sadly from the Christian
+1:19:35 religion so when you keep hearing pror John called an historian Christian andorian
+1:19:43 right even this researcher
+1:19:56 Christians Christians franciscans nestorians they were nestorian Christians and Shepherd
+1:20:04 tribe the carriots so we've been getting in these carriots related to the Nam another Mongolian Shepherd
+1:20:12 [Music]
+1:20:13 tribe and pay tribute to their ruler cor Khan Khan Khan Chan they were also were
+1:20:21 nestorian Christians and in the vicinity were considered the countrymen of prester John and in that vicinity were
+1:20:29 considered the countrymen of prester John so this was his people the prince of the carriots
+1:20:36 Onan wongan Onan was in 1202 completely subject to
+1:20:43 the superior power of gangas Khan who meanwhile was of the UN of the friendliest terms with his family thus
+1:20:52 giving the carots a certain amount of Independence so Marco Polo speaks of anong as the
+1:20:58 great prince who was called prestor John the whole world speaking of his great
+1:21:06 power then it goes into the celebrated missionary of John Monte Corino well
+1:21:13 yo I didn't plan this but we actually are reading the letter of John monteo hey he straight
+1:21:22 out next story so they tried to convert didn't happen the historians it said you know they
+1:21:32 deviated sadly from the Christian religion to these regions there never came any one of the Apostles so these regions in America never came any one of
+1:21:41 these Apostles nor yet of disciples and so the afet astorians either directly or through others whom they bribed have
+1:21:50 brought on me the sharpest of persecutions for they got up stories that I was not sent by our Lord the pope
+1:21:57 but is a great spy or impostor and after so he's being jammed up while and after a while they produced false Witnesses
+1:22:06 which declared that there was indeed an Envoy sent by presence of immense value of the emperor so these guys getting
+1:22:12 jammed up by these nestorians by these Mongols
+1:22:21 right yeah a certain king of of this part of the world named George so you hear about this King George is he
+1:22:29 related to pror John all right belonging to the sect of nestorian Christians who don't get down
+1:22:38 with the Christian faith but they have a name what name a name like David right they're even
+1:22:46 calling a they're even trying to call King David a Christian they want Israelites to be Christians but they're historians
+1:22:55 because they don't get it down with this hijack so they say oh you guys just got idols and you're Savages and pagans
+1:23:02 because you don't rock with our Jesus Christ this ISU but what's the real
+1:23:10 ISU the storian Christians and the illustrious family of that great king who was now called prestor John of India
+1:23:19 back up a certain king of this part of the World by the name Jorge belonging to the sect of nestorian
+1:23:28 Christians and of the illustrious family of that great king who was called prestor John of India sounds like a
+1:23:36 movie right sounds like a movie right a certain king of this part of the world named George belonging to the sect
+1:23:45 of nestorian Christians and of the illustrious family that the great king was now called prestor
+1:23:53 John part two of India in this version in the first year of my arrival here attached himself to
+1:24:02 me so this King George belonging to the same nestorian Christians and the same
+1:24:10 illustrious family of the great king who was now called President
+1:24:16 John of India in the first year of my arrival here attached himself to me and being converted to me to the truth to
+1:24:24 the Catholic faith so this person saying that oh I converted George to Cath to Catholicism so you have the King George
+1:24:32 six years ago departed to to the Lord a true Christian leaving
+1:24:38 us his Heir a son scarcely out of the Cradle who is now 9 years old and after
+
+## Chapter 17: King George and the bloodline (1:24:45)
+1:24:45 King George's death his brothers perus followers of the erors of noorus
+1:24:52 so his brothers following the errors of theorious okay
+1:25:00 or the actual you know law pervaded again All Those whom he had
+1:25:08 brought over to the church all right so we got this nestorian situation we got a little bit out this
+1:25:16 letter all right so we got this King George his relationship by blood to the illustrious family of prestor John
+1:25:24 that's let keep going and again we got the mention of this Khan balik right so this is called
+1:25:32 the one Capital the Yuan Capital prestor John change that J to a
+1:25:40 y it's Yuan one so did this go from one to
+1:25:48 Johan to Johan to Wong W NG to om follow me now
+1:25:56 we're almost there getting ready for a Dismount so it's the second W Capital Khan
+1:26:04 balik in China again prior to its destruction in this 1360 so this one
+1:26:13 Capital this K bik where we're finding a remant of the foundational Legend of
+1:26:19 pressor John was destroyed in 1360 all around the same time you say prent
+1:26:26 John was taken out in the 1200s and this went down in 1360s so you got the remnant still fighting still going down
+1:26:33 in different places all over the world check this out the history of the Mongol on Kong also known as tal toril
+1:26:42 or Wong Kong W NG G Kong on Kong was the ruler of the carriot we got the cariot
+1:26:50 the Mongol right tribe and the Ally of the dapol and then opponent of gang of genas
+1:26:58 Khan so now we got this back to this story again another piece of evidence they got Hong Kong 1130 to 1203 so the
+1:27:06 say Wong Kong died or pror John died in 123 or the first pror John died in 123
+1:27:14 an Kong was a blood brother of gask Khan his father Yugi so H Kong pressor John
+1:27:24 was who the blood brother of gask Khan's pop father so that's his blood Uncle so
+1:27:33 did they look like this or did they look like
+1:27:43 this and if this is pror John then what did gangas Khan look like if gangas khanan is his blood
+1:27:52 nephew his blood nephew gangas KH is his nephew it was a family affair it still
+1:27:59 is a family affair H Kong was a blood brother of gangas K Wang K Wang tagro
+1:28:08 Tor all the same in in 1188 he agreed to assist gangas Khan in an expedition to rescue BTE from the mares the two
+1:28:17 continued their Inon so they were allies over the next decade joining together with the Jewish for forces to raid the
+1:28:25 tartar in 1196 on Kong joined forces with genas to defeat
+1:28:33 juk the increasing power of gangas caused a break between the two gangas
+1:28:40 proposed a marriage alliance with Hong Kong this was initially refused Hong Kong then agreed to the alliance with
+1:28:48 the intention of ambushing genas and killing them this is their story John which went to have to drop on gangers
+1:28:56 but gangers escaped and regroup his forces decisively defeated Hong Kong in October
+1:29:03 123 so they're saying Wong Kong T Kong or prestor John Hong Kong fled to the lands of the
+1:29:12 non but was killed by non soldiers I read before in another source that you know they didn't recognize him
+1:29:21 and they killed him thinking he was on the other side I know were allies like many carots H Kong was a nestorian here
+1:29:29 we go H Kong was a nestorian and is one of the leaders associated with the legend of prestor
+
+## Chapter 18: Etymological origins (1:29:38)
+1:29:38 CH so we found all this with this KH you know this K block situation this in
+1:29:47 China you know what I'm saying this the storian Christian situation in the letter of Monte
+1:29:55 Corino you know back to this same zarrian pror John
+1:30:01 and this King G B man of K lean his back to the K
+1:30:08 bik to the con balik to the K bik to the
+1:30:15 one to the Ang to the W to pror John N storian right let's
+1:30:23 keep going K they call him Wang Kong an Kong T like the rest of his
+1:30:32 tribe he may have been a neoran Christian all right one more
+1:30:41 time in atmology
+1:30:48 eies love this word man shout out to let us find the truth for this drop man next
+1:30:54 name for Old King renowned for wise counsel then they go 1580s from Greek
+1:31:02 wise hero and all this all this hijack one who blesses blessed and all that nestorian and all that Nester Old
+1:31:10 King renowned a famous Renown means famous King a wise famous king that's
+1:31:16 all we talking about so Wong Kong H Kong was the title given to the carot ruler who they they Rec calling part of this
+1:31:24 Clan carriots ruler togu from the Jen jeene dynasty of
+1:31:35 China so Wong Kong also an Kong was the title given to the carriot ruler to rule
+1:31:42 by the churchin jeene dynasty of China so look up this Jen Dynasty this is what he was given this Lord or Prince title
+1:31:51 like the rest of his tribe he may have been in the story Christian Wong Kong was the Anda Blood Brother of TAMU Jan
+1:32:00 later gangas K's father yesui and acted as a patron and early Ally for
+1:32:08 Taman boom all right so they getting the same thing in Wikipedia about him being the actual
+1:32:16 Uncle the actual Uncle of gas Khan
+1:32:25 okay so we got some more little cond drop and Marco Polo drop and gangas cond
+1:32:34 drop get it bigger bigger all right so this is out of the Phoenix a monthly magazine for China
+1:32:42 Japan and Eastern Asia volume two edited by James Summers let's
+1:32:49 go so these ugar tanguts so these ug Tango all right we're talking about jingus Khan's
+1:32:58 time Mongolian histori so we're just talk on the same job Chinese called muhammadan Countryman H after the ug
+1:33:08 while the Turks call them tuani which is a corrupt form of ton ton produced by a
+1:33:15 transposition of the two vow letters of that word all right these ugar Tango are
+1:33:21 remarkable not only for their political stability which for three centuries before the time of jingus Khan preserved
+1:33:29 to them their independence enabled them to war successful war with the whole of China and at that time Under the Sun Rule and to resist the encroachments of
+1:33:37 the Katan and the tarush tarush as well as in all probability to check jingus
+1:33:45 Khan's great adversary Wong Kong better known as prestor John PR John to whom
+1:33:54 frequently Illusions is made in Marco Polo's travels but also for the extraordinary influence which they
+1:34:02 exercise on civilizations of the East that's a mouthful that's all one
+1:34:09 sentence man y'all got to give it up for your boy so they're just saying that these ugan groups are remarkable for their
+1:34:18 preservation their independence man you know what I'm saying ruling and resisting the encroachments of the katans and all that as well as in all
+1:34:26 probability to check gas Khan's great adversary so they were remarkable in
+1:34:33 scrapping with pror John Wong Kong better known as pror John presor John see how they spell it PR John see how
+1:34:42 they spell it here same way PR PR John PR one and peros abos we going to get
+1:34:49 back into the history of ABIA man the Sheba connect all this kind of stuff the Cali
+1:34:56 Connection you know I mean that's all we talking about is W
+1:35:03 Kong better know it's PR the John and that's all in the Phoenix so let's keep going man y'all got to get on these
+1:35:11 indigenous drums man y'all go to get on there all right so on that note man we'll make a
+
+## Chapter 19: Abyssinia and titles (1:35:19)
+1:35:19 Dismount man this is uh part 16 man we just getting into that PR John man all
+1:35:29 right and I just get you right here get your right
+1:35:38 here all right markco Polo speaks of the country called iashia is that abin iashia as part of
+1:35:45 India meaning probably abini all right many scholars among other U are in opinion that Pope Alexander
+1:35:54 en enigmatical letter was sent to the ngos nugus which means king remember
+1:36:02 neus neus neus
+1:36:14 he don't be jam Jes
+1:36:25 all right here we go so Nago title of the ruler of abisinia 159 is nush King
+1:36:34 Force rule so King so what are we saying Marco po many scholars are of the opinion that
+1:36:43 Pope Alexander enigmatical letter was sent to the NGO king of Ethiopia at a
+1:36:50 much earlier time was customary to see him the preser of the legend in 1328 the Christian Bishop John of Columbo not
+1:36:59 Columbo in India not Columbo in India designated
+1:37:05 the new Goose as pror John quos vtis PR in Jerusalem at the beginning of the
+1:37:14 15th century the abian priests described their country to the Christian Portuguese Merchants as the kingdoms of
+1:37:20 pror John it's going to go into preor John him scrapping and you know I
+1:37:30 mean we going to go back into all this you know the Portuguese and and how they getting on this pre John that nus combined in his
+1:37:39 person a prince a kind of spiritual with temporal power and the name of John recurs in a
+1:37:48 remarkable Manner and a long line of princes in that land so again John is just a title John is just a
+1:37:58 title all right so when we get into John you just have
+1:38:05 onean when you get into onean you just have Wan
+1:38:12 w k Wang Wan
+1:38:19 Wong again the second one capital of K con bik KH
+1:38:25 bik which this author here he getting into the king gabain of
+1:38:36 Kath kot the arrian prer John the serrian Monarch in Khan
+1:38:45 bik and how does that go all the way back to your zoraster situation so you know this is our uh part six the
+
+## Chapter 20: Supernatural destiny (1:38:53)
+1:38:53 investigation press the John like it it not love to J St keep supporting drop Nation man love to the family man just
+1:39:02 uh you know making the roots occur making the roots happen and yeah let's just jump in this man this is some xman
+1:39:09 drop man you know what I'm saying sometime we got to get a little Supernatural let y'all know that our powers are coming back we going to do a
+1:39:18 belly flop man love to Hast is coming I love all y'all man stay up sua and just know that when you choose up you are
+1:39:26 returning you are restoring you are emerging the day of your power is now I
+1:39:33 love you he up a against 800 he at one at one time cuz that's the type of power and
+1:39:42 capabilities yah bahash yaashi is going to give us to put all these armies with Mar troops of fight kill them all at one
+1:39:49 Smite okay and after him what ilaz or the son of Dodo to aite one of the three mighty men with David when they when
+1:39:58 they defi the Philistines that were there gathered together to battle and the men of Israel were going away and he
+1:40:06 rose and smoked the Philistines until his until his hand was weary and his hand played unto the sword so some of us
+1:40:13 going to be by our the scripture said one Israelite shall chase a thousand and yahwah brought a great victory that day
+1:40:21 and the people returned after him only to a spoiler so jumping down to verse 18 and and abish the brother of joab the
+1:40:30 son of zah was Chief among three and lift up his Spirit against 300 and slew them had the name among the three was he
+1:40:39 not most honorable of the three therefore was was their Captain how be he attained not unto the first three and
+1:40:48 banah the son of Jo the son of the son of a vant man of cazel who had done many
+1:40:55 acts he slew two lionlike men of Moab he went down also and slew a lion in the midst of midst of a pit in a time of
+1:41:04 slow of snow and he slew an Egyptian a goodly man and the Egyptian had a spear
+1:41:11 in his hand but he went down to him with a staff and pl the the spear out of the Egyptian hand and slew him with his own
+1:41:20 spear so that's the type of power and capability yah bahash yahawashi is about to bestow upon us man the most high is going to
+1:41:27 give us enormous capabilities to to get evil on these Devils give me evil these Wicked ass Israelites out here man okay
+1:41:36 so that's these are glorious times looking forward to yah bahash yahawashi about to bring on to his
+1:41:46 men you got your blow hey hey hey hey
+1:41:54 now this is Zechariah 12 shall receive the G in verse 8 in that day shall
+1:42:02 yahwah defended the inhabitants of Jerusalem and he that is fev among them you shall receive
+1:42:09 power and that day shall be as David and the House of David shall be as the most high as the angel of yahwah
+1:42:18 before them so we going to have capabilities to run fast like the Flash to fly like Superman doing normal
+1:42:26 [Music]
+1:42:29 things have the ability to to manipulate elements all right hey hey next
+1:42:35 scripture I'm going to get is Isaiah 40 this is Isaiah 40 verse
+1:42:45 31 all right it goes like this Isaiah 40:31 but he that wait upon the Lord
+1:42:54 shall renew their strength they shall M up with wings as eagles they shall run and not be weary they shall walk and not
+1:43:02 faint man all right he that wait upon yah bahash yahawashi shall not we man you will have superhuman capabilities to
+1:43:11 do many great things out here man manipulate the elements man that's what spiritual power is about going have
+1:43:18 capabilities to fly indestructible men out here Brothers man okay so the next scripture I'm going to
+1:43:26 get this is Micah all right Micah
+1:43:35 4 verse 13 it says arise and thrust O daughter of Zion for I will make thy horn Iron and I will make the
+1:43:42 Iron and I will make thy hes breath and thou shalt beat in pieces many people and I will consecrate thy gain unto yahwah
+1:43:50 and their suance unto unto the Lord of the whole Earth all right so that's what we looking forward to doing man the most high going to give us
+1:43:58 people man we shall able to dodge bullets man we shall be able to run fast like the flash fly like Superman man all right so
+1:44:06 capabilities to reappear and disappear we shall travel through worm holes man manipulation of the elements just like
+1:44:13 the X-Men man peace and Power
+--- END OF TRANSCRIPT ---

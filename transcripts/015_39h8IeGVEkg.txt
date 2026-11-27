@@ -2,12 +2,836 @@ n: 15
 title: kingdrop 2016 | Prester John pt. 14 | King Alexander, Mythical Plants & The Fountain of Youth
 video_id: 39h8IeGVEkg
 url: https://www.youtube.com/watch?v=39h8IeGVEkg
-duration_seconds: 6365
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 6365 (1:46:05)
+published: not recorded in browser report
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: not recorded
+likes_at_capture: not recorded
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-27 ~01:51-02:09 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 787 (774 verified from the saved panel PDF + 13 from the live-panel tail read, 2026-11-27 ~01:51-02:09 PST; single browser run, last segment not independently corroborated)
+first_segment: 0:00
+last_segment: 1:45:56
+fetched_date: 2026-11-27
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Skip-navigation repair 2026-11-27: 2 panel line(s) cleaned — YouTube 'Skip navigation' UI tokens stripped, 2 merged segment(s) split, 0 segment(s) whose text the panel print did not render (every split segment's text was present in the print). Split direction per line: text after 'Skip' goes to the following bare timestamp (same-layout precedent #012 1:45:32); #014 43:13 and #015 1:18:36 also fail a speech-rate test if kept whole (~420 wpm / ~273 wpm vs ~250 max clean-segment rate); #014 1:40:59/1:41:05 corroborated by the live tail read. Known limit: the raw layout alone does not discriminate split direction — see PROGRESS.md 2026-11-27.
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/015_39h8IeGVEkg.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 13 segments 1:44:21-1:45:56 from the live-panel tail read (same browser run as the PDF, 2026-11-27 ~01:51-02:09 PST). Tail text verified against the PDF-verified overlap (from 1:40:00): 34/34 exact matches, zero diffs. Seam 1:44:18-1:44:21: one segment may exist in the gap; not invented. Last segment NOT independently corroborated by a second browser run.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
+- The browser task quoted no segment count (the panel displays none). DISCREPANCY: its report said the segment after 0:00 [Music] was 0:07 'oh yeah oh yeah oh yeah oh yeah' -- that phrase appears NOWHERE in the saved panel PDF; the PDF's second segment is 0:03 'what when I said this is going to be a 22p part series...'. The 'oh yeah' phrase does occur in the tail (1:44:25), so the report likely misattributed a tail segment to the opening. The PDF governs; the report's claim is NOT used. The panel print renders only the first ~770 segments, so the tail was captured separately as verbatim text. Counts above are from the PDF + tail.
+
+
+## Chapter 1: Introduction and context (0:00)
+0:00 [Music]
+0:03 what when I said this is going to be a 22p part series y'all didn't take me
+0:11 serious you thought when you kept sending me all these links all these links all these
+0:20 PDFs that I would not continue a man we continuing man this is part
+0:27 14 wakey wakey El
+0:34 pra Juan John ABIA abos I'll be seeing
+0:40 you press the John we on your ass man I love y'all man love yall man all right
+0:48 all right all right I'm just getting settled you know it's beautiful man every every night man every day you get
+0:56 to you know be with those you love man every night I kiss all four of my beautiful ones man my beautiful babies I
+1:04 put them down they sleep and I'm like wow I did something right all praise the Creator for that moment of seeing them
+1:12 at peace so you know we keep it real around here this is what it's all
+1:20 about all right y'all ready this one right here I'm just I'm just going to
+1:28 go you already know but it's so smooth you ain't even got to get too tense you know
+1:36 relax relax you came here to relax and while you
+1:44 relax why you grab a little bit of that relaxation let's just have a
+1:52 conversation as Grown Folk about our people
+2:00 let's see a little more about our people now again love to drive Nation
+2:09 cuz you keep me supplied you are my supplier I have a virtual research
+2:16 team they are everywhere across the plane so love to all y'all all right all right we're going to start right here
+
+## Chapter 2: Defining the three Indias (2:25)
+2:25 let's get back to this uh African prestor John and the birth of ethiop Ian European relations
+2:33 1402 by Mato Salvador all right you see I'm just going right in right
+2:42 so this is your first time enjoy enjoy that's all you can do
+2:50 enjoy all right we talk about India India prester in Asia prester India they're looking for prester they're looking for
+2:58 Ethiopia ABIA these Indies this India remember right quick
+3:07 from Lost tries and promised lands Ronald
+3:17 Sanders you know I just want to go right here to the small print for Less mysterious more valid definitions of the three indias among
+3:27 medieval G geographers but for Europeans even learned Europeans the
+3:35 term enas covered a vast and distant region of dark skinned
+3:44 peoples I hope y'all can see that I know it's the small print sometimes you got to read
+3:52 small you got to read small sometimes I say get your small reading on
+4:00 the three indias so we keep hearing India so I just want to keep bringing y'all back to when you get India you don't think of what you
+4:08 currently think of oh that person's from India this oh they're Hindu this or Hindu that or this that this that all
+4:15 this stuff is ancient melanin and when I say ancient melanin I'm just talking pror
+4:23 John I'm talking about what this book here calls the last Noble image of the negro it is no play
+4:33 play so here we're talking about the three indias the three indias not one not two but
+4:39 three all right so this term India to even learned Europeans it was a
+4:47 term that covered a vast and distant region of dark skinned people so they were calling everybody
+4:56 dark skinned Ethiopian or AB Ian or Indian they were calling you
+5:05 that it just covered a vast region of you people it wasn't your identity your identity was not
+5:14 Indian abisinia or
+5:17 [Music]
+5:19 Ethiopian culminating in a countless array of islands in One Direction and
+5:25 Ethiopia the biblical Kush in the other so let's get that again this term
+5:33 India the three indias to even learn European but for most Europeans even learned ones the
+5:41 term covered a vast and distant region of dark skinned people culminating in a countless array of islands in One
+5:50 Direction in Ethiopia what they call the biblical Kush in the other direction so in One Direction was a countless array
+5:59 of Islands filled with dark skinned
+6:01 [Music]
+6:03 people this is your reality wake up in this direction so you got one
+6:10 obviously going West and East right in the East they have the Ethiopia the biblical Kush what they're calling in so-called Africa although we have maps
+6:18 that have the original kush here now One Direction has these
+6:27 countless array of islands of dark skin people they're calling indias and he's called prestor John of the three
+6:35 indias they also call it abos which predated the Ethiopian and Abino when we look it up in atmology it
+6:44 just came down to a what was it a race a mixed multitude a mixed
+6:53 multitude so how do you take this mixed multitude what's going on in this absus
+7:03 now one of our family man you know what I'm saying hit us with this link love to the family all right we're going to read it from
+7:11 here let's get it a little bigger for all the nation
+
+## Chapter 3: Relocation and discourse (7:20)
+7:20 okay the relocation right here the relocation was the byproduct of facts here say in
+7:29 conjectures that between the 13th and 14th century so I'm not going to go there again on this part about the timelines but go back to the previous
+7:38 parts and the whole ancient knowledge timeline uh true chronology series that's going on we're in part two of that we have multiple Series going on
+7:47 here at the drop this is what we do and this is how we do this is easy work it's
+7:55 easy it's easy man when the most high has you on the path and your path right now my people is to see so let's cut through the
+8:04 let's get the babies out the relocation was the byproduct of facts hearsay in conjectures that
+8:11 between the 13th and 14th centuries reshaped the discourse on what lay Beyond The Familiar confines of the
+8:19 Middle East on the other hand starting in the mid 13th century missionaries dispatched to the Far East to the
+8:27 court and carry coron now this situation again and we're going to get into a little more
+8:35 hopefully we have time today this mongle it's just cold word for other melanated people and some of them are you know of
+8:43 this tribe of tartar or this tribe of this and this tribe of that and they seem to hide Us in this term and
+8:50 this is what we're discovering is is not just one thing one image on the other hand started starting
+9:00 in the mid century missionaries dispatched Faris the Mongol court and K Corum brought back no evidence of Asian
+9:08 prester so then they started looking for African prester but as we have read in other documents they found really no
+9:15 evidence there either so we're re realizing that they just found when we talk about
+9:24 the Garden of Eden and all these myth mythical out all that stuff is best all that stuff is what they discovered here
+9:33 of what was already here this is what we're building to we pull up our links and documents
+9:42 about the river Euphrates in America all these you know the Grand Canyon all the Atlantis drop all that is here so that's
+9:49 not crazy when we understand that this Atlas this plural form of Atlas
+9:55 Atlantis is multiple islands of what multiple islands of what dark skinned
+10:04 [Music]
+10:10 people let's go so on the other hand a new discourse
+10:21 of an African pre joh so you know we're getting closer right we know that this is a hijack termin
+10:30 ology began to emerge in connection with the Holy Land
+10:37 H so the discourse to talk about prestor John all right dodg the
+
+## Chapter 4: Prester John and the Holy Land (10:43)
+10:43 hijack all right the talk about prent John began to emerge in connection with the Holy
+10:55 Land for example Upon returning from his pilgrimage to Jerusalem JL in 1335 the Italian Pilgrim
+11:03 jopo davano related that
+11:10 they he's talking about the Holy Land right
+11:17 they are black Ethiopians from among the people of pror
+11:27 John now it takes our research to understand that Ethiopian and Ethiopia
+11:35 all these are Greek hijack words referring to what dark skinned
+11:42 people India India Ethiopia AB all that is one General terminology Ethiopian
+11:51 abian Indian indias all relates to dark skinned people in a countless aray of
+11:59 islands in One Direction and what they're calling now Ethiopia what they're saying is in both directions it's you and we're going to prove that
+12:08 we going to get that we're going to go back into Georgia and these Russia Georgian situation the kingdom of
+12:15 [Music]
+12:18 Georgia and how we were rocking out man and how they just took us down both directions but they had help from other
+12:27 melanated people there's so much help from our melanated family that did treaties on us in both
+12:35 directions one has to wonder who is really in power today and does the person that is really
+12:42 in power look just like you negro and it's somebody else a straw man
+12:48 and somebody else managing corporations let's go
+12:57 back they are black Ethiopians from among the people of prestor John these are
+13:04 all separate substan sources backing up this black prestor
+13:13 John El PR one imper de abos ABIA mixed multitude
+13:23 mixed multitude all right we got to go fast we got some great drop coming up let's go all right so they are the black
+
+## Chapter 5: Titles and royal lineage (13:31)
+13:31 Ethiopians from among the people of PR John who was one of the great princes in the world or Kings in the world lead
+13:39 Dango de right David those Nubian sing for the whole day so now they're
+13:47 Nubians and the whole night they concentrate fermented bread they always carry as I have said a cross in their
+13:56 hand all right so he's putting the cross in his in their head but we're going to get more into this cross because this cross didn't start with
+14:04 Christianity this cross didn't start to do nothing with Christ at all when you really think about what a
+14:11 cross is you talking about x x marks the spot just like the swasa and the
+14:18 melanated Nazi drop these symbolic joints
+14:24 have they've been added and conjectured on you know what I'm saying to a point where we think serpent we think one
+14:32 thing we think cross we think one thing we all this stuff is ancient knowledge and we need to get back into our
+14:40 perspective so we can truly know that we got the babies out the bath water so all right fine you put a cross in his hand
+14:47 all right even in the presence of the sulan and the presence of the sares and they pay no tribute through the entire
+14:55 land of the sulan so they got the drop also however often the the scepter of
+15:02 Christ is open all right so Dodge the hijack let's keep going they enter without paying money or tribute and the
+15:11 reason for this is that prester John the Lord of Nubia and Ethiopia has the
+15:18 potential within his own realm to divert the now River
+15:25 okay when I say DOD to hijack man look they had to keep injecting Christ they had to make him somebody they loved they
+15:34 had to bring him to them they had to connect themselves with Israelites with King David with King Solomon they made
+15:43 them all Christians they're all about Christ to them so when you see it man it's a conscious effort so that they
+15:51 feel comfortable thinking they got a buddy to fight against who the sarens The Sultans the Moos everyone who's who's
+16:01 kicking their ass but when you're hearing about this priest John or King David he's whooping
+16:09 up on All Med and and the medes and everybody so he say yeah we need to re we need this guy on our side even in the
+16:18 Netflix series Marco Polo like my brother Emmanuel hezeki brought out and a few other family brought out before
+16:25 that they're bringing up President John and the Pope is trying to connect to this pror John and you see the difference they got for this prestor
+16:33 John this prestor John so they they knew they were uniting
+16:41 with this black noble character they knew he was coer color but they still needed him to fight against the other
+16:48 copper colors they knew the tribes they were trying to recruit this is your real
+16:57 drop all right so here's the drop he has the potential within his own realm to De
+17:05 divert the N River so think King Solomon think King David think
+17:12 timelines okay it all plays I got to keep that on the table now with King
+17:21 Solomon with all his wisdom and you know control over all these energies have the power to divert the now River
+17:29 that doesn't seem like it's out of Solomon's grasp if he has power over all these energies if that land did not receive
+17:38 this River it would be wholly uninhabitable as evidently it is the case for all of
+17:46 Egypt so all of Egypt is uninhabitable and similarly pror John is
+17:53 more powerful than the sultan prestor John is more powerful
+18:00 than the sulan all right now we remember this tie we're
+18:08 going to get right back to it but you know this is back in the land of PR of John and this is what we got out of it that they also called him lebna Dango de
+18:17 or they simplified it to David or young David from his alleged ancestry they say
+18:24 all right now you see them calling him right here
+18:32 Alexander Alexander Lion of Judah King of Kings well that sounds
+18:41 like King David and they're calling him David So this King David they're also calling Alexander Lion of Judah King of
+18:49 Kings we also hear him called Wong Kong with Wong means Prince W NG G Wong means
+18:57 Prince Khan these are all titles King Judah
+19:04 lion Alexander press the priest press the
+19:09 priest El press Juan priest John priest
+19:18 king this is not play play man all
+19:27 right all right let's go let's go that's just the intro
+
+## Chapter 6: Travels of Sir John Mandeville (19:36)
+19:36 now we are in a uh this is the
+19:42 travels uh let's see it says it here all right let's go
+19:52 back this is the travels of Sir John mandaville so you're going to hear this traveler Sir John mandaville feel pop up
+19:59 a lot we're going to start weaving this stuff together we're going to dodge lots of hijacks we're going to go back to stuff we're going to reexamine if this
+20:07 is a hijack if that's a hijack we're going to put it all on the table test all things test all Spirits with Foundation right with
+20:16 Foundation I just want to go right here man at this crazy I'm just going to read I'mma try
+20:25 I'm just going to read CU I want to talk about this now some other stuff
+20:35 man and I mean let's just get that one more time and he has the potential within his
+20:45 own realm to divert the Nile River
+20:52 okay the statement the oldest extent extent uh reference
+21:02 me freezing on all right the statement the oldest extent reference to an African prent John goes hand in hand
+21:09 with Angelos angelio 1339 Port Tolen chart also known as D
+21:18 doto the majoran map maker sto short of including the prestor and his kingdom
+21:26 but refer to him in one of his charts Legends which explains that the Sans of
+21:35 Nubia referred to him in one of the charge Legends which explains the sarasin of Nubia Nubia SAS no rumor nun
+21:45 were at war with the Christians of Nubia okay so they're calling them Christians
+21:55 right but it's turning out that these are are actually
+22:02 Israelites and that is the hoax that's the
+22:09 rum right so when we research these Christians of Nubia they call nestorian Christians and that got nothing to do
+22:17 with Christianity as in our atmology it says Nestor Old King renowned for wise
+22:23 counsel wise counsel wisdom Old King renowned for wisdom ah we're back to Solomon again who is
+22:32 not a Christian but they keeps telling us they need him to be a Christian right sasines
+22:39 of Nubia were at war with the Israelites but let's keep going in Ethiopia and in
+22:47 the Dominion of prestor John both references are symptomatic of a paradigm shift or time shift uh oh that over time
+22:56 turned the prestor into to an African Sovereign to be identified with the Christian rule of
+23:07 Ethiopia all right let's go
+23:23 there all right so the family said to uh Google is King V
+23:31 Mor say that again vadam Morad
+23:37 V I say is that another name for pre John another name do we need another name we've heard him called the Great
+23:46 Khan an Kong Wang Kong gas Khan we heard him called all these things we heard him
+23:54 call King David many of times Le the dangel de Raja araja Chola Jon
+24:03 Alexander Mana uhoh now we got vad
+24:10 marade let's go back a little bit all
+24:20 right however in oblique reference to the party found in a different document indicates that at some point during
+24:27 their Journey the monks shared the name of their Sovereign with some of their inoculators in the apocryphal letter by
+24:36 pror John to the Holy Roman Emperor Charles I 4th all right look at the days
+24:43 13:16 from around 1370 among many elements born out of the European imagination one finds references to the
+24:52 Ethiopian Passage through G Genoa preor John relates that at other
+25:01 times we send you we sent you an embassy and we did not receive any answer and more important refers to himself as your
+25:10 brother King vorra V Mar V marade so this is what it says
+25:18 according to this document here another 13th century 14th century now remember in our timeline drop where they say that
+25:27 most of our history has been projected back so they say okay well the real documents are actually in what's called
+25:36 these Medieval Times 1300s 1400s 1200s and then they projected them back
+25:43 and back under different titles and names and places so let's
+25:53 go all right so you got this PR John you got this King Vadar D who apparently got the drop on the now
+26:01 River all right son of the most excellent king of
+26:11 Ethiopia the document like the more uh famous letter preor John combined Fiction with reality okay I mean that's
+26:19 just their observation that it's fiction how do they know did they prove it facts of with hearsay and sheer
+26:26 invention how do they know however that's how you know this is by a h hijack cuz who else is going to call it
+26:34 fiction if they have not proven or have not even specified what they mean or what element they're talking about of the letter so fiction is just you know a
+26:43 general thing to kind of mess mess you up you know what I mean but reality all right facts with heay sheare invention
+26:50 however although the reference to a previous Embassy could be sheer invention rather than a reference to car
+26:58 Nanos in tulor the name vad Mara de happens to be surprisingly similar to
+27:05 that of the Ethiopian Sovereign at the time of Kino's Embassy all right what AR hence
+27:15 one can speculate that the visitors from Genoa Genoa shared more with the car
+27:22 Carano and other inac then forist convoys and some of the information found in its way into apocryphal letter
+27:31 now check it jaop jao D Verona seems to have been the first author not only to
+27:40 locate prester in Africa all right all right let's keep going but also to
+27:47 entertain a belief he had heard in the holy land that prester had power over the source of the
+27:56 now this is the drop cuz we know he was never located in
+28:06 what they're calling Ethiopia today his kingdom is nowhere to be found but they had to you know stick it
+28:14 somewhere then they just ended up you know kept dropping it off as myths right until it starts popping up with
+28:22 this edting in this situation over here and the only way it
+28:30 really starts to become relevant let's go ahead a little
+28:45 bit oh
+28:53 yeah we're just talking about pre the J
+29:03 ENT Columbus we need to go back there cuz there a lot of drop in chapter 6 and we read it before but we need some
+
+## Chapter 7: Columbus and the Israelite King (29:13)
+29:13 more we need some one more chapter back
+29:22 here all these chapters are worth man all separate drops man so look at out for him man they're coming all right
+29:29 Columbus's golden World they said the golden world now here's what God is thinking about press John over here
+29:38 drops like this now remember this Tores this Hebrew convert a
+29:45 convert all right first they called him an Israelite he said to have known Hebrew Aramaic and all that one of the purposes
+29:54 of the voyage as we have seen was to find the great Khan the great Khan Wang
+30:00 Kong an Kong we're going to also hear him called again gangas KH and Tores The Interpreter who spoke
+30:10 Hebrew was to be the mouthpiece the mouthpiece for this
+30:18 encounter presumably on the basis of his Hebrew perhaps Columbus and his supporters had decided that the great Khan Great Khan reported on my
+30:27 poloo and others might be the Israelite King who dwelt across the river from
+30:35 prester John so Columbus brought a Hebrew interpreter looking for the great KH who he thought was the Israelite King
+30:44 right across the river from PR John so clearly some skolar this scholar is
+30:52 putting the prester John and gas Khan or the great Khan or H Kong Wong Kong all
+31:00 of that over here and that's why he brought his Hebrew interpreter to speak Hebrew to prestor John in it and we're
+31:08 going to get into some Hebrew and you know some prestor John and more about the pressor John letters we'll get more back into the voic
+31:16 manuscript and all the drop that is indecis indecipherable drop these cryptographers cannot figure simple you
+31:23 know this drop that was put out all the nature that was put out in the voyant manuscript this document is held in Yale
+31:31 University and has not been deciphered and it is going back to prestor John so pressor John got a document that is
+31:39 indecis decipherable that is in un uncodable this can't be
+31:48 broken but maybe it could be broken by you right maybe prent John left something for you right that's always possible
+31:57 let's get back to this man I'm just going to start going and you let me know when to stop man just say drop stop I don't I don't want no
+32:06 more cuz we're going to get into something very interesting here now you heard this Alexander
+32:13 remember he visited Jedi all that now at last 1494 he said he reached the court
+32:20 of Preston joh so this is 1494 Alexander mind of Judah King of Kings
+32:30 received the foreigners with open arms so this is 1494 people when the Columbus
+32:39 come what's really going on in other words you just got
+32:48 defeated invaded Columbus took his Hebrew people
+32:56 here why because the people spoke Hebrew here or col Columbus would not need Torres on the basis of his Hebrew
+33:03 perhaps Columbus and his supporters had decided that the great KH reported on by Marco Polo and others might be the
+33:10 Israelite King Columbus brought a Hebrew interpreter for the Israelite King that
+33:18 he figured was here which means there was an Israelite kingdom here that has something to do with this
+33:27 P John what what are you saying what does it mean all right man come on and this
+33:36 pressor John has the power over the source of the
+33:39 [Music]
+33:43 now let's keep going let's keep going of the goodness so this is chapter
+
+## Chapter 8: Faith and law in the Indias (33:52)
+33:52 32 of the goodness I know it's a little small but just bear with me make sure it's clearly visible for everybody all
+34:00 right we're good we're good we only 30 minutes in man but we already gotten so deep in the drive
+34:09 let's get back let's get back back to business
+34:16 okay y'all go get some water for this let's go that was a 30 minute
+34:25 intro oh all praise hey
+34:36 hey for creating this wave of making knowledge and information and wisdom a great thing and fun and easy for us
+34:45 thank you for making it easy something that's been sealed for so long thank you for making Daniel 12
+34:55 manifest let's go so this is after the travels of Sir John with
+35:02 mandaville chapter 32 of the goodness of the folk of the AL of
+35:08 bragman of King Alexander and wherefore the emperor of the end
+35:18 India end is India is klept prester John
+35:26 [Music]
+35:30 Alexander Lion of Judah King of Kings prestor John separate sources my people
+35:39 substantiating corroborating of the goodness of the folk of the AL of Brockman so that's
+35:46 another drop please someone start digging on it before I do Al of Brockman of King Alexander and wherefore the
+35:55 Emperor of of indas right it's clut press John
+36:02 remember you're in the third India the three indias right and beyond that ow is another ow
+36:12 island island another Island great and good and plenteous where that be good
+36:19 folk and true and of good living after their belief and of good faith and our
+36:26 be it that they be not Christian nay have no perfect law yet
+36:36 none less of kindly law they be full of all virtue and they ensue all vices and
+36:45 all males and all sins for they be not proud not covet is not in so here's these people who aren't
+36:53 Christians so they're saying that that this high Jack is saying well their their law is not perfect this Sir John mandaville is like well they're not
+37:01 Christians they don't have our perfect law because we are the Perfection of law however they seem to be in
+37:10 order they seem to have a natural order for they be not proud not Covetous no
+37:17 envious nor wrath nor gluttonous nor lerus nay they do not they do nay they
+37:26 do to any man otherwise than they who would that other man did to them listen
+37:33 up I can't make this up and in this point they fulfilled Ten
+37:41 Commandments of God so these people are keeping the Commandments oh but they don't have no perfect
+37:49 law do you see this John Manderville I should slap the
+38:06 all right here we go had to take a little water break because when you see T Commandments and you hear about this
+38:14 island of Brockman and this connection to King Alexander the Emperor of in
+38:21 DIA called press the John that makes you take a sip of water because you're getting the pure
+38:30 water so again they nay they do to any man otherwise
+38:37 with that other men did to them and in this point they fulfill the Ten Commandments of God and give no charge
+38:44 of aore Nay of riches so they don't care about riches and and they lie not
+38:50 they don't lie they swear not for nonone occasion but they say simply yay and a
+38:58 for they say he that sarth will deceive his neighbor and therefore all that they
+39:07 do they do it without oath so when they say swear they're not
+39:14 talking about oh they're talking about swearing like uh you know saying that that that that swear to me swear to
+39:23 swear your life on an oath of swear to this and swear on this and swear on that that's that's what they mean by swearing
+39:31 you know he that sweareth will deceive his neighbor and therefore all that they do they do it without the oath so
+39:39 damn is not swearing okay swearing has to do with a vibration and
+39:46 oath and men clct that Island the aisle of bragman KP means called so men called
+39:54 that Island the island or aisle of bragman and some men cleped the land of
+40:04 Faith interesting and through that land runneth a great
+40:10 River that is klep or called thebe the thebe and in general all the men of
+40:18 those islands or ALS and all the marches there about be more true than any other
+40:27 countries thereabout and more rightful than others in all things in that Al is no Thief no
+40:36 murderer no common woman no poor
+40:44 beggar no nay never was man slain in that country no killing
+40:52 interesting it sounds like the same type of Eden John Kingdom that he talked about in the letter of
+41:01 1165 and they be so Chase and Lead so good life as they as
+41:10 that they were religious men but they're not religious right they just keep the
+41:18 Commandments we say we're going to rock our Commandments people think religious oh that's
+41:25 religion this traveler Sir John mandville said uh yeah they're not
+41:34 religious I mean they're not Christians at all but they do Rock The Commandments your Commandments are in
+41:41 stone here lost Lunar New Mexico here let's
+41:51 go and because that be so true and rightful and so full of good conditions they were never grieve with
+41:58 Tempest Nay with thunder Nay with light Nay with hell Nay with pestilence Nay with war they don't have none of this
+42:05 n with Hunger Nay with none other tribulation as we be many times amongst
+42:12 us for our sins so this Sir John mville knows that
+42:20 they're going through the black plague and some like nuclear ice you know age and some all kinds of for their
+42:28 sins Egypt is no more for its sins you are no more for your sin
+42:38 yet yet we remain wherefore it seeth well that God loveth them and is pleased
+42:47 with their crant creant for their Good Deeds so when they found you need negro
+42:56 they said God loves these people these are God's chosen
+43:05 clearly they believe well in God they're not atheists they believe well in God that
+43:13 made all things in him that worship and him they worship so they just worship the Creator that made all things when we
+43:20 say we're going home to the creator of our trees we're just saying we're going back home to
+43:27 the energy the source that created us it's time they believe well in God that made all things but they're not
+43:35 Christians right and him that Worship in him they worship and they prize nonone Earthly
+43:43 riches and so they be all rightful and they live full ordinant and so soberly
+43:53 in meat and drink that they live right long so they live soberly in meat meaning what that they if you're sober
+44:02 of meat that means you're free of meat and like drink you know what I mean like you know all that moonshine right that
+44:12 they live right long and the most part of them die without sickness when Nature fth them for ELD for Elder for you know
+44:22 you get it now here we go and it be fell in buckle up I told you to drink your water and it beell in
+
+## Chapter 9: Alexander and the Fountain (44:31)
+44:31 King Alexander's time that he proposed him to conquer that aisle or Island and to make them to hold of him
+44:40 so it befell in King Alexander's time that he proposed to him to
+44:50 conquer let's see
+45:00 when it says he proposed to him I want to make sure I know who to him but let's keep reading you know I'm reading this with y'all so you know if you see something
+45:09 leave it in the comment let me know and when King Alexander had read these letters wait let's go back and it befell
+45:16 in King Alexander's time that he proposed him to conquer the aisle and to make them to hold of him and when they
+45:25 of the country heard it they sent Messengers to him with letters that said thus we may be enough to that man to
+45:34 whom all the world is sufficient what what may be enough to that man to whom all the world is
+45:44 insufficient Thou shalt find nothing in us that may cause thee to war against us
+45:51 for we have no riches for none we covet and all the goods of our country being
+45:58 in common our meat that we sustain with all our bodies is our
+46:05 riches and our and instead of Treasure of gold and silver we make our Treasure of accord and peace and for to love
+46:15 every man love every man and other other and for to apparel with our bodies we use a
+46:24 a silly little no clout for to wrap in our carrier our wives Nay be not arrayed
+46:34 for to make no man Pleasants but only C Venable array for to a show Folly when
+46:44 men pain them to array the body for to make it seem fairer than God made it
+46:51 they do great sin for man should not devise they ask greater Beauty than God
+46:58 had ordained man to be at his birth the earth the earth ministereth to
+47:06 us two things our livelihood that cometh of the earth that
+47:12 we live by and our sept after our death we have been In Perpetual peace till now
+47:20 till now till now so you're telling them man we've been In Perpetual peace till
+47:28 now till we saw this hijack that thou come to dis inherit
+47:37 us to disinherit to take your heritage and also we have a king not
+47:46 only for to do justice to every man for he shall find no forfeit Among
+47:54 Us but so they have a king here's the you know so these people have a king so
+48:02 who's their King and also we have a king not only for to do justice to every man
+48:09 for he shall find no forfeit among us but for to keep no B and for to show
+48:17 that we be absent abent abent obes we
+48:23 have a king for justice nay hath not among us no place for we do to no man
+48:31 otherwise we desire that man do to us so that righteousness nay Vengeance have
+48:39 not to do among us so that nothing thou may take from us be our good
+48:47 peace that always hath dured Among Us or endured Among Us and when King Alex
+48:55 Ander had read these letters he thought that he should do great sin for to trouble them and that he sent them
+49:05 shorties and then he sent them shies that they should not be afraid of him and that they should keep their good
+49:13 manners and good peace and they as they had used before of custom and so he let them
+49:22 alone so this King Alexander read these letters from these people and he thought he
+49:30 had he thought that he should do great sin for to trouble
+49:37 it and then he sent them surely said you know it's all good so another Island
+49:43 there is that man clpt or called a
+49:48 aidr and another aisle that man clap ginosi where there also good there's
+49:57 also good folk so look at all these good folk that's Rocking The Commandments all over the place this particular King
+50:04 Alexander calling right he said ah man it's all good man you know I ain't trying to do you no
+50:11 harm all right so let's check let's check it down
+50:16 [Music]
+50:17 here into that aisle entered King Alexander to see the man and when he saw
+50:25 there great faith and their truth that was among them he said that he would not
+50:32 grieve them and B them ask of him what that they would have of him riches or
+50:39 anything else and they should haveen with Good Will and they had answered that he was rich
+50:47 enough that he was rich enough that had meat and drink to sustain the body with for the riches of this world that is
+50:55 trans atory is not were but if it were in its power to make them Immortal
+51:05 oh whoa
+51:13 whoa should I say it again whoa all right so we're talking about King Alexander remember Alexander had the
+51:21 connection to the found of Youth Alexander the Great John has this connection to the Fountain of
+51:29 Youth kidding me not is this play play do I just have this up because I just like having up
+51:37 Fountain of Youth links or do I have it up because the most high has sequence these events so beautifully man all
+51:44 praise hey did a black man discover the
+51:51 Fountain of Youth
+52:01 [Music]
+52:04 there's another one of those things that they just don't tell us get bits of information about the order of things were systematically being withheld from
+52:13 black people at the top of my own eye so we got Marco
+
+## Chapter 10: Ambiguity of Ethiopian identity (52:20)
+52:20 Polo found of Youth e Ethiopia ABIA While most of us Associated found of
+52:29 Perpetual youth with the new world especially Florida that has been the case for 500 years for the longer stress of History actually dating all the way back to the 5th Century BC his home is
+52:38 believe his home was Ethiopia all right
+52:45 now as we go into this Ethiopia Tru and this timeline drop and this map changing
+52:54 drop I just like to focus right here for a second While most of us associate The
+53:02 Fountain Of Perpetual youth with the new world let's just stop for a second especially Florida let's just stop for a
+53:12 second because when I hear founding youth I don't associate it with Florida do you found of Youth does your mind say
+53:21 Florida Florida Florida
+53:25 [Music]
+53:27 now they're going to go to Ethiopia on you but now that you understand that
+53:35 this Emperor of abisinia Ethiopia is associated with this great Khan and
+53:42 Columbus himself brought Hebrew interpreters to speak and have a encounter with him that he might be the
+53:50 Israelite King who dwelt across the river from Prest John or he might be the Israelite King that is prestor John
+53:59 who has the what Fountain of Youth and as we read right here going
+54:07 right back in Alexander the Great I mean remember let's just not get it twisted
+54:15 like we going crazy in Alexander's all out of nowhere we also have this link to get to that's comparing the time of Alexander
+54:24 with the time of pre and showing you the correlation between Alexander and prestor John right before
+54:32 your eyes these parallels need to be studied discussing the literature motive analyzing more Parables and so on
+54:40 However the fact that the author of these letters of prester John knew the romance of Alexander stories that
+54:47 originated in Antiquity shows the dependence of the latter story on the earlier one and enhances the conclusion reached above concerning the
+54:56 geographical side of PR John India not
+55:03 Ethiopia getting warmer now we say which
+55:12 India which India I mean are we talking India India
+55:20 modern day India he's called press John of the three indas right and just like we got before
+55:29 on your on your left shoulder bone right up on your left shoulder
+55:42 bone he he man it's a lot of dro in
+55:54 here I want to get into this Abed M Abed M
+56:03 whoa whoa I gotta get back in there we're only talking about President
+56:10 John Yan yahan pres preser yahan he's calling them the tribe of
+56:19 Levites if there is indeed a Jewish ancestry or Israelite ancestry be bued in the legendary personality of pror
+56:28 John we're going to get into this foundational Legend like we got into the mosic mosa foundational Legend will be
+56:36 back into the mazas then he is significant is a significant symbol not only of a certain
+56:44 of more favorable aspects of the judeo Christian relationship right Israelite relationship in the Middle Ages but also
+56:52 the peculiar complexities of the emerging racial complexities all right all
+56:59 right let's just get that actually got the most high work
+57:11 man other other Renaissance for he for if his remotest Ethiopian Origins have a
+57:18 Jewish coloration we just talking pror John a Israelite coloration
+57:25 is most up to- dat Ethiopian image in the 15th century had as we have seen a
+57:33 black one a black one a black one we know it ain't black right that's
+57:41 destitute of light right the definition of black is destitute of light the definition of black is what absurdly
+57:50 Wicked so we know we're not talking about absurdly Wicked pressor John we're talking about copper color pre joh
+57:58 Israelite pre we can thereby see and all its richness the tolerance implied in
+58:05 the vision of prestor John although Elan and his fellow danites apparently danites
+58:13 apparently in their time did not have to be black to be Ethiopian they don't have to be black to
+58:22 be Ethiopian which means what you could be Ethiopian or abian and not be black
+58:29 oh and anthropologically more sophisticated 15th century tended to take for granted that a king of Ethiopia
+58:38 could not have been any other color but at least for the length of a historical
+58:45 Moment The Seekers of prer John did not seem more perturbed by his
+58:52 black than by his Jewish aspect so those that were seeking pror John did not seem more perturbed by his
+59:02 black aspect but by his Israelite
+59:08 aspect to the extent that his Blackness was that of an Ethiopian John's pror John's emerging
+59:18 coloration had a long and not always unfavorable history in European eyes it wasn't always unfavorable to be a
+59:28 black Hebrew Israelite to them to the extent that his Blackness was that of an Ethiopian abian
+59:37 Indian John's emerging coloration had a long and not always unfavorable so at some point it was favorable in Europe
+59:47 what that means we need to get into Europe and Russia and Georgia and mosa mosaka right it seems it should be
+59:55 pointed out that like the geographical term Ethiopia the anthropological one ethiop Ethiopian word in ancient and
+1:00:03 Medieval Times thoroughly ambiguous thoroughly ambiguous thoroughly
+1:00:11 [Music]
+1:00:13 ambiguous that means general like it covered a large variation remember Indian dark skinn races regions way over
+1:00:22 here in these many islands it's ambiguous when they refer to someone from a specific region they were close
+1:00:28 to our modern usage even though that region which began in the upper Nile and had its capital at
+1:00:37 Maro sometimes stretched Southward and Eastward as far imagination would allow as far as the imagination would allow but
+1:00:45 Ethiopian look at this but Ethiopian serve to designate
+1:00:53 color it is not a place but it was served originally just as a color so if they were dark skinned like
+1:01:01 the Indian dark skinned India dark skinn people any people with dark copper color skin were Indi Indians of the one of the
+1:01:11 three Indies as well as Ethiopian this is an Egyptian or a excuse me a Greek
+1:01:18 terminology and that General ambiguous Greek terminology designated color my people
+1:01:25 before it came to be applied to a region my people the Greek aops Greek aops
+1:01:32 Ethiopian Greek aops from which it is derived literally meant burnt face and referred to any
+1:01:41 person Ethiopian is just Greek abian predated that which is why there is a
+1:01:48 separation between Ethiopian and abdian the Greek ethiop from from which it is derived literally meant burnt face
+1:01:58 and referred to any person of black complexion whatever his place of
+1:02:05 origin whatever his place of origin you're an Ethiopian if you have a burnt
+1:02:13 face if you have a copper color complexion right Homer Homer said of the Ethiopians that they live at the ends of
+1:02:22 the Earth huh where did they find you in 14 such and such what they thought they would fall off the Earth right because
+1:02:31 they you know couldn't conceive anything past these particular lands just like you can't conceive any more land past your
+1:02:38 Antarctic ice but there is Homer said that the Ethiopians that
+1:02:46 live that they live at the ends of the Earth some near the sunrise and some near the
+1:02:53 sunset so Homer said that Ethiopians live at the ends of the Earth negro you are
+1:03:02 caught in Ethiopian to them some near the sunrise and some near the sunset West and the
+1:03:09 east in later Antiquity the word tended to become restricted to Black Africans oh
+1:03:17 later they switched the game on y'all and said oh no that's Ethiopia there so that you don't think about what's going on here and that you're
+1:03:26 Ethiopian here because Ethiopian refers to what they that live at the ends of the Earth some near the sunrise and some
+1:03:33 near the sun set you only think Ethiopia is in the East and I'm telling you it's also in the west Kush is in the East and
+1:03:41 the West Egypt's in the East and the west but it started in the west Atlantis was in the west Mo was in
+1:03:50 the west or you can actually call it East since they flipped our map upside
+1:04:00 down so when they say East sometimes that's exactly what they mean that you've been flipped upside down and that
+1:04:07 the West is east and the East is West in later Antiquity the word tended to become restricted to Black Africans
+1:04:14 meaning either a negro or someone specifically from quote unquote Ethiopia
+1:04:22 the Biblical term Kush and Kushi which may have been specifically geographically or geographical designations from the outset can be
+1:04:31 translated EOP or Ethiopian respectfully and
+1:04:37 the IG ambiguity was thereby reinforced so the ambiguity was thereby
+1:04:44 reinforced by now this terminology related to this geographic location so let's go back now that we have a better
+1:04:53 understanding of this e IIA we can go back to this King Alexander
+1:04:59 drop and get right back into it well actually before we do that let me get to what I really
+1:05:11 wanted you see how rich this jop is man the three
+1:05:23 indas okay here we
+1:05:37 go remember it says in fact the pre John Letter May at least in part have Jewish or Israelite roots in the desert that
+
+## Chapter 11: Tribes beyond the Caspian (1:05:46)
+1:05:46 separates the mountains from the Sandy Sea right the San ban river that they call the Sabbath River why the writer
+1:05:53 tells us an underground rivet turns into a large river in which an abundance of precious stones is to be found Beyond
+1:06:00 this River remember he said PR John lives beyond the river from the great KH he goes on are 10 tribes of
+1:06:10 Jews 10 tribes who though they pretend to have their own kings are nevertheless our servant and tributary so these 10
+1:06:19 tribes are still paying tribute to who Alexander line of Judah King of
+1:06:25 Kings King David wouldn't King David have the other tribes pay tributary unto him being King David Lion of Judah
+1:06:35 wouldn't all the tribes pay tributary to J to Judah if that's our theory if we're going to go with that for a
+1:06:42 second so these 10 tribes of Jews are paying tributary nothing more on the subject is
+1:06:50 said in the original version of letter but it is noteworthy that in the embroid versions produced by later generations this passage is among the ones that
+1:06:58 underwent the greatest amplification so they amplify this passage later why in an English version 1507 for example the
+1:07:07 weak Kings of the above passage became a great king of
+1:07:14 Israel whom prester John concedes so you know this is their remix so now pres
+1:07:22 John is saying oh man this is great King who's twice as strong as I am his dominions are twice as good and all the
+1:07:29 Christian in Turkey so this was the 1507 hijacker Prest John now he's saying that he's across from a great king when and
+1:07:37 before he just said that hey Beyond this River of me are 10 tribes that pay tribute to me and then they flipped it to oh there's a great king over there
+1:07:46 that is twice as strong as I am so that's the hijack clearly when we go right back into the three indias the
+1:07:53 three IND IND the later concept became a standard one of the Middle Ages one of the three Indians face Ethiopia so one
+1:08:00 India face quote quote Ethiopia according to the Su to the pseudo abdas the second face Persia so one face
+1:08:09 iranistan Persia and the third occupi the ends of the Earth Ethiopia ends of
+1:08:16 the Earth dark skin ends of the Earth Indian ends of the Earth America to them
+1:08:24 ends of the Earth they found you so-called negro in the ends of the Earth the islands
+1:08:33 West beyond the partition Between the Ocean and the rim of
+1:08:40 Darkness that they're calling the rim of Darkness to them might be the rim of light to you they call it the rim of Darkness
+1:08:48 might be the rim of light to you you flip it so this third Indi became especially fruitful for the geographical
+1:08:56 imagination in the region of Untold Islands in which the plural term India
+1:09:04 emologic one and the same as Indies people of the Indies indas is Indies so
+1:09:12 pre John of the three indias is pre John of the Indies let's
+1:09:22 go water break it's getting too true it's
+1:09:32 getting real spill you guys hope you guys are
+1:09:45 enjoying this Vibe sweet man I'm yelling y made me lose my voice yelling at my
+1:09:51 people love to Jay St man support Jay support the family love y'all man we do this for
+1:10:01 [Music]
+1:10:03 you let's go so into the ow enter King Alexander
+1:10:11 to see the matter and when he saw their great faith and their and their truth that was among them he said that he would not grieve them and B them ask of
+1:10:19 him so you know he saying man what can I do for y'all man you they say man we don't need no riches let's go
+1:10:33 down all right so it said so they was cool on on the riches and Alexander answered them that it was not in his
+1:10:41 power oh okay okay so they wanted immortality that's how we got into the Fountain of Youth
+1:10:48 right thereof so let's go back and they answered that he was rich enough
+1:10:55 that they had meat and drink to sustain a body for the riches of this world that is
+1:11:04 transitory is not worth all right but if it were in his power to make them Immortal so they knew that this King
+1:11:12 David had the power of immortality the Fountain of Youth thereof would they pray him and thank
+1:11:22 him and Alexander answered them and said that it's not of his power to do it because he was Mortal as they
+1:11:29 were and then they asked him why he was so proud and so Fierce and so busy for
+1:11:37 to put all the world under his subjection so they said man if you ain't Immortal
+1:11:45 bro how is it that the entire world is under your subjection prestor John Alexander the Great King
+1:11:55 David why is the whole world under your subjection apparently it was right as
+1:12:03 though right as thou were a God so everyone's under you as if you were
+1:12:11 God I can't make this up this is just the travels of Sir John
+1:12:20 matava in the Middle Ages right and has no term of this life neither day
+1:12:28 the hour and willest to have all the world at thy Commandment that shall leave thee
+1:12:37 without fail or thou leave it and right as it hath been to other men before thee right so it shall be to
+1:12:46 other after thee and from hence shalt thou bear nothing but as thou were born naked right so all naked shall thy body
+1:12:56 be turned into Earth that thou were made of wherefore thou should us think and
+1:13:02 impress it in thy mind that nothing is Immortal but only God that made the
+1:13:10 thing by the which answer Alexander was greatly astonished and abashed and all confused and departed from them so they
+1:13:20 jammed him up they said he man I'm I'mma I'm going go ahead and uh Blaze this way player I'm going go ahead and Blaze over
+1:13:28 here player cuz I'm a little bit confused I mean you just said that you
+1:13:36 know and from then shall thou bear nothing so did you curse me like you say I ain't going to Bear nothing or did you just give me a prophetic message I'm
+1:13:45 confused man I'mma Blaze this way play all right and I'll be it that these
+1:13:52 folks have not the articles of our faith as we have so they're not Christians like us n less for their good faith
+1:14:00 natural natural people you are naturally you have a natural
+1:14:07 order no hijacks alloud and for their good intent I trial
+1:14:15 fully that God loveth them and that God take their servants to gree right as he did of job
+1:14:24 that was a payan you might be calling painan that might be Pagan but you know somebody looked at up
+1:14:32 painting and held him for his true servant and therefore how be it that there that there may be diverse laws in
+1:14:40 the world yet I TR that God loveth always them that loveth him and serve him meekly in truth and namely then that
+1:14:47 despise the vain Glory of this world as this folk do and as job did also and therefore said our Lord by the mouth
+1:14:56 of Hosea the prophet all right it's all that and also in another
+1:15:05 place all that and also our Lord sayith in the gospel all that all that Latin
+1:15:12 right that is to say that he had other servants than those that be under Christian law and to that according the
+1:15:22 a vision that St Peter saw at jafi how the angel came from him and how brought before him diverse beasts and all right
+1:15:30 so they're going into all this diversity let's just go back let's go down a little bit cuz I want to get a lot more all right all right skip all this hijack
+1:15:39 all so and Beyond these owls there is another owl that is CL patan all right we're getting back into some drop they
+1:15:47 folk of that country nay till not nay labor not the Earth for they eat no matter if thing and they be of good
+1:15:55 color and a fair shape after their greatness so they don't even eat hey it's great but the small be as dwarfs
+1:16:04 but not so little as be the pygmies these men live by the smell of wild
+1:16:11 apples and when they go any far away they bear the apples with them for if they had lost the
+1:16:19 savior of the apples they should die Ana so they need to smell the apples to
+1:16:26 live they need be not full reasonable but they be simple and bestio
+1:16:34 beo after that it's another Island so these are just islands of people who this Sir John manille is
+1:16:42 dropping and how it relates to prent John all right state of course after that is another aisle where the folk be
+1:16:50 all skinned rough hair okay rough hair coarse hair nappy
+1:17:00 hair black hair rough hair hair of wool rough hair you know what Smooth hair is
+1:17:07 what's rough hair so there's another Island where the folk be all skin rough
+1:17:17 hair all right but in this case these people has rough be Beast save only the
+1:17:24 face in the palm of the head oh okay so let's get you know let's keep going so they're saying that their whole
+1:17:32 skin has a rough hair these folk go as well under the water of the sea whoa all right so this gu really weird you know
+1:17:40 I'm thinking we're just talking about Co hair and then we keep reading it then we get into that their whole body is hair
+1:17:47 their folk go uh these folk go as well under the water of the sea so they go under the water of the sea and they do above the land all dry and
+1:17:56 they eat both flesh and fish all raw all right so yeah this some just
+1:18:03 hang in there y this is the wave and you're going to hear about crazy but the truth sounds Stranger Than Fiction in these times in the aisle is a
+1:18:13 great River that is well a 2 m and a half breath it's CLP beore be more all
+1:18:20 right is this play play is it play play all right all right so let's just get this and from
+1:18:30 the river of 15 Journeys in length going by the deserts of the tler side of the
+1:18:36 river who so might go it for I was not there but it was told us of them of the
+1:18:45 country that Within These deserts were the Trees of the Sun and the Moon interesting so we have trees of the
+1:18:52 the Sun and the Moon now we hear about pyramids of the Sun and Moon so before they were pyramids of the Sun and the
+1:19:01 Moon they were
+1:19:02 [Music]
+1:19:05 trees that spake to Alexander so these trees were speaking to King Alexander or
+1:19:11 presser John or David or you within these deserts Were Trees
+1:19:18 Within These deserts Were Trees within the deserts Were Trees of the and the Moon that spake to King Alexander and
+1:19:26 warned him of his death and men say that the folk that keep these trees or those
+1:19:35 trees Chase stes with the trees teach me to be Priestly dropping trees I'm telling you mountains of trees and
+1:19:44 you're hearing right here that these trees were speaking to this King Alexander and men say that the folk that
+1:19:52 keep those trees and eat of the fruit and the bomber that grow there Live Well 400 year or 500 years
+1:19:59 old by eating of their sacred trees they're living to be 400 and 500 years old CU of the fruit not the processed
+1:20:08 not the baloney all right by virtue of the fruit and of the bomb fruit and bomb research
+1:20:16 it fruit for men say that bomb groweth there in great plenty and no where else save only at
+1:20:25 Babylon and I have told you before we would have gone toward the trees full
+1:20:32 gladly if we had might but I trial that 100,000 men of arms might not pass those deserts
+1:20:40 safely so they couldn't take their 100,000 men Army for the great multitude of wild beasts and of great dragons and
+1:20:48 of great serpents that be there that slay and devour all that come am them in that country be many white elephants
+1:20:56 without numbering of unicorns they got unicorns too and lions and many manners and many of such beasts
+1:21:05 that I have told before and of many other hideous beasts without number here we go many other Islands there be in the
+
+## Chapter 12: Prophecies and the final gate (1:21:14)
+1:21:14 land of prestor John okay
+1:21:23 oh we're just talking about President John King Alexander the
+1:21:32 Great we haven't even got into it yet I have like 20 more tabs that I was
+1:21:39 expecting to get to but who am I kidding this is only part 14 of the investigation of prent
+1:21:48 John I said this might be a 22p part series
+1:21:55 many other Islands there be in the land of prester John so there's many islands of the emperor of the three
+1:22:04 India many islands Atlantis is many islands and many great Marvels that were
+1:22:11 too long to tell all both of his riches and of his nobleness so here you have this PR John coming into contact with these other
+1:22:20 islands and these people that are rocking the Commandments and he's like well yeah I got you know can I give you anything and they're like man you know
+1:22:29 you I mean so this was take it or leave it man all right I try you know well enough
+1:22:39 and have heard say wherefore this Emperor is called pror John this Emperor
+1:22:45 is clpt pror John but n less for them that know not I shall say pay you the
+1:22:54 cause it was sometime an emperor there that was a worthy and full Noble
+1:23:01 Prince that had Christian knights in his company oh Christian again neoran all right we're just talking
+1:23:10 about King David as he ha now as he hath that is now so it be fail that he had
+1:23:17 great had great list for to see the service in the Church among so-called
+1:23:25 Christian men and they endured christiandom Beyond the Sea all turkey Syria Tarter Jerusalem Palestine Arabia
+1:23:33 Aleppo and all the lands of Egypt and so it be fell that this Emperor came with a Christian
+1:23:42 night uh with him into a church in Egypt and it was the Saturday in wison week and the bishop made
+1:23:51 orders let me get to it I'm going try to cover some more stuff right and then the emperor said that he would no longer be
+1:23:58 called or clpt King and Emperor but priest so this all right man so he had
+1:24:08 asked the Christian Knight what men of degree they should be that prelate had
+1:24:15 before him and the Knight answered and said that they should be priests the most high said you're going to be a
+1:24:22 nation of priests and then the emperor said that he would no longer be called
+1:24:29 King an emperor but priest and that he would have the name of the first priest
+1:24:37 that went that he would have the name of the first priest that went out of the church and his name was John and so ever
+1:24:46 more sens he is called or clpt prester John
+1:24:55 King Alexander the Great and his land be many so-called
+1:25:03 Christian or Israelite men of good faith and good law oh no Christians say the law is done away
+1:25:10 with and namely of them of the same country and have commonly their priests that singing what they're calling their
+1:25:18 mask and all this little hijack stuff so they go they have to try to CL blame these people man and try to be it you know this was their hope this Noble
+1:25:27 image was their hope you the last what they calling last Noble image of the
+1:25:33 Negro this black face was their hope against all the ass whooping they were
+1:25:40 getting by other copper color
+1:25:49 people now right
+1:25:59 quick this is crazy this is uh a little earlier this is chapter 29 of the countries and alss that be beyond the
+1:26:08 land of c and of the fruits there and of the 22 Kings enclosed within the
+1:26:16 mountains 22 Kings are enclosed in mountains what do you mean we heard ttery tataria
+1:26:26 C now shall I say singly of countries and Isles that be beyond the countries
+1:26:33 that I have spoken of wherefore I say to you in passing by the land of C toward the highend India toward
+1:26:41 bararia Men passed by a kingdom that men clle called de that is full Fair country and there
+1:26:51 grow a manner of fruit as though it were gors and when it be rip men cut them into two
+1:26:58 and men find within a little a little beast in flesh and bone and blood and though it were a little lamb without
+1:27:07 wool and man eat both the fruit and the Beast so this a fruit with the Beast Man in it man come on this is crazy and that
+1:27:16 is a great Marvel and the fruit I have eaten although it were wonderful but that I know well that God is marvelous
+1:27:24 in his works and N less I told them of a great Marvel to them that is amongst us that was of the burn eggs for I told
+1:27:32 them that in our country were trees trees that bear fruit that become birds
+1:27:41 flying so first you have a tree that has fruit and man all
+1:27:50 right and Men cut it off and they find within a little beast so some type of
+1:27:57 animal and flesh and Bone and then they heard about another fruit that when it's ripe this fruit
+1:28:06 where trees that bear fruit that become birds and those that fell in the water live and those that fall in the Earth
+1:28:15 die are not and they be right good to man's meat and hereof have that they as
+1:28:23 great Marvel that some of them tried it were an impossible thing to be like you right now think that's impossible that's
+1:28:32 what they saying some people think it's impossible no problem I'm just giving you the drop now check this out in that country
+1:28:40 be long apples of good savior long apples whereof be more than 100 in a
+1:28:47 cluster and as many in another and they have great long leaves and L Y and 2ot long and more and in that country and
+1:28:55 other countries there about grow many trees that bear clo GL phas gofr and nutmegs and great nuts of in India and
+1:29:04 of canal Canal and of other uh amongst and many other spices and there be vines
+1:29:11 that bear so many great great grapes that a strong man should have enough to do for to Bear one cluster with all the
+1:29:20 grapes so a strong man has just take these big grapes apart and that region be the mountains of Caspian that men
+1:29:29 crept or call or crep Uber in the country uh between these mountains the
+1:29:36 Jews now here we go we talk about these mountains around the Caspian all right
+1:29:42 so this is crazy I mean not crazy but this is the truth the truth sounds Stranger Than Fiction we going to keep
+1:29:51 saying that man cuz it does the truth sounds Stranger Than Fiction Your Truth your myth sounds
+1:29:59 sounds strange to you between those mountains the Jews of 10 lineages be enclosed 10 tribes 10
+1:30:09 lineages in these mountains in the Caspian according to Sir John
+1:30:17 man between those mountains the Jews Israelites of 10 tribes enclosed lineages that men call
+1:30:26 goth and M and they may not go out on no
+1:30:35 side between those mountains the Jews of 10 lineage is being enclosed that men call go and
+1:30:42 me and they and they may not go out on both sides there were enclosed
+1:30:49 22 Kings with their people people that dwelt between the mountains of
+1:30:57 skia I don't know man I'm just going I'm just reading you take this and you dig on there King Alexander or pressor John
+1:31:06 chased them between those mountains so pror John chased go and
+1:31:13 meal now this person you know s man he says these mountains or these Jews or these lineages being en closed that man
+1:31:22 called goth and M goth and they may not go out on those side so you tell me there King Alexander
+1:31:30 chased them between those mountains and there he thought for to enclose them through work of his men but he saw that
+1:31:39 that he might not do it and bring it to an end he prayed to God of nature heya
+1:31:46 of nature right that he would perform that he would perform that that
+1:31:53 he had begun and all were it so and he was a painon and not worthy to be heard
+1:32:01 yet God of his grace enclosed the mountains together all right so that they dwell all fast locked and enclosed
+1:32:10 with high mountains on all sides save only on one side and that one side and that side is the Sea of Caspian so
+1:32:17 everything's grit locked except for this one little area now May some men as since that that sea is
+1:32:24 on one side wherefore go thy not out on the other side to seea for to go where that them like it so why can't they just
+1:32:32 get out and go where they like if one side is open but to this question I shall answer the Sea of Caspian go out
+1:32:40 by the land under the mountain and run by the desert at one side of the country and it Str is until the ends of
+1:32:47 Persia all right and although it be called a sea it is no sea
+1:32:54 huh and it touches to none other sea but is a lake the greatest in the world so
+1:33:02 it's a lake on its own and though they would put them into that sea they and wh never where that they
+1:33:12 should arrive so even if you put them in the sea they ain't going to ride all right I'm trying to read this with
+1:33:19 you and also they can know language but only their own and no man knoweth but they and
+1:33:28 therefore may they now go out so only they know their language now this is interesting here it say and also ye
+1:33:35 shall understand that the Jews have no proper land of their own for to dwell in in all the world but only that land
+1:33:43 between the mountains so these particular folks these particular Jews or Israelites now they're calling them go
+1:33:51 and Magog or am I tripping you know it's just one person's Journey who knows and yet they yield
+1:34:01 tribute yet they yield tribute for that land to the queen of Amazonia so these tribes these 22 Kings
+1:34:08 are paying tribute to the queen of Amazonia
+1:34:15 that the witch that the witch that maketh them to be kept in close food
+1:34:24 diligently that they shall not go out on those on no side but by the coast of
+1:34:30 their land for the land march to those mountains
+1:34:37 man all right so you got this queen of abonia playing you got again bringing up these
+1:34:45 dragons Amazonia let me skip down a little bit to here we'll go back now and yet nonetheless unless men say they
+1:34:53 shall go out in the time of of the Antichrist so here we got this Antichrist we ain't talking Revelation
+1:35:01 or are we and they that shall make great Slaughter of Christian men so these 22
+1:35:08 Kings now let's go back up a little bit and that straight passage men clpt in that country Clon
+1:35:17 claron and that is passage that the queen of amonia maketh to be kept and though it happens some of them by
+1:35:25 Fortune to go out so some people do go out they can no matter they can no matter of language but Hebrew so they
+1:35:34 can only speak Hebrew these 22 Kings and this Kingdom that is within these
+1:35:41 mountains so they cannot speak to the people and yet unless men say that they
+1:35:48 go out in time of of the Antichrist and that they shall make great Slaughter of Christian men so their Legend is saying
+1:35:57 that these 22 Kings is going to come out of this Caspian Mountain one day in the time of the Antichrist and Slaughter
+1:36:06 Christians this is what it's saying and make great Slaughter of Christian men and therefore all the Jews or Israelites
+1:36:15 that dwell in all lands learn always to speak Hebrew in hope that when the other
+1:36:22 Jews go out or Israelites go out the mountain that they may understand their speech and to lead them into
+1:36:31 christiandom or what they're calling christiandom for to destroy the Christian
+1:36:37 people so whatever this Christian D that they're talking about is going to be to destroy the Christian people for the
+1:36:46 Jews say so again so they're speaking Hebrew so that they can lead these people out the mountain these 22 Kings and they people into chrisom for to
+1:36:54 destroy the Christian people for the Jews say that they know well by their prophecies that they of caspia shall go
+1:37:03 out and spread throughout all the world and that the Christian men shall be
+1:37:09 under their subjection I'll take you into captivity
+1:37:16 whose captivity you were in that who is your captive will be your
+1:37:24 captive Isaiah 14 right men shall go under the these Christian men are going to be subjugated by these by this tribe
+1:37:33 of Israelite as long as they have been in subjection of them so you'll take those into captivity whose captivities you
+1:37:42 were whose captives you were and if that you will with how so if you're going to
+1:37:49 ask how they're going to find their way after that I have heard say I should tell you in the time of the Antichrist a fox
+1:37:59 in the time of the Antichrist a fox in the time of the Antichrist a fox
+1:38:05 shall make there his train and M and whole where King Alexander let make the
+1:38:12 gates so we're getting back into the methology of this Alexander that we're going to get back into you know this link oh we got the
+1:38:20 maaka link oh man we got some good stuff I wanted to get to all right all right all all right all right let's go let's
+1:38:28 go so in the time of the Antichrist a fox is going to make there his train and
+1:38:35 mind a hole where King Alexander let make the gates and so long he shall mine and Pierce the Earth till that he shall
+1:38:43 pass through towards his folks and when they see the fox they shall have great Marvel of him because that they saw
+1:38:53 never such a beast for all of other beasts they have enclosed among them they have enclosed among them save only a fox so they have enclosed in the
+1:39:01 mountain all beasts but this fox that they're going to see this fox in the time of the antar Christ I just flow with it and then they shall chase him
+1:39:09 and pursue him so so straight till that he come to the same place that he came from and then they shall dig and mind so
+1:39:18 strongly till that they find the Gates that King Alexander or prestor John let make of great Stones right he lives
+1:39:27 across the river of stones San and passing huge well cemented and made strong for the Mastery and those Gates
+1:39:36 they shall break and so go out by finding out that issue from that land go
+1:39:43 go men towards the land of bakara where be full evil and full cruel and that
+1:39:50 land be be trees that bear wool trees wool trees and people make the wool out trees all right let's get the rest of
+1:39:58 this and be Rivers Water bitter in that country be Griffins more plenty than any other all right some men say that they
+1:40:05 have the body upward as an eagle and beneath as a lion all right and truly they say sooth truly they say sooth that
+1:40:14 they be of the shape but one Griffin have the body more great and more strong than eight l and such Lions as to be of
+1:40:23 this half this sounds like Daniel right and more great and stronger than the 100 Eagles such as we have amongst us for
+1:40:31 one Griffin there will be there will bear flying to his nest a great horse if he may find him at the point or two ox
+1:40:39 and Yol together as is this play play Man dig on this yo two ox and yo together as they go at the plow for he
+1:40:49 had this Talon so long so large and great upon his feet as though they were horns of gr oxin and of bugles boogles
+1:40:58 or of the kind so that the men make cups of them to drink of and their ribs and their pins and their wings make men make
+1:41:06 bows full strong to shoot with arrows and corals from then go men from the many Journeys from the land of prestor
+1:41:13 John the great emperor of IND India and Men called his real the of
+1:41:24 pentex it's a man are calling the r of press John the aisle of pentex and if you
+1:41:32 remember in the aisle of
+1:41:35 [Music]
+1:41:38 pentex and this separate Source here decipher of the bunks a forgotten number notion of the Middle Ages by David a
+1:41:45 king we have the rign from Greek corrupt Hebrew
+1:41:51 Persian chadan tardus CA cathan to an incredible production
+1:41:58 called Pent texure the language of prester John's Empire mandaville so we're getting this
+1:42:08 Source backing up this mandaville source of this pentex your which of course is going to go right into
+1:42:17 your vnic manuscript Indian hebraic germanized right but
+1:42:28 this this Georgian eyes not germanize Georgian pentex all
+1:42:34 right and the sister uh Sinai Ray Fox great sister always truly amazing drop
+1:42:42 she's giving she said colored equals color red reddish Ruddy Colorado Colorado name for the river Rio Grande
+1:42:50 Ruddy River colored then she got down here in the in our language Chola equals Chula pronounced
+1:42:58 shaula which means Fox I don't know what the other part of his name means so she's breaking down the Raja her Raja Chola and saying that means Fox I said
+1:43:06 what you mean Fox tribe you say yeah but that also means advisor or chief if you remember he's
+1:43:15 called son of Raja here Raja Cher II Jaton exarchs
+1:43:23 Babylonian Kings Jewish Jewish Jewish Israelite Kings so we're talking about King
+1:43:31 David we're talking about Raja her Raja Chola Raja Hera
+1:43:39 trola rajaa trola which means Fox and how this correlates to this fox
+1:43:46 we're getting Jaron emperor of so so man prester John pandion Cross the River from the San
+1:43:55 ban it's a beautiful thing when you agree so we're going to make our Dismount in a couple minutes we're going
+1:44:02 to get into this next time this Alexander connection uh the Hebrew letters give we going get into this
+1:44:11 press the job man they have thison next I'm just going save it for next
+1:44:18 time um
+1:44:21 [Music]
+1:44:25 oh yeah oh yeah oh yeah oh yeah I wanted to get all this man
+1:44:33 but next time we get this too we'll get back to the mosak mozak the founder and how this
+1:44:41 mozak is this mosaka which is your turkey your uh khazaria right your first
+1:44:50 you know Roman Empire situation mosak the founder of the capian mosak all
+1:44:57 right so we get into the mosaka why because it was originally mosaka all right this kazara mosaka later it was
+1:45:07 called Yia by youus all right youus Kingus all right we going get into that
+1:45:15 so it was later named you see is then tur into Kazar and all this kind of stuff and we're just
+1:45:23 talking about mosaka from m m now he's being hidden we we dropped
+1:45:32 this before he's been hidden in this seed of jape much of the modern Russia parts of the modern Georgia and the
+1:45:41 Caucasus region Huns ancient mosaka mosak MOSI mosa mascow reflects the old
+1:45:49 name Poss migration as far as South American possibly the
+1:45:56 Moshe and cultures in South America in the now dead mikica languages in Peru
+--- END OF TRANSCRIPT ---

@@ -3,11 +3,9 @@ title: kingdrop 2016 | Prester John #15 | The Royal Estate, A Marvelous Castle, 
 video_id: 6C7uGNm3PdI
 url: https://www.youtube.com/watch?v=6C7uGNm3PdI
 duration_seconds: 6395
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+caption_source: NONE — verified 2026-11-27 ~01:51-02:09 PST in live browser: description fully expanded, NO "Show transcript" button present; page search for "transcript" returned no matches. (CC-button "unavailable" was NOT used as the check.)
+transcript_status: NOT TRANSCRIBED — no captions exist; Whisper-from-audio is the only route
+fetched_date: 2026-11-27
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+VERIFICATION: 1:46:34 player, 3,889 views, Nov 20, 2016, 127 likes. Description chapter list (first eight shown): 0:00 Heading home spiritually; 1:06 Tributes and awakening; 2:22 Escaping the concrete trap; 3:24 Emergency support for journey; 4:41 Deconstructing religious idols; 6:10 Questioning the flat earth; 7:29 Travels of John Mandeville; 10:27 Prester John's paradise. Description links are the same set as video #15 (see browser report).
+No transcript text invented.

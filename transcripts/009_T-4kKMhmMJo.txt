@@ -2,12 +2,859 @@ n: 9
 title: kingdrop 2016 | Prester John or The Noble Ethiopian | Fountain of Youth, Mansa Musa | pt 8
 video_id: T-4kKMhmMJo
 url: https://www.youtube.com/watch?v=T-4kKMhmMJo
-duration_seconds: 6609
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 6609 (1:50:09)
+published: 2016-10-23
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 6612
+likes_at_capture: 206
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-27 00:18-00:25 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 793 (781 verified from the saved panel PDF + 12 from the live-panel tail read, 2026-11-27 01:04-01:15 PST; last segment corroborated by two independent browser runs)
+first_segment: 0:01
+last_segment: 1:50:04
+fetched_date: 2026-11-27
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Skip-navigation repair 2026-11-27: 3 panel line(s) cleaned — YouTube 'Skip navigation' UI tokens stripped, merged segments split, and 2 segment(s) whose text the panel print did not render marked '[segment text not captured in panel print]'. Genuine caption words kept (e.g. 'navigation barrier'). Split/placeholder assignments verified against the raw pdftotext layout.
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/009_T-4kKMhmMJo.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: segments after 1:48:24 come from the browser task's live-panel read (video paused, panel scrolled to the bottom, 2026-11-27 01:04-01:15 PST), reproduced verbatim from that task's report — the page print renders only the panel's loaded window (~770 segments), so the saved PDFs do NOT contain the tail. Last segment 1:50:04 corroborated by two independent browser runs (same timestamp and text). Totals: 778 PDF-verified + 12 tail = 790; an earlier browser run claimed 793 total, a 3-segment overcount, not used.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
+
+
+## Chapter 1: Introduction to the saga (0:01)
+0:01 oh who oh who is prestor John come on man there no way you thought this was going to be this
+0:09 interesting this intriguing this is one of those things that you unpeel the layers and it's like
+0:18 wait a minute man he was right here the whole time I mean everybody's talking about pror John nobody's forgotten about pror John
+0:28 right man we about to surf the wave man like we've never surfed it before
+0:35 man love to all the nation with the triap you know who you are so we're in the
+0:44 land the land of bre of J and this is the chapter three The
+0:51 Odyssey of Matthew let's go man let's go the years that pero
+
+## Chapter 2: Historical context (1:00)
+1:00 da kab remain lost in the abian mountains had been eventful in the outer
+1:09 World in 1497 Vasco de Gama had sailed round the Cape to
+1:17 Calicut and the Gateway of the East at last stood open wide the Portuguese built fortresses in
+1:24 India and East Africa and took possession of the Indian Ocean oce only faint Echoes of all this penetrated the
+1:33 Inland fastnesses of abisinia but Portugal had not forgotten prestor
+1:42 John nobody's going to forget about Prest John after we get to the bottom of this
+1:49 no one will forget about prestor John I mean the entire Kingdom of Portugal
+1:56 remembers PR joh but Portugal had not forgotten prestor John Messengers might die and Messengers might disappear but
+2:03 Portugal was bent on getting in touch with prestor John why does everybody want to get in
+2:11 touch with prestor John and why do they keep calling him PR
+2:20 John which priest king is he and the Portuguese are a tenacious
+2:29 race okay all right all right let's just go back a little bit let's just go back a
+2:37 little bit oh man let's just go back a little bit man shout to G shout now again man
+2:47 the brother Uno man for dropping this onest man he he found some old drop man I'mma keep it I'mma keep it quiet man
+2:54 but he found some Mo drop man so that library is going to get pretty uh
+3:01 pretty snazzies pretty snazzies man love to everybody all the research uh you know extraordinaire man love to uh packo
+3:10 fame pxo fame man family uh drops nothing but premium drop man and we're going to get into
+3:18 some Pao Fame drop it is uh tremendous tremendous tremendous man Drop
+3:26 Nation all right all right all hi right I see this I'm
+3:32 just let me go back let me go
+3:43 back all right beside the aid Hills upon the Desert Edge the two friends said goodbye oh let's go a
+3:51 little further little
+3:53 [Music]
+
+## Chapter 3: The journey of discovery (3:55)
+3:55 further all right now this is going to get good trust me so everyone's looking for press John is all I'm trying to just
+4:02 show you all right so we're on page 15 let him with Alonso DEA for companion travel east to find the real of prestor
+4:10 John everybody's looking for prestor John and somehow you never even heard of him when everyone admits and knows that
+4:18 he was a negro and we read in the uh lost tries and promised lands
+4:25 with uh Rudolph Sanders or Ronald Sanders that he's the the last Noble image of the
+4:33 Negro he said that pror John is the last Noble image of the Negro
+4:40 whoa Noble means a king the last king of the Negro but maybe we're tripping maybe
+4:50 he's a hijack let's keep going so he's traveling East to find the rim of Prest John DM
+4:58 wayo would give him a letter to the enigmatic personage who would doubtless be able to inform them from which of the
+5:07 Indian ports the spices came that reached Venice via Alexandria and Cairo
+5:14 pero kovam and Alfonso DEA bowed before the Royal commands the king handed them a
+5:22 planisphere on which to Mark the land of prestor John when its sides when its site should
+5:30 be discovered he also gave them 400 crusado partly cash and partly letter of credit to the medic's bank for traveling
+5:39 expenses and His blessings so equipped on May 7th 1487 that dauntless pair
+5:47 started from Santa only the bare outlines of their Adventures were recorded from Barcelona
+5:54 they embarked for Naples where they cast their check before proceeding two roads two compatriots night Knights of St John
+6:04 welcome The Travelers into their house and there they stay Bing farewell to these kind hosts the companions turned their backs upon the friendly island of
+6:13 the Hospers the last of their familiar world that either would ever see and disguised
+6:22 as Merchants with honey to sell they crossed to Alexandria both nearly died of fever there but as soon as they were
+6:30 better pushed on to Cairo adopting Muslim guard they joined some Moors from
+6:37 mreb whom they accompanied to Aiden beside the Arid Hills upon the
+6:44 Desert Edge to two friends said goodbye per de calim embarked upon an Arab Arab da Arab da uh selling for
+6:55 India so this guy went to India he so everyone's looking for pre GI he was following the spices to their Fountain Head so he's following spices
+7:04 and he's following it back to India while aonso Deo cross the straight to journey to Ethiopia and to prestor John
+7:12 so they're positive that he's in Ethiopia now at a later date agreed upon they
+7:19 were to meet at Cairo so each man went his lonely way Alonso de paa's uh wonderings never will be known whether he reached Ethiopia after all and what befell him there are no records to tell we only hear that he got back to Cairo
+7:28 [segment text not captured in panel print]
+7:35 first and there he died alone man so remember that's the guy that went to India they never heard from
+7:43 him again basically until he got back to Kyra all right so every I mean they putting everything on the line to find
+7:52 this King the last Noble image of the Negro all right
+8:00 let me skip down a little
+8:15 bit all right all right all
+8:26 right all right so Barrow day calam calam studied the instructions of his Lord and Masters if he had been to all
+
+## Chapter 4: Locating Prester John (8:36)
+8:36 the places indicated and collected all the information that the king required the Monarch said benignly that he might
+8:43 return if however he had not yet found pror John then let him spare no effort till that was achieved no difficulty
+8:52 ought to dismay him added D wh in that tone of encouragement so easy to assume
+8:59 when spurring on another this was not all Rabbi Abraham a traveled man had heard about the glories of orus and
+9:07 informed Dio who wanted to know more proceeding before proceeding to abisinia pero de cvam would therefore escort the
+9:16 rabbi to armos and send him back to report to the king pear de calam and as it happened wanted to go home he was
+9:25 tired of wandering in outlandish Parts the hether the hither and Pines of Portugal the cold slopes of his native
+9:33 SAR de estr seemed infinitely more alluring than the scorched rocks of Aiden or the Blazing Persian G besides
+9:42 he had a wife by now it might be that he had a child at Koval but orders were orders if Portuguese Kings asked a great
+9:50 deal of the subjects it must be said that they met with they magnificent response per de calam turned his face
+9:57 from the home he never was to see again and traveled to Aiden andos he left his Hebrew companion there with letters for
+10:05 the king ah so he's searching for prestor John with a Hebrew
+10:14 companion well that's all I needed to know the last Noble image of the Negro
+10:22 and their searching for him with a Hebrew companion and as we read Columbus also had had his Hebrew
+10:31 companion searching for prestor John and the great Khan across the river which river the
+10:40 sanan come on man he visited Jedi while he was about
+10:47 it in Mecca and Medina then the tour and after down to zelia where he plunged Inland and up the mountains and so at
+10:55 last in 1494 he reached the court of prester John Alexander Lion of Judah King of Kings
+11:04 received the foreigners with open arms all right so he's saying at last in 1494 he rece he reached the court of
+11:12 prestor John then they go into Alexander Lion of Judah King of Kings received the
+11:20 foreigners with open arms he was flattered to have been sought out by a
+11:26 brother Christian Monarch far away all right so of course you got to watch out for the hijack because they're
+11:34 always calling him aoran CHR a netor netor named for Old King renowned for
+11:42 wise counsel Old King renowned for wise counsel so watch out for that
+11:52 nto rean Christian but all right so are they calling this pror John Alexander
+12:00 or are they saying you know I mean let's just go back and so at last in 1494 he
+
+## Chapter 5: The court of Prester John (12:06)
+12:06 reached the court of prester John Alexander Lion of Judah King of
+12:14 Kings I mean are we talking about King David are we talking about King
+12:21 David are we talking about the same old
+12:24 [Music]
+12:27 timelines you remember right you remember right the same old
+12:37 timel and no others so what FCO does quite regularly is he will appeal to astronomical arguments to try to
+12:45 determine which is the principle one and and his his his conclusion and however crazy it
+12:53 may sound it is extraordinarily well argued is that the only legitimate history is the modern history from about 300 on and most of that by the way um is
+13:02 from 900 on from 300 on we got like statuary documents most he thinks most of the things that we think of as historical
+13:10 events really did happen but the question is when and where and maybe of course how many times and he thinks didn't happen 10 times it only happened
+13:18 once and most of that stuff happened after 900 by the way and and something that we need to find out more about FCO applies his statistical methods not just
+13:27 to European history but also to Middle rep of the
+13:34 same India Egypt everyone has these repetitions in their timelines
+13:41 yo everyone has the same repetitions the same points I encourage everyone to watch this parallel timelines and
+13:48 history I'll keep putting it in the link below so you got the drop all right Alexander prestor John
+13:56 quarter prestor John Alexander l Jud King of Kings receive the foreigners with open arms all right are we saying that
+14:05 prestor John is Alexander Lion of Judah king of kings and prestor John is
+14:13 receiving the foreigners this this perro dealan he was flattered to have been
+14:21 sought after by a Christian Monarch farway peral Del Cam's difficult mission was at last
+14:29 accomplished soon he might travel triumphantly home but while he waited for his dispatch the emperor Alexander
+14:36 died his brother na who succeeded to the throne was very pleasant to the stranger
+14:44 but ignored D quo's messages pero d c him then craved for leave to go but the
+14:52 Monarch refused it was not the custom of his country he declared to let a foreigner depart peril calams thus found
+15:00 himself marooned ah he was not badly treated then gave him they gave him an abian
+15:10 bride and Broad acres of land so now he got hooked
+15:18 up so he reached the court of prestor John but then he saying Alexander L of Judah King Kings received him so they're
+15:27 calling Alexander and I think we're just talking Alexander the Great
+15:34 possibly whatever this king is that's receiving is it pre John probably not cuz they said he
+15:42 died and then he got stuck with this Aban you know but the only thing that
+15:51 makes me feel like they talking about the same people is that he's saying that his difficult mission was at last accomplished
+15:59 and his mission was to find PR John so you let me know if I'm tripping
+16:07 but are we saying that when he reached the court of prester John he reached this Alexander who is also the lion of
+16:16 Judah king of kings and that it's pror John who received him with open arms but that he
+16:27 died but while he wait waited for dispatch the emperor Alexander died so are they calling and you let me know what they're
+16:35 saying only because he's saying that his mission was accomplished and his mission was to find ver John doesn't seem like we're saying
+
+## Chapter 6: Life in Ethiopia (16:44)
+16:44 the same thing but while he waited for his dispatch the emperor Alexander
+16:52 die his brother na who succeeded to throne was very pleasant to The Stranger
+16:58 but ignore D huo's messages per de cam then craved
+17:06 for leave to go but the Monarch refused it was not custom of his country but he he declared to let a foreigner depart he
+17:13 was not badly treated they gave him an abian bride and brought acres of land one writer says they even held out hopes
+17:21 that he might have leave to go if he produced and left behind a son per de cam
+17:30 hastened to oblige but still he was detained D H's uh must Dango must be dead said they
+17:40 so why return let him remain in the employment of his lands and rare his halfcast
+17:48 family oh man also I guess Shing you straight up that we're dealing with you
+17:54 know so-called white and black half cast so these absans were clearly dark so
+18:02 they gave him a you know dark you know Woman as a bride you know he had a halfcast
+18:10 family so he accepted his fate he gave up hope of seeing p Portugal again or the wife that he had left in
+18:20 calan uh he learned to speak and write the languages like a native and live like an abian nobleman on his estate he
+18:28 seems to have been influential in the land and always very well preserved at court the dawing girl Queen Helena
+18:36 especially enjoyed his conversation she liked to hear accounts of Portugal always one gathers that his artistic taste was appreciated by the lady when
+18:44 she built a church pray to covingham had a request designed the
+18:55 altar I'm just surfing through this man let me get to
+19:14 uh all right try not to uh get uh distracted so
+19:26 much in here so I always have a few few things I want to bring out cuz I know that this will
+19:33 uh be a 30p part series if I keep stopping all
+19:40 right the land of PR you're going to see India pop up a lot and we're going to go into a little
+19:48 bit about what's happening in India around this time and all the influence this a great PDF
+19:57 man Uno really hooked us up with this one
+20:07 man almost there I know I'm skipping some good maps too some good maps you know I like the
+20:17 maps look how they put this Red Sea just like that on you
+20:34 Manassa Ganda going to hear gundar pop up a lot when it comes to
+20:54 ABIA all right all right that was the map of abisinia
+21:05 showing itineraries of D christio dama and dgo
+21:12 de dig on
+21:22 that all right here we go press the John at last
+21:39 all right Prest John lived in a tent throughout the vastness of his Empire he had no fixed
+21:47 abod but perambulated perambulated his nomadic Court according to
+
+## Chapter 7: Debunking myths (21:56)
+21:56 the exigencies exigencies of polit politics or War according to the
+22:05 exigencies dig on that of politics or War lebna d d was this young ruler's
+22:13 name as it figures in Ethiopian Chronicles ah so they're saying his name
+22:20 is lebna dingo dit D was this young ruler's name as it figures in eth I
+22:28 opian Chronicles but his Portuguese contemporaries simplified it to David
+22:40 whoa no one saw that when it come in hey hold up right
+22:51 quick you know I had to uh kind of reshuffle my tab so excuse me as I do the tab
+23:00 Shuffle to get to something that makes sense right quick
+23:16 [Music]
+23:32 David David letter of King David 1165 we got this last time if you ain't got it go
+23:40 back to part seven I mean he's pretty much you
+23:45 know I John priest king of
+23:54 kings you know we got this last time we go ahead and get back back through it I mean he's talking about the Sandy
+24:06 Seas you know this at the foot of Mount bubbles of a spring which changes flavor by hour night and day in the spring is
+24:13 scarcely 3 days journey from Paradise out of which Adam was driven he's just disc he's just talking
+24:21 about his land here grows the plant acidos which when worn by anyone protects him from
+24:27 the evil Spirit forcing it to State his business and name consequently the foul Spirits keep away out of the way
+24:37 there so perhaps it's not exactly King David perhaps it's King David's son who's also in the line of David
+24:46 called David is this King Solomon we're just talking about the
+24:54 timeline remember remember everything
+25:01 happened in projections in the past and they're saying that the only real history
+25:08 is modern history really did happen but the
+25:16 question is when and where and maybe of course how many times and he thinkes didn't Happ 10 times it only happened once and most of that stuff happened
+25:23 after 900 most of that stuff happened after the 900s St are we crazy cuz they just said most
+25:32 of that stuff in the past that you're considering in BC happened after the
+25:40 900s okay I mean we're just talking about preor
+25:49 John remember always
+25:56 remember where's my press he be hiding John where the hell you go man
+26:03 where you going prent John just talking about preon
+26:10 joh oh I know preon we're just talking about PR the
+26:19 John who's PR the John the priest king who's the priest king
+26:28 he lived in a tent uh throughout the vastness of his Empire he had no
+26:37 fixed but perambulated his Nom nomadic Court according to the exigencies of of
+26:45 politics or War lebna dangel DT
+26:53 David was this young ruler's name as it figures in Ethiopian Chronicles but his
+27:00 Portuguese contemporary simplified it to David as for the fancy title bestowed on
+27:08 him by European imagination that died hard the Moors and absans call him
+27:15 Emperor and not prestor John I'm going to throw this out here
+27:23 cuz you know few other people is already circulating on this and I mean this is basically what it looks like things could be
+27:31 coming to and we don't mind you know if it's not but it could be coming to is prestor
+
+## Chapter 8: The fountain of youth (27:41)
+27:41 John King David I mean all these are these you know we always hear about this balling ass rich
+27:49 King some call him man Musa Musa is a title remember some call him manam Musa
+27:57 some call call him monuma everyone has this gold these things some call him prestor
+28:05 John are these are all by words and names from King David and King
+28:13 Solomon here recently after the 900s you lineage here
+28:21 hidden and all these other myths and names and things let's keep going
+28:30 the Moors and abyssinians called him Emperor and not prestor John Albuquerque seems to have been the
+28:39 first person to take note of this fact the mois laini is notwithstanding to the Portuguese he had always been pre John
+28:47 and pre John he would remain to the end so these hijacks are just going to call him PR joh they call him Emperor
+28:56 they call him King they call them it's been simplified today but they
+29:05 call him Le dangle the wheat what else do they call what else do they call man I mean
+29:13 I'm surfing way for real you know what man this is a good time to get
+29:21 into some Pao Fame drop I hope y'all enjoying this Vibe man
+29:28 y'all got to go check this out subscribe to uh super Yogi but it's dope reg therapy with Bob
+29:37 Marley 432 Herz I mean it's got over 3 million views with people digging at 432 hers more than you know you know we're just
+29:45 the first to you know make it just you know uh something that
+29:52 is connected to us remembered by us for us by us you know what I'm saying we're
+29:59 just making it real within us we are 432 we are 432 you know what I mean so
+30:06 that's all we doing but let's chill with that right quick man so I want to get into these comments
+30:14 right quick man with the good family packs so Fame research extraordinaire real
+30:22 spill all right all right I don't even want to start here I don't want to even start there I want to go a little more
+30:30 go a little more to get some of that drop from packo P so
+30:39 F come on don't you play play all right they want to play play I
+30:46 got to reload I have to reload I have to reload
+30:53 man love to be in you know system of peoples love to all my
+31:01 peoples I just love you you always confirm stuff that I'm thinking of thank you for the dve man sister thank you
+31:08 thank you thank you uh you know man all we're
+31:15 doing is building and rebuilding everything that belongs to us man so thank you thank everybody man for Having
+31:24 the courage man to stand for something man stand for something that is new it is a new wave we are you know
+31:32 truly uh babies you know that's why we're surfing and getting these babies out that's the fresh energy that's the that's the reemergence man that's the
+31:41 remembrance all right P so Fang um pror John might be King Solomon
+31:48 question mark I don't know maybe check this out in this part of the pror John series The Caucasian guy said that
+31:58 either there were many prestor John's or that prestor John had drank from the Fountain of
+32:05 Youth whoa drank from the Fountain of
+32:13 Youth I mean we were just surfing that right he said did a black man discover
+32:20 the Fountain of Youth so there's this Fountain of Youth abound this prestor John and we read
+32:28 this in part one you know what I'm saying the youth Fountain of Youth Ethiopia
+32:35 ABIA all the connection pror John While most of us Associated The
+32:44 Fountain Of Perpetual youth with the new world especially Florida that has been the case for the last 500 years for a
+32:53 much longer stretch of History actually dating all the way back to the 5th Century BC was home it's home was believed to be in Ethiopia back then the
+33:00 first Persian Empire touched three continents be Ethiopia resisted invasion in this voluminous history of the Greco
+33:09 Persian War the first Grand historical narrative 440 BCE Herodotus recounted how the king of Ethiopia protected of
+33:17 his land protective of his land scoffed at the average lifespan of the Persian 80 While most of his people The Long Live Ethiopians live to be 120 years old
+
+## Chapter 9: Supernatural powers (33:27)
+33:27 while some even went beyond that age at first erus rights the king attributed this feat to the Ethiopian diet so they're going
+33:35 in um remember this Ethiopia this
+33:43 Kush all of that has origin here all of that has origin
+33:51 here before there was Ethiopia there there was Ethiopia here this is
+34:00 Atlantis and before there was Atlantis it was indigenous before you were hijacked by
+34:07 Osiris you had your creator before you were hijacked by th you had your
+34:16 Creator and now you have your creator so when things were sunk here and when
+34:24 Islands were destroyed and sunk here things things were rebuilt there and now they tell history as if it starts there
+34:32 so that you never look beneath your KN your own feet in your own backyard to understand you were put in captivity on
+34:39 your own land where you were found and you predate Egypt you predate Atlantis
+34:46 here you fight for yours here cuz it is yours by Heritage by indigenous
+34:54 blood you are it negro here they have you looking over there
+35:02 they take everything here and they give it to their own proxies their own hijack
+35:08 proxies it's a game they play but remember this found of Youth so the sister brings it up or you
+35:17 know sister or brother you know let me know packs of Fame I don't see a picture you I'm just you're you're a dang good researcher and I appreciate you I
+35:26 appreciate you you know family I'm just going to say fam fam all right all right so check it check this out in this part
+35:34 of the press John Series this caucasian guy said that there were many prestor Johns and pressor John had drank from the Fountain of Youth he said it's so
+35:42 nonin LLY like he was literally hiding something he probably was they always put the truth right there in the face
+35:49 always thinking that we are sto too stupid to realize it so I checked it out and stumbled Upon This Book
+35:58 let's get read more this book states that King Solomon was the mightiest King between the Far Corners of the
+36:06 Earth the mightiest King between the Far Corners of the Earth the book goes into how King Solomon had rulers that were
+36:14 under him and how King Solomon knew about the Fountain of Youth the book also states that Solomon has great magic
+36:23 power that also made me think to look up the mag magc power oppressor John and I just happen to find this link so we got
+36:32 another link basically it starts talking about the hit Netflix the hit uh Netflix she said they hi or this you
+36:41 know Brothers you know family says that they they hide the truth entertainment from the masses but those with the veil removed can see straight through it all
+36:49 right so this series called Marco Paul so it's a hit series on Netflix called Marco Polo the blog is given a rundown of an episode where one of the the
+36:57 characters Nan or naon says explicitly that he was in the desert dying when a man saved him who had Supernatural
+37:05 Powers he says explicitly his name was pror John the link also says how how he
+37:13 saw the character pre joh wipe out a group of Mongol
+
+## Chapter 10: The king's search for youth (37:19)
+37:19 heyy man I know but you got to you know you got to respect this family you know I mean you know what I mean got got to
+37:27 respect the family kicking this drop so you know what I mean let's go into
+37:37 it all right so when the fam you know what I'm saying paxo Fame talked about the found
+37:46 of Youth and what was going
+37:56 on all right so is the Fountain of Youth a fantastic tragedy in five in five acts by Eugene Lee Hamilton is what we're
+38:04 reading out of right now so knowledge of this ever dazzling Waters known as the Fountain of Youth of
+38:12 which one drop would make us hell for forever to impart such knowledge to me now speak first oh
+38:21 Jew okay what Jew what Jew has to drop on the Fountain of Youth
+38:31 upon the aching tablet of his brow and on Whose back the cudel of the world still Falls from age to age might say
+38:40 the same by many Waters we have sat and wept whether or not we ever shall sit down beside the gurgle of that magic
+38:49 water I cannot tell nor can I tell you whether to turn your footsteps to attain its Brink but I can tell you what
+38:56 strange thing be fail the great King Solomon when he yearned towards it it is not written in the book is it not
+39:04 written in the book of jelle for all to read he was the mightiest King between the Far Corners of the
+39:13 world between the Far Corners one that's not a globe you're not on a ball balls
+39:21 don't have corners and yes they met Corners corners of the world the
+39:29 plane anyway far quarters you are located if
+39:36 you were located in this uh so-called land of America you were located on the far
+39:44 Corner between the Far Corners of the world all that the breath and vows of
+39:51 the Earth all that the depth and surface surface of the sea could yield was his everything belonged to
+40:01 Solomon Solomon your ancestor the geni Genny who obey the
+40:10 circles of his Royal wizard wand build him the circles of his Royal wizard wand
+40:16 buil him Herms of sandal wood and gold with Ivory doors and quarts of Trel Trel
+40:24 tryed silver it in its dream the countless Caravans brought to his Gates the spike Spiker and the merth the
+40:33 gold ofer and the Tyrion purple the leopard scans the peacock and the pearls of subject
+40:40 peoples every warlike tribe Fame for its slave girls sent its widest tribute
+40:47 Glory he had in boundless subtle wisdom only gifts alone only gift alone one
+40:55 unreel treasure was dwelling day by day his beard was whitening and cold and Earth were
+41:02 selling on his heart he called a great assembly on Jenny they flocked from east to North West to South darkening the sky
+41:11 but none could give him youth then Solomon be be thought him of a
+41:17 fountain whose Waters made men young which he had heard of belonging to
+41:25 the queen of seven Islands queen of seven islands who is
+41:33 that is that this CIFA are we talking about the queen
+41:40 Khalifa California let's keep going belonging to the queen of seven islands
+41:46 behold excuse me beyond the pillars of Eternal storm now that Eternal storm rang a big
+
+## Chapter 11: The pillars of storm (41:56)
+41:56 Bell to the family who kept it going as you see man this is you this is your drive I'm
+42:05 just giving it you know what I'm saying I'm just keeping it dice rolling baby this is a beautiful thing from the family who Waters made men young which
+42:14 he heard of belonging to the queen of the seven islands be beyond the pillars of Eternal storm and he resolv to send a
+42:21 ship to crave a single G fo and he filled the ship with costly his presence
+42:28 in enormous rubies with gem embroidered carpets massive scepter which with eggs of ostr and gold setting with dwarf
+42:37 gazel beam of hor and wolf with frankincense and chisel Jasper vases and pictured
+42:45 targes of the hammered gold and fearing in the corners of his Prudence lest any age Mariners should steal the Priceless
+42:53 drought of Youth he chose a crew of strong adventur youth with youths with life before them they were to sell for
+43:01 40 days and nights and looking on the whitening of his beard counting the days he waited their return six months went
+43:10 by so This Crew you know kind of looks like they went ahead of him you know a smaller Crew He said with the actual
+43:17 Fountain but on a far Horizon the ship was At Last At Last was seen a young and old crowded the shores to meet it but
+43:25 with Wonder beyond all world words they found that it contained a crew of wrinkled tottering white haired men Toothless and be of eye and curve a
+43:35 spine whose ped arms could SC scarcely pull the ropes the same same men who
+43:42 half a year before had left exalting in their youth and strength but they no drought of Youth nay not one drop but
+43:51 gibbering in their dotage all save one less crazy than the rest who he he died imparted unto Solomon alone a tale of
+44:01 mad un whispered humor which none can ever know the spirit
+44:07 CRA uh I think the Jew is that all thy spirit craz in abrupt
+44:17 narration I can't tell if they're continuing a different all right all right so right quick right
+44:24 quick let's go back cuz I can keep going but pillars of Eternal Stone my bad packi you know me I just
+44:31 get into it that's all I think we were talking about all right so pillars of Eternal storm pillars of
+44:40 Eternal storm pillars of Eternal storm let me just get that
+44:48 again all right so this Fountain of Youth exists belonging to the queen of seven islands
+44:58 beyond the pillars of Eternal storm so
+45:12 then no doubt so I forgot to and in this part in the book it states that the King
+45:18 Solomon has land across the Eternal storm I looked it up I looked it up in the land of the Eternal storm just
+45:27 happens to be Venezuela and I said body bag body
+
+## Chapter 12: Venice and the myth (45:34)
+45:34 bag so anyway here's the link that the fam
+45:40 attached man P so F Venezuela's Eternal store
+45:48 again this found of Youth who whose Waters made men young which he had heard of belonging to the queen of seven
+45:55 islands Beyond the pillars of Eternal storm and he resolved to send a ship to Cate a single
+46:03 G of this water Venezuela's Eternal
+46:16 storm in this small fishing island of aloka Lies a square kilometer that is struck by more lightning than anywhere
+46:24 else on the planet almost every other night of the year all right so this is a lightning
+46:33 spot they call it Eternal storm because it gets the most lightning strikes in the entire
+46:41 world from plane across the plane plane the plane all right so we have an eternal
+46:51 storm correlation correlating with uh you know you know
+46:58 this literary you know bit the Fountain of Youth a fantastic tragedy in five acts by Eugene Lee
+47:06 Hamilton discussing the place of uh King Solomon and him being
+47:13 existing you know this Fountain of Youth situation and again we discuss F view
+47:23 situations we're only going right here did a black man discover the found of youth and we're only talking about
+47:32 prestor John so let's keep
+47:42 going so this was the other link that the fan wanted us to check out
+47:49 was it this one let's check it out this one Marco Polo who is a mythical Christian Warrior pror John
+47:57 they keep trying to hijack this NE storian let's go all right so okay so this was
+
+## Chapter 13: Marco Polo's account (48:06)
+48:06 the um this is the Netflix situation so we got the Mongols are dealing with a bunch of Eternal conflict so we got this
+48:15 situation y'all let me know if y'all check this out you know guess they're on season
+48:21 two all right so okay so let's just see what they're saying
+48:30 yes we know Marco Polo is a fictionalized dramatization of historical events a foundational Legend and does not follow historical records
+48:38 to the letter but please believe they got a foundational Legend in there let's find the foundational Legend This is the
+48:46 Marco Polo this is a a Netflix show they're hiding it in plain sight this is what they do this is how
+48:54 they get down let's
+49:01 go for the most part the second season of Marco Polo focuses on characters we already know from season one with a few Interlopers here like Paul Gregory the
+49:11 10th and some new cons so we're dealing with K what else are we dealing with Marco Polo and KH season two
+49:20 centers on the Fallout of season 1 now the Song Dynasty is pretty much done for as a power in China and with no
+49:29 external forces on Horizons the Mongols are dealing with a bunch of internal conflicts but season 2 also lays the groundwork for season 3 beginning with
+49:37 the fourth episode let God's work begin in which naon meets with Pope Gregory
+49:44 the 10th all right and Nik Niko nikolo
+49:51 Polo and a Israel and tells them how he converted to Christianity all right naon says he was
+50:01 alone in the desert dying Where in Israel so he was dying in Israel when he
+50:09 encountered a man who saved him through Supernatural means in Israel they walked together for weeks
+50:18 naon says without food or water and without any thirst or hunger this man is
+50:25 prestor John who is prestor John and why are they doing any Netflix
+50:34 series and why does the family paxo Fame had to
+50:40 drop no doubt all right all right so that was you know that was the first
+50:47 wave and then this great fam game came again this research extraordinary came again this drop Nation affiliate
+50:56 man love to The Fan Man Came again and said man oh man I have some more evidence a you about to all
+51:06 right let me get some water for this one cuz we right in the middle of things it's about to get really real real
+51:18 SP you know the deal and you know the field it's major league get a major deal
+51:26 all right all here we go man oh man I have some more evidence perhaps pointing to this King Solomon prestor John connection Pao so pao's on
+51:35 this preor John Solomon we've been surfing the preor John King David we found another link right to
+51:43 David I mean they're calling him David they're calling prestor John lebna
+
+## Chapter 14: Solomon and magic (51:51)
+51:51 dangel de for the young name figures ethopian Chronicles with contemporary simplified it to
+52:00 David the Moors and abans called him emperor not pre joh but Emperor
+52:07 King all right let's go back to pack so stop playing all right more evidence for King Solomon press John connection let's dive
+52:15 in let's go man that's what I'm talking about let's dive in to the water let's
+52:23 be water let's go so I was reading this article bang I got it up don't trip and
+52:31 it referred to prester John as one of the three great Magi meaning skilled
+52:38 magician all right now pressor John just save somebody's life on the Netflix series so that got me digging and I
+52:46 stumbled upon this YouTube author who makes critics of anime however you say that Anem an
+52:54 an all right we got that up don't trip and the link I believe is a lot of babies okay we about to get that uh
+53:04 rebirth about to feel good lots of babies we're surfing with let's go the link is him giving a rundown of a show
+53:13 called Magi okay I've watched this show before and it basically it's basically a show
+53:20 about magic and one of the main characters in the show is King Solomon King Solomon is one of the great
+53:28 magicians who governs one of the worlds that is separate from the
+53:35 others holla if you hear Pao Fame holla if you hear
+53:46 paxo huh there a lot of babies pael says King Solomon is one of the great
+53:54 magicians who governs one of the worlds that is separate from the others H they just broke down the partition to
+54:02 find you negro you were separate from the others the YouTube critic even says that
+54:10 the show will go into detail about who King Solomon was and about his other
+54:17 world remember King Solomon had all the wisdom according to you know some abian
+54:27 you know literary you know he had Queen Sheba he had a kingdom here he had a kingdom
+54:36 there H he had all the gold right and sold at Mont Zuma and sold it man samusa
+54:45 and sold it priest
+54:46 [Music]
+54:47 John H is it the same gold who's PR Chun got I love it man this is the dope
+54:56 investigation of all time you know got to speak honestly I'm being honest with you all right let's go all the YouTube
+55:05 critics goes into detail about who King Solomon was and his other world and his other world side note it's like they
+55:14 always hideen Our Truth and entertainment such as cartoons and other places where people will never look and
+55:21 now this article bang don't trip we got it man man it gets de okay the first
+55:29 couple paragraphs goes into how PR Don's kingdom was sought out and how difficult it was toine it even says it hid the hid
+55:38 the midst of strength it's said it even says it hid in the midst of strange farway
+55:46 farway Pagan lands oh they're calling us pagans again they're calling us pagans again
+55:56 where else have I heard this Pagan D I'm not trying to get distracted I have heard this Pagan
+56:04 before oh yeah the dumb diverses 18 of June 1452 Pope Nicholas I 5 dumb
+56:12 diverses all right so authorized fonso the 5th Portugal to reduce any Sans Muslims and
+56:20 pagans and any other unbelievers of what enemies of Christ to
+56:28 Perpetual forever slavery they always call you pagans negro you always call them Heathen and they call you
+56:37 Pagan but when they by this Apostolic
+56:50 Authority reduce their persons to Perpetual Serv Ser slavery and to apply appropriate to himself take to himself
+56:59 and his successors the kingdoms now you know what kingdoms they taking
+57:08 out they're taking out the kingdoms of prestor John they're calling him a
+57:17 pagan cuz he wasn't down with their hijack with their Zeus with their God of
+57:24 War so he's a pagan but he has everything he even has the Fountain of Youth and if he has the Fountain of
+
+## Chapter 15: Wealth and power (57:32)
+57:32 Youth oh boy oh boy who's pror John who's King
+57:39 Solomon he's the found of Youth think of the possibilities with the Fountain of Youth or is it play
+57:46 play is it play play easy question all right so pres John's kingdom was sought out and how difficult
+57:55 it was to Define it even says it hid in the midst of strange Fairway Pagan lands
+58:03 Pagan it even says the land of pressor John was so rich Here We Go Again
+58:10 Rich that his subjects used it to tile the roofs of their houses and forg their weapons of
+58:18 war ah paxo has the drop in parentheses this family says monum
+58:27 Mana connection LOL n n you can't LOL you a out of mansam
+58:35 Musa monuma you cannot monuma mansam Musa lol they got to be a rule against
+58:42 the Musa Zuma LOL connection nah man that's real spill are we seeing this are we all
+58:51 seeing this connection between this pre John and this m and this uh and this King Solomon or King David or
+59:00 this dynasty these
+59:09 kingdoms and appropriate to himself his successors the kingdoms dukedoms counties principalities dominions
+59:16 possessions and goods we just said that this Negro that this PR
+59:23 John was richer than everything and had everything that his sub people was was
+59:31 making gold roof tiles and to convert them to his and her their use and profits and to convert them to his and
+59:39 their use and Prophets take all their goods and Their Kingdoms and duom and counties and principalities dominions possessions and take their goods and to
+59:48 convert them to his or their use and profit slavery by having secured the said falcony the said king of Alonso or
+59:57 by his authority the afet Infante justly and lawfully has Acquired
+1:00:03 and possessed and death possesses these
+1:00:09 islands these islands these islands negro you these
+1:00:17 islands Atlantis Atlas plural Atlantis multiple
+1:00:25 is negro HEB
+1:00:32 Eber the king of the Indies they call this preed
+1:00:39 John oh who is
+1:00:46 pre the king of the Indies they call this PR
+1:00:52 yeah oh who oh is pror
+1:01:00 John the king of the Indies they call this prestor John oh who oh who is pre
+1:01:16 joh who W who Emperors of the three Indies pror John
+1:01:23 was rajar Raj Raj tra
+1:01:30 thei Prince jaran B tuni the
+1:01:37 first Christian the storan Christian emperor of the three
+1:01:47 indias indias India
+1:01:53 indas there's multiple India he was a grandson the
+1:01:59 grandson through his mother of kulaa Chola II and cholan Sola emperor
+1:02:09 of the three indias his father was a
+1:02:14 Christian batuni Prince Aton of the OES Wikipedia States according to
+1:02:23 historian in death rule raan Raj was not the direct descendant of Raj
+1:02:33 of rajar Raj or rajar Raja Jola II but a son of his sister rajar Raja Chola II
+1:02:43 chose rajaa as her Heir in 1166 and he did not have any sons as he
+1:02:52 did not have any sons of his own all right let's keep going President John
+
+## Chapter 16: The last noble image (1:03:00)
+1:03:00 was succeeded by his younger brother Kula Jola thei when President John
+1:03:06 retired to be a Christian monk see this Christian you know every time you see Christian just just know
+1:03:14 that they're just you know that's what they got to do but clearly we're reading in these actual documents saying
+1:03:23 that they were looking for him these Christians were looking for him to help them in their Crusades CU of how he was decimating the
+1:03:32 Persian armies and fighting against Muslims so they said oh he might be some help against these
+1:03:39 Moors he was rocking what he was rocking he was on prent John was rocking with
+1:03:46 prent John and his peoples so who his peoples so when they say Christian monk you know what I'm saying remember
+1:03:54 the brother teach me to be Priestly remember uh the K uh Co kakia Mounds kakia Mounds remember all that drop with
+1:04:03 Monks Mound and they call it Monks Mound in kokia Monks Mound and he retired to be a monk so
+1:04:12 they're calling him a monk all right what is a
+1:04:18 monk he retired to be a monk you know he
+1:04:40 meaning solitary alone separate
+1:04:48 separated all Moon all
+1:05:01 right alone alone alone solitary separate yourselves separate
+1:05:08 solitary let's go back to Pao let's go back to the draft so let's dive in so this is the
+1:05:17 article and it was referred to pres John as one of the three gay Magi magicians right so this article here
+1:05:26 here was PR John The Keeper of the Holy Grail we're not talking Christianity
+1:05:34 when we talk Holy Grail we're talking Israel was he a
+1:05:41 great Crusader warrior king one of the three Magi did he rule
+1:05:50 the Sandy waste of Ethiopia the Portuguese in particular were Keen to find a Larger than Life man and pick his
+1:05:57 brain about a route trade to India in peral the three
+1:06:04 indias which India are we talking I mean let's go next to the port
+1:06:14 e uh Elizabeth City Hall you will find a statue depicting a couple of intriguing character is origin is steeper and deep
+1:06:22 Crusader Eastern and African mythology he depicts a man called prester John in conversation with the unnamed Portuguese
+1:06:32 explorer H at Portuguese
+1:06:40 explore I mean it sounds like something that we were reading here we were you know discussing
+1:06:49 uh oh that was a chapter 3 um with the Explorer that you know said that he
+1:06:58 [Music]
+1:07:00 finally completed his task and finding pressor John notwithstanding to the Portuguese
+1:07:08 he had always been pressor John and pressor John he would remain always remain the emperor at his time was some
+1:07:15 20 years of age old Queen Helena's toage was a thing of the past The Dowager still lived at the court but in
+1:07:23 retirement young David like his names sake and alleged ancestor oh
+1:07:32 body we're just talking President John and they're calling him young David like his name sake meaning that's his
+1:07:41 Heritage an alleged ancestor meaning that they're alleging he is an ancestor
+1:07:47 of King David and if he's an ancestor of King David then is he King
+1:07:57 Solomon like Pax old Fame is getting at that this is his son he's the young David he's the younger
+1:08:06 David like his namesake an alleged ancestor had embarked early on a military career like King David's
+1:08:13 military career abisinia with the independent uh Muslim tribes of Adele and Hera seething about her Southern
+1:08:23 Frontiers needed a warrior king Leb dangle at the age of 177 had buckled on his sword on his sword he had met the
+
+## Chapter 17: Historical inconsistencies (1:08:32)
+1:08:32 famous Amir Mount Fus on the plains of zelia all right so we're going go into the this battle of the young
+1:08:39 David who's the young David we're only talking about President John man and that's amazing that we've
+1:08:48 never heard of all this and it's all over the place where they even calling him The Keeper of the of the Holy G we just heard him called the Young
+1:08:56 David we have our links up you know what I'm saying saying that hey man they actually have documentation
+1:09:04 documentations of this letter of King David sent to Emmanuel of constant Constantinople in the
+1:09:14 1165 look at him you know look at him man look at him
+1:09:24 man get it it's a big it KS deal with hey don't hijack me
+1:09:32 man don't you hijack me Nows 101 all right so this letter was
+1:09:39 sent to Emmanuel ofc OP letter of King David D the
+1:09:47 first D David D
+1:09:54 David D weed dang girl weed hey I'm just
+1:10:00 pulling up stuff that praise the most high so many of you have been sending me and even the stuff on my own and this is
+1:10:09 how it comes together none of this stuff I write down for I love just surfing away with you I love just reading and seeing what the most high is going to
+1:10:17 bring out of all the drob he's bringing in to the inbox to the email keep sending me drop man music at 43 2 to
+1:10:25 drop you can send me your songs if you want to hear me 432 you can send me your joints if you want us to feature them on your site and if you want just to send the drop in send the drop in you can send it also to drop Nation at 432 to drop if you got something to you know dig on this
+1:10:34 if you don't want to put it
+1:10:42 in the comments below send it to the email man it's all good but all right all right all right this is amazing right so let's
+1:10:50 go so we're talking the wheat the wheat the wheat
+1:10:59 d d the first David okay King David let's keep going
+1:11:07 Pao Pao Oh wait we're right here yeah all right right so there's a
+1:11:16 statue next to the Port Elizabeth City Hall did you know that a statue of
+1:11:23 prestor John so you can't tell me this is Play Play This Preston John is just some
+1:11:31 it's a statue of prestor John next to the poor Elizabeth City Hall man he's called David
+1:11:39 man and on top of all that all that drop you are
+1:11:48 learning got like statuary documents things most he thinks most of the things that we think of
+1:11:56 the creators of modern chronology namely scaller and petavius try to astronomically solve the problem of
+1:12:04 those eclipses we not able to do it without leaving out some of the data provided by fdes who by the way says he was a first a witness of this so what
+1:12:12 FCO did he said let's make no presuppositions about this where are the exact astronomical solutions for this Triad of eclipses and they turn out
+1:12:20 there turns out to be one in the 11th century ad and one in the 12th century and no others so whato does quite
+1:12:29 regularly is he will appeal to astronomical arguments to try to determine which is the principle one and and his his conclusion and however crazy
+1:12:38 it may sound is extraordinarily well argued is it legitimate and notice he prefences it he says however crazy it
+1:12:45 might sound so no you're not tripping when you hear this he's about to tell you that everything you thought happened before 300 ad
+1:12:55 or in in Antiquity happened after either 300 ad but most of it happened after 900 a and
+1:13:05 you're seeing letters from King David in 1165 ad I'm telling you they just took down the Kingdom of Israel in
+1:13:13 1200 literally your kingdoms were just taken down and it was hijacked by
+1:13:22 Mongols by the Foster son of prestor John which is who they're calling zingis Cham which he hijacked the title Khan
+1:13:30 which just means Lord or Prince or ruler or Sovereign and they're coming over here with Columbus is coming over here with a
+1:13:39 Hebrew interpreter to find the great Sovereign or the great KH across the river from prestor
+1:13:47 John what river the sanay we looked at the sand Rivers all this is coming out the 10 tribes of EX 10 tries were exiled
+1:13:57 and and and and encircled with this Sand River that only rested on the Sabbath you're finding evidence of these
+1:14:05 sand Rivers all over the place now is the modern history from about 300 on and most of that by the way um is
+1:14:13 from 900 on from 300 on we got like statuary documents things like that he thinks most of the things that we think
+1:14:20 of as historical events really did happen but the question is when and where maybe of course how many times and he thinks didn't happen 10 times it only
+1:14:28 happened once and most of that stuff happen after 900 after the
+1:14:35 900s after the 900s you have your letter from this King David all right okay who's pror John packs of Fame got the drop
+1:14:46 [segment text not captured in panel print]
+1:14:55 all right so this refers to press the giant as one of the three great Magi meaning skilled magicians so that got me digging and I stumbled upon this YouTube
+1:15:04 author who makes critics of anime anime and the link I believe it's a lot of babies all right so let's let's see what
+
+## Chapter 18: Interpreting the legend (1:15:12)
+1:15:12 this you know this might be some craziness this might be some drop let's serf the way King Solomon what's popping
+1:15:21 starts next week oh man oh man all right y hang in there this week chap Pi up
+1:15:29 from where the last one left off with Aladdin basically about to tell them some info about Alma teron and it seems as though with the following chapters we're going to be going into a fullon
+1:15:37 flashback Arc explaining everything that went down back then now with this chapter gave me a couple of things first of all judal is pretty much training
+1:15:45 right now and he doesn't you know he can't be disturbed because he'll probably freak out on them and it makes you think he's with hakuu what are they training for are they training for
+1:15:53 allout war against the co ire against the world what are they planning because if he's training right now which we never really heard jll trainer I mean
+1:16:01 it's never been asked like hey is Jal training or anything but I'd imagine it's something in particular that he's training for and it's fullon War so when him and hakuu return they're probably
+1:16:10 going to be stronger than ever especially hakuu because he's coming I know it sounds like a bunch of mush mush but hang in there something tells
+1:16:19 me there's about to be some drop for cen's head and the co Empire and his gookin so right there already we got a little bit of a setup that they're
+1:16:28 training but it also makes you think does judal already know some of the stuff that is about to be revealed regarding Alma teron and the other world
+1:16:35 or is it just that if he was to see this it wouldn't really change him either way like would he still be the same type of person that he is because he's very sadistic you know we we know Jal he's
+1:16:44 pretty much like I don't give a I just want to fight War I love it and everything like that it makes you think is he like a product of Al it really makes you question a lot more regarding
+1:16:52 J Do's backstory and why he's just so school and so hateful and just loving war and everything and this is why he took Haku because he loves the hatred he
+1:17:01 loves the darkness it really makes you wonder like will we see some of him or some uh maybe of his family of some sort in the other world because once we get
+1:17:09 to see the other world we might be able to see inklings of where these MGI originated from and their families and what are the Magi in essence because I
+1:17:16 mean we know what they are and pretty much how they have all the special all right so we're talking about the Magi and the other world and will he see the
+1:17:23 other world my guy magicians Supernatural Powers myths you're all these
+1:17:33 things black man you all these things let's go and whatnot but we might get more of them especially and I'm
+1:17:40 curious if we'll see more of judal and maybe that's why he's really not here right now because it'll be better explained to see what he is without him being there we're pretty much already
+1:17:48 knew for the most part that Aladdin all the D gen Alam and all of them originated from Alma ton in the other world which pretty much got destroyed
+1:17:55 but I'm curious the way Aladdin was saying it how you know there's other worlds that are existing who he's dropping some look think about this
+1:18:04 other world everyone he's saying originated from this other
+1:18:13 world you are that other world just have that perspective and just think about destroy but I'm curious the way Aladdin was saying it how you know there's other
+1:18:22 worlds that are existing within this one and we can never go back to it like does that world still exist or was it completely destroyed and everyone there is already dead and the last inklings of
+1:18:30 the people that survived basically were sent over here to This World by King Solomon like is there anything left over there would it be possible for them to
+1:18:38 travel over there at some given point will the worlds maybe break where they can cross over and to be honest with you it seems as though King Solomon is pretty much like the Kami or CU he was
+1:18:46 referred to as God but by Al he's basically like God so he's like the sage of six PS and it's curious because
+1:18:55 so King Solomon has all the drop he's even referred to as
+1:19:01 God because of his relationship to the Creator
+1:19:09 whoa or because he was referred to as God but by Aladdin he's basically like God so he's like the sage of six paths and it's curious because I I really got
+1:19:17 like interested when I saw the back of King Solomon and you see like his long hair and him holding the staff or whatever definitely reminds me of like the sage of six Naro but it also kind of
+1:19:26 reminds me of simbat in a way I don't know it seems as though certain qualities that I hear and I see about King Solomon it really makes me think
+1:19:34 like yo what could be Sim bad's connection to him if any because remember when simbad was born we got a little bit of a preview of it when
+1:19:41 simbad was born everyone was just like yo this incredible power was just born into this world but where did it originate from was King Solomon
+1:19:49 responsible for this being being reborn into this new world what is it that simbad why is he so special what is it
+1:19:57 about him that possibly links him to the other world and I like how this chapter also showed that simbad is very smart he's already considering life on other
+1:20:05 stars life on other planets and this is in like ancient times this is back in the day so this definitely shows you that simbad is one crafty and very intelligent person I mean we already
+1:20:13 mostly knew that but for him to start making these deductions for just a mere human and just is like wow he's he's very intelligent we got a bit of an
+1:20:21 attack on Titan moment in this chapter all right so I'm sure there's more drop but I just want to keep surfing so I'm going to get back to this Pao comment
+1:20:30 right quick all right so that's the link we just kind of watched some of just in the link I believe it's a lot of babies the
+1:20:37 link is him giving a rundown to the show called Magie Magi Magi I've watched this show before and it's basically run down about magic one of the main characters
+1:20:46 in the show is King Solomon he's one of the great magicians govern to one of the worlds that is separate from the others separate from the others the YouTube
+1:20:54 critic even even says that she go into detail about who King Solomon was and about his other world all right so you know they hide
+1:21:03 all this stuff so he said now this article say presor John right man oh man it gets deep the first couple parag goes
+1:21:10 into press John Ken was sought out and how difficult it was to find it even says and H in the midst of a farewell Fairway Pagan lands he even says that
+1:21:18 the land of prent John was so rich that the subjects used it to TI the roofs of their houses so they used gold I assume to TI the roofs of their houses and
+1:21:27 Forge their weapons of war monuma matusa what are we talking
+1:21:34 about all right and she said oh yeah the YouTube author said that King Solomon carried around a great staff that helps him and in an article I linked it I
+1:21:43 linked it says pror John carries a great scepter crowned glorious Emerald I don't know I might be wrong but isn't Emerald one of the Sacred
+1:21:52 Stones in the crest of the 12 Tri uhoh man we getting somewhere okay I'm
+1:22:00 getting super super super amped I'm getting Amplified so all right all right all
+1:22:08 right all right all right all right let's go let's go oh I
+1:22:15 want to get this T up too that's what I want all right so press John depending on Whose history you were studying at the time was also a crusader a Christian
+1:22:23 King in Ethiopia depending on Whose history you're studying at the time or possibly a Highborn from the time
+1:22:31 of ganis Khan all right so they're trying to link him to the K which of course we understand he's the Foster
+1:22:40 father according to uh some other dots that we read in uh one of these drops but let's just keep it going from
+1:22:48 there all right
+1:22:58 the belief was that he presided over a realm of full full of riches and strange creatures and that he was also the
+1:23:06 Ageless curator of the Holy Grail ageless because of the Fountain of Youth European uh countries European
+1:23:15 countries especially the seafaring adventurous ones were ever set on questing in Africa from the 15th century
+1:23:22 onward so they all say we're looking for PR John and they end up invading and slaughtering everybody and wonder why
+1:23:28 they couldn't find press John at first timbuk 2 was the fashionable but fate
+1:23:35 Fatal Quest center for Colonials another popular Quest was toine prent John in his world he
+1:23:43 symbolized the universal Christian who transited culture and they they have to hijack this man they have to hijack this
+1:23:53 man all right on October 10th 1486 King John II Portugal commission and Navigator Bono
+1:24:02 di to sell around the southermost tip of Africa and see if he could find PR John somewhere in the
+1:24:09 Indies th the connection between PR John and portra all right so looking for him somewhere in the Indies and there full of
+1:24:17 riches descendant of the three Magi in the other or separate world right
+1:24:25 now we got this timbuck two thing popping up out of nowhere oh you know timbuck two was fashionable and then
+1:24:33 there was another quest to find press John is if there were you know this is known as the richest man in the world mimus now prent John's also being talked
+1:24:42 about like he's the richest man in the world all these the same people is always we're saying manam Mo supressed the
+
+## Chapter 19: Mansa Musa connection (1:24:50)
+1:24:50 JN man Mo supressed the JN I want to find this drop right
+1:24:59 quick remind me you know Vibe with me as I go tab surfing to get
+1:25:06 it so every time I say I want to bring this out I always forget
+1:25:24 and again you read about the kingdoms and the dukedoms the emperor pror John Ha ever more seven Kings with him to serve him and they depart the service by
+1:25:33 certain months and with these Kings serve always 72 dukes and 360 ears so
+1:25:40 we're talking about dukes and Earls you know I mean we're just talking about pre
+1:25:50 joh you know sounds like some Edom thing right Earls and Dukes and this but is it is it exclusive or is that just all we
+1:25:59 have been uh you know privy to correlating you know but yeah let me get to
+1:26:05 this let me just try to find it right quick while I go my tab surf
+1:26:24 all right all right oh man we're just talking 1165 a
+1:26:34 letter sent to the seven European cath from European ruler Fu The Legend This Legend was reportedly became known as a letter from pror John so again this is
+1:26:42 referring to the same letter of King David So letter of King David is also been referred to as
+1:26:50 the letter of prestor John let's keep going
+1:27:05 all right
+1:27:24 hey I'm tab surfing on y'all but that's just really how we're surfing it right now because it's just reminding me of things all right this is out of a book
+1:27:31 called The ciphers of the monks now he was just you know referred to as a Christian monk or you
+1:27:38 know he's he's going into the you know going to be a monk now retiring and going to be a monk this is called the
+1:27:45 ciphers of the monks a forgotten number not notation of the Middle Ages by David a king we're talking about tar
+1:27:55 Roose now Roose also is that Russia also is the clan Ross tartarians These
+1:28:03 tartar Clan Ross Roose yall remember the old androse situation right so they
+1:28:12 range from genuine Greek uh through unrecognized corrupt what we talking about scattered at intervals through the text of manal's
+1:28:21 travels are a number of enigmatic signal signal or alphabets one for each of the more important countries which he
+1:28:28 describes they consist normally of the forms of letters their names and key letters show showing to which letter of
+1:28:36 the modern European alphabet each form corresponds they range from genuine Greek through unrecognizably
+1:28:43 corrupt Egyptian Hebrew sarasin Persian Chalan
+1:28:50 Tartarus cathan cathan to incredible production called pentor pentex your the language
+1:29:00 of prester John's Empire so that's a whole another search that's pinext your they're calling this
+1:29:08 the language of press John's Empire and you know so far I kind of hit some dead ends on this but you know someone look that up cuz that's getting
+1:29:17 there that's not exactly what I wanted to get yet it's not exactly that's what I'm going go into
+1:29:25 come on manusa come on
+1:29:33 Manus had this drop on this manam so that's what I was looking for and I always find it
+1:29:40 uh right when I'm done I'm like I want to bring that up so I'm actually looking for it
+1:29:48 but I'll come back to it if I can't see it now
+1:30:05 wow all right yeah this is some more great you know we're just talking John oh yeah we're talking about CH the
+1:30:12 emperor prestor John have ever more seven kings that we're just getting but we're talking about the great CH and ye
+1:30:20 understand that in all this country nor in all the countries there about men eat not once in this day as they do in the court of the great Chad so there there
+1:30:29 was this rivalry and that's when you hear that this gangas Khan or this Chan is the one that you know took out uh Prest the
+1:30:38 John but all right um I'll go ahead I really wanted to get this manam Musa drop for you but I don't know where I
+1:30:45 put it so this is uh one of
+1:30:57 the other incredible links uh that paxel fan wanted us to look at the legend of prester John dates back before the
+1:31:05 Crusades the word prester came from the word presbuteros which meant
+1:31:11 Elder and in the older wise man who ran the church press buos was the base word
+1:31:18 for Presbyterian the many virgins of the legend influenced Kings explorers missionaries Scholars and treasure Hunters searching for routs to the Far
+1:31:26 East Christian salt prestor John's Kingdom Christian salt prestor John's Kingdom right if they're seeking his if
+1:31:36 Christians are seeking his kingdom then he's not a Christian they're just seeking an ally against their
+1:31:44 enemies with the same fervor they sought the Lost Garden of Eden like so many Legends some of the stories were based
+
+## Chapter 20: The true heritage (1:31:51)
+1:31:51 on fact and fiction now it says the legend of the kingdom
+1:31:58 was difficult to find it hid amid the strange Fairway and Pagan lands some said it was in the orent and Loosely
+1:32:07 defined location met to the east some say it was in India uh India was also a Loosely uh
+1:32:15 defined location as you can see on stbl map below so it's Loosely defined wish I could blow this up a
+1:32:22 little bigger R so yeah
+1:32:33 India they have this just area of Asia here so they're just saying you know has to be connected to Asia what do they say
+1:32:39 about you or you know the origin of Native Americans is oh yeah you know definitely Asia everyone keeps saying
+1:32:46 Asia Asia Asia Asia Asia all right pror John Asia
+1:32:55 so this is some great stuff I'm going to put all these links on here so we can all get that the Creator searched for pre John's Kingdom east of the indis
+1:33:01 Indus River then in 1200s Marco Polo reported Christian nest in both Asia and Ethiopia through oral Traditions the
+1:33:10 Christian Ethiopia claimed an incredibly Rich history they descended from a Jewish culture or an Israel like culture
+1:33:18 that Ruled the Land as early as 10th century B.C time lines before the Jewish text of
+1:33:25 the Bible were written Ethiopian Jews were uh called sometimes called beta Israel and sometimes the FASA so you
+1:33:33 know about the FASA King menc red ABIA was one of the only one and only son of King Solomon of Israel and the
+1:33:42 Queen of Sheba so that's when you got the Mel connection and the Queen of Sheba connection so that definitely you
+1:33:49 know appears to be by all accounts a you know bloodline that's going on now they're saying he's
+1:33:55 the only offspring of Solomon and sheba but what about his other Offspring so
+1:34:03 they're following a specific marriage between this Queen of Sheba this abisinia uh Ethiopian you know
+1:34:11 connection and Solomon's line and David's line so they're putting it through her well they're putting it
+1:34:18 through that but Solomon had other children right and their King OMS in their situation so you know that might
+1:34:26 be the one that we're able to trace through Solomon and sheba and the other ones you know have been you know uh lost
+1:34:35 in remembrance right but that doesn't mean that they don't have the drop on whatever situation we do have between
+1:34:42 this Sheba and Solomon so we know that Sheba and Solomon is not the only connection and heir of this rulership of
+1:34:51 this dynastic David rulership and that's what we're searching for the babies everyone wants us to kind of close things off and say yeah well
+1:34:58 that's the only son of Sheba and Solomon but what about the other children what about his heirs what about you know so
+1:35:07 you might trace this everyone's tracing chasing the BL line a bloodline but yours are the ones that you know have
+1:35:13 been forgotten lost in legend the legend as it was told in 1100s plac pror John on the throne of the Kingdom preor John
+1:35:21 came from a long line of holy men everyone keeps saying that they keep saying that his
+1:35:29 ancestors his ancestry of David his ancestry we keep hearing about the
+1:35:38 ancestry the young ruler as it figures in Ethiopian
+1:35:49 churches Amplified to David a fancy title bestowed on him European imagination that died hard the mors and abans called him ruler now
+1:35:58 prestor John but all this goes back to this David this
+1:36:05 ancestry this alleged ancestor this young David like his names sake an alleged
+1:36:13 ancestor so we keep going back to the ancestry of preor John who was prestor
+1:36:21 John who was King David what are we getting at with our ancestry
+1:36:29 conversation what are we getting at when we search for preor John and this Fountain of Youth and this great
+1:36:37 King Solomon are we getting at what pael Fame is getting at that the great King
+1:36:44 Solomon is Prest John or is King David what do you think pror John apparently had to drop
+1:36:53 to the found of Youth Solomon had to drive to the found of Youth we're only talking about India
+1:37:01 we're only talking about prestor John we're only talking about part eight of the investigation of prestor
+1:37:10 John we're only talking about the papa bull 1452 and the Tak down of the
+1:37:19 kingdoms and dukedoms and counties and principalities and minions and all that stuff right all that jve
+
+## Chapter 21: Conclusion (1:37:33)
+1:37:33 right we're only talking about what Marco Polo is talking about we're only talking about what Netflix is
+1:37:41 talking about this PR GI saving people in the desert in Israel with Supernatural
+1:37:49 [Music]
+1:37:51 means I mean we're talking about Prince David of Georgia estimated before
+1:37:58 11:45 father of atun Boni Prince of OC and
+1:38:05 Ephraim there's not even a picture for this guy but he's the father of atun Boni atun
+1:38:14 broni atun broni brocki pror John Raj here Raj tra the
+1:38:23 second jedan brani what are we saying what is this
+1:38:30 pandan King was this connection to India we keep reading about prent John Emperor the Indies so you know he's going to
+1:38:38 have this Indian title what are we talking
+1:38:46 about prent John was suceeded by his younger brother Kula Jah thei when prent John retired to be a Christian
+1:38:55 monk we just got some of that about this monk hermit
+1:39:02 alone his younger brother Kula help PR John son viar pandan by his panan wife
+1:39:10 to become the panan king we got to get into this panan Wars and what's happening in India if he's ruling the
+1:39:17 three Indies hold up let me back it up to this
+1:39:38 we're only talking about the river Euphrates in
+1:39:45 America so every time you think that this isn't the old world just know that they're finding it and in 1700 they're finding the great difficulty and cost in
+1:39:55 the river Euphrates in America the river Euphrates in America
+1:40:05 this is a description of it in 1700 grazing peacefully in the waters of
+1:40:17 what is undoubtedly meant to be the Euphrates river in America we're going to get deeper into
+1:40:24 this yadu Peru G Ru I mean we're only talking India
+1:40:38 right all right the tribe of Krishna had a name all right we're going to get into this it was very remarkable Captain
+1:40:47 wford says the yadas his own tribe and Nation were doomed to Destruction for
+1:40:54 the sins like the descendants of yahuda or UDA which is the true pronunciation of
+1:41:01 Juda Mr Maurice says the yadavas were the most venerable immigrants from
+1:41:08 India they were the blameless and Pious Ethiopians or absans were the
+1:41:18 yadavas okay the mixed multitude and call the remotest of mankind part of them says the old Hindu
+1:41:27 writers remained in this country and hence we read of the two Ethiopian Nations the Western and the
+1:41:38 Oriental so we have an Ethiopian nation that they're saying is in the west and an Ethiopian nation in the
+1:41:45 East so when you keep hearing about this priest John in Ethiopia which one the
+1:41:52 West or the East some of them lived far to the East and they are the yadavas who stayed in
+1:42:01 India While others resided far to the West far to the
+1:42:11 West the fact of the art of the tribe yet remaining in existence is one of the pieces of circumstantial evidence which
+1:42:19 I consider invaluable it cannot be the produce of forgery and couples very well with the two
+1:42:26 Zion two Zion East and West two meus East and West etc
+1:42:35 etc it is on circumstances of this kind that I ground my system they surpass all written evidence for they cannot have
+1:42:43 enforced this immigrating tribe of yadu or yudah we shall find of the first importance for they are no other than
+1:42:52 the Jews there I think there is I think no
+1:43:00 difficulty in finding here the IDI or tribe of udah of the Hindus long before the Jews of Western
+1:43:10 Syria all right we keep hearing about the Syria the Syria connection with Abraham and go you know to the uh Isaac
+1:43:19 you know what I'm saying going home U to Syria the land of his fathers in Syria could have taken that name from
+1:43:27 one of the sons of Jacob called udah Judah a name which canot have first arrived from him because it is clear
+1:43:35 that they had the Epi epithet long before he was born his grandfather Isaac having born
+1:43:44 it man man man man I want to get into this Abraham drop
+1:43:55 right quick we can make our Dismount and see how we
+1:44:03 doing okay we got to make our Dismount yo I mean this is you know I might actually come clean on this one they
+1:44:12 blocking me Pages they blocking me Pages Musa Moses Musa Moses I found my Musa
+1:44:19 drop Musa Moses all right I hate when they block the pages
+1:44:27 but these are translations of titles Musa
+1:44:33 Moses Musa Moses interesting interesting interesting oh man that's some more MOA
+1:44:42 drop too but I had to get to it if anything we're going to dismount
+1:44:51 on this man again love to let us find the truth got me in the booth this is
+1:44:57 that Samuel sea wall selling of Joseph it is observable that the Israelites were strictly forbidden
+1:45:05 buying or selling of it one another for slaves and he goes into how Christians
+1:45:12 and God expects Christians to be more of a ingenuous and benign frame of spirit but then here comes the drop as
+1:45:21 the Israelites were the areas of one towards another and for men obstinately to persist in holding thy neighbor and
+1:45:29 Brethren under the rigor Perpetual bondage seems no more proper way of gaining assurance that God has given them spiritual Freedom our blessed
+1:45:38 savior has altered the measures so they're blessed savior savior is not the Creator is Christ
+1:45:46 they're Christians so this Christ has altered the measures of the ancient love Love Song the vibration you were in was
+1:45:56 a love song that is 432 Hertz and set it to a most excellent new tune that is
+1:46:04 their static that is their savior static the savior Christ 440 King's chamber 440
+1:46:12 Coptic Krishna which all ought to be ambitious of learning everyone should learn to
+1:46:19 hijack right these Ethiopians we're only talking about here the selling of Joseph
+1:46:25 slavery here these Ethiopians or absans as black as they are seeing they
+1:46:32 are the sons and daughters of the first Adam the Brethren and Sisters of the last Adam Noah and The Offspring of God
+1:46:41 the Creator The Offspring of the Creator they ought to be treated with respect
+1:46:50 agreeable they ought to be treated with respect agreeable and this is the selling of
+1:46:57 Joseph's a memorial by Samuel SE all talking about you my people all
+1:47:06 talking about us my people all trying to get to the indigenous truth and the understanding
+1:47:13 my people of who we all are of where we're going of our languages of what
+1:47:21 we're looking for again we got to find this pinex y we got to get the drop on that for sure ah my
+1:47:29 man Musa drop great this smell great dis smell that's is what I was looking for all right so we're just talking
+1:47:37 prestor John this is empow Magic medieval romance and politics of cultural Fantasy by Jared deine Hing all
+1:47:45 right uh so we got this in major cat maps from the 1320s we're looking at maps from the 1320s and lavishly the
+1:47:53 celan atlas of 1375 the ruler of Mali is portrayed like a Latin Monarch saved only for his black face bearded crown
+1:48:02 and thrown with panal panal plea of orb and scepter so as a scepter he is perceived and presented as a
+1:48:10 sophisticate not a Savage a sovereign equal in standing to any Christian Prince hijack if the cat's depiction of
+1:48:18 the Mansa Musa seem strangely to coincide and res with the 14th century
+1:48:24 wish for an African prestor John caln's depiction of the Mansa
+1:48:33 Mosa Moses Musa seem strangely to coincide and resonate with the 14th
+1:48:40 century wish for an African prestor John they wished for an African prestor John
+1:48:54 but which Ethiopia did this manam Musa reside is pre John manam
+1:49:01 Musa you know that's what Pao Fame was to know monuma manim Musa connection man left everybody surfing wave and I mean
+1:49:10 everybody surfing wave and just remember we're only talking monks we're only talking the Solitude we're only talking
+1:49:18 pror John we're only talking about the names of the king Kingdom and everything he's
+1:49:26 claiming all of what he's talking the aetos we're talking about magical plants magical flowers we're talking about the Red
+1:49:33 Sea we're just talking about the land of prested John the alleged ancestor pror
+1:49:40 John David de we're just talking preor John so love
+1:49:47 to all y'all man pressor John at last I'll see y'all in part nine and uh you know do everything you can to fight the
+1:49:55 hijack do everything you can to stay above the wave man don't get washed up and if you do be water I love y'all stay
+1:50:04 up suit up Cho up
+--- END OF TRANSCRIPT ---
