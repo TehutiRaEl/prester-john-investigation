@@ -3,9 +3,9 @@
 > GENERATED from `ledger.json` by `close_check.py`. Do not edit by hand —
 > edit `ledger.json` and re-run the script. `ledger.json` is the truth.
 
-Updated: 2026-11-27T10:02:00-08:00 — version 1
+Updated: 2026-11-27T10:09:00-08:00 — version 1
 
-## IN_PROGRESS (3)
+## IN_PROGRESS (4)
 
 - **pj-maps** — All maps the channel host found, into the repo as images
   - Owner: subagent c9a23193-75d4-48b9-bdee-e35b403fcb30
@@ -17,10 +17,15 @@ Updated: 2026-11-27T10:02:00-08:00 — version 1
   - Close condition: 169/169 transcripts verified on file, each headered with video ID, source, date
   - Next step: Next midnight run continues at video #41. 5 videos (#002, #003, #005, #016, #029) have no captions — Whisper needs audio; the audio question was put to Mac (he could provide audio files himself) and is unanswered.
   - Updated: 2026-11-27
-- **pj-repo-sync-skill** — Internal skill: every skill/harness created or changed gets a ledger entry + repo push the same turn, never left in workspace
+- **pj-no-invented-rules-skill** — Internal skill no-invented-rules: every rule cites its source, corrections quoted verbatim, repairs confirmed only by Mac
   - Owner: parent agent (Prester John side chat)
-  - Close condition: SKILL.md written at ~/workspace/custom-skills/repo-sync-skills/ AND pushed to the repo's skills/ AND verified on GitHub
-  - Next step: Write the skill, then push it to the repo
+  - Close condition: SKILL.md written at ~/workspace/custom-skills/no-invented-rules/ AND pushed to the repo's skills/ AND verified on GitHub
+  - Next step: Push agent running; close with SHA on verification
+  - Updated: 2026-11-27
+- **pj-push-all-skills** — Push all 18 custom skills + current harness files into TehutiRaEl/prester-john-investigation (Mac's order: no skill/harness file left in workspace)
+  - Owner: subagent dc4ebc0c-896d-4e83-9dec-d4ab97358fc9 (skill+harness push)
+  - Close condition: All 18 skills' SKILL.md + HARNESS.md, LEDGER.md, PROOF.md, STAGE.md, close_check.py, ledger.json present in repo main, verified by blob SHA read-back
+  - Next step: Push missing 14 skills + stale harness/LEDGER.md + harness/ledger.json + updated skills/README.md; verify by read-back
   - Updated: 2026-11-27
 
 ## BLOCKED (1)
@@ -33,7 +38,7 @@ Updated: 2026-11-27T10:02:00-08:00 — version 1
   - Unblocker: pj-transcription reaching 50 transcripts
   - Updated: 2026-11-27
 
-## CLOSED (6)
+## CLOSED (7)
 
 - **pj-push-everything** — Push all Prester John workspace research into TehutiRaEl/prester-john-investigation
   - Owner: subagent 35202911-c2db-47f5-85e4-2614a23c3cbc (push agent)
@@ -64,5 +69,10 @@ Updated: 2026-11-27T10:02:00-08:00 — version 1
   - Owner: subagent 5cf6b7d5-ddab-468d-b3fe-05d7e168bc49 (handoff agent)
   - Close condition: HANDOFF.md + skills/ (3 skills + README) + harness/ (6 files) pushed to repo main and verified on GitHub
   - Evidence: 2 commits on main: cc85690b (11 files, 69,756 bytes) and 7e425f1e (ledger close); verified by agent via list_commits + blob SHA match (HANDOFF.md c57cf3ee…); repo head 7e425f1e. Live-ledger entry added by parent 2026-11-27 after the agent flagged it missing here.
+  - Updated: 2026-11-27
+- **pj-repo-sync-skill** — Internal skill: every skill/harness created or changed gets a ledger entry + repo push the same turn, never left in workspace
+  - Owner: parent agent (Prester John side chat)
+  - Close condition: SKILL.md written at ~/workspace/custom-skills/repo-sync-skills/ AND pushed to the repo's skills/ AND verified on GitHub
+  - Evidence: SKILL.md written at ~/workspace/custom-skills/repo-sync-skills/; pushed to repo in commit 90eb2bd6 with updated skills/README.md + live harness/ledger.json + harness/LEDGER.md (4 files, 18,938 bytes); verified by agent via list_commits + blob SHA match (SKILL.md a0a43c32…); repo head 90eb2bd6. Sync record now 21 entries.
   - Updated: 2026-11-27
 

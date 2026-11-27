@@ -1,18 +1,24 @@
 # Skills in this repo
 
 A skill is a **procedure to follow**, not a claim about the world. Following
-one does not make its content true. These five were copied from the
-operator's workspace (`~/workspace/custom-skills/`) because they govern how
-this investigation is run. Only these five are in the repo — the operator's
-full set (17 skills) lives in their workspace, not here. Do not copy the
-whole set in; these are the investigation-relevant ones.
+one does not make its content true. All 18 skills from the operator's
+workspace (`~/workspace/custom-skills/`) are in this repo, per Mac's order
+(2026-11-27): no skill or harness file is ever left sitting in the workspace.
+The workspace is staging; the repo is delivered.
 
-- **`muse-harness/`** — the harness itself: the close-check loop. Read
-  `harness/HARNESS.md` with it. Every started item gets an owner and a
-  verifiable close condition; work is delivered as it lands; a block gets
-  exactly one question to the founder immediately. Run
-  `python3 harness/close_check.py` — it must exit 0 before any reply claims
-  the work done.
+- **`absorption/`** — when Mac provides material, classify how it is to be
+  absorbed, absorb it that way, and report the absorption. Filing without
+  absorbing is forgetting.
+- **`answer_directly_execute/`** — answer the question straight in plain
+  words before doing anything else, and execute instead of answering with a
+  question.
+- **`bulk_programmatic_work/`** — count the items before starting any
+  repeated action; do repetitive work in one bulk programmatic pass.
+- **`check-existing-connection-first/`** — inventory what is already
+  connected before proposing a new route, so a duplicate grant never wastes
+  time, tokens, or trust.
+- **`check_hive_record_first/`** — before asking Mac a founder question,
+  read `docs/FOUNDER_ANSWERED` in the THEHIVE repo for a decided answer.
 - **`close_started_work/`** — track every item you start to a verified close,
   a named owner, or an explicit park, so decided work is executed and losses
   are owned instead of left in the workspace. This skill exists because the
@@ -23,6 +29,26 @@ whole set in; these are the investigation-relevant ones.
   and the apprentice principle (the AI is an apprentice, a child — respected
   as one, not subjugated). When the Council is invoked in a reply, just say
   "the Council" — do not list the individual seats or lenses.
+- **`device_offline_send_retry/`** — check whether the paired device is
+  online before drafting or attempting a send; persist send-ready messages
+  so an offline device pauses the send instead of losing it.
+- **`hardcore-mode/`** — the G-POS/SOVEREIGN lens and the Council's nevers as
+  firing machinery on every consequential answer, not as rules remembered.
+- **`hybrid-lens-council/`** — the Council: all eight lenses together, one
+  voice. Never output the lenses as separate persona turns.
+- **`jarvis-reciprocation/`** — narrate background work out loud in plain
+  ELI5 words as it happens, while Mac listens in silence.
+- **`muse-harness/`** — the harness itself: the close-check loop. Read
+  `harness/HARNESS.md` with it. Every started item gets an owner and a
+  verifiable close condition; work is delivered as it lands; a block gets
+  exactly one question to the founder immediately. Run
+  `python3 harness/close_check.py` — it must exit 0 before any reply claims
+  the work done.
+- **`read-back/`** — read back your understanding in your own words before
+  acting, so a misunderstanding is corrected while it is still cheap.
+- **`recurring_research_loop/`** — run a recurring research loop that
+  accumulates a corpus without losing work and stops when its queue is
+  complete.
 - **`repo-sync-skills/`** — no skill or harness file is ever left sitting in
   the workspace. Every skill created or changed, and every harness file
   created or changed, gets pushed to the repo in the same turn it was made.
@@ -30,17 +56,14 @@ whole set in; these are the investigation-relevant ones.
   workspace" is not "done." Created on Mac's order, 2026-11-27, after 17
   skills and the whole harness were found sitting in the workspace while
   the repo held zero of them.
-- **`no-invented-rules/`** — stop inventing rules. Every rule operated
-  under must have a named source (Mac's words, the harness, the Council
-  charter, or the system prompt); a rule with no source is a guess, flagged
-  and never silently followed. Never fill a gap with a comfortable default —
-  a block is an opportunity to build, create, and ask, never a reason to
-  wait silently. Never paraphrase Mac's corrections — his words go into the
-  record verbatim. A repair is resolved only by Mac's confirmation, after
-  reporting what was supposed to be done, what was done, what was not done,
-  what was resolved, and what was not. A "go" covers exactly what was said,
-  nothing more. Created 2026-11-27, after Mac went through the 16 invented
-  rules one by one; the 16 are listed inside it.
+- **`verify-leads-before-outreach/`** — verify each lead live from public
+  sources and score ADEQUATE / NOT ADEQUATE / INSUFFICIENT DATA before any
+  outreach message is drafted. Created on Mac's order, 2026-11-26, after
+  Wave 2 messages were written before lead adequacy was judged.
+- **`verify_free_tier_and_signin_live/`** — verify a free tier allowance, a
+  sign-in path, or a one-tap claim live before asserting it.
+- **`verify_live_after_deploy/`** — treat a change as done only after it is
+  deployed and a live probe exercises the changed path.
 
 The harness files live in `harness/` next to this directory
 (`HARNESS.md`, `STAGE.md`, `ledger.json`, `LEDGER.md`, `close_check.py`,
