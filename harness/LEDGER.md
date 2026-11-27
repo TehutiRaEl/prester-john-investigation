@@ -3,9 +3,9 @@
 > GENERATED from `ledger.json` by `close_check.py`. Do not edit by hand —
 > edit `ledger.json` and re-run the script. `ledger.json` is the truth.
 
-Updated: 2026-11-27T09:45:00-08:00 — version 1
+Updated: 2026-11-27T10:02:00-08:00 — version 1
 
-## IN_PROGRESS (4)
+## IN_PROGRESS (3)
 
 - **pj-books-genealogy** — All books the channel host used, fully transcribed where lawful, plus genealogy extraction and compare-and-contrast, into the repo
   - Owner: subagent 45b1dd9b-7f46-4332-8ee9-8bb77cabf3f9
@@ -21,11 +21,6 @@ Updated: 2026-11-27T09:45:00-08:00 — version 1
   - Owner: cron prester-john-overnight-extraction (00:00-07:00 PST nightly, every 15 min)
   - Close condition: 169/169 transcripts verified on file, each headered with video ID, source, date
   - Next step: Next midnight run continues at video #41. 5 videos (#002, #003, #005, #016, #029) have no captions — Whisper needs audio; the audio question was put to Mac (he could provide audio files himself) and is unanswered.
-  - Updated: 2026-11-27
-- **pj-handoff-package** — Repo handoff package: HANDOFF.md + skills/ + harness/ pushed so any AI can resume exactly where the investigation left off
-  - Owner: subagent (handoff build, 2026-11-27)
-  - Close condition: HANDOFF.md, skills/ (3 skills + README), and harness/ (6 files) verified present on GitHub main
-  - Next step: Push via snapshot-push; verify via list_commits + get_file_contents; then close with evidence
   - Updated: 2026-11-27
 
 ## BLOCKED (1)
@@ -46,7 +41,7 @@ Updated: 2026-11-27T09:45:00-08:00 — version 1
   - Next step: Parent reads the cron body and adds the loop step
   - Updated: 2026-11-27
 
-## CLOSED (3)
+## CLOSED (4)
 
 - **pj-push-everything** — Push all Prester John workspace research into TehutiRaEl/prester-john-investigation
   - Owner: subagent 35202911-c2db-47f5-85e4-2614a23c3cbc (push agent)
@@ -62,5 +57,10 @@ Updated: 2026-11-27T09:45:00-08:00 — version 1
   - Owner: main chat agent
   - Close condition: Answer delivered in the main chat
   - Evidence: Main chat answered 2026-11-27 ~09:33 PST (turn ef00e56e-3089-4be2-8b9f-46ac9ec00d97): yes — shelf of rules, not a machine; the fix is defaults (push-after-every-batch, block-escalates-immediately, no-unclosed-work). Folded into HARNESS.md section 1.
+  - Updated: 2026-11-27
+- **pj-handoff-package** — Repo handoff package: HANDOFF.md + skills/ + harness/ pushed so any AI can resume exactly where the investigation left off
+  - Owner: subagent (handoff build, 2026-11-27)
+  - Close condition: HANDOFF.md, skills/ (3 skills + README), and harness/ (6 files) verified present on GitHub main
+  - Evidence: Push 1 verified on GitHub main 2026-11-27: commit cc85690bb46481b866afbdb4cd01b85cbb6ded0a, 11 files (HANDOFF.md, skills/README.md + 3 skills, harness/ 6 files); head confirmed via list_commits; HANDOFF.md, skills/muse-harness/SKILL.md, harness/ledger.json blob SHAs match local git hash-object exactly. Ledger close itself delivered in the follow-up ledger-only push.
   - Updated: 2026-11-27
 

@@ -124,21 +124,21 @@
   {
    "blocked_reason": null,
    "close_condition": "HANDOFF.md, skills/ (3 skills + README), and harness/ (6 files) verified present on GitHub main",
-   "closed_evidence": null,
+   "closed_evidence": "Push 1 verified on GitHub main 2026-11-27: commit cc85690bb46481b866afbdb4cd01b85cbb6ded0a, 11 files (HANDOFF.md, skills/README.md + 3 skills, harness/ 6 files); head confirmed via list_commits; HANDOFF.md, skills/muse-harness/SKILL.md, harness/ledger.json blob SHAs match local git hash-object exactly. Ledger close itself delivered in the follow-up ledger-only push.",
    "created": "2026-11-27",
    "id": "pj-handoff-package",
-   "next_step": "Push via snapshot-push; verify via list_commits + get_file_contents; then close with evidence",
+   "next_step": null,
    "owner": "subagent (handoff build, 2026-11-27)",
    "parked_reason": null,
    "question_asked": null,
    "revisit": null,
-   "status": "in_progress",
+   "status": "closed",
    "title": "Repo handoff package: HANDOFF.md + skills/ + harness/ pushed so any AI can resume exactly where the investigation left off",
    "unblocker": null,
    "updated": "2026-11-27"
   }
  ],
  "ledger": "MUSE HARNESS \u2014 single source of truth for started items. LEDGER.md is generated from this file by close_check.py; never edit LEDGER.md by hand.",
- "updated": "2026-11-27T09:45:00-08:00",
+ "updated": "2026-11-27T10:02:00-08:00",
  "version": 1
 }
