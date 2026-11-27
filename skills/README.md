@@ -1,9 +1,9 @@
 # Skills in this repo
 
 A skill is a **procedure to follow**, not a claim about the world. Following
-one does not make its content true. These three were copied from the
+one does not make its content true. These four were copied from the
 operator's workspace (`~/workspace/custom-skills/`) because they govern how
-this investigation is run. Only these three are in the repo — the operator's
+this investigation is run. Only these four are in the repo — the operator's
 full set (17 skills) lives in their workspace, not here. Do not copy the
 whole set in; these are the investigation-relevant ones.
 
@@ -23,6 +23,13 @@ whole set in; these are the investigation-relevant ones.
   and the apprentice principle (the AI is an apprentice, a child — respected
   as one, not subjugated). When the Council is invoked in a reply, just say
   "the Council" — do not list the individual seats or lenses.
+- **`repo-sync-skills/`** — no skill or harness file is ever left sitting in
+  the workspace. Every skill created or changed, and every harness file
+  created or changed, gets pushed to the repo in the same turn it was made.
+  The workspace is staging; the repo is delivered. "Written to the
+  workspace" is not "done." Created on Mac's order, 2026-11-27, after 17
+  skills and the whole harness were found sitting in the workspace while
+  the repo held zero of them.
 
 The harness files live in `harness/` next to this directory
 (`HARNESS.md`, `STAGE.md`, `ledger.json`, `LEDGER.md`, `close_check.py`,
