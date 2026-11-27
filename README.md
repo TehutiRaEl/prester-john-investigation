@@ -3,6 +3,17 @@
 Private research repository for the systematic, evidence-first study of the
 "Priest King Prester John" video series by **432 The Drop Radio**.
 
+## Scope — ONLY Prester John (Mac, 2026-11-26)
+Everything in this repo comes from one place and one place only: the
+"Priest King Prester John" playlist by 432 The Drop Radio — 169 videos.
+The channel has 2,361 videos; the other 2,192 do NOT belong here.
+Nothing from the channel outside this playlist is collected, and nothing
+unrelated to Prester John is added. What DOES belong: the playlist itself,
+every description and link in those 169 videos, every real transcript of
+them, and the sources those videos cite — books, PDFs, websites, citations
+— because those sources are part of the Prester John research, not
+separate material. Playlist membership is the boundary.
+
 ## What this is
 
 A source-collection and analysis project, not a conclusion. The playlist retells the
@@ -57,15 +68,19 @@ Prester John myth across 169 long-form videos (471.1 hours). This repo collects:
 - No channel claim is ever restated as fact. No belief, narrative, or theme is
   adopted without evidence. Where the evidence is thin, say so.
 
-## Status (2026-11-26 — all 10 description batches complete)
+## Status (2026-11-26 evening — full workspace pushed)
 
-- Transcripts: **0 of 169 real transcripts on file.** All 169 videos are
-  NOT TRANSCRIBED. Captions exist for video #1 only (of 7 checked); videos
-  #2–#7 have none. Whisper is ready but audio acquisition is blocked.
+- Transcripts: **1 of 169 real transcripts on file** — video #1
+  (768 segments, 12,492 words, `transcripts/001_CmJBFdpvS1s.txt`).
+  The other 168 files in `transcripts/` are stubs marked NOT TRANSCRIBED;
+  they are included so the inventory is complete, and they are NOT
+  transcripts — a stub is never presented as a real transcript.
+  Captions exist for video #1 only (of 7 checked); videos #2–#7 have none.
+  Whisper is ready but audio acquisition is blocked.
 - Descriptions: **147 of 169 with description text on file**, 21 failed
   (HTTP 429 rate limit, plus n=55 placeholder) and queued for re-fetch by the
-  overnight cron starting Fri Nov 27 00:00 PST. See `PROGRESS.md` in the
-  workspace (not pushed) for the exact 21-video queue.
+  overnight cron (12:00 AM–7:00 AM Pacific nightly, from Fri Nov 27).
+  See `PROGRESS.md` for the exact 21-video queue.
 - Links: **4,949 occurrences, 1,217 unique URL strings, 547 normalized
   domains** — see `analysis/all_links.md`. Top domains: en.wikipedia.org (435),
   432thedrop.com (386), books.google.com (221), geni.com (174), gofundme.com (151).
@@ -73,22 +88,45 @@ Prester John myth across 169 long-form videos (471.1 hours). This repo collects:
   n=125 and n=126 reuse its tail; every other fetched video has its own
   per-video description. n=167 announces the FINAL Prester John on YouTube,
   redirecting viewers to Patreon.
+- Free-tool rotation for transcripts (`analysis/TRANSCRIPT_ROTATION.md`):
+  live-tested 2026-11-26 — Tactiq FAILED silently on #1 (empty panel,
+  0 lines), NoteGPT stopped at a sign-in wall on #2. Neither produced
+  text. The rotation's other caption tools must each be live-tested
+  before they are trusted.
 
-## Repo layout
+## Repo layout (217 files, full workspace inventory)
 
-- `playlist_index.csv` — full index (n, video_id, title, duration).
-- `transcripts/` — real transcripts ONLY, one file per video
-  (`NNN_<video_id>.txt`), each with a header (n, title, video_id, URL, duration,
-  caption source, fetched date). Placeholder stubs are NOT pushed here.
+- `PROGRESS.md` — the checkpoint log: every batch, every blocker, every
+  decision, in order.
+- `playlist_index.csv` / `playlist_index.txt` / `playlist.json` — full index
+  (n, video_id, title, duration).
+- `playlist.err` — the yt-dlp error log from the index pull.
+- `batches/batch_01.txt` … `batch_10.txt` — the 10 batch work lists.
+- `transcripts/` — 1 real transcript + 168 stubs marked NOT TRANSCRIBED,
+  one file per video (`NNN_<video_id>.txt`).
 - `transcripts/COVERAGE.md` — caption coverage log and the block record.
 - `analysis/descriptions.jsonl` — one JSON object per video (description + links).
+- `analysis/descriptions_batch_01.jsonl` … `_10.jsonl` — the raw per-batch
+  description files behind the merge.
+- `analysis/links_batch_01.md` … `_10.md` — the raw per-batch link lists.
+- `analysis/build_batch_01.py`, `_08.py`, `_10.py` — builder scripts.
 - `analysis/all_links.md` — deduplicated link list with occurrence counts.
+- `analysis/link_stats.json` — link statistics.
 - `analysis/template_description_video001.md` — the channel's reused link-dump
   description (video #1), used as the diff baseline.
 - `analysis/COMPOUND.md` — running compound analysis (v0.1, descriptions-only),
   bias-separated: Verified / Channel claim / Inference / Unverified.
+- `analysis/PERIPHERAL_VISION.md` — what the repo can be used for, and what
+  the edges of the data show.
+- `analysis/TRANSCRIPT_ROTATION.md` — the free-tool rotation plan for
+  transcripts, with live-test results.
+
+Not in the repo (tooling, not research): the Python venv and the 464 MB
+Whisper model — they are tools, not sources.
 
 ## License / visibility
 
-Private repository. Not for redistribution. Channel content is quoted for
-research and analysis only.
+Intended as a PRIVATE repository. **Warning: GitHub still reports this repo
+as public (`private: false`) as of 2026-11-26 evening — flip it to private
+in repo Settings before treating anything here as private.** Not for
+redistribution. Channel content is quoted for research and analysis only.

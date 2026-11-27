@@ -1,0 +1,729 @@
+# Links found — Prester John batch 04 (videos n=52–68)
+
+Source: browser.open text fetch, 2026-11-26. Template reference: analysis/template_description_video001.md.
+**Truncated** means the fetched text ends the URL with `...` — the full URL was NOT retrievable; do NOT present a truncated URL as a complete working link.
+**Complete** means the URL appears whole as fetched.
+
+## n=52 — khandrop 2020 | Pt. 51 | Prester John, and the Rise of the Karaite, Persia (Promised Land of Plenty)
+- video_id: `Nh7ZM_8siPU` | duration: 6442 s | url: https://www.youtube.com/watch?v=Nh7ZM_8siPU
+- template_match: False | fetch_status: fetched
+- diff: Not the template: different intro (Dragon Sponsor / CashApp / PayPal), own Featured Links set (Abarim, Daniel, Jewish Encyclopedia etc.), then a SUBSET of the template tail (Dum Diversas, Menasseh, Moorish Treaty, Virginia Health Bulletin, Emerald Tablet, Flat Earth sections). Missing most of the template's top half (GoFundMe intro, Drop Library, Columbus, 1828 Webster, Hyborian map, Henry Brown, Pale Horse, Real History WW, American Nations, Anasazi, Maya, Cuzco, Moorish Divine, Spirit Science). Three embedded video links (Cosmic 432, Divine Imprint Cymatics, Cymatics Experiments) shown as bullets with no URL in fetched text.
+- [complete] `http://432thedrop.com/NewDrop/6510-2/` — Dragon Sponsor on the Wall
+- [complete] `https://cash.app/$432TheDropRadio` — CashApp
+- [complete] `https://www.paypal.me/432thedrop` — Paypal
+- [TRUNCATED] `https://www.abarim-publications.com/D...` — Featured Links
+- [TRUNCATED] `https://www.abarim-publications.com/M...` — Featured Links
+- [TRUNCATED] `http://realhistoryww.com/world_histor...` — Featured Links
+- [TRUNCATED] `https://www.britannica.com/biography/...` — Featured Links
+- [TRUNCATED] `https://en.wikipedia.org/wiki/Daniel_...` — Featured Links
+- [TRUNCATED] `http://www.jewishencyclopedia.com/art...` — Featured Links (1st of 3)
+- [TRUNCATED] `http://gumilevica.kulichki.net/Englis...` — Featured Links
+- [TRUNCATED] `https://upload.wikimedia.org/wikipedi...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=MSM...` — Featured Links
+- [TRUNCATED] `https://www.academia.edu/37434189/Dan...` — Featured Links
+- [TRUNCATED] `https://www.encyclopedia.com/religion...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=NnM...` — Featured Links
+- [TRUNCATED] `https://www.jstor.org/stable/1449971?...` — Featured Links
+- [TRUNCATED] `https://www.britannica.com/topic/Hala...` — Featured Links
+- [TRUNCATED] `http://www.calledoutbelievers.org/wp-...` — Featured Links
+- [TRUNCATED] `https://www.encyclopedia.com/people/p...` — Featured Links
+- [complete] `https://en.wikipedia.org/wiki/Chileab` — Featured Links
+- [TRUNCATED] `http://www.jewishencyclopedia.com/art...` — Featured Links (2nd of 3)
+- [TRUNCATED] `http://ekrembugraekinci.com/makale.as...` — Featured Links
+- [TRUNCATED] `http://www.jewishencyclopedia.com/art...` — Featured Links (3rd of 3)
+- [TRUNCATED] `https://www.chabad.org/library/articl...` — Featured Links
+- [TRUNCATED] `https://itunes.apple.com/app/id132730...` — iPhone (iTunes) app
+- [TRUNCATED] `https://play.google.com/store/apps/de...` — Android (GooglePlayStore) app
+- [TRUNCATED] `https://streaming.radio.co/s96609da25...` — TDR Live Listen (standard)
+- [TRUNCATED] `https://streaming.radio.co/s96609da25...` — TDR Live Listen (mobile)
+- [complete] `http://432thedrop.com/NewDrop/drop-shop/` — Shop The Drop
+- [complete] `https://www.gofundme.com/2q4bwxks` — Drop Nation heading home (GoFundMe)
+- [complete] `http://432thedrop.com/` — Home of Drop Nation
+- [TRUNCATED] `https://serenityhome.wordpress.com/20...` — Dum Diversas Papal Bull 1452
+- [TRUNCATED] `https://books.google.com/books?id=4v5...` — Menasseh Ben Israel and His World PDF
+- [TRUNCATED] `https://moorishnews.wordpress.com/201...` — Moorish Treaty / Transfer of Inheritance
+- [TRUNCATED] `http://piedmontvahistory.org/archives...` — Virginia Health Bulletin to Preserve Racial Integrity
+- [complete] `http://www.gizapyramid.com/Leone1.htm` — Pyramids in 440hz, Kings Chamber research
+- [TRUNCATED] `http://www.crystalinks.com/emerald8bw...` — Emerald Tablet / Thoth links
+- [TRUNCATED] `https://www.digitalcommonwealth.org/s...` — Gleason's Flat Earth Map
+- [TRUNCATED] `https://earth.nullschool.net/#current...` — Azimuthal Equidistant Map Projection / Earth Nullschool
+- [TRUNCATED] `http://www.nasa.gov/centers/dryden/pd...` — NASA documents (flat stationary fixed surface)
+
+## n=53 — khandrop 2020 | Prester John Pt. 52 | The World War, Genghis Khan vs. King David and the Xia Dynasty
+- video_id: `6WpBjxgYius` | duration: 7357 s | url: https://www.youtube.com/watch?v=6WpBjxgYius
+- template_match: False | fetch_status: fetched
+- diff: Not the template: CashApp/PayPal intro, own Featured Links set (Classic Drop Library: Hosea 3, Chronologia, Tangut, Mongol, Ong Khan, etc.), then a SUBSET of the template tail (Dum Diversas, Menasseh, Moorish Treaty, Virginia Health Bulletin, Emerald Tablet, Flat Earth) — but here the Cymatics/Flat Earth video links ARE plain YouTube URLs (unlike #52's bullets). Missing most of the template's top half.
+- [complete] `https://cash.app/$432TheDropRadio` — CashApp
+- [complete] `https://www.paypal.me/432thedrop` — Paypal
+- [complete] `https://biblehub.com/jps/hosea/3.htm` — Featured Links (Classic Drop Library)
+- [TRUNCATED] `http://chronologia.org/en/articles/ma...` — Featured Links
+- [TRUNCATED] `http://realhistoryww.com/world_histor...` — Featured Links
+- [TRUNCATED] `https://en.wikipedia.org/wiki/Western...` — Featured Links
+- [TRUNCATED] `https://isaaa.org/kc/inforesources/pu...` — Featured Links
+- [TRUNCATED] `https://en.wikipedia.org/wiki/Tangut_...` — Featured Links
+- [TRUNCATED] `https://upload.wikimedia.org/wikipedi...` — Featured Links
+- [TRUNCATED] `https://en.wikipedia.org/wiki/Mongol_...` — Featured Links
+- [TRUNCATED] `https://amgalant.com/genghis-khan-and...` — Featured Links
+- [complete] `https://en.wikipedia.org/wiki/Chileab` — Featured Links
+- [complete] `https://peoplepill.com/people/ong-khan/` — Featured Links
+- [TRUNCATED] `https://trumpet-call.org/2017/08/15/i...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=MSM...` — Featured Links
+- [TRUNCATED] `https://the-red-thread.net/genealogy/...` — Featured Links
+- [TRUNCATED] `https://www.ancient-hebrew.org/alphab...` — Featured Links
+- [TRUNCATED] `http://432thedrop.com/NewDrop/2018/04...` — Featured Links
+- [TRUNCATED] `https://www.theroot.com/did-a-black-m...` — Featured Links
+- [TRUNCATED] `https://www.jstor.org/stable/201238?s...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=Meo...` — Featured Links
+- [complete] `https://en.wikipedia.org/wiki/Kayseri` — Featured Links
+- [complete] `https://en.wikipedia.org/wiki/Kazakhs` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=sBE...` — Featured Links
+- [TRUNCATED] `http://penelope.uchicago.edu/josephus...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=s4O...` — Featured Links
+- [TRUNCATED] `http://2.bp.blogspot.com/-T0PAwm-NznE...` — Featured Links
+- [TRUNCATED] `https://itunes.apple.com/app/id132730...` — iPhone (iTunes) app
+- [TRUNCATED] `https://play.google.com/store/apps/de...` — Android (GooglePlayStore) app
+- [complete] `http://432thedrop.com/NewDrop/6510-2/` — Sponsor (Dragon on the Wall)
+- [TRUNCATED] `https://streaming.radio.co/s96609da25...` — TDR Live Listen (mobile)
+- [complete] `http://432thedrop.com/NewDrop/drop-shop/` — Shop The Drop
+- [complete] `https://www.gofundme.com/2q4bwxks` — Drop Nation heading home (GoFundMe)
+- [complete] `http://432thedrop.com/` — Home of Drop Nation
+- [TRUNCATED] `https://serenityhome.wordpress.com/20...` — Dum Diversas Papal Bull 1452
+- [TRUNCATED] `https://books.google.com/books?id=4v5...` — Menasseh Ben Israel and His World PDF
+- [TRUNCATED] `https://moorishnews.wordpress.com/201...` — Moorish Treaty / Transfer of Inheritance
+- [TRUNCATED] `http://piedmontvahistory.org/archives...` — Virginia Health Bulletin to Preserve Racial Integrity
+- [complete] `http://www.gizapyramid.com/Leone1.htm` — Pyramids in 440hz, Kings Chamber research
+- [TRUNCATED] `http://www.crystalinks.com/emerald8bw...` — Emerald Tablet / Thoth links
+- [TRUNCATED] `https://www.youtube.com/watch?v=jVATl...` — The Cosmic 432 part 1 (video)
+- [TRUNCATED] `https://www.youtube.com/watch?v=PpQTF...` — Divine Imprint Cymatics and Sacred Geometry Ancient Knowledge (video)
+- [TRUNCATED] `https://www.youtube.com/watch?v=tZ-uz...` — Cymatics Experiments - Harmonics - Sacred Geometry (video)
+- [TRUNCATED] `https://www.youtube.com/watch?v=wzg3r...` — 1000 Year-old Japanese Flat Earth Map (video)
+- [TRUNCATED] `https://www.digitalcommonwealth.org/s...` — Gleason's Flat Earth Map
+- [TRUNCATED] `https://earth.nullschool.net/#current...` — Azimuthal Equidistant Map Projection / Earth Nullschool
+- [TRUNCATED] `http://www.nasa.gov/centers/dryden/pd...` — NASA documents (flat stationary fixed surface)
+
+## n=54 — khandrop 2020 | #53 | Prester John or the Noble Ethiopian | A Romance of Swan Knights & Tangut Kings
+- video_id: `PtmOZ14Xj3Q` | duration: 6348 s | url: https://www.youtube.com/watch?v=PtmOZ14Xj3Q
+- template_match: False | fetch_status: fetched
+- diff: Not the template: Frequency of Learning + CashApp/PayPal intro, own Featured Links set (etymonline, Stolenhistory, Fomenko, Nehemiah 2, Gnosis, etc.), then only the Dum Diversas / Menasseh / Moorish Treaty tail of the template — no Emerald Tablet or Flat Earth sections, no GoFundMe intro block. Contains a bare URL fragment '/ 1600529866647991' (truncated remnant) and one embedded Fomenko video link with no URL shown.
+- [complete] `http://frequencyoflearning.com/` — Frequency of Learning for Homeschoolers
+- [complete] `https://cash.app/$432TheDropRadio` — CashApp
+- [complete] `https://www.paypal.me/432thedrop` — Paypal
+- [TRUNCATED] `https://www.etymonline.com/search?q=r...` — Featured Links
+- [TRUNCATED] `http://webstersdictionary1828.com/Dic...` — Featured Links
+- [TRUNCATED] `https://www.stolenhistory.org/threads...` — Featured Links
+- [TRUNCATED] `https://archive.org/details/ancientmy...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=9hI...` — Featured Links
+- [TRUNCATED] `https://upload.wikimedia.org/wikipedi...` — Featured Links
+- [TRUNCATED] `https://bi.hcpdts.com/reflowable/scro...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=MSM...` — Featured Links
+- [TRUNCATED] `https://en.wikipedia.org/wiki/Mongol_...` — Featured Links
+- [TRUNCATED] `https://michaelruark.blog/2019/11/21/...` — Featured Links
+- [TRUNCATED] `http://www.jasoncolavito.com/blog/rev...` — Featured Links
+- [TRUNCATED] `http://432thedrop.com/NewDrop/wp-cont...` — Featured Links (1st of 2)
+- [TRUNCATED] `http://realhistoryww.com/world_histor...` — Featured Links
+- [TRUNCATED] `http://www.raceandhistory.com/histori...` — Featured Links
+- [TRUNCATED] `/ 1600529866647991` — Featured Links — bare URL fragment as fetched (truncated remnant, no host shown)
+- [TRUNCATED] `http://2.bp.blogspot.com/-T0PAwm-NznE...` — Featured Links
+- [TRUNCATED] `https://www.theroot.com/did-a-black-m...` — Featured Links
+- [TRUNCATED] `https://www.jaks.sk/dokumenty/fomenko...` — Featured Links
+- [TRUNCATED] `http://chronologia.org/en/nch6_1_bibl...` — Featured Links
+- [TRUNCATED] `https://en.wikipedia.org/wiki/Robert_...` — Featured Links
+- [TRUNCATED] `http://archive.is/iq2QO#selection-531...` — Featured Links
+- [complete] `https://biblehub.com/jps/nehemiah/2.htm` — Featured Links
+- [TRUNCATED] `https://conspiracy-cafe.com/apps/blog...` — Featured Links
+- [complete] `http://gnosis.org/naghamm/silvanus.html` — Featured Links
+- [TRUNCATED] `http://432thedrop.com/NewDrop/wp-cont...` — Featured Links (2nd of 2)
+- [TRUNCATED] `https://www.chabad.org/blogs/blog_cdo...` — Featured Links
+- [TRUNCATED] `https://www.google.com/search?q=rimon...` — Featured Links
+- [TRUNCATED] `https://trumpet-call.org/2017/08/15/i...` — Featured Links (continued)
+- [complete] `https://peoplepill.com/people/ong-khan/` — Featured Links
+- [TRUNCATED] `https://www.jstor.org/stable/201238?s...` — Featured Links
+- [TRUNCATED] `https://www.healthline.com/health/mon...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=Meo...` — Featured Links
+- [TRUNCATED] `https://openresearch-repository.anu.e...` — Featured Links
+- [TRUNCATED] `http://www.vexillumjournal.org/wp-con...` — Featured Links
+- [TRUNCATED] `http://chronologia.org/en/seven5/empi...` — Featured Links
+- [TRUNCATED] `http://chronologia.org/en/articles/ma...` — Featured Links
+- [TRUNCATED] `https://itunes.apple.com/app/id132730...` — iPhone (iTunes) app
+- [TRUNCATED] `https://play.google.com/store/apps/de...` — Android (GooglePlayStore) app
+- [complete] `http://432thedrop.com/NewDrop/6510-2/` — Sponsor (Dragon on the Wall)
+- [TRUNCATED] `https://streaming.radio.co/s96609da25...` — TDR Live Listen (mobile)
+- [complete] `http://432thedrop.com/NewDrop/drop-shop/` — Shop The Drop
+- [complete] `https://www.gofundme.com/2q4bwxks` — Drop Nation heading home (GoFundMe)
+- [complete] `http://432thedrop.com/` — Home of Drop Nation
+- [TRUNCATED] `https://serenityhome.wordpress.com/20...` — Dum Diversas Papal Bull 1452
+- [TRUNCATED] `https://books.google.com/books?id=4v5...` — Menasseh Ben Israel and His World PDF
+- [TRUNCATED] `https://moorishnews.wordpress.com/201...` — Moorish Treaty / Transfer of Inheritance
+
+## n=55 — khandrop 2020 | #54 | Prester John, or the Noble Ethiopian | ELIJAH "John The Baptist" King of Kings
+- video_id: `oqFJF6uLsOI` | duration: 8126 s | url: https://www.youtube.com/watch?v=oqFJF6uLsOI
+- template_match: None | fetch_status: fetch_failed
+- diff: FETCH FAILED: two browser.open attempts (2026-11-27) both returned only the generic YouTube placeholder text ('Enjoy the videos and music you love...') with an empty title — no description was retrievable. Not counted as a template match.
+- (no links retrieved)
+
+## n=56 — khandrop 2020 | #55 | Prester John or the Noble Ethiopian | Amazon High Queens & Rajadhiraja Jadaron
+- video_id: `4uzIin943Z8` | duration: 10606 s | url: https://www.youtube.com/watch?v=4uzIin943Z8
+- template_match: False | fetch_status: fetched
+- diff: Not the template: short CashApp/PayPal + Frequency of Learning intro, own Featured Links set (Voynich, Amazons, Ossetians, Geni Exilarch/Djadaron/Rajadhiraja, Fomenko, etc.), standard 432 outro + sponsor/app/radio links. No template link-dump sections at all. One embedded Fomenko video link with no URL shown.
+- [complete] `https://cash.app/$432TheDropRadio` — CashApp
+- [complete] `https://www.paypal.me/432thedrop` — Paypal
+- [complete] `http://frequencyoflearning.com/` — Frequency of Learning for Homeschoolers
+- [TRUNCATED] `https://eliyahuproject.blogspot.com/2...` — Featured Links
+- [TRUNCATED] `https://archive.org/details/TheVoynic...` — Featured Links
+- [TRUNCATED] `https://www.bibliotecapleyades.net/ci...` — Featured Links
+- [TRUNCATED] `http://432thedrop.com/NewDrop/2017/11...` — Featured Links
+- [complete] `https://en.wikipedia.org/wiki/Ossetians` — Featured Links
+- [complete] `https://en.wikipedia.org/wiki/Amazons` — Featured Links
+- [TRUNCATED] `https://www.google.com/search?rlz=1CA...` — Featured Links
+- [TRUNCATED] `https://www.britannica.com/topic/Pres...` — Featured Links
+- [TRUNCATED] `https://the-red-thread.net/genealogy/...` — Featured Links
+- [TRUNCATED] `http://432thedrop.com/uploads/3/5/3/3...` — Featured Links
+- [TRUNCATED] `http://432thedrop.com/NewDrop/2017/08...` — Featured Links (continued)
+- [TRUNCATED] `https://www.citizensoversightmaryland...` — Featured Links
+- [TRUNCATED] `https://archive.org/details/ancientmy...` — Featured Links
+- [TRUNCATED] `https://www.geni.com/people/Exilarch-...` — Featured Links
+- [TRUNCATED] `https://www.geni.com/people/Djadaron-...` — Featured Links
+- [TRUNCATED] `https://www.geni.com/people/Rajadhira...` — Featured Links
+- [TRUNCATED] `http://chronologia.org/en/seven5/empi...` — Featured Links
+- [TRUNCATED] `https://www.theroot.com/did-a-black-m...` — Featured Links
+- [TRUNCATED] `http://432thedrop.com/NewDrop/wp-cont...` — Featured Links
+- [TRUNCATED] `https://michaelruark.blog/2019/11/21/...` — Featured Links
+- [complete] `http://432thedrop.com/NewDrop/6510-2/` — TDR Sponsor
+- [TRUNCATED] `https://itunes.apple.com/app/id132730...` — iPhone (iTunes) app
+- [TRUNCATED] `https://play.google.com/store/apps/de...` — Android (GooglePlayStore) app
+- [TRUNCATED] `https://streaming.radio.co/s96609da25...` — TDR Live Listen (standard)
+- [TRUNCATED] `https://streaming.radio.co/s96609da25...` — TDR Live Listen (mobile)
+
+## n=57 — khandrop 2020 | #56 | Prester John, or the Noble Ethiopian | Antarctica Khans of Rubani, Gadi & Mani
+- video_id: `Ld6Yck9wLaw` | duration: 11377 s | url: https://www.youtube.com/watch?v=Ld6Yck9wLaw
+- template_match: False | fetch_status: fetched
+- diff: Not the template: short CashApp/PayPal + Frequency of Learning intro, own Featured Links set (zoom-maps, IFLScience, Vintage News, Geni David/Judah/Prince-John, Tamil people, Voynich, Amazons, etc. — largely overlapping #56's set with new Antarctica links). No template link-dump sections. Two embedded video links with no URL shown (Fomenko; Chinese Tartarie - 1729).
+- [complete] `https://cash.app/$432TheDropRadio` — CashApp
+- [complete] `https://www.paypal.me/432thedrop` — Paypal
+- [complete] `http://frequencyoflearning.com/` — Frequency of Learning for Homeschoolers
+- [TRUNCATED] `http://zoom-maps.com/page/south-ameri...` — Featured Links
+- [TRUNCATED] `https://www.iflscience.com/editors-bl...` — Featured Links
+- [TRUNCATED] `https://www.thevintagenews.com/2018/0...` — Featured Links
+- [TRUNCATED] `http://432thedrop.com/NewDrop/2017/10...` — Featured Links
+- [TRUNCATED] `https://upload.wikimedia.org/wikipedi...` — Featured Links
+- [TRUNCATED] `http://webstersdictionary1828.com/Dic...` — Featured Links
+- [TRUNCATED] `http://chronologia.org/en/seven5/empi...` — Featured Links (1st of 2)
+- [TRUNCATED] `https://www.geni.com/people/David-I-D...` — Featured Links
+- [TRUNCATED] `https://www.geni.com/people/Judah-I-R...` — Featured Links
+- [TRUNCATED] `https://www.geni.com/people/Prince-Jo...` — Featured Links
+- [complete] `http://wikipedia.nd.ax/wiki/Tamil_people` — Featured Links
+- [TRUNCATED] `https://en.wikipedia.org/wiki/Rajadhi...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=e8o...` — Featured Links
+- [TRUNCATED] `https://eliyahuproject.blogspot.com/2...` — Featured Links
+- [TRUNCATED] `https://archive.org/details/TheVoynic...` — Featured Links
+- [TRUNCATED] `https://www.bibliotecapleyades.net/ci...` — Featured Links
+- [TRUNCATED] `http://432thedrop.com/NewDrop/2017/11...` — Featured Links
+- [complete] `https://en.wikipedia.org/wiki/Ossetians` — Featured Links
+- [complete] `https://en.wikipedia.org/wiki/Amazons` — Featured Links
+- [TRUNCATED] `https://www.google.com/search?rlz=1CA...` — Featured Links
+- [TRUNCATED] `https://www.britannica.com/topic/Pres...` — Featured Links
+- [TRUNCATED] `https://the-red-thread.net/genealogy/...` — Featured Links
+- [TRUNCATED] `http://432thedrop.com/uploads/3/5/3/3...` — Featured Links
+- [TRUNCATED] `http://432thedrop.com/NewDrop/2017/08...` — Featured Links (continued)
+- [TRUNCATED] `https://www.citizensoversightmaryland...` — Featured Links
+- [TRUNCATED] `https://archive.org/details/ancientmy...` — Featured Links
+- [TRUNCATED] `https://www.geni.com/people/Exilarch-...` — Featured Links
+- [TRUNCATED] `https://www.geni.com/people/Djadaron-...` — Featured Links
+- [TRUNCATED] `https://www.geni.com/people/Rajadhira...` — Featured Links
+- [TRUNCATED] `http://chronologia.org/en/seven5/empi...` — Featured Links (2nd of 2)
+- [TRUNCATED] `https://www.theroot.com/did-a-black-m...` — Featured Links
+- [TRUNCATED] `http://432thedrop.com/NewDrop/wp-cont...` — Featured Links
+- [TRUNCATED] `https://michaelruark.blog/2019/11/21/...` — Featured Links
+- [complete] `http://432thedrop.com/NewDrop/6510-2/` — TDR Sponsor
+- [TRUNCATED] `https://itunes.apple.com/app/id132730...` — iPhone (iTunes) app
+- [TRUNCATED] `https://play.google.com/store/apps/de...` — Android (GooglePlayStore) app
+- [TRUNCATED] `https://streaming.radio.co/s96609da25...` — TDR Live Listen (standard)
+- [TRUNCATED] `https://streaming.radio.co/s96609da25...` — TDR Live Listen (mobile)
+
+## n=58 — khandrop 2020 | Prester John #57 | Path of the Emerald Staff, Tribes of Moses Beyond the Sambatyon
+- video_id: `oUJt2Dgy-Ps` | duration: 12430 s | url: https://www.youtube.com/watch?v=oUJt2Dgy-Ps
+- template_match: False | fetch_status: fetched
+- diff: Not the template: Etha Pack #1 $30 order block (CashApp / PayPal.me2 / Tribe UP Form) + sponsor link, own Featured Links set (d-nb.info Sambatyon, Silk Road, Kaffir, Hindu Kush, Graham Hancock, Hosea 3, etc.). No template link-dump sections.
+- [complete] `https://cash.app/$432TheDropRadio` — Order Etha Pack #1: $30 (CashApp)
+- [TRUNCATED] `https://www.paypal.com/paypalme2/432t...` — Order Etha Pack #1 (PayPal)
+- [TRUNCATED] `https://mailchi.mp/432thedrop/tribe-u...` — Tribe UP Form / Shabata Survey #1
+- [complete] `http://432thedrop.com/NewDrop/6510-2/` — Sponsor / Dragon on the Wall
+- [complete] `https://d-nb.info/1122347901/34` — Featured Links
+- [TRUNCATED] `https://upload.wikimedia.org/wikipedi...` — Featured Links (1st of 2)
+- [TRUNCATED] `https://books.google.com/books?id=VRS...` — Featured Links
+- [TRUNCATED] `http://432thedrop.com/uploads/3/5/3/3...` — Featured Links
+- [TRUNCATED] `https://www.britannica.com/topic/Samb...` — Featured Links
+- [TRUNCATED] `https://d1wqtxts1xzle7.cloudfront.net...` — Featured Links
+- [TRUNCATED] `https://www.jstor.org/stable/1450216?...` — Featured Links
+- [TRUNCATED] `https://depts.washington.edu/silkroad...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=1jT...` — Featured Links
+- [TRUNCATED] `https://www.infolink-islam.de/Authors...` — Featured Links
+- [TRUNCATED] `https://en.wikipedia.org/wiki/Kaffir_...)` — Featured Links (as fetched, ends '...)')
+- [TRUNCATED] `https://www.britannica.com/place/Hind...` — Featured Links
+- [TRUNCATED] `https://www.holybooks.com/wp-content/...` — Featured Links
+- [TRUNCATED] `https://www.etymonline.com/search?q=a...` — Featured Links
+- [TRUNCATED] `https://www.theroot.com/did-a-black-m...` — Featured Links
+- [TRUNCATED] `https://en.wikipedia.org/wiki/Aram,_s...` — Featured Links
+- [TRUNCATED] `http://penelope.uchicago.edu/josephus...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=s4O...` — Featured Links
+- [TRUNCATED] `http://grahamhancock.com/phorum/read....` — Featured Links (1st of 2)
+- [TRUNCATED] `http://grahamhancock.com/phorum/read....` — Featured Links (2nd of 2)
+- [TRUNCATED] `https://publicdomainreview.org/essay/...` — Featured Links
+- [TRUNCATED] `https://en.wikipedia.org/wiki/File:Ge...` — Featured Links
+- [complete] `https://biblehub.com/genesis/10-23.htm` — Featured Links
+- [TRUNCATED] `https://www.biblestudytools.com/genes...` — Featured Links
+- [TRUNCATED] `https://upload.wikimedia.org/wikipedi...` — Featured Links (2nd of 2)
+- [complete] `https://biblehub.com/jps/hosea/3.htm` — Featured Links
+- [TRUNCATED] `http://webstersdictionary1828.com/Dic...` — Featured Links
+
+## n=59 — khandrop 2020 | Prester John #58 | Hindu Kush Ethiopian Kofar-al-Turak Kinite Guardians of the GRAIL
+- video_id: `ZCKaPwnDxpc` | duration: 11951 s | url: https://www.youtube.com/watch?v=ZCKaPwnDxpc
+- template_match: False | fetch_status: fetched
+- diff: Not the template: Etha Pack #1 $30 / Prester Pack #1 $60 order block + Tribe UP Form + sponsor link, own Featured Links set (longest in batch: theology101, Jewish Virtual Library, Camelot4Colors, web.archive.org, ERIC, Marvel/Prester John fandom, etc., plus the full #58 Sambatyon set repeated after it). Contains a bare URL fragment '/ 637963103443392812'. No template link-dump sections.
+- [complete] `https://cash.app/$432TheDropRadio` — Order Etha Pack #1 / Prester Pack #1 (CashApp)
+- [TRUNCATED] `https://www.paypal.com/paypalme2/432t...` — Order Etha Pack #1 / Prester Pack #1 (PayPal)
+- [TRUNCATED] `https://mailchi.mp/432thedrop/tribe-u...` — Tribe UP Form / Shabata Survey #1
+- [complete] `http://432thedrop.com/NewDrop/6510-2/` — Sponsor / Dragon on the Wall
+- [TRUNCATED] `http://432thedrop.com/NewDrop/wp-cont...` — Featured Links
+- [TRUNCATED] `https://www.infolink-islam.de/Authors...` — Featured Links (1st of 2)
+- [complete] `http://theology101.org/afr/we/we17.htm` — Featured Links
+- [TRUNCATED] `https://www.jewishvirtuallibrary.org/...` — Featured Links
+- [TRUNCATED] `http://www.jewishencyclopedia.com/art...` — Featured Links
+- [TRUNCATED] `https://www.britannica.com/topic/Rech...` — Featured Links
+- [TRUNCATED] `/ 637963103443392812` — Featured Links — bare URL fragment as fetched (truncated remnant, no host shown)
+- [TRUNCATED] `https://blackcentraleurope.com/source...` — Featured Links
+- [TRUNCATED] `http://www.camelot4colors.com/whoswho...` — Featured Links
+- [TRUNCATED] `https://www.jstor.org/stable/201238?s...` — Featured Links
+- [TRUNCATED] `https://web.archive.org/web/202005291...` — Featured Links
+- [TRUNCATED] `https://files.eric.ed.gov/fulltext/ED...` — Featured Links
+- [TRUNCATED] `https://www.etymonline.com/search?q=r...` — Featured Links
+- [TRUNCATED] `https://indianajones.fandom.com/wiki/...` — Featured Links
+- [TRUNCATED] `https://www.bibliotecapleyades.net/so...` — Featured Links
+- [TRUNCATED] `https://marvel.fandom.com/wiki/Preste...)` — Featured Links (as fetched, ends '...)')
+- [TRUNCATED] `https://www.thewrap.com/marco-polo-wh...` — Featured Links
+- [complete] `https://d-nb.info/1122347901/34` — Featured Links
+- [TRUNCATED] `https://upload.wikimedia.org/wikipedi...` — Featured Links (1st of 2)
+- [TRUNCATED] `https://books.google.com/books?id=VRS...` — Featured Links
+- [TRUNCATED] `http://432thedrop.com/uploads/3/5/3/3...` — Featured Links
+- [TRUNCATED] `https://www.britannica.com/topic/Samb...` — Featured Links
+- [TRUNCATED] `https://d1wqtxts1xzle7.cloudfront.net...` — Featured Links
+- [TRUNCATED] `https://www.jstor.org/stable/1450216?...` — Featured Links
+- [TRUNCATED] `https://depts.washington.edu/silkroad...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=1jT...` — Featured Links
+- [TRUNCATED] `https://www.infolink-islam.de/Authors...` — Featured Links (2nd of 2)
+- [TRUNCATED] `https://en.wikipedia.org/wiki/Kaffir_...)` — Featured Links (as fetched, ends '...)')
+- [TRUNCATED] `https://www.britannica.com/place/Hind...` — Featured Links
+- [TRUNCATED] `https://www.holybooks.com/wp-content/...` — Featured Links
+- [TRUNCATED] `https://www.etymonline.com/search?q=a...` — Featured Links
+- [TRUNCATED] `https://www.theroot.com/did-a-black-m...` — Featured Links
+- [TRUNCATED] `https://en.wikipedia.org/wiki/Aram,_s...` — Featured Links
+- [TRUNCATED] `http://penelope.uchicago.edu/josephus...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=s4O...` — Featured Links
+- [TRUNCATED] `http://grahamhancock.com/phorum/read....` — Featured Links (1st of 2)
+- [TRUNCATED] `http://grahamhancock.com/phorum/read....` — Featured Links (2nd of 2)
+- [TRUNCATED] `https://publicdomainreview.org/essay/...` — Featured Links
+- [TRUNCATED] `https://en.wikipedia.org/wiki/File:Ge...` — Featured Links
+- [complete] `https://biblehub.com/genesis/10-23.htm` — Featured Links
+- [TRUNCATED] `https://www.biblestudytools.com/genes...` — Featured Links
+- [TRUNCATED] `https://upload.wikimedia.org/wikipedi...` — Featured Links (2nd of 2)
+- [complete] `https://biblehub.com/jps/hosea/3.htm` — Featured Links
+- [TRUNCATED] `http://webstersdictionary1828.com/Dic...` — Featured Links
+
+## n=60 — khandrop 2020 | #59 | Prester John, or The Noble Ethiopian | Kush, Kash, Ashur, & Nimrod the Kassite
+- video_id: `vthTNWjK6sA` | duration: 13227 s | url: https://www.youtube.com/watch?v=vthTNWjK6sA
+- template_match: False | fetch_status: fetched
+- diff: Not the template: Etha Pack #1 $30 / Prester Pack #1 $60 order block + Tribe UP Form + sponsor link, own Featured Links set (Ashur, Nimrod, Havilah, Karaite, Geni Kileab/Solomon, AlternateHistory, etc.). One embedded Fomenko video link with no URL shown. No template link-dump sections.
+- [complete] `https://cash.app/$432TheDropRadio` — Order Etha Pack #1 / Prester Pack #1 (CashApp)
+- [TRUNCATED] `https://www.paypal.com/paypalme2/432t...` — Order Etha Pack #1 / Prester Pack #1 (PayPal)
+- [TRUNCATED] `https://mailchi.mp/432thedrop/tribe-u...` — Tribe UP Form / Shabata Survey #1
+- [complete] `http://432thedrop.com/NewDrop/6510-2/` — Sponsor / Dragon on the Wall
+- [TRUNCATED] `https://www.journals.uchicago.edu/doi...` — Featured Links
+- [TRUNCATED] `http://lellimecnar.blogspot.com/2010/...` — Featured Links
+- [complete] `https://en.wikipedia.org/wiki/Ashur` — Featured Links
+- [complete] `https://en.wikipedia.org/wiki/Nimrod` — Featured Links
+- [complete] `https://en.wikipedia.org/wiki/Havilah` — Featured Links
+- [TRUNCATED] `http://www.jewishencyclopedia.com/art...` — Featured Links
+- [TRUNCATED] `https://www.myheritage.com/names/azur...` — Featured Links
+- [complete] `https://religion.wikia.org/wiki/Ladino` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=Isp...` — Featured Links
+- [TRUNCATED] `https://en.wikipedia.org/wiki/Shadrac...` — Featured Links
+- [complete] `https://en.wikipedia.org/wiki/Chileab` — Featured Links
+- [TRUNCATED] `https://en.wikipedia.org/wiki/Karaite...` — Featured Links
+- [TRUNCATED] `https://en.wikipedia.org/wiki/Daniel_...` — Featured Links
+- [TRUNCATED] `https://pdfs.semanticscholar.org/b73a...` — Featured Links
+- [TRUNCATED] `https://www.geni.com/people/Kileab-Da...` — Featured Links
+- [TRUNCATED] `https://www.britannica.com/biography/...` — Featured Links
+- [TRUNCATED] `https://www.geni.com/people/Solomon-I...` — Featured Links (continued)
+- [TRUNCATED] `https://www.geni.com/people/Princess-...` — Featured Links
+- [TRUNCATED] `https://www.geni.com/people/At-on-Kin...` — Featured Links
+- [TRUNCATED] `https://eliyahuproject.blogspot.com/2...` — Featured Links
+- [TRUNCATED] `https://en.wikipedia.org/wiki/History...` — Featured Links
+- [TRUNCATED] `https://www.geni.com/people/Exilarch-...` — Featured Links
+- [TRUNCATED] `https://www.alternatehistory.com/foru...` — Featured Links
+- [TRUNCATED] `http://432thedrop.com/NewDrop/wp-cont...` — Featured Links
+
+## n=61 — khandrop 2020 | Pt. 60 | Prester John, or The Noble Ethiopian | "Break His Yoke From Off Your Neck"
+- video_id: `r7PDZArmusM` | duration: 11610 s | url: https://www.youtube.com/watch?v=r7PDZArmusM
+- template_match: False | fetch_status: fetched
+- diff: Not the template: short 'PJ 60' order block (Etha Gold Prester Pak #1 $60, Etha Pak #1 $30, Etha Band #1 $30, CashApp/PayPal.me2, Music@432thedrop.com), small Featured Links set (432thedrop uploads, theroot, JSTOR 201238, Google Books s4O, blogspot, Webster 1828, BibleHub Jeremiah/Joshua/Hosea, BLB Classic), Tribe UP Form + sponsor link. No template link-dump sections.
+- [complete] `https://cash.app/$432TheDropRadio` — Etha Gold Prester Pak #1: $60 (CashApp)
+- [TRUNCATED] `https://www.paypal.com/paypalme2/432t...` — Etha Pak #1 / Etha Band #1 (PayPal)
+- [TRUNCATED] `http://432thedrop.com/uploads/3/5/3/3...` — Featured Links
+- [TRUNCATED] `https://www.theroot.com/did-a-black-m...` — Featured Links
+- [TRUNCATED] `https://www.jstor.org/stable/201238?s...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=s4O...` — Featured Links
+- [TRUNCATED] `http://2.bp.blogspot.com/-T0PAwm-NznE...` — Featured Links
+- [TRUNCATED] `http://webstersdictionary1828.com/Dic...` — Featured Links
+- [complete] `https://biblehub.com/jps/jeremiah/30.htm` — Featured Links
+- [complete] `https://biblehub.com/jps/joshua/1.htm` — Featured Links
+- [complete] `https://biblehub.com/jps/hosea/3.htm` — Featured Links
+- [TRUNCATED] `http://www.blbclassic.org/Bible.cfm?b...` — Featured Links
+- [TRUNCATED] `https://mailchi.mp/432thedrop/tribe-u...` — Tribe UP Form / Shabata Survey #1
+- [complete] `http://432thedrop.com/NewDrop/6510-2/` — Sponsor / Dragon on the Wall
+
+## n=62 — khandrop 2020 | Prester John #61 [DA BONUS] Animated Suspension of the Magi | Imagination of a Child
+- video_id: `PUZT8SqM-vE` | duration: 6375 s | url: https://www.youtube.com/watch?v=PUZT8SqM-vE
+- template_match: False | fetch_status: fetched
+- diff: Not the template: opens with ancientherballovesong.com promo, Prester Pak #1 $60 / Etha Pak #1 $30 / Etha Band #1 $30 order block (CashApp/PayPal.me2, Music@432thedrop.com), own Featured Links set (Marvunapp, Marvel comics/fandom Prester John, Mesoweb, Supernatural/GURPS fandom, plus the small #61 BibleHub set), Tribe UP Form + sponsor link. No template link-dump sections.
+- [complete] `https://ancientherballovesong.com/` — Ahchwa Mz Dee promo
+- [complete] `https://cash.app/$432TheDropRadio` — Prester Pak #1: $60 (CashApp)
+- [TRUNCATED] `https://www.paypal.com/paypalme2/432t...` — Etha Pak #1 / Etha Band #1 (PayPal)
+- [TRUNCATED] `http://www.marvunapp.com/Appendix/ear...` — Featured Links
+- [TRUNCATED] `https://www.theroot.com/did-a-black-m...` — Featured Links (1st of 2)
+- [TRUNCATED] `https://www.google.com/search?q=prest...` — Featured Links
+- [TRUNCATED] `http://www.marvunapp.com/Appendix/pre...` — Featured Links
+- [TRUNCATED] `https://www.marvel.com/comics/issue/1...` — Featured Links
+- [TRUNCATED] `http://www.mesoweb.com/publications/C...` — Featured Links
+- [TRUNCATED] `https://marvel.fandom.com/wiki/Preste...)` — Featured Links (as fetched, ends '...)')
+- [TRUNCATED] `https://upload.wikimedia.org/wikipedi...` — Featured Links
+- [TRUNCATED] `https://supernatural.fandom.com/wiki/...` — Featured Links
+- [complete] `https://gurps.fandom.com/wiki/Mandeville` — Featured Links
+- [TRUNCATED] `http://432thedrop.com/uploads/3/5/3/3...` — Featured Links
+- [TRUNCATED] `https://www.theroot.com/did-a-black-m...` — Featured Links (2nd of 2)
+- [TRUNCATED] `https://www.jstor.org/stable/201238?s...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=s4O...` — Featured Links
+- [TRUNCATED] `http://2.bp.blogspot.com/-T0PAwm-NznE...` — Featured Links
+- [TRUNCATED] `http://webstersdictionary1828.com/Dic...` — Featured Links
+- [complete] `https://biblehub.com/jps/jeremiah/30.htm` — Featured Links
+- [complete] `https://biblehub.com/jps/joshua/1.htm` — Featured Links
+- [complete] `https://biblehub.com/jps/hosea/3.htm` — Featured Links
+- [TRUNCATED] `http://www.blbclassic.org/Bible.cfm?b...` — Featured Links
+- [TRUNCATED] `https://mailchi.mp/432thedrop/tribe-u...` — Tribe UP Form / Shabata Survey #1
+- [complete] `http://432thedrop.com/NewDrop/6510-2/` — Sponsor / Dragon on the Wall
+
+## n=63 — khandrop 2020 | Prester John #62 | A Deified "Phoenician Naga King" Kuvera (Quivira), Kheeber, HEBER
+- video_id: `oIPiupaTLAk` | duration: 10419 s | url: https://www.youtube.com/watch?v=oIPiupaTLAk
+- template_match: False | fetch_status: fetched
+- diff: Not the template: description is ONLY a Featured Links list (Hosea 3, Google Books VHc, NLR expositions map, Trumpet-Call, Stolenhistory, Timeless Myths, Sakshizion, Ancient Origins, Chabad, JSTOR 201238, Webster 1828 x2, Isaiah 29, Grace in Torah, Blue Letter Bible, Etymonline Utah, Bible Atlas Arnon) plus 'Halal HaWah'. No intro, no sponsor, no outro, no template sections.
+- [complete] `https://biblehub.com/jps/hosea/3.htm` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=VHc...` — Featured Links
+- [TRUNCATED] `http://expositions.nlr.ru/eng/ex_map/...` — Featured Links
+- [TRUNCATED] `https://trumpet-call.org/2017/08/15/i...` — Featured Links
+- [TRUNCATED] `http://neverfearknowledge.com/wp-cont...` — Featured Links
+- [TRUNCATED] `https://stolenhistory.net/threads/con...` — Featured Links
+- [TRUNCATED] `https://www.timelessmyths.com/mirrors...` — Featured Links
+- [TRUNCATED] `https://sakshizion.com/?tag=queen-of-...` — Featured Links
+- [TRUNCATED] `https://www.ancient-origins.net/artif...` — Featured Links
+- [TRUNCATED] `https://www.ancient-hebrew.org/alphab...` — Featured Links
+- [TRUNCATED] `https://www.chabad.org/blogs/blog_cdo...` — Featured Links
+- [TRUNCATED] `https://upload.wikimedia.org/wikipedi...` — Featured Links
+- [TRUNCATED] `https://www.jstor.org/stable/201238?s...` — Featured Links
+- [TRUNCATED] `http://webstersdictionary1828.com/Dic...` — Featured Links (1st of 2)
+- [TRUNCATED] `http://webstersdictionary1828.com/Dic...` — Featured Links (2nd of 2)
+- [complete] `https://biblehub.com/ojb/isaiah/29.htm` — Featured Links
+- [TRUNCATED] `https://graceintorah.net/2018/09/01/a...` — Featured Links
+- [TRUNCATED] `https://www.blueletterbible.org/lang/...` — Featured Links
+- [complete] `https://www.etymonline.com/search?q=utah` — Featured Links
+- [complete] `https://bibleatlas.org/arnon.htm` — Featured Links
+
+## n=64 — khandrop 2020 | Prester John #63 | Adam's 1st Wife Sheba (Lilith) Mother of Dragons & Nebuchadnezzar
+- video_id: `0gXtnwc3iug` | duration: 10656 s | url: https://www.youtube.com/watch?v=0gXtnwc3iug
+- template_match: False | fetch_status: fetched
+- diff: Not the template: one-line opener 'Keep the Code! We poppin' off!! Halal HaWah' then ONLY a long Featured Links list (Cepuckett, Hosea 3, Nulll-Void, Texas History, Queen of Sheba, Balsam, Geni, Eliahu Project, etc. — largely the same set #65 reuses). Contains a bare URL fragment '/ balsam-for-priests-kings-and-everyday-people'. No sponsor, outro, or template sections.
+- [TRUNCATED] `https://cepuckett.com/inventory/index...` — Featured Links (1st of 2)
+- [complete] `https://biblehub.com/jps/hosea/3.htm` — Featured Links
+- [TRUNCATED] `http://neverfearknowledge.com/wp-cont...` — Featured Links
+- [TRUNCATED] `http://nulll-void.com/games/wiki/doku...` — Featured Links (1st of 2)
+- [TRUNCATED] `https://nulll-void.com/games/wiki/dok...` — Featured Links (2nd of 2)
+- [TRUNCATED] `http://www.archipelago-of-strategy-ga...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=sjD...` — Featured Links
+- [TRUNCATED] `http://archive.nswiki.org/index.php?t...` — Featured Links
+- [TRUNCATED] `https://atalia.fandom.com/wiki/Atalia...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=4Lw...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=tol...` — Featured Links
+- [TRUNCATED] `https://texashistory.unt.edu/ark:/675...` — Featured Links (1st of 2)
+- [TRUNCATED] `https://texashistory.unt.edu/ark:/675...` — Featured Links (2nd of 2)
+- [TRUNCATED] `https://www.jstor.org/stable/201238?s...` — Featured Links
+- [TRUNCATED] `https://content.lib.washington.edu/ma....` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=zel...` — Featured Links
+- [TRUNCATED] `https://en.wikipedia.org/wiki/Tohono_...` — Featured Links
+- [TRUNCATED] `https://en.wikipedia.org/wiki/O%CA%BC...` — Featured Links
+- [TRUNCATED] `https://commons.wikimedia.org/wiki/Fi...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=-fC...` — Featured Links
+- [TRUNCATED] `https://sacredmysticaljourneys.com/th...` — Featured Links
+- [TRUNCATED] `https://uswildflowers.com/detail.php?...` — Featured Links
+- [complete] `https://www.britannica.com/topic/Judaism` — Featured Links
+- [TRUNCATED] `https://en.wikipedia.org/wiki/Queen_o...` — Featured Links
+- [TRUNCATED] `https://www.timelessmyths.com/mirrors...` — Featured Links
+- [TRUNCATED] `https://www.heyalma.com/the-black-jew...` — Featured Links
+- [complete] `https://en.wikipedia.org/wiki/Balsam` — Featured Links
+- [TRUNCATED] `https://www.jstor.org/stable/24619141...` — Featured Links
+- [TRUNCATED] `https://www.britannica.com/topic/ogha...` — Featured Links
+- [TRUNCATED] `https://s3.amazonaws.com/arena-attach...` — Featured Links
+- [TRUNCATED] `https://www.geni.com/people/%CA%BF%C4...` — Featured Links
+- [TRUNCATED] `http://webstersdictionary1828.com/Dic...` — Featured Links
+- [TRUNCATED] `http://www.jewishencyclopedia.com/art...` — Featured Links
+- [TRUNCATED] `https://www.geni.com/people/Hanan-Jew...` — Featured Links
+- [TRUNCATED] `https://eliyahuproject.blogspot.com/2...` — Featured Links (1st of 2)
+- [TRUNCATED] `https://eliyahuproject.blogspot.com/2...` — Featured Links (2nd of 2)
+- [complete] `https://en.wikipedia.org/wiki/Afghana` — Featured Links
+- [complete] `https://biblehub.com/jps/psalms/74.htm` — Featured Links
+- [TRUNCATED] `/ balsam-for-priests-kings-and-everyday-people` — Featured Links — bare URL path fragment as fetched (truncated remnant, no host shown)
+- [TRUNCATED] `https://www.britannica.com/place/Moun...` — Featured Links
+- [complete] `https://bibleatlas.org/arnon.htm` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=VHc...` — Featured Links
+- [complete] `https://www.etymonline.com/search?q=utah` — Featured Links
+- [TRUNCATED] `https://upload.wikimedia.org/wikipedi...` — Featured Links
+- [TRUNCATED] `https://www.chabad.org/blogs/blog_cdo...` — Featured Links
+- [TRUNCATED] `https://www.ancient-origins.net/artif...` — Featured Links
+- [TRUNCATED] `https://stolenhistory.net/threads/con...` — Featured Links
+- [TRUNCATED] `http://expositions.nlr.ru/eng/ex_map/...` — Featured Links
+- [TRUNCATED] `https://cepuckett.com/inventory/index...` — Featured Links (2nd of 2)
+- [TRUNCATED] `https://trumpet-call.org/2017/08/15/i...` — Featured Links
+
+## n=65 — khandrop 2020 | Prester John #64 | Queen of Heaven, Reine de Saba "Marking Cakes With Her Image"
+- video_id: `xrHSgSncWV8` | duration: 10592 s | url: https://www.youtube.com/watch?v=xrHSgSncWV8
+- template_match: False | fetch_status: fetched
+- diff: Not the template: 'Most High Ova Everything! #MHOE / Halal HaWah' opener then ONLY a long Featured Links list (Jewish Encyclopedia, Geographicus, Daniel 4, Keturah, Karaite Press, Geni Chileab, UPenn online books, then the same Cepuckett/Nulll-Void/Texas History/Queen of Sheba set as #64). One embedded video link ('Parallel Timelines in History') with no URL shown. No sponsor, outro, or template sections.
+- [TRUNCATED] `http://www.jewishencyclopedia.com/art...` — Featured Links
+- [TRUNCATED] `https://www.geographicus.com/P/Antiqu...` — Featured Links
+- [complete] `https://biblehub.com/jps/daniel/4.htm` — Featured Links
+- [TRUNCATED] `https://www.definitions.net/definitio...` — Featured Links
+- [TRUNCATED] `https://www.hebrewpod101.com/blog/201...` — Featured Links
+- [TRUNCATED] `http://432thedrop.com/uploads/3/5/3/3...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=3R8...` — Featured Links
+- [complete] `https://en.wikipedia.org/wiki/Keturah` — Featured Links
+- [TRUNCATED] `https://www.adathjeshurun.org/uploads...` — Featured Links
+- [complete] `https://biblehub.com/kjv/jeremiah/7.htm` — Featured Links
+- [TRUNCATED] `https://www.jstor.org/stable/40326552...` — Featured Links
+- [TRUNCATED] `https://callingourmothersnames.wordpr...` — Featured Links
+- [TRUNCATED] `https://opensiuc.lib.siu.edu/cgi/view...` — Featured Links
+- [TRUNCATED] `https://en.wikipedia.org/wiki/Daniel_...` — Featured Links
+- [TRUNCATED] `https://www.escholar.manchester.ac.uk...` — Featured Links
+- [TRUNCATED] `https://the-karaite-press.myshopify.c...` — Featured Links
+- [TRUNCATED] `https://www.geni.com/people/Chileab/6...` — Featured Links
+- [complete] `https://en.wikipedia.org/wiki/Chileab` — Featured Links
+- [TRUNCATED] `http://onlinebooks.library.upenn.edu/...` — Featured Links
+- [TRUNCATED] `https://www.ancientportsantiques.com/...` — Featured Links
+- [TRUNCATED] `http://penelope.uchicago.edu/josephus...` — Featured Links (continued)
+- [TRUNCATED] `https://www.bibleodyssey.org/en/passa...` — Featured Links
+- [TRUNCATED] `https://cepuckett.com/inventory/index...` — Featured Links
+- [complete] `https://biblehub.com/jps/hosea/3.htm` — Featured Links
+- [TRUNCATED] `http://neverfearknowledge.com/wp-cont...` — Featured Links
+- [TRUNCATED] `http://nulll-void.com/games/wiki/doku...` — Featured Links
+- [TRUNCATED] `https://nulll-void.com/games/wiki/dok...` — Featured Links
+- [TRUNCATED] `http://www.archipelago-of-strategy-ga...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=sjD...` — Featured Links
+- [TRUNCATED] `http://archive.nswiki.org/index.php?t...` — Featured Links
+- [TRUNCATED] `https://atalia.fandom.com/wiki/Atalia...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=4Lw...` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=tol...` — Featured Links
+- [TRUNCATED] `https://texashistory.unt.edu/ark:/675...` — Featured Links (1st of 2)
+- [TRUNCATED] `https://texashistory.unt.edu/ark:/675...` — Featured Links (2nd of 2)
+- [TRUNCATED] `https://www.jstor.org/stable/201238?s...` — Featured Links
+- [TRUNCATED] `https://content.lib.washington.edu/ma....` — Featured Links
+- [TRUNCATED] `https://books.google.com/books?id=zel...` — Featured Links
+- [TRUNCATED] `https://en.wikipedia.org/wiki/Queen_o...` — Featured Links
+- [TRUNCATED] `https://www.timelessmyths.com/mirrors...` — Featured Links
+- [TRUNCATED] `https://www.heyalma.com/the-black-jew...` — Featured Links
+- [complete] `https://en.wikipedia.org/wiki/Balsam` — Featured Links
+- [TRUNCATED] `https://www.jstor.org/stable/24619141...` — Featured Links
+- [TRUNCATED] `https://s3.amazonaws.com/arena-attach...` — Featured Links
+- [TRUNCATED] `https://www.geni.com/people/%CA%BF%C4...` — Featured Links
+- [TRUNCATED] `https://www.geni.com/people/Hanan-Jew...` — Featured Links
+- [TRUNCATED] `https://eliyahuproject.blogspot.com/2...` — Featured Links (1st of 2)
+- [TRUNCATED] `https://eliyahuproject.blogspot.com/2...` — Featured Links (2nd of 2)
+- [TRUNCATED] `https://books.google.com/books?id=VHc...` — Featured Links
+- [complete] `https://www.etymonline.com/search?q=utah` — Featured Links
+- [TRUNCATED] `https://upload.wikimedia.org/wikipedi...` — Featured Links
+- [TRUNCATED] `https://trumpet-call.org/2017/08/15/i...` — Featured Links
+
+## n=66 — khandrop 2021 | Prester John #65 | Are YOU Living? We Want No Mo' SMOKE with our Creator Halal HAWAH
+- video_id: `IOwHe0RDkmI` | duration: 8207 s | url: https://www.youtube.com/watch?v=IOwHe0RDkmI
+- template_match: False | fetch_status: fetched
+- diff: Not the template: short support-only description — Featured Links moved to the Drop Chatroom (password 1234), CashApp/PayPal donate, ETHA PAK #2 in Drop Shop, Naga in Need Fund (new GoFundMe f/xp6mzv-tex...), Dragon Sponsor, app + radio links. No per-video Featured Links, no template sections.
+- [complete] `http://432thedrop.com/NewDrop/drop-chat/` — Drop Chat (Featured Links now only here, password 1234)
+- [TRUNCATED] `https://www.paypal.com/donate/?cmd=_s...` — Paypal donate
+- [complete] `http://432thedrop.com/NewDrop/drop-shop/` — ORDER ETHA PAK #2 in The Drop Shop
+- [TRUNCATED] `https://www.gofundme.com/f/xp6mzv-tex...` — Naga in Need Fund (GoFundMe)
+- [complete] `http://432thedrop.com/NewDrop/6510-2/` — Dragon Sponsor
+- [TRUNCATED] `https://itunes.apple.com/app/id132730...` — iPhone (iTunes) app
+- [TRUNCATED] `https://play.google.com/store/apps/de...` — Android (GooglePlayStore) app
+- [TRUNCATED] `https://streaming.radio.co/s96609da25...` — TDR Live Listen (standard)
+- [TRUNCATED] `https://streaming.radio.co/s96609da25...` — TDR Live Listen (mobile)
+
+## n=67 — khandrop 2021 | Prester John #66 | Queen Maakhah TAMAR = Bath-Sheba, Wife of DAVID, Daughter of RUS
+- video_id: `aR3WmXwLKb8` | duration: 10949 s | url: https://www.youtube.com/watch?v=aR3WmXwLKb8
+- template_match: False | fetch_status: fetched
+- diff: Not the template: short support-only description, same pattern as #66 — Featured Links in Drop Chatroom (password 1234), CashApp/PayPal donate, ETHA PAKS in Drop Shop, Naga in Need Fund, Dragon Sponsor, app + radio links. No per-video Featured Links, no template sections.
+- [complete] `http://432thedrop.com/NewDrop/drop-chat/` — Drop Chatroom (Featured Links, password 1234)
+- [TRUNCATED] `https://www.paypal.com/donate/?cmd=_s...` — Paypal donate
+- [complete] `http://432thedrop.com/NewDrop/drop-shop/` — Order ETHA PAKS in The Drop Shop
+- [TRUNCATED] `https://www.gofundme.com/f/xp6mzv-tex...` — Naga in Need Fund (GoFundMe)
+- [complete] `http://432thedrop.com/NewDrop/6510-2/` — Dragon Sponsor
+- [TRUNCATED] `https://itunes.apple.com/app/id132730...` — iPhone (iTunes) app
+- [TRUNCATED] `https://play.google.com/store/apps/de...` — Android (GooglePlayStore) app
+- [TRUNCATED] `https://streaming.radio.co/s96609da25...` — TDR Live Listen (standard)
+- [TRUNCATED] `https://streaming.radio.co/s96609da25...` — TDR Live Listen (mobile)
+
+## n=68 — khandrop 2021 | Prester John #67 | Meskh, Meshekh, Mosokh and Hebrew Exilarchs of Georgia & Babylon
+- video_id: `suL2NTBRFTo` | duration: 9251 s | url: https://www.youtube.com/watch?v=suL2NTBRFTo
+- template_match: False | fetch_status: fetched
+- diff: Not the template: short support-only description, same pattern as #66/#67 — Featured Links in Drop Chatroom (password 1234), CashApp, PayPal donate, ETHA PAKS in Drop Shop, Dragon Sponsor, Naga in Need Fund, app + radio links. No per-video Featured Links, no template sections.
+- [complete] `http://432thedrop.com/NewDrop/drop-chat/` — Drop Chatroom (Featured Links, password 1234)
+- [TRUNCATED] `https://www.paypal.com/donate/?cmd=_s...` — Paypal donate
+- [complete] `http://432thedrop.com/NewDrop/drop-shop/` — Order ETHA PAKS in The Drop Shop
+- [complete] `http://432thedrop.com/NewDrop/6510-2/` — Dragon Sponsor
+- [TRUNCATED] `https://www.gofundme.com/f/xp6mzv-tex...` — Naga in Need Fund (GoFundMe)
+- [TRUNCATED] `https://itunes.apple.com/app/id132730...` — iPhone (iTunes) app
+- [TRUNCATED] `https://play.google.com/store/apps/de...` — Android (GooglePlayStore) app
+- [TRUNCATED] `https://streaming.radio.co/s96609da25...` — TDR Live Listen (standard)
+- [TRUNCATED] `https://streaming.radio.co/s96609da25...` — TDR Live Listen (mobile)
+
+## Batch totals
+- videos attempted: 17, fetched: 16, failed: 1
+- template matches: 0
+- total link occurrences: 500 (truncated: 400, complete: 100)
+- unique domains: 131
+
+- (no host — bare fragment as fetched) (3)
+- 2.bp.blogspot.com (4)
+- 432thedrop.com (44)
+- amgalant.com (1)
+- ancientherballovesong.com (1)
+- archive.is (1)
+- archive.nswiki.org (2)
+- archive.org (5)
+- atalia.fandom.com (2)
+- bi.hcpdts.com (1)
+- bibleatlas.org (2)
+- biblehub.com (19)
+- blackcentraleurope.com (1)
+- books.google.com (35)
+- callingourmothersnames.wordpr... (1)
+- cash.app (10)
+- cepuckett.com (3)
+- chronologia.org (7)
+- commons.wikimedia.org (1)
+- conspiracy-cafe.com (1)
+- content.lib.washington.edu (2)
+- d-nb.info (2)
+- d1wqtxts1xzle7.cloudfront.net... (2)
+- depts.washington.edu (2)
+- earth.nullschool.net (2)
+- ekrembugraekinci.com (1)
+- eliyahuproject.blogspot.com (7)
+- en.wikipedia.org (39)
+- expositions.nlr.ru (2)
+- files.eric.ed.gov (1)
+- frequencyoflearning.com (3)
+- gnosis.org (1)
+- graceintorah.net (1)
+- grahamhancock.com (4)
+- gumilevica.kulichki.net (1)
+- gurps.fandom.com (1)
+- indianajones.fandom.com (1)
+- isaaa.org (1)
+- itunes.apple.com (8)
+- lellimecnar.blogspot.com (1)
+- mailchi.mp (5)
+- marvel.fandom.com (2)
+- michaelruark.blog (3)
+- moorishnews.wordpress.com (3)
+- neverfearknowledge.com (3)
+- nulll-void.com (4)
+- onlinebooks.library.upenn.edu (1)
+- openresearch-repository.anu.e... (1)
+- opensiuc.lib.siu.edu (1)
+- pdfs.semanticscholar.org (1)
+- penelope.uchicago.edu (4)
+- peoplepill.com (2)
+- piedmontvahistory.org (2)
+- play.google.com (8)
+- publicdomainreview.org (2)
+- realhistoryww.com (3)
+- religion.wikia.org (1)
+- s3.amazonaws.com (2)
+- sacredmysticaljourneys.com (1)
+- sakshizion.com (1)
+- serenityhome.wordpress.com (3)
+- stolenhistory.net (2)
+- streaming.radio.co (14)
+- supernatural.fandom.com (1)
+- texashistory.unt.edu (4)
+- the-karaite-press.myshopify.c... (1)
+- the-red-thread.net (3)
+- theology101.org (1)
+- trumpet-call.org (5)
+- upload.wikimedia.org (12)
+- uswildflowers.com (1)
+- web.archive.org (1)
+- webstersdictionary1828.com (9)
+- wikipedia.nd.ax (1)
+- www.abarim-publications.com (2)
+- www.academia.edu (1)
+- www.adathjeshurun.org (1)
+- www.alternatehistory.com (1)
+- www.ancient-hebrew.org (2)
+- www.ancient-origins.net (2)
+- www.ancientportsantiques.com (1)
+- www.archipelago-of-strategy-ga... (2)
+- www.bibleodyssey.org (1)
+- www.biblestudytools.com (2)
+- www.bibliotecapleyades.net (3)
+- www.blbclassic.org (2)
+- www.blueletterbible.org (1)
+- www.britannica.com (13)
+- www.calledoutbelievers.org (1)
+- www.camelot4colors.com (1)
+- www.chabad.org (4)
+- www.citizensoversightmaryland... (2)
+- www.crystalinks.com (2)
+- www.definitions.net (1)
+- www.digitalcommonwealth.org (2)
+- www.encyclopedia.com (2)
+- www.escholar.manchester.ac.uk... (1)
+- www.etymonline.com (7)
+- www.geni.com (19)
+- www.geographicus.com (1)
+- www.gizapyramid.com (2)
+- www.gofundme.com (6)
+- www.google.com (4)
+- www.healthline.com (1)
+- www.hebrewpod101.com (1)
+- www.heyalma.com (2)
+- www.holybooks.com (2)
+- www.iflscience.com (1)
+- www.infolink-islam.de (3)
+- www.jaks.sk (1)
+- www.jasoncolavito.com (1)
+- www.jewishencyclopedia.com (7)
+- www.jewishvirtuallibrary.org (1)
+- www.journals.uchicago.edu (1)
+- www.jstor.org (14)
+- www.marvel.com (1)
+- www.marvunapp.com (2)
+- www.mesoweb.com (1)
+- www.myheritage.com (1)
+- www.nasa.gov (2)
+- www.paypal.com (8)
+- www.paypal.me (5)
+- www.raceandhistory.com (1)
+- www.stolenhistory.org (1)
+- www.theroot.com (9)
+- www.thevintagenews.com (1)
+- www.thewrap.com (1)
+- www.timelessmyths.com (3)
+- www.vexillumjournal.org (1)
+- www.youtube.com (4)
+- zoom-maps.com (1)

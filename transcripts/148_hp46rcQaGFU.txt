@@ -1,0 +1,13 @@
+n: 148
+title: Part #143 | Prester John, or The Noble Ethiopian | "A Sophisticated Oriental Bound in Ancient East"
+video_id: hp46rcQaGFU
+url: https://www.youtube.com/watch?v=hp46rcQaGFU
+duration_seconds: 7970
+caption_source: UNKNOWN (not determinable from this sandbox)
+transcript_status: NOT TRANSCRIBED
+fetched_date: 2026-11-26
+
+NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
+- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
+- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
+Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.

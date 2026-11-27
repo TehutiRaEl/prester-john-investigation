@@ -10,10 +10,10 @@ Total videos: 169 (471.1 hours)
 | Videos with captions confirmed (manual or auto) | 1 | 0.6% |
 | Videos confirmed to have NO captions | 6 | 3.6% |
 | Videos where caption status could NOT be determined | 162 | 95.9% |
-| Videos transcribed (real transcript text on file) | 0 | 0% |
-| Videos marked NOT TRANSCRIBED (stub placeholders) | 169 | 100% |
+| Videos transcribed (real transcript text on file) | 1 | 0.6% |
+| Videos marked NOT TRANSCRIBED (stub placeholders) | 168 | 99.4% |
 
-- #1 CmJBFdpvS1s: captions YES — English auto-generated, ~775 segments, full 1h55m, 9 chapters (live browser, 2026-11-26). Full transcript text NOT yet saved to file.
+- #1 CmJBFdpvS1s: captions YES — English auto-generated, **768 segments** (not ~775), 0:03–1:55:03, 9 chapters (live browser, 2026-11-26 20:34–20:39 PST). **FULL TRANSCRIPT NOW ON FILE** — transcripts/001_CmJBFdpvS1s.txt, 12,492 words, verified segment count 768 by grep. Direct timedtext download failed (all endpoints blank); text came from the "Show transcript" panel. A few long segments are truncated mid-word by the panel itself, reproduced as shown, not completed.
 - #2 bsYAterFClA: captions NO — verified 5 ways in live browser 2026-11-26 20:12-20:14 PST (CC unavailable, no Subtitles in Settings, no Show transcript, timedtext list + endpoints blank). Whisper-from-audio is the only route. Chapters: none.
 
 ## Why coverage is unknown (not zero)
@@ -33,22 +33,20 @@ Per the task's stop rule, the blocked route was stopped and logged, not retried 
 A blocked check is NOT evidence that captions do not exist. Every video therefore
 carries caption_source UNKNOWN in its stub file at transcripts/NNN_<video_id>.txt.
 
-## Whisper pilot (videos #1-3): NOT RUN
-
-Blockers, in order:
+## Whisper pilot (videos #1-3): NOT RUN — updated 2026-11-26 ~20:41 PST
+Blocker remaining, in order:
 1. Audio cannot be obtained — yt-dlp download is blocked by the same bot-check/proxy failure above.
-2. `faster-whisper` is not installed in the project venv; `whisper` is not installed.
-3. No local Whisper model exists (`~/workspace/models/` does not exist); the
-   transcribe-recordings helper requires a local CTranslate2 model and downloads none.
+CORRECTED: faster-whisper 1.2.1 IS installed in the project venv (approved by Mac, 2026-11-26), and the small model download COMPLETED ~20:20 PST (model.bin, 464 MB, at ~/workspace/models/whisper-small/). The earlier lines below saying it is not installed and no model exists are OUTDATED.
 
 No Whisper transcript exists for any video. No transcript text has been invented or
 summarized from titles anywhere in this project.
 
 ## What IS on file instead
 
-- 169 stub files (transcripts/NNN_<video_id>.txt) with header metadata only + the
+- 168 stub files (transcripts/NNN_<video_id>.txt) with header metadata only + the
   block notice. These are placeholders, NOT transcripts, and must NOT be pushed to
-  GitHub as transcripts.
+  GitHub as transcripts. **#1 is no longer a stub** — transcripts/001_CmJBFdpvS1s.txt
+  now holds the full 768-segment transcript (2026-11-26 20:41 PST).
 - Video descriptions + links are being collected separately (browser.open text fetch,
   which does work for video pages) into analysis/descriptions_batch_NN.jsonl and
   analysis/all_links.md. Long URLs in that route arrive truncated with "..." and are

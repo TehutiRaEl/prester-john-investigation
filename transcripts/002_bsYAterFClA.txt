@@ -1,0 +1,19 @@
+n: 2
+title: kingdrop 2016 | Prester John or The Noble Ethiopian | Lost Tribes & Promised Lands | pt 2
+video_id: bsYAterFClA
+url: https://www.youtube.com/watch?v=bsYAterFClA
+duration_seconds: 7176 (player shows 1:59:35, 1s less than playlist index)
+caption_source: NONE — verified 2026-11-26 20:12-20:14 PST in live cloud browser (Env 1)
+transcript_status: NOT TRANSCRIBED — no captions exist; Whisper-from-audio is the only route
+fetched_date: 2026-11-26
+published: 2016-09-25, 12,844 views, 336 likes, channel 45.6K subscribers
+
+VERIFICATION (5 independent checks, live browser):
+- Player CC button: "Subtitles/closed captions unavailable"
+- Settings menu: no Subtitles item (only Annotations, Sleep timer, Playback speed, Quality)
+- More actions menu: no "Show transcript" entry (only Try Premium / Report)
+- api/timedtext?type=list: blank page
+- timedtext lang=en, lang=en&kind=asr&fmt=json3, fmt=srv3, video.google.com/timedtext: all blank
+- Chapters: none. Description has no chapter timestamps; seek bar has no markers.
+- Description "Music — 3 songs": Lochmara's Voice; Tor-Cheney-Nahana (Winter Ceremony); Pbc feat. Sheldon Sundown — no timestamps.
+- No bot check, paywall, sign-in prompt, or payment encountered. No transcript text invented.
