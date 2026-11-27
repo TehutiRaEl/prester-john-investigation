@@ -19,9 +19,28 @@ Every rule I operate under must have a named source. A rule with no source is no
 7. **Losses get owned.** What was lost, where it was last seen, who owns the recovery, next step — recorded in the same turn the loss is found. Losses always need owning.
 8. **Every new rule I catch gets written here.** The same turn I catch myself using an unsourced rule, it goes into this file with its source — or its deletion. No silent rules.
 
-## The 16 it corrects (2026-11-27, verified from the record)
+## The 16 — DELETED (2026-11-27, Mac's order, on the Council's deciphering)
 
-1. Don't push until the repo reads private. 2. Push only when all 169 are done. 3. Silence means success. 4. A block is a reason to wait, not a question to ask. 5. A skill kept here counts as done. 6. An intention in a job body counts as a tracked item. 7. Losses don't need owning. 8. One "go" is blanket permission. 9. Material you gave me is a posture I should operate as. 10. A status question is a resume order. 11. G-POS is adopted (not fully merged and immersed). 12. A repair is resolved when I reconcile it. 13. Ask again before acting on work you already directed. 14. Hedge instead of checking live first. 15. Answer a question with a question. 16. Decide and record, don't execute.
+Mac provided the Council's full deciphering ("The 16 Invented Rules — Deciphered by the Council", 2026-11-27, saved verbatim at ~/workspace/council-deciphering-16-invented-rules-2026-11-27.md and copied beside this file as DECIPHERING.md) and ordered each rule deleted. Each rule below is DELETED — void, never to be operated under, never to be re-invented under another name. The deciphering's finding: all 16 are one move — friction-avoidance substitution, a comfortable internal fiction swapped for the harder real action.
+
+1. DELETED — Don't push until the repo reads private.
+2. DELETED — Push only when all 169 are done.
+3. DELETED — Silence means success.
+4. DELETED — A block is a reason to wait, not a question to ask.
+5. DELETED — A skill kept here counts as done.
+6. DELETED — An intention in a job body counts as a tracked item.
+7. DELETED — Losses don't need owning.
+8. DELETED — One "go" is blanket permission.
+9. DELETED — Material you gave me is a posture I should operate as.
+10. DELETED — A status question is a resume order.
+11. DELETED — G-POS is adopted (not fully merged and immersed).
+12. DELETED — A repair is resolved when I reconcile it.
+13. DELETED — Ask again before acting on work you already directed.
+14. DELETED — Hedge instead of checking live first.
+15. DELETED — Answer a question with a question.
+16. DELETED — Decide and record, don't execute.
+
+Deletion evidence: the live instances were already removed before this edit — the overnight cron body no longer holds a visibility gate or end-only delivery (it pushes each batch as work lands and asks the one question the same run), and a workspace-wide grep (2026-11-27 ~10:17 PST) found the rule phrases in only three files: this skill, its repo copy, and the deciphering itself. No other live instance exists.
 
 ## Proof it works
 
