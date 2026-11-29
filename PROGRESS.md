@@ -667,3 +667,7 @@ Playlist description (Hosea 3:4-5): "For the children of Israel shall dwell many
 - **Sync record:** 36 entries (was 27) — 9 new entries, one per commit on the branch; per-file commit log at pj-push-20261129-commits.json (188 paths).
 - **Durability lesson:** /tmp was wiped by the service restart mid-push (pj-include.json lost). Rebuilt the set from the workspace chunk manifests (they survive). Keep working manifests under ~/workspace/prester-john/, never /tmp.
 - **Push question (04:34 PST) — ANSWERED BY THIS ORDER:** Lord Ra L's "open a fresh PR and push everything" is the go-ahead; the retry-vs-hold question is closed.
+
+## 2026-11-29 — investigative-lens skill created (Kincaid exchange)
+- Mac ordered the investigative lens built as an autonomous skill on the live voice call, after the Kincaid Cave exchange: the article and the cave were split, the Smithsonian denial was split from its own naming, 'carved' was softened to 'put', and 'no record' was upgraded to 'hoax'.
+- Skill: `skills/investigative-lens/SKILL.md` (9 rules, 5 Kincaid test cases, blocks removed). Lives in workspace custom-skills, repo mirror skills/, and machine package skills/. Skill push commit: 349de8226a15375bca79c7f0276fce1a39142207
