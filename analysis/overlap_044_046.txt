@@ -1,0 +1,23 @@
+#44: report tail 277 segs; overlap (ts <= PDF cutoff 2:16:53): 261 — exact 1, truncation 2, substantive 258; beyond cutoff: 16 (2:17:00->2:19:01)
+  SUBST 1:40:18 | report: applied to the American Indian a native American is the same as a native | pdf: applied to the aboriginals or copper colored races copper colored races found
+  SUBST 1:40:23 | report: of America | pdf: here found here found here not brought here fouled here keyword you
+  SUBST 1:40:34 | report: you know it makes sense all right so now we're going to get into it all | pdf: copper-colored Nagas we're just found here you copper-colored Nagas we just
+  SUBST 1:40:44 | report: right we're looking at the black Christ figure in the ancient records | pdf: found you in the land of three India's
+  SUBST 1:40:51 | report: there's a black Christ figure and black Christ is just a symbol all right | pdf: India's superior mapped out and the British Museum Cities of Gold
+  SUBST 1:40:59 | report: let's look at a black Christ and I'm gonna | pdf: Sheba Khalifa everything you see in Avatar where Rhema you know silicon
+  SUBST 1:41:08 | report: break this down the black Christ is simply a black man or a black woman | pdf: crystal trees touching the firmament copper-colored Nagas not from Africa not
+  SUBST 1:41:14 | report: it represents a black man and a black woman | pdf: brought here this is West Africa North West Africa according to a maxim maps
+  SHIFT TEST (#44): does the report phrase occur in the PDF at another timestamp?
+    1:40:18 phrase 'applied to the American Indian a': found at NOWHERE in PDF
+    1:40:23 phrase 'of America': found at ['18:16', '41:06', '42:59', '1:03:21']
+    1:40:34 phrase 'you know it makes sense all': found at NOWHERE in PDF
+    1:40:44 phrase "right we're looking at the black": found at NOWHERE in PDF
+    1:40:51 phrase "there's a black Christ figure and": found at NOWHERE in PDF
+#46: report tail 341 segs; overlap (ts <= PDF cutoff 2:26:11): 325 — exact 78, truncation 243, substantive 4; beyond cutoff: 16 (2:26:20->2:28:21)
+  SUBST 2:17:50 | report: the cold man the Torah the Torah the sephirah hokhmah | pdf: civil government Moses wrote the cold
+  SUBST 2:18:01 | report: soir but so did it not been David in sentencing and that's what we'r | pdf: the cold man the Torah the Torah the sephirah hokhmah
+  SUBST 2:18:10 | report: though that's the type of he digging are with Moses writing a code | pdf: soir but so did it not been David in sentencing and that's what we're digging
+  SUBST 2:18:19 | report: so it's all happening it's all happening man President John was beli | pdf: though that's the type of he digging are with Moses writing a code
+#45: PDF 1:40:02 = 'juice stuff man I got the juice man I feel like we got the juice we got the flow Moses mam'
+#45: report endpoint 1:40:02 claims 'in Egypt the pharaoh was also the king of the exiles' — CONTRADICTED by PDF (endpoint unreliable)
+#45: PDF ends 2:29:21; report last-segment text at 2:30:47 is beyond the PDF and uncorroborated (its 1:40:02 endpoint is contradicted) — NOT used.
