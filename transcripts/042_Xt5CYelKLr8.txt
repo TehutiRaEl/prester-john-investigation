@@ -2,12 +2,857 @@ n: 42
 title: khandrop 2019 | #41 | Prester John Found Near Mexico, Kingdom of Anian in Peru (Anion = Arnon River)
 video_id: Xt5CYelKLr8
 url: https://www.youtube.com/watch?v=Xt5CYelKLr8
-duration_seconds: 6319
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 6319 (1:45:19)
+published: not reported
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: not reported
+likes_at_capture: not reported
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-27 12:17-12:36 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 754 (741 verified from the saved panel PDF + 13 from the live-panel tail read, 2026-11-27 12:17-12:36 PST; single browser run, last segment not independently corroborated)
+first_segment: 0:00
+last_segment: 1:45:11
+fetched_date: 2026-11-27
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/042_Xt5CYelKLr8.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 13 segments 1:43:38-1:45:11 from the live-panel tail read (same browser run as the PDF, 2026-11-27 12:17-12:36 PST). Tail text verified against the PDF-verified overlap (from 1:40:03): 21/27 exact matches. The 6 diffs: 3 are the live read truncating long segments — the PDF print, with wrapped lines joined, is fuller (1:40:13, 1:40:22, 1:41:41); 1:41:50 the tail is fuller ('...depicting the last seven Incan' vs PDF '...depicting the Inca'); 1:41:58 SUBSTANTIVE wording diff (PDF 'first European emperor of the Inca' vs tail 'first European emperor to rule over'), same class as #20's 1:40:47-1:41:28 and #038's 1:57:19 — the PDF governs; 1:43:29 the tail is fuller by one word ('...in Peru cellent' vs PDF '...in Peru'). The PDF governs for the overlap region; the tail text is used ONLY for segments after the PDF cutoff. Seam 1:43:29-1:43:38 (9s): one segment may exist in the gap; not invented. Last segment NOT independently corroborated by a second browser run.
+- CAPTION GAPS (panel's own record, carried as timestamp jumps, nothing invented): 9:49 -> 10:14 (25s), 24:39 -> 25:02 (23s), 47:43 -> 48:05 (22s), 1:00:17 -> 1:00:39 (22s), 1:38:48 -> 1:39:10 (22s); no segment in the PDF or the tail read at those points.
+- Skip-navigation repair 2026-11-27: 2 panel lines cleaned — 2 merged segments split (1:20:40/1:20:49, 1:28:52/1:28:56). Split direction per line: text after 'Skip' goes to the following bare timestamp (same-layout precedent #012 1:45:32). Both splits are rate-neutral (1:20:40 whole ~120 wpm; A ~180, B ~52 wpm; 1:28:52 whole ~70 wpm; A ~105, B ~52 wpm) and rest on the bare-timestamp precedent only — recorded as judgment calls. Genuine caption words left untouched: 41:34 'navigation' ('two months navigation along the northern shore', same class as #026 2:56) and 1:10:52 lowercase 'skip' ('so they can skip over that', same class as #024's genuine 'let me skip down').
+- CHAPTERS: 38, titles match the browser report 38/38; times are first-segment-derived and match the report's panel-list times only 6/38 (ch. 1, 11, 12, 16, 36, 38 exact; the rest differ by 1-8s, all later than the panel-list time — the file uses the panel-derived times). DURATION: the player showed 1:45:18 vs the playlist's 1:45:19 (1s difference, the usual rounding). PUBLISHED/VIEWS/LIKES: not reported by the browser task, recorded as 'not reported' in the header — not looked up elsewhere. CC BUTTON NOTE CORRECTED: the builder's boilerplate said the player CC button read 'Subtitles/closed captions unavailable' on this video; the browser report for this run establishes no such reading for this video. The claim is removed. The CC button is NOT a reliable caption check in general; the transcript panel is the source of truth.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button is NOT a reliable caption check; the transcript panel is the source of truth.
+- The browser task quoted no segment count (the panel displays none); its first segment (0:00) and last segment (1:45:11) match this file. Where the panel's list view truncated a long segment, the browser verified the full text by reading the individual transcript element, so the tail is the panel's complete segment text. The panel print renders only part of the transcript (to 1:43:29), so the tail was captured separately as verbatim text. Counts above are from the PDF + tail.
+
+
+## Chapter 1: Introduction to the topic (0:00)
+0:00 oh yeah press the job voting one we on a
+0:08 warpath the price is going up let go
+0:21 dragons on the wall yeah I can't sleep man I can't sleep me I just finish the
+0:28 shibata's show man and we didn't talked about some stuff man if you ain't tuning in if you want
+0:37 clicking those links man get that make sure you got the app make sure you're tuned in for this Shibata show turf throws me you never know what comes out
+0:46 of it man I can't sleep man I think we are on some
+0:52 type of like you know Horace Butler Investigation Discovery type of action
+1:00 right here man cuz we don't talked about the Jordan River with or his Butler man
+
+## Chapter 2: The Arnon River mystery (1:07)
+1:07 you know peace to the peace to the broke you know peace do it man we didn't talked about the r9 river but I'm gonna
+1:18 taking a little I'm gonna ether it up a little bit impress the John 41 baby we
+1:26 talking or not something's kind of coming up when we search for the San
+1:35 Banyan River that's leading us to the kingdom of the Aeneid in the land of
+1:44 Peru now I'm excited so I'm gonna make this switch I select it it's 5:40 6:00
+1:51 in the morning I've been researching for the last five hours I did a four hour radio show and we've been recording all
+2:01 day digging on I got faux babies man ain't got time to do a lot but man I
+2:09 couldn't stop digging on this any Iron Man because it has a lot to do with this
+2:18 Arnon man we just taught them to honor the honor
+2:30 and this is the craziest thing one of the craziest you know investigations
+2:37 that I've ever really even you know sought after man because as soon as you
+2:45 start digging on it someone's like the matrix starts to glitch out you got all these links right shopping digging that
+2:54 so right here you see Holy Bible contains all the New Testament from the
+3:00 river are not until Mount Hermon aniion
+3:08 was the boundary of all the southern coasts of the land occupied by the Israelites beyond Jordan so we're
+3:15 talking about numbers 21 we're talking about Deuteronomy 3 I'm digging in this script because I'm like whoa cuz what
+3:22 we're about to get about this Aniyah well we bout to dig all of em might blow
+3:30 it wide oh I'm just gonna say right now this is one of the most important documentary videos that we've ever done
+
+## Chapter 3: Investigating the boundaries (3:39)
+3:39 here you know I'm saying at four three two the truck and it comes at the perfect time impressive John number 41
+3:46 we're gonna get to 50 because if this is
+3:53 what it appears to be revealing itself to be the name and it goes right into
+4:03 you know this are non biblical situation happening right here in America man
+4:10 and when you really put the whole story together there and then you put the more story together with the with the
+4:16 Moabitess having this Arnon River that separated them from the ammonites you
+4:24 put the Giants back in we just talked about King alga but shine you know we know we've got the amorite
+4:31 guys as well you know I'm saying so hun and all that so but yeah when you start
+4:37 digging on this in the search in Google he'll say I the ante on was the boundary
+4:44 of all the southern coast no problem no problem I'm just going from all these links here
+4:51 says my land from the ante on river to the Jabbar River all right cool Aniyah uh-huh but they never once crossed the
+5:01 Arnon river and Tomoya keep going in numbers it is simply an e
+5:07 I a Nia River a Nia ante on river river
+5:17 a Nia in numbers it is simply are not I
+5:24 so you see this ante on and Arnon sort of switch a room so I say can I find any
+5:35 of these translations that are still using this ante on instead of orna because we bout to get on this ante on man
+5:42 we bout to blow it wide open man a lab will walk Shabat shallow warm and home
+5:49 team stand up press the John 40 work from the river arnon so just click on the alright so it tells you here from
+
+## Chapter 4: The Arnon and Anian rivers (5:58)
+5:58 the river are not hunch about her mind Danny I was the boundary boundary Coast
+6:11 all right so we click on it now do we find anything about any ax from the
+6:20 river arnon into the Malheur amman all the plans of the Eastside high king of the hammer rice dwelt in hash bar alright so that might be connected to
+6:29 that giant same situation Bank on the river our knife and river middle of the
+6:35 river on to the river to boat from the
+6:43 river arnon unto Mount Hermon r9 was the boundary of all the southern coast now
+6:50 what does it say from the river are not unto Mount Hermon an eon was the border
+6:58 and then it's changed someone's like the matrix is switching all this up in real time because how could it say anti
+7:08 right here in the search and then you click on it and instead of an e on it
+7:14 says from the river arnon until Mount Hermon r9 was the boundary of all the
+7:22 southern coast so this is supposed to be an e uh but they switched it up I mean even if you just take out the are not in
+7:32 the search I know it's small but you're gonna be
+7:41 still it's still gonna give you are none even though I'm just searching Aniyah so a neon is gonna come up are not so it's pretty conclusive that r9 is
+7:51 an e under why is that important I mean keep going new living translation my land from the a neon river to the job
+8:00 off river all the way down to Jordan but they never once crossed the Arnon River and to Moab wise Moab important we just
+8:09 talking the Moabites right the more the more they go man ago you click on this
+8:20 from the Arnaud River to the job of women it doesn't say Aniyah and they
+8:28 switched it to are now so they're not gonna give you it's like they're doing this or real time in the matrix man I'm just trying to say I've never seen this
+
+## Chapter 5: Algorithmic text changes (8:37)
+8:37 before where it says this many you know saying subsequent consecutive times any uh any
+8:46 uh any uh any and every time we click on this you're not gonna find it from my lands my lands from the anti River to
+8:52 the job oak River from the Aniyah Arnon River to the job also they swish it do
+9:00 every text I mean there it's like the computer algorithm and they've switched it all the real time and it's like they
+9:07 just did it cyclopædia biblical theological ecclesiastical literature in numbers it
+9:15 simply says nei but in Deuteronomy and Joshua generally to these TBC River are
+9:23 not so they're telling you right now straight up that in numbers it's just called any other so if they switch this
+9:31 to Arnaud it would just read in numbers it is simply called or not but in Deuteronomy and Joshua it's called the
+9:39 river arnon it wouldn't make no sense instead it says in numbers it is simply any a and IO n in numbers but then you
+9:49 click on it we're looking up that are not here
+10:14 there we go right here says in numbers it's simply and then they switched it
+10:20 are not you see in numbers it is simply
+10:27 our line so now it's not gonna make no sense watches the numbers at is simply art now but in Deuteronomy and Joshua
+10:34 generally the river are not so why even make that point that in numbers it's called r9 but in Jordan Deuteronomy it's
+10:42 also called hard on the domain no damn sense so they they're clearly switching this in real time like some
+10:49 algorithmic in numbers it is simply an e uh but I'm doing errata me and Joshua
+10:56 it's are enough now we're making sense why are they doing this maybe we're about to find out because in all these
+11:05 links you're gonna click where it says a neon a neon then you're gonna click the link it's gonna say or not trust me man I've
+11:14 been doing this for hours trust me go do it go have fun man so we're just talking about the ante i man let's go and this
+
+## Chapter 6: The Sabbath River legend (11:24)
+11:24 is kind of weird leg man remember we were talking about the Sabbath whoever you know get the drop you're gonna get back in the salmon yeah alright cuz it's
+11:33 all it's all leading the flow all right so we got this salmon yacht written during six weekdays during six weekdays
+11:42 the sand stormed inside the glass and on the Sabbath arrested this is somebody who literally got a glass container full
+11:50 of Earth from the Sandman yawn River this is right written in the suffer yet
+11:56 feet or buy more time Yaffa the Levite or leva and it's showing proof that this
+12:06 salmon yawn river flows six days and rest on the Sabbath is the Sabbath or Shabazz River now where is it we're all
+12:16 looking for but we're also looking for you know this a neon situation and they're gonna compare the ante on with
+12:24 the barrel straight all right we're going to just put it all together so turn it six weekdays even
+12:34 though he took the sand from the river and the sand still flowed man six days and then rested on the Sabbath I too
+12:43 would like to testify concerning that something my father related a number of times in the city of Lisbon in Portugal
+12:51 there was an Ethiopian who had a glass container full of his sang every Sabbath
+12:58 or she boasts when it was close to show boast he went to the street called real
+13:04 Nova or Rico ha kadosh in Hebrew for their live Marino's who had been forced
+13:13 to accept Christianity who's that they eat the OPA will call out to them show
+13:22 them the glass container in his hand and say close the shops for the time has come to accept Shabazz and he was
+13:30 showing this Sabbath river sand from the salmon young river I also heard of this matter from a
+13:38 reliable person that the prominent are Meir the doctor saw the Ethiopian with the glass container of sand we mentioned
+13:46 standing in front of the Muslim House of Prayer in the town of schlepper a judge passed and asked about it took
+13:53 the container and quarrel with the Ethiopian and censured him saying you have acted inappropriately for this
+13:59 supports the Sabbath day of the Jews so the Muslim didn't like that because they
+
+## Chapter 7: The Ten Lost Tribes (14:08)
+14:08 change their there's sadly just like the you know I'm saying Pope and all that change decided to a Saturday they were
+14:16 there changing it from this day of that day why that goes back to our Sabbath conversation if it's so wrong to keep
+14:24 Sabbath on sundown Friday night and why they are changing why is the Christians getting away from it what power does it
+14:33 have I mean they're worshiping the Sun they're worshiping the Sun on the Sunday on the first day of the week like the
+14:41 Babylonians one if it's if it's just Sun worship why not worship the Sabbath on
+14:49 on Saturday why do they get away from that you know that's another interesting fact so where is it where is it where's
+14:59 the salmon yard so later in the separate Rabbi Manasseh ben-israel remember that workman that's been Israel in this world
+15:08 you can get it in the drop library password is one two three four to get through the door Manasseh bin Israel
+15:18 asks how the ten tribes remains so elusive many people ask that if it is true that the ten tribes exist in the world of my
+15:26 noggin why do we know nothing clear about them this is no difficulty for we see that even concerning things known to
+15:36 us we do not know where they come from and they can't tell us who we are how can they tell us who or not they don't
+15:43 know you come from such as the source of the four rivers the Nile or no all the water in resting place is the etymology
+15:52 the watering place of rest the watery place of rest no halt what is that place of rest have to do with the Sandman yarn
+16:01 Sabbath rim rest and rest in addition there are many listen up in addition
+16:09 there are many many hidden countries in the lands of Kedar now we broke down this Kedar in the scripture and just
+16:18 refers to this land that's being replenished in the scripture and in part
+16:24 of America wait a minute now you're bringing it on home because we just looking for the sand Banyana we're
+16:33 connecting it with the tribes and now we're connecting it with the hidden countries and the lands of Kedar and in
+16:41 part of America with that you know as far as we know Kedar is cedar as long as far as we know the cedar and Kedar Cedar
+16:50 City Utah all that and in part of American so now you're comparing or connecting this sad man God
+17:00 these tribes with America we got a map that's gonna blow it wide open a map
+
+## Chapter 8: Prester John in America (17:09)
+17:09 I've never seen the folks a simple map and the 1500 in America right where Utah
+17:17 is it says Prester John oh you don't believe me
+17:26 we're just surfing the way we're gonna talk about the origin is Matt I blew it up as big as I could you know how to
+17:34 make these super small I know it's hard to read some of this but this is Asia
+17:40 all right that's the that's the other world and this is the other word this is South America connected to North America
+17:49 right here you see India superior just like we've had maps of India superior right over America cafe right there cut
+17:59 I cut they you have Mexico right here so you know we're not playing and right
+18:06 here you have preston childhood i got as big as possible but you can you know you click the links
+18:14 below and you can dig out on yourself so this is you know this will be california over here this is mexico and this says
+18:23 Prester John right here in the four corners man right here in the four corners and it appears this sense Cal a
+18:32 loose sprite here but I'm not sure how you know we're just trying to put it
+18:38 together this is Cuba over here and right here you got Prestidge on we don't
+18:45 get it man we gonna get so we're connecting the tribes look
+
+## Chapter 9: Mapping the new world (18:52)
+18:52 enacting the rivers with America and all the places in the north of the world such as Florida
+19:01 found of Utah
+19:21 so you got a little Florida here this is another old map right here you got India
+19:27 superior India superior a tale or cafe
+19:34 Indian you have love China right here
+19:39 China Florida India superior or what
+19:45 some are called grant artery does even had their tutorial here over here they
+19:52 called it the grant artery or the India's superior I mean this is the real Asia my people when you compare this to
+20:01 the map that we just saw India superior right here in northern North County North America at North Califonia
+20:09 and right here you got it again Indian superior Mexico and right here it says
+20:14 press to John so we we right here by
+20:21 people in America they just found the descendants of Prestage on sorry man I've been screaming live on a radio you
+20:28 know just I'm just hanging over very interesting that we're gonna talk more about could we just talk in Florida
+20:37 indeed cat thing oh man let's go
+20:54 so again man you got these hidden countries in the lands part of America
+21:02 right here hidden country and all the places in the north of the world such as Florida who's calling Florida the North
+21:11 I mean who's calling Florida the north
+21:17 man unless they're just approaching from
+21:23 the south let's go the Bennett says part
+
+## Chapter 10: Kingdom of Anian and Peru (21:31)
+21:31 of America hidden countries right all the places in the north of the world such as Florida the kingdom of Antioch
+21:41 well you spell e8 in I om or a and I am the same thing any ax in the land of
+21:51 Peru so we can have a you know a plethora of
+22:03 theories at this point we can connect the ante on with what we're about to connect it with you know throughout
+22:09 North America California the Bering Strait way up there you know I'm saying you can connect it directly with Peru
+22:20 you got a lot para el peru but either way you're connecting a neon or the
+22:28 Strait of annia with the kingdom of annia we don't been digging man we've
+22:36 been digging on this in the script in numbers and Deuteronomy and you got the ante on River we're gonna talking about
+22:45 we're gonna talk about the kingdom of Peru you know with what little we can kind of dig on this you know I'm saying
+22:53 that's available when you dig on these Peruvian kingdoms and the Aniyah we all
+23:04 talk about the mythical straits of annia by Godfrey sites out of the desert
+23:11 laboratory in Tucson Arizona from The Bulletin of American Geographical
+23:16 Society 1915 but yeah man I mean this really kind of kicked off the search
+23:24 really just talking about this live in the ether man you know I mean the kingdom of Annie are in the Carruth in
+23:32 Atlanta Peru in other Western countries that are larger than all the parts of the world revealed to us this is a an
+23:40 old traveler man Manasseh Ben Israel and he's been doing his thing so he's coming
+23:49 from you know I mean he's coming from over here he's coming from over here now he's
+23:55 saying what he's finding here is larger than anything he's seen over here
+24:05 the kingdom of the ante on in the land of Peru and the other western countries that are larger in all the parts of the
+24:15 world revealed to us besides it may be that even in the countries known to us some of the hidden tribes live beyond
+24:24 the high mountains oh boy we just talked
+24:30 to Annie on let's go pull up the link let me drain my teeth it's about to get
+24:39 good we just surfing the web
+
+## Chapter 11: Marco Polo's influence (25:02)
+25:02 you know we got when the great Venetian traveler Marco Polo returned to his Eastern wanderings in night in 12.95 he brought back for us for the use of
+25:12 geographers and future travelers of fun of information concerning eastern Asia which was to serve as the main source of
+25:19 such knowledge for the next 500 years so based on his drive they started making
+25:26 maps I it was thus inevitable that as the wave of Spanish exploration swept across the newly discovered American
+25:33 continent more than two centuries later men should instinctively turn to his pages for information concerning that
+25:42 mystic land of Cafe cafe cattail we
+25:51 talked about it also in the Atlantic journal volume 104 we'll get that again like it's the first time
+26:08 so they're looking for the mystic land of cat they remembered Columbus was looking for the Grande card connected to this cat a situation it's all the same
+26:16 thing they're all looking for Presta time and they're all looking for the concise which it was now considered had
+26:24 been so nearly reached by these new travelers because they're coming over here looking for this promised land
+26:32 I asked Cortes and his followers pushed forward however into the vast regions which laid to the north and west of
+26:40 their first line of entry into the continent and found little save semi-naked savages oh you call us
+26:49 savages but you're speaking Hebrew to us what savages do you speak Hebrew - I mean savages is like the creek the cave
+26:57 dwellers that's grunted like over there right like over here there was in the caves grunting they had no language they
+27:06 had to learn how to do all this those are savages you don't come over here with a Hebrew interpreter and call
+27:13 us savages we're oriental splendor remember you're in the Orient you call
+27:21 presage on the orient or - just like to call you and civilization we look for the first picture gradually faded away
+27:30 and it was a link realized that more exploration must take place upon and around Balboa's new ocean before the
+27:38 coveted land of cool black cards mm where's Kublai Khan guys doing American
+27:46 yeah whether the Ganga's kind got to do it America what does Prester John got doing American what it's back to Khan
+27:55 got to do with America with his mom cool card got to do with the Inca we're cool
+28:05 back honor his descendants could be attained so they knew that these certain kinds was over here whether there was descendants oppressed giant or gangs
+28:13 but before the passing of this dream the belief that the Chinese emperor Empire
+28:20 had had been near nearly reached had suffice to feel the maps of the new
+28:26 continent with kingdoms the new continent all right because China over there is
+28:33 not on a new continent but over here you have la China right where Mexico is and
+28:41 over here right where Mexico is you have Prestage are in India superior so
+28:53 literally their pudding Prestage on in China that's whatever it's sad man
+28:59 that's where it's popping it again love China India superior love China
+
+## Chapter 12: Mapping Prester John (29:07)
+29:07 here's what Mexico is right look where Mexico is look we're trying to look
+29:18 where Mexico is and where China would be you see press to jump right in let's shine let's go
+29:29 so let's get the a couple more paragraphs for this when it says so we're looking for these cons over here
+29:40 and they were placed upon the blank spaces are fitted by eager cartographers to suit natural features described by
+29:49 returning voyagers an instance of this perhaps pardonable professional enterprise is to be found in the roofs
+29:57 is map published in Rome 15:07 and used to illustrate an edition of economies
+30:04 works the relationship between the new Spanish discoveries and the Terra Nova and the Asian continent was not yet
+30:12 fattened but all of Marco Polo's kingdoms were placed close at hand in the northwest ready to be absorbed by
+30:21 forthcoming expeditions developing the idea of a little further after this
+30:28 discovery of the mainland north of East must we find that the maker of the MS
+30:35 map illustrated in outline has placed Prester John and his idolatrous
+30:43 neighbors not very far from Mexico body
+30:50 bag Danny body bag for the illusion yeah
+30:56 man there's Prestage i41 man we turn it up let go man it's a brand new year it's harvest season it's the Sabbath we
+31:05 talking aside with river come on turn it up man
+31:23 oh yeah oh yeah and we just you know I'm
+31:33 just digging out any other man and you could imagine the energy going through my gut bone if then when I reading this
+31:42 lie so a hard to drop nation they dive to the heat the Man because all of you contribute to the wave man and the
+
+## Chapter 13: The African connection (31:51)
+31:51 wave sometimes brings us right here and this is a smaller map of this joint right here that's why just made his
+31:57 biggest popular Prestage on what the maker of the MS map the unknown maker
+32:06 they don't know who made it but it's in the British Museum cuz they got all your
+32:14 and they got a map in the British Museum can you imagine they got the full size joy that got pressed a jar right
+32:25 here in North America the maker of the math m/s map has placed
+32:36 Prester John press the jack and his idolatrous neighbors so you know King
+32:44 David was surrounded by by Ganga hijack let's go we're talking Atlantis let's go
+32:51 not very far from Mexico now we know
+32:59 we're talking about a black or a copper tone swarthy King I mean yeah we didn't
+33:09 all press the job I don't even have to
+33:17 really you know I don't have to put black I just put Prestidge on images
+33:32 any questions any questions any
+33:51 questions I don't have to put black so we know we're looking for these afro
+33:57 people right here and America
+34:05 priest-king the black priest-king is rocking right here and we don't want to talk about it we don't care about it and
+34:14 put our timeline back together you got the Israelites literally rocking
+34:20 being called Mongols and Tartars and you know I mean Celtics and you know saying
+34:29 all this stuff man you know and in reality you're just talking about a worldwide Kingdom of Israel where Presta
+34:39 John had rulership over all three India and that's why the Tartar II Empire was so big because not only the Prince to
+34:49 John have a big chunk but then Genghis Khan came and sort of carved through the whole thing and that's what they're Guinea it's not just one Empire it was
+34:58 warring empires let's go we just talking press to China
+
+## Chapter 14: Locating Prester John (35:09)
+35:09 suppressor John in his place not very far from Mexico the name of the make of the map does not know but it bears
+35:16 evidence that having been drawn in 1530 or thereabouts and the original is preserved in the manuscripts Department
+35:24 of the British Museum bound in the medic and the medical recipes of a certain
+35:30 John Baum valid and I've seen his name pop up before but why with this map be
+35:40 hidden in medical recipes mess I mean they are hiding the truth right you
+35:47 can't put Prestage on right here in America they want to put Prestage on in Africa right Ethiopia over there right the map is cruelly drawn and the
+35:56 lettering is hard to decide to a certainty and so but few names have been translated transcribed in the outline
+36:05 copy here given but it will be observed that the port of Zeta one of Marco
+36:11 Polo's well-known ports has been placed upon the west coast of Mexico so what a
+36:19 Marco Polo's main ports is being put right around his Mexico man and that's
+36:27 his main port that he's selling from well that just cracks open a whole nother pie a whole nother reality just
+36:36 like a neon let's go back there and then because now that we know man with amazing proof that Presta John is indeed
+36:45 right here we've been digging on it but now I mean now done do let's go it's in
+36:53 the British Museum done do let's go so who are these people who are these so-called Negroes did they just come
+
+## Chapter 15: Races of Men analysis (37:00)
+37:00 from Africa did they just come from Africa when they already got a Negro priest king
+37:14 I'm asking you my noggin did you just come from Africa when you got a Negro priests cane right here rocking in the
+37:22 kingdom how I think you heard me man
+37:31 let's try it this way you know the book the races of men right
+37:42 you know the book by Robert Knox right races of man love to Aqua time battle who drop this honest man page 167 we're
+37:52 just talking about the dark races man the dark races man let's go
+38:12 this is good for me man we don't flow the labors prove that any that everything there that lived was
+38:20 specifically different from living beans on any other land my mother that even the Apes differed
+38:28 specifically from the Apes of the old world for the new world over there by
+38:35 having an additional tooth so if these Apes are different of course these
+38:42 swarthy Negroes are different but they telling you they telling all you that
+38:48 you all come from right here that all black people must be the same species of
+38:56 black people we can't be tribal but the Apes got different numbers of teeth you got different black dogs right you got
+39:05 the terriers and cocker spaniels you got Doberman pitches you got different black dogs but the black humans man they they
+39:13 all must come from Africa I mean even racist Tommy would tell me that I was racist Tommy's scholarship different
+39:22 than my Nubian brother who's telling us we're all from here how do y'all got the same scholarship you ain't racist I mean
+39:30 y'all can't say the same thing man how does racist Tommy know how do you know how do you know we're not all ready
+39:39 here who is the priest king who is Mansa
+39:45 Musa who is Moctezuma who is to kun-sun who is high water
+39:53 oh we're just surfing away this is pressure job 41 we just served it away let go
+
+## Chapter 16: The Strait of Anian (40:08)
+40:08 say no play play no say nose let's rest
+40:17 alright so now that we can establish that there is a map at a british museum that has Prestidge on right where the four corners will be right near Mexico
+40:25 now that we have established in Marco Polo's well-known ports that he's selling from his place right there upon the west coast of Mexico
+40:34 oh boy let's talk Aniyah
+40:53 now we're gonna bring it all close to the California peninsula let's see this pick it up over here let's pick it up
+41:01 over here there is however little doubt that the name Aniyah which soon became
+41:09 common for the news straight or what they call it the Bering Strait connecting what Asian American was
+41:16 originally borrowed from polo and that the region in which it is intended to locate this nebulous passage was that
+41:25 described in Chapter five book three of his travels the author is speaking of the Gulf of Qian on or thunking which he
+41:34 says extends to a distance of two months navigation along the northern shore
+41:40 where it bounds the southern part of the province of Man G and from these two
+41:48 where he approaches the countries of annia Tommen and many others already mentioned after some description of the
+41:55 Gulf the account concludes this Gulf is so extensive in inhabitants so numerous
+42:02 that it appears like another world the chapter concludes here in the author
+42:10 leaves the subject but it's easy to understand how the geographers of two hundred and fifty years later searching
+42:17 the text of the good message Marco for verification of new discoveries and rumors about this borderland between
+42:25 east and west might be attracted by so alluring and opening and so ignore the
+42:32 inference plain enough to modernize that a description fitted a region much
+42:38 further to the south so we are actually just looking for you know looking into
+
+## Chapter 17: Separating the continents (42:46)
+42:46 the theory of where this ante on is is it is it a you know further into this
+42:53 Bering Strait situation that ought to be supposed to be connected to Asia way up this way or are we connecting it over
+43:01 here first you need to know it's over here you see how there's a land bridge that
+43:09 connects la Florida with would be Greenland you see how South America
+43:18 connects to what would be Antarctica oh boy I mean you really got to see
+43:26 migrations and how and how this flow is taking place over here in the Americas me
+43:38 but this but be this as it may it is certain having once appeared the name Annie or any egg was destined to haunt
+43:48 the master the Northern Pacific persist upon the backside of America for over 200 years the conception of the dividing
+43:56 Strait was a was for a while extremely vague and the more conservative geographers were content merely to carry
+44:04 the coastlines both of Asia and new world so far as their definite information extended leaving the closing
+44:13 of the gap to the future this conservatism isn't exhibited for instance in the beautifully executed art
+44:21 Tolono of circa 1540 of which of phatso mill in fact a fact submit the facsimile is in
+44:30 the library of the American Geographical Society and also in the math of John rots in 1542 the idea of a close
+44:39 approach but definite separation of the continents was nevertheless slowly gaining credence and so we find that
+44:49 truck Mazzini 1554 some other good
+44:56 mastery to check out in 1558 truth both true definite but apparently still
+45:05 hypothetical coastlines boarding the great open in Homans map to there is to be found what was perhaps the nucleus of
+45:13 the idea of what double Strait between the Pacific and the northern oceans with the great into beening island or body of
+45:22 land where he carries the great gulf above the sea glucose oh no cozy to indefinite but
+
+## Chapter 18: Cartographers and mythology (45:31)
+45:31 apparently widening opening towards north parts of Homans beautiful maps were much copied oftentimes off almost
+45:39 in fact sentiments facsimile but other cartographers during the next century or so
+45:50 it is in the 1561 map of Gustov gust Aldi's that the name Aniyah first definitely occurs being applied to a
+45:59 province in the extreme northern part of the map Windsor Bancroft and other historians have traced the earliest used
+46:06 to the name Aniyah to solitaries map of 1566 we're just talking about this
+46:13 straight of any ones place on the maps that stratum Kenya became a well-known feature and for a while served only in
+46:22 their original capacity as divided Asia from the new world dividing Asia from
+46:29 the new world so it's dividing one world from another world
+46:36 hmm we can take this concept and just just just hold on to all right could we just digging on now Mercator different
+46:45 from most of his contemporaries in place in the kingdom of an eon upon the american side of the strait this
+46:53 doubtless being the interpretation of polos text in which the countries of antioch cetera are only approached so
+47:02 any on this place on the american side on the american side alright
+47:15 because when you did our Marko Punk remember we got it from here with his
+47:20 cafe and zipangu a week before he lands
+47:27 at Guadalajara Columbus opinion that depends on suggestions to steer Southwest is not made with respect to
+47:33 coupon goop or Japan let's go two days after the discovery he feels he must go on to try and fire coupon goo and when
+47:43 he reaches Cuba he believes it to be from the sides the Indians make to be this very land again
+48:05 so right around here they would put the bong goo I know we got another map to
+48:15 actually act upon goo on it but yeah Cuba Cuba
+
+## Chapter 19: Columbus and Cathay (48:22)
+48:22 here we got Cuba over here right so they're thinking that this is basically Japan so this is China just put it
+48:31 together this might be what they're calling Topanga or the power or Japan let's go I mean you gotta just
+48:39 understanding over Stan that day pretty much photocopy the old world and put it over here and call this the old world
+48:49 just all they did was photocopy the real spiel and act like they're living in your world and walk in your shoes and
+48:58 take your titles man it's which path but these are the map makers right and when
+49:09 he reaches Cuba he believes it for the size the Indians made to be this very land at the same time he's equally anxious to reach the mainland of China
+49:17 so he's in Cuba let's say you know when Cuba here right and he's trying to get
+49:26 to the China he's saying that it takes ten days to get from Cuba to China and
+49:35 on a boat especially then it might take ten days to get from here to here but to
+49:43 get from Cuba to China in this other world is more than ten days away we know
+49:51 that we don't have to be expert navigators to get that drive
+50:01 at the same time he is equally anxious to reach the mainland of China he's determined to deliver the letters to Catholic kings to the grand time he's
+50:10 looking for press to John he's looking for freeze king press to John he's looking for Cathay he's looking for the
+50:17 grand car remember his little four cat a
+50:21 cat a cat a by the way that's where
+
+## Chapter 20: The Grand Khan's ships (50:30)
+50:30 Catholic comes from Cathy Cathy catholic' cat day let's go the Catholic
+50:38 Kings to the grand car now so hope is an anachronism now with the Saint grant
+50:47 Colin he gathers from the natives of Cuban monarch was now at war so this
+50:55 priest king at defining is already at war let's go you know about the war we talked about the Genghis Khan impressive
+51:03 John situation we talked about the moral more situation so the Cuban monarch was
+51:16 now at war the cons great ships he understood came to Cuba the Kahn ships came to Cuba
+51:23 remember Cuba used to be called Hawaa hawaai but they spelled a Ju a genuine
+51:30 wah-wah let's go and that's where the con is that's for the priest king that's where the Israelite king in at least one
+51:38 of them not he's saying the cons great ships came to Cuba 10 days journey from
+51:49 the Chinese mainland ten days journey
+51:54 from Cuba to the Chinese mainland right up in Mexico and right up in Mexico you
+52:04 go right to the crest giant King in the May the Chinese cat day Chinese mainland
+52:11 right here in Cathay and India superior right India superior right Japan China
+52:23 Cuba Japan trying to get to the mainland and the chai What did he say
+
+## Chapter 21: The Northwest Passage (52:33)
+52:33 ten days journey from the Chinese mainland the cotton of the West Indies would sure be a good market in these cities
+52:40 His Majesty was perhaps in the grand city of Cathay okay very close to
+52:50 Prester John all we see in the picture always seeing clearly His Majesty was
+52:58 perhaps in the grand city of cat day it is certain he writes while still off the Cuban Coast that I am the front of Sato
+53:06 and against against eight of them Amoy harbor in Hong Kong and again in Kerry
+53:13 but in Canada which was described to him as the mainland behind Hispaniola in our language the north coast of South
+53:21 America Columbus believes he has at last located the name and kingdom of the car
+53:29 where we're talking South America we're talking cat day amen we're just talking press the John
+53:36 I thought me we just talked it priest-king pressed each other
+53:45 it's all we do talking uh suppressed talking that's impressive jump let's go
+53:55 alright alright so that's out the Atlantic Monthly volume 104 you can pull
+
+## Chapter 22: Garcia's American Indians (54:04)
+54:04 up this link in the canadian a psycho PD if you want to get some more on the connection between the strait of Annie
+54:11 and the Bering Strait part of the legendary Northwest Passage linking the
+54:19 Atlantic and Pacific Oceans old in the new world they're saying write the name probably originated from any up a
+54:26 Chinese province was China mentioned in a 1559 edition of Marco Polo's book it first appeared on the map issued by
+54:34 Italian cartographer Giacomo stall D about 1562 we got some of that straight
+54:42 of an Ian separating Asia from America the straight grueling European imagination everything to them was this
+54:49 foundational fantasy this mythology the straig ruin European imagination has an
+54:57 easy ceiling making a year making Europe with the residents of the Great Khan and cafe so they knew they can reach the
+55:07 Great Khan in cafe by heating up this straight they can calm down this Bering Strait to
+55:15 get to presage eyes Kingdom any and how does this connect to Peru how does this
+55:21 connect to them we're talking to hidden countries in
+55:33 America such as Florida the kingdom of Annie and in the land of Peru
+55:43 how does it connect to Peru let's keep going so get that drive get
+55:54 that drive we're just talking about the great car and that this mystical situation that
+56:00 we're calling the what the mythical stratum Hania so it's a myth it's all a
+56:10 myth it's an imagination Prestage on Zamir and you put all these myths together you might reach reality zone you know I'm saying you might reach
+56:19 reality when you put all these myths together we're just talking American man
+56:28 we just talking cat day we're just talking a great time the grand car priest-king press the job now here's
+56:37 where just here's where the marbles start to roll another great source that
+
+## Chapter 23: Hebrew ancestors (56:45)
+56:45 I you know just dug up man in the last few hours or so going crazy digging man digging the lost the Ten Lost Tribes a
+56:55 world history by Zebby Ben door minute
+57:07 we'll get it from right here pull up the link however Garcia's main
+57:13 question was who had populated the
+57:19 Americas my Noddy and how he was convinced in other words how to press a giant get there well then you gotta go
+57:28 all the way back to MU to figure this out but they're gonna connect it to Atlantis let's go he was convinced that the earliest ancestors of the American
+57:37 Indians were in fact Ebru I remember we just talked about the
+57:44 races of men so let's finish this and then go back to the other one cuz we got
+57:52 a bunch of sources up all connecting presage on to America all connected this antion situation and then you can go
+58:01 back into the theory of connecting it with this Arnon situation and I forgot
+58:08 which River situation horse Butler connected Arnon with but I know it's connecting with Jordan and I know it's
+58:16 connected with the yard and I know it's all very important with this whole Moabite israelite you know saying
+58:23 territorial beef man and this is again out the races of men by Robert Knox
+58:32 their labors proved that everything there that lived was specifically different from living beings on any other leg
+58:40 including you copper color noggin you are different than any other living beings on any other land that even the
+58:50 age difference pacifically from the Apes of the old world by having an additional tooth and by being without the central
+
+## Chapter 24: The old world vs new (58:57)
+58:57 spider hole in the retina of the eye found in man and in the Apes of the old world that the new world was an
+59:05 erroneous phrase seeing that it was a very old world
+59:10 in every sense of the word I mean I've
+59:19 been yelling for hours I don't want to keep yelling on you I'm just saying come
+59:25 on man it's right here we in the races of men how long do we been digging all the race of men and watch what comes out
+59:33 of it left it aqua tide battle
+59:45 founding man in the apes in the old world that the new world was an erroneous phrase man stop calling it a new world when you know it's the oldest
+59:53 world and they're telling you this this researcher Robert Knox is telling you this in races of men you're talking about the dark races of men right now
+1:00:01 the dark races of men so see bronies to
+1:00:09 call this a new world seeing that it was a very old world in every sense of the word that the copper color race of
+1:00:17 America stopped
+1:00:39 let's get it again American in 1828 Webster dictionary a native of America
+1:00:46 originally applied to the aboriginals or the originals or copper color races so
+1:00:54 you copper color not a body bag that's what we're talking about because you were just you were just found here by
+
+## Chapter 25: Lost Tribes theory (1:01:02)
+1:01:02 the Europeans and then they took the title okay let's go
+1:01:11 are we in the races of man let's go we got so many great sources up it's a beautiful day
+1:01:25 the zero knees to call this the new world when it's very old man very old world in every sense of the word that
+1:01:32 the copper color racist and America we just got it that race which extended
+1:01:39 throughout the length and breadth of the land negro you would stand throughout
+1:01:48 the length and breadth of the land you are the America you are the descent of the priest King President John King
+1:01:55 David it's happening right now right in your face you are Israel but you copper-colored Nagas were neither
+1:02:04 metamorphosed Welshman nor cannot men nor Norwegians nor even Polynesians the
+1:02:13 last hypothesis I believe offered the credulous for the people peopling of America the credulous
+1:02:21 we're going to go crazy always accepting that stand by of the Thoroughbred theorists namely listen up you went
+1:02:31 through all this to tell you the drop namely that the copper indians that is
+1:02:37 the true Americans were the Lost Tribes of Israel who fled there on rafts headed
+1:02:47 I suppose by prester job
+1:02:56 I mean what we need some more war drums up in this month man we need to keep the party going for pressing job 41 your
+1:03:04 time quoi will let go will let go I mean pretty soon it's gonna be on and
+1:03:13 cracking just like this Nick
+1:03:23 all you I mean it's a brand new year right is your dancing
+1:03:28 are you feasting well let go okay you
+1:03:43 know I get a little excited just putting all this together and we're going to bring it all home with this ante on and
+1:03:48 just you just surf the wave with it so we're putting together what these
+
+## Chapter 26: The Phoenician theory (1:03:57)
+1:03:57 researchers are all putting together that this is the old world this is the
+1:04:01 land impressive job and what I suppose
+1:04:11 that you are the copper Indian the true American that the tribes of Israel
+1:04:22 following procedure
+1:04:34 all right let's go back the Ten Lost Tribes the world history
+1:04:44 let's go now that we got that taken care of now that we know when we talk priests
+1:04:50 King he's the king of the Indians he's the king of the copper color not as the king of the Indians got the drop on the
+1:04:59 Fountain of Youth this is King David man this is King
+1:05:08 David man in cat day Machiko the four
+1:05:23 corners Cali we're just talking me
+1:05:36 let's get this equipment he was convinced that the earliest ancestors of the American Indians were in fact
+1:05:45 Hebrews wait a minute we just ran in the races of men that you
+1:05:51 copper color Indians you you Nagas you know goose the peopling of the
+1:05:58 Americas is connected to the copper Indians the true Americans the Lost Tribes of Israel following priest-king
+1:06:07 press to jump nice and easy right nice and easy right 1,500 1,500 let's go
+1:06:16 but then we get it over here in another source the Ten Lost Tribes of world history and Zev a Ben door Vinick says
+1:06:27 what Garcia was convinced that the
+1:06:35 earliest ancestors of the American Indians were in fact Ebru so multiple researchers in multiple timelines is
+1:06:43 connecting you copper-colored Nagas you Negroes with the real Hebrews with the real Israelites and now you're seeing
+1:06:51 the proof on the maps who and where your priest King is rocking act and that you
+1:06:57 are in India superior right now let's
+1:07:03 tie it all to Atlantis let's go to be sure Garcia mentioned other ancient peoples who also came to Americans such
+
+## Chapter 27: The Asian route (1:07:13)
+1:07:13 as the Egyptians Phoenicians who he said
+1:07:21 at first populated Atlantis and then the Americas each by their own right could
+1:07:28 be considered the original Americans yet Garcia insisting that Hebrews had
+1:07:35 arrived here first so all this wing Wham you're getting
+1:07:45 from all these people when you tell them who you are that you are the original
+1:07:55 there you are the Americana and they
+1:08:01 give you all this about it oh well you're not you know copper doesn't mean that you know it means a little lighter
+1:08:09 tannish you know I got a grandma I got grandma's pins you know I got a whole jar for the ground balls pennies I
+1:08:16 know what copper looks like when you put it on the hand of a Negro that was just
+1:08:25 found here by the Europeans so even when
+1:08:33 you factor in the Egyptians which we know are coming from Atlantis the siding and the whole crew right but they're not
+1:08:42 original here this is Presta john's land they're not original here Atlantis is
+1:08:51 hijacking in trying to you know I'm saying dominate and control all of these
+1:08:59 mythical magical kingdoms that's already dominated by the priests King Prester John and with the help of Genghis Khan
+1:09:07 and all them they try to do it again but
+1:09:14 this Atlantis is a hijack the original land belongs to the people belongs to
+1:09:21 the true people not the Atlanteans not
+1:09:28 the Egyptians we're talking the original
+1:09:34 we're talking or original
+1:09:40 so what do we got we got Garcia go in the back for you letting them know that
+1:09:47 whether we talking to junctions or Phoenicians each by their own right could have could be considered the
+1:09:55 original Americans yet Garcia had to keep it trill insist the Hebrews had
+1:10:02 arrived here first we're talking to connection we move Garcia seems was more
+
+## Chapter 28: Kingdom of Anian and New Spain (1:10:10)
+1:10:10 interested in establishing the ten tribes theory than can proving the validity of the Atlantis theory itself and therefore was careful to always or
+1:10:19 also cite the theory that the tribes actually migrated to the Americas through North Asia so he had to you know
+1:10:28 kind of do what seemed Cretan eyes theory and put a little bit of their hijack in it as signs would one day
+1:10:36 actually proved to be possible well that's not a fact this is the old-world man they didn't need to migrate it they
+1:10:46 didn't need to migrate now check it the Asian Theory was not only much stronger
+1:10:52 and that involved no need to revive Atlantis so they can skip over that but
+1:10:59 it was closer to older and more familiar speculations about the North Asian location of Asura's in the possible
+1:11:06 Arctic track to America here Garcia employed another tedious method of finding Hebrew isms and Native American
+1:11:15 rights and languages a systematic presentation of an array of clues and evidence drawn primarily from biblical
+1:11:22 sources but also from classical texts and contemporary studies most notably those of Juan de Torquemada among other
+1:11:31 things he claims that the route Mexi just like we digging off came from the Hebrew word Messiah the word mashie
+1:11:40 which is actually Hebrew so when we talk Mexicans were talking about the mashiac or the mess she or
+1:11:48 Moses mess she mo Shay and the Mexican language indicates the commander that
+1:11:55 had the captain asking how could those tribes go to the Western Indies crossing
+1:12:02 such an immensely the immensity of water than an infinity of lands Garcia's answer sticks to the concrete
+1:12:12 from Grand tottering they could go via land unto Mongolia and from there pass
+1:12:18 through the straits of any which are very close with a very narrow and go to
+1:12:27 the kingdom of annia the kingdom of Enya so here we have a mention of the kingdom
+
+## Chapter 29: Telesis map analysis (1:12:33)
+1:12:33 of annia just like we were just talking here about the kingdom of annia and in
+1:12:42 the land of Peru they said here we're talking about Hattie yeah you know very close right these are two theories but
+1:12:50 they're coming together here we're talking about any eye for the kingdom of
+1:12:57 NER that is already the Terra firme or the land of New Spain
+1:13:03 well what's New Spain my people Mexico
+1:13:12 New Spain right I mean to pay and sometimes they call
+1:13:23 Mexico Newsbank sometimes they call Hispaniola you know talking about a Haiti and these different areas which would be more
+1:13:32 closer to Peru when I look at a kingdom in Peru or you just talking New Spain Mexico with the Mexi right right that's
+1:13:41 the Prestage on the kingdom of annia where they got to do a priest king
+1:13:47 presage on everything everything cuz he didn't call it bikini panty let's go we
+1:13:57 in the mind of a hijack trying to get the job so from grant artery they can go
+1:14:06 via Atlanta to Mongolia and from there pass the Straits of annia which will very narrow and go to the kingdom of
+1:14:12 Kenya that is already Tara Fierman of New Spain straits of India separating
+1:14:19 Asian America appear on our Telesis map at a see above as a sea above the China Sea just north of Japan hmm
+1:14:29 so we got a straight or we got a see they are apparently named after a local
+1:14:38 named Anaya just south of azimuth so you
+1:14:47 already know the hazards right here right over the four corners same spot the kingdom of Annie on for any unread
+1:14:55 'no appear first in 1559 map of Asia
+1:15:00 made by giacomo or J couple Castaldi we just talked about this Italian
+1:15:08 cartographer who's Matt with the basis upon the witch fort Elias created his map of tartar tartar II decided at the
+1:15:16 local and Neil mentioned by Marco Polo was a kingdom or to China north of China
+1:15:23 right so if they got China right here then north of China you're running right into this kingdom of Hanny
+1:15:31 north of this china right here on this mat all you got to do is big that's big
+
+## Chapter 30: Greenland route (1:15:39)
+1:15:39 bastard
+1:15:54 on their way from asthma to the kingdom of Annie on the ten tribes he asserts
+1:16:01 picked up some customs and rites observed in that Kingdom and province careful to provide a complete picture at
+1:16:08 the possible path to America Garcia also discusses the green land routes the green land routes which we see right
+1:16:16 here there's a route into Greenland let's go we just surfing the way so we
+1:16:26 got the green land routes providing a review of several suggestions put forth by other scholars among from Greenland
+1:16:33 among them Greenland who maintains or excuse me Guinea Beth Guinea get Jenny Breyers son
+1:16:42 like that who maintains that azimuth isn't grant artery grande tartar that
+1:16:49 they're calling this India superior then are they also calling this grand tartar in reality when you got the priest king
+1:16:59 Prestage are already here and we know when we talked Tartars are pretty much talking Genghis Khan's people and then
+1:17:07 when you talk to could tie and Cara could tie you're talking Prestidge eyes people all labeled Mongols let's go
+1:17:19 grant artery that it said as it is said in address it is across the river Euphrates we know we got that document
+1:17:28 showing the phrase River and America we got that the ten tribes went to the desert artery and from there to the land
+1:17:36 towards the island of Greenland because in that part it is said that America is not surrounded by sea and in other parts
+1:17:44 it is enclosed by the sea and almost in Thailand man you dig on it man you dig on it the green land is another
+1:17:53 interesting dig man we start digging on Greenland here it says this mode of
+1:18:04 argumentation kicked in 1681 with Diego and grant Rocha a physician from Lima who and serving difficult passages in
+1:18:12 Spanish America roaches lengthy tratado unique oh all that hi is indeed unique
+1:18:19 and singular covering all peoples from Santa Fe in the north of Mexico and Peru to Chile Rocha and Hart and Spanish
+1:18:27 patriot as his 19th century editor dubbed it makes the argument that the Americans ancestors were descendants of
+1:18:37 ancient inhabitants of Spain in the first place and of the Israelites and
+1:18:45 Tartars in the second weight of it wait a minute are you saying a lot Rocha Roca
+
+## Chapter 31: Spaniards and Tartars (1:18:52)
+1:18:52 so now you say that these indigenous
+1:18:59 people are descendants of ancient
+1:19:07 Spaniards or to ancient you know I'm saying nagas of spinning you could say
+1:19:14 but mainly that there is relax and descendants of Tartars and Israelites Tartars and Israelites letting you know
+1:19:21 that you got some of Genghis Khan's people to Tartans and you got some oppressor Jon's people the Israelites
+1:19:29 that's why there's a distinction right here that these American ancestors were descendants of the Israelites and the
+1:19:38 Tartars so you got some oppressor John's people some of Genghis Khan's people but let's deal with this ancient inhabitants
+1:19:44 of Spain well so with that I mean could we look at it and surf the way are we
+1:19:51 just talking about the Swart these Spaniards man are we just talking about the so called more which we know
+1:19:58 when the when the Hebrews got expelled in 1492 right we know that that's also
+1:20:06 you and our people they are right there so they're just connecting I think us to our people that's already in Spain
+1:20:23 you know we just talking about our people in Spain we're just talking about
+1:20:32 our people that spend this so don't get it twisted so yes we're all connected we
+1:20:40 know we got our israelite family over there fighting the same hijack we fighting over here and it's a small world man because it's the three India's
+1:20:49 man and it's all under King David
+1:20:57 when you talk New Spain look at the flag and that's gonna be the same the same cross man right to say it rules the same
+1:21:06 tile that we've been talking about more
+1:21:09 [Music]
+1:21:12 ancient inhabitants of Spain in the first place ain't America's ancestors were descendants of quote ancient
+1:21:20 inhabitants of Spain in the first place and the Israelites and Tartars in the second place so you got all this right
+1:21:27 you got the Israelites and the Tartar I mean what's this this is a young Archer
+1:21:37 a young soldier of the Holy Roman Empire Holy Roman Empire man so it's all you
+1:21:45 it's all you let's go let's talk r9 man
+
+## Chapter 32: Flag of Peru (1:21:55)
+1:21:55 and then we're gonna start making our dismount man and bring it on home so what's the possibility when we keep
+1:22:02 touch saying any odd right and there we already said we know they're hiding something
+1:22:09 this is also the flag of the Viceroy's of Peru
+1:22:15 follow the cross let's go follow the tab we know the heights out in the game and
+1:22:24 all these links when it says the Antion River Aniyah is that are not in numbers
+1:22:30 it is simply an e now I checked my cell phone I checked my stones edition tonight I checked my 1611 Bible and all
+1:22:39 of them are translating even in numbers as are 9 not any young but since we see that they're hiding a connection clearly
+1:22:48 between a neon and or not then it enables us to be able to especially
+1:22:55 bringing this a neon kingdom situation right here to the land of Prestage on
+1:23:02 connecting it to the Bering Strait connecting it all the way to Peru then
+1:23:10 we see why they're taking such a you know real sophisticated matrix type of
+1:23:16 glitch you know way of hiding this stuff when it clearly says any heart in all these passages and i'ma leave this link
+1:23:24 so you can check it out all these st. any odd right here but then when you click on each and every one of them and this we go onto page two
+1:23:31 or three you're gonna switch it back to our non in the text which makes us want
+1:23:38 to get the actual text so that they can't matrix us this is the issue about reading these texts in the internet is that they can just put algorithm and
+1:23:47 just change these titles up just like that and it affects every single text where Arnaud is supposed to be a Nia so
+1:23:56 let's surf the way so when we talk are nine or Aniyah his
+1:24:09 first mention in numbers 21 which we've just got that's the border between the mo out between Moab and at and it in the
+
+## Chapter 33: Moabite Stone (1:24:17)
+1:24:17 amaranth the valley of our nine and the next verse undoubtedly indicates that numerous bodies contributed to the
+1:24:26 mainstream it formed the southern border of the land assigned to Ruby
+1:24:43 this is interesting where we see it like this because even though they're trying to put it in the other world
+1:24:50 this definitely looks like you know the west coast of North America right like this will be Cali and then you got
+1:24:57 Ashtaroth right here with this you know kingdom of a neon would connect to would be you know I mean it's almost like they're putting in here but you got to
+1:25:05 see you could think this is the other world of this this is the old world here you know saying it's very interesting
+1:25:14 man it formed a southern border of the land sign to Reuben man so you got Reubens land around this area the City
+1:25:22 of Aurora stood on the northern edge of the valley Deuteronomy three hits on YouTube judges
+1:25:29 twelve are UNAM was claimed by the ammonites as having marked the southern limit of their territory when Israel
+1:25:39 invaded to lay judges eleven they however have already been driven out by the animal rights in the region north of
+1:25:46 our na was held by some high from the inscription of the Mesha Mesha measure
+1:25:54 on the mobile Moabite stone we gathered you got a different mo by stone floor man we gather that moab had established
+1:26:02 herself on the north of the or not before the time of armory under armory
+1:26:09 and eight huh she was confined to the south de river of rebellion under Mesha
+1:26:15 was put down by gerrae ahora son of AI in the expedition of isaiah against
+1:26:23 israel reached a valley of r9 but according to measure he regained for
+1:26:28 moab the lost land so the Moab Israelite
+1:26:34 land controversy is an old one that's why we can pull up documents today from
+1:26:41 zillya s bay claiming longitude and latitude for the bays and the ails in this same period the same portion the
+1:26:50 same piece of land they're still trying to claim it and you being at war in the same
+1:26:56 you've been at war with these hijacks man you know I'm saying these Genghis
+1:27:03 Khan hijacks these Moabite or more and more these other situations still claiming longitude and latitude for
+1:27:11 Prestidge on slag saying oh we're all the same people were all more join the more Sun stupid sons of President John
+1:27:20 we're not all descendants of President John you know I mean we're not all
+
+## Chapter 34: Moabite Prophet (1:27:27)
+1:27:27 descendants of the priest-king pressed duck he was at war against the soldier
+1:27:34 he was at war against the Moabites this is the function this is the holy ground
+1:27:40 this is King David so interesting take
+1:27:49 on this so you see how it's all connecting to these Moabites that you wasted and that got me kind of digging
+1:27:56 into this more even more and it's just you know look you talk about the
+1:28:03 descendants of President John and the descendants of luck all right other trials other trouble and we don't have
+1:28:12 to make it out we can get it from you know these great sources that lay it out you know saying love to this bro warlock a sube something like that
+1:28:21 it's the Prophet right the Moabite prophet because Israel only has Israelite prophets it's a mole by
+1:28:29 Prophet how do you know sister Thorndike
+1:28:36 Bernhard dictionary 1979 makes a direct connection between more and Moab it states that more comes from the Moabites
+1:28:45 of the biblical Moab Sun of life that's your try this is your problem
+1:28:52 don't make all black people in America
+1:28:56 under this prophet and why why me
+1:29:04 because the Moabites from the land of Moab receive permission from the
+1:29:11 Pharaohs of Egypt to settle inhabit North West Africa and America so they
+1:29:21 receive permission from the Pharaoh you were at war against the Pharaoh they
+1:29:28 were doing treaties with the Pharaoh the same way to do treaties of peace and friendship with this current Pharaoh of
+1:29:35 the matrix system the united states corporation don't clean we're the same
+1:29:44 we don't rock the same if it's truly your land you fight for you stand up and
+1:29:51 say you know what the treaties when it's not your land that's when you start making treaties and that's when you need
+1:29:58 permission cuz it's not yours it's anything that's yours you don't need permission you rock or we rock out you
+
+## Chapter 35: Moors in America (1:30:07)
+1:30:07 know I'm saying you did their Dominion in the inhabitation extended from the Northeast in Southwest Africa across the
+1:30:15 great Atlantis even to the present north south of Central America what their domain you sounds like at our nuri
+1:30:25 situation sounds like a genghis khan dominion type of situation like the old maps that we got of a maxim and now it's
+1:30:33 all ham and cush am a cush it's their dominion of hand and cush but we're just talking about certain tribes we're
+1:30:40 talking about with their cane and night get tight and amorite brethren they don't talk about Israel no more Israel
+1:30:49 don't exist on their a mix of maps so you is realized today under Prestidge
+1:30:56 I've this is your king this is your car this is your ancestor we're just talking
+1:31:02 about Prestage ah but now you got to be having courage to rock with a maximum you know I'm saying I mean
+1:31:10 man you gotta be Canaanite Hittite or amorite or Moabite that's the click
+1:31:16 Psalms 83 Confederacy it's a Dominion
+1:31:22 and a hijack but the Hebrews are there first and inhabitation extends all the
+1:31:31 way to North South and Central America also Mexico and the Atlantis Islands
+1:31:38 before the great earthquake which caused the gray Atlantic Ocean and then we talk about a little bit Roscoe out evidence
+1:31:46 of the Moors inhabiting pre-columbian America to explain to Horace butler's boo Carrasco out they even quoting mr.
+1:31:52 Butler the amorite under the nation of Moab exciting other sources that ancestors of the historical Moors join
+1:32:00 our more temple but what if you're not mo ad what if you're not caning what for not the hittite or am i right
+1:32:09 we're talking tribal wars we on a warpath now we ought to walk that minute snakes on
+1:32:21 [Music]
+
+## Chapter 36: Biblical translations (1:32:25)
+1:32:25 let's get this dismount man I mean can we find an en anywhere in the script nah they're changing it all to r9
+1:32:32 but if the Aeneid is connected you know saying right here with the Atlanta press
+1:32:38 the job then the r9 biblically is connected right here press job and even
+1:32:47 when I dug on all the translations in the BLB classic man I'll leave all his legs were just talking numbers 21 24
+1:32:54 says Israel smote him with the sword and possessed his land from r9 until you
+1:32:59 buck from are denied unto Jabbar but what happens when we're looking for this
+1:33:08 in the New Living Translation from my land from the a neon River to the Joe
+1:33:14 Baca River and numbers it is simply called an ER so this brings the story
+1:33:25 right home now you can read and do all the searching you can in the script and when it's talking or not and we're
+1:33:33 talking about the Moabite israelite war with the Moabites and the amorite and
+1:33:39 the hittite and the canaanites when you have war against the Sultan when fresh
+1:33:47 DeJohn is at war against the Sultan you have war against changes card and by -
+1:33:53 and mangu and cool blood when you're at war man you realize it's a frequency war
+1:34:01 and you're the last tried to wake up claim your leg cuz you are there Margaret car
+1:34:07 you are the originals and this ain't no play play
+1:34:17 and all these translations man they change them all to r9 when right in your
+1:34:23 face it says any any any uh cuz they don't want to put it right here in the old world they don't want to put the
+1:34:31 story here but that's what horns butler's doing and that's why this cat is quoting horse buzzing man Hey look man rots cry out or his brother had to
+1:34:40 drop does he's bringing the r9 you know connecting it with the reality of the old world I gotta get back in that to
+1:34:48 see you know what he's talking about because I'm you know I'm not using his research I'm not using your research this is the last seven eight hours of
+1:34:57 recon with the tribe let's go this ain't no play clip
+1:35:08 and again follow the tile follow the child man cuz the towel might lead you places if you want the body back
+
+## Chapter 37: Mapping the Kingdom (1:35:18)
+1:35:18 I mean if you want the body back in America pull it up yourself and you're gonna see
+1:35:25 right here a neon Regent and it's the
+1:35:31 same place that Prestidge odd is that now connect that with the r9 in the
+1:35:39 valley of r9 and all the whole situation in I was 21 and doing Robyn's 3 get around me 3 again this is North America
+1:35:48 look at Preston I'm like a cat they look at Mexico same place Annie in reaching
+1:35:57 reaching America Annie Annie Annie right over Kylie Mexico's right here for rules
+1:36:06 right here this whole thing's a knee up and it's connected to the rooms we're
+1:36:12 talking for ruling body bag body bag for
+1:36:19 the illusion so all this great talk on Hania and we see a right in her face any
+1:36:26 american any American an American a I'm
+1:36:33 just talking india superior Maine is is Annie and man I'm talking about the
+1:36:40 ladder president jive is Annie and man so we go back here we're talking about the mythical strengths of Annie it's a
+1:36:50 man because Presta John is amid the mythical straits of Annie uh they're
+1:36:57 looking for it's in their imagination I mean get to get to drop the mythical
+1:37:03 strength ahead yeah by Godfrey Sykes get the drop look at this map any of
+1:37:11 America any of its all that any ideas all that man and that brings to light a
+1:37:19 whole nother flow when we're talking or not well we know we're just talking
+1:37:26 oh yeah we talk at you talking any numbers it is simply Annie Annie on any
+1:37:36 body bag man why because you are the
+1:37:45 true Americans the lost tribes of Israel
+1:37:50 headed by Prestidge on you can get
+1:37:57 deeper when you talk about the conquest of Peru when you start digging on the kingdom of any odd and connects with Peru they're gonna bring you right back
+1:38:06 into that guard see a situation that we just talked about a Spanish colonial administrator who served as a member of
+1:38:14 the Council the Indies and the audience ears of Panama and Lima in 1542 the
+1:38:23 Spanish created the visa Roy of the Newcastle which shortly afterward will be called the Viceroy's Peru in 1544
+1:38:31 only Roman Emperor Charles to give no he just saw a picture of a year a little black boy who was a Holy Roman warrior I
+1:38:41 with a bow and arrow so will you think the holy roman emperor charles ii v look like put it together
+1:38:48 my people put it together my people we are the war path
+1:39:10 Holy Roman Emperor Charles fee
+
+## Chapter 38: Conclusion (1:39:18)
+1:39:18 it's a more war--but Ganga's kyle
+1:39:23 Prestidge er the TARDIS is relaxed the car at the time
+1:39:31 Cafe cafe Karla khatai car a cat de
+1:39:37 Indias Prestage on india superior a neon
+1:39:46 region america same place india superior
+1:39:53 what holy roman empire emperor charles to fit name Lascaux Nunez Vela peruse
+1:40:03 verse first visceral so this this this Negro over there is called it out shots right so he names Blasco the first
+1:40:13 visceral meaning that he's just colonizing the out of you but the visceral T was not organized until the arrival of visceral Francisco
+1:40:22 Alvarez de Toledo who made an extensive tour of inspection of the colony because now they're colonizing you now they're
+1:40:31 colonizing you right because they want domain II and right is there demeaning
+1:40:37 man there Dominion that an avocation extends from the northeast Southwest
+1:40:44 Africa Morocco and all that across great Atlantis even into the present North
+1:40:51 South and Central America and Mexico we have colonies now my people now we got
+1:41:00 some colonies going on so now they got these Viceroy's colonizing you and they
+1:41:07 look like this so this is what you just need to sink in and this is what you're up against when you talk about people
+1:41:15 behind the scenes behind the scenes yeah man I mean they look like you right he got his beard you
+1:41:23 know I got a thing he'll be standing on on the corner with any camp right now what you're talking not a Charleston
+1:41:32 fifth back who colonized the kingdom of the priest came press the child you know
+1:41:41 well after Genghis Khan already started the motion yeah man I'm talking Charles defense man this right here with the
+1:41:50 crown that's Charles v Charles Quinto a panel from the painting of Largo Museum and Lima Peru depicting the Inca
+1:41:58 emperors this panel shows the last seven Incan Emperor's and the subsequent first the first European emperor of the Inca
+1:42:07 Charles Roman Emperor Holy Roman Emperor Charles to fetch arms Queen to as the
+1:42:13 fifteenth Inca Emperor 15th Inca Emperor now he's the Emperor the Inca see how
+1:42:20 he's cutting off your lineage my noggin you see I was cutting off the lineage of
+1:42:26 the Hebrew cuz we don't have to go far we was already told to drop that you are
+1:42:35 the descendants of the Israelites over and over again over and over again man
+1:42:41 racism man the copper Indians the true Americans Lost Tribes of Israel
+1:42:48 just to see the truth that these Israelites were hijacked by people that
+1:42:56 look like them more or more war Charles
+1:43:04 the fifth man wakey-wakey you notice the connection
+1:43:12 with the Inca when we got another great book love to care of me oh that's breaking down how the Inca were literally the tribes of Mong Kok on
+1:43:21 grant grandson or great-grandson of Genghis Khan so now they already are connecting the Inca with Genghis color
+1:43:29 which is why they were beefing with the other indigenous people and ruling over them and dominating them in Peru
+1:43:38 but now you see that Charles to fit there's also an Inca Emperor which will connect him again to Genghis
+1:43:45 which is only the moles or the Moab's man we're just talking India's superior man we just talking prest-
+1:43:52 child we're just talking the copper color or maracanã
+1:43:58 remember man you already home this is your world you just you just fitting
+1:44:06 back in to your reality you know I'm saying this is a reality check we're talking the kingdom of Ann
+1:44:14 talking to priest king pressed each other this is presage on 41 allow a while keep
+1:44:22 having an incredible Shabbat man and Di's didn't hijack Smith dies doom
+1:44:29 hijacks in real time and remember who is Prestidge on the priesthood the Marvel
+1:44:40 car the real copper color not found here
+1:44:47 by the European now we know we can connect our royalty we can connect the
+1:44:55 myth we can connect the anti in the land
+1:45:02 of Peru in the ante on right here with you allow y to the home team we're gonna
+1:45:11 keep rising and keep driving and realize you are already home peace and power
+--- END OF TRANSCRIPT ---

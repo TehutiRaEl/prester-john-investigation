@@ -2,12 +2,1337 @@ n: 56
 title: khandrop 2020 | #55 | Prester John or the Noble Ethiopian | Amazon High Queens & Rajadhiraja Jadaron
 video_id: 4uzIin943Z8
 url: https://www.youtube.com/watch?v=4uzIin943Z8
-duration_seconds: 10606
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 10606 (2:56:46)
+published: 2020-06-01
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 6606
+likes_at_capture: 342
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-29 03:32-03:38 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 1290 (1278 verified from the saved panel PDF + 10 from the live-panel tail read, 2026-11-29 03:32-03:38 PST + 2 from the follow-up seam-fill read, 2026-11-29 03:44-03:53 PST; last segment not independently corroborated)
+first_segment: 0:00
+last_segment: 2:56:42
+fetched_date: 2026-11-29
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/056_4uzIin943Z8.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 10 segments 2:55:32-2:56:42 from the live-panel tail read (same browser run as the PDF, 2026-11-29 03:32-03:38 PST). Tail text verified against the PDF-verified overlap (head of the tail, 1:39:55-1:41:59): 15 overlap segments — 15 exact. The PDF governs for the overlap region; the tail text is used ONLY for segments after the PDF cutoff. Final segments use the fuller wording visible in the panel screenshot at the bottom, per the report. SEAM FILLED 2026-11-29: the 2 segments 2:55:15, 2:55:25 were inserted from the follow-up panel re-read (browser task ran 2026-11-29 03:44-03:53 PST, measured); the re-read confirms the 2:55:08 overlap segment and the 2:55:32-2:56:42 final segments verbatim. The seam is now continuous (2:55:08-2:55:32, max jump 10s). Last segment NOT independently corroborated by a second browser run.
+- CAPTION GAPS (from the final file, timestamp jumps >20s, nothing invented): 3:37 -> 4:02 (25s), 46:57 -> 47:20 (23s), 48:56 -> 49:20 (24s), 50:37 -> 51:02 (25s), 1:11:58 -> 1:12:20 (22s), 1:35:55 -> 1:36:17 (22s), 1:36:39 -> 1:37:13 (34s), 1:45:30 -> 1:45:56 (26s), 2:08:38 -> 2:09:02 (24s), 2:27:50 -> 2:28:12 (22s), 2:29:57 -> 2:30:21 (24s), 2:34:17 -> 2:34:40 (23s); no segment in the PDF or the tail read at those points.
+- Repair 2026-11-29: 1 merged line split (1:59:09/1:59:18 — the 'Skip navigation' link was interleaved between the timestamp and its text; tokens stripped) + header segments count corrected 1277 -> 1278 for the split; CC line STANDS (this run's report establishes the 'unavailable' reading); builder header window/fetched_date corrected. 'Sign in' bleed: 38 occurrences in segments remain (pj-signin-bleed).
+- CHAPTERS: 10, times match the browser report 10/10; titles 9/10 exact — Chapter 6 is 'The Nestorians and Mongols' in the PDF (kept, the PDF governs) vs 'Nestorians and Mongols' in the report (the report drops the leading 'The'). DURATION: the player showed 2:56:45 vs the playlist's 2:56:46 (1s difference, the usual rounding). PUBLISHED/VIEWS/LIKES: published 2020-06-01, 6,606 views, 342 likes at capture. Last segment 2:56:42 vs 2:56:46 duration — 4 seconds of outro with no captions is normal.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
+- The browser task quoted no segment count (the panel displays none); its first segment (0:00) and last segment (2:56:42 'wha') match this file. The panel print renders only part of the transcript (to 2:55:08), so the tail was captured separately as verbatim text. Counts above are from the PDF + tail.
+
+
+## Chapter 1: Voynich manuscript mystery (0:00)
+0:00 [Music]
+0:06 welcome to the 55th installment my Nagas we made it man
+0:14 55 let's go we got five more teas baby Prestidge our investigation will always
+0:23 continue the water will always flow this is a great place to pick it up today man
+0:30 in the Voynich manuscript digging on the Conn David connection the Raja Raja
+0:37 Chola love to yosef man I bet I've been promising to get back to this mental -
+0:43 bro yourself you know oh and I found an old Lake man that's really excited about it's kind of like that the same feeling
+0:52 I got finding that Columbus leg is how I felt finding this particular link right here I thought it was gone forever man
+0:59 cuz they keep taking our links down now for shellfish I'm printing this one out as well oh man you know just just fall
+1:08 back get cozy pay up to everybody surfing the wave we're doing it live shallow on to the drop drop chatter
+1:16 check to check chatter get cozy and they can't figure this out man they got their
+1:22 top teams at MIT they're topped a eyes to a I sort of figure it out all they
+1:29 can say is this seems to be a Hebraic indianized the type of
+1:38 indianized Hebrew cryptic encoded an encoded indianized Hebrew so has
+1:47 something to do with the trend is I got something to do with the noggin Sign in
+1:55 but we can't quite get our hands on what this means no one has a translation for it but they say as something to do with
+2:04 Hebrew and the Indian tongue in an
+2:11 encoded fashion something to do with nature all kind of fancy plants and
+2:19 whatnot it even with this we know we're not looking at the the og og I mean this
+2:25 is a pretty good copy even though you know this is coming out the Yale library here you know but yeah what does it mean
+2:33 right the question really surrounding the void manuscript is when was it written in fork in the fifteenth century
+2:40 or twelfth century or later the common a
+2:48 trend on this is that this Voynich manuscript was written around the 15th century but we're gonna get from this
+2:56 old fancy link here that you found and wait to see where we found it me I do
+3:03 see where we found it that's how crazy you know that's how much drop is coming in it sometimes you just gotta come back
+3:12 home a fall back y'all let me know Mickey y'all make any of this out me get it a little bit
+3:29 I mean what are we talking about maybe
+3:37 we can decipher the Voynich mask the
+4:02 mean for real this this is a coded language and even there a I can't can't crack the code this is a sealed magical
+4:11 language you're looking at my people I mean nobody's bringing this to a hood near you ain't nobody dropping this off at your school at your college you gotta go to
+4:20 Yale University and even then you don't
+4:23 know it's in your library what is it all
+4:35 about what does it mean yeah man we're gonna get to
+4:45 [Music]
+4:51 you know so everyone you know guesses that has something to do with plants
+4:58 what exactly are we talking about I'm
+5:15 leaning towards maybe the 12th century if we're gonna line it up like that but you know how I'm definitely not drawing
+5:21 a conclusion yet on this one yeah y'all
+5:36 tell me man what do you see we all get right - we gonna be right - this is
+5:47 about a 200 page document man - I wish
+5:54 we knew the code one day one day we'll be able to crack this thing it's gonna
+6:02 come right out of drop nation - I can feel it it's gonna come right out of drop nation
+6:10 tell me what y'all see dough in the drop drop chatter check - check check
+6:17 [Music]
+6:28 you got to use your third eye from this with you use a third we must find a way
+6:37 to crack the code we can't crack it for them cuz you know they'd been looking for it man so we got to crack it on this
+6:45 London you know we got to crack it just for us we can't let them know we fight
+6:50 no no no but this language is amazing
+6:59 this language is fascinating let's get to it Sign in
+
+## Chapter 2: Prester John investigation (7:05)
+7:05 we're talking the Voynich manuscript and
+7:12 you know we're gonna jump ahead and you know it's just so much fun digging on this man you know I've been digging on
+7:20 other parts of the investigation with Prestage on its this is one of my favorite parts of the investigation
+7:25 talking about raja raja chola ii love to yosef to really press the child Emperor
+7:33 solely Pandya who is press teacher who
+7:44 y'all think Prestidge on is mammy do we have I think we come a long way in this investigation you know just going back looking at the earlier drops you know
+7:52 really parts one through six I was really kind of being very non biased I was like eh you see a hijack you see
+8:01 this is that I was throwing it all out there and then we started you know spiraling you know around King David a
+8:08 lot you know and then connecting it with Moshe a lot and coming across these Pantene's and strollers and this is very exciting
+8:15 cuz we're just talking Israel just like we're breaking down the Mongol we know that the mad guy is the Mongol go get
+8:24 all those drops i'ma go you know I'm saying we're hitting the gas right now yeah I mean so I'm not gonna do a lot of going back back to the you know older
+8:33 drops you know we're just going into gas so if you don't understand something it's probably in a previous drop he's glad to surfed away
+8:42 [Music]
+8:43 Wow Wow so you know we're just talking pair PJ man so we talked PJ the reason
+8:52 why this David keeps popping up well we're connecting David on many
+9:02 fronts while he talking on call we connect to Conde gang his kinda starting to call
+9:11 himself King David King David nolley of
+9:14 India this Raja - Raja look at the date
+9:26 estimated before 1195 now say are you leaning on the Voynich manuscript being
+9:35 written you know around the 12th century or 15th century this would fit that particular puzzle piece right do you
+9:44 know me Raja - Raja
+9:49 Prestage I wore the Cholas who are the
+9:56 Pantheon's how does this connect with the with the mongol jin dynasty's and
+10:02 and Han and Han dynasties and Lao dynasties and all that we're digging on is connected with the car at Qatar
+10:10 that's why we spent so much developing a foundation over there in the Mongol connection because then it's not so
+10:17 far-fetched of a stretch to connect a connection with this India situation
+10:24 now when you're talking India's superior right now when you're talking grant
+10:30 Artaria you could put India superior
+10:38 overlapped at on Grant or Terry now this is Prestidge ah king of the three
+10:45 India's my life the three endings and
+10:50 this Prestidge on right here no husband of lady hana of babble uh he's the Sign in
+11:00 father of Solomon the first soli they
+11:06 say jewish king of tell moms yeah you
+11:12 see he's also the father of Hanan and look at his spell this Hanan right h a
+11:20 in a now if you drop the age would you
+11:27 get on ah yeah we want to get back into
+11:34 the a nian Kingdom right the ante on Kingdom which also connected us with the
+11:41 Straits of annia we got to get back in
+11:46 with this an on Ben David you know to
+11:55 these traits of a Nia is this Bering Strait scenario is this Bering Strait situation you know I'm a witch wish to
+12:03 get it up here so different I'm not to
+12:10 pull it up again Oh sounds pretty dog that's pretty dog that's pretty dope
+12:18 that's pretty dope flappin our wings doing what we do eat the Rena yeah me getting that glow man y'all how
+12:28 you feeling me I don't really date me I feel like I got that glow
+12:33 give me all day I'm just talking to
+
+## Chapter 3: The Bering Strait connection (12:40)
+12:40 Barry straight let's get this up again and again notice
+12:50 we're just talking Prestage odd is not very far from Mexico so we ain't trippin when we're looking over here for our
+12:59 promised land I knock a lot of people
+13:07 you know are very literal and they read the script I read what a dragonfly perspective don't read it don't read
+13:15 something you know you know just like in Deuteronomy you know just breaking down oh you know gone to a land that or be
+13:23 returned to a leg you know that that you've been you know away from or whatnot it's you you're being returned
+13:32 literally from a land that you have not possessed my not you've been returned to
+13:42 Atlanta you're not mindful of you have no mind you have no connection to it is foreign to you you're returning to your leg it
+13:51 doesn't have to me getting on a boat and crossing a whole ocean it means that you are returning to your leg mentally
+13:58 physically spiritually you're being awakened you're becoming aware that this
+14:03 is all it's all man pressed ajar so we
+14:16 got the Bering Strait right here a neon and I'm a mom but any on regna my
+14:23 mother's great mass well get back a town in this whole joint I mean even the Amazon Amazon was was called Tamar a na
+14:33 ano ants when you look at it nine and again we're
+14:39 just talking press the child this is out that Matt we just saw was from 1530 in
+14:47 the British Museum so they got this over here posted in the British Museum what are you supposed to think about oh
+14:57 you're not supposed to pay it no mind today in 2023 you just supposed to say eh yeah but I was gonna go to Jerusalem
+15:06 over there yeah okay even when you know
+15:11 what you know Bering Strait so this map
+15:27 maker has placed President John and his idolatrous neighbors so think about all Sign in
+15:34 the I dolly idolatry surrounding and within the Kingdom of Israel even you
+15:42 know dealing with those kings that we went over before like a hub all the idols you know that they built to be out all that stuff yes so just bail all that
+15:51 stuff's poppin off right so press to Joe and his idolatrous neighbors not very
+15:57 far from Mexico
+16:04 [Music]
+16:13 yeah let's figure that right I'm just talking Roger your right shoulder press
+16:22 to Joe let's go we impart 55 we hidden the gas we spread no way
+16:31 so this president John is the father of a Solomon and a father of a David the
+16:39 six and we man forgot what stripe it was blue we went over a whole XLR list you
+16:48 know I mean and that'll be a fun little journey again to just go over the whole axle art let's try to compare to see
+16:55 which time frame we get from that we will be talking some chronology I do got some Anatoly Fomenko for you man already
+17:03 queued up so that's gonna be a nice little fun break to do as well cuz chronology is everything you got the
+17:10 attention after the timeline parallel
+17:17 timelines in history press to jar father
+17:24 of eggs a lark David salsalin of Babylon
+17:28 was coded so this would also be a
+17:39 Preston he's an excellent meaning the ruler the head of the tribe during
+17:46 Babylonian captivity red which Georgia though
+17:54 cuz you see my knocking when you start putting this history together and you're like what's going on over there and what's going on over here and
+18:03 when you realize that you're already home and Presta John is right here on your mat in North America Menaka
+18:11 he had such a foothold right here where the four corners is that they literally just put his name procedure but there is
+18:20 searching for sole law you're already
+18:35 home so when you look at Georgia I really need you to look at George we got
+18:44 so much poppin off coming out of Georgia you remember uh they'd love to let us find it true he did his whole thing on slave names and I think one of the
+18:52 number one slave names on this lease on this list from his wump particular plantation he was reading from was
+19:00 Andrews I said yeah that's crazy man I mean not only is it my last name but you know I got family from Georgia and
+19:08 Louisiana and you know all that so you know I'm just looking into it out of
+19:15 curiosity and then you get into these ruses right and that's when we got this out the red thread and we started
+19:23 looking at these kress we got deeper into dad which i look forward to really digging I mean with a dragonfly for real
+19:32 free so he got these Andrews you know one of the number-one slave slave names
+19:40 right one of the number-one names popping up on some of these plantations down there in joke so what I'm looking
+19:49 at the eggs are larks and we keep connecting this Russia this Russia which you know Anatoly does a great job
+19:58 connecting the Russia connection cuz that is the Mongol connection that is Asia that is all that Genghis Khan stuff Sign in
+20:05 all this poppin off with these ruses are weird first found in Catholic man and
+20:14 then we started digging on this cafe in the connection with this Katniss and cafe in fact it is map of India superior
+20:22 just like this one here is very similar I pay attention to where presage Adi and
+20:32 right here is what cat they are cattail
+20:37 so who are the ruses found in cattail connected with the Lost Tribes of Israel
+20:46 identity so you gotta pay attention when you talk Georgia to the Andrews have a
+20:53 lot to do with Georgia
+21:05 obviously Babylon is could be anywhere may you know for tomato connects Babylon
+21:12 with the Russia as well you not mean so you could be talking you know Babylon Iran Russia there Georgia here it would
+21:20 not put either way you know you're talking here so you gotta keep this in play cuz you just talking procedure
+21:27 right just talking Prestidge on on this is the son of the first Presta they say
+21:33 right Roger Roger children the second but of course you know pressed as a title so how could he be the first
+21:41 president if he's raja raja chola ii might not so whose Rollins Roger here
+21:48 Roger shoulder first and why wouldn't he be the first Preston at me that's when we start getting into you know just
+21:57 tracing the titles and saying okay we we see that it's not just one man you're looking for connecting with its Elaine
+22:04 utiful of a priesthood but this priesthood has been you know mistakenly
+22:11 blindly put in front of our faces mangu right the night until we get the
+
+## Chapter 4: Lineage of the exilarchs (22:20)
+22:20 drug we're talking Anatoly Fomenko can
+22:27 we connect the with the grape with the Great's and we can connect the
+22:33 Russia right are us with the roof so we
+22:40 know what saracen they're talking about the Pope is talking about Nikolas to fit in the papal bull subjugate these
+22:48 Saracens it was an attack on Israel minor oh no nothing not the Muslim
+22:57 Saracen Smith is real man we're talking all minute right
+23:03 and again follow the town follow the
+23:07 time got to follow the town because when
+23:16 we're talking magic we must note that
+23:22 Magi as mentioned above are mostly most probably the same as muggles
+23:29 or mine go so now we know we're just talking the great ones kill everything
+23:38 you thought you knew just follow me men rock with me great ones man great ones me ruses right not
+23:47 not a white countryman IV a copper color country in which you're named right it's
+23:55 named after you it's a title connected with these pics with these rules from Catholic cafe which we know is right
+24:03 here and the land oppressor to Kathy Kathy Kathy Kathy trusted Joe
+24:11 Katniss or cattail India superior floor come on we've already
+24:20 [Music] Sign in
+24:23 say no plague bling Sabu's the exit law David the six salsa of Babylon and
+24:33 George he's the son of raja raja chola ii chatter on empire of solely Preston
+24:40 sharp and Ian and lady Hannah of Babylon
+24:46 [Music]
+24:51 so was there a babylonian quote unquote captivity and what would that be I mean
+24:59 we will call this Babylonian captivity my god this will be Babel
+25:08 what captivity was popping off in which is a King David or XLR David son of a
+25:17 Prester right son of the Preston now
+25:25 listen this David is the father of another exile Ark has died the six that
+25:35 does this sound familiar biblically speaking starts to have a familiar tange
+25:45 to it
+25:46 [Music]
+25:50 so these are eggs alocs these are cons man you can call them SARS cons c-czar's
+26:00 Emperor's you know me and the brothers Salamis so this David the six is the
+26:09 brother of Solomon the first and the father has died the six
+26:22 he comes up live man this often comes up a lot this is also a title you know I'm
+26:29 saying we've been able to you know try to look at it from different flows you know me trying to break down this Austin title but you know I have a feeling
+26:37 we're gonna crack that code as well does this goes into a little bit of the bragging teeny dynasty because when you
+26:43 go a little off off the track you know but all track but you know you you take a different trail on this day you run it
+26:52 to another David softly my god where does this one lead us my nod
+27:00 because we're just talking the same time period man so this is the same David's Austin but now instead of him being
+27:10 Babylon and Georgia accent like right there just focusing on Georgia which one
+27:20 [Music]
+27:26 they say he's the son of jad or I'm king of the islands was just the same as he
+27:34 Rajaraja Chola J Dora right look how they spelled this jetta wrong man abhi throw you off the trail but look look
+27:43 stay on the trail let's click this way does this is the same pressed except do they call him Preston know they say
+27:54 Prince Jana rod of the alleys king of the Alex
+28:06 so when you start connecting these these islands you know I mean this all connects back to the same you know this
+28:16 a knob-end David flow there's there's this Daniel L alcone situation all
+28:24 the stuff is overlapping to Daniel's also dad's law you know saying during Babylonian captivity Tilly David's son
+28:33 King David's son right hmm I mean this
+28:45 is how you start you know I mean you literally got to empty your cup when you come over here boss because well we're
+28:52 carving out we can't go nowhere else to get it carved out we have to do it right here right now tell me well she won't go
+29:00 to start carving out Jedi Ron king of the islands with the Bragg Antonio dynasty with this Babylonian you know Sign in
+29:08 Prestage on Raja - Raja Chola connected with the vortac manuscript only the way
+29:16 only Hawaiian is on this investigation so I'm grateful to be on because this is not me this is us
+29:25 [Music]
+29:27 Prince Jana running the islands the calling is also raja raja chola ii jaddo
+29:36 an emperor of solely or Prestidge on
+29:40 [Music]
+29:42 who's the father of Solomon and XLR Dave
+29:48 okay okay but they don't mention that right here
+29:55 right so let's see me sometimes we can get some other heads by looking at other angles taking different trails now he's
+30:05 this one says he's the son of a time king of the islands now these islands you alright you know we dug on this before Alania
+30:13 and all this August if he's king of the islands that means Alan's is another
+30:19 cold war for Israel my night or Judah my not now you can look in the islands and
+30:28 find more true Judah you know real spiel you can really dig on things because you've now connected these islands
+30:36 directly with what press each other you
+30:45 know we're dealing with Hebrews his son is David his son is Solomon you don't
+30:54 think there's no Hebrew connection this is the Emperor man if it wasn't you you
+31:04 would know about it I put it like that if this wasn't you there will be a picture up here I'll
+31:11 leave it at that but because it's you we don't know what he looked like because it's you I never heard about raja raja
+31:21 chola ii generai presage our emperor solely stolen mine come on man why are
+31:28 we just now getting digging on it and now I mean this is immediate family you
+31:36 can start connecting all this but check it let's check this out though and this is
+31:44 why you gotta take different trails you know maybe because they are legion you know another one might give you one extra booze one extra step you know me
+31:53 over here you got a Presta job right but does it tell you who his daddy is who's his daddy
+32:01 no I said he's the husband of lady Hanna and the father of all these children
+32:06 were Solomon and I or a nun or a Nia and
+32:14 David who's his father who's his daddy so you got to come over here to the save
+32:22 Jinora and now it says he's the son of a
+32:27 time King and Abbas then I see how this connects it says he's the husband of
+32:35 recruit Sudan of Georgia and here it says he's the husband of lady Hanna
+32:41 Babylon hmm I want to get back to his dad right
+32:49 quick but come on we talking other Fantas the duplications we got lady
+32:55 Hanna is she to save as this princess Russa died of Georgia
+33:02 well let's click on princess rusev down right quick we just surfing away but now she must be very important man love to
+33:11 my lady dragons on the wall come on I can't forget my Queens now me Sign in
+33:22 who's holding down the Preston yeah yeah
+33:31 I mean who's holding down the pressed and was that got to do with the Queen
+33:39 Khalif you know what's this got to do with sheba cuz clearly we're just talking titles cuz they still didn't
+33:47 give us a name i mean this is just a title but lisa is taking us right to the
+33:53 bracket oh nice which is just talking about the Kingdom of Israel some more
+34:02 but she's the daughter of David the fourth
+34:05 [Music]
+34:07 so this Preston is married to the daughter of a David the fourth King of
+34:15 Georgia lucid on of Armenia you see how
+34:23 they start taking you to a whole nother but it's really the same like another phantom of a family lineage that are
+34:30 just titles talking about the same damn people perhaps perhaps we're just
+34:39 surfing away it'll have to be right you know right out the box is just a matter of like looking at it with a little
+34:46 common sense and saying if this is Preston let's go back so you know I just wanna make sure we ain't tripping
+
+## Chapter 5: Decoding family histories (34:54)
+34:54 everybody's everybody's wit me on this how y'all feeling hey buddy I'm good we finding that balance we ain't getting
+35:01 tricked up and tripped up we control our emotions out here let's go Prince J Dora
+35:14 Wright is the same genre Roger Roger told a second we're gonna
+35:23 get into these children's and panties next I husband of lady Hannah of Babylon
+35:34 let's click on Lady hand of Betty because this his only wife is mentioned
+35:40 over here time frame is the same before
+35:45 1195 mother of solomon and yeah and i
+35:54 eggs larvae so that's what is giving you here let's click over to her reflection
+36:01 over you the same dad arrived he's the husband of princes Russa died
+36:09 [Music]
+36:14 but now it gives a little more information on this lady Hanna Babylon you see they look to saying let me look
+36:22 at it clearly they look to say hi he's
+36:29 gonna give you the basics here wife of this Preston one wife of Prester John
+36:35 wife of Prestage a wife of Jeddah Ron
+36:41 King gonna Alex and David bra gonti oh
+36:50 so she's the oh ok you see what I'm saying
+36:58 daughter of a David the fourth Kingdom Georgia no wife of Jannah Ron and David
+37:06 brag on time so what's happening here but she married befall May which one is
+37:15 the honey
+37:17 who's his David Ragan Tommy whoa whoa
+37:31 he's a look come on man now hmm either Sign in
+37:44 these are the same people david bragg and told in general if they are is very
+37:51 very I mean we're talking high strangeness because she media fairly
+38:03 he's the father of ATAR and ain't at all the father of jet of gentlemen follow
+38:11 general father of Genoa so she's married
+38:19 to Jay Doron and David bracket - who was
+38:27 the father of atad who was the father of Jarrah that would be like her granddad
+38:35 or just pressed his Grandpop's cuz let's go back let's go back
+38:46 but a ain't no time only way right Jetta
+38:57 wrong right press the job data right son of a time king and islands and the
+39:06 father of a time is the same
+39:12 David Ragan time David brag I told
+39:21 Prince's rousu da of Georgia son of
+39:29 David and Prince Rouge who died right right right
+39:40 half-brother of David salsa Wow amen hey
+39:48 we got to put this family tree together I mean we deserved for not in real time so David's auslan so we've been digging
+39:57 on right who's the son of jad arrive right right right
+40:02 okay Roger hey Raja Chola his second and
+40:09 Raja garages Choa Choa the second his son is David's Austin okay his son is
+40:18 Davis salsa his father is jad Iran king of the
+40:26 islands or Davis Lawson's father's Jatin watching at Allen's and his father J
+40:34 Dora Kenna alice is a ton of the Alice who was the father of general Keegan
+40:42 Ali's so this will be the father of raja raja
+40:51 chola ii the father of raja'na raja
+41:01 chola ii would be a top I'm working at work of this bargain is out which young man I will be a time and his mother
+41:10 would be Prince's rusada wouldn't that
+41:13 also be lady him right right father of
+41:23 jdoah is a time father Roger here Raja
+41:29 told his second would be a time and at odds
+41:37 father is David brought out too and his mother is fences Rousset on of Georgia
+41:46 let me go back so notice we're here it
+42:03 says son of ATAR and king of the hallux
+42:06 [Music]
+42:13 husband of Princess Russa Dinah Shores unless there are two different princes
+42:22 Russa dies of Georgia what is looking like here and maybe y'all beat me to it is if this is the
+42:30 son of a table right and Atanas the son of Sign in
+42:35 rusada the Musa Dagh should be jannah
+42:41 Ron's grandmama so how is rusev died hey
+42:48 this is a job y'all let me know okay mama lead I hear from that cuz Gabriel
+42:56 is getting real around you nice and rested now and this is like two different Russa does
+43:06 [Music]
+43:08 but we'll Russa das still be lady Hannah and that's what we're trying to figure out I'm trying to figure this out which
+43:16 Oh Raja - Raja told his second chatter
+43:24 ah the husband of lady Handan let's check out these kids man let's check out
+43:33 these children Solomon and on and David let's go to jet around over here it just
+43:42 says he's the father of Dave sauce and this Roger Narada here is also the
+43:52 father of David sauce of Babylon so we know at least these are matching up
+44:00 these days imagine it now gay he's the husband of princes rule Sudan of Georgia
+44:09 and that's his you see us let's go to his pops so this would be this would be
+44:18 Roger a routed shuttle two seconds pops a time and it has him as the son of this
+44:27 David Braga - and Princess Russa da which is crazy
+44:42 and that's it that's the Moodle Baker right dude it's right here
+44:47 [Music]
+44:51 this she becomes the wife of Jetta ah okay that's procedure and she's the wife
+45:00 of David Ragan tool which is his Grande which would make here or his grandma mother of David sauce the same thing
+45:08 right and she's the mother at all and at time is Jay Duras Pop's son of a Todd
+45:19 man King at Alan's I mean I'm getting
+45:28 I'm getting I'm getting a swing it is but it's Louie all right so mother of David's Austen
+45:36 king of the King George II and she's a
+45:38 mother of four her husband's dead okay I
+45:51 sister of Dimitri the first king of George's and Saudis Georgia Georgia Georgia Georgia Prince George Prince
+45:59 George of George never Ganga's his name is also George Prince says Tamar
+46:05 daughter of David the fourth of Georgia braggin Tony so she's sisters to all these you know
+46:14 all these great ones right and tomorrow goes hard remember tomorrow mean we dumped him
+46:21 that before another lady dragging on the wall these were a Lady Dragons man they really even ran the Empire at some point
+46:29 you know I'm saying it took over you know whatever they needed to what I'm saying it made it happen so
+46:36 [Music]
+46:42 now look at the way this dragon Tony is spelled different ways all right so you got this bracket Tony here well you know
+46:50 we'll check it out I'll no doubt we'll check it out in the death threat system our David daughter of David the 4th of
+46:57 Georgia queen consort of service hmm so
+47:20 holy survivors because here's another title popping up servoz she's a mother of hawk Sign in
+47:28 sit Todd shade of servo and fork Zod
+47:38 unshod sister Dimitri I mean who are you
+47:51 guys right who are you guys what's with the all these fancy titles all under the
+47:59 same lineage and this is how they were connected with this David Dynasty so I
+48:08 want to get it back and uh you know I just wanted to refresh on some of the
+48:16 phone we have expressing we did on these rack and Tony's because again this Roger had Roger told his second his granddad
+48:24 is a David see I'm saying so you got to put this together but now why why is
+48:32 everybody son of David son of David why is everybody why did this new test have to come up and tie this this new
+48:40 superhero and be a son of David I mean why is everybody rocking this David type why did Kangas car started calling
+48:48 yourself King Dave you think it's play play just type in Genghis Khan's see when I
+48:56 lead you man King David of India Oh BA
+49:20 press a job or press Battuta amen or John the elder or John the Baptist or
+49:30 Elijah here we go redouble Eve to being a story you got that right old king renowned for wise
+49:40 counsel that's what business story entitled was referring to the manchild
+49:45 or the Mongol God as we know that the
+49:56 Magi as mentioned above most probably the same as Margaret so it's old king
+50:03 historian ism had enough before
+50:10 pull it up again that story
+
+## Chapter 6: The Nestorians and Mongols (50:17)
+50:17 Oh legendary wise king that's how they
+50:28 try to hug wise old councillor and old
+50:37 man is senior in company sometimes you
+51:02 gotta put the stuff in quotation marks because they keep changing these titles nasty took it out of uh etymology you
+51:12 should pop right up in etymology then they changed that so we catch them slipping in the Google searches man
+51:19 looking at between the timelines
+51:32 [Music]
+51:48 [Music]
+51:55 [Music]
+52:01 hey you see how that made me spell II it's so accurately just again this little search thing to pop up just to
+52:09 get this star just named to pop up right here see how accurately I had to do that but if I wasn't surfing the wave for all
+52:16 these years and didn't know exactly what it used to say I would have never found it today in 2020 cuz look how look at
+52:24 this Google search man it gave me two options ones and Dan something like a Chinese alright but
+52:34 even this is telling you nester name for old king we're now four wise counsel
+52:40 1588 so when it keeps saying a story they're only referring to an old king Sign in
+52:47 renowned for wisdom King David of India
+52:58 right believed to be a Nestorian
+53:04 historian old king renowned for wise
+53:11 counsel this is not a Christian this is car this is connecting to the old Khan
+53:17 dynasty old kings old Khan's renow from wisdom rocking with the AMA rocking with
+53:26 the frame in the shape Oh Prestidge odd was the center of a
+53:33 number of legends that heart back to the writings of John the elder and the New
+53:39 Testament reflections and duplications
+53:46 right you got the original maybe you got the reflection you got the og you got
+53:53 depressed always got to take it back to
+54:05 the old G let's tied in with this King David of Indy because we were just
+54:12 talking to Cara Katara yeah and we're
+54:18 just talking match eyes right because there's John according to this John and a wealthy and powerful priest and King
+54:27 that's what Preston means priest that's what John means come King reputedly a
+54:34 lineal descendant of the bad guy we we can connect that with a foot of mango cuz we're surfing the way most people
+54:42 wouldn't have all the tools that put this together but dr mesa we've been doing it we know that they're Magi the Magi are the great ones all the Mongols
+54:52 are the greatest ok ok
+55:00 lineal descendant of the great ones of the Mongol who had visited their
+55:07 priestess or we're just talking about an anointed child which anointed child will press to Johnny rockin with prestige on
+55:16 Melchizedek no keys of day been rocking with a lot of anointed children of the Most High
+55:22 Abraham I mean you know all the way up man Elijah is connected with this Daniel
+55:31 flow this you know it's all connected it's all happening Joshua is connected with this most Shea press the situation
+55:39 party the waters so there's a lot of other options then you go into a New Testament version or
+55:47 duplication because we already know is
+55:51 being duplicated just got that right
+56:00 here presidential was at the center of a number of legends that are back to the writings of John the elder in a new
+56:08 Testament so why are they writing about this Ethiopian eunuch for this Magi in
+56:15 the New Testament and what's up with this gang his car calling himself King
+56:20 day just picking up here cool cool ook
+56:33 whose father's name was Tae Yong Kong great King John
+56:37 well did y'all know that cook Luke k uch
+56:45 Lu Zhi whose father's name was Tae Yong calm or great King John in Chinese so
+56:55 this great King John Prester John title extends to China or Cana or as we like
+57:02 to call it around here you know love China yeah we like to call it lunch I right Sign in
+57:10 here in North America Great King John in Chinese was defeated
+57:18 by a great Mongol ruler Genghis Khan and 1218 so around the same period as we got
+57:25 before 1202 now we've got a great King John being defeated by Genghis and 12:18
+57:32 and watch this in 1221 jockeys their victory Bishop of a curry in Palestine
+57:42 and Cardinal Pelagius of Western Church when accompany Crusaders in Dmitri and Egypt reported to Rome
+57:51 where's Roma information about the Muslim defeat by a certain King David of
+58:00 India wise it's important for the
+58:07 Moroccan is David title and who's the original David now they're calling this
+58:18 David the son or grandson of Prester
+58:30 John remember Genghis Khan is considered
+58:39 Presta John's nephew or godson right so says this King David of all man rock
+58:48 with me this King David probably was none other than Ganga's car because of
+58:58 rumors like a reliable information or wishful thinking on the part of the European Christians the historical events personage personages of the
+59:07 period in geographical areas and fall became into woven into the legend procedure
+59:15 so there's a figure and on 1221 after genghis takes out this john
+59:23 here and calls himself King David indeed
+59:37 why my log if it didn't matter what he's
+59:43 a son or grandson of Prester John if it
+59:52 didn't matter why you think gigas Khan would be calling himself something that wasn't powerful you big ol Janus will be
+1:00:01 calling himself something that wasn't supreme my mother Chang is kind it's all
+1:00:07 about supremacy but not any title he's rocking has everything to do with the
+1:00:13 kind of Khan's Rex reg knew they had not getting charged Rex neck goose Dave that
+1:00:23 we so you see it popping up over and
+1:00:30 over again and you say this David is the
+1:00:36 grandfather of this Prestage on Raja and Raja but shoulder the second this press of
+1:00:45 John here is Pandey and his children it's the father of Solomon David the six
+1:00:53 awesome this is how we're linking this he's the father of David David David David which will also make him a david
+1:01:01 by title cuz his granddaddy is a David check it this david bragg at tone is the
+1:01:10 son of another david bragg Anto
+1:01:14 another David yeah my not another David
+1:01:25 so this is the great granddaddy of raja
+1:01:30 raja chola ii david brock on tomb and
+1:01:37 has everything dude is bragging tony done you see happening in georgia man cuz he's the father David Greg and tall
+1:01:44 and a tine bragging to me that time so I Sign in
+1:01:52 going alright and then you know so between diggin on the islands between digging on a brag and Tony Dynasty which we've done in previous Prestage on
+1:02:00 installing that's called kidding you know I mean we're putting these pieces together I'm not so with that list so
+1:02:08 dig on some of this uh you know great link Gila you know again I put in some
+1:02:17 keywords and it took me look this little
+1:02:28 thing here and I said oh this is very small I want to read it to my peoples but I don't want to jam them up because
+1:02:36 it's so tiny so you know what I did mine I you know I copied and pasted this put
+1:02:42 it in Google I you know it came up it
+
+## Chapter 7: Forgotten maps and history (1:02:52)
+1:02:52 took his right back home and the AI was rigged man Ahab is we we copy and pasted
+1:03:03 this a long time ago back in 2017 and love to the truth-seeking who dropped his Mady drop this back there back then
+1:03:12 man years ago and we took this and we copy and pasted it right here so now check it
+1:03:21 this just brought us back here now this is the exact same as this little stuff
+1:03:29 but instead of having a reading like this my noggin I could now read it like this my luck ain't that dolt that we put
+1:03:38 that work in you know me for this moment right here years ago
+1:03:42 [Music]
+1:03:48 check it check it just so you know we're talking this is the link that I you know had a you know saying this is where I
+1:03:57 linked information to now when you click on this this is just letting you know that the work is paying off you know
+1:04:06 from a few years back man you see what they did they took the link away right
+1:04:14 they took it down it's gone huh so if we didn't do the due diligence and
+1:04:23 again love to ad to true segi being rocking away man and if we didn't do the due diligence who wouldn't have this
+1:04:32 because this don't exist is on the Internet if anything they're gonna make you have to get it like this hey that's
+1:04:41 mushy they couldn't make this no bigger look at all this space why did they make it so hard for you to read huh you about to find out cuz this
+1:04:51 is this might be the only legible copy on the internet right here and both three two to trot calm I know we got a
+1:04:59 lot of updates to go but I'm just proud of the work we put in and this is a great resource if we never touch it again and just leave it up this is this
+1:05:06 will be a great resource for a long time for a lot of people so Lala the water to drive nation divided ad the
+1:05:14 truth-seeking let's read it but let's read about press a giant Roger Roger Shelly the second right let's let's get
+1:05:22 into this this emperor of solely this pan Ying is chola and I see if we can
+1:05:30 connect some things back with this uh you know I mean this is a link that I didn't think I'll see a gay man so I
+1:05:38 feel like I'm getting it you know for the first time and let's see where it
+1:05:43 takes us Prestage ah was raja raja chola
+1:05:54 ii let's go Prince chatter on bragging to knee the first Christian Emperor you
+1:06:03 know we're talking a story of the three Indians we got three India's he was the
+1:06:13 grandson through his mother of color boom gah chola ii so we're gonna Sign in
+1:06:21 cross-reference some of these names because cola-cola Danka could only be
+1:06:30 who I mean just by doing the Recon if we didn't get it like this right if we
+1:06:39 didn't know that this Jade ri right is
+1:06:42 this chattering let's go back so now we
+1:06:53 can connect is cooler cooler dong goo goo lagoon
+1:07:04 so this cheddar on here where it's the
+1:07:07 same as dis generati king of the islands
+1:07:20 now it's his son of at time right so focus on this attire right this is his
+1:07:26 pops a time of the album's let's get
+1:07:32 back into grandson to his mother of Cola
+1:07:40 doing that role of the second grandson I'll call it Thunder through his mama so
+1:07:47 let's go back up let's just connect this when your time so cold Dunga is his grande so who's his
+1:07:55 granddad oh that's his dad and this would be his dad and his grandma all
+1:08:04 right here man David Braga tone and princess Russa Don of Georgia
+1:08:10 quite possibly austere lady Hannah
+1:08:14 [Music]
+1:08:15 unless he had another wife you know it's possible it's possible I mean I'm
+1:08:26 telling you man this is some cutting edge Rica slicing through these bracket Tony's in these islands and these shoulders and panties I said that's a
+1:08:36 hell of a day the bragging Tony's and the islands hey come on it's just gonna get even better then they dealing with
+1:08:43 these old set tees in those sets now a tie is the son of David Bracken tone and
+1:08:52 Princess Russa Donnell Georgian let's go back all right over here he's the grass sign
+1:09:02 through his mother of coal Otunga art so
+1:09:10 through his mother it's why here we're getting through his father who's his mama let's go back his
+1:09:20 father is a time alright isn't it
+1:09:31 doesn't list a mother right here and a dang show don't list a mama right here we don't get it we don't have a father
+1:09:38 or a mother so all we can do is look at the deck click on the dad and say who's
+1:09:45 his wife who was the dad's wife right
+1:10:00 well even here just has son of so we set it shows it's dad's dad and his his
+1:10:09 grandmother but it doesn't show who Atanas married to okay so in order for
+1:10:18 that investigation to continue we will have to know who a ton is married to which would be rajaraja's mom and they
+1:10:28 threw her her mom or her dad would be the cool of Dune guy that we're talking about arson alright I think we're okay
+1:10:36 let's go yeah with me drop drop chatting we surf from the way we good I'm checking in
+1:10:44 with John I'm always gonna check in with John Stone so his mama knew his mom he's connected to this call of doing good
+1:10:51 shoulder so it's a key name I did Schoelen solely emperor of the three Sign in
+1:10:59 India's so is this chola also the same as the soul the soul
+1:11:11 his father wasn't bragging Tunney plants a ton of assets so we got the guy who
+1:11:21 his dad is right we know he's a time just you know so we know we're on the
+1:11:30 right track which means that the aliens are also called the assets okay right
+1:11:43 and just for fun that's a reference point in Wikipedia we've done this
+1:11:51 before just putting in the Allens whole
+1:11:58 set spending those settings every day
+1:12:20 settings or old sets they call them an Iranian ethnic group of the Caucasus
+1:12:27 Mountains indigenous to the ethno-linguistic region known as Ossetia all right they speak ascetic and eastern
+1:12:36 iranian a lenok language so Alan's got their own language of the end o of the
+1:12:45 telling on themselves we just talking to Indians come indo-european languages are also connecting it with the ruses and
+1:12:54 Russia which would be Europe with most oft also fluent in Russian who who's the
+1:13:01 ruse Russia is named after you know
+1:13:09 saying these this lineage of this of this Andrew st. Andrew situation which is connected with this Jerusalem Kings
+1:13:17 is princes these cards rocking the shield talking about wisdom right the story and old King renowned
+1:13:26 for wisdom car but he's talking Israel
+1:13:35 we're just talking Russia so don't budge when we talk Georgia you know sessions
+1:13:43 or all settings or assets cuz we're just talking the roofs we're still just talking the roof I stay right here stay
+1:13:53 right here don't budge if you're talking Russia are you talking Asia you're talking to Mongols which means you're talking to who the great ones right the
+1:14:02 Magi okay so this is why they're trying to do a New Testament flip on this
+1:14:06 [Music]
+1:14:10 although accession is related to the indo-european languages owning bites by its origin and is not mutually
+1:14:19 intelligible with any other language of family today yeah I guess not because the real night is over speaking it and
+1:14:27 even you know around the speaker like that right so they call it ascetic a remnant of the skit though Sarmatian or
+1:14:34 saw nation dilate let's get those connected back to be skipped beings man which is gonna connect back to this so
+1:14:41 you know Queen Queen Khalifa you know back to
+1:14:48 that whole situation to Amazon situation skipping Skippy in languages connect back to this Amazon situation I don't
+1:14:58 know if we can get it quickly you know cuz that I could do is on man we could do this all day Skippy I see if something cousin boom I
+1:15:08 just put skip the analogy there he popped a virus also M is our warriors oh
+1:15:14 come on come on man y'all thought we thought this is play y'all thought that she's played play
+1:15:22 oh look how they got their pictures of the hijack not a thank these ain't no Amazons these
+1:15:29 like the Amazons we know but isn't the Amazons we know see this
+1:15:37 movie will kinda you know all the female warriors these would be what they call skid things but skid Dean's also Sign in
+1:15:45 connects the Scots when you talk to Scott you talking Scotia like the princess go shield marinated princess go
+1:15:55 she of the Scots or the skit Dean's how does this connect to these Amazons were
+1:16:07 just surfing away yeah I mean now all
+1:16:20 the mythology got to come together check it Herodotus and Strabo placed them on the banks of the thermodyne River
+1:16:29 according to the odorous given the account of Dionysius of middling of
+1:16:36 middling the Amazons inhabited ancient Libya long before they settled along the
+1:16:47 term a time so he talked Greek mythology
+1:16:53 you talk Amazons argon Argonaut are
+1:17:00 argonautica Nautica see many these these clothing brands be popping up you don't
+1:17:08 know where where the origin is - you start digging on this stuff and Nautica is argonautica measures of the Amazons were the
+1:17:15 daughters of Harry's Harmonia a nymph of a moaning wood okay okay
+1:17:23 [Music]
+1:17:34 yeah we're gonna do a whole drop on it on my Amazon Queens man could we just
+1:17:41 talking to skipping women Amazon warriors were often depicted and battle
+1:17:47 with Greek warriors and Amazon my keys and classical are archaeological discoveries of burial sites with female
+1:17:55 warriors of the Eurasian steep suggests that Skippy and women may have inspired the Amazon myth come on man
+1:18:05 connect this with me man connect us with is Matt we are surfing the way skip
+1:18:17 being women inspired the Amazon myth or did the Amazon inspired a skip Ian
+1:18:24 myth or we're just talking to same damn day right let's go back we're just talking oh settings all we did was
+1:18:32 digging all settings we got all this drop to surfing a wave and wiki Minot
+1:18:43 ascetic a remnant of the skit though sorry man she and I lay when you click and you scroll over that Skipton
+1:18:51 languages a group of Eastern keeping their Iran or Persia and the Persian is another vague terminology we broke that
+1:19:01 death we're just talking again pure land beautiful land promised land where is Persia where is the pure beautiful land
+1:19:08 where is kalilas where these get those really talking about the Amazons where where's the Amazon my nodded huh that's
+1:19:18 a giveaway it's a layup for you where's the Amazon we might just set the Amazon River is
+1:19:25 called tomorrow a nod oh man love to the family man we've been doing this man
+1:19:33 we're having a good time impressive John instalment number
+1:19:37 of 55 manag it's just bigger w man just
+1:19:46 talking Amazons man Amazon's which means I'm talking Skippy ins or oh settings or
+1:19:52 islands or the cholas and the pandiyan
+1:19:58 the bracken Tony Dynasty yeah what's the meteor my night let's go man
+
+## Chapter 8: Amazon Queens and Sheba (1:20:05)
+1:20:05 what's the Amazon man what's the Amazon Oh
+1:20:10 [Music] Sign in
+1:20:21 this name has been given to some American females on the banks of the
+1:20:27 largest rivers in the world the same as the skip beans right God who joined
+1:20:36 their husbands and attacking the Spaniards body Baghdad so the skit
+1:20:50 things they keep trying to put them in purty indo-european they are the sisters
+1:21:03 scrapping with my Nagas with the presses right here my noggin we're right here my
+1:21:12 noggin where's the Amazon what else does the Amazon called me we just talked
+1:21:19 about the bearish trade and a neon and and nine and then you got this hand nine the son of a Presta John or Roger -
+1:21:27 Roger Childers second is also a nod Haan I said what's got do it any odd or the Mar a non we're just talking Skippy on
+1:21:37 or Amazon these warlike masculine women right
+1:21:46 [Music]
+1:21:48 his name has been given to some American females American female was in America
+1:21:56 matter of fact what's a car who's the grand car what's the grand Konya was the
+1:22:04 grand King copper color race is foul here copper color females foul here
+1:22:11 they're fighting the Spaniards me write that first visited air on the
+1:22:20 front lines this trivial occurrence gave the name Amazon to that River
+1:22:27 so this occurrence is why the Amazon is called the Amazon based on my sister's
+1:22:36 on the front lines my Nagas the front lines my noggin the skid Dean's right
+1:22:44 feel settings right the islands right the bracken Tony's in Georgia car
+1:22:50 fighting the Spaniards my noggin this trivial occurrence gave the name Amazon
+1:22:57 to the river Amazon bush before that the real name though the Amazon is what more
+1:23:05 anon what is more it's just like a water a waterway right so you can look at the
+1:23:13 maps you see Martha smarter team are this Mara that more this more of that
+1:23:21 right he's talking a nod my god
+1:23:27 [Music]
+1:23:32 Amazon American females Amazon fighting
+1:23:51 Spanish
+1:23:53 [Music]
+1:23:55 Skippy and women may have inspired the
+1:23:59 Amazon myth I thought is play plug it
+1:24:11 like it like it oh settings are a remnant of my skit
+1:24:20 Ian's family so my noggin when you talk
+1:24:27 to Alan's and you wonder why is
+1:24:38 connected directly to jet era of the
+1:24:48 Alan's or the Oh sets which connect to the skip beans or the Amazons and presto
+1:24:56 John Salley ma father of Solomon the first Sign in
+1:25:01 [Music]
+1:25:15 we're talking to exa Lars his wife four
+1:25:25 senses lambu queen of Rob ooh Donny Donny and Manny that's who's Solomon's
+1:25:34 wife here man LeBonheur a love to the dragon lady dragon on the wall of bond of man come on baby
+1:25:41 lim boo hey hi yeah life is solid it's always no it's all they're gonna give us
+1:25:50 on her but she's too clean a rule Barney gadi and Manny it's too good Nance is
+1:25:59 too good this investigations to read to true so we see how this is all
+1:26:07 connecting with the skip uses Amazon and you see this all rocking side by side with Khalifa so this would be Callie
+1:26:14 over here impressed John and Udall in Judah so we got Judah Solomon's from
+1:26:21 Judah right so yeah Julia Solomon then you got she but or Khalif Queen
+1:26:27 Sheba is Queen Khalifa let's go rock and hold it down Callie right so you this
+1:26:34 whole area side-by-side fighting the Spanish fighting the hijacks you
+1:26:42 starting to get a glimpse of with the war look like but they weren't fighting white people they weren't fighting whites and we're fighting you know pale
+1:26:50 face bangers man ever finding bad news it's a more a more wolf let's get back
+1:26:59 to this bar I'm so grateful
+1:27:10 we can surf the wave on his dock let's make sure our time is good for a great
+1:27:15 dismount Wow Wow the what for giving us
+1:27:25 a 360 degrees dragging fled I perspective Wow let's go so we got
+1:27:36 president Jang Roger here raja chola ii i first Nestorian right okay we're now
+1:27:45 for wisdom emperor of the three india's his grandson to his mother coal no dumb-guy told his second show a lie
+1:27:53 solely emperor of the three india's his father was a bragging tony prince a ton of the old sets with wiki states
+1:28:02 according to historian in centre rahman raja raja raja raja was not the direct
+1:28:10 descendant of raja raja chola ii or raja raja raja so yeah raja raja raja raja
+1:28:20 okay all right so you got roger her raja
+1:28:26 raja all right he got raja raja chola ii but was the silent of his sister Raja -
+1:28:35 Raja told his second chose Raja - Raja as his heir 1166 I remember the presage
+1:28:45 on letters written right around his time and we're also getting that disappointing manuscript might have been written around his time and again what's
+1:28:54 happening here in America right according to what we're putting together you know outside of what's happening in Georgia
+1:29:02 and Russia and really most likely right here this is all we're trying to say is
+1:29:09 what's happening here well before Colombo comes nobody has any history right there's no written history allow
+1:29:17 what's happening in America that's why that forbidden histories of America Dhaka so you know pinpoint is breaking down the Sylvania store
+1:29:25 Texas and that hold history from the 700 sup yeah I mean to Israel Authority of Israel forth and all the Toltec
+1:29:33 connection you know you connect that same time remember T not tetanus sprouting up around at 1300 put it all Sign in
+1:29:42 together Prester John was exceeded by his younger
+1:29:48 brother Colo Tonka chola the third there
+1:29:57 was a saying you Raja Raja was not a direct descendant of Roger Roger told a second but was the son of his assistant
+1:30:04 so I believe this also connects with his tomorrow situation Queen tomorrow
+1:30:15 raja raja chola ii chose Raja Rajas air 1166 and he did not have any sons of his
+1:30:22 home Prestage Isle was succeeded by his younger brother colo Tonga chola the
+1:30:28 third when pressed John retired to be a
+1:30:36 Christian mug you know I'm skipping how many times I got a key riding Christian yeah I mean how many times get the guy keeps out of rain Rogers does Christian
+1:30:45 in our face right well we know we know
+1:30:58 after putting in the exact search because you got to put this exact search in to get this now
+1:31:05 the nest store is a name for old king right now for wise counsel so they have
+1:31:13 to keep putting the nester in front all right they have to do it can't just give you press to John as a Christian you
+1:31:21 know they they can you know those that you know don't want to be well respected can do that with those that are
+1:31:27 respected they have to put the Nestorian on it man right because he's not a
+1:31:33 regular you know you know new testament bible thumping Jesus love and Christian
+1:31:40 right we're talking about just a title connected to this wise you know counts
+1:31:47 with us wise Linnaeus his Magi old con old King lineage and we got right here
+1:31:58 [Music]
+1:32:02 so he retired to be a monk or a hermit
+1:32:07 what does that translate to you know they say he's a nomad traveling from
+1:32:16 place to place and all that right so let's go collect Unga helped Presta John's son the Kurama
+1:32:23 Pandiyan by his penny and wife to become Pandi and king so that was his younger
+1:32:32 brother Khalil Tonga who helped press a giant son Vica Rama Pandi by his panty
+1:32:39 and wife to become panty King so the shoulders and opinions clearly seem like they was rocking at least at some point
+1:32:47 together and what is that you know what's a chola and how would you relate that with Israel and Biblical you know
+1:32:55 flow you know will be a penny will be a choke the Kurama son Jaya Rama rebelled
+1:33:02 against his cholan cousins but was defeated and submitted to : overlordship Jadhav Armin's brother
+1:33:11 mara varam on on succeeding him attacked the cholans and became the Emperor of the three
+1:33:18 Indies he restored the policy of religious tolerance in the empire like his grandfather crest of child almost
+1:33:27 sounds like you know in first Kings and second Kings you got this lineage of King some followed the cold and some did
+1:33:34 not follow the code right so I'm so good so grateful we got all that already let's go
+1:33:41 so he restored the policy of prestige our King David however his son Maariv
+1:33:49 our monsoon Dora the second was defeated by Rajendra Chola the third the grandson of color tones are Childers the third
+1:33:57 Maariv our bonds the second son jatta Varma and the third seized back to Sign in
+1:34:04 throne of the three Indies they call it the what the throne of the three India's
+1:34:13 sounds like Game of Thrones may his son more of our bomb rambha almost like that
+1:34:21 ran damn rom Baba was killed by his illegitimate son birra when he declared
+1:34:30 his legitimate son Sandara as his heir civil war broke out in sandara's asked for Muslim help the Muslims eventually
+1:34:38 seized power for themselves so he went outside the family its Andorra's daughter who married the Australian
+1:34:46 Javanese king of the rule Bonnie Gotti and my knee there we just got that that
+1:34:54 uh his wife whose wife is this cuz we're
+1:35:01 trying to find a cool ooh Tonga drop
+1:35:12 [Music]
+1:35:15 let's get that back yeah David's lost
+1:35:22 and husband of Tamar I'm right all right all right maybe all this plays man this is it's a beautiful puzzle piece to put
+1:35:30 together when you got the frequency to do it and you need a strong team of recon is like we got you know man we're
+1:35:38 going back connector recon for 2017 16 everybody's been surfing away they have so we got to get to the smart together
+1:35:47 now we gotta get there so Tom who's Raja
+1:35:55 - Raja Cholan two seconds father Tom
+1:36:17 actually looking for who was married to
+1:36:22 you might have been they we looked at
+1:36:39 Solomon let's click on Solomon must have
+1:37:13 been this one okay we go so we clicked on silent man I believe this when he said he's married to husband of lebanner
+1:37:23 yeah that's the woman to Solomon the first has this labarda limbo situation
+1:37:31 Papa so let's see she's the queen of Rabbani gaudy and mani alright ok let's go back here what we
+1:37:41 get and again it's all about this throne of the three Indians now since the
+1:37:52 Muslims eventually seized powerful themselves sandara's daughter who
+1:37:58 married the Australian Javanese king of rule bonny
+1:38:05 gaudí and money right is proclaim
+1:38:12 imprints of the three India's
+1:38:22 [Music]
+1:38:30 hmm are they saying that these are the
+1:38:33 three Indians and again it's a bodybag
+1:38:46 that the Skip these are the Amazons that are fighting the Spaniards so they can't
+1:38:54 keep putting the skipped in zero sets or the Allens over there when they're over here fighting the spangs right here in
+1:39:01 America connected with the Amazon but you might have another little lead here
+1:39:08 let's do it like this
+1:39:10 [Music]
+1:39:13 three Indians Sign in
+1:39:15 [Music]
+1:39:22 [Music]
+1:39:31 [Music]
+1:39:43 mmm nearly I'd miss one man oh yeah we gotta get real specific on this one too
+1:39:51 all right let me just take this part out
+1:39:55 do it like okay we got a prince Joseph
+1:40:13 popping up as well oh man that's a whole another rabbit hole okay we pop up and
+1:40:20 cuz we've been digging on an Amazon hi
+1:40:28 Queen ooh Eli that's enabled a blog Emily
+1:40:37 another elijah connection ah let's go it's gonna be a beautiful dismount right
+1:40:46 here baby you know how we do okay
+1:40:55 can't another Amazon Queen another skip being huh you got far they put this one
+1:41:03 back get him Swan Knights maybe that over see
+1:41:15 any keywords papa it's a whole barber
+1:41:27 barber situation taking place North
+1:41:30 Africa situation taking place this clean
+1:41:40 in Morocco uh-oh
+1:41:45 you see what we're getting at this wood
+1:41:52 gateway to a hidden Amazon see come oh
+1:41:59 yeah I mean I'm um I'm surfing away left
+1:42:18 Rocco moved to Caracalla the fairy castle to take her role as an Amazon I claim this was a gateway to a headed
+1:42:26 Amazon City the Persians Indians and Armenians in their legends divide the
+1:42:35 Amazons or fairies into two groups known as Perry and DS the Perry are seen as
+1:42:44 good fairies remember the fairies are also cold word for Dragon we got that before who broke with the bad fairies
+1:42:51 which they called E mmm in fact the Perry's are those Amazon Queens who lane
+1:42:57 from Perry Gil collar and the DS or DB or DB those who reigned in conka-chonk
+1:43:10 well uh-oh descendants of the Queen of Sheba or
+1:43:18 Thebe they got what they called thieves right Cocteau was on a bank of the TV or
+1:43:29 Sheba River back cuz they try to put
+1:43:41 this on Australia but mine I believe we can connect this where they could when we talk Amazon and shout out to the Lady
+1:43:50 Dragons on the wall can you dig it
+1:43:58 so these are the Amazon Queens notices
+1:44:05 as of mani mani right so stoves is money in here so now we've done a little recon
+1:44:12 we can see when they put that money Ghadeer ooh Bonnie Queen this is an
+1:44:18 Amazon Queen and this is why we was digging all yeah me all that Alan Oh sad Sign in
+1:44:28 situation and also connected with the skits was connected to your settings or
+1:44:34 to skip those and the Skippy and women
+1:44:45 may have inspired the Amazon men so the skits are the Amazons are the assets'
+1:44:52 are the Alan's the remnant are the high queens
+1:45:01 love to my lady dragons on the wall why we gotta do a whole series on this hi
+1:45:08 coin I told you I've got a collegiate series coming but it's opening up on us like just dinner
+1:45:16 these will be the Queen's when I look at
+1:45:21 narrowing down this situation led by nine is estimating between 11:35 and
+1:45:30 1195 so work is she fitting I got this
+1:45:56 rule body situation again so we saw the mani it's on the money now we got the
+1:46:01 rule Barney now we got the blue body
+1:46:11 okay we're just talking about the Amazon hot queen so whichever one she fits in
+1:46:17 there it's getting very interesting car it's getting very interesting
+
+## Chapter 9: Inscriptions in America (1:46:28)
+1:46:28 lady astor uh-oh uh-oh uh-oh boss with
+1:46:37 this put us around that Mordecai situation I mean would that push that to it wrong
+1:46:43 1,500 1,600 you would say you know I'm
+1:46:51 saying talk about the Book of Daniel could easily win around 1600 something like that lady
+1:46:59 Esther of Miz rahi like Mizrahi huh huh
+1:47:06 come on man I'm like I'm liking this connection with
+1:47:13 the Lady Dragons on the wall I'm liking this Lincoln lot I got a print this side before this gets a stache down as well
+1:47:21 cuz I could see we're gonna have a good time connect with my my sister's my Amazon Queen I mean I'm sorry sisters
+1:47:29 I'm sorry how they do they do is like this to hijack city you know I just see
+1:47:42 there were a number of Amazonian Queen residences is back at RIT it is not
+1:47:54 altogether clear at the Amazon hi Queens moved from residence to residence an irregular cycle asked at other Amazon or
+1:48:02 fairy Queens again when they say fairy that's another code word for Dragon Queen's Menaka according to ancient and medieval
+1:48:10 legends there were a number of Amazon or fairy Queens and different parts of the world who all old allegiance to the
+1:48:17 Amazon hi Queen no if they was on that high seed we talkin Sheba ride with
+1:48:25 talker Khalif when I look at this man the high Queen also had a seat on Antarctica I'm out of here
+1:48:32 I'm out of here man and again to keep Don this 15:30 date which all these maps
+1:48:39 keep linking up to the same damn thing circa 1530 and it right around here you
+1:48:49 got what Prestage I've so this is everything relative and that's why we've got this Prestage ah Roger here Roger
+1:48:59 popping off maybe pop it off 55 parts of
+1:49:09 the presage on investigation of loud Sign in
+1:49:12 [Music]
+1:49:15 how's my wave surface doom did you become the water yet or do you
+1:49:24 still need your surfboard it's the fourth way you are the water Roger Roger shoulder press to John this is why this
+1:49:33 is all connected with us
+1:49:34 so 1530 1530 remember that map that
+1:49:50 German mapped ahead and article and it has Shambhala on top of it and said why is there Shambala in Antarctica
+1:49:59 what's really in Antarctica frozen over is that a spell the high queen also had a high seat on an article before 1530
+1:50:08 there was another in Africa and another in South America there were a number of Amazonian Queen residences on Antarctica
+1:50:17 including the Ellsworth Mountains Henderson pyramid and the Prince Charles
+1:50:24 mountains or the more pyramids I didn't know there was a more pyramid
+1:50:34 in Antarctica did you the area of Antarctica around Prince Charles mountain was part of the Amazonian queendom of Sunda in the Middle Ages
+1:50:43 when it was snow free did y'all expect to be digging on this right now I didn't I'm deserving I'm just looking
+1:50:52 for the skip Dean's in those settings but for anybody doubt in the presage on investigation just know it leads to our
+1:50:59 Queens at least to our kingdom and leads to our sisters at least to an article before it was snow on at least a
+1:51:07 Shambhala or C Bolla it leads to sheba or Shambhala right
+1:51:16 [Laughter]
+1:51:19 oh man good it's too good just talking
+1:51:31 Shiva love talking Shibumi forbidden histories
+1:51:37 of American David love let's go let's go
+1:51:49 pull up the lake let's go this is gonna be the best dismount of all time we just want to
+1:51:58 talk queen Khalifa we just want to talk sheep I say we talking see bolus Ebola Ebola
+1:52:09 Ebola is Shambhala pomegranate pomegranate we're just talking you dog
+1:52:16 yeah yeah yeah Seven Cities of Cibola
+1:52:22 see bolus Ebola septum septum mania
+1:52:29 77077 Seven Cities of Cibola see bola come on let's go I want to talk she boo
+1:52:38 get back in these shoulders and keep the
+1:52:41 key to water flow artifacts in America
+1:52:54 [Music]
+1:53:02 oh yeah oh yeah all the good stuff you
+1:53:08 go right to now when we talk Shambhala my Naga again we're just saying a Pure
+1:53:17 Land a Pure Land the same title as cat a cat a cat they is also pure Lance or cat
+1:53:23 they would also be Shambhala or see bola but they're looking forward and it's not necessarily always a physical place like
+1:53:31 that sometimes it is an energetic realm or a gateway right we're talking Sign in
+1:53:39 gateways which is belly-flop getting
+1:53:50 right - I just want to talk sheep we could talk alone as flowers we could talk all this stuff but we got to got to
+1:54:01 stay out cold man tried to stay out cold all right let's get it
+1:54:06 [Music]
+1:54:15 and then you see these beautiful paintings you know in India right just
+1:54:23 remember the Kincaid the finder of the Grand Canyon City said over a hundred feet from the entrance is the cross off
+1:54:31 several hundred feet long in which was found the idol or image of the people's
+1:54:39 God sitting cross leg with a lotus flower so he's just couldn't his cos connecting the India Buddha with the
+1:54:47 Grand Canyon old school or the you know what you want to call India superior
+1:54:55 which is why you got this India connection popular right here Shambhala
+1:55:02 right
+1:55:11 but we just talking shoot mother of Solomon daughter of the oath covenant
+1:55:20 daughter of seven daughter of seven
+1:55:26 gotcha gotcha so we just talking the daughter of the oath my life okay good
+1:55:36 so look look daughter of the seven just take it back a little bit I was talking
+1:55:46 my what he's talking about sisters my lady dragon is talking about wisdom of Solomon no other in the many histories
+1:55:55 of so many religions and cultures of the past compared even or even resemble the wisdom of Solomon and the man himself
+1:56:03 other than Buddha so he's connected Solomon with Buddha my eye but how could they possibly be one of the same and
+1:56:11 neither and neither sides of the coin or Medina in this case seem to know it you know the answer there are none so blind
+1:56:20 as those who will not see that what Buddha is a reflection of King Solomon
+1:56:27 we're talking the wise ones right the ones of wisdom and this is why they keep
+1:56:33 on calling us why they call us again
+1:56:41 [Music]
+1:56:46 Nestorians right like you say the storms old king renowned for wise counsel or
+1:56:53 wisdom what's his connection with wisdom that they keep referring to us right every time we go to the roofs you see
+1:57:00 this this towel right here and the motto is wisdom it's the Conqueror of fortune so you
+1:57:07 need mama to be fortified as a kingdom come forbidden histories we got the wisdom of Solomon
+1:57:16 who's the wisest folks none other than Buddha let's go let's go in the next verse in
+1:57:27 the Book of Kings right we got a lot of Kings last time with that Elijah try following King Solomon's men returning from the land of Ophir McChrystal over
+1:57:36 who's fighting the Spaniards to skip the ends to Amazon's the Queen's she but is
+1:57:45 Kali is Khalifa and there's a whole nother job we gotta do on Sarah Kali man
+1:57:53 [Music]
+1:57:57 hmm did Joshua have a daughter you know Sign in
+1:58:04 I'm talking Moses Joshua did he have a daughter if he had a daughter would her
+1:58:11 name be Sarah Callie and would that be Queen Khalifa
+1:58:20 let's go first Kings Tennant wanted when the Queen Sheba heard the famous Solomon
+1:58:29 concerning the name of her while she came to prove him with our questions now the scholars of the Hebrew would have us believe that the word she was a foreign
+1:58:36 derivation providing no definitive translation and yet they tell us that it is the name of the early janitors of the tribe of the Ethiopian ether o being
+1:58:45 district where pray tell did they come up with this I could answer but I think I'll hold my thought Bathsheba
+1:58:52 Bathsheba mother of Solomon is the daughter of the oath or the Covenant Bathsheba
+1:59:00 daughter of the covenant daughter of the seventh Seven Cities of Gold foreign they say perhaps out of his
+1:59:09 mother was an Ethiopian daughter of the old Sheba she boasts son of Rama oath covenant or seven the Queen of Sheba
+1:59:18 Sheba Old Covenant seven it's not of Ethiopian origins or African origins and it's all likely that was not even from
+1:59:26 that continent in which Israel is found except we know that Israel's found over here so it would be from the really do
+1:59:35 be incontinent if so she was from India what superior let's go
+1:59:43 but I suspect she was of a distant land with ties to ND and likely a descendant of shem so she wasn't from africa you
+1:59:51 saying she was from share money with Sheba possibly being a shortened version for an attendant misnomer of Shambhala
+2:00:00 so he talked queen of sheba you're talking Shambhala which means you're talking sea bola which means you're
+2:00:09 talking the same area with Prestage islands see ball
+2:00:17 Shambhala Sheba Cali California cut lay
+2:00:24 lose colleagues let's go mother a shortened version of an intended
+2:00:31 misnomer Shambhala a child of children of ship or Hindu Oh intended to keep you
+2:00:39 in the dark let's go let's get back to
+2:00:49 let's get back to where were we met okay
+2:00:57 are we still digging on this cuz he gets to good to his man we're just talking
+2:01:03 Antartica Amazonia Queens Shambhala
+2:01:09 Sheba Antarctica the more pyramid which we got a dig on some other time the area
+2:01:17 that article are they called the queendom
+2:01:22 [Music]
+2:01:31 the Amazon here is would be usually reared with her father's family Dan at the age of 8 to 10 be sent to the
+2:01:39 Amazon's for training for about five to seven years usually in the court of the Amazon Queen or high queen she will be
+2:01:46 married and live with her husband's family into the death of the Amazon Queen and then she would succeed her
+2:01:53 mother for Grandma the role was a quasi-religious one quasi-religious over
+2:02:01 the way they keeping the code and the Amazon Queen I only had women Wars but also had groups of male Wars and seamen
+2:02:09 that served her they had a matriarch of feudal society with the Amazon high queen or a high queen of Rhoda nor the Sign in
+2:02:18 Rhoda situation Rhode Island for all that with lesser Amazon Queens in different regions of the world the
+2:02:26 Duchess marches marching this all right so you have female warriors male
+2:02:34 warriors right yeah the David's you know fighting they're fighting side by side with a with their
+2:02:42 women warriors man and this is what the Spangler's had to do right that's what we got from the Amazon Amazon River was
+2:02:49 named after these Amazon's or are these are these skid thien's let's get back to this great link here
+2:02:55 let's take it on so now we're connected in ruel botany
+2:03:02 and the Gaudi and the Mahdi's you know we're running right into him we're
+2:03:15 running right into him now Lady Astor though come on that's a girl right there running right
+2:03:24 into the room Bonnie's got ease and the Mahdi's she's in 13 she's the princess
+2:03:31 and she has this title and again it's
+2:03:37 very similar very similar to the title
+2:03:42 of Solomon's wife press to John's son
+2:03:53 [Music]
+2:04:02 LeBonheur now we see that queen of Roo Bonnie now we got a reference right we
+2:04:11 know we're talking Amazon Queens may so of course Prestage shines you know
+2:04:18 saying son Sally MA is marrying an Amazon Queens all we need to know to
+2:04:28 connect she was Solomon hi everyone connected you know how we could I mean
+2:04:37 this investigation really makes the bible come to life now cuz we can now connect through the indigenous truth
+2:04:45 with a 360 perspective let's keep going I checked this out check this out check
+2:04:55 this out what a dismount and then we're gonna continue in his link and I suggest y'all print it out man I saw like I said
+2:05:02 Roger here Roger told his second jet around the first press a child nest or
+2:05:09 Emperor 3 India is the so-called Voynich manuscript here we go make a nice
+2:05:18 dismally the Voynich manuscript is a 15th century copy of the original which was written by him in the 12th century
+2:05:27 huh huh come on man the Voynich
+2:05:37 manuscript they're saying is the 15th century copy of the original which was
+2:05:46 written by Preston and I'm saying oh boy
+2:05:55 they're trying to decipher it and no one can break the code why not and you know
+2:06:03 the question that we're throwing out
+2:06:05 there as we dig on this you know Zbornak
+2:06:21 drop you know it becomes you know more
+2:06:33 than just what what does it say but really what is it you know really truly symbolized to us you know say how does a
+2:06:40 part a specifically and particularly to try
+2:06:46 [Music]
+2:06:53 [Music]
+2:06:55 if no one can crack the code and what are they calling this language so Sign in
+2:07:07 [Music]
+2:07:12 Prestidge I wrote the original and the 12th century the same time he wrote the
+2:07:21 Prestidge on letter that got to all the kings everywhere in all languages the language in this Voynich manuscript my
+2:07:30 nugget says the language is a he Braille Georgian Indian language of the royal
+2:07:39 house and this is an uncrackable code that they cannot it's encrypted Hebrew
+2:07:47 is what they like to call it he Braille Georgian well which George are we talk
+2:07:56 about he Braille Georgian Indian come on you'll never see this combination
+2:08:04 describing no languages man so what's Hebrew but it's a Georgia kind of Hebrew but as an Indian Georgia Hebrew or
+2:08:14 Indian Hebrew and Georgia come on come on man I'm just talking to Barney man
+2:08:23 you screw
+2:08:25 [Music]
+2:08:33 I mean what does this language look like
+2:08:38 to you would you read it from right to
+2:09:02 left or left to right this he Braille Indian Georgian language royal house the
+2:09:10 Regal Negro his son by his black panning wife ago is it gonna let you know we're talking
+2:09:19 about Nagas huh was king Vica Rama pandiyan he had at least three sons by
+2:09:26 his Hebrew wife lady Hannah who's
+2:09:40 married lady Hannah
+2:09:51 David's Auslan and dad David's Lawson's what I mean are we connecting this in
+2:10:00 real-time I not I don't they they expect us to be doing this right now I don't think the expecting and I to be rocking
+2:10:07 like this right now lady and yeah son of
+2:10:26 Roger okay all right yeah so actually we
+2:10:34 talking about pops white man press a job you know again over there they called
+2:10:41 her Princess rusev dawn of Georgia here we're just talking about Lady Anne of
+2:10:49 Babylon
+2:11:02 no it's saying his son by his black Pantene wife was king Vika Rama penny
+2:11:09 and he had at least three sons by his Jewish or Hebrew wife lady Hannah his
+2:11:19 son David sauce Lee became a Babylonian exile art and the husband of clean
+2:11:28 tomorrow Georgie his son Anton or Anna
+2:11:40 or honey became the prince or King of the Hebrews of Tehama his son Solomon
+2:11:49 was the Hebrew Prince or kind of tell me who Mary Queen lemon or Labonte of the
+2:11:58 rule Bonnie and this is one of the high Amazon Queen Queen Desai the Kurama
+2:12:06 padne was assisted by his cousin Kula thorn go to the second chola ii of the
+2:12:13 hindu emperor of the three India's to gain the penny and throwing the Kurama was to protect her of the Christians or
+2:12:20 were just talking to stories and resisted the approach of the Muslims for Sign in
+2:12:26 him to convert this is the form of quote-unquote Christianity they the
+2:12:36 Prester chimes follow the penny and pressed adjourns follow was expressed in terminology drawn from the Hindu
+2:12:45 tradition so look at how they got tired as Nestorian is so they say oh this this
+2:12:52 is the specific form of Christianity that Presta John's people rock with just as the Christians of the West saw the
+2:13:00 mythologies and legends of the Greeks and Romans as seeds of the gospel so these Christians saw the Hindu writings as containing seeds of truth they
+2:13:08 developed the ideas of Vishnu and Krishna and a Christian direction where Krishna was identified with Christ and
+2:13:16 Vishnu as a supreme deity of which Krishna was in incarceration incarnation
+2:13:23 of Vishnu Krishna is the Lord Himself I'm a Dodger all daylight but you see
+2:13:31 that it's all coming out of you all this Hindu is coming out of these Israelites all this Christianity hijack off off
+2:13:40 shoots are coming out of the foundation the culture of you you gotta put you back together again
+2:13:48 the idea of the seven avatars here we go of Vishnu originates in the Kabbalistic
+2:13:56 idea of the ten Sephirot the concept of Devi mother goddess it's close to the ideas of Sophie in the West the other
+2:14:03 try connected with the Sophia I jet Sophia will be the fake wisdom right and these are Oh Krishna and vishna these
+2:14:14 carnations are talking about you know with this gospel situation supreme deity they ain't talking about the Creator you
+2:14:21 know they're just talking about there under the firmament situation so again you got a DA general hijack you know meaning they're trying to connect it to
+2:14:29 Sophia we're connecting ours with mama herself the actual frame connected with
+2:14:38 the actual shape now says he had two
+2:14:45 sons Jaya Rama as a long name and Mara
+2:14:52 varman by his wife who was a so-called Christian Quran princess of coolin
+2:14:59 coolin Vinod in Kerala Kerala so again pay attention that Cora because we will
+2:15:07 be going back into the car as man like the car and liners in the car guitars
+2:15:15 so Jennifer armed succeeded his father has the penny and king he rebelled against his children Hindu cousins but was defeated and was given back his
+2:15:24 throne as a vassal to children Empire he was succeeded as the pandyan king by his younger brother ma revoir mon he married
+2:15:33 his cousin the quran princess Kathy Cara almost I was like Korra all right Mara
+2:15:42 varmint sundara pandyan defeated the call : :
+2:15:49 Emperor these shoulders will be called colas man you know me like Coca Cola I
+2:15:58 became the second president John Emperor of the three indies he married his cousin princess raha the daughter of
+2:16:07 Solomon solely we're talking about the Hebrew king of tomas and queen lleva new
+2:16:14 name boo lebanon of the robotnik Ghani and mighty Isis what we just got
+2:16:21 connecting with the hi queens of the Amazon and just a little bit more you
+2:16:29 know you can bring it down break it down bring it down
+2:16:32 [Music] Sign in
+2:16:35 these are the wars going back and forth and I guarantee man you started digging on these these connect and correlate so
+2:16:42 much with those Mongol skirmishes man you know between the jinns and and you
+2:16:50 know with the tangu and the Tartars on this side and that side I mean I will
+2:16:57 almost put everything all in and that this stuff starts to really create a lot of duplicates and phantoms with the
+2:17:05 Mongol history and dealing with this pani in chola history says Giada of Armand avenges the defeat of his father
+2:17:14 by completely destroying the chola empire and establishing the second powerful Pandiyan empire
+2:17:21 he also to feast at Cara's and horse silos and caca Tia's I saw these are all the
+2:17:30 offshoots of this chola empire oh we're just talking about you know separate
+2:17:39 tribes different tribes breaking up during his reign he provides a golden
+2:17:46 roof for the temples of kadamba ROM and Sauron God from the wealth acquired in
+2:17:55 his conquest he also gives many grants to the temples and in tricky Tron and Kivar jabal and Konica piranha he builds
+2:18:05 the temple at argon or alcohol are for the merit of coulis Acheron around 1259
+2:18:13 he acknowledges the contributors of other dynasties to tamil' not do it's another key word here by building a gate
+2:18:22 at the sri raghunatha swamy temple in Sharjah some vector in which he engraves
+2:18:30 the names of all four great empires other tamil nadu all right now these two
+2:18:39 mill not do this seems to be really you know kind of like the capital of the Nagas you know I'm saying cuz you got
+2:18:47 the Cholas coming out these two meals you got the Pallavas and the Pantene's and the care of a car all right so what
+2:18:56 is this car I have to do with the car what is this care us have to do with the
+2:19:03 car a Qatar knowing that you know Presta John is already rockin with his car Qatar you know you see it tied into
+2:19:13 these shoulders you see a tine in directly to this Technion I do he also builds the East temper tower of
+2:19:21 the Midori min naqshi tempered by
+2:19:24 [Music]
+2:19:30 yeah I mean there's a lot of history here with this family war back and forth back and forth that just reminds me all
+2:19:38 live man every time we go into the Mongol history especially on the Genghis Khan side you know and the fight for the
+2:19:46 throne everybody wants to throw on her mother's death in 1350 trip wanna became
+2:19:53 the Amazonian high Queen and her son hi um war-whoop became the king of Maju P
+2:19:59 Heat CatDog CatDog being up in Cedar City you know
+2:20:08 you changed that seat to a K you just got cut off I said man all we did sink adharmic it's Cedar City just kadal
+
+## Chapter 10: Restoring noble identity (2:20:18)
+2:20:18 season K season case I check this part
+2:20:27 out you know we surfed a wave on now Pandya sundori imprints regnant of the
+2:20:35 three India's and now they named these
+2:20:41 empires you know these long names here she married King Joseph the second of
+2:20:48 the Rabbani Guardian money.i kingdom of Roden Eber come on man come
+2:20:56 on man y'all see it y'all see remember the rodents look how this connects man Sign in
+2:21:05 for the dismount look how this connects for the dismount go back today forbidden
+2:21:13 histories try we was talking about Sheba
+2:21:23 [Music]
+2:21:25 all right let's get it from here let's get it from here
+2:21:32 [Music]
+2:21:39 we're just talking to rodents and we keep seeing that come up right let's just look at it from here we're just
+2:21:45 talking about these are the all right so
+2:22:00 you got these uh inscriptions that are literally being found in Arizona
+2:22:08 [Music]
+2:22:15 follow these crosses or some more swords some God they call them the Houston swords these are artifacts literally be
+2:22:23 found in what's called kaleil ooze which means promised land go get to try this is what's written on
+2:22:31 them Burton Albion Jacob Roma I'm team Theodore Theodore ruse
+2:22:39 all right so veinous let's go go see on Israel I'm a vertical beam of one
+2:22:47 electrons this inscription councils are the great cities together with 700
+2:22:55 soldiers and this is 80 800 AD in America this is a forbidden histories of
+2:23:02 America right we are born over the sea to collage say unknown land
+2:23:12 we're told Texas Sylvanus Toltecs right so veinous is silent ruled far and wide
+2:23:21 over people theodore transferred his troops to the foot of the city Roda in
+2:23:30 more than 700 were captured no gold is taken away Theodore a man of great courage rules
+2:23:37 for 14 years Jacob rules for six with the help of God nothing can be feared nothing has to be feared in the name of
+2:23:43 is we're just talking Road doc alright
+2:23:49 never the rodents all this is on the inscriptions in Arizona my luggage or
+2:23:56 you dog my noggin or you could just call it the land of the pressed it right
+2:24:02 Lana depressed earth jacob renews the city with God's help Jacob rules with
+2:24:09 mighty hand in the manner of his ancestors singing to her wha may his family forever from the egg the
+2:24:20 beginning eighty seven hundred to eighteen I did nothing but the cross we're talking to town while the war was
+2:24:27 raging Israel died pray for the soul of Israel may the earth slide life on D he
+2:24:34 adds glory to the ancestral glory Israel defender of the faith Israel reign 67 years we're talking about a person right
+2:24:42 the next inscription Israel the second rules for six Israel the third was 26
+2:24:49 years old when he began to rule and turn nassim war to conquer a die he flourishes in ancestral honor by day
+2:24:57 eighty eight eighty Israel two-third for liberating talk Texas was banished he was first to break the custom they
+2:25:06 weren't supposed to be you know bearing bearing within these particular boundaries so he brought the custom
+2:25:13 because he does he felt like somebody deserved to be buried that wasn't buried and then they banished Israel or told
+2:25:20 tour Texas so vain as Solomon was bad vanished but Israel 2/3 liberated him and then he was bad
+2:25:29 so he was first to break the cousin the earth shook fear overwhelm the hearts of men in the third year after he had fled Sign in
+2:25:37 they'd be took themselves into the city and kept themselves within the walls a dead man thou shalt neither Barry nor
+2:25:46 bird in the city right so this is the custom they shouldn't either bury or burn him in a city before the city a plane was extending heels running the
+2:25:56 city it is a hundred years since Jacob was King come on Jacob stationed himself
+2:26:03 in the front line this is 800 AD in America connect this with this bragging
+2:26:12 Tony a time oh Oh SETI Amazon prestige aa connection
+2:26:19 happening in the 12th century and then
+2:26:29 remember the time shifts because maybe the 880 is the same thing as what's happening in the 1200 easily because
+2:26:38 they're shifting things back at least 1,800 years sometimes right now we're just talking rodent I just want you to
+2:26:48 remember right here that we got
+2:26:54 [Music]
+2:27:01 well remember Lance and Lin lats and luck remember accolade Luce is Camelot you have the king author is David Callay
+2:27:09 loses Camelot Lance and then is Lancelot we're talking to Davidic exile our
+2:27:14 family he joined up is ruled a third
+2:27:21 right so this is after so vain instilled Texas or Solomon the Builder I mean he's rolled up all my Theodore
+2:27:28 Roose another member of family his fight over his promised land in meinen an or
+2:27:36 main or man of America right Israel 2/3 went south to the Toltec lands of Mexico
+2:27:46 Israel 2/3 went south to talk tag lands
+2:27:50 of Mexico hey we're talking Mexico right
+2:28:12 so we're talking to all men right you must be talking to all make or the she
+2:28:21 and if you're talking to she we dang
+2:28:28 sure nobody talking to the Mongol or the magic or the great ones of this she so
+2:28:39 we're talking the shoe we're talking to Margo we're talking to we're talking to she we're talking to tangu which again which means we're just
+2:28:46 talking the what tangu TNG all right all right a quick quick recap for the
+2:28:55 dismount right the tangu genghis khan commanders commanding some raids against a sheet and who is he she who was his
+2:29:03 all mix right who's she who are these she
+2:29:09 [Music]
+2:29:10 where do we get right here just the
+2:29:15 water yeah oh yeah yeah it nehemiah
+2:29:30 drive okay okay that's not the one out
+2:29:47 what yet though that's not the one oh oh yeah who are these sheep man to the lane
+2:29:57 you know that all men call themselves - she and genghis khan is rolling up against a she
+2:30:21 that's the one I want right here you know I be getting ninki you know we get
+2:30:27 linking this is saying something a little different remember it says the legends of the old gear same thing 775 Sign in
+2:30:36 Nehemiah Theodora conquers the American Empire of Kalos or just in America so
+2:30:43 vainest old Texas is Solomon the Builder who was a hereditary ruler of this Hebrew role my name of aroma red my
+2:30:52 pomegranate talking swamp boats were talking Swan I'd skip down to here
+2:30:57 the last line here says the legends of
+2:31:05 this Dane of oogie right the old gear which is the ogres the Shrek's right the
+2:31:12 ogre is the Shrek right they're just making fun of the what referred to the Tawaf add a nine or do nine also known
+2:31:20 as man and nano main where the giant old gear heads of the Olmec are found and I
+2:31:29 said why did they take it out of this book here because it says the same thing who were known as man in a domain of America but it don't say nothing about
+2:31:37 the giant heads at the Olmec right here right but here main man and main of
+2:31:46 America where the giant ogre is at the Olmec or fair all right and that's when we just started connecting in man and
+2:31:53 get him back to him at that we said wait a minute man we're just talking to XI
+2:32:00 we're talking the same she that Genghis Khan raided against and we say what
+2:32:07 happened to our people what happened to the Olmecs if in fact we have
+2:32:17 confirmation if in fact we have confirmation that the all make all the oke connected with mana
+2:32:26 nan or Dan or Danny nan or Sylvain isto Texas the Olmec were at war gets Ganga
+2:32:37 scum it was a more more war with the she that my luggage I said it's a more more
+2:32:46 war with the Olmec that called themselves to she or does she
+2:32:53 or does she
+2:32:59 we're just talking Rhoda right so Israel
+2:33:11 2/3 went south since we know we're talking Olmec is really third went south to the Toltec lands of Mexico his
+2:33:20 grandson mark here I'm I reek which is also mixed cult or the Toltecs was the grandfather topples
+2:33:28 name Israel Israel of seven priests of kids are called - who left
+2:33:36 kalila for the road and about 1000 so
+2:33:48 when we're connecting this Ronis situations this road on back to the strollers and
+2:33:56 pendings right she married king joseph ii of rule bonny
+2:34:02 gaudí and my knee kingdom of Rhoda Eber
+2:34:09 for Cabal they say in inland Australia now we know we're just talking Amazon
+2:34:17 man so what is Rhoda got to do with who
+2:34:40 left Cholula for rodents so Israel the third went south to the Toltec lands of Mexico his grandson Mac here America or
+2:34:49 Theodore ruse is also mixed call two of
+2:34:56 the Toltecs grandfather of Israel the
+2:35:02 seventh or top boozing whose the priests of kids of code or Joshua who left
+2:35:10 Cholula for rodent and 1080 he rejoined the remnant of the road ends who led eat
+2:35:19 who he led east and him back to Europe and some of the Latin Jewish rodents or these Hebrew Rhoda settled in western Sign in
+2:35:27 Spain where they were trained warriors they were welcome to the fight to
+2:35:34 preserve the freedom of northwestern Spain from Islam from the more from the
+2:35:42 Muslim because it's a more and more war poppin ugly with this Davidic x-large
+2:35:52 family which is talking rodents and just getting back for the dismount but he's
+2:35:58 talking road in Eber her son Solomon the third became the
+2:36:07 Prestidge on emperor of the three India's and her daughter Radha also rota the queen consort of majapahit wife of
+2:36:17 King were behind me eventually succeeded her as the Amazon Queen last part is
+2:36:25 this Solomon the second became the President on emperor of the three India's in 1370 and he married his
+2:36:32 cousin princess so our Lord Hana of majapahit or Kedar or cedar the
+2:36:43 daughter of Prince seeing Hadar Hana the Duke of poggle honey and the princess is
+2:36:49 soiree of Maha kahit I a daughter of
+2:36:55 Queen truffle honey and rod on King David the third so after all that
+2:37:04 complicated titles were right back to King David Solomon succeeded his father
+2:37:12 joseph ii read on sort or as king of
+2:37:16 road on cowboy or Heber or Eber or Ibero
+2:37:24 king of the hebrew who's talking silent
+2:37:32 cutting through his lineage of King David when we're only digging on the
+2:37:39 Davidic as a lark family
+2:37:43 [Music]
+2:37:45 we're talking Calais lose by Nagi and we can't talk to Leila's remember we can't
+2:37:53 talk a ladies man
+2:38:02 [Music]
+2:38:05 we can't talk to ladies without talking about Promised Land cuz
+2:38:12 kaleil ease means Promised Land so how many's Promised Land Pure Land situations that we got if Persians Pure
+2:38:19 Land Promised Land cafes Pure Land Promised Land Shambhala Cibola you know I'm
+2:38:27 saying kaleil ease you're all talking the same thing you're just talking Khali Khalifa or the land of America the whole
+2:38:37 land of America my noggin yeah we'll get
+2:38:45 back into lost tries and promised lands man he knows one of my favorite books for shellfish shop for shellfish show
+2:38:53 with definitely get back in breaking it down even further I really like this link a lot I'm glad I pulled it up so we
+2:39:01 can continue this and of course we got a dig deeper on this chola Pandiyan situation we pretty much caught
+2:39:08 up you know i mean where we need to be so we can start really taking some great
+2:39:13 leaps here man yeah yeah we got some
+2:39:23 great leaves to take
+2:39:24 [Music]
+2:39:31 we're just talking King David of India ruler of the three three India just Sign in
+2:39:41 remember this David here is Gaius Allah
+2:39:54 why in response to an embassy from
+2:40:06 president John Pope Alexander the third sent a reply in 1177 to President John
+2:40:13 he's riding Prestage on back man he's like presage on would it do illustrious
+2:40:19 magnificent king of the Indians King of the Andes and beloved son of Christ the
+2:40:28 fate of his letters are known though it is its intent probably was to gain support for Alexander in his controversy yeah yeah yeah sure sure
+2:40:37 in the 13th and 14th centuries various missionaries and lay travelers such as
+2:40:44 Giovanni de peon and Kartini giovanni de monte Carvin or marco polo or paul all
+2:40:55 searching for the kingdom procedure establish direct contact between West and the Mongols
+2:41:03 Mongols are not you just talking about their mouths how do you say magic yeah
+2:41:13 cuz Magi as mentioned above are probably
+2:41:17 the same as Mongoose greats who is
+2:41:26 trusted a high for digging on the fifty-fifth
+2:41:34 installment of the Prestage on investigation that we have been on for
+2:41:42 years and years and years because we've
+2:41:49 been searching for the last noble image Anagha
+2:41:57 we've been searching for the last noble image underneath we'd be searching for the wall so that
+2:42:06 we could see clearly and we'll also need this one for next time I already wanted to get some of this chronology but maybe
+2:42:15 next time we'll start with this chronology and I'll leave a link so you can get ahead of this you can get ahead
+2:42:21 any man go and you put his makeup and
+2:42:34 this is uh but uh almost a two-hour lecture from Anatoly Fomenko saucy gray
+2:42:40 one definitely got to get your subtitle off for this one way you know I mean but
+2:42:48 yeah we're talking parallels and duplications in time right quick though
+2:42:57 can you talk last noble image
+2:43:02 [Music]
+2:43:11 everything relates today because you know we're not we're not stepping out as ourselves so we're not being treated as
+2:43:19 ourselves what we're talking about the city
+2:43:25 Sicilians doesn't drop her but we think about our enemies we think about our flow but I saying something we idolize
+2:43:33 we're saying how do we view ourselves yeah I mean like when's the last time we
+2:43:40 really viewed ourselves through our lives you know through the lens of
+2:43:47 nobility to be the Regals again to be the the true knocking man you know the
+2:43:53 true lamp to shine the light you know that I created to be proud of us as we
+2:44:01 surf the wave and everybody sees a surfing wave and you know they stop being envious and they start saying you
+2:44:09 know how can I surf that way how can we have peace how can we bring it all together with unity to give favor from Sign in
+2:44:17 the creative I just want to pick it up here for the disavow let's get to the end of chapter 10 it's been a minute
+2:44:25 since we got this but you know for the new wave surfaced in case you need to
+2:44:33 know why we do we do as we search for the last noble image of the nug
+2:44:51 just pick it up from here on page 66 of the PDF page 120 of the book and they're
+2:45:03 looking for Preston Chinese Portuguese he went to a sleeve or the president and we went with them and we urged it with
+2:45:10 great assistance and begged and begged it of him yet no order for he was giving because he wanted to go and you know pretty much snitch on we're pressed
+2:45:19 John's landed so so the Preston kept him right there so far all is known all is known Calvin
+2:45:28 harden ended his days in Ethiopia which was he too was a living symbol of a demystification of the East ending just
+2:45:38 like the legend of Prester John and the Abyssinian dust we're talking to Ethiopia right now listen up for the
+2:45:47 dismount my knife let's get it bigger with that legend for the time being all
+2:45:57 hope of a noble image of the negro so
+2:46:06 when when Prestage on got knocked out of your psyche out of your flow you don't
+2:46:13 see clearly so you don't see itself so you don't know you know I mean like
+2:46:20 we're not conscious about how how we're flowing with our with our image how we're really presenting ourselves because we don't know who we are all
+2:46:28 right but we used to have a regal persona that when we vision ourselves we
+2:46:35 vision ourselves as royalty and we haven't seen the Royal Nate we haven't
+2:46:42 been reintroduced to a royalty to a royal nature I mean where's our where's our land was our things right was our
+2:46:49 staff where's our goal so with the with the image of Prestidge honor with that
+2:46:56 legend with the legend when that went out of our sight guess what else went at least for the
+2:47:02 time being all hope of a noble image of you seeing yourself as the Royals as the
+2:47:11 true royalty on this earth as the seed of a while all hope all hope of a noble
+2:47:19 image of the Negro it went it left to counter the one that was coming with
+2:47:24 growing force out of West Africa now there's a new image of a Negro right
+2:47:32 this you know oh you you're just walking around you're no I'm saying and you you know little little garments covering
+2:47:41 your loins you know you got two rocks you banging them together that's the image they were bringing now we know we have royalty West Africa
+2:47:48 we know that but that's not the image right that we were getting not in our media not in our books and not in our
+2:47:55 flow so when I took our situation here for show we lost track and context of
+2:48:02 all the royalty everywhere else but the first name we lost was our royalty right here my nod they had to take you away
+2:48:12 and then try to connect you even to a false image of that over there one of the most vivid depictions of the West
+2:48:20 African image now taking shape in the minds of many Portuguese can be found in the Esmeralda they see two Orbeez a
+2:48:27 geographical historical handbook of the African coast written about 1508 about Duarte Pacheco piera
+2:48:34 from which we have already quoted with reference to master Jocko me of mejora
+2:48:41 mcpeck echo had worked for years as a civil servant in various parts of the growing Portuguese Empire and interest Sign in
+2:48:49 or intimate experience of the African slave trade and it all is ugliness so he
+2:48:57 says all for for poor you can receive here six or seven slaves he
+2:49:05 typically writes of one place on the coast on which a equal contempt with equal contempt for those who hand in
+2:49:13 human humans for horses and those who are thus handed in goes on to warn that the captain who's engaged in this barter
+2:49:22 should guard against these Negroes for they are bad people the inhabitants of
+2:49:30 this region have faces and teeth of dogs and Tails like dogs they are black and shun conversation now maybe they're
+2:49:40 describing some dog headed people you know I can't I can't rule that out but what we need to focus on is that
+2:49:50 whatever image came later with this ugliness that was attributed to us with dilution of prestige ah once that hit
+2:49:58 the Abyssinian dust once that was gone we lost all hope of having a noble image
+2:50:04 something you know within ourselves not outside of ourselves but within ourselves to know that we are the Regals
+2:50:12 we are the royal seeds on this leg and we're talking to three india's Casso we
+2:50:20 ruled the world
+2:50:22 [Music]
+2:50:23 kondeh we and its Presta of the world and they say that he is the one that
+2:50:32 roped the Voynich manuscript my luck how amazing is that
+2:50:41 to decipher to break down to look further in to I told you this
+2:50:49 investigation continues man oh yeah the
+2:50:57 so called warning manuscript was a 15th century copy of the original which was written by him in the 12th century so
+2:51:05 they're tripping on his 15th century copy I want to know about this he Braille Georgian Indian copy of the rege
+2:51:14 or member he's alas at the word the last noble image
+2:51:25 all hope of the noble image of the Negro was lost man to counter the one that they were putting on us so they had to
+2:51:34 eliminate the khan of khans right here at home get us wanting to get our passport and
+2:51:42 goats or else cuz we don't love the Seven Cities we don't love the scepter
+2:51:49 mania we don't love the promised land that we are already in with another C bola we don't love the cool a loose we
+2:51:56 don't love the Shambhala that we're already here because we have no idea you
+2:52:06 know we're being hijacked in real time but we've been hijacked in real time and
+2:52:12 we lost all hope of our nobility and now
+2:52:21 the writings are encrypted and we gotta break the code and I appreciate all
+2:52:27 y'all for keeping the code you know yeah and then we we've been digging on his bony manuscript for a long time that we
+2:52:37 did a few drops on you can always come over here surf the wave at four three two that drop you can just you know put
+2:52:46 in Voynich manuscript in the search box you're gonna get all kind of you know different searches man pop-up Pampa this
+2:52:55 is one of the ones we did on youtube that we put up here in 2017 Prestidge on
+2:53:02 90 alright so we've been digging on avoiding manuscript a long time I think
+2:53:09 we even did a drop before that before Prescott 19 on it so and yet and still you're in still we ain't necessarily
+2:53:18 been able to put it all together yet we don't necessarily know what it says it all right there's our meditation Sign in
+2:53:27 meditative warriors going down and make sure you in that drop strain download the app so you can get bizarre meditation with the family
+2:53:37 we just want our noble image back and you know we really want to know what's
+2:53:44 poppin with this Voynich manuscript as well cuz we know you know deep down
+2:53:51 inside we know it's all happening and I can't think of no other place I'd rather
+2:54:00 be than surfing away with you right now drop nation I'd do it for you and you all everybody else can come over here
+2:54:08 you know they could try to get some information but I know Java nation that you came over here for the vibration
+2:54:16 allow a while to water for you and the vibration that you continue continually
+2:54:22 give to the tribe I know the tribe is is hungry man we want food man we want this
+2:54:30 type of food man what that pure water we want the roots I'm saying we want the
+2:54:37 roots man all praise are created the
+2:54:44 architect of our ancient love song the
+2:54:51 ultimate desire the magnificent flow that we get to join in and just be a
+2:54:59 part of and add to and not take away but continue to add to so come over here to
+2:55:08 add to the flock you know not to replace you know but to
+2:55:15 increase not to take away but to continue to build brick by brick so we can restore our house in real time y'all
+2:55:25 keep your head on a swivel remember them Pro that's man they aren't your people doing it you know these are other folks
+2:55:32 with other agendas so you want to stand up I'm standing with you because you under stand up not because somebody already has some cross streets for us to
+2:55:40 meet at in March on you know I'm saying so keep your head on a swivel doctor hijacks dies to false flags dies to
+2:55:48 stage stay focused because they are distracting you from something they're
+2:55:54 distracting us from hitting the mark but every single time every single time we
+2:56:02 reach our town from David - David all
+2:56:08 prayers are created a lie oh wow the water for all y'all for all the great
+2:56:16 insight you know as you were dropping that drop in the Chatterbox I appreciate you I'm digging on it with you I'm right
+2:56:24 here with you step by step man side by side we cold we comb we comb for her wah wah wah the
+2:56:35 wat da drop nation key rise say hi to all y'all Baruch your family's shuttle
+2:56:42 wha
+--- END OF TRANSCRIPT ---
