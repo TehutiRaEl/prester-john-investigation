@@ -127,6 +127,27 @@ Prester John myth across 169 long-form videos (471.1 hours). This repo collects:
   the edges of the data show.
 - `analysis/TRANSCRIPT_ROTATION.md` — the free-tool rotation plan for
   transcripts, with live-test results.
+- `council/` — the hybrid Council (Charter v1.1, Spec v1.1, Tests, both
+  reviews, both result records). Governs every consequential output: run
+  it before any batch push or compound version, with the six-part output
+  shape mandatory. Just say "the Council" — never list the seats.
+- `legal-team/` — the elite legal team (seven lenses, the founder's
+  original prompt verbatim in `ORIGINAL_PROMPT.md`). Runs on any legal
+  matter, whole-team order, disclaimer verbatim. Not part of any Council.
+- `lens-library/` — Childlike Wonder and Devil's Advocate behavioral
+  specs — the pair that balances each other. Wonder opens first, the
+  Advocate follows; if Wonder's output is all-positive, re-invoke the
+  Advocate; if the Advocate's verdict destroys everything, re-invoke
+  Wonder. Applied on every consequential step.
+- `skills/` — twenty operating procedures, including `tedious-eye/` (the
+  five watches that prove the discipline is applied, not just stored).
+- `harness/` — the close-check loop: HARNESS.md, STAGE.md, ledger.json,
+  LEDGER.md, close_check.py, PROOF.md. Run
+  `python3 harness/close_check.py` — it must exit 0 before any reply
+  claims the work done.
+- `.github/workflows/autonomous-check.yml` — the repo's own autonomous
+  run: every night it checks the ledger and re-renders LEDGER.md. See
+  `AUTONOMY.md` for what the repo can and cannot do on its own.
 
 Not in the repo (tooling, not research): the Python venv and the 464 MB
 Whisper model — they are tools, not sources. Panel PDFs (`analysis/panel_pdfs/`,

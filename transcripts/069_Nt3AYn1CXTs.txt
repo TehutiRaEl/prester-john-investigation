@@ -2,12 +2,1263 @@ n: 69
 title: khandrop 2021 | Prester John #68 | David "The Innocent" King and Queen
 video_id: Nt3AYn1CXTs
 url: https://www.youtube.com/watch?v=Nt3AYn1CXTs
-duration_seconds: 10669
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 10669 (2:57:49)
+published: 2021-06-05
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 3142
+likes_at_capture: 169
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-29 06:07-06:23 PST
+transcript_status: PARTIAL — panel text as printed ends at 2:53:44; video runs to 2:57:49. Tail after 2:53:44 NOT yet captured; file ends mid-sentence.
+segments: 1220 (verified by count from the saved panel PDF; panel text only, 0:14–2:53:44)
+first_segment: 0:14
+last_segment: 2:53:44
+fetched_date: 2026-11-29
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/069_Nt3AYn1CXTs.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- PARTIAL: this file holds only the panel text the printed page rendered, ending mid-sentence at 2:53:44. The remaining tail (to 2:57:49) still needs a follow-up browser capture with the panel scrolled to the end and the video PAUSED (so "Sync to video time" does not drag the panel back). Do NOT present this file as the complete transcript.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
+- Repair 2026-11-29: 4 merged lines split (1:46:40/1:46:47, 1:51:48/1:51:55, 2:10:26/2:10:35, 2:29:12/2:29:18 — 'Skip navigation' interleaved; tokens stripped) + 2 token-only strips (19:59 'andnavigation Skip' reversed chrome, 2:34:14 trailing 'Skip ... navigation' — continuations kept) + Chapter 6 heading cleaned of trailing 'Sign in' bleed (title 'Forbidden history of America'); CC line STANDS (this run's report establishes the 'unavailable' reading); builder header window/fetched_date corrected. 'Sign in' bleed: 37 occurrences in segments remain (pj-signin-bleed).
+- TAIL READ REJECTED (browser task ran 2026-11-29 06:07-06:23 PST): the tail head 1:40:01-1:43:53 in analysis/tails/069_tail.json matches the PDF for its first 2 segments only (1:40:01 exact, 1:40:10 truncation); from 1:40:18 the text diverges substantively — the PDF talks about Jesse/Ezekiel/Job while the read gives a David-perfection / Uriah-the-Hittite passage ('uriah the hittite' 0 hits in the PDF, 'shed blood abundantly' 0 hits). The tail middle (approx. 1:44-2:57) was not reproduced in the report. NOT used. Clean tail re-read needed for 2:53:44-2:57:44 (PDF cutoff 2:53:44, anchor quoted verbatim). Chapter times: first-segment-derived; the report's chapter-list times differ slightly (ch3 15:37 vs 15:39, ch4 23:06 vs 23:09, ch5 34:04 vs 34:06, ch7 1:03:43 vs 1:03:49, ch8 1:20:25 vs 1:20:40) — the PDF governs.
+
+
+## Chapter 1: Body counts and history (0:14)
+0:14 three
+0:21 [Music]
+0:28 um
+0:31 [Music]
+0:56 is
+1:10 foreign
+1:14 [Music]
+1:24 uh
+1:31 [Music]
+1:39 [Music]
+1:50 through the back door
+2:11 [Music]
+2:20 oh
+2:26 [Music] Sign in
+2:35 keep the code
+2:58 [Music]
+3:02 oh
+3:08 [Music]
+3:15 keep the calm
+3:24 [Music]
+3:30 [Music]
+3:45 in that mem sauce press the job installment number 68
+3:54 for the victory lap
+3:56 [Music]
+3:59 bodies on bodies and can lay loose bodies on bodies and can lay loose
+4:08 bodies on bodies
+4:22 [Music]
+4:26 bodies on
+4:29 [Music]
+5:04 this is
+5:13 took off my jordans to cross over jordan my people passed over dry landing order excavations some bodies on bodies jericho
+5:21 and then arizona museum later on university of arizona founder ancestor of the wrecks and the goose
+5:28 exit lock of the grand roofs artists on bodies artifacts from the ground reappear
+5:36 israel
+6:04 is
+6:19 was waging theodore in sylvain it's a great case american empire thought it could never be taken
+6:27 forever if we would have done it together the promised land couldn't be bad it's real three was just banished
+6:34 for friends of vanessa texas he was the first to break custom for burying dead in the city he anticipated everything
+6:42 a hundred years since champion was killed he stationed himself on the front line you could just say he's in battle time you could just say he was ktc
+6:51 appointment of priests wrote them wildly a 95 this life was a certain three thousand killed researchers and bodies
+6:59 it's psychologically justified truth gentrification on the entire nation keep telling nagas right here to be patient bodies are bodies and khalifa
+7:08 so stress me smoking take a greatness to get clear take a look at the man in the mirror bodies on parties in
+7:15 america i'm feeling the vibe of hysteria you give us a land that will tear you up but why come we need you to carry us
+7:22 over bodies on bodies
+7:39 [Music]
+7:42 is
+7:52 this is Sign in
+8:01 [Music]
+8:10 bodies on bodies and could lay loose moshe is left undebated motion is left on the baby that life
+8:18 force never faded bodies on bodies the ammo rule we're talking surveillance
+8:26 to texas genealogy never connect this
+8:30 [Music]
+8:37 now we can all say a lot why
+8:40 [Music]
+
+## Chapter 2: Channel updates and goals (8:44)
+8:44 hey man i'm just uh uploading this torah only session
+8:51 don't mind me dropping in real time so y'all seeing what's behind y'all seeing what be happening behind
+8:58 the scenes though you know this is what it takes man to upload videos up up into this youtube
+9:07 thing that was a big drop right there i was like it's only 30 minutes but you know what i'm saying the full video audio that's
+9:15 like over about a gigabyte and a half man that was a big download my knock you've seen behind the scenes truck
+9:24 now i'ma take that and upload that to the tube y'all want to watch me uh upload it to
+9:32 the tools man let's see yeah let's go to youtube studio it's like it's a nice little tanakh only
+9:41 session i'm asking a very pivotal question here man got a youtube studio let's go i'm asking
+9:50 a very pivotal question love to my sister matt matt reading that second samuel chapter 11 she's like
+9:58 [Music]
+10:00 i don't believe it i need some receipts man other than these scribes man on this one on this one
+10:07 because it's all about the vibration not the information dead condyle we
+10:15 i mean did khan die we truly murder a man i mean we know he got bodies on bodies
+10:24 but you know he's a warrior he's he's at war we we know king david slade uh with goliath
+10:30 i mean he's slaying giants so david slays giants we know that he got bodies on bodies
+10:39 but perhaps he's not guilty of murder perhaps the jury's still out
+10:46 whether or not he sent your right to them front lines or whether uriah was pulling up
+10:54 in a rebellion according to the georgia and bracatoni history you know i'm saying you've been surfing the wave this is preston john installment number
+11:03 68 and we on our way to 70 man i mean we just got 60 for the real one nip
+11:12 and when we get to 70 there will be a brand new presta pack 2.
+11:15 every 10 presta john drops we're gonna have a brand new presta pack including that entire video series
+11:23 those 10 full videos so you can watch them whether you got the internet or not you got the full videos you're going to have all the links you're going to have
+11:30 the books to go with it you know what i'm saying and we're going to keep going every 10 press the john drops we're going to do a new presta pack
+11:37 [Music]
+11:38 get the first press to pack because this one is brought to you by press the pack one after shabbat my naga after shabbat Sign in shalom
+11:48 to the whole team man shabbat shalom president john 68 we're going to take it real easy you see me i'm having a good time i'm falling back i'm in shabbat
+11:56 mode so don't you know not too many mine i don't want you to work your mind through this i just want to kind of wave surf i
+12:04 promise to show you some links so let's go ahead and get to them links and then maybe president john 69 we're going to get more back into the
+12:12 participle tutorial the romance you did we on an investigation hosea 3 and 5.
+12:25 yeah okay oh yeah what am i doing i'm uploading something right all right let's uh let's press this
+12:34 upload video select file
+12:40 [Music]
+12:42 manager i'm uploading to knock only session popping off about king dawi in real time
+12:48 on precise installment a number 68 they don't get no realer than this man my balcony surface
+12:56 they never saw us coming we've been balcony surfing for over half a decade we've grown
+13:04 together we tribed up together and we vibe up together all right all right
+13:11 so these are some of my old uh some old defaults i gotta switch this i've been waiting two years to switch my
+13:19 defaults man uh what do i do next uh next
+13:25 let's go next monetization hell no we don't monetize press the job
+13:33 or what do we do it to not we don't monetize to knock only we only monetize our radio shows excluding our tanakon sessions because i
+13:41 don't want to be a mid-script and then it cuts into some uh cryptocurrency commercial or something crazy some type of deodorant thing
+13:50 something crazy you know some depressing ass advertisement i don't want them to cut on me midscript
+13:56 on the kalelus treasures of utah you know i'm saying american holocaust i'm gonna start monetizing those
+14:03 strictly to pay for our land and pay for things we need for the land you know what i'm saying this that's the only purpose in the monetization
+14:11 other than that we're we'll never monetize our youtube videos or straight up drops we never monetize our straight up drops
+14:18 only the radio shows excluding our china coming sessions so you know we're being framed in shape and we do need some type of framework right
+14:27 to build our fence and do we got to do look out for me coming live a lot of y'all been asking like drop what's up you gonna come live honestly
+14:35 man i live in inglewood man you know from the wood you know what i'm saying um and uh it's not a lot of good internet
+14:43 my internet is just so so often long you know what i mean that my lives began interrupted but i'm gonna try again and i do want to
+14:51 start doing uh belly flop fundraisers for the land you know i'm saying do some belly flop fundraisers to build our land as well as
+14:59 our infrastructure at 432 we want to build a new website a new app so you know i'm saying we'll go like 50 50 on the land and the
+15:07 infrastructure to build up in real time man i'll praise the wild you're gonna be there to help us so look out for the belly flopSign in fundraisers
+15:16 man the bffs you want to be my bff belly flop fundraiser coming at you so do i monetize this to knock on the
+15:24 session yes or no drive nation it's real time yes or no hell no man hell no we don't do that
+15:32 here man only the radio shows excluding tonight all right let's go
+
+## Chapter 3: King David and moral inquiry (15:39)
+15:39 let's get to the flow i'm taking it i got the glow you know what i'm saying you got the glow i got the glow we got the glow
+15:46 we glow you feeling good what's this copyright i don't know man come on man i just want to drop the video y'all see what we got to go through in
+15:54 real time man just to drive i know i know i know i know my space is low
+16:02 uh let's go private because you know i didn't even put a title on it you know i don't want to just drop it without a title you know what i'm saying
+16:11 i mean i want to have some respect for my knockers all praise of why i'll praise hawaii for drop nation
+16:19 all right all right so we're loading up to knock only session let's get back into our channel
+16:27 for content okay hey we did it we and i mean we did it again
+16:34 we did it again oh i do have oh yeah i do remember my time
+16:42 i do remember my time you know what man i do remember let's put the title in together my name this has happened in real time you're gonna see it uploaded you're
+16:50 gonna be like i was there i was there man i was behind the scenes man uh title let's go
+16:59 [Music]
+17:01 it ain't 2019 alma i know that for sure all right uh the warrior
+17:11 king david y'all want king and you want con let's go khan because you know
+17:20 he's more of a con than a king you know warrior con david uh has
+17:30 plenty bodies on bodies
+17:43 but perhaps
+17:47 [Music]
+17:49 not
+17:50 [Music]
+17:54 i got i gotta do that big man because he's you know king david has been accused of
+18:01 this murder of uriel and i'm like we might finally have stumbled on all praise of why
+18:10 some validation that uh the story was inverted you know and i want to i want to put it back on the table i want to put it back for the
+18:18 jury not the scribes not the translators not these hijack agendas in our biblios can we put the story i mean even
+18:26 with the cane and abel right we've we've surfed that wave we were willing to surf the way that maybe
+18:34 kane is the good guy maybe abel is a bell a bear you know
+18:41 maybe maybe kane is the kind you know what i'm saying with the mark or the sign right the covenant
+18:51 yeah man yeah but perhaps all right man i know man i'm critical Sign in
+19:00 but perhaps uh not but bigger bigger drop not
+19:08 you know david had he's fought for this chance to come back to the to the jury man not guilty
+19:15 of murder
+19:18 [Music]
+19:20 the warrior con david has plenty bodies but perhaps not guilty from her
+19:28 i'll let y'all dig on it bang i'll let you dig on it
+19:35 hey this is happening in real time ktc let me keep the code
+19:42 all right so i'll have more space because this is it about a gig and a half i'ma have more space after that uploads you know what i'm saying let's
+19:51 see how far we got let's go back to the content
+19:59 y'all like drop crazy man nah man i want y'all to know what it takes man some of y'all might want to start youtube channels and pop off so this is
+20:06 what it takes man all right okay as you can see
+20:17 what i don't want to cancel one they tried to trick me into casting in my upper but as you can see our manager our monetization
+20:26 is always off off off so if you see ads in our videos
+20:33 you see that the monetization on our videos are always on all these drops you know i'm saying like people think i'm crazy like drop
+20:42 i mean you could be getting paid off youtube drop i don't like to be interrupted when i'm dropping the drive man
+20:50 sometimes they make me ineligible i can't even try i can't even get you know uh monetization on this one
+20:58 if i even try but you see it's always off except what see these drops right here
+21:06 i see these are just little uh you know uh spin-offs you know i'm saying these aren't you know these are actually spin offs of other
+21:15 drop you know i mean so all right cool radio shows and spin-offs here we go yeah all right yeah man we
+21:23 about to oh man we about to be balling for radio shows and spin-off monetizations man but i'll never
+21:30 monetize the actual drop drops you know what i'm saying because i never want them interrupted man they say you crazy drop you could be balling
+21:39 and i don't want i don't want that youtube tax money man you know me i want to build up with eat the packs and press the packs man
+21:46 every time preston drops we're dropping a new presta pack support that and they ah you know for building up the infrastructure
+21:54 and letting us you know secure our land in real time look out for the land go fund me for the fence we're doing it step by step one for the
+22:02 fence one for the water you know getting our well one for the septic you know i'm saying one for you know what i'm saying just you know
+22:10 building the shelters my nagas so allow why all praises are why 2024 phineas criss-crossing on your headphone
+22:19 finney is crisscrossing on your headphone so we want to be in a good position by at least 20 20 [ __ ] you know what i'm saying
+22:27 but all praise the why we at least got flat land in areas that we could put tents on if we had to Sign in
+22:34 today and that's all praise the word for joy world a peculiar joy salute my aqua
+22:41 because we popping off with the aquas they salute the lady hannah
+22:52 like the templars said you talking hannah you talking anna like annie uh
+23:02 ktc we the freak show hey let's go to a couple comments so we can spark off you know just serve the
+
+## Chapter 4: Community interactions (23:09)
+23:09 wave nice and easy nice and relaxed it's the shabbat i'm falling back i ain't going crazy i just want to tie up some stuff before
+23:18 i get to some of these links that i normally try to belly flop with i'm gonna go right into him you know what i'm saying we're gonna have a good time
+23:24 on preston john 68 shabbat style lego
+23:34 shout out to my naga bad news greatest man one of the first drop artists drop producers man popping off
+23:41 man all right all right where we at
+23:44 [Music]
+23:46 was the last person john oh yeah comments let's go
+23:56 so if you haven't got the last press to john it's all good you know i'm saying you can click the list
+24:05 we got the playlist somewhere right with the platelet oh i gotta leave here for that let me
+24:14 leave here or maybe i could see it in my dashboard
+24:21 oh i said it right there playlist let's go back let's go back playlist all right i'm gonna do a couple
+24:30 more playlists but i you know i started a couple more i did the kaleilos we got like three so for now on all the kaleilas driver go
+24:37 there we got the cities that go it was real tough my [ __ ] because i almost started going right into the cities of gold and then i said nah i
+24:47 can't take my foot off the neckbone of the hijack so here we go man preston john 68 let a
+24:58 lego purple tears of joy i love you purple crying cuz red looks blue
+25:07 and i put it on the a-ha m-h-o-e takin on yeah we dripping in that man's sauce
+25:16 we paid the cost now we beat the bars trouble music we just let them know ktc
+25:23 let me keep it cold tribal mafia we going stupid getting smarter cause the drop is fluid
+25:32 yeah man you got all the presses man my noggin i mean let's just you know enjoy
+25:38 a trip down memory lane professor john 16
+25:47 i mean 2016 part one that's where we started we're in 21 five years of dropping this drop
+25:55 we're not biased about it we're just recounting these first president john's i was like you know around here is when i started looking at
+26:03 you know the letter of king david and this this connection but even then i was like man who's this preston man who's this presto
+26:10 we on your ass presta john now i'm like nah man we on your tracks man cause you know
+26:18 we respect the president hey uh hey this is this is this is that work so
+26:26 the first 60 of these are on your press to pack one all right then press the pack twos Sign in
+26:32 they'll be much much less than that um the the pack ones or what 60
+26:39 60 see i think it's 60 um the press to pack twos would be you know 30 you know what i'm saying
+26:47 and we'll do it for every every 10 presta john drops will make it happen you know
+26:54 what put them joints on and put them videos on it j press the 67
+27:03 and maybe you know we'll do like some type of uh belly flop where we just belly flop into each one that'll be pretty dope
+27:11 like it like three minutes from each one that'll be pretty dope my dog first let me get to a couple links maybe we'll just do that you know
+27:19 help me fall back a little bit it is the shabbat i shouldn't be jumping from length to length all day
+27:25 but when you talk about yuri or your a you got to say which one is david guilty
+27:35 of the sin of murder we know he got bodies on bodies in war
+27:42 david slices and dices he's a warrior right but is david guilty of
+27:49 murder or is it something describes wrong to make jesus jc look way more perfect
+27:57 than he actually is and may uh die we and everybody else you know look imperfect
+28:04 make moses look imperfect right for some reason he can't see the promised land
+28:14 all that work moses put in and they kind of slide over the reason why he can't see the promised land all that work king david put in and they
+28:23 kind of just muddy up with a story about slaying a man
+28:33 because he wants his woman tamar or sheba who's bathing on the rooftop exposing herself now
+28:41 she's just the harlot he's just after harlots gets her pregnant
+28:49 brings uriel or yuri back from the battle to try to get him drunk so he could lay
+28:59 with his wife to cover up the sin so that he could say it's his child not you know
+29:06 all this premeditated [ __ ] then kill him come on man you think a while would anoint
+29:14 that frequency that's premeditated murder man that's adultery to the to the end power and now you got
+29:21 to try to trust the king that's capable of this type of adultery this type of murder premeditated
+29:30 i don't know man i'm i'm rocking with macmac on this one man macmac said she don't believe it man
+29:38 macmac said you know this is hijack city that king david is not guilty of this transgression
+29:48 so how far did they go when the kingdom split we're not saying he's you know the
+29:57 tip of perfection you know we're just saying was he guilty of this murder because when you look at this this uriah
+30:05 starts lining up with david salson ex-husband of tomorrow
+30:15 you know an impressive 67-66 you know what i'm saying tomorrow
+30:22 after yurio dies or yuri dies she will she marries david right so she becomes david's david's queen
+30:29 [Music]
+30:31 now why did yuri die was it according to what second samuel says that he was put in the front line and that was it boom
+30:39 boom or did yuri cause a rebellion as lining up with this george in history
+30:48 this is what's not being taught to us who is the king of the islands this is preston john jataron Sign in
+31:01 we're the islands oh boy
+31:16 okay let's see how the upload is so i can uh delete some of this heavyweight
+31:25 [Music]
+31:26 storage i'm using oh man did i leave it yeah so get the drop i'll leave the link
+31:34 you know what i'm saying so at least you got that drop if you want any of the dropped links i no longer put them on youtube i'm putting them only on my website
+31:43 432thedrop.com i will be putting them in separate posts starting after shabbat you know i'm uploading i'm updating all the stuff
+31:51 drop shot you'll be getting all that uh natural bylaws cj battle uh aqua miss d you know i'm saying
+31:59 everyone who's dropping beautiful arrangements and and just you know just great products man you'll be getting all the great
+32:06 products in the drop shop that you could uh rock with after shabbat peace and power to my nagas
+32:16 all across amer hey hi my sister tracy she said this is
+32:24 aqua tracy tomorrow my ish professor told me that my i guess that's ish told me that my name
+32:33 is hebrew thank you for the drop drop i hadn't thought of it for a while she's actually participating and leading me to hawaii
+32:40 how about that that's a whole chapter anyway thought i'd share a drop that states in the first four minutes that the slave trade
+32:49 has been told in reverse khan khan that's what we've been saying this is the second video i've heard him come out
+32:57 and flatly state that the so-called black african-american people are the natives although oliver's video
+33:04 questions the telling of history and she says she couldn't post it but you know you can look it up with uh
+33:12 john levi you know drop some drop we we feature he's dropping it in the ether sometimes a lot of sam ross thing checking in diesel fitting shallow one
+33:22 to my cars
+33:36 drop i have a track called do you believe in dragon i'm just playing man i'm sure it doesn't sound like that
+33:45 do you believe in dragon well i hope you do do do do do hey i'm on it man
+33:52 i'm on it man let's go it's not recorded yet but it's written and i would love to have an official
+33:59 a draconologist on this one let me know a lot hawaii mel d
+
+## Chapter 5: Historical analysis and maps (34:06)
+34:06 i'll be the one singing do you believe in dragon hit me up mel d hit me up you already know man music at four
+34:14 three two drop dot com all the producers man you wanna get down with this tribe up music we need your production you know what i'm saying
+34:22 so we can stop just using any uh youtube producers you know what i'm saying we want our noggins out of producers you know what i'm saying to
+34:30 pop off these drop tracks let's pop off these drop tracks man let's go hit me up music at 432 the drop dot com
+34:39 red eagle 720 he figured out how to change his name that's what's up i heard you kd you already know i'm on the ad
+34:46 hey man you already know me love you i glad you noticed and they are to the dragon
+34:54 thanks for the explosive recon i'm about to dig hey man it's popping off man dragon trap dragon child they dropped this Sign in great drop on
+35:03 the pyramids and the flows it's popping off bodies on bodies and clay loose moshe is left undefeated love the dragon
+35:12 child hey pop up in the drop drop chatter that's where we're gonna leave all our links man
+35:19 hey if y'all don't mind man i'm still popping off some tribal music before we start belly flopping i wonder
+35:27 how that's gonna go if you try to belly fly press the job one through wow 67
+35:37 i might just have to do like a minute three minutes would take a long time i might do like a minute
+35:44 and a half belly flops bang boom bang are y'all capable of belly flopping 67
+35:52 preston john's about a minute and a half for preston john 68 that might make this the greatest presta john of all time
+36:00 oh in your facebook bodies on bodies and kalaelus moshe is left under baby
+36:08 moshe is left under baby that life force never failed oh boy
+36:16 oh boy bodies are bodies on body bodies on bodies look at this body man that's that goliath right there man
+36:25 we know king david got bodies man he got goliath though
+36:33 but is he guilty of murder
+36:41 [Music]
+37:04 [Music]
+37:06 this is
+37:19 excavations of bodies on bodies jericho and then arizona statements and electronic university of arizona ancestor of
+37:29 direction of goose eggs
+37:51 [Music]
+38:13 this is reality
+38:21 [Music]
+38:30 forever
+38:43 so the egyptian ancient egyptian
+38:46 [Music]
+38:47 king his name khan khan khan
+38:58 come on man before the kings of asia egypt built began to build pyramids and above ground
+39:06 cities it found it was found that khan was a descendant of king noth in egypt who may have been
+39:15 joseph in the bible he was the first to break custom for burying dead in the city
+39:24 he anticipated years since everything was king he stationed himself in the front line you could just say it's an out of time
+39:32 you could just say in my nagging egypt in america is a body bag for where
+39:41 israel is because israel is always connected to egypt what are you talking middle east or
+39:49 you're talking america man they weren't separated by water
+39:57 this is a body bag for the illusion we talked mo shea is left on a baby
+40:06 oh man oh man oh man g-e-k-k what did you do
+40:14 appointment of priests ruling a 95 this life was a certain three thousand killed researchers bodies and bodies Sign in
+40:22 it's
+40:35 take a look at the man in and he got him a proxy ending to help
+40:45 him find some stuff right but not the noggin
+40:52 he got him somebody else to help him find some things right always helping the man that will tear
+41:02 you up but why can't we need you to carry us
+41:17 we talking to
+41:32 [Music]
+41:45 50 thou wow fifty thousand
+41:53 egyptians upwards just in the grand con yeah
+42:03 i would call that a negro naga city wouldn't you i would call that uh a mini naga ville
+42:14 but they said upward right so how many nagas
+42:24 were chilling in the grand cay and why is this buddha situation
+42:32 that's supposed to be connected with the hindu or indo or the india but it's right here in america right
+42:42 which is first don't go off of what they told you go off of what is being covered up
+42:54 hey five eyes mine take it how i tied
+43:05 [Music]
+43:11 in my window crown chocolate glow that's my halo ktc help my glow watch my hennessy watch
+43:20 my flow i ain't talking no alcohol
+43:37 i just see my future
+43:44 [Music]
+44:06 no
+44:20 [Music]
+44:26 let's go
+44:48 ktc be my stilo uktc you my hero
+44:57 comprehended comprehendo
+45:05 [Music]
+45:08 to the flaming plano ammo living out of cold
+45:20 that's a cold gamble it's a broke sandal the tribe got scattered
+45:28 we ktc living by exams
+45:39 [Music]
+46:20 [Music]
+46:24 need that word
+46:28 [Music]
+46:40 let me keep
+
+## Chapter 6: Forbidden history of America (47:02)
+47:02 hey man we shoot frequency around here man
+47:09 yeah it's one of them sites that uh either don't let you translate or they
+47:17 translate a little bit at a time real slow and they make it real hard for you you know if you don't speak french you
+47:25 gotta make it real real hard around here but it's all good
+47:34 because there's a such thing as google translate and you know we can copy and paste and
+47:43 you know take our time but here again is an example of one of the paragraphs i copied and pasted from this
+47:50 article there are some documented stories of ships selling on this ancient sea of salt
+47:58 and references to seven cities i told you i almost dropped cities ago maybe i'll do a double drop
+48:06 i mean who knows it's the shabbat seven cities on the island in the middle
+48:17 of the sea said to be mythical place called aslan a town is said to have been called avalon and the documents also speak for this
+48:25 famous lake coppola same lake mentioned in the forbidden
+48:32 history of america right put a power first with never lose
+48:43 now remember the british museum map right my nagas
+48:54 purple tears of joy i love you purple cry cuz red looks blue
+49:01 do you remember british museum preston man
+49:11 put a power first we never lose and i got i can't make this stuff up man
+49:18 the same map that we got right does north america exist america which is south america now
+49:27 because they had to put a south on it because before there was no north america this is just cafe cafe i know it's blurry but you feel me
+49:36 indian superior prester john
+49:48 this is the bearing straight straight of any eye this is the kingdom of antioch kingdom of cover
+50:03 mexico cuba cathay preston john
+50:11 india superior yeah man they found the superior naga
+50:18 in the superior india
+50:25 okay okay put a power first we never lose
+50:36 purple tears of joy i love you hey i found another link it's similar to the eli yahoo project but it doesn't
+50:44 have near amount of drop but i definitely want to dig on this too
+50:49 digging on this my care theodore roose yeah yeah yeah we got a dig on it but
+50:57 back to the joseph lane now this famous lake kapala is mentioned
+51:06 in the forbidden histories of america by daniel law i think it's mentioned early around page 30 or so
+51:14 we've been in this lake so many times together drop nation we we've learned how to navigate
+51:20 once you get past all the hijack images they want to show you of your people oh these are the images of the
+51:28 indigenous such and such are they are they you might as well be telling me
+51:36 that this is earth man come on man Sign in
+51:43 all right valleys in mexico now let's let's look for this lake kapala again you see the
+51:51 creator's name always within these ancient names t-o-t-t-o-t
+52:00 i mean you could see the hebrew and break it down with the indigenous flow with the dragonfly perspective
+52:07 right you see the sherlock car and you see the car all over the place that's why they call it the american
+52:15 american but you know c-a-n don't sound like ken it's it's it's it's only
+52:22 the khan american come on man ain't it spelled
+52:29 c-a-n we're talking the car you don't just change the phonetics hijack city
+52:36 to hide the car to hide the fact that you're still in the hawaii the t not
+52:46 [Music]
+52:48 i mean that's you know this 1312 on its flow you know coming out of this uh migration
+52:56 with israel with the third the fourth coming out of that so venus told texas flow right into tina chitland title
+53:04 you know what i'm saying and then of course you got the cool hawa car so you got the tio t.o.t hawaii cod
+53:15 i mean i'm just saying hawaii hawaii's everywhere a while hawaii's everywhere and they mention something about
+53:25 this uh lake apollo hold up man let me get back
+53:33 on the 432 radio flow because we just bumping that wall this
+53:41 shabbat is we got that water flowing you know because we want to be one within that
+53:48 within that frequency that member sauce we got that mam sauce flowing for the shabbat what's up with this lake
+53:56 a pile let's get it big
+54:07 okay okay okay okay we're getting we're getting there
+54:17 we getting there so daniel lowe's talking about and forbidden histories of america
+54:25 shout out to daniel lowe also real treasures of utah also wrote nephi north great classic drops
+54:33 we've used since the beginning of time he says some of my friends felt that it would be redundant to include a portion
+54:41 of the previous book treasures of utah so i'm going to include a recap of the concept of the elusive
+54:49 elusive lake impala what's so elusive about lake kapala according to the legend and
+54:57 many old latin maps of the 15th and 16th centuries there was a large lake located in the basin area of the north
+55:05 eastern utah a lake left over from dc times were in
+55:16 a vast oat where in a vast ocean of water once covered the majority of eastern utah
+55:23 and into colorado and wyoming so this is the remnant of a major dam near an ocean right and it
+55:31 covered the entire utah dam in this lake is still connected with that particular
+55:39 you know what i'm saying mem sauce love to yourself the real look out for us
+55:50 and i just really you know that's why repetition breaks the spell because i've dropped on this before but i really thought about it at this moment with you
+55:58 right now drive nation that this water and this lake is connected to the what
+56:07 what they call a bc time this is a lake that's left over from ancient times i
+56:16 where a vast ocean of water once covered the majority of Sign in
+56:20 eastern utah into colorado wyoming
+56:31 so that's some special water that's some ancient water remember uh that frozen drop
+56:38 that animated hijacked and uh you know what i'm saying but frozen you know there's i think part two
+56:45 i don't know but it said uh olaf the little snowman dude said that the water had memory and then she
+56:53 said oh yeah the water has memory and then she remembered her past or the ancestors or something so
+57:00 water has memory water's alive the water you drink these plastic bottles
+57:07 they squeeze the life out of that they squeeze the mem sauce out of that you know but the primary water man and yourself have
+57:15 been flowing on with the stephen reece drop that we got to get back to because it's so pertinent man
+57:22 that water is alive it's still alive it has memory and imagine naga's drinking that primary man
+57:30 that man sauce imagine not just drinking that memphis sauce
+57:38 wow love to yourself to real we back on him man you know said we popping off off
+57:46 we're getting that water to the nagas we're getting that mem sauce to the nagas allah
+58:01 amen to better understand how it is possible that this lake existed from the days of the crucifixion two thousand years ago and surviving apparently into nine
+58:09 hundred to one thousand a d
+58:12 [Music]
+58:14 that's when the waters receded that's when the famine hit that's why they went to t not chitlin
+58:23 one might also want to read the previous book called nephi north chapter 14 the waters of the ripley i come i had
+58:33 suspected for years that a remnant of an ancient ocean which once covered the eastern half of utah for some time i have played with the idea the basin
+58:41 area the northern eastern utah room retaining a lake having been fed by the underground rivers that are more abundant under our utah
+58:50 mountains than any geologist will admit
+58:57 my naga mam sauce under the mountains
+59:05 all underneath utah shout out to peculiar joy
+59:16 popping on the ahab is real without that spark annaka wouldn't even
+59:26 have seriously pursued even looking for joy world
+59:36 and they tell us you know we got water about 30 feet underneath
+59:42 popping our well off we got primary men we gotta get back in
+59:49 that mems ancient ocean
+1:00:01 it is my belief that this lake existed from the days of the so-called crucifixion dies your own hijab
+1:00:09 to about 900 a.d when another earthquake mentioned by the roman jewish
+1:00:16 colonies or the romani hebrews already here and indigenous native american legends
+1:00:23 so all this is the same indigenous or the native american legend and the roman jewish colony
+1:00:29 are the same romani pomegranate promised land nagis already here the cop of color and marvel Sign in
+1:00:37 khans are the native american are the romani or the hebrew
+1:00:44 occurred causing the source waters to return to the underground this popped off the
+1:00:53 famine and the remnant of this is lake kapala just to show you what time it is
+1:01:02 this is the remnant of the ancient ocean ping pong
+1:01:20 i read this a million times and really just now hit me man you know what i'm saying i hope it hits you too
+1:01:28 we're just talking about judah okay we're talking lake capone
+1:01:38 let's get this paragraph the old latin maps are just to perfect of a are just too
+1:01:46 too perfect of a match to this no longer hypothesis as the shoreline is quite identifiable existing at one level of six thousand
+1:01:54 feet it would seem the existence of this very strikingly similar lake which science claims existed 33 million kajillion
+1:02:03 years ago just happens to be so close in appearance to the lake which appears on the old latin map so
+1:02:11 these old latins they knew this was an ancient ocean the
+1:02:19 ancient ocean the drop the men's sauce the memory
+1:02:26 you freeze water those crystals that's like this that's crystals like they use in your laptop it's silicon
+1:02:34 silica the silica trees avatar the memories the ancestors right
+1:02:45 that's why they built all these dams they're cutting off the mem sauce when they build the dams they change the
+1:02:51 whole entire typology or topology let's go
+1:03:00 science wants to claim this existed 33 million kajillion for
+1:03:07 billion years ago but it happens to be so close in appearance to the lake which
+1:03:14 appears on old latin maps this lake was likely documented and kept for the rest of the world by the early roman jewish colonies
+1:03:25 or you're just saying that it was documented by the hebrew armani that's already here if you look at some of the maps done by the old latin explorers even in the
+1:03:33 1700s it's quite obvious that they are lacking in this seeming whale guarded
+1:03:39 it's a guarded secret guarded secret my naga
+
+## Chapter 7: Tamar and the Sheba legacy (1:03:49)
+1:03:49 manager this is president john 68 we can go forever because there's so many guarded secrets
+1:03:57 how long have we been talking about getting into participating and to toro the romances man wait till we get to wait until we get into the romances man
+1:04:05 it's going to be my blast we covered so much and we never do
+1:04:14 flashbacks we would never belly flop into our you know work that we put in along the way we never do that we just pop off with new work
+1:04:22 every single time but you know what today we're going we're going to get at least a minute from each press to john and let you know what time it is we're
+1:04:30 going to really belly flop my noggin and maybe we'll start doing that regularly because a minute ain't really enough you talking about a two three hour drop
+1:04:39 so we can belly flop every single time we have get it like it's the first time we can do this forever Sign in
+1:04:46 just off the belly flops by noggin that's hawa that's that water that's that that's that mam song
+1:04:57 432 reader freak show ktc let me keep the call we can do this forever
+1:05:05 i could do nothing but belly flop drops for the next 40 years monogamy and we'll just be popping off
+1:05:13 we don't got to do cities of gold we ain't got to get back in the flap drop flat drop 101 we ain't got to get back on the frequency
+1:05:20 frequency of the creative four three two law of nines we ain't gotta get back into the wide speed we ain't gotta do all the other stuff i got written down to do
+1:05:29 we could just belly flop in our previous presta john series for the next forty years right here at four through two driving radio
+1:05:36 that's that mem sauce all we can do is get better and all you can do is get better
+1:05:43 content content is not a problem for the kind not the cons we could read script for
+1:05:51 the next 40 years and pop off my nugget at 432 to drop the radio we could just talk about keeping the cold we can get back into the supper how
+1:05:59 much whoa we've taken a victory lap from the last
+1:06:08 seven years of popping off we've been popping off since we was on facebook
+1:06:15 seven years ago before youtube because of so many guarded secrets
+1:06:25 of the land of kalelus or sibo la sibo la cibola which is also
+1:06:32 spelled with the cuv this looks like a u obviously c
+1:06:40 see ebola c bowler okay okay so here's some examples of this
+1:06:50 lake right we're talking about lake impala the ancient ocean mam saw
+1:07:01 see voila see ebola here we go these are the ancient latin maps man
+1:07:08 he's gonna do you know i'm saying like a modern google map situation and we're going to compare this to google maps
+1:07:16 and is this lake apollo still popping off in utah dripping in them so we paid the cost
+1:07:26 now we beat the boss tribal music we just let them know granata
+1:07:34 granata pama granata pomegranate ramon
+1:07:41 [Music]
+1:07:45 how's my upload doing man i'm just popping off because i want to make sure i got plenty
+1:07:54 space i don't want them hijacking me man i want to be hijacked free oh yeah i want to i want to do these comments too i'm going to get to the
+1:08:02 comments i got y'all gotcha let's go we're just dripping in the map sauce
+1:08:11 hey love to my aqua carol hawk i gotta write you back our quad she actually wrote some great inspiration for the for
+1:08:19 the nazis and uh she created this beautiful you know what i'm saying it's like a
+1:08:27 designer you know i mean like we got it right on our our table you know it it's it's a stuff it's like
+1:08:36 a box that you put special things it's like a trap box but it has keep the code on it and beautiful designs
+1:08:43 it's beautiful way i appreciate that the droplets love it hey have carol hawk for that hey hi to my aquadora
+1:08:52 oh man love to smells the one on ig you already know what time it is you know what i'm saying she got her beautiful Sign in
+1:08:59 you know soaps you know what i'm saying and you know bath products and just feel good you know vibration tribe up
+1:09:07 you know i'm saying products for the tribe whether the soaps uh you know what i'm saying lotions i believe she got them as well
+1:09:14 you know just the whole flow you know i mean so i'm gonna put all this in the drive shop you're going you're going to see we talking about good luck to my aqua
+1:09:23 smells the one man and she'll be putting it down with my bro yo seth for real dripping in that man sauce you know i'm saying i wish i had it in
+1:09:31 front of me right now so i could you know really go all into it but there's some of the most beautiful soaps handcrafted and they got all the
+1:09:39 drop in it as well as my sister aqua ms d she got the drop on that aquas are popping oh let's go let's go let's go i just can't
+1:09:47 get enough i just can't get enough natural by law man them crystals are amazing get up natural bylaw.net matter of fact
+1:09:55 i'ma go there so you know yeah yeah i'ma go there
+1:10:02 so you know we serious this is going to be in the drop shot support indigenous business manager
+1:10:10 after shabbat yeah look at this beautiful sight this bro got up man look at this
+1:10:18 you want to crystallize hit up natural by law natural gems and stones
+1:10:30 oh wow hey natural my bro cj's been doing it for a long time like the cj battle
+1:10:38 crystal james my bros got their gym they gym water
+1:10:44 gym water you got that water drop make sure you got that water this
+1:10:52 is natural bylaw.net we truly care about your frequency
+1:11:00 and get the drive man ain't no play play ktc we the freak show
+1:11:10 we talked about them stones last time impressive john and stones man you see what time it is look
+1:11:17 at this look at these and he's giving you the hook up because you go to a crystal shop you're going to be breaking
+1:11:25 12 times this amount man the bros giving it to you on the low after shabbat highlight the bro natural bylaw the road tonight man and we
+1:11:34 talking about the road on oh man natural got to drive there right in our facebook
+1:11:41 pure copper spheres ain't that just put a couple of copper
+1:11:48 copper balls aside for it for for a nugget man the aggate i love the ag man oh this bro got to try
+1:11:56 very powerful flows live pistol zoo the tiger eye gives you that confidence man amethyst
+1:12:03 supreme flow a natural gems and stone
+1:12:11 let's pop off all right so again we're digging on this separate link
+1:12:19 that's in french keep trying to translate it it says no so i got you the google translate machine again a
+1:12:27 town is said to have been called avalon and the documents also speak of this famous lake kapala
+1:12:34 that geologists call leg unt which is 33 million years old the documents speak of
+1:12:42 septum city seven cities of gold
+1:12:50 [Music]
+1:12:52 also called kalikows ah Sign in
+1:13:04 okay how they spelled it cali cool
+1:13:11 have you ever heard of it like that kaleidos
+1:13:19 i ain't talking about catholic cut but maybe i am maybe this is just kaleilas as well
+1:13:31 west virginia got a kalakura situation okay
+1:13:44 so they're connecting a lot of this with virginia tradition and archaeology
+1:13:58 the calico i told you hawaii's name isn't
+1:14:05 everything that got the drive catholic
+1:14:11 wow why the ua is h-a-w-a-h-u-a-u-a all the same phonetic frequency
+1:14:20 wow okay all right some books on this i'm
+1:14:27 just surfing away calico what if i put arizona next to me
+1:14:40 still take it to the gym ain't keeping me right there virginia too
+1:14:48 i might have to say uh whoa is there a calicut arizona
+1:15:08 but there is cali cut connect to indy
+1:15:15 man let's go back we put parentheses on this i'm just surfing the way you gotta you gotta fight through the
+1:15:24 algorithm
+1:15:36 montezuma for the free throw let me see hustle let them wings grow
+1:15:44 he go hit us with that free flow curving chickens in the street pros
+1:15:52 hitting switches for the free show ktc we the freak show
+1:16:16 i have made no secret of the many spanish exploration documents of the past which i have in my collection which today is no big feed and they are
+1:16:25 available to anyone who has enough desire to seek them out are you seeking i've read these documents over and over
+1:16:33 and one thing that seemed to slip past me for years but i began to take notice of it was that in reading the words of those
+1:16:41 who wrote then it became very clear by the statements made these people were looking for evidence in previous occupation of past castilian expeditions in the
+1:16:50 areas of the new mexico which include colorado udall arizona and a majority of parts of
+1:16:59 california and texas
+1:17:08 why does the british museum circa 1530 showing connections between
+1:17:15 marco polo's asia the new land ms map and the british museum have presta john over where
+1:17:22 arizona utah colorado will be the whole four corners right
+1:17:30 and before it was called arizona what was this area called you know before we get fall in love with
+1:17:36 arizona in terms of the type let's see
+1:17:44 [Laughter]
+1:17:50 utah man no arizona
+1:18:01 well this is showing the lower part of it let me get the other let me get this piece right here
+1:18:08 okay but not so when you see maps like this right Sign in
+1:18:18 you got new mexico but again it's new mexico so you know that's a hijack
+1:18:26 you got khalifa connected to judah you got queen khalifa connected to king david
+1:18:34 right you got queen sheba connected to david sauceland or uh you know presta john
+1:18:42 right in the british in the british museum all this would be what presta john kansas consists
+1:18:51 indians just did you know there was a state called india did you know there was a there was a state called india connected to talk texas but all this
+1:19:00 would just be presta john where's arizona
+1:19:07 where's arizona where's colorado
+1:19:17 oh we got you dog let's go
+1:19:27 let's go i'm just surfing away let's check on our upload y'all because
+1:19:37 you know i want to make sure they don't hijack us looks like we're done uploading
+1:19:46 so now we can offload that one gigabyte and a half drive
+1:19:55 or one one point six gigs man i'm dropping all this let's keep this because i want to drop it on our site
+1:20:04 i'ma drop this let's go all right so we just freed up about at least a gig
+1:20:11 we should be good and we'll drop the warrior daily matter of fact let's just drop it why wait
+1:20:24 why wait man what's that looking at
+
+## Chapter 8: Inventions and linguistics (1:20:40)
+1:20:40 um whoa whoa
+1:20:52 scale armor have y'all seen scale armor i was looking for a nice pig
+1:21:00 for to knock only session and i think we found it man
+1:21:05 scale army
+1:21:14 chief iron jacket and we got the mesh from the rolling
+1:21:24 flow still coming out of here i'd even see these before man i like that scale armor that's pretty
+1:21:32 clean there too let's go with this let's take a screenshot real time
+1:21:40 you know let's get that scale armor drop
+1:21:47 we're showing y'all what we do in real time
+1:22:00 ktc we the freak show y'all helping me drop this job
+1:22:09 man let's go
+1:22:19 i just want to tell y'all one thing hello about to zoom in for the free throw
+1:22:29 let's knock on these sessions man all right let's drop it let's put that
+1:22:36 scale armor that we just downloaded hey future uh ox and aquas you know you're dropping your drop
+1:22:44 you know i'm showing you my process you got the scale armor they're gonna ask if this is made for kids hell nah hell no
+1:22:52 not necessarily you know it's up to you we want public visibilities okay
+1:23:03 like i think we're good sure the homies know to k t c
+1:23:11 because that mean keep the call enjoy shabbat chilling in my role make sure they know Sign in
+1:23:18 to m h o e and make sure they know that they dripping and that
+1:23:26 ma'am and man sauce we paid the cost now we beat the
+1:23:33 boss y'all ready to drop it three two one say drop three two one try
+1:23:42 all right man y'all go get it man it's now live on the channel man on
+1:23:49 you know the tube in the flow all right we're popping all monetizations off if you see any advertisement
+1:23:58 they are hijacking us let's go let's go to uh comments i promise y'all
+1:24:05 i'll get some then we gonna get some of this amazing link and we're gonna belly flop
+1:24:13 into as many presidents as we care i can't promise 67 i'm gonna try i'ma try hey what a dude charles johnson man
+1:24:20 always gives us peace and indigenous americans and so it is man okay okay okay
+1:24:30 i care okay red feather says it's that a flame looks like a figure walk on the leg okay it looks like a flame and it looks
+1:24:39 like a figure right key alpha says my nickname is male kizel
+1:24:46 deck well there it is man and so it is man let's go sean israel drip drop
+1:24:54 connection let's go y'all the queen khalifa i think yeah
+1:25:02 i'm with you man i'm rocking away with you makes damn good sense back to that memso
+1:25:10 let's go shabbat shalom i shall die dizzle fitty got all the drop ktc like oh go
+1:25:19 god hey i'm not a dog but i i am
+1:25:26 and lego i think the mississippi is the blue map blue now cool let's go let's get it let's get it
+1:25:33 love toronto murphy hello to my sister copper she i'm just messing with you man but yeah you know
+1:25:41 i ain't you know i am you know i ain't no dog it looks good chieftains shalom fab keep the code for life no
+1:25:49 going back to lies indigenous all day let's go all right we just popping along hey jerky
+1:25:57 restrictions drop ktc gratitude american
+1:26:03 aborigines unchained gratitude fitzgerald men sauce all day ktc hey you
+1:26:11 yeah we we popped off a little earlier you know what i'm saying a lot of why chauncey brown would do coke keeper 410
+1:26:19 i can dig it man i can dig it man mag mac and we surfing away with mac mac
+1:26:25 you know on this david flow matt matt says that she don't think david committed that particular transgression
+1:26:33 she don't think uh david committed that that murder we know he got bodies but did he commit murder
+1:26:42 or did they use that to create an imperfection so that jesus jc
+1:26:48 can now be the only perfect cat right
+1:26:56 we gotta dig on this charbon shot because this has a whole lot of drop when we're just talking about the shot
+1:27:05 we're just talking about the shine all right all right we paid the calls now we beat the balls
+1:27:14 drive up music we just let them know all right i want to dig on um
+1:27:22 yeah the side drop oh kelly
+1:27:41 simple little wiki link just letting you know when you talk kelly if you're talking daniel and daniel
+1:27:48 is the son of david second son with abigail okay
+1:27:55 along with three others right what three others what later rabbinic traditions name him as Sign in
+1:28:04 one of the four ancient israelites who died without sin so when they talk about jesus as a sinless man and they forget about
+1:28:13 who killian daniel king david second son and they forget about who benjamin and
+1:28:22 they forget about who you're shy and they forget about who and was moses's father
+1:28:31 so they smutted up david's name put a murder on darwin
+1:28:41 and then they completely make this some type of um you know forgotten history you know you
+1:28:48 don't think about jesse as a sinless man or amron as a sinless man or benjamin as a sinless man you never
+1:28:56 taught that but these rabbis knew that the tradition
+1:29:02 killed known as da la da la ya daluya in second samuel so we're about to get some of that remember killian
+1:29:11 would resemble david to some question whether abigail was pregnant through david or her first
+1:29:19 husband nabal therefore hawaii arranged that killian
+1:29:28 would resemble david so that no one can question it it is possible his name killian which is translated perfection of the father
+1:29:37 is with reference to a cause of the legend of what that they had to have proof so that
+1:29:44 daniel looks exactly like his father david he is the
+1:29:51 perfection of david
+1:30:02 and if he's the profession of david
+1:30:09 wouldn't david also be a sinless man he can't be the perfection of david
+1:30:20 david is some adulterous you know murderer you know what i'm saying
+1:30:27 and daniel is without saying how is he a perfection of his father oh just by looks
+1:30:36 or is he the perfection of david you know macmac knows what i'm talking
+1:30:43 about would hawa annoying as the course correction as the perfection
+1:30:52 right king saul was not an anointed king by hawai the first anointed king
+1:30:59 directly from hawaii we're talking about the khande david saw was given because israel wanted the king so
+1:31:07 i just found him a king that would rule him like a king but david is the court's correction david ruled like a khan he didn't rule like a king he didn't
+1:31:15 steal from and i don't believe he murdered either sure he killed for his tribe he killed
+1:31:23 on the battlefield but did he murder uriah or did uriah tried to rebel against queen sheba or
+1:31:32 tomorrow remember sheba is tomorrow and that's what i do appreciate about this link that we got the
+1:31:39 mystery of the grail is it the mystery of the girl
+1:31:45 [Music]
+1:31:49 yeah i forgot about this trap i forgot about that let's get this one oh we got the legend
+1:31:56 of the flying carpet too look to my aqua who dropped some info on this flying carpet and we got that king david walked on water he
+1:32:03 spread out his carpet and walked on water so let's talk about this flying carpet as well we got some digging to do today
+1:32:11 we're taking it easy but you know we Sign in
+1:32:13 definitely are enjoying the flow
+1:32:27 oh yeah okay
+1:32:38 okay in this book the queen of sheba legend
+1:32:48 literature lord deborah culture harris
+1:32:56 breaks down that queen sheba the queen of sheba and solomon's mother bathsheba's name
+1:33:05 are the same she was the both the daughter and the wife to king david so now this author
+1:33:12 wants to throw not only do we got adultery and murder but now we got incest too right so now
+1:33:19 instead of queen sheba being a title and any of david's daughters will be sheba's because his wife is a sheba but this
+1:33:27 author can't connect i they see one sheba and this one sheba has to be both daughter and wife come on man that's hijacked city and
+1:33:36 like my real one said we laughed in the face of hijack hijack city you got king david who needs to do what
+1:33:45 kill a man to get a beautiful sheba or did it happen the way this queen
+1:33:52 tomorrow shiva happened with this david salsa that they were childhood friends that they had already had a connection that
+1:34:00 it was already popping with the you know what i'm saying and that this yuri rebelled against
+1:34:06 the queen of sheba and all of israel but in the script you got uriah who
+1:34:15 you know you don't know much about and they try to make him a saint in that one period of him not wanting to go back to the battlefield
+1:34:23 and i mean you know not wanting him to lay with his wife because he had you know people on the battlefield still and
+1:34:31 he felt bad doing anything you know but he still ends up getting drunk you know i'm saying hey i mean look
+1:34:40 it appears to be inverted man just to turn david into a murderous you
+1:34:48 know slanderous heathen you know what i'm saying same as they're trying to make him some incest with daughter and wife you got to die to hijack
+1:34:56 jose three you're searching you're searching researching according to ella's
+1:35:03 bathsheba's firm name was makatamar she was david's daughter by her namesake
+1:35:11 mother myka tamar so the tamar title and the sheba title are one and the same that's the drop
+1:35:20 let's go oh yeah let's get some more comments
+1:35:31 i want to go specifically on that particular drop
+1:35:55 all right let's get it desmond williams what if these stones are the platonic solids you coming with the hitch drop let's go desmond i like that i like that
+1:36:04 love the templar i like that duke wonder says bread and water for the children ktc let's pop off duke king tesla said much
+1:36:13 love for all you do please let me know if there's anything i can do to help hey whatever you know i'm saying
+1:36:21 uh your frequencies is drawn to my naga we are grateful you know i mean cheryl johnson says salamander
+1:36:29 represents the fire element jacob ready to learn says infinite gratitude for the drama
+1:36:38 franks is happy sabbath all the cold keepers hey shabbat shalom mac mac
+1:36:46 let's go mad man this is what i wanted man just mad man got me thinking i wasn't even thinking Sign in
+1:36:54 about this mac man or mock ma here she hitting the mark with this one
+
+## Chapter 9: Historical record and closure (1:37:03)
+1:37:03 so i always accepted it like you accepted i read for the pages and i'm like well you know i accept the story but we're getting to
+1:37:10 that point that we can't just accept any story because it's written you know what i'm saying we have to seek search hawaii and king david
+1:37:20 that doesn't mean you take what google says about david or what describes of the hijack translation is saying about david
+1:37:29 you gotta seek you gotta search macmax says thanks god nah david didn't do that sing
+1:37:37 too many contradictions i just asked him to knock only sessions
+1:37:45 we reading second samuel would hawa pop off the richest wisest
+1:37:53 king king solomon out of a union that popped off and started with
+1:38:01 adultery and murder comes king solomon like ain't that like validating that this union was meant to be like
+1:38:10 sheba had to you know bathe on the rooftop expose herself and
+1:38:18 lust you know and make the lust hap you know what i'm saying and david had to lust and murder this man and then
+1:38:25 try to cover up that it was his baby by getting uriah drunk to sleep with queen she be like come on that's too premeditated then he
+1:38:33 put him on the front lines to die would hawa anoint that type of khan
+1:38:41 don't wanna know the future you know what i'm saying so or that are they covering up the perfection of david
+1:38:49 so that they can get a new perfect man jc macmax says nah david didn't do that sing
+1:38:56 he didn't do that transgression yeah he got bodies but do we got murder
+1:39:04 do we got murder too many contradictions david himself said he never transgressed in psalms 26
+1:39:12 psalms 18 21 through 23 noting that this is why he'd been favored by hawaii
+1:39:19 some say that it's before bathsheba i don't believe it plus first kings 15 verse 5 clearly said
+1:39:27 at first that he did right all the days of his life
+1:39:39 magma but added an exception at the end for the matter of uriah
+1:39:47 why would the meticulous hebrew scribes write such a blatant contradiction at the end of the verse when being simmons to them as priests
+1:39:55 was a big deal and hawaii is not an author of confusion if the bat shiva story was 100
+1:40:01 true as reported this is big he spent weeks months or years in concealed murder
+1:40:10 and their so-called adultery so why such a strong statement saying he was perfect all the days of his life
+1:40:18 no way they wouldn't write that the bible was infiltrated all agendas to
+1:40:26 make only their j c perfect but how can
+1:40:33 only their jc be perfect mac i mean i know you know
+1:40:39 i know you know mad man
+1:40:50 especially when we're only talking kelly and there's at least according to the rabbis
+1:40:58 there's at least four ancient israelites who died without sin including daniel benjamin Sign in
+1:41:07 you're shy who is david's father and amron whose moses is pops
+1:41:15 you see how closely related this jesse is with jesus all you got to do is change the es around
+1:41:27 you're shy is a perfect man like jesus right but you never hear about your shy being
+1:41:35 perfect and we know we got some others you know found without
+1:41:42 without uh any blemish like uh ezekiel you know what i'm saying who
+1:41:49 had to bear the sins of israel for 430 days laying on one side laying on the other side
+1:41:58 yeah he was a lamb without blemish 430 days laying on the ground
+1:42:05 eating dung for the sins of israel 430 days that's that's over a year of
+1:42:12 torment and torture he couldn't speak over a year 430 days
+1:42:19 wow jc gets crucified it don't take no 430 days
+1:42:28 ezekiel is without blemish you got you got the brother job without
+1:42:36 blemish you know what i'm saying you know satan just wants to test him just because right
+1:42:45 come on man his son david is sometimes called simply son of jesus right that's how
+1:42:52 powerful jesse is david is called son of jesus david that you you know search for david that is
+1:43:00 shepherd forever is just called son of your shy bin you're shy the role as both father of king david an
+1:43:07 ancestor of jesus change that us right
+1:43:16 it's all about the tree of jesse who's jesse man
+1:43:25 one of the four israelites who died without sin mcmahon
+1:43:35 their agendas to only make jc perfect but jc can't be the only perfect because it's only
+1:43:41 it's for at least israelites who died without saying but you don't talk about benjamin
+1:43:51 jesse or admiral and you damn sure don't talk about daniel as the second son of david so you're
+1:43:58 saying that the sinless quality skipped over david you're shy got it
+1:44:04 his son daniel got it and like i said even if it was written
+1:44:12 or it happened the way it's written in the biblios i still rock with david because no man should be remembered you know i'm saying just for you know
+1:44:20 one uh shade of of their transgression you know if that was the case all of us no matter what we do they'll just
+1:44:28 remember us for our lowest point and any david had to has the ability to choose up just like you have the ability to choose up and
+1:44:36 this is exactly even in the story with those scribes they had to still show that david chose up got forgiven and all that right he took
+1:44:45 the l he went to war the king was divided but i'm just saying i ain't trying to put murder on this man
+1:44:52 if the murder ain't on this man if the murder of uriah ain't on his man
+1:44:59 that's why we got to hear
+1:45:09 yeah that second samuel we're gonna get back in the queen to mars
+1:45:18 because david's son had a beautiful sister whose name was tamar
+1:45:26 and after a time amnam david's son love turn here we go again with the incest right Sign in
+1:45:34 every time there's a tomorrow there's either a harlot situation or an incest situation same thing they
+1:45:42 do with david they do the same thing i mean do you see clearly so before you can really love
+1:45:48 any tamar they put incest or idolatry uh adultery you know what i'm saying or
+1:45:56 murder they put him out of code immediately they do whatever they can to muddy the
+1:46:05 water and amnon was so tormented that he made himself ill because his sister tomorrow for she was a virgin it seemed
+1:46:13 possible for abnormal to do anything to her but amnon had had a friend whose name was john adab the son of shamaya david's brother and
+1:46:22 john had was a very crafty man and he said to him oh son of the king why are you so haggard hagrid morning by morning
+1:46:31 would you not tell me amnon said to him i love tamar my brother absalom's sister joe the dad said to him lie down on your
+1:46:40 bed and pretend to be ill and when your father comes to see you say it again let my sister tomorrow come and give me bread and prepare the food
+1:46:47 in my sight that i may see it and eat from her hands so what are you talking this tomorrow story
+1:46:56 of the genesis story with judah and then judas saw the daughter of a certain canaan knight
+1:47:03 whose name was shawa shuwa he took her and went into her and she
+1:47:11 conceived aboard sudden called his name er she conceived again aboard her son and called his name anon
+1:47:18 yet again she bore a son and called his name sheila judah was in kazakh when she
+1:47:26 bore him and that goes on to talk about you know i'm saying this tomorrow that
+1:47:34 plays the harlot and you know does all that right that we talked about so that's just some tomorrow drop you know letting you know
+1:47:41 how they switching the frequencies on the priests queens and the priests kings when you talk about this yuri
+1:47:51 did yuri rebel against israel
+1:47:59 oh yeah oh yeah
+1:48:12 now this part right here is talking about the union of tamar and just how far they really went
+1:48:18 back to sheba remember because the sheba queen of sheba solomon's mother
+1:48:28 bathsheba's name are the same bathsheba's name is her firm name is maka
+1:48:37 tamar bathsheba tamar bathsheba tamar bathsheba's name
+1:48:44 is tamar thank you deborah harris let's go
+1:48:58 don't be getting linky we are getting leaky so we can get a little more thinking
+1:49:11 which one i want let's get this okay okay
+1:49:35 so she recovered from her emotional wounds what emotional wounds right that was with uriah or yuri
+1:49:44 and she is trying for a second time to find happiness in marriage who became her new chosen one this this
+1:49:52 was a familiar person person familiar to her from early childhood whose name was david
+1:50:01 he was the son of the assadian king and like tomorrow was brought up by rusada and that's what we got last time in
+1:50:10 genie we we surfed that wave get it in 67 it's matching up perfectly
+1:50:18 the sheba and david bathsheba right it wasn't like he just saw her
+1:50:25 she ain't his daughter none of that [ __ ] right this is a woman that he's already known Sign in
+1:50:36 some stories that queen tomorrow fell in love with him as a girl they were already a situation man but one thing is clear to us
+1:50:44 their marriage was extremely happy and harmonious since then the name tomorrow has been closely associated with the name
+1:50:53 david thanks to him tomorrow won all the most high profile victories
+1:51:00 so david and sheba were fighting side by side conducted brilliant battles she herself did not participate
+1:51:08 in the battles this is not a female matter but faithful field marshal zachary and beloved husband david led the troops
+1:51:16 and queen tamar was the inspirer of victory's such a tandem was invincible now she didn't participate in them victories but
+1:51:25 what victories did she participate and
+1:51:40 now it says yuri did not accept the divorce so this is after yuri you know was going against the tribe
+1:51:48 he gathered a huge army so this uriah here unlike the script you're seeing a reason for why
+1:51:55 they had to ride on europe you're right you did he gathered a huge army from the greeks to which some
+1:52:02 georgian sarinas ill-wishers also joined and set off to conquer
+1:52:10 georgia which is connected with the tribes of israel all right this time tamar herself
+1:52:18 led the troops so just because she didn't help out later after the union of david maybe she stopped fighting in these particular
+1:52:26 wars you know i'm saying after the union with david maybe she was able to fall back a little bit
+1:52:32 you know i'm saying but before that tamara herself led the troops showing
+1:52:39 remarkable talent for the commander and defeating her husband on the outskirts of tibilisi
+1:52:51 so tamar led the troops and defeated her husband yuri the script you got david putting him on
+1:53:00 the front lines and all this stuff right but bathsheba or tamar and david were
+1:53:08 already in love and this arranged marriage happened you know saying by their families yuri's father
+1:53:16 and tomorrow's father and them and then yuri ended up turning on the whole tribe
+1:53:29 yuri would become a pawn in their hands the russian prince turned out to be a tough nut true he led the troops and won
+1:53:37 victories but drank right remember let's say david got him drunk
+1:53:44 okay seeing the parallel cursed and self-willed for more than two years so that soon
+1:53:51 everyone was bursting with patience they poured him a full measure of gold and sent him royally back to the
+1:53:59 byzantine when it talks about these byzantine
+1:54:07 kings and the persian shawls these shaws are like the cons and this is why you got this
+1:54:16 sherivan chaudra because the same shervin shaw lines up
+1:54:23 with who manu cheer or maki
+1:54:32 shaw sirvan who is the husband of who princess tamar daughter of another david
+1:54:41 david iv david this david sauceland that we're reading about that she fell in love with
+1:54:48 is david the six carrying that title yeah man
+1:55:01 we got that water drop nation crop nation got that wall
+1:55:15 dripping in that mem sauce let's go so mine will cheer with some some of Sign in
+1:55:22 y'all said could be my care right it's a shaw just like we just read about these persian shawls and it's blowing up the spot that he's
+1:55:30 also this the husband of tomorrow
+1:55:43 same time period as the david salseland connection
+1:55:56 who's the son of jadarra also called david sauceland king consort of georgia
+1:56:02 who's the husband of queen tamar so this sauceland this khan would also
+1:56:13 be called the shah with the persian right we're talking babylonian georgia incarnation
+1:56:23 yeah man man but this uriah is yuri
+1:56:33 remember bathsheba tomorrow bathsheba tomorrow bathsheba tomorrow
+1:56:43 these shawls right let's keep going
+1:56:54 also known as tsar right he got the shah the czar and the khan david sausalani
+1:57:02 the only surviving representative of the bhagavatam code word israel removed from the yard
+1:57:11 of the obsession branch we're gonna dig on these old sets i said i'm just you know going back for you man
+1:57:18 so we can clean up house a little bit tomorrow was made clear that she would rule one day
+1:57:26 the so-called meeting of the highest spiritual secular nobility which represented the kind of parliament of ancient georgia so which they call it
+1:57:34 the divided ebola
+1:57:44 there were legends about her excellence this queen rusada
+1:57:54 she was called not a queen but a king are we talking to khan
+1:58:01 a vessel of wisdom right that means she's she's rocking with our mama
+1:58:08 and if you could say that david is carrying the likeness of a ba hawa
+1:58:17 then you can say that you know sheba khalifa is carrying the likeness of amma
+1:58:24 khalifa carries the likeness of amma back to that lilith drop right back to
+1:58:33 that lily drop there were legends about her excellence which have survived an oral transmission to our times her hands were
+1:58:40 searched by the byzantine princes the sultan of aleppo we gotta dig on that aleppo codex i keep saying as well
+1:58:48 and the shaw of persia the shaw right that's back to that shopping show
+1:58:55 situation so now we got new areas to seek and
+1:59:03 search because we know it connects directly with conda we and the shopping show shervan
+1:59:13 shaw who is the same as david saucer
+1:59:21 who is the son of jadarra who is presta john
+1:59:31 jataron right
+1:59:37 oh yeah oh yeah
+1:59:48 eggs along david david salson of babylon and georgia
+1:59:59 son of roger roger children's ii
+2:00:11 emperor of solely pressed the child patty right chaturang Sign in
+2:00:19 chaturan they just took the d off on this one
+2:00:26 and they don't show you who he's married to they they give you very little information but he is the father of solemn this david
+2:00:34 and hannah and another david the six
+2:00:41 now queen tamar is the daughter of david the fourth so how far back did these davis go
+2:00:49 now we're picking up in biblical history here and going into the real spill into the amarra khan
+2:00:56 kalelu remember jadaron jadaron
+2:01:05 now he's the son of a time king of the island so now we get into the island history right
+2:01:12 helena so that presta john he's also the son of
+2:01:19 well he's the son of baton so atan is president john's father all right and his father is also a david
+2:01:29 so again david's granddad professor john's granddad in this case david salson's granddad his
+2:01:37 great-granddad is still a david da weet and you know what his daddy is also a
+2:01:48 daily yeah we dripping in that man so son of demetrius all right then it's going to go back so
+2:01:57 we just went into the great granddad of the president john that we know picking up in the genghis khan investigation right
+2:02:04 remember search for david hosea three we already know and we got the great
+2:02:12 grand pops of david being a david this lets you know that if you are picking up around that 1100s into the
+2:02:21 procedure you know i mean then you go to the great granddaddy still got it a david then that takes you right into the forbidden histories of america
+2:02:29 the 700s so venus taught texas solomon the builder who was supposed to be the son of a who solomon oh god
+2:02:37 who could also be a david comments mad man
+2:02:48 i think you wanted something because when we read 2nd samuel 11
+2:02:59 let's pick it up at 17 and the men of the city went out and fought against joab and there fell some of the people in the servants of david and uriah the
+2:03:06 hittite also died so this is after this whole bathsheba on the rooftop
+2:03:14 just doing the most oh man you know i'm fighting for my
+2:03:22 queens man i'm fighting for the kind you know because he's in second samuel 11
+2:03:31 chapter 2 it came to pass and evening david arose from his bed walked upon the roof of the king's house and from the roof he saw
+2:03:38 a woman washing herself so he's walking on the roof
+2:03:48 now from this roof he sees that she be washing so whether or not she's on the roof or
+2:03:56 whether you know she has her windows open i mean you tell me all right and the woman was very beautiful to look
+2:04:02 at so obviously she's washing herself he can see her she's not closing her blind she knows that
+2:04:10 that there's a a clear view all right so is this you think she was popping this off while she's married
+2:04:19 to your ryan or is this a queen tamar scenario you know i'm saying after uriah
+2:04:26 is already going to war and rebelling
+2:04:30 against the queen Sign in
+2:04:50 so let's see if it talks about it in this link from worldhistory.org i just want to belly fly since the reign
+2:04:59 of david the fourth this is tomorrow's dad the catholic coast remember where's cathay where's cathay
+2:05:07 right was also the are you you tell me i see baruch though i see baruch
+2:05:15 of georgia prime minister of georgia which meant he had enormous power he summoned a sin nod in 1185
+2:05:24 to try and overthrow him but the sinai decided to not oppose mikael only removing the few hostile bishops from
+2:05:32 power let's jump here the battle between the aristocracy and the clergy versus tamar or sheba came to a fever pitch over her
+2:05:41 marriage many in the kingdom were eager to have tamar mary so an air could be secure for the throne
+2:05:49 so this is why uriah the headtight was you know arranged
+2:05:58 to be married to sheba bab sheba or tomorrow or tomorrow the first
+2:06:10 yeah tomorrow the first is the mother she was davis um
+2:06:19 david's daughter by her namesake mother so focus tomorrow's mother is tomorrow tomorrow's mother is tomorrow dodge to
+2:06:28 hijack tomorrow's mother is tamar and sheba her affirm name is tamar
+2:06:36 makai mock mock love to macmac mock tamar let's go my kid right
+2:06:45 she was also called king right or rusadan right her heart or khan tomorrow we're talking high amazon
+2:06:54 queens or priest quan
+2:07:08 many kingdoms were eager to have tomorrow married so that an air could be secured for the throne that's why this year right
+2:07:16 yuri pops in the nobility proposed yuri see that title andrei veeks
+2:07:26 [Music]
+2:07:35 he's a ruse is it coming together that's why they arranged it because he's
+2:07:43 a roost you know he comes from his nobility this choice was supported by catholic
+2:07:50 coast mikhail and tomorrow's our rule who was a powerful figure at court yuri was fetched and the two were wed
+2:07:58 with tamar remaining the ruling monarch so even though they were wed she was still the ruler
+2:08:06 that didn't make yuri feel so good right he didn't want that yuri proved a successful military commander which was
+2:08:14 remember he's a military commander in the script uriah is one of the mighty men
+2:08:20 huh one of david's mighty man what is it 37 or something which was especially valuable because
+2:08:28 tamar usually only accompanied the troops part way without leading them into battle however the two did not get along and yuri was reputedly
+2:08:36 debauched in frustration tomorrow requested it was granted an ah and an annulment
+2:08:44 because they didn't get along well so usually she only accompanied the troops part way
+2:08:52 but she didn't lead her into battle and then they have that she did lead him in a battle to fight against europe
+2:08:59 1188 not only was jury sent away by the captain alec as michael also died but so mikhail died
+2:09:07 freed from their control tamar chose her own man to fill the top positions of georgia so here she is
+2:09:14 you know mounting up driving up including interior minister and commander-in-chief the Sign in
+2:09:21 makar ridzeli brothers zakir and yvonne she especially
+2:09:29 became especially important as advisers and military commanders she next married someone of her own choosing so david was the love right
+2:09:38 remember they were already had a love thing she got arranged to yuri you know with the permission of her uh you know
+2:09:46 to be this air situation but they didn't you know do their thing and i don't think they had any children
+2:09:53 not that i know but david was distantly related to tamar and he had been raised at the georgian court
+2:10:01 in tabalisi so he's distantly distantly oh man with this author over here trying to throw some smut trying to
+2:10:10 say that what oh she was both daughter and wife daughter and wife come on uh deborah
+2:10:18 trying to throw smut on david he's distantly related to her which means that she's a part of the the
+2:10:26 the overall family but it don't mean that she's his daughter it means that this is a title that she is taking as a namesake love
+2:10:35 to the templar which is why we circuit we searching we connecting the shawls but let's go
+2:10:46 yeah man so we connecting the whole part of this uriah story
+2:10:59 because they you know want to put here second samuel that she was with child someone told david you know i'm with
+2:11:07 child the woman you know i mean so david sent to joab semi uriah joab sent you right to david when your
+2:11:15 riot was coming to him david demanded to him how joab did how the people were how's everybody doing and david sent to uriah
+2:11:24 said to you around go down to your house wash your feet he ride a party at the king's house and there followed him a mess of meat
+2:11:32 or something like it they got it in italicies italicized what's it really but uriah slept at the door he's a saint right
+2:11:41 he ain't rebelling he's the saint right he slept he slept at the door to king's house with all the servants of his lord
+2:11:47 went not to his house and when they told david saying right we're not down into his house david said to you riot
+2:11:55 cummins and you came way over here from a long journey come down not from that journey
+2:12:04 when thou didst not go why did you not go into your house and your eyes said the ark the israel judah
+2:12:12 abiding tents and my lord joab and the servants of my lord are encamped in the open field shall i
+2:12:19 then go into my house to eat and drink and lie with my wife nah man i gotta go back to war
+2:12:28 so we have some parallels this uriah is a warrior he's on the battlefield like the other yuri right
+2:12:37 we got these roosters popping off in this case he's an hit tight
+2:12:44 david said to uriah terry here today and tomorrow i will let you depart so uriah abode in jerusalem that day and
+2:12:52 tomorrow and the next day and when david had called and he did eat and drink he made him drunk so over there they
+2:12:59 said he was a drunk and cursed and over here he said he's he was drunk in that evening he went out to lie on
+2:13:08 his bed with the servants of his lord but we're not down to his house so he did lie on his bed with
+2:13:16 the servants of his lord where he servants women you know what i'm saying what what
+2:13:24 who did he lie in the bed with right but he didn't go to his house so he didn't go to
+2:13:31 that sheep and then the part you know so well right he uh you know he was killed by going into
+2:13:39 the front line set uriah in the forefront of the heist bat back hottest battle retire you from him that he may be Sign in
+2:13:47 smending down and so that's what happened and then what david marries bathsheba they pop off
+2:13:55 solomon it's all good right did that sound
+2:14:02 comprehensible i mean you know does that sound
+2:14:09 in the vibe as an anointed khan premeditated murder
+2:14:18 and adultery and all that or is there something more to the story as you know you know very little we know very little
+2:14:27 so we gotta surf the way is there more to the story especially when we're talking about hosea three
+2:14:36 you already know ktc let me keep the code
+2:14:45 yeah man oh y'all want to get the kjv i mean
+2:14:54 we're just talking jose three love a woman beloved of a friend an adulteress oh
+2:15:02 man so we got this harley tree already being thrown out there you see the connection but now
+2:15:11 israel is the harlot now israel's the heart
+2:15:20 let's go for the children of israel shall abide many days without a king man
+2:15:28 no no david no image right no prince no more sacrifices no images
+2:15:37 effort careful all your stuff all your pre stuff none of that
+2:15:44 but afterwards i mean right around the end of days that the latter days right afterward
+2:15:55 shall the children of israel
+2:16:02 return seek hawaii and die we their king
+2:16:11 afterward shall fear or respect awa and his goodness in the latter day
+2:16:20 ktc let me keep the code because when you first seek afterwards
+2:16:28 you seek the creator that's when you ktc but no power for your power right you're keeping your shabbat shabbat shalom you
+2:16:35 got your water flowing and then you seek david now would you be seeking david if he's just some reckless
+2:16:44 premeditated adulterer snatch your woman while you're on the battlefield type of nagging is that who hawaii has anointed or like
+2:16:53 macmac said david didn't do that too many
+2:17:02 contradictions psalms 26 she said let's go
+2:17:11 ktc let me keep the call
+2:17:20 let's get it right here
+2:17:28 oh is that to knock it
+2:17:51 are we getting naked man let me pull it up over here
+2:17:58 psalm 26 she also break down psalm 18 2 right
+2:18:07 yeah psalm 18 21 let's go we already there matt matt 21 through 23 the
+2:18:17 oh the creator rewarded me according to my righteousness according to the cleanliness of my hands
+2:18:24 he has recompensed me for i have kept the ways of hawaii have not done wickedly have not wickedly
+2:18:32 departed from my creator for all his ordinances were with were before me Sign in
+2:18:39 and i put night away his statutes from me i was single-hearted with him i kept
+2:18:47 myself from my iniquity so hawaii has recompensed me according
+2:18:56 to my righteousness according to the cleanness of my of my eyes
+2:19:05 mad max you wanted something because this would be after all that
+2:19:14 and he's saying man you know after i called upon her why
+2:19:23 my strength my rock my fortress my delivery my salvation right i praise but why i cried
+2:19:30 to hawaii i am saved from my enemies after that after hawaii pops off in dragon form with smoke out of his nostrils and fire
+2:19:39 out of his mouth flying on a on the wings of the wing
+2:19:46 right he's telling you why hawaii hears him
+2:19:54 after hawaii brought him forth into a large place after hawaii is delighting in david
+2:20:03 a while remor rewarded me according to my righteousness it don't sound like an adulterous premeditated murderer
+2:20:12 according to the cleanliness does not sound like an adulteress premeditated murderer keeping the waves of a wall does not
+2:20:20 sound like adulterous premeditated murderer i have not wickedly departed from hawaii
+2:20:28 does not sound like an adulterous premeditated murderer for all
+2:20:36 his ordinances were before me does not sound like an adult who's premeditated murderer and i put night away i put not away his
+2:20:44 statues does not sound like an adulterous pre-meditated murderer i was single-hearted with him i kept myself
+2:20:53 from my sin i kept myself from my iniquity does not sound like an adulterous premeditated murderer of the mad max
+2:21:01 psalm 26
+2:21:16 judge me or hawaii for i've walked in my iniquity i've trusted it a while without wavering does not sound like an adulterous
+2:21:25 premeditated murder without wavering sounds like a sinless man
+2:21:33 are they putting murder on this brother david to make jc the only perfect man
+2:21:42 in their new test examine me hawaii and tried me to test
+2:21:49 my reigns in my heart he's talking about he's talking that job talk try me man
+2:21:56 test me man for your mercy is before my eyes and i
+2:22:03 have walked in your truth i have not sat with men of falsehood
+2:22:10 neither will i go in my in with dissemblers i hate the gathering of evil doers
+2:22:17 i will not sit with the wicked sound like a sinless man i wash my hands in
+2:22:25 innocence see king david is innocent of murder so i will compass your altar awa
+2:22:34 that i may make the voice of thanksgiving to be heard thanksgiving is the voice of dawi
+2:22:43 being thankful for the cold for being saved with smoke out of his nostrils
+2:22:50 and fire out of the creator's mouth and tell if all your wondrous works hawaii
+2:22:57 i love aha the habitation of your house in the place where your glory dwells gather
+2:23:05 not my soul with sinners nor my life with men of blood Sign in
+2:23:11 does not sound like a murderer he's not saying i know i murdered but
+2:23:20 i don't want to be a part of it no more he's saying don't even put me near any of that and whose hands is
+2:23:28 craftiness and their right hand is full of bribes but as for me i walk in mine integrity
+2:23:38 redeem me and be gracious unto me my foot stands in an even place
+2:23:48 in the congregations will i by rook mac mac i'm riding with you
+2:23:57 and she says first kings 15 5 clearly said at first that he did all that he did right
+2:24:04 all the days of his life okay matt matt hey after everyone
+2:24:14 surfing away templar pj pop off car boom ping pow contessa says wow
+2:24:22 wasn't expecting this i'm in class like oh boy mhoe we home with the watercon drop maya
+2:24:29 israel allen good rising still keeping the cold learning from you fly baby david darwin dodie
+2:24:38 reagan ray dan like mortal kombat king of robotiganimani khan that's the
+2:24:45 original names of the three indians all the names of the three indians were
+2:24:55 body gotti and money and he might be who they were looking for
+2:25:03 but by the time they found the king he had all three of these sons you got me and my mind bone at this
+2:25:11 joint tim flores says sotohama and babylon are wanting to say
+2:25:18 right because you got hannah up to hama
+2:25:26 who's the mother of dora everybody got in mind
+2:25:34 wife of david right same david saucer and the same
+2:25:40 davis lawson is who son of president is who
+2:25:52 david sawson of babylon and georgia so this david is of is of
+2:26:01 babylon and queen to mars of georgia right georgia and babylon ping powell at the templar said which is matching up
+2:26:10 with the same tahana hannah situation templar is popping off
+2:26:19 and this hannah is just a female anon or any uh because again we're just talking
+2:26:26 lady anna
+2:26:34 okay which got me thinking where you have the you're asian you have the pure age
+2:26:42 croatia persia interesting templar you popping off sean israel drip drop connection prophet
+2:26:50 t said i was looking at an african video the elder mentioned queen bathsheba attacking with a samaria kush kush or
+2:26:58 cash remember kush or cash moses is a king of cushing 40 years
+2:27:06 it might be a connection property wow charles johnson man proper education
+2:27:14 always corrects errors peace indigenous immoral cons of turtle island yeah we dripping in that in that man
+2:27:23 song all right uh look man look man we're going to do this right you know what i'm saying press a john
+2:27:32 what 69 we're gonna do it we're gonna do a serious belly fly i want to do this
+2:27:40 right because one minute might be crazy but we might be do we might do like three minutes
+2:27:47 times what 60 it'll be 68 by that time 3 times 68
+2:27:54 24 plus 180 that's over 200 minutes that's about three hours man you know Sign in
+2:28:04 i'm saying that'll be a nice size presa john 69 straight belly flop style
+2:28:11 we might do that because we already are uh popping off in this present giant installment 68 two and a half hours
+2:28:20 we've been popping off so we just don't have time to squeeze in the full presta john belly flop i did that we sparked off but next time i
+2:28:28 think that'll be a great flow i think that's a great idea man all right man for the dismount as
+2:28:36 promised man let's dig on this joseph drop and uh let's just uh do some translating my knuckle
+2:28:44 let's go i'm just gonna belly flop all the way
+2:28:52 all this is uh lethal body bags
+2:29:04 because we've been digging on egypt a lot so you got to dig on joseph remember he became that number one guy right he he stored up all the grain right
+2:29:12 he became that guy right oh man
+2:29:18 where do we want where do we want who let's go from here man let's go from
+2:29:25 here let's translate this i don't even know man just i'm just belly flap
+2:29:33 all right let's go indeed here is what gives the
+2:29:41 corresponding passage of the bible and is in religious reverence joseph advanced
+2:29:48 under the weight of pain towards kana then we just dig on this
+2:29:57 get the drop in order to mourn head the water swept up at the climax rose up against the marching procession but at
+2:30:05 the true great word from him who exercised the direct mourning the powerfully agitated wave ceased to flow turning back remained at
+2:30:14 rest and were silent in a considerable armed troops pass over the water of torment of the torrent which forms
+2:30:24 the limit of the inheritance of the begotten sons of rey and behold before him
+2:30:32 who is substantially in fear by the hebrew of heliopolis joseph let's go back
+2:30:41 okay okay go back talking some drive matter of fact
+2:30:49 let's get it let's go let's keep belly flop i just want to show you you know
+2:30:55 about a drop man de goshen
+2:31:05 y'all know i like that map drop let's see what it says here
+2:31:23 we saw in the accounts of genesis that when joseph had been invested with power by the pharaoh he had given him a name which is literally
+2:31:35 fed not zafinet the confidence
+2:31:45 in which saint jerome translated in the vulgate as savior of the world
+2:31:53 because he literally saved the world of egypt with all that storehouses he had stored up right all that
+2:32:00 all that corn all that my ease joseph had to drop okay okay let's let's go back
+2:32:09 as you can see this link here is jam-packed let's get this one right here
+2:32:21 i folded this man the great benefit benefits of the one who penetrates
+2:32:28 dreams effectively offered in his seal written a great divine help to the to the dead against the enchantments
+2:32:36 made know and to preserve them from the throwers of birds against the sleep and again being saddened by the death of Sign in the death of the old one
+2:32:45 he who has been a villain benevolent and who penetrated the dreams of the deceased king in order to save his
+2:32:54 father from the wicked made assad it sounded a lot like that thought drop
+2:33:01 you know how they had to you know breathe through that frequency uh you know circle with the cross they say
+2:33:09 you know in their outer body situations but we're just talking about the dreams right let's go man too much fun it's a victory
+2:33:18 left so you know we're talking grand canyon by default we're talking joseph
+2:33:28 they had some kalelus drop in here let's see if i can speak french enough to find
+2:33:46 it you know part of it was what we got you know when we first popped off when they went into that late compiler situation
+2:33:57 i'm just gonna belly fly with this one this is a nice piece of work let's see what this says let's get a couple more a foot of this
+2:34:06 man okay he who possesses the power to create more than the multitude of the elders
+2:34:14 the assistant leader to the master of the flock has discovered this way of increasing the images by almonds swelling up their upper curved face
+2:34:24 sometimes also descending in a curved slope in the inside and quiet polish on the useful face similar to a cup which is
+2:34:32 introduced into two side tubes sliding one into the other as the observation is increased regularly directing a end
+2:34:41 toward the face and one and up the superman this superman brought back a multitude of stars
+2:34:49 from the sky certainly greater than that of any man any other man with the keenan sight had brought back however
+2:34:57 large it was in the pride in the prolongation of time we see to an extreme distance by covering
+2:35:05 or excuse me discovery which is above others what greatly magnifies the image of mansions
+2:35:13 the extreme stars were not seen except those which were abundant and bright the little ones are revealed at this hour
+2:35:20 even at great distance hey you dig on it man we just talking
+2:35:28 joseph what do you say about the crystal i see crystal i see crystal
+2:35:36 i'm going translator crazy joseph was therefore
+2:35:44 not only the inventor of glass and crystal man shout out to crystal james man shout out to natural bylaw man hit it up
+2:35:52 man crystal james jewelry hit him up man hey hit up uh you know c dot j dot battle on ig make
+2:36:00 sure you hit up natural by law on instagram as well hit up natural bylaw.net right after shabbat or even before
+2:36:07 shabbat just to look around you know what i'm saying and break bread right after shabbat because we're just talking about the inventor of glass
+2:36:15 and crystal what but drawing from his discovery multiple
+2:36:23 consequences he made windows the level the magnifying glass
+2:36:30 and the telescope and the telescope or the telescope right
+2:36:36 even more revealing is a homophone translation of the entire inscription
+2:36:44 now i want to dig on joseph's telescope and i'm sure that's not the same telescope that they telling lies with
+2:36:53 oh man y'all won't y'all want one more man
+2:37:02 i'm just going trans later crazy we're talking inventions man
+2:37:12 the depth elevator machine invented by joseph was not only the model of the psyche a reduced surface device it was also Sign in the
+2:37:21 origins of the noria and the dredge it also included an endless chain which is the principle of the belt and
+2:37:29 all transmissions which propagate a circular motion at a distance this discovery is the basis of all our industrial machines
+2:37:36 we're talking joseph in the primitive psyche the horizontal will the merry-go-round is externally furnished with wooden
+2:37:45 teeth which mesh with the vertical wheel at the same nature what should be noted is that the egyptian system
+2:37:53 the horizontal tooth wheel is larger than the vertical wheel which with which it meshes the latter
+2:38:00 therefore makes more turns than the oxen do the device is thus designed as a speed multiplier
+2:38:09 we're just talking joseph
+2:38:16 okay we're talking inventions we're talking the ingenious flow of the
+2:38:23 nagas it's all ready happening what else we got man well
+2:38:29 all right all right what's this what's this what we got here with these
+2:38:37 symbols on my knocking a foot of this man the names of the hebrew letters have
+2:38:46 egyptian names hmm love to the family man i want to say
+2:38:54 lotus uh something lotus man but i seen him on on a side negative tv a long time ago man shout out man signing tv for this you
+2:39:02 know because there is some good drive once in a while that's going to connect you know i'm saying the real spill it
+2:39:10 says the names of the hebrew letters have egyptian games you can look at the magneta
+2:39:19 and there are some great documents you know confirming this connection the shemetic connection with this magnetic yes you know what i'm saying not coming the other way around
+2:39:28 like they're teaching us in egyptology but the shemetic original oregano primitive you know prime flow
+2:39:37 so these egyptian letters connecting with hebrew with the hebrew hebrew letters connected with egyptian names it is easy to show how these letters
+2:39:45 derive from the hieroglyphs that represent these names we would not list all the letters but simply give the table and figure two which describes the relationship between
+2:39:54 the hebrew alphabet and the dematic it would take a special conference to deal with this whole issue
+2:40:02 yeah i'm sure we would not be doing this for presentation those interested can refer to the chapter joseph master of the world and
+2:40:10 master science entitled joseph analyst of language and that's when you got all these symbols
+2:40:20 and they're trying to connect you know this with the magneto right
+2:40:32 hmm we're talking about the copper color morocon the whole world
+2:40:41 already already popping off you know right under your feet ball
+2:40:52 as you can see this link you know i'm gonna leave it again put it in the drop chatter hit it four three two the drop dot com
+2:41:00 you know i love that they keep talking this canine this hannah because again we got this hannah
+2:41:08 who is the brother of david sausala who is the hebrew king of tahamah
+2:41:14 or babylon or georgia we got that drop right so all the same
+2:41:24 thing all the same thing let's get this one you know i say it was i said it was the last one
+2:41:32 for the dismount before but uh it's just getting too good to but we will see thanks to the work of Sign in
+2:41:41 ferdinand chromebet that the genius of joseph still surpasses what moses says in the book of genesis the divine plan to make the descendants
+2:41:49 of abraham a great people is accomplished particularly thanks to the implantation of the sons of israel and egypt
+2:41:56 where they will multiply while awaiting the exodus and return to khanna
+2:42:04 some 400 years later i said akana anya
+2:42:25 man i wish i could refresh but we're getting there man we're getting there so yeah this is going to be something
+2:42:34 that we're going to belly flop with the lot let's see we get one more man see a lot of this tier they cannot
+2:42:40 situation y'all want this one y'all want like a nice fat piece for the
+2:42:49 dismount like this
+2:43:02 i gotta find some more kaleel's dropping here next time same spot we started in right around that area has a little more
+2:43:10 kaleel's drop i think yeah i mean look at all this we got a lot to
+2:43:17 decipher within the translations man
+2:43:34 again okay okay okay okay put it this man let's go
+2:43:43 hey shabbat shalom and we're taking it real easy man nice fat piece and it was heard and proclaimed
+2:43:50 loudly at the king's court the brothers of joseph had come and pharaoh rejoiced over it in all his family and he said to joseph that he commanded his brothers
+2:43:58 saying load up your beast and you go into the land of canaan and bring your father and your relatives from there and come to me and i will
+2:44:07 give you all the goods of egypt that you may feed on the moral of this earth also orders that they take chariots from
+2:44:16 the lands of egypt for the transport of the grandchildren and their wives and say to them bring your father in hurry to come as soon as possible to not leave
+2:44:25 any of your furniture because all your riches of egypt are
+2:44:28 [Music]
+2:44:30 yours we taught grand canyon all the riches
+2:44:38 of the grand canyon are you and the children of israel did as they commanded these coming up from egypt coming to the land
+2:44:47 of canaan kanan or kana
+2:44:51 [Music]
+2:44:52 ana remember you just put in kana and you get another hana
+2:45:01 the hebrew king of tahamah
+2:45:03 [Music]
+2:45:06 it's also the anon bar shah fat the 10th exilar also
+2:45:19 [Music]
+2:45:27 to your feet we be dripping go his father is also a david or he's the father of
+2:45:36 another david i can't get rid of these damages they're everywhere right you go back to 200 you
+2:45:44 go back to it's just david david david father of another Sign in
+2:45:50 david ha david ha david
+2:45:56 you did son of abraham ha david mika david
+2:46:08 okay yeah land of kanan or antion
+2:46:16 land of kanan or ana
+2:46:36 or you know you just follow the kanaz man you know
+2:46:44 in that same period you're going to get right back into the persian babylonian situation
+2:46:52 and if we get if we talking babylon then you're talking to david sauce man babylon
+2:47:00 whose brother is ana i say his brother is
+2:47:12 salima writing your facebook man we picking up
+2:47:23 our indigenous story with a dragonfly perspective telling the story like it's never been told before with the georgian bracken tony
+2:47:32 connection queen tomorrow queen sheba connection over world american india superior
+2:47:39 connection mo shea king of kush for 40 years connection preston john latter days
+2:47:47 hosea 3 connection you can't front on a recon you can't in front of the connectivity
+2:47:56 for the car they hop to all my consistent cons hit me up saying they want to join to eat the squad and pop it off you
+2:48:05 know i'm saying in the fourth wave and i appreciate the consistent cons because our nagas deserve that
+2:48:15 our nagas deserve consistent kind that truly treat this like everything it truly is
+2:48:24 for the power for the pow wow to be able to read script to my nagas to
+2:48:33 read these books to my nagas to play this music for my nagas to you know vibe with my nagas try with my nagas
+2:48:40 every week every day my nagas deserve consistent cons they're going through so much so if you're here to take this you know
+2:48:48 i'm saying truly you know what i'm saying as a priority then you're a consistent kind and we're about to pop off and hey you
+2:48:57 know you could be on the team you could be on the tribe in the tribe it's all good but it don't mean that you're on the floor
+2:49:04 it don't mean that you're running to play you might have to be on the sidelines and watch these consistent cons pop off
+2:49:12 for the drop squad eat the squad in the fourth way a la hawa you know how we do
+2:49:19 put a power first we never lose and y'all praise the word one more
+2:49:28 what a dismantle like drop this is a quadruple fly flooper drift drippy drip drippy dismount
+2:49:38 here we go but jacob lived in the land of kana in which his father had been a stranger and these are his generations joseph when he was 16 years old
+2:49:47 shepherded his father's flock with his brethren but he was yet when he was yet a child and he was with his
+2:49:55 with the sons of bala and zephila zelfa his father's wives and he accused his brothers
+2:50:01 to his father of a detestable crime he accused his brothers to his father of
+2:50:09 a detestable crime now israel loved joseph above all his sons
+2:50:18 because he begot him in his old age and he made him a tunic of claw cloth of
+2:50:25 various colors here's that multi-colored coat templar pop all various colors i don't know
+2:50:33 blue purple red white letting go thread let's go his brothers therefore saying that he was loved by his father Sign in
+2:50:41 more than the other older brothers hated him and could not say anything to him gently
+2:50:50 so we we had a cold issue right here we had an envy issue right here right we had a coveredness they were covenants they coveted the
+2:50:59 love that joseph and his father israel half they coveted
+2:51:08 the frequency that joseph was popping off it right so when we got more and more war today and don't act like this ain't
+2:51:15 always been brother or brother you know what i'm saying sold into captivity but hawaii always
+2:51:23 you know always puts the puts the seed on [ __ ] you know the [ __ ] the rising
+2:51:30 of the seed is always going to be the comb will always be your frequent sea hey
+2:51:37 that we i have trusted in hawaii without wavering
+2:51:44 my integrity yeah i would not sit with the wicked
+2:51:51 because i don't deserve to beat it
+2:52:02 i will wash my hands in innocence we're here to proclaim the innocence of
+2:52:10 david from murder we know that he got bodies on bodies he is a warrior he slays
+2:52:19 giants but did he murder uriah or did this
+2:52:25 yuri you know pop off
+2:52:31 did yuri pop off man
+2:52:45 yuri the former husband of tamar showed up in turkish as a room his georgian supporters so he started
+2:52:52 gathering support from the tribes the georgians right david sauceland in there
+2:52:59 you know what i'm saying are also georgians right so he wasn't rocking with david sausan
+2:53:09 clearly but he was gathering georgian troops in georgia you know i'm saying traitors right
+2:53:19 supporters led by guzon of came out to greet and brought him across the border crowned him king at the royal
+2:53:27 place so he was crowned king outside of tamar tomorrow was
+2:53:35 tamar was holding that time tamar initially sent negotiators but then had her loyalist army defeat the rebels
+2:53:44 in the field when the rebels surrendered tamar showed what became her charismatic or
+--- END OF TRANSCRIPT (PARTIAL — tail pending) ---

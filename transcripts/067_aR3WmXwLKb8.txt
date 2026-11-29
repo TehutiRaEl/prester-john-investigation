@@ -2,12 +2,1422 @@ n: 67
 title: khandrop 2021 | Prester John #66 | Queen Maakhah TAMAR = Bath-Sheba, Wife of DAVID, Daughter of RUS
 video_id: aR3WmXwLKb8
 url: https://www.youtube.com/watch?v=aR3WmXwLKb8
-duration_seconds: 10949
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 10949 (3:02:29)
+published: 2021-06-01
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 4811
+likes_at_capture: 305
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-29 05:11-05:34 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 1322 (1308 before the seam fill + 14 from the follow-up panel re-read, 2026-11-29 06:07-06:23 PST; last segment independently corroborated by the second browser run — see the SEAM FILLED note)
+first_segment: 0:00
+last_segment: 3:02:22
+fetched_date: 2026-11-29
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/067_aR3WmXwLKb8.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL APPENDED: 13 segments 3:00:38-3:02:22 from the closing block of analysis/tails/067_tail.json (browser task ran 2026-11-29 05:11-05:34 PST). SEAM FILLED 2026-11-29: the 13 segments 2:58:53-3:00:29 were inserted from the follow-up panel re-read (browser task ran 2026-11-29 06:07-06:23 PST, measured); the re-read's 2:58:44 overlap is a truncation of the banked PDF text (PDF fuller) and its 3:00:38 boundary is a truncation of the banked tail text. The seam is now continuous (2:58:44-3:00:38, max jump 9s). PLUS 1 segment at 3:02:14 ('we know it's a lot going on right now so you know we're seeking for a [purpose...]') from the same re-read — the first tail read had no segment there; bracketed by two verified segments (3:02:06 truncation, 3:02:22 exact), single-read, flagged not fact. Chapter 38 'Final closing thoughts' has no transcript segment after it in the live panel (heading sits after 3:02:22; video ends 3:02:28) — its start is >3:02:22, NOT added. Last segment 3:02:22 vs 3:02:29 duration — 7 seconds of outro with no captions is normal.
+- CAPTION GAPS (from the final file, timestamp jumps >20s, nothing invented): 1:50:32 -> 1:50:58 (26s), 2:05:27 -> 2:05:48 (21s); no segment in the PDF or the tail re-read at those points.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
+- TAIL: verified verbatim blocks in analysis/tails/067_tail.json (start block 1:39:54-1:42:58 + closing block 3:00:38-3:02:22; the middle 1:42:58-3:00:38 was scanned but not transcribed segment-by-segment — the part up to the PDF cutoff is covered by this PDF). SEAM HOLE 2:58:44-3:00:38 (114s): segments likely exist in this stretch that neither source captured — recorded, NOT filled; a follow-up panel re-read is delegated. The closing block's first segment (3:00:38) is the first segment under Chapter 37 'Modern environmental concerns'. Chapter 38 'Final closing thoughts' has no transcript segment after it in the live panel. PDF-region counts are from the PDF itself; appended tail segments are counted in the segments line above.
+- Repair 2026-11-29: 7 merged lines split (2:42/2:49, 18:44/18:51, 31:02/31:10, 34:45/34:52, 38:30/38:38, 2:11:57/2:12:04, 2:37:48/2:37:56 — the 'Skip navigation' link was interleaved between the timestamp and its segment text; tokens stripped) + 3 token-only strips (26:49 'Skip so navigation', 46:57 'Skip the navigation', 1:26:28 'Skip intonavigation' — the continuation words 'so' / 'the' / 'into' kept on their lines, same class as #65 1:29:11); Chapter 18 is 1:00:14 in the PDF (raw scratch line 1043: the first segment under the heading) vs 1:01:14 in the report; the PDF governs and the report's time is recorded as uncorroborated, not used; CC line STANDS (this run's report establishes the 'unavailable' reading); builder header window/fetched_date corrected. 'Sign in' bleed: 41 occurrences in segments remain (pj-signin-bleed).
+
+
+## Chapter 1: The KTC introduction (0:00)
+0:00 ktc that mean keep the code enjoy shabbat chillin in my role
+0:06 hey that's clan ross at your front door you gonna pay your way in aztec go
+0:14 montezuma for the free throw nipsey hustle let the wings grow
+0:20 he gonna hit us with that free flow hitting crenshaw in that green low hey man you ktc
+0:29 keeping it cold we're going to talk cold we're going to talk da wee we're going to talk queen sheba we ktc
+0:36 hey man i got my swagger back they said i killed them man i guess i got my dagger back
+0:44 they said con david killed the man let's go press the job installment
+0:51 number 66 allah
+0:59 enjoy shabbat chilling in my robe that's mem sauce at your front door let's go
+
+## Chapter 2: Ancient history perspectives (1:06)
+1:06 man hey this is a nice little little link i you know i really want to
+1:14 chew the chew the veggie you know chew the veggies spit out the bones you know on this link
+1:22 right here they one of those authors that want everything israel to be egypt and all that kind of stuff but when you do surf that way if you do
+1:30 find a few jewels and gems you know what i'm saying when you have the dragonfly perspective that Sign in
+1:38 america is the ancient world right so in that perspective you have egypt already here you got atlantis connecting already here
+1:46 uh clearly you know we got all these lands in the pacific you know what i'm saying you got this war going on
+1:53 in antiquity you know what i'm saying uh an excellent new tune on your ancient love song is already here it's all happening
+2:02 when you connect egypt here you know what i'm saying then you have a lot of um overlapping
+2:10 titles and overlapping you know i'm saying really just tribes in general you know but the story is still being played out
+2:17 and some of these authors like to try to um they they use some of the knowledge to try to take the story
+2:27 to try to erase an entire culture you know i'm saying they they want the children of the creator to be remembered no more i mean remember
+2:35 you know that's uh what uh psalms 83 or you know you know yeah psalms 83 confederacy so they want
+2:42 the children of israel to be remembered no more right so they want to dissolve uh
+2:49 all of the hebrew ibaru culture all of the kaleilas flow into egypt or into atlantis or into
+2:57 sumeria or yadda yadda when these things can all be happening it can all be happening you know what i'm saying
+3:06 or it could be happening the other way around when we talk ancient love song and really the conspiracy the real
+3:14 conspiracy on the cons to erase us to try to make us you know some fairy tales some
+3:21 myths so we're going to read you know a page of this with a dragonfly perspective this is 66 we popping off my knight
+3:30 you know what i'm saying like i had to wait until the feeling was right you know what i'm saying and uh the feeling is a a1 like the sauce with my real ones man
+3:38 dripping in that mim sauce say hi to the real one yo seth for real we poppin all man five eyes ma what they
+3:46 amen let's pop off king david was a willful and passionate man so these are some very theories on
+
+## Chapter 3: The Queen of Sheba legend (3:53)
+3:53 solomon's lineage and identity out of a book called the queen of sheba legend literature and lore so some folks
+4:02 you know like a lot of the books that we read um uh even by uh gene madlock is it mad like yeah that has um
+4:11 you know sheba connected with the shiva and all the india india flow you know we got that one book that we read you know
+4:18 in the greater india on tuesdays at 43 to the drop radio download the app you know i'm saying that tries to
+4:26 connect all these ancient artifacts and the cities of gold everything to things learned by what i call little india because we know that we are in
+4:35 india superior if you don't know you better ask somebody matter of fact i put that map up in a long time man
+4:44 i ain't pulled that map up in a long time it might be some new wave service like what do you mean india's superior drop what i'm saying is
+4:51 we have tons of maps like this you got your map packs you know i'm saying we're gonna do another mad pack you know i'm saying we always drop that
+4:59 we have to eat the pack you got the map pack on it um but yeah monogamy you know we have a lot of maps that just have south america connected to
+5:07 asia right but this the asia they don't want you to see right there ain't no north america man
+5:15 all right it connects directly to india superior superior so don't come over here from little india talking about everything over here
+5:22 belongs to you that's colonization 101 that's that atlantean flow striking again Sign in
+5:29 because atlantis is a um you know what you call a hijack you know it's a hijack
+5:36 it doesn't belong here it was being you know created here by lesser gods lesser energies you know what i'm saying
+5:43 lesser powers underneath the firmament powers you know i'm saying underneath the firmament under the dome right they can't connect to the greater
+5:52 light outside the firmament they're lesser you know connected with these uh stars and quasars and planets and
+6:00 stuff right so look man india superior just keep this in mind as we go because
+
+## Chapter 4: Analyzing historical titles (6:07)
+6:07 this story that we're about to get into talk about queen tamar talk about queen sheba we're talking about uh the bra the bragging tony the
+6:16 georgian dynasty like i said we get back into that you know hopefully we have time to dig on these trollers and and then panty and controllers again and all that man this
+6:25 is the fun flow we barely scratched the surface of it look at the connection though
+6:31 this map is in 1548 that's like florida going all the way to greenland all the way across into
+6:39 the other asia right hmm or is it just one connected landmass
+6:50 because we have some maps with this zagatai zagatai oh wait we got a zagata here
+6:57 and a zagatai here will the real zagatai please stand up
+7:07 it's just the projection manager does north america really exist
+7:16 i just want to talk about the queen of sheba man so sheba
+7:23 is not a person and this is where this particular author uh messes up you know i'm saying she was more than a person
+7:31 just like press there's more than a person these are titles these are titles it doesn't mean that
+7:39 there's a separation in the energy frequency vibration but you have multiple david's multiple prestons you know what i'm saying
+7:47 sons of the press the fathers of the president just like the biblical history just like the flow i mean
+7:53 it's we're connecting it beyond what they can you know duplicate you know and uh you
+8:01 know create their phantoms and all that stuff you know i'm saying so as we read this read this with the sheba flow in mind read this with the sheba connection in
+8:09 mind read this with all the drought we got from this forbidden histories of america and we're going to get back in this
+8:16 mexico hotel and the connection with my kid oh boy oh boy remember there's a shiva
+
+## Chapter 5: Seven kingdoms of Shambhala (8:24)
+8:24 flow as well i'll get back to this and yeah we're going to get back into the cities of
+8:33 cities of shibola but check this out i mean you got the seven kingdoms of shambhala
+8:40 this is the forbidden histories of america monaka so everything i'm talking about is specifically about america monaghan
+8:49 we're just talking shiba kah shiba we're talking seven like shiva
+8:56 seven seven what drop yeah like septomania
+9:04 like sept right shiva or shiba has everything to do with the seven they
+9:12 hijacked that into saturn and the seventies and all this stuff like that you can't have the number seven you can't have the Sign in
+9:20 seventh day you can't hijack our numbers or symbols no more man y'all they want to take every number
+9:28 every gesture every movement every color we're talking shiba we're talking shim
+9:37 my naga shambhala or shim
+9:47 what's the ba in hebrew who knows the hebrew where's my hebrew chart man you know i'm
+9:55 just surfing away having a nice flow or with my nagas you know i'm saying this is always
+10:02 something that we do in the flow you know i mean none of this is premeditated you know i'm saying we got some ideas we like to kick we like to drop but you
+10:11 know for the most part monogamy we literally served a wave in real time i got a few things you know written out that i want to dig on you know i really want to dig on this
+10:19 david sauceland title you know i want to dig on this prince my doc 1200 so i want to talk a little timeline with genghis khan and
+10:27 try to connect that back to queen tamar but first i want to connect queen tomorrow queen sheba you know i mean like i'm letting you know where we
+10:35 going before we even get there it's the hebrew chart this one's a little small but you know you can see the the bod
+10:43 i do want to get the bigger one because i know some of my nagas you know it's hard to see but so my knock is hard to see
+10:50 man you know what i mean so we want to make sure we pull this up nice and big for my real ones out there you know i mean here we go here we go my
+10:59 naggies now you see we're talking shi ba what's the she
+11:06 hmm well the omega right the all make or the she right don't they use that x i
+11:14 don't the all mix use that tau if you're just going off hebrew you got the sh
+11:21 like the two front teeth like the sharp who's sharp pressing eating or devouring
+11:29 or two devouring who
+11:37 we about to get it because we're gonna talk queen tomorrow we're gonna talk queen sheba and the war you know israel on hijack
+11:45 right so sheba has been devouring for a long time these hijacks queen tamar all are queen shout out to all the
+
+## Chapter 6: Decoding Hebrew terminology (11:53)
+11:53 queens all the lady dragons on the wall you know what i'm saying lady de bora in there you know what i'm saying dizzle fitty what it do
+12:03 queen esther my naggy [ __ ] i ain't talking east ah
+12:12 man lady andros lady miriam you know lady hannah i'm talking our
+12:20 queens devouring okay okay what's the ba what's that ba
+12:29 we always talk about that mem sauce love to yosef look out for us you know we're talking that ma'am the water
+12:37 chaos mighty blood put it all together you got mama
+12:46 you got a smooth lake or you got a chaotic you know uh super tidal wave you know what i'm saying i mean you choose my naga it's
+12:55 gonna be mighty it's all in the blood it's all in the mud it's all in the red ruddy
+13:04 that man is that water we got that water flow what's the ba ba
+13:13 family house so shiba shiba house Sign in
+13:22 house that is sharp house that is pressing house that is eaten you know house uh of two
+13:30 who's the two husband and wife we're talking david and sheba are we just talking about that devouring
+13:37 house the house that devours the hijack
+13:42 shiba or we talking about the seven
+13:58 man all right so look at all these comparisons that this author daniel lowe is making in the forbidden histories of america
+
+## Chapter 7: Forbidden histories of America (14:06)
+14:06 anduin of the welsh king arthur's camelot now called uh kalelus
+14:16 the land of avalon and many others such as king solomon's minds in the land of over we're going to talk solomon
+14:23 we're talking sheba and moses is promised land where he sent scouts who brought back
+14:32 pomegranates or remind my naga as evidence of having found it
+14:41 why pomegranate we'll come back today all right all right so we talk sheba
+14:50 we're talking the daughter we're talking shambhala which is a pure land or a promised land
+15:00 and he got some more on some breakdowns of sheep in here that i really want to take my time with
+15:07 maybe next time you know i mean i love revisiting you know i'm saying the beauty of our queens
+15:16 because we would just you know we'll be nowhere without our aquas he did
+15:29 i know he has another section on sheba around here we go there we go here we go look at these beautiful
+15:38 kawam we're talking that red ruddy that red reddy brown these are on the
+15:45 paintings they're saying in india in the caves of ajanta or did they just pull these out the grand cane i mean i'll just you know
+15:52 i'll let you decide but here it says all right we got bad sheba beth
+16:00 shibo okay mother of solomon
+16:08 meaning daughter of the oh so a couple things there's two shebas you know some try to make him one person and try to make
+
+## Chapter 8: Solomon and his lineage (16:16)
+16:16 david into some some perverted king uh oh uh
+16:23 he married king they tried to say stuff like um david married his daughter that was
+16:32 sheba from his first wife sheba you know they try to go crazy like that but you know we know that it's a title
+16:41 shiba is also the name of a land uh the land of sheba you know i'm saying in many
+16:48 historical chronicles there's a land of sheba but we also know that shiba is is the promised land is the shambhala
+16:55 shabbalah shabbalah right so you got this king
+17:04 solomon returning from the land of opher all right and there's a visit from sheba
+17:11 now this sheba is not the same as david david sheba right that he murdered a man
+17:18 right he murdered uh uriah the hittite put him in the front line for no reason let him get devour to get this queen here their first child
+17:27 dies so there was immediate payback from hawaii he was out of cold he got that you know out of cold uh
+17:35 payback you know what i'm saying and then he was you know back into being you know i'm saying in good flow you knowSign in back to that water
+17:43 back to that man but he had to go through what he went through the kingdom was divided he lost his son absalom so he really lost two children
+17:51 two sons by murdering that man to get sheba he lost two bonds at least you know what
+17:59 i'm saying so um he paid his due was he perfect nah did he pay his due yeah he paid a heavy a heavyweight
+18:07 heavyweight that crowd you know what i'm saying heavyweight you know i'm saying that that violation
+18:14 of the murder right so after that you know came to beru so
+18:22 you got sheba daughter of the oath or covenant or daughter of seven these are all translations
+18:30 of this shiba you got bathsheba again with david and then you got
+18:36 solomon and his wife sheba two different shebas wearing that title as this queen as this
+18:44 queen of the land you know i'm saying daughter of the oath of the covenant which is why we're talking
+18:51 shem bala daughter of the seven the oath right on the seventh day you rest the covenant
+19:00 genesis 10 and seven the queen of sheba shebo oath covenant or seven is not
+19:08 of ethiopian origins and all likelihood was not even from the continent in which israel is found today right
+19:18 so this author is right on it in certain things yeah i'm saying because nah it has nothing to do with africa
+19:26 it has everything to do with uh america my naga if so she was from
+19:34 india which one which india daniel lowe do you care to go a little
+19:40 further and talk india superior next to florida right next to florida
+19:47 right next to mexico right next to china where are we my knocking where are you right now
+19:56 let's go man we popping off we popping off man because we're about to get into this king david flow from this author's perspective this deborah
+
+## Chapter 9: Interpreting historical figures (20:04)
+20:04 m harris you know what i'm saying but you know this is a good background here and you got all these links and i'm
+20:12 gonna leave all these links in the drop drop chatter chat chat chatter so if you want to press the links before the press to pack
+20:20 just go up in the drop chatter password is one two three four i just don't want to leave a lot of stuff on youtube these days you know what i'm saying so
+20:28 let them take that extra step man let them come into the drop chat man but if you want if you want the lanes come up in the drop chatter man
+20:36 all right i'm gonna put them right there in the chatter box where's the chatter box man yeah shout out to everybody you know
+20:44 dropping that drop in chatter box man i really do appreciate you sister aya uh t-l-e-t-t
+20:51 hill love you benches love that joy world yeah yeah yeah you'll be hearing a lot more about joy world we building
+20:58 we building our fence 500 cold keeping nagas let's all put up at least ten dollars five hundred kokee pinagas
+21:06 and let's build a supreme fence for joy world allow why let's go man dizzy what it do
+21:14 shabbat shalom a lot of felony just coming here check in you know let us know man that that mim is flowing man dragon child a lot
+21:22 man everyone dropping that drop in the drop you see all these links i've been dropping i mean so y'all come get the legs Sign in
+21:30 they're dropping for you in the drop chatter i'm just talking david we just talking david let's go
+21:40 all right so the queen of sheba shebo oath covenant or seven is not of ethiopian origins and in all likelihood
+21:49 was not even from the continent in which israel was found today if so she was from india but i suspect
+21:58 she was of a distant land with ties to india like india superior
+22:09 ties to india let's go and likely a descendant of shem
+22:17 with sheba possibly being a shortened version or an intended misnomer of shema
+22:24 bala child or children of shem
+22:30 [Music]
+22:34 and he puts the hindu on it because you know there seems to be this connection in
+
+## Chapter 10: The morality of King David (22:40)
+22:40 india you know where they still rocking sheba in the caves
+22:48 we on president john 66 so we know that you know presta is the emperor of the three
+22:54 indians right which one would this one fall under which one which asia which
+23:02 india because we know where we at so now that we know where we at we can look at the rest of the earth plane and
+23:10 say well where are you who are you once you know who you are you can look at everybody else and say
+23:17 well who the hell is you and they say uh they start tucking away right
+23:26 okay so that's just a little drop on sheba you know what i'm saying let's let's jump into this flow
+23:34 right here the queen of sheba legend literature and lore by deborah m culture harris and again you know
+23:41 let's let's see what kind of gems we could pull out of this king david was a willful and passionate
+23:48 man who had to own what he wanted even if it meant killing a woman's husband so he could marry her so
+23:56 obviously they want to pay david in this you know uh you know just soak them in in this in this tragedy you know i'm saying soak
+24:04 them in this transgression let's go despite david's weakness and sin god loves this man shepherd warrior musician songwriter
+24:13 more than any other solomon was the son of king david and bathsheba
+24:23 okay who was the widow of uriah the hittite a loyal soldier of the king
+24:30 bathsheba became pregnant during an adulterous affair with david while her husband was on a military campaign when attempts failed to make it
+24:39 appear that aria was the father of the child david resorted to having uriah killed
+24:47 so that he could take her as his own wife in a fit of passion and brutality david made
+24:54 uriah deliver his own death war and this is from samuel 11 in the
+25:02 morning david wrote a letter to joab and sent it by the hand of ariah in the
+25:09 letter he wrote set ariah in the forefront of the hardest fighting and then draw back from him that he may
+25:16 be struck down and die and as joab was besieging the city he assigned uriah to the place where he
+25:23 knew there were valiant men and the man of the city came out and fought with joab and some of the servants of david
+25:30 servants of david and among the people fell uriah the hit type was slain also so you know perhaps david said well i'm Sign in
+25:39 not going to personally kill him maybe i can get away with making a move like that obviously the blood is on his hands
+25:47 and he paid for right after david had uriah murdered he
+25:54 married bathsheba but the first son of their affair died she later gave birth to solemn
+26:04 so solomon ends up being the richest wisest king compared to buddha and everything else but he comes
+26:12 out of you know i'm saying this i mean you know violation right you know
+26:19 i'm saying he comes out of this situation where you know there was a a a tragic you know i'm saying murderous
+26:28 violation on david's behalf um but solomon didn't have to pay for that
+26:35 you know i'm saying solomon's older brother had to pay for that being the first son
+26:41 uh their first son as well as you have absalom you know who ended up going to war with david while the kingdom was being divided
+26:49 and so many others died you know i'm saying because of that um you know he was shamed and all these things you know i mean so
+26:57 he had to bear that you know i mean even um when you look at the lineage of old
+27:04 david we got killian
+27:17 killian son of david also known as daniel even though in the book of daniel they're not going to tell
+27:26 you that daniel is the second son of david which is why he's being kidnapped but it's also why
+27:34 he was put up you know by uh who was it nebuchadnezzar you know what i'm saying as his number one guy
+27:42 but let's go kill him also known as daniel second son of king david so you know just david wasn't perfect
+27:50 he wasn't a sinless man but rabbi isaac said that some
+27:58 question whether abigail was pregnant through david or her first husband nabal therefore hawa arranged that killian would
+28:06 resemble david so daniel resembled david quite a bit to prove that he was david's bond
+28:14 which is again why he was so favored in this um you know babylonian captivity it is
+28:21 possible that the name killian which can be translated perfection of the father
+28:29 is referred to or cause of that legend now how many sinless men were there again
+28:36 how many sinless men ask a christian how many sinless men were they only gonna think about one story one story of a man without sin
+28:45 right yeah that's hijack city let's talk about real sinless men that
+28:53 kept the cold no power before their power you dig uh you gotta kill it
+28:59 right so this is david's second son with his third wife abigail
+
+## Chapter 11: Typology and phantoms (29:08)
+29:08 so david's bond is a sinless man who else you got benjamin from the 12
+29:16 tribes alright you got jesse
+29:22 who's jesse you're shy meaning king or
+29:30 hawaii's gift jesse which is
+29:40 seems like where they're getting a lot of this jesus all you got to do is uh switch the sc and the e
+29:47 into an e s let's go e shot right and he's a sinless man Sign in
+29:54 he's a man without saying and all you gotta do is switch around these two letters here and you get a another so-called story
+30:03 man those are called phantoms duplications yourself septum told you that's typology man
+30:11 a figure described in the bible as the father of david right so david's
+30:20 father jesse is a sinless man along with his son so you see that this frequency is
+30:28 surrounding david whether or not he chose up in the situation with uriah obviously not but it's in him to choose up which is
+30:36 why hawaii believes in them and trust in them you know i'm saying it's in the david to choose up doesn't mean that they're not gonna you
+30:45 know say have a moment that they ain't ktc you know i mean whether it's this or that or that or this but
+30:53 that's the frequency we're talking about that's what that's the magnetism we're talking about man we talk choosing up and you know getting back into the 432
+31:02 to the nine spiral so this sinless frequency this
+31:10 perfection you know is is is in the loins of david literally his father literally son and david comforted bathsheba his
+31:20 wife and went in unto her and lay with her and bear a son and called his name solomon and hawaii loved him
+31:29 even though he came out of a treacherous situation you know what i'm saying um hawaii
+31:36 you know what i'm saying gave nothing but baroque to salima right now you got bathsheba that was the most powerful woman in the kingdom and
+
+## Chapter 12: Deification of past rulers (31:45)
+31:45 after that the king's death she held the exalted title of queen mother
+31:53 this is where i believe that when the israelites went off specifically the aquas in this case
+32:00 and started baking raisin cakes and we got all that connection with the queen mother of heaven and sheba they literally started deifying just
+32:09 like the hijack deified us you know i'm saying we also had you know those groups that were deifying david and deifying sheba you know i'm
+32:18 saying the queen mother baking cakes of the queen mother whether they're doing that you know i'm saying um to
+32:26 her specifically or just some type of spirit of this you know it doesn't matter you know what i'm saying but this is where you see that they went off this became
+32:34 what they call the ish star and all this stuff in egypt which you know i think it's just phantoms and reflections of some something real something that
+32:43 started innocent and beautiful and pure you know i'm saying when you talk about queens like sheba you know i mean you're talking
+32:52 about the the high amazon queens you're talking about a high level my naga of of of a priesthood when
+33:00 you talk about our queens you know what i'm saying so it's it's not just some male priesthood it it's it's a priesthood that is a balance
+33:09 with our aquas and our ox we always had a balance man it wasn't what they made it you know what i'm saying so we give honors to
+33:18 aquas you know i'm saying we give that voice and that stage and that ayap to our aquas you know i'm saying it you know it's all in order with hawaii
+33:26 i'm saying so bathsheba was the most powerful woman in the kingdom and after the king's death she held the
+33:34 exalted title of queen mother she was involved in court intrigues and worked to ensure her son solomon's succession Sign in
+33:43 ancient israelite kingship like the pharaohs in egypt emphasized to emphasize the divine connection between the king and god
+33:52 solomon was considered son of yahweh you know son of hawa like the pharaoh solomon and other kings
+34:00 of israel's word of israel were legitimate ties by a formal anointing ceremony but were not considered as
+34:07 actually divine so how did they get deified it appears that
+34:14 antiquity as they created it deify our actual people and just like yourself breaks down with the caesar's messiah
+34:23 you know what i'm saying don't turn us into saints even though they don't like us they'll turn us into saints even though we die
+34:31 fighting them they'll say yeah you know i respect him you're saying such and such we'll worship you
+34:38 sick [ __ ] sick bastards man so deifying us is what the hijack do
+34:45 because they ain't got nothing real man they ain't got no real mam sauce
+34:52 hijack ain't got no mem sauce my knives so they gotta get it from us so
+35:00 you know watch this particular spin and we're going to get some nuggets out of this but this is when you go this is when you know one of those authors is going to try to go crazy just
+35:09 to defame you know what i'm saying or you know degradate the character you know i'm saying if king david is too
+35:16 oh queen shiva was his uh mother and daughter i don't was his daughter and his wife like he married his
+35:25 he married his daughter named sheba they're gonna get into that because they can't find a connection of it being a title and not
+35:33 just one person although they're going to separate the title of tamar you know very easily but they can't do
+35:40 that with sheba for some reason so let's read this you know piece but focus on the queen tomorrow because this is
+
+## Chapter 13: Theories of Solomon's identity (35:46)
+35:46 very very interesting enough religious scholars and archaeologists have highly debated the very existence
+35:54 of king solomon ralph ellis proposes a novel theory remember we're just talking theories god
+36:04 these are varied theories on solomon's lineage and identity so don't take none of this you know as some you know it's so fact
+36:12 though you know what i'm saying we're just talking a few theories and here's one of these theories
+36:23 all right so religious scholars and archaeologists whoever they may be have debated
+36:29 the existence of king solomon now this guy named ralph ellis this jabroni right he proposes a novel theory that may
+36:38 solve the problem of researchers claims that solomon never lived because they claimed there is no evidence to prove his existence
+36:47 ellis writes that the title queen of sheba title and so they're gonna say it's a title but let's see what they take
+36:56 and solomon's mother bathsheba that she was named are the same she was both daughter and wife to king david
+37:04 come on man i mean where they do that in how can you admit it's a title
+37:11 but you can't you can't have a queen sheba as solomon's
+37:18 wife and a queen sheep as david's wife you can't separate that and see that david married a sheba
+37:26 and solomon married a sheba just like you could say that that queen married a david and that queen married a david
+37:35 doesn't mean that's her son you know what i'm saying like that's that's a lot of hogwash but let's keep going man according Sign in to ellis bash she
+37:42 was a firm name was maka tamar ii now this is very this is the spot
+37:51 right here that i want to focus on man this is where we make our stand right here drop this let's go man hey drive nation y'all out
+37:59 there man everybody good how y'all really how y'all really really man talk to me man how you really really
+38:07 right right right you know what i mean but it's all good though right it's all good yeah i mean because you're gonna have a plan
+38:14 because you ktc you'll get through it i know it's been rough i know it's been you know all that man but
+38:21 we're here to continue to you know magnetize my noggins you know pop off my nagas you know saying take your mind off of
+38:30 you know i mean just all that low vibration and just you know raise your frequency so so you could see clearly and think clearly you know what i mean and this
+38:38 investigation is not just some um you know something we do in our spare time but we we're actually looking for that
+
+## Chapter 14: The fountain of youth quest (38:46)
+38:46 watermelon you know what i'm saying we're actually looking for that wall
+38:55 yeah i mean like you can't you can't talk press the john without talking that fountain
+39:04 and i want to re-read some of that found the youth drop that we did you know from the very top did a black man discover to find the youth
+39:11 i mean because it just let you know how much they've been searching for the fountain of you for the water you know what i'm saying so
+39:20 you gotta you gotta believe that the creator has given you living water and that this water's been hidden from
+39:27 you and that you don't have to be under no death spell to make no deal with the devil that you gotta die when you got living water
+39:34 living water right beneath your feet bone you just have a limited
+39:43 your perception you think it's unreachable you think it's unattainable that's your problem not ours we drop
+39:51 nation we got that wall all right so queen of sheba which again
+39:59 daniel lowe breaks down into daughter of the oath right the covenant
+40:10 so does it make sense that this daughter representing the covenant is david's daughter and his
+40:18 wife come on man come on man you talking
+40:25 and now you you're talking [ __ ] you did we ain't talking moab you know what i'm saying
+40:33 no disrespect we ain't trying to bring moab into this but when we talk king david moab is going to keep coming up because he's against this
+40:41 this uh this this frequency that wants to turn us into um
+40:50 non-remembrance right davis against the frequency that wants to erase or not when you talk moab you're talking lot in
+41:00 the mind right and you're talking this um incest that popped off you know what i mean so they're now projecting this on what king david and now he got to be
+41:08 with this sheba but this shiba gotta be his daughter and it gotta be his wife come on man where they do that at
+41:15 nothing to back it up ain't we cold keepers what what what do we say against bear Sign in
+41:24 and false witness by now what else are you gonna give us to back up this relationship
+41:32 or are you just gonna move on and talk about some other stuff i think he's just gonna move on and talk about some other stuff you know but
+41:39 i'll leave a link if you find some greater evidence you know i'm saying let us know man but other than that queen sheba is a title
+41:47 we are talking the covenant the daughter of the oath
+
+## Chapter 15: Connecting Queen Tamar (41:56)
+41:56 hey man
+42:05 we're talking shambhala shambhala
+42:10 we're talking central and south america
+42:17 we're talking the land of opher i'm talking to queens
+42:29 talking the cons the land of promise the land of purity
+42:38 yeah so we see clearly what does this author see
+42:47 this author sees a connection between sheba and queen tamar you're going to see how important
+42:56 this connection is i mean this is really this is really that nugget you know i'm saying right here
+43:02 and she became second chief wife of king david and was solomon's
+43:10 mother right because the original sheba
+43:18 who had solomon yeah that's his mother okay so queen tamar
+43:25 is solomon's mother she was david's daughter by her namesake mother
+43:33 maka tamar the first
+43:42 so you got david back it up
+43:51 queen of sheba solomon's mother bathsheba is maka tomorrow ii
+43:58 who is the daughter this author is saying of
+44:06 david and the first tomorrow y'all follow this i mean help me out y'all you know what i'm saying
+44:14 let's do this again i'm just i want to do my best to see clearly the perspective of this author
+44:22 queen tomorrow ii who is bathsheba that marries david
+44:33 so this bathsheba that marries david is the daughter of david and
+44:41 another sheba so if you're gonna compare this to
+44:49 biblical history i mean look hey i'm in it for the truth and for facts you know i'm saying when we first started this king david
+44:58 investigation we didn't know or or this president john investigation this is before we really comprehended hosea three hosea
+45:07 three searched for hawaii and david came about i wanna say almost halfway through our press to john's when we realized
+45:15 we've been doing this the whole time searching for our creator which is ktc keeping our code and king david
+45:26 so if you go back in our original presta jobs we're asking is is procedure hijack is he not a hijack
+
+## Chapter 16: Chronological reconstruction (45:34)
+45:34 is he genghis khan we threw all this stuff out there because we trying to figure it out then we got Sign in
+45:41 hot on the trail and then we started getting more of that of that water that mem sauce
+45:51 right now we hot on your trail right we used to be like we on your ass present i got too much respect for the
+45:59 president now to say that i'm just going to say we hot on your trail preston chuck cause you know i got that water i got
+46:06 that man sauce but to these hijacks we all your ass we on your neck bone
+46:15 so follow follow this author let's just get their perspective so we can at least say that we see what they're saying whether or not
+46:23 we agree with it is something different but queen tamar ii is bathsheba
+46:30 right who was married to uriah the hittite and she's actually david's daughter so
+46:40 david was looking at his daughter like hey i need come on man come on um that won't make no sense
+46:49 if it's david's daughter wouldn't she naturally just be around him like when she be at all the parties
+46:57 when they have a conversation face to face anyway like why would he have to do all that mischief just to get you know what i'm saying the
+47:06 attention of his own bod like that doesn't make no sense she'll be in the same house the same flow
+47:15 it wouldn't be no mystery but what is with this tamarind sheba
+47:23 connection he says she became his second chief wife
+47:30 of king david and was solomon's mother all right she was david's daughter by her namesake
+47:38 maka tamar the first who disappeared after the death of king david
+47:50 he said he's just jumping around a little bit too much for me man because now okay so what i mean
+47:58 you're saying that even with moab you know what i'm saying even with mohamed
+48:05 with the incest of of lot and the mind and all that they said they had to do that because if
+48:13 they didn't do that they couldn't have no air whatever the case is david is already married
+48:19 admittedly by this author to bathsheba or if if she's the daughter of the first
+48:28 uh tamar you know then he's he's already married to the original sheba so when did david marry sheba in the
+48:37 script after he killed uriel and the whole
+48:44 thing right that would line up and say if you're following this author's suggestion and you're trying to tie it in you know
+48:53 to the script then that would suggest that david who was already married to sheba's
+49:02 mama then killed the man to get the daughter of sheba who's also his
+49:10 daughter i mean that [ __ ] just don't make no no not another sense when you're talking king david who has about 300 wives and
+49:19 700 conquer minds or something crazy you know what i'm saying like all the women he got he got to kill a
+49:25 man to get his daughter
+49:33 queen sheba or bathsheba who is queen tomorrow second this author saying became second wife of
+49:42 david all right and that this next sheba
+49:49 who's the daughter of the first sheba was solomon's mother and she was david's
+49:57 daughter i mean this is why i got to do this with jaw-drop nation i don't do this if i was doing this by myself man i would have Sign in threw this laptop by now
+50:06 you know [ __ ] it's cray-cray but i just want to bring this in and draw some connections and to show y'all what other authors are digging on around
+50:14 king david and instead of just telling you the real drop yeah i'm saying they gotta muddy it up and try to muddy up king david like some
+50:22 super incest [ __ ] you know what i'm saying when he oh i got a beautiful i already got a beautiful queen
+50:30 but then i need i can't even say it like so you know what i'm saying i need the daughter
+50:37 of me and my beautiful queen and then now that becomes solomon's mom she was david's daughter by our name say
+50:44 all right who disappeared after king king david's death so the first tomorrow right because bathsheba who david killed
+
+## Chapter 17: Analyzing royal successions (50:52)
+50:52 uriel or uriah for this is tomorrow the second so
+51:00 her mama disappeared after david died
+51:14 okay but according to the script as david is dying
+51:22 sheba is you know i'm saying making sure that solomon is going to be up next right but according to this that would be
+51:31 tomorrow first not tomorrow the second are they both around while he's died
+51:39 so queen tamar the first disappeared after king david died
+51:45 and queen tamar the second stuck around they were they were both there he was
+51:52 married to both of them which one had solomon then tomorrow the second i guess he i guess they're saying that
+52:00 tomorrow the second so tomorrow first didn't have so david was married to a sheba but they didn't have solomon
+52:08 and then he got married to another sheba or tamar and then they had solomon
+52:15 give me some i you know you got to line this up you gotta line that up with something you know very substantial but
+52:22 this author he's just gonna keep going man but it is at least some drop around this maka
+52:30 tomorrow for us to dig on you know what i'm saying she was david's daughter by the namesake who disappeared after king david
+52:37 she had strong genetic material links to the priest kings of thieves now according to the elijah project
+52:46 thieves is sheba sheba is thieves it's the same name it's the same title thieves and sheeps sheba
+52:54 ellis proposes that it was maka tamar ii who later returned to visit her son in jerusalem
+53:03 huh are they now suggesting that solomon was
+53:12 visited by his mom god late now they now they got more insects right
+53:20 so this now the sheba that visits solomon was his mama and now he married his mom now she marries come on
+53:28 man these are some sick twisted basses man i'm just jumping into some of this you know i'm saying just because we're in 66
+53:36 i think we're ready for to approach you know necromancy at his highest form unlucky you know they'll do anything to destroy
+53:45 khan david you know and you'll see why you talking to preston who later or who disappeared after the
+53:54 king king david's death she had genetic material links to the priests kings of thieves all right queen tamar later visited her son in
+54:01 jerusalem the arabian name for sheba balki's balakis you see how they're trying to put the bails in right bay a lot Sign in
+54:09 lady of biblio's biblio's bible uh oh she was the female counterpart of the phoenician god bear here we go
+54:18 here we go this is where they wanted to take us the whole time they dropped some queen tamar drop and then they want to take
+54:25 sheba you know just like the other authors into the shivas you know goddess of destruction now we got the female counterpart of bear
+54:34 man well i'll be so which came first
+54:43 the real uberu the real ship or this uh bail phantoms and duplications and
+54:50 them stealing your ma'am sauce them still in the water manager just like china and china's
+55:00 history they had to create antiquity they had to create gods they had to create a history they had to create all this stuff you had it naturally
+55:07 they're duplicating you and then we're trying to think that the bible came all the way later and all this stuff when it's actually rooted in the indigenous truth you just got to
+55:16 know how to you know perceive you got to know how to uh you know dodge the hijack and get the water
+55:27 all right all right so she was now in the all right so now she's the equivalent of astarte and ishtar right well we kind of connect with the
+55:36 theory that ishtar and all that stuff you know i'm saying became the duplicates and the phantoms of the
+55:44 real thing she's not following it it's following her
+55:52 so we have it the other way around but the connection is still there and then this is who they're uh you know
+56:01 bacon their queen you know mother heaven cakes the raisin cakes you know what i'm saying to this is you know what i'm saying which is
+56:09 the same easter situation this is the the easter this is all that right so but it's based on a real
+56:18 person in your lineage man a real khalifa and you know we we've
+56:26 been surfing the wave you know i'm saying on the sheba lilith flow first woman of creation
+56:35 and if she was the first woman of creation my naga as a title or as a person then yeah you see that
+56:44 they're probably getting their uh false deities they're deifying the first woman of creation
+56:52 as the female counterpart of behalf yeah ancient sumerian gods right
+57:03 but the biblical texts say that the queen of sheba visited king solomon not king david so how does this new theory solve the
+57:11 puzzle remember it's just a theory i shouldn't get so excited it's just a theory all right let's go
+57:18 the simple answer to this problem is that makar tamar
+57:31 the queen of sheba was not only the wife of king david but also the young
+57:37 mother of king solomon man or queen tamar the first
+57:46 is the original bathsheba with david with uh yeah with king david and then
+57:53 solomon you know perhaps is you know i'm saying either um you know another queen
+58:00 under the title you know i'm saying of a sheba you know i'm saying or you know you're talking about
+58:07 you know whatever descendant you know what i'm saying but you ain't talking to the same person not when you just admitted
+58:16 that this one she but has a mother who's also sheba yadda yadda so you at least admitted that they were Sign in
+58:24 too different to mars so why does david have to be why does david's wife
+58:34 have to be the same you know i'm saying uh wife of solomon later on you know what i mean all is all right
+58:42 it's just a theory try say it with me it's just a thing that's why i'm doing this with you it is a puzzle
+58:49 so that's why i guess we're you know caught in the crosshairs of a puzzle you know what i'm saying and the simple answer to this here's his
+58:56 simple solution makamar baptist but queen of sheba not only the wife of king david but also the mother
+59:04 of solomon she may be retired to upper egypt after the death she may have retired to upper egypt after the death of king solomon
+59:12 why oh because they want to connect her to egypt you know that's the only reason right she may have right we're just talking
+59:20 theories um she disappears from biblical record at this point but when she later visited her famous
+59:28 son she was now the king now the king of all israel and lower egypt or the khan khan she was still
+59:38 just like tamar you know i'm saying she became khan for a while too you know i mean she was still known by her previous
+59:45 formal title of the queen of sheba this would explain the great wealth and status that the biblical texts have
+59:53 attached to the monarch she was after all both the king's mother and the widow of the most powerful of
+1:00:00 all monarchs in that era king david all right all right so
+1:00:06 we got through all that to really focus around this queen tomorrow all right so
+
+## Chapter 18: Global historical events (1:00:14)
+1:00:14 let's flow over here this is out of uh
+1:00:24 yeah yeah about the secret burial place of queen tomorrow
+1:00:32 holy queen tomorrow the great uh i'm not to say that pesky eyed men dru
+1:00:39 i mean you know you see the drop go in the drop chatter let's go so they're talking about the final resting place of queen
+1:00:47 tomorrow let's just belly flop in here and pick it oh yeah yeah yeah hijack city man hijack city man
+1:00:56 belly flop down here we go
+1:01:13 all right all right all right whereas in georgia there is a dawn like any woman tamara
+1:01:21 managed to recover from emotional wounds and she is trying for the first time to find happiness in marriage
+1:01:28 who became of who became her new chosen one so i'm belly flopping in here we're back
+1:01:36 in that georgian dynasty i just jumped into it but uh yeah you know i'm just connecting all this stuff in history right this world history
+1:01:44 the tamar era okay all right just remember tamar
+1:01:52 sheba right tomorrow sheba okay let's go the tomorrow era is a time when the
+1:01:59 bloody dawn is taking over the world in the east and the steeps of mongolia temujin plotting his future empire becoming
+1:02:08 genghis khan just put it together tamar sheba
+1:02:17 tamar sheba at the same time this david tamar david
+1:02:25 sheba business is happening genghis khan is plotting something right just like the presta john genghis khan
+1:02:32 connection genghis khan is plotting something during this king david flow and in our recar 1202 Sign in
+1:02:41 it popped off genghis khan goes to war with preston john and you know what's happening right here it's happening right here in
+1:02:49 what they call tangu where's tangu right here t-a-n-g-u-t
+1:02:56 so look up a book called the swords of the east talks about a war with genghis khan and presta john right here in tangu
+1:03:04 when 1202 let's go so tomorrow air is popping off right
+1:03:14 tomorrow sheba let's go genghis khan is popping off at the same time okay the third crusade is raging in the
+1:03:24 west and the formidable saladin having defeated the knights of europe at lake tiberias enters
+1:03:30 jerusalem jerusalem is being hijacked let's see jerusalem's being hijacked
+1:03:39 genghis khan is invading kangaskhan is invading jerusalem
+1:03:50 america the covenant the oath and the north in the de nipier state
+1:04:00 steeps the north gorge ceviche prince had just made his unfortunate campaign and one of the
+1:04:07 brilliant contemporaries added the word about igor's campaign russia i just kept talking about igor and russia
+1:04:16 don't separate this stuff man you know who the roots are by now
+1:04:23 this is all happening they're presenting this stuff at separate events separate times on
+1:04:30 separate da da da da but this is all happening at the same
+1:04:38 time in world history the tamar areas genghis khan is blah blah blah blah
+1:04:45 the third crusade is this is 1202 this is 1200s
+1:04:54 ages my naga forbidden history of america man
+1:05:01 and when you talk about the ruses we already made it very clear
+1:05:09 when we talk to ruses right when i talk with russia
+1:05:18 don't separate it my noggin because we're just talking you
+1:05:26 and we're just talking the lost tribes of israel identity
+
+## Chapter 19: Decoding royal nomenclature (1:05:34)
+1:05:34 so when jerusalem is being invaded and then all this rush roost roof stuff yeah you could think about russia today
+1:05:42 but i need you to think about the asia you're in india superior
+1:05:50 the real russia the real asia my naga the real india
+1:06:00 it's all connected it's all happening all right
+1:06:09 so tamar maka tamar queen of sheba
+1:06:16 tomorrow makkah tomorrow
+1:06:30 she
+1:06:41 bathsheba's a firm name was my car tomorrow right
+1:06:49 let's go whereas in georgia there's a dog like any woman tamar managed to recover from emotional
+1:06:57 wounds and she is trying for the second time to find happiness in marriage who becomes her new chosen one this was a person
+1:07:05 familiar to her from early childhood and his name was david Sign in
+1:07:20 tamar bathsheba king david king david
+1:07:27 tamar bathsheba forget all their other theories and all their who's a daughter and none of that [ __ ] makes sense
+1:07:36 solomon married a sheba david married a sheba
+1:07:42 the sheba david mary does not have to be his daughter you know why because sheba
+1:07:51 she could be the daughter of a whole nother david monaghan because david is not the first david
+1:07:59 this is a title it's the title of prestas in a title a title of shebas
+1:08:08 not necessarily all you know in the same exact family or house you know i'm saying these
+1:08:15 this is a a kingdom my not this is a heritage this is a house
+1:08:27 any royal you know what i'm saying akwa you know is is you know on the royal level given that title of
+1:08:36 [ __ ] but any royal naga you know what i'm saying in the house or the lineage of a david is a david
+1:08:44 or a solomon all right so focus on bathsheba
+1:08:51 or sheba tamar and david and as we tell this story in an extra
+1:08:58 biblical you know sense you know we surfing the wave we're emptying our cups at the same time and we're seeing that this same story
+1:09:08 that we are getting in the script that they want to twist over here but we see it clearly queen of sheba
+1:09:19 solomon's mother king david
+1:09:29 david's son solomon sheba's son solomon
+1:09:36 khan all right so this is a lineage a flow you know i'm saying that uh
+1:09:44 you know many of these authors you know they they is like to you know scramble things up because they know that you're not going to look too
+1:09:51 much into it and if you're looking for an agenda to you know saying degradate the character you know i'm saying
+1:09:58 of uh our priesthood you know i'm saying our our noble image is the same way they've
+1:10:06 been doing it this has been the same propaganda you know i mean but when we pull this out of our magic hat
+
+## Chapter 20: Genealogical detective work (1:10:16)
+1:10:16 yeah i mean this is not the recon they expect us to be connected they don't expect us to go from their little book here talking about their
+1:10:24 theories and us getting that queen tomorrow issue and bring that right over into the
+1:10:32 braggington georgia dynasty that wasn't their intention that's called wave surfing you know that that's called getting the
+1:10:40 babies out the bathwater was the babies sheba
+1:10:46 tamar david that's the babies let's go
+1:10:54 tamar managed to recover all right uh-huh this was a person familiar from her early childhood his name was
+1:11:02 david he's the son of the oscetian king you know we'll we'll go back until seti
+1:11:09 you know what i'm saying and you know it's all going to connect the essential king these are the presidents it's the same
+1:11:16 thing you know i mean as the islands the islands the georgians you know what i'm saying but the bragging tonys the bracket dads you
+1:11:25 know all these different names for him david son of the city and king like tomorrow was Sign in
+1:11:33 brought up by aunt rusada now you're going to see rusev pop up you know quite a bit now my wave
+1:11:43 surfers already know you know i'm saying that we've been digging on a lot of these connections
+1:11:49 with this uh lady rusadan and look look let's see let's see
+1:11:57 this is lady hannah right jewish queen of tahoma they say same time period as the tamar situation
+1:12:04 right she's the wife of david okay
+1:12:15 let me do it like this
+1:12:25 a separate searching genie just keep the other one in mind now we're just looking at david sauce right estimated before 1302
+1:12:34 this appears to be this david uh that was married to this
+1:12:40 tomorrow but let's see let's see he's the son of roger here roger chola
+1:12:49 the second or presta john brother of solemn
+1:12:54 let's check out sally mine
+1:13:04 all right so he's the husband of lavonna limbaugh queen of robotic and money sidenote
+1:13:11 that great link we had the elijah project that had all that david sausslin dropped hi amazon queen hey all praise of war i
+1:13:19 printed some of that stuff out but man i went to check out that allow you project man
+1:13:26 you already know y'all now the permissions denied it looked like you ain't been invited over here yadda yadda man so
+1:13:36 you know uh yeah you know that's why we print this stuff
+1:13:43 out that's why we print this stuff out so this is the brother of hannah right
+1:13:51 so this is when we got to the canals and said that hana is kanan and you got to choose your canon
+1:13:59 of limbaugh queen of talmus now look when i put in
+
+## Chapter 21: The Georgian-David connection (1:14:12)
+1:14:12 rusev you get the rules of time braga tioni bracket
+1:14:26 this is a later daughter or later rusadan in the same house there's another lady russell down and see if we can find it
+1:14:34 right quick mmm this one looks a lot closer to the
+1:14:42 real around the same time period this is almost eleven hundreds ex-wife of david the fourth king of
+1:14:51 georgia uh-huh uh-huh
+1:14:59 hey man i can't make this stuff up man so she is the mother of dimitri the first king of georgia
+1:15:07 qatar irena of georgia prince george of georgia and prince
+1:15:14 tamar daughter of david the fourth
+1:15:21 so she's the mother of prince tamar who's the daughter of david iv because she was married to david the fourth
+1:15:29 right and is this david the fourth the same as
+1:15:37 david sauceland let's click on it this is how you wave serve my noggins because they got
+1:15:45 everything out here for us you know i'm saying we just gotta dig on it so this david the fourth is the king of
+1:15:54 georgia david braggington
+1:16:04 now he's the father of all right yeah prince tomorrow got that Sign in
+1:16:13 son of georgie the second
+1:16:21 so that's why this david and george title kind of go hand in hand and that's why i think genghis khan was also connecting himself to the george title
+1:16:28 and when you have these king george's later we keep saying that these original georges were not hijacked but that they've hijacked the george
+1:16:37 title just like the david tyler ex-husband of rooster die right right right right right
+1:16:46 oh we put are we because once we put once we connect this with the biblical you know what i'm saying story then we
+1:16:53 really can crunch our teeth a little so you know sink our teeth a little deeper into a timeline you know sink our teeth a little deeper
+1:17:01 into chronology my knight is so we digging on this in real time hey all right so this rooster die let's
+
+## Chapter 22: Timeline mapping (1:17:10)
+1:17:10 let's let's see where we got rooster down from us let's back it up let's back it up back it up so queen tomorrow remember
+1:17:19 remember queen sheba is my car tomorrow so tomorrow is she
+1:17:28 okay all right then she connected so this tamar and david are now a thing now they're together okay
+1:17:37 he's the son of seti and king we're gonna dig on that like tamar was brought up by aunt
+1:17:44 russoda aunt rusadan brought up
+1:17:50 david and tamar okay okay let's let's go back
+1:18:01 so this david king of georgia it's the husband of russia done so she wouldn't be
+1:18:09 as i okay okay let's go back to rooster die
+1:18:16 right she's the mother of tamar so our saddam
+1:18:24 would be bringing her up because that would be tamar's mother right
+1:18:31 tamar was brought up by rusada
+1:18:39 russodan is the mother of tomorrow right
+1:18:48 daughter of david the fourth however
+1:18:59 this tomorrow her husband is daughter of david the fourth mother wife
+1:19:10 of all right all right so now this might be another name
+1:19:19 for a david you know what i'm saying and you know they're persian or you know whatever language this this shy language you know i'm
+1:19:27 saying but remember we're talking about this babylonian exilor
+1:19:33 so would this be more of a persian name for another david if we're talking the
+1:19:41 same tomorrow right that mary david that is david's wife okay okay i mean
+1:19:50 all right all right so this man who [ __ ] manu cheer m-a-n-u-t-c-h-e-h-r
+1:19:58 the third shaw shavon but he's popping around the same exact time as exilar
+
+## Chapter 23: Succession and marriage (1:20:16)
+1:20:16 davey now rusadar brought up david
+1:20:26 i guess like an ah Sign in
+1:20:34 now that russo don is married to a david now wouldn't it make sense that
+1:20:42 this rusada and this david also have children that carry the
+1:20:49 david title because she's married to david the four
+1:21:02 and she has queen tamar from that okay let me see what these others names are
+1:21:11 all right you got a george you got another roof to die ah you got a princess rooster down of georgia now this might be the only
+1:21:20 all right now we're getting warm so this roof saddam is the mother of another roosevelt okay
+1:21:27 okay okay okay okay we're getting hotter man who's the
+1:21:35 mother of another david who is david salson
+1:21:41 dave okay okay all right
+1:21:49 you see this happen in real time right all right all right so this is don
+1:21:57 is the sister she's the sister of prince george and princess tamar
+1:22:07 of david the fourth right she's also a daughter of david the fourth this roof should die
+1:22:16 okay now this russodon now marries david saussler
+1:22:25 right now check this out
+1:22:29 check this out let's go back to salsa
+1:22:46 all right david sauce now
+1:22:56 his mother is rusada right remember aunt russodon brought up little david
+1:23:05 right okay all right and this
+1:23:13 david his mother is rusadan
+1:23:26 princess rooseve but princess rusadan is the daughter of another rule sudan
+1:23:34 right who's the mother of queen tamar or
+1:23:44 princess tamar that's what i'm talking about especially when they talk sheba's and david
+1:23:53 his daughter is a sheba he must be married to his dog rusadan is a title sheba is a title
+1:24:01 khalifa is a title you know what i'm saying so you can spend that with anybody in that case if you don't want to pay attention to the title
+
+## Chapter 24: Unraveling titles (1:24:08)
+1:24:08 you know what i'm saying but you know rusadan or aunt rusadan here
+1:24:18 is a very important piece because this is letting you know that it's not just one rooster you know what i'm
+1:24:26 saying and that this connection with tamar and david is very very interesting because not only is
+1:24:34 queen tamar or sheba right sheba bathsheba right
+1:24:42 not only is sheba the daughter of rusadan
+1:24:54 but the same rusada is the mother of princess
+1:25:06 let's see was it tomorrow let's go back
+1:25:13 i gotta take oh yeah yeah i gotta click on others i'm gonna click on others right when i click on others Sign in
+1:25:22 all right we got princess roosevelt popping up all right so you gotta you gotta search man so tamar
+1:25:29 and princess roosevelt are sisters they are daughters of rooster don they say of armenia okay but all these are queens all these are
+1:25:38 aquas you dig so now when you dig on princess russell dawn that's another russia die whose mother is also rusada you did
+1:25:47 and she is the daughter also of queen of david the four and rusev died
+1:25:55 and she had but she married she's the wife of
+
+## Chapter 25: Prester John identified (1:26:03)
+1:26:03 jadarra right right and david braggington
+1:26:11 so you know whether she was widowed right widow widow widow little widow the same way that they were
+1:26:21 talking about with this tomorrow situation you know i'm saying when you
+1:26:28 will get more of the story but you realize that she was married and then she got widowed and then she you know remarried into the david flow right so
+1:26:36 she became happy after she remarried into the david flow all right so let's click on
+1:26:48 which one was it uh princess tamar no princess russell died
+1:26:57 all right princess russell died she's the mother of another david
+1:27:04 king consort of georgia let's click on this david sauce this is why we gotta approach it with a
+1:27:13 dragon flutter perspective impress the giant installment 66.
+1:27:22 hawaii now what is this davis lawson sauce
+1:27:32 gonna have to do with this david sauce hmm would you venture to say it's the
+1:27:41 same david sauce and this time they got his date way more accurate right we got 12th
+1:27:50 century all day here right this this is leading up to this genghis khan situation
+1:27:56 1202 invasion right genghis khan invades america invades
+1:28:04 king david preston john but which david which david got invaded you know i'm saying
+1:28:11 was it this david or was it his pops because he's the son of
+1:28:17 king of the islands chaturang wow so that david sauceland
+1:28:25 is this jataron son who would also be a david
+1:28:36 this david sauceland is the son of who
+1:28:42 raja hiraja chola ii or jataran jataron jatara
+1:28:51 jadaron presterjah that water drop nation got that water
+1:29:01 who got the drop on the fountain of you car so presto john
+1:29:12 is jataron who's the father of david sauceland
+1:29:21 as well as the first he's the husband of lady hannah now this
+1:29:29 jedi run he's the husband of prince russo don of georgia oh man
+1:29:39 so what can we conclude from this cross reference my naga that prince ruseodan of georgia is
+1:29:47 lady hannah of babylon both of them are the wife of jodharan Sign in
+1:29:57 prestige and mothers of solemn
+1:30:05 back to the queen to mars khan okay lady hannah plays
+
+## Chapter 26: Tracing the Davidic lineage (1:30:12)
+1:30:12 heavy because she is rusada and rusidan has everything to do with the andrews
+1:30:20 or lady andrews my naga or russia right
+1:30:29 right right right
+1:30:34 okay and this prince princess rooseve who is
+1:30:44 lady hannah wife of jataron presto john this princess rusadan
+1:30:53 is the daughter of david the fourth so the daughter of david the fourth
+1:31:01 mary's presto john the daughter of david the fourth is lady hannah letting you know how deep
+1:31:10 these title davids go and that you can continue the lineage by tapping into this georgia dynasty
+1:31:17 situation is bragging tioni dynasty which is all judah my naga and is giving you a timeline
+1:31:27 when we talk president john we say which one you say genghis khan invaded uh press to john we hear that david fell that king david was killed which
+1:31:36 one david sausslin david iv which david
+1:31:45 that let you know how silly this joint is over here talking about uh the this king david bathsheba
+1:31:52 situation right because for you to say david's daughter was this and david's wife was this
+1:31:59 we're saying which one which david you're not specifying david the fourth david sauceland
+1:32:06 these are titles you can't be that reckless man when you talk david man you got to specify what you're talking
+1:32:14 about now this ruse lady hannah is ruse right
+1:32:25 she's the mother of who oh excuse me the sister of who princess tamar
+1:32:33 right and princess tamar also marries her and david too
+1:32:44 hmm
+1:32:52 but they have this persian name on here you think she would marry someone
+1:32:59 outside of her flow now lady hannah they don't even mention her sisters right so we can't even cross
+1:33:08 reference that on that side but we see what's going on here you know i'm saying tamar is the daughter of
+1:33:16 david the fourth
+1:33:24 david the fourth
+1:33:34 right okay okay okay david the fourth david four let's go
+1:33:42 back roger hirage at shoulder the second jedi
+1:33:51 who is the husband of rusev okay or lady hannah got it but that's princess
+1:33:58 russell who is the daughter of david the four okay
+1:34:07 also father has died solemn and hannah okay
+1:34:16 david the four you know i mean this is when you're getting this george title because he's the son of georgie
+1:34:23 the second now we're getting into that ocetia title and they just said that david was an Sign in
+1:34:32 asset in king kong
+1:34:34 [Music]
+1:34:37 the son of the assadian king so you know that the family is is very you know what i'm saying uh you know
+1:34:46 interconnected you know what i mean but it's a large family it's a kingdom you know what i'm saying these are royals right
+1:34:54 this is the uh you know israelite you know what i'm saying uh high level noggies you know especially the edge of larks
+1:35:01 you know during this babylonian captivity you're talking about the royals the nobles
+1:35:08 you know what i'm saying so all right
+
+## Chapter 27: Historical analysis and titles (1:35:16)
+1:35:16 so this son he's the son of brag bagrad the fourth i'm just going off of queen to mars pops right
+1:35:24 king david the four uh son of georgie the second son of back rod
+1:35:31 the fourth let's go you know let's just keep going for a psyche
+1:35:39 and he's the son of george the first so here we go the george's
+1:35:47 let's go and he's the son of brock rod king of georgia so you got the mcgraws and the georges mcgrath's in the georges
+1:35:56 son of gurgeon gurgaon or gurkha of iberia or a guard of carly
+1:36:04 let's go how how far they gonna give us son of king brag rod of iberia or
+1:36:12 e barrier son of zumbat of iberia take a look check out their tab
+1:36:21 son of ardanasi the first let's go uh oh uh oh
+1:36:28 son of prince david the first wow so we just kept going past
+1:36:36 queen to mars father king david the fourth you get another david this is why
+1:36:44 i'm asking this author here before you try to make you know david uh marry his daughter because this
+1:36:52 sheba had to marry a david and this she about to marry david you're talking about these tamar's which is also a title and you're talking about the david's
+1:37:00 like you know the davis and it's always been about these davids this is your
+1:37:07 amarican history man but they have it in all these you know saying uh all these twists and all these other patterns
+1:37:15 you know of something called a iberia but you're not going to connect iberia to cavaria are you to the keepers and the ebers
+1:37:26 the bronco tony of tao that's why they got the towel on the
+1:37:33 crest right the broccolini of towel oh my noggin right in your face bomb so son
+1:37:40 of prince david the first of eberry then you go back to the braggarts
+1:37:47 by greeds father of david the first i shot a shot
+1:37:58 another arden artana see husband and unnamed wife so they're not
+1:38:06 even telling you anymore the fathers at that point so they they stop us right here it's as far back as we get
+1:38:13 searching the david's on that line of things and all these are titles these are not names all these are titles and i'm saying so
+1:38:21 don't think we're talking names here but it's all about the title
+1:38:32 back to the david the four father of tomorrow all right Sign in
+1:38:41 or we're just talking father of sheba remember sheba tamar david bathsheba's name
+1:38:49 was maka tamar and that's why we're digging so so tough on the you know david's because he has everything to do with this
+1:38:57 tomorrow which has everything to do with sheep you know what i'm saying so again daughter of the oath daughter of the seven
+1:39:04 seven right seven cities of gold right land of promise
+1:39:12 children of shem the covenant the queen of the covenant
+
+## Chapter 28: The battle of Sham-Kor (1:39:20)
+1:39:20 let's go all right yeah
+1:39:29 yeah man so you know i'm just digging on this uh david flow with david salson over here
+1:39:38 and queen tomorrow and we could pick it up right here georgia was once again secure and in 1192
+1:39:47 tamar gave birth to the future george the fourth ah let's see let's see if we have that
+1:39:54 over here lining up in this genie doc let's get back on queen tomorrow
+1:40:07 does she have a son named georgie let's see half sister okay mother
+1:40:17 all right this one's going to give all the persian names all the persian names
+1:40:21 i need that other tomorrowland
+1:40:36 know they're not going to give us all the lady hannah's drive man that's just going to burst it wide open
+1:40:43 david solema let's go like this queen tomorrow
+1:40:52 see what else they give us man because they have you know multiple profiles so it's nice to cross-reference even if it's in a different title
+1:41:00 you know type of name just kind of look for around that timeline period see what you got
+1:41:09 you see how they put this one like you wouldn't even know this is tomorrow right but you can get a lot of drop out of it because it's matching the timeline
+1:41:18 daughter of gis gas adin cow son of sultan of rum or rusadan
+1:41:25 right so they're talking the same tamar and rusadan so this is you know i'm
+1:41:33 saying uh you know the og rusada
+1:41:39 queen of georgia wife of moo in aldine suleiman right
+1:41:50 of solomon is sheba this is why they trying to change up the hot sauce man
+1:41:58 but over here you got tamar queen of georgia wife of david right because you have another tomorrow
+1:42:08 because there's tomorrow one and there's tomorrow too which is why i do appreciate this link because at least it gives us that that this queen tomorrow ii and his
+1:42:16 queen tomorrow the first so we know there's multiple to mars
+1:42:32 tamar all right all right so she's the wife
+1:42:40 now what's the the real tamar is the wife of uh all right they got the persian title
+1:42:50 here i need to open up that other tomorrowland i need to get that other joint man
+1:42:58 i got another hannah link up here wife of david right right Sign in
+1:43:05 right let's keep that up for a second all right roger roger all right yeah let's do this one over here
+1:43:11 queen tomorrow let's get that again
+1:43:19 but this time let's click on this
+1:43:26 all right all right so this one has her listed as the wife
+1:43:34 of david salson kahn
+1:43:41 right here she's the wife of david right because that's what tomorrow is right
+1:43:49 you know i'm saying tomorrow you know who's her new chosen one and here comes david so we know that's rocking
+1:43:57 with the georgian history and the biblical history because we got a david sheba right because tamar
+
+## Chapter 29: Interpreting historical figures (1:44:16)
+1:44:16 got it
+1:44:25 okay now this tomorrow is married to david sauce
+1:44:33 this tamar is married to another name for david salt remember
+1:44:43 remember david is xlr during this you know babylonian you know what
+1:44:51 i'm saying uh situation right you got genghis khan coming in hot right so that's why we'll call it
+1:44:59 this captivity period because after getting his khan came in high you know all these uh royals got taken
+1:45:07 away right with genghis so this this became this daniel you know possibly daniel nebuchadnezzar flow happening all at the
+1:45:15 same time if you consider that this nebuchadnezzar whose name literally means nebo defend my
+1:45:23 boundaries nebo nebu connects our nebo mountain evo is weird
+1:45:29 right neebo defend my boundaries you know who could easily we surf the
+1:45:37 wave that nebuchadnezzar is a son of solomon
+1:45:45 i mean you know and lilith and sheba hmm we're just talking tamar
+1:45:54 just talking tomorrow so can we
+1:46:03 postulate in our investigation that this manufacture
+1:46:10 is the same since he's married to queen tomorrow or princess tomorrow who is the same daughter of david the fourth
+1:46:17 and this is the same situation here we go
+1:46:29 david the sauce and xlr
+1:46:33 oh yeah yeah yeah yeah
+1:46:42 so he's the son of roger roger and lady hannah who's also rushed to dog got it got it
+1:46:49 it doesn't say who he's married to on this one see that's why you got to get off all the different uh type of profiles
+1:46:56 all you gotta do is just match up the date you know what i'm saying you know that this is the son of jadarra right general
+1:47:04 same as the roger hit roger chilled lane right so let's go let's go quick let's go david sauce
+1:47:12 who's husband or who who's the husband of tomorrow you got this cat let's look at the time
+1:47:21 frame of david sauceland circa 1207 okay this is uh you know anywhere between
+1:47:30 10 32 and 11 52 or 1207 i don't know you know all right Sign in
+1:47:38 all right all right who's the husband of queen tamar this looks like another title of david sausan
+1:47:46 so man now if you recon this cat you hot on the trail of another david just just by recon in this crazy name
+1:47:55 you know what i'm saying all right then it's over here
+1:48:03 oh yeah there's another tamar or same tomorrow who would still be married to a david right
+1:48:11 so let's click on well she got a few names under her door
+1:48:21 who's this marin let's see what they give us over here with this cat
+1:48:31 mongol chancellor in the court of seljuk
+1:48:38 husband of gurkhouk hatune to ma moyin
+1:48:53 so this okay so this tamar you see they got him a little further back
+1:49:03 or this solomon would be married right to the other tomorrow right okay i'm just putting it together because you got two tomorrows right you got it
+1:49:12 you got it tomorrow that's with solomon and tomorrow that's with david
+1:49:22 tamara later revisits her son in jerusalem or you know we're just talking about her husband yeah i mean they're just trying to make it all one person man
+1:49:31 but sally ma got you gotcha so tomorrow solomon tomorrow david tomorrow sally ma
+1:49:39 this is david david sauceland is the son of jataron or oppressed a giant
+1:49:47 who is also the husband
+1:49:57 there's the other david sauce and we had
+1:50:07 let's go back this way
+
+## Chapter 30: Final chronological review (1:50:18)
+1:50:18 uh-huh okay okay
+1:50:28 i keep that keep that i'll pull it up over here
+1:50:32 i don't want to get confused
+1:50:58 all right of this david sauce david sauce it's the same oh yeah
+1:51:12 okay let's say one so this david sauceling and the original one you know what i mean so this jataron king of the islands and that's when we
+1:51:20 got to start looking at the islands and the old sets and all that stuff so now that we just went through the whole georgia flow you know what i'm saying
+1:51:28 that's tomorrow's dad king george the four king david the four which took us to the georgies and then back to the davids
+1:51:36 now this jataron is the same as the you know saying raja raja chola jataron
+1:51:42 same situation that we just add up
+1:51:52 all right i want to keep this guy up because i do want to recon i do want to recon his name too you know
+1:51:59 we just surfing away so you got the jataron of the allens all
+1:52:09 right then you got the uh you know
+1:52:16 sauceland then you got the ex-lark david saucel in
+1:52:28 babylon in georgia right the same georgia title who's the son of none other than presta john Sign in
+1:52:37 the pantheon which is why we gotta connect the pantheon in the chola flow you know what i'm saying which will do you know reconnect to
+1:52:48 david sauceland of babylon it's the same as this who's also the son of jedirah right
+1:52:57 chaturang let's make sure we got it you know connected
+1:53:05 all the way right jataron let's go so we connected the kings we connected to queens i
+1:53:12 mean we're we're getting more of a connection right so his his son is
+1:53:19 david sauce who marries his own tamar or what they would call a lady hannah
+1:53:26 or lady russo so whether you're talking sheba whether you're talking you know this
+1:53:34 tamar flow or this russo downflow you're seeing this sheba you know what i'm saying david connection you know i'm
+1:53:42 saying writing our facebook over and over again in the same general as the king of the islands
+1:53:53 the same jedi presta john is also the king of the
+1:54:01 england so when they say that david has an oscetian father let's go back on this link here that david is the son
+1:54:11 of the osetian king right all right keep that in mind with this tamar business davis the son of the ascetian king
+1:54:20 jataron jatara right this time called king of the islands god
+1:54:29 you gotcha husband of rusada
+1:54:43 so now because we've jumped into another profile the same person you know i'm saying we can surf the wave a little further back
+1:54:52 then we could have over here i'm just teaching you how to recon in real time this is how we've been doing it to my new wave surface especially
+1:55:00 yeah i mean because this chaturang who's his daddy who's his daddy they don't tell you who his daddy is they just say he's his husband and lady hannah father
+1:55:08 solomon bang bang bang solomon right solomon right
+1:55:17 sally ma she's the wife of soliman tomorrow right because tamar
+1:55:25 is sheba we got sheba and salima right but they're calling him a mongol
+1:55:33 chancellor come home man hey we cracking the code
+1:55:41 in real time so all right king of the islands right this is professor john jadaron
+1:55:48 right father of general is a ton
+1:55:57 of the islands so whereas here we don't know who jataron's daddy is or preston john's daddy is on this side
+1:56:06 they give us more right so now we've got king of the islands this atom and who's
+1:56:13 his daddy they give us more oh yeah his daddy is uh oh
+1:56:20 david bragata and then we just surfed away with all the bro bagrets and bagrets and all that
+1:56:28 stuff when we were looking up uh you know queen tamar david the fourth his dad his dad were all braggart
+1:56:35 bracket braggett bagger right but preston john also connects to the same
+1:56:42 baggage back back backwards which is what we're getting from this braggart teeny dynasty in this kingdom of georgia
+1:56:50 which is a kingdom of the prestas so whether you're looking at it from the queen side or the king side where we're looking at it Sign in
+1:56:58 we're getting still in the same family of israelites
+1:57:04 of royals of titles your titles monogamy the ruses right
+1:57:13 let's go so this david brackentoon is the grandfather of president john general
+1:57:22 who's the son of another david man this is president john 66 in your
+1:57:30 facebook so now the great grandfather of president john
+1:57:37 is also a king david man who's the son of demetrius of anucopia
+1:57:46 who's the son of george the first king of georgia dodger hijacked and
+1:57:53 alder of elainey so these are the hijack free georges these aren't the later georges on
+1:58:01 the genghis khan hijacked george's these are the earlier israelite you know i'm saying
+1:58:09 george's my knock you know what i'm saying this is all your family son of george the first
+1:58:18 man come on son of bagrid the third back to the bagrants
+1:58:28 son of king gurgaon all right i mean all back to the same flow son of king bagrid
+1:58:37 so this is just like surfing the wave in the david uh the fourth floor king somebody of iberia back to the iberia oh
+1:58:45 back to these look at this yeah we we back to the towel right the background tony of tao
+1:58:54 this is his brother huh i can't make this stuff
+1:59:03 up man where's my hebrew char with my hebrew chart i'm talking tao my naga
+1:59:10 the cross the towel you see the same town you see the same towel right
+1:59:23 how we doing man how we doing how we doing man how we really it's about time for dismount y'all good we're about two
+1:59:30 hours in let's go we just get started it's preston john 66 man
+1:59:36 all right we got tau we got time we got the bag right it's all about the time got
+1:59:44 it got it okay all right son of king our dars
+1:59:52 last time they didn't let us get too far past this prince david so you know this is where we were last time
+2:00:00 and we know they're gonna cut us off a little after that so okay okay okay back to david sauce
+2:00:09 so we served away with david sauceland we hit the same genealogy basically as when we surfed
+2:00:16 the wave with queen tomorrow's dad you know what i'm saying and got this uh david the fourth flow all right so just good to know it's just
+2:00:25 good to know let's keep going so georgia was once again secure 1192
+2:00:35 tamar gave birth to the future george the four to celebrate david sausslin
+2:00:43 launched two military campaigns capturing the city of bardavi that's what i want to look at um one
+2:00:51 more time let's go to this one here
+2:00:58 all right so he's a the husband of tamar father okay so ladies yeah they're using
+2:01:06 all the persian names still ah i'm just looking for the george in their
+2:01:14 flow but let's go let's go okay so david popped off two military campaigns
+2:01:22 king david the old capital of albania and the eastern caucuses as rome in response to khalif and baghdad
+2:01:30 declared a jihad of all muslims against georgia so you see it's the same as in the script with the Sign in
+2:01:37 moabite israel flow right more and more war popping off
+2:01:46 yuri was defeated by georgia duke 1193 and thereafter vanishes from the historical record the main muslim army
+2:01:53 under nasrat al-din abu baker faced off against david sauceland at the battle of
+2:02:02 sham core 1195 so again which david went to war against
+2:02:10 uh genghis khan i mean was it uh you know president john roger here roger choles
+2:02:19 roger roger presto john was it this david whose great grandfather is even a david
+2:02:27 or was it his son right david sauce
+2:02:38 which david
+2:02:47 let's see let's get it from over here
+2:03:03 so think about all that and think about you know what i'm saying that's why i'm trying to cross-reference all this especially when you have these muslims against georgia and then you got
+2:03:12 this genghis khan against king david scenario and don't separate it as different things you know what i mean uh it could all be all one thing you
+2:03:20 know what i'm saying yuri was defeated by george and duke 1193 all right the main muslim army under
+2:03:29 nasrat al-din abu bakr faced off against david sauceland at the battle of sham
+2:03:36 core all right these are all areas of recon for us
+2:03:42 battle of sean core hey what if you hey oh man let's let's just might be
+2:03:51 something that might be nothing man you know us man you you know how we do but you know what if you cross reference bottle of sean battle of sean
+2:04:00 core with this crazy title over here man i'm just gonna throw it out there and again it might be something
+2:04:07 and it might be nothing i'm literally just fishing for gold
+
+## Chapter 31: Reflections on historical research (2:04:15)
+2:04:15 fishing for gold let's go man let's go let's go oh man
+2:04:23 okay okay you got some wikileaks pop up uh man i wanna yeah yeah definitely
+2:04:31 gotta include this title okay we oh
+2:04:39 i mean this is how i play all day you know i'm saying now you playing my game now you playing my game
+2:04:46 i started deleting things one by one you know trying to get some hard hits around here man
+2:04:55 hmm all right what if i take out this title
+2:05:03 oh i don't want to get distracted you know it's just going to take me to it's going
+2:05:08 to take me back to it
+2:05:20 hold up hold up i just took oh i took that out oh okay it's
+2:05:27 connecting me to the other thing gotcha
+2:05:48 okay okay okay i mean i can dig it i could dig
+2:05:58 i mean i you know it's just looking at the battle of sham core you know it's going to lead to some more
+2:06:06 dry and even if you just use this title maybe you know i'm saying cross-reference it
+2:06:14 with it maybe they don't use that whole title over here man oh yeah yeah yeah we already got that so Sign in
+2:06:25 let's just keep it like that and keep it like that we'll take out
+2:06:32 that
+2:06:35 we'll do it like that
+2:06:46 [Music]
+2:06:56 hmm
+2:07:01 [Applause]
+2:07:03 so we just cross reference whoever this guy is here which we we are so insistent the husband of queen
+2:07:11 tamar it's the same david sauce you know what i'm saying and by cross referencing over here in real time in front of
+2:07:20 all my nagas you know what i'm saying we cross reference it with this battle of sham core
+2:07:27 and this david saw some connections but we didn't use david sauceland nor did they give us this shot title we don't have no shot title over
+2:07:36 here but here we have a shah of chervon title right
+2:07:48 so they just took us to regular old wiki and we see this sharwan shah
+2:07:56 title same as here except it's spelled with a wah instead of a
+2:08:03 was the shah of shervan here we have the shah sherwin right
+2:08:11 shot charvancha
+2:08:22 and basically we want to see if they take us into this battle
+2:08:33 what they call it the battle of shamka all right so what's this got to do with
+2:08:41 sean cool subject rule georgia rule
+2:08:52 all right right to the davis
+2:09:01 right to this guy charvin shah manushi the great
+2:09:10 okay okay
+2:09:20 tomorrow the gray yeah we we belly flopping i mean who who's looking up this even on
+2:09:27 wiki you know what i'm saying and where's this sham court situation
+2:09:37 cool yeah i gotta come through this nice and
+2:09:44 slow man so they gave us all this david sausandra
+2:09:51 okay battle of dig door dig gory
+2:09:59 uh-huh all right y'all you know i'm just
+2:10:12 getting excited man it's digging on this stuff man you know i mean this is your history man but it's just hitting and all these
+
+## Chapter 32: Returning to core prophecies (2:10:19)
+2:10:19 other ah there we go battle of sham core all right okay okay okay
+2:10:27 all right it's getting good it's getting good and you got another demetrius and we see this name popping up a lot and the
+2:10:35 chronology all right it's getting good let's let's keep this right here let's get this right here all right
+2:10:44 okay and again we're just digging on char von shaw and the connection because you know i don't know if they're gonna Sign tell in us here
+2:10:52 maybe later when they talk about david salzlin but we're just getting this title from someone who is
+2:11:02 the husband of princess tamar the daughter of david the fourth and the husband of princess tamar
+2:11:11 you know we got in the previous links you know i'm
+2:11:16 saying that that is david sauce
+2:11:24 on this link it would say uh lady hannah i know he's a son of lady
+2:11:30 anna he doesn't even have his uh his wife on this one so that's why you gotta dig on different ones you know i mean same thing same day
+2:11:40 all right david sausan over here he's the husband of queen tomorrow so all right same queen tomorrow man queen
+2:11:47 of georgia all right you know all right son of president husband of queen tamar
+2:11:57 they're marrying high amazon queens right they're marrying the high the high royal queens you know what i'm saying so
+2:12:04 this husband of tomorrow's david sauceland but this husband of tomorrow is what they're calling this man of chair
+2:12:10 she who is charvin shah and when we cross reference to charvin shah just because we got in this
+2:12:18 world history.org link on queen tamar that the main muslim army under this nasrat
+2:12:26 character faced off against david salseland at the battle of sham core and i said i wonder if we can cross-reference the
+2:12:35 battle of sharp core instead of with david sauceland but with this title of david sauced and charvin
+2:12:42 shaw and they just took us to a wikileak that's doing just that letting us know
+2:12:52 that this is david right but just quickly you know since we
+2:13:01 found it and it's so much more defined you just see how you can cross-reference this stuff and you can start digging on short books on all this stuff and all that you know
+2:13:09 i mean so you could take it a step further my noggin you know i'm just leaning to the water
+2:13:17 i i set the water drop next you got the water all right so let's see how they
+2:13:24 connected over here this charon okay okay okay okay
+2:13:33 in the beginning of the 12th century charvan attracted the attention of his expanding georgian neighbors who on several occasions raided its
+2:13:41 territory shavon were in a position where imposition of power shifting between georgia and
+2:13:48 seljuki states and 1112 david the fourth of georgia right this is queen tamar's dad
+2:13:56 and prince russodan's dad so david iv gave his daughter to mar
+2:14:05 in marriage to son of charvan shah afridoom
+2:14:14 manon share the third yeah and how will we know that this
+2:14:23 modern share is david salseland unless we dug on it man unless we knew
+2:14:31 that the husband of tamar and some separate substantiating recon is david sauce
+2:14:41 well they're gonna tie in themselves so i'm just interested to see if they tie me as the same person or somebody else you know what i'm saying but he didn't just give his daughter to
+2:14:50 anybody he gave his daughter to the son of roger here roger chola jataron presto
+2:14:59 john david salsa son of press the child so that david the fourth Sign in
+2:15:09 gave his daughter and marriage to the president or the son of the president
+2:15:16 let's go for the dismay 11 12 david the fourth gave his daughter
+2:15:26 in marriage to the son shara fansha afrida
+2:15:33 oh so they said the son of shrivancha
+2:15:40 charvan shah afridan who is manuscript so they're saying that manu shares father ah which matches up
+2:15:50 here is afridan ooh jenny's on point today genie is on point today
+2:15:59 my naga this is president john 66
+2:16:07 this is president john 66 we just found another link into the lineage of press to john
+2:16:14 because this is the father of manushi manushir the third
+2:16:21 shah all right who is the husband of tamar right which is david sausalin
+2:16:31 right who's the husband of tomorrow you search him differently over here you're the same david sausan
+2:16:41 whose father is preston john which means that this manuscript his father afrodad
+
+## Chapter 33: Summary of research and intent (2:16:49)
+2:16:49 must still be the same jadaron presta john different titles but they're calling him afridong
+2:16:57 the martyr now when we start digging on these shots
+2:17:06 it must be another title like the khan khan right right and you can start going
+2:17:13 deeper into the shah dynasty which is the same dynasty of david's my naga but now you can recon
+2:17:22 in real time man in the timeline man okay okay let's get a little more of
+2:17:30 this it's getting too good aphrodisiac
+2:17:38 lost many cattle castles including kabbalah so kabbalah
+2:17:46 i thought that was just the the secret you know uh science and and you know mystery all that
+2:17:54 is it really a city all right so he lost it to david the
+2:18:05 fourth of georgia in 1117 11 20. after the death of aphrodine the first who was murdered in the battle of
+2:18:13 dirt pint the throne in siobhan passed to his son madame shear 1120 man of [ __ ] a third was under the
+2:18:21 influence of his wife georgian princess tamar and maintain pro-georgian orientation
+2:18:29 after decisive victory of the battle of digory manushir rejected to pay tribute to
+2:18:36 el de degoozies depriving from the tributes and the amount of forty thousand daenerys dinars
+2:18:44 the seljuki sultan mahmud directed to shervan at the beginning of 1123 captured
+2:18:50 shah maki and took shah as hostage contrary to manu shares betrayal
+2:19:00 all right 11 23 in june david iv attacked and defeated sold sultan again
+2:19:08 and captured the cities and fortresses of shamaki
+2:19:17 david the four all right so i'm just going to go back here
+2:19:25 okay okay so this xlr david sausslin will be
+2:19:33 considered david the six now these are just you know hereditary titles doesn't necessarily mean that one is the father of Sign in the other
+2:19:41 you know what i'm saying it can go different ways but okay okay i just want to follow along with the david flow so that's david the six this is david the
+2:19:50 fourth or acquainted tomorrow's five after her husband's death or let's back
+2:19:57 it up man who chair man who cheer restored his power his own power upon david's death in 11 25.
+2:20:07 so madam chair who is also david sausan whose father is jadaron president okay
+2:20:17 uh restored his power after the death of david iv which is his future queen's husband his
+2:20:25 father-in-law basically but all them are still from the house of david's wearing the david titles you dig so death in 11
+2:20:33 25 started friendly relationship relations with his brother-in-law demetrius after his her husband's death tomorrow found herself involved in a power struggle
+2:20:41 among her sons favoring the younger who joined her in an attempt to unite chervon with georgia
+2:20:51 power struggle between her sons was that remind you of the david's right david's sons
+2:20:59 georgia with the help of kipcock mercenaries manushir's older son aka akatan
+2:21:06 the first occitan the first uh was able to secure support of el doogie zedes
+2:21:14 okay okay and azerbaijan jean winning the contest for the throne and forcing tomorrow and his younger brother
+2:21:23 into flight to georgia so this is some of the backstory i mean look plenty of recon points here
+2:21:32 you know i'm saying tomorrow the great you know i'm saying was really rocking heavily early 1990s the georgian
+2:21:40 government under tomorrow the great began to interfere in the affairs of el doji
+2:21:47 el diazites and charvan shah's aiding rivalry local princes and reducing charvin
+2:21:54 to a tributary state the el dujeed atabeg abu bakir attempted to stem the georgian advance
+2:22:01 but suffered a defeat at the hands of david sauceland at the battle of sham cole
+2:22:20 cocker so it's just interesting how they just throw it now that david
+2:22:26 sausalin is in this battle of sharp core
+2:22:37 yeah i mean when this whole thing is you know dealing with these charvin shots so again all these are titles right so
+2:22:44 david salson is a charvan shot which is exactly why we have multiple
+2:22:52 you know i'm saying connections you know back to queen tomorrow this is the daddy
+2:23:01 this is the sun who's the husband of queen tomorrow
+2:23:13 hi hi hi my name i you know i'm saying we're just talking about our story our story in real time let's just
+2:23:21 you know get some of this man you know i really wanted to touch on uh man a whole lot man but you know how we do
+2:23:29 look out for preston john 67 deuteronomy 28 you know i'm saying um
+2:23:36 so much of this this awareness that we're in you know i'm saying it has to do with a simple covenant a simple code
+2:23:45 now you in cold verse one you know if you if you shall listen unto the voice of our creator to observe
+2:23:54 to do all his commandments which i command you this day you want to be ktc
+2:24:00 that hawaii your power will set you high above all nations on the earth and all
+2:24:10 this peru shall come into you and overtake you baruch shall you be in the city but rookshaw you be in the field manager
+2:24:19 you're a baruch everywhere you get it right verse 15. it shall come to pass if you would not hearken you don't want to Sign in
+2:24:28 listen you don't want to ktc you don't want to observe the code then all this uh all this hardship all
+2:24:37 this curses shall happen right and you can follow all that and connect it to you the captivity
+2:24:46 you know being brought back into egypt and ships manager back into bondage back in
+2:24:54 to bondage by the way whereof i said unto you you shall see no more i told you you weren't gonna see it again
+2:25:00 because you're gonna be ktc but here we go again you shall sell yourselves to your enemies for
+2:25:09 slaves and can't nobody buy you out of that can't nobody redeem you man you got a ktc only hawaii could save you
+2:25:19 because you didn't want to listen but if you only listen menage you would be the head and not the tale
+2:25:27 right you'll be fruitful in the land
+2:25:35 deuteronomy 28 is letting us know the blueprint to the takedown
+2:25:43 and the takedown has us swimming around in muddy waters and you know what i'm saying love to the aqua abi yeah you know we're going to
+2:25:50 dig on some of these muddy waters and we're gonna dig on some of this pure water at the same time you know for the dismount man but you
+
+## Chapter 34: Tepui and ancient geography (2:25:58)
+2:25:58 know what i mean it's for us it's it's reality season we we we jose three you know what i'm
+2:26:06 saying when we we got this inspiration all praise hawaii again halfway through our press to john flow so we
+2:26:15 have put in hundreds of hours before we even knew why we were searching for president
+2:26:25 verse 4 the children of israel so i sit solitary many days without a king so we're talking about all these kings all these queens all
+2:26:33 these kinds even tamar at one point was called a king or a car
+2:26:41 and exilar we're talking sheba right
+2:26:49 so as we digging on queen tamar and her daddy and all this stuff you talking about sheba and her daddy right because
+2:26:56 tamar is sheba sheba affirm
+2:27:03 name was makatamar so we're talking about lady sheba
+2:27:11 we're talking about a lady ruse
+2:27:19 even dig on some of this uh
+2:27:24 sham core drop
+2:27:32 george iii
+2:27:33 [Music]
+2:27:35 afghanistan 1173 afghanistan uh the first came to the aid of his father george iii by putting down the revolt of
+2:27:43 prince demna pakistan rain saw raids of ruse
+2:27:50 right we're talking kev roos we're talking the roost right with 73 ships 1174.
+2:27:57 remember the ships of soliman manager now connected with sylvanas told texas now connected with the tote tags
+2:28:05 now you're gonna see your recon in your history your story unfolding man we seen it all happen in real time
+2:28:14 i'll say a three it's been a long time man before before you connected with all this royalty my night before you know whoSign in you
+2:28:22 are why they trying to put you in africa put you over here and put you over there when you're already in the promised land
+2:28:31 without a prince without sacrifice pillar without effort or terraphim afterwards shall the children of israel
+2:28:38 return and when you return you ktc you keep the code by what seeking hawaii
+2:28:47 and you see kawaba keeping the code then what my naga you get on president john 67 right
+2:28:55 here we come and you see david
+2:29:03 ezekiel 37 ezekiel 34. we're talking about prince forever kind forever shepherd
+2:29:11 forever one shepherd two cross sticks in his hand that's your towel my naga that's your hebrew town
+2:29:19 i said i said that's your hebrew tab and you shall come trembling with respect to your creator
+2:29:28 and his goodness in the what end of day so we're talking future not your past we're not digging on history
+2:29:35 but they're on your future this is prophecy end of days you seek your creator
+2:29:42 and david right here in your facebook we didn't even know this until
+2:29:50 halfway through our investigation to this point hawaii had us ktc and seeking dawi
+2:29:57 ktc and see king dawi ktc and seeking die we allow one
+2:30:07 you know what i mean so yeah you know we talking raja here roger chola yeah i'm sad which means of course of
+2:30:15 course for 67 we're gonna have to you know dig back down on them cholas man you know what i'm saying
+2:30:24 hey love to the bro man we've had a special team of reconnaissance from day one you know i'm saying one of them
+2:30:32 you know what i'm saying has been a d the truth seeking you know what i'm saying so ah a d we still got so much drop
+2:30:40 in the archives digging on preston john prince chaturang bragging tune right the bragging the brat
+2:30:48 the bad grits right the braggart tony dynasties the georgians and you know we're going to connect a lot of this color thunder shoulder the
+2:30:56 thirds you know what i'm saying and all this all this cholera dropped the panty and dropped the cholas the panties
+2:31:03 the java chateau ramens look all this is connected with the superior india i know it sounds like some
+2:31:11 india stuff and do stuff but we're talking about the actual hindu
+2:31:18 india in a while so it's all happening you know we're definitely going to connect that
+2:31:26 we got a lot more links up here yeah i'm saying get back in that kalelus flow i really want to dig on amram
+2:31:35 uh i think there's a special connection as well with the makir and amram flow as well that's the most shape flow
+2:31:42 uh you know all that you know what i'm saying connect that with the book of the beginnings my naga you know that gerald massa flow love the parkour
+2:31:51 [Music]
+2:31:53 back into that kidzokudo you know i'm saying talking about that hawaii ma you know they got their mythology
+2:32:00 egyptian mythology shu and anhar but we got moses and joshua conducting their people with the solar
+2:32:08 orb around the circle of signs well you know they're conducting their people in the code you dig overcoming the opposing powers
+2:32:16 postulated by the early man so in the toll tech mythology hawaii or hawaii
+2:32:25 like topo zane remember that drop top was in kalelus you know back to this Sign in
+2:32:33 quiz of coda flow kids of color conducted their people through the pilgrimages and wanderings recorded
+2:32:40 in their picture writings hawamak like moses man we're talking the toltec story in real time the tall tech
+2:32:48 reality hawaii mock izmo wrote the code of laws and conducted the civil government
+2:32:56 kitsako in relation to hawamak plays the part of joshua when kids are quoted began to
+2:33:04 give the laws instead of hawaii mock he sent the crier to the top of the mountain of outcry whose voice could be heard for 300 miles
+2:33:12 around joshua follows moses as the leader of israel instructs the people to go up against jericho his mountain of
+2:33:20 outcry and his cellar with a shout that ought to be heard at an equal distance and it was loud enough to make the walls
+2:33:26 fall flat the old red land oahu to la palin was the name of the original home in the
+2:33:36 north from which the toltec migrated their
+2:33:43 leader gets to go to war road marked with crosses or we're talking the tile right this signal identifies him as the one
+2:33:52 who crosses gets a call to attain the land of promise joshua led his people to the land
+2:34:00 flowing milk milking honey right yeah my noggin so when we connect you know i'm saying
+2:34:09 this book at the beginning you know i'm saying you know back to this you know i'm wrong
+2:34:19 you start to see a lot you start to see a lot of the mirror images you know i'm saying you start to connect this miriam
+2:34:27 with mary right in the new testament he started to connect with joshua with the son of mariam hmm
+2:34:37 i'm gonna let y'all dig on him man i'm gonna let y'all dig on this joe king you know what i'm saying we're going
+2:34:45 look i'm just going to have some fun in 67 we're just going to go we're going to go right there you know what i'm saying and uh tie these things together a little more
+2:34:53 again with the chaturang flow oh man i'm not even gonna reveal this link yet man this is this one got too much in it and this
+2:35:00 this this joseph link got too much in it to uh just play with y'all like i got too much respect for y'all to even pull that one up man
+2:35:10 i do want to surf the wave uh if not in 67 you know a little later wrong on this caleb flow you know joshua and
+2:35:18 caleb knowing that this is egypt you know this whole flow i want to connect this uh possibility of
+2:35:26 anubis and caleb having a correlation you know what i'm saying you know why
+2:35:32 did anubis have so much drop how much drive was caleb giving you know being so chosen you know what i'm saying and uh
+2:35:42 you know whose dog is it anyway whose dog is it anyway
+2:35:48 you know that's all uh all happening for is menahga but you know just know where you at just know your way
+2:35:56 you know what i'm saying and we're gonna let our foot off the neck of this uh moxie man i'ma come back and talk you know i'm saying um
+2:36:05 just a little higher kentose you know what i'm saying in another drop as well you know i'm just giving you some previews you know
+2:36:13 because this is supposed to be this whole uh you know who who this moxie has you checking in with you know what i'm
+2:36:22 saying so you you better know you checking in with apollo you know what i'm saying yeah my nagging hey love to aqua
+2:36:30 abiya you know uh they got us in muddy waters in hijack city Sign in
+2:36:38 they got us in some muddy waters what do you know about aquamation let's
+2:36:45 get a few minutes of this this is uh hey prepare yourselves this is just letting you know what the bowels of hijack city looks like
+2:36:54 and uh this is why you know you search for a while you ktc you dig let's go
+2:37:04 love to uh woodward love to woodward man and just remember man fair using your caboose bone you know we're doing some
+2:37:11 criticism comments you know teaching scholarships recon you know i mean love the woodwork man let's
+2:37:19 hey this is craig craig my nuggets so
+2:37:21 get ready
+2:37:39 for this man it's like a triple dismount right here you know what folks
+2:37:48 i'm really getting sick and tired of immorality that has affected so many people today
+2:37:56 it is horrendous the amount of atrocities that people have committed i really have to question
+2:38:03 the position of the average person no more guessing we've all seen the title of this presentation
+2:38:11 do you know what aquamation is how about bio cremation how about
+2:38:18 flameless cremation resonation water cremation how about dumping
+2:38:26 liquefied human bodies down the sewer heard of that one you know
+2:38:34 there are famous horror writers who try to come up with stuff that doesn't even come close to
+2:38:41 the horrors of reality who what why there is no science you can explain to
+2:38:49 me to get me to understand or go along with such a thing there are some things that are
+2:38:57 just sacred we have very few of those things left today god dawg that water gets filtered and
+2:39:05 treated back into our pipes and the leftover sludge gets sold as a fertilizer
+2:39:12 yuck wow you wonder who's getting showered on you today old jackson died at the age of 78
+2:39:22 and he is now all over everybody welcome to the age of madness
+2:39:37 yeah my naga you know we talk about that moving water you know what i'm saying and this is the length they go
+2:39:44 to hijack the water you know this is why that primary memflow that yourself was kicking on is so important this is why we ktc you know this is let
+2:39:53 you know what you're dealing with you know this is why you're searching for that con david you know what i'm saying because we need our water back
+2:40:00 and we need our shepherd we purge this disease this sickness so take a look at this
+2:40:09 wisconsin state senate approves water cremation for human use bill allows dead bodies to
+2:40:17 be dissolved with lye poured into the sewer the proposal opposed by wisconsin's five catholic bishops
+2:40:25 human use so they know not only are they dumping it in the water supply but they're gonna use it right
+2:40:34 for their tap water for their shower water for their garden water they're using humans that's why we can't
+2:40:42 take our foot off the neck bone of hijack city this moxie [ __ ] right because
+2:40:51 just like the matrix who's using the humans as you know i'm saying a battery source right
+2:40:59 the robots the machines are using humans and recycling humans and all that right so here comes this ai here comes the Sign in
+2:41:07 singularity for the dismount bishops now goes to the state assembly
+2:41:16 i mean do i really have to keep reading there it is this is what they use to do it
+2:41:22 the acclimation system by indiana-based bioresponse solutions uses water and caustic chemicals to reduce the
+2:41:30 human body to an effluent that is washed into the sewer system all that remains are bones which are
+2:41:38 then pulverized and placed into an er so here's what the article states alkaline
+2:41:46 hydrolysis uses water heat pressure and the chemical agent lie to dissolve the human body
+2:41:53 lye also known as caustic soda is used in various industrial applications such as soap making and as a drain cleaner
+2:42:02 the technology has been widely used in europe to dispose of cattle that died from mad cow disease the first
+2:42:10 human used in the united states was by medical schools to dispose of cadavers used in laboratory instruction
+2:42:18 in the funeral industry alkaline hydrolysis uses a tube shaped vat to dissolve the body
+2:42:25 the machine is filled with around 100 gallons of water along with the lye the water is heated
+2:42:32 to 204 to 302 degrees and the chamber is subjected to pressure to speed the process depending on the temperature
+2:42:42 and pressure used this solution can take as little as five to six hours and as much as 14 hours according to
+2:42:50 bioresponse solutions in indiana company that markets what it calls an aquamation system
+2:42:57 the body's tissues are reduced to an effluent or slurry likened to the consistency of mortar oil
+2:43:05 don't that sound a little bit like uh the matrix monogamy just look at that substance they're in and all that stuff man
+2:43:13 and this is what gets fed back to us or those that drink this stuff right out of the faucet man love to
+2:43:22 be yahoo not only hit us with this about this dead water but hit us with some drop about
+2:43:30 the living water you know that that fountain water
+2:43:36 so we gotta choose life or death we gotta choose up you choose life
+2:43:44 you choose living water you choose that fountain water you know this is from article men and living health.com you
+2:43:54 know i mean hey the real fountain of youth right where do we find it is it a myth according to wikipedia the founder youth
+2:44:02 is a mystical spring that restores the youth of anyone who drinks or bathes in its waters tales of
+2:44:11 such a fountain have been recounted around the world for thousands of years appearing in the writings of herodotus
+2:44:19 the alexander romance and the stories of press the john oh
+2:44:31 so you're gonna have to choose your water you're gonna have to search for what hawaii and
+2:44:38 david why because david got that got that got that water
+2:44:46 oh man in case i ever you know i'm saying forget to ask you
+2:44:55 one very simple question around here i'm just gonna throw it out there you know uh
+2:45:02 this might be your first time did a black man did a black man discover the fountain of
+2:45:12 you i mean preston john got the water
+2:45:20 to the black man did a press to did it press the job discovered the fountain of youth
+2:45:28 hey hi jack city get out of here man get out of here man we don't need this man
+2:45:34 the black man did a to the to the brother did a brother discover the fountain of youth man or we're just talking about
+2:45:43 the same fountain right the same fountain the real fountain the Sign in
+2:45:51 living water that's connected with depressed i said i set the presta i said the chaturang
+2:45:59 flow solely mine pressed the jaw yeah man we talking sally ma
+2:46:06 talking queen tamar and if we talking tomorrow we better be talking queen sheba daughter of the oath
+2:46:14 khan david why do we search for awa and david in the
+2:46:21 end of days we searched for david my night because david got that water
+2:46:30 they love the aqua abi yeah all right so she hit us with the dead water drop acclimation go recon and click the links below
+2:46:38 or i'm sorry go into the drop drop chatter at 432thedrive.com password is one two three four to get
+2:46:45 our links you want to get our links get them over there man get them over here all right so uh here's our here's our triple disc
+2:46:54 smell right here with the living water flow of course we're talking about the mountain the tree
+2:47:02 the tree of life that is lego
+2:47:11 deep within the rainforests of venezuela a series of plateaus sit more than 9000 feet above sea level and
+2:47:18 rise up to thirteen hundred and ten feet from the surrounding terrain like table tops from above they look like islands in the
+
+## Chapter 35: The tree stump theory (2:47:26)
+2:47:26 sky these are the taqwi apparent indian word for mountain and the most famous of which is called
+2:47:33 mount roraima the tepui is so unique in their geography that thousands of plant species exist nowhere else on the planet except on
+2:47:42 these plateaus the mystical mountains fascinated explorers and writers for centuries most notably sir arthur conan doyle who
+2:47:50 described an ascent of mount roraima in his 1912 novel the lost world in doyle's novel a group of explorers
+2:47:58 found that dinosaurs and other extinct creatures were still alive and well on the remote plateaus some people today
+2:48:06 still believe this to be a real possibility once impenetrable to all but depend on indigenous people
+2:48:13 mount rorimer really was a lost world the mountain plateaus were already established when south america was linked with africa
+2:48:21 to form the supercontinent gondwana meaning they were first formed perhaps 400 to 250 million years ago
+2:48:30 during this time molten rock forced its way up through cracks in the sandstone landmass at the same time wind and water swept
+2:48:37 across gonwana to erode the raised highlands into mountain ranges the region would come to look much like
+2:48:44 it does now around 20 million years ago because the tap we have been isolated for so long atop their high lonely plateaus the
+2:48:53 flora and fauna of the tabwee provide an organic illustration of the process of evolution it's guessed that at least half of the
+2:49:01 estimated 10 000 plant species here are unique to tapui and surrounding lowlands new species are still being discovered
+2:49:10 although all of the temporary have been climbed only a few have been extensively explored could this mean that supposedly extinct
+2:49:18 species even dinosaurs may still exist atop these remote plateaus
+2:49:27 the results strongly support that come on hijack city and you know while they give us a nice
+2:49:36 little uh commercial break let us be reminded of some every time they talk about these dinos Sign in
+2:49:44 every time they talk about these dinos man love to uh deep web real secret man
+2:49:54 because this isn't this is a real secret sometimes that when you talk dino man when you talk about these dinos
+2:50:02 did they really exist and all this such and such the word dinosaur was invented in 1841
+2:50:09 by sir richard owen this was way after the the dictionary was written actually by
+2:50:17 1891 dinosaur was not was still not in the american dictionary even in 1891 50 years later man
+2:50:25 so what were dinosaurs called before 1841 dragons you can see that on chinese
+2:50:32 zodiac the dragon is the only non-existing animal which doesn't make sense unless of course it existed
+2:50:39 only later to be referred to as a dinosaur yeah alexander the great and many others
+2:50:48 claim to have killed dragons however in ancient ruins what appears looks looks like what we call dinosaurs
+2:50:56 example the inca stones of the nazca people shang dynasty remains shows people
+2:51:03 killing wood looks like a dinosaur dragons are mentioned 34 times in the bible the sumerian tablets epic of gilgamesh
+2:51:10 and akkad gilgamesh killed a dracon so dinosaurs before we're called dragons
+2:51:20 yeti you can't start in 1841 and start a whole new narrative man
+2:51:28 if you're talking dinosaurs you're talking dragons
+2:51:37 legos the roy reimer plateaus are so remote and so unique that it's not to imagine sir
+2:51:45 arthur conan doyle creating a world alive with prehistoric plants and dinosaurs in his novel the lost world
+
+## Chapter 36: Dinosaur and dragon terminology (2:51:53)
+2:51:53 doyle was fascinated with the accounts of british botanist everard in third who climbed to the top of mount moraima
+2:52:00 in december 1884. ascending mount roraima in 1989 for the national geographic society
+2:52:07 german explorer who george said none of us who followed imthurn to roraima have found primordial creatures or their
+2:52:15 fossil remains here but the terrain is so difficult that only a fraction of the tapui's 44 square miles
+2:52:22 are so far been explored since his writing more of mount rorimer has been investigated and unsurprisingly
+2:52:30 so they're saying on the top of it it's 44 square miles but they've only have you know investigated a fraction of
+2:52:38 it and they're not even talking about what's inside this tree because this ain't no mountain
+2:52:45 this is the stump of a mighty tree the ancient biblical trees but not the lego
+2:52:52 [Music]
+2:52:55 me no traces of dinosaurs have been found prior to the arrival of europeans the natives of venezuela
+2:53:03 viewed the tapri as having special mythical significance according to the pomon indians
+2:53:10 is the stump of a mighty tree that once held all the fruits and tuberous vegetables in the bang this
+2:53:19 you need to focus on this is your reality world however it was felt by one of their ancestors the tree crashed to the ground
+2:53:28 unleashing a terrible flood they believed that if the person ascended to the top of the tapui he or she would not come back alive
+2:53:37 climbing the tapui is exceedingly difficult and is made all the more so by the frequent reigns that make the rocky footpaths slippery
+2:53:45 and muddy the first european explorer to write about the tapui was subway to rally in 1595 he wrote of Sign in
+2:53:52 a crystal mountain covered with diamonds and waterfalls their falleth aura it might river which touches no part of the site of the
+2:54:00 mountain but falleth to the ground with a terrible noise and clamour as if a thousand great bells were knocked once against each other
+2:54:08 but what did hath i not know near durst he or any of men ascend to the top of the said mountain those people are joining being his
+2:54:17 enemies as they were and the way to it so impossible
+2:54:26 hey this ain't that aquamation [ __ ] right this is that pure this is why you search for hawaii and khan david man
+2:54:35 you gotta get back to that water good chance that cirali was describing angel falls so named for the mid-20th century american jimmy
+2:54:43 angel who was the first person to fly over there angel falls this is this is the source of the amazon
+2:54:51 river and the oronaco river this tree stump is the source of the amazon the source to be featured in disney's
+2:55:00 up where the falls are referred to as paradise falls come on man hijack city
+2:55:09 hijack city man hey look man we're talking tree of life you know what i'm saying so
+2:55:19 you know these ancient trees got ancient tree roots you know what i'm saying these ancient tree roots are connected underground you
+2:55:26 know what i mean these become the cavaris situation these caves are they talking dinos let's go creatures
+2:55:33 they will be able to see black frogs and tarantulas that exist nowhere else on the planet it's believed there are many other
+2:55:41 species unique to roraima that are yet to be discovered buried beneath the sands of mongolia's gobi desert for 68 million years
+2:55:50 multiple skeletons of a new species of feathered two-fingered toothless dinosaurs have been unearthed by a team of researchers
+2:55:58 dubbed the oksoko avasan this remarkable creature is thought to be a key missing link and is already helping to demystify dinosaur
+2:56:07 evolution the discovery of the group of new dinosaur skeletons and their subsequent analysis has helped
+2:56:14 to fill a range of gaps in the dinosaur evolutionary tree while many dinosaurs have been found in mongolia's gobi desert
+2:56:22 this one is extra special for several reasons achieving heights exceeding two meters
+2:56:28 this dinosaur weighed about 45 kilograms the oxsoko avasan fed on plants and animals with its large
+2:56:35 toothless beak that is described as being similar to that of a parrot this bizarre looking ancient creature had two digits protruding from each
+2:56:44 forearm similar to a t-rex this is the aspect of the discovery that the research scientists found most
+2:56:51 interesting but these fossilized skeletons represent the first tangible evidence of digit loss in the three fingered oviraptor family
+2:57:00 an adaptation which the researchers say enabled the species to spread across vast distances during the cretaceous it was the fact
+2:57:08 that this creature had two digits which revealed some unexpected trends these have already helped to answer the
+2:57:15 question of why oviraptors were so diverse before the mass extinction event that eventually brought the dinosaurs to an end the gobi desert
+2:57:24 is a large brushland region in east asia covering parts of northern and northeastern china and southern mongolia Sign in
+2:57:31 and it's notable in history as hosting several important trading stations along this build road however according to amigos
+2:57:40 mongolia beneath these scattered layers of early medieval archaeology many world-famous fossils have been recovered from the gobi desert
+2:57:48 providing many clues into dinosaur evolution including the two fighting dinosaurs velociraptor
+2:57:55 and protoceratops the crowded infant dinosaurs protoceratops ovi raptor saw
+2:58:03 laying its eggs and egg fossils of many different dinosaur species and an embryo in egg oviraptor meaning
+2:58:11 egg plunderer is a genus of small mongolian theropod dinosaurs that was visually the most bird-like of the theropod dinosaurs
+2:58:19 and had three fingers perhaps one of the most fascinating dinosaur fact oh man hijack city again man
+2:58:27 and malwarima is just pure beauty you know what i'm saying i mean when you especially see those shots that they gave us a little earlier man i mean you
+2:58:36 talking about pure pure beauty let's get the dismount to take into account
+2:58:44 all of the dinosaur research conducted on the planet over the last decade when totaled it's estimated that more than 80
+
+2:58:53 or one-fifth of the over 400 dinosaur genera no to science have been [found...]
+2:59:01 no matter how stiff the competition is this new species is an exceptio[...]
+2:59:09 oksako avasan is thought to have adapted its diet and lifestyle which [ultimately...]
+2:59:17 the research team also concluded that these prehistoric creatures we[re social...]
+2:59:25 four juveniles together the team of scientists studied the slow redu[...]
+2:59:33 across the oviraptor's evolutionary history and concluded in the stu[...]
+2:59:40 arms and hands changed drastically in tandem with migrations to new [geographic areas...]
+2:59:49 america and the gobi desert when attempting to answer why this bird-[like creature...]
+2:59:55 the researchers suspect this most likely occurred in relation to cha[...]
+3:00:04 or other social habits you know i mean it's it's a great book
+3:00:14 love to chef candy man who read uh the devil tree of el dorado you know live in [the heat...]
+3:00:22 at four three two drop radio four three two the drop radio download our app so y[...]
+3:00:29 had everything to do with these dragons in mount rarima and you know that they g[o extinct...]
+## Chapter 37: Modern environmental concerns (3:00:38)
+3:00:38 like the movie uh how to train your dragon going to the far far cavernous situations
+3:00:45 you know getting that water getting that water and who is president john my nagging who
+3:00:54 is press the giant we're going to keep getting the water you know what i'm saying because this is all we do here is let's get the living man get the
+3:01:02 mem sauce flowing and just stay tuned to the flow ahop to everyone man for your contributions all your great comments it's because of
+3:01:11 you that we got this far it's because of you that we're here it's because of you that we exist in the first place my nagging
+3:01:17 is your energy your frequency bringing out the recon because we are searching because we are returning israel returns
+3:01:27 sikhs are created and conda we and then we come humbled and trembling back to our creator
+3:01:36 our amma abba and his goodness in the end of days
+3:01:43 we are now back in that men's sauce back in that that water hey uh man i mean this is a victory lap
+3:01:52 as we continue to surf the way man y'all keep choosing up and just uh you know what i'm saying
+3:01:59 keep sending your ai keep checking in in the drop chatter and the flow we're right here for you man
+3:02:06 we got that glow we got that dracon fire that smokeless eleazar and we know it's all happening
+3:02:14 we know it's a lot going on right now so you know we're seeking for a [purpose...]
+3:02:22 but first you got to close your gates and be ktc allah
+--- END OF TRANSCRIPT ---
