@@ -1,0 +1,68 @@
+BROWSER REPORT — #051/#052/#053 (browser task ran 2026-11-29 03:19-03:25 PST, measured, 6 min)
+Source: live-browser handoff (browser-task:601f1d1e-8e60-5340-ad5c-2f799e239c53).
+Method: pause-first; panel read live from ~1:40:00 to the end. No video was
+caption-less; no bot check. The verbatim tail text is preserved in
+analysis/tails/051_tail.json, 052_tail.json, 053_tail.json (overlap + beyond-cutoff
+segments); the 1:40:00-to-cutoff tail text is in the saved panel PDFs
+(analysis/panel_pdfs/051_sYwkR9rvJyg.pdf, 052_Nh7ZM_8siPU.pdf, 053_6WpBjxgYius.pdf).
+Note on method (report): the panel's text view cuts some long segments off
+mid-word; truncations are reproduced exactly as shown. For the final few
+segments of each video the fuller wording visible in the panel screenshot at
+the bottom is used. Chapter times below are the first transcript segment under
+each chapter heading in the panel. The transcripts are YouTube auto-captions,
+heavily garbled throughout; the text is what the panel shows, not corrected speech.
+The report does NOT establish any CC-button reading (the CC line was removed
+from these three files in the repair, per the #041-#043 precedent).
+
+VIDEO #51 — https://www.youtube.com/watch?v=sYwkR9rvJyg
+"khandrop 2020 | Pt 50 | Prester John, or the Noble Ethiopian | Daniel al-Kumisi, Who Wrote the Code?"
+Player duration 2:00:38 (playlist 2:00:39). Published Jan 24, 2020. 4,600 views. 166 likes.
+Chapters (16): 0:00 Introduction to the investigation; 3:06 Challenging mainstream narratives;
+5:38 Unraveling the timelines; 10:42 Connecting Daniel and the kingdom; 15:30 Geographic and
+historical mapping; 21:04 The quest for Prester John; 26:51 Origins of the black Cathay;
+34:10 The legal code debate; 43:02 Moses Maimonides and Anan Ben David; 50:22 Daniel's role in
+the legal code; 56:31 Historical analysis of sects; 1:07:21 Religious identity and critiques;
+1:14:49 Prophecy and immortality; 1:23:32 Power, politics, and the Vatican; 1:33:25 The story of
+Daniel and his brothers; 1:49:11 Dismount and conclusion.
+First segment — 0:00 "who is Dan you I'll cool mici quoi me".
+Last segment — 2:00:29 "hijack and bodybagging the illusion all praise are correct Allah Allah".
+PDF cutoff 1:58:31 (840 segs built); tail appended 14 segs -> 854 total.
+
+VIDEO #52 — https://www.youtube.com/watch?v=Nh7ZM_8siPU
+"khandrop 2020 | Pt. 51 | Prester John, and the Rise of the Karaite, Persia (Promised Land of Plenty)"
+Player duration 1:47:21 (playlist 1:47:22). Published Feb 12, 2020. 3,522 views. 153 likes.
+Chapters (38): 0:02 Meaning of the term Kun; 1:24 Prestjohn investigation; 4:42 Derivatives and
+origins; 7:12 The story of Daniel; 10:29 Timeline connections; 13:46 Sinless men tradition;
+17:32 Daniel son of Moses; 22:29 Legal codes and rulers; 25:08 Moses Maimonides; 28:45 Analyzing
+legal texts; 31:25 Anan and David; 33:46 The Karaite sect; 37:03 Mongol Khanates; 40:13 Daniel
+and Babylonian rule; 41:49 Anan as founder; 43:57 Lineage discrepancies; 45:29 Prester John
+legend; 47:04 Origins of Prester John; 50:20 Abduction and rule; 52:27 Identifying Prester John;
+55:33 Karaite scholarship; 58:54 Circumcision and law; 1:01:18 Kingdom of Tangu; 1:03:36 War with
+Genghis Khan; 1:06:00 Persian origins; 1:08:44 Historical analysis; 1:10:57 Persian demographics;
+1:14:54 Karaite vs Rabbinic; 1:17:04 Role of Anan; 1:19:27 Controversy causes; 1:22:09 Halacha and
+Talmud; 1:25:16 Rabbanite disputes; 1:27:47 Biblical patriarchs; 1:29:20 Final analysis of
+leadership; 1:31:57 Meaning of Karaite; 1:34:15 Development of Charism; 1:37:03 Sabbath
+observance; 1:40:58 Commandments and conclusion.
+First segment — 0:02 "what does it mean the qua what does it mean the but doesn't mean the claw".
+Last segment — 1:47:14 "see y'all impressive John part 52 in our investigation for the priest King allow".
+PDF cutoff 1:45:35 (747 segs built, 748 after the 11:27/11:37 split); tail appended 12 segs -> 760 total.
+
+VIDEO #53 — https://www.youtube.com/watch?v=6WpBjxgYius
+"khandrop 2020 | Prester John Pt. 52 | The World War, Genghis Khan vs. King David and the Xia Dynasty"
+Player duration 2:02:36 (playlist 2:02:37). Published Apr 12, 2020. 7,097 views. 301 likes.
+Chapters (39): 0:00 Introduction to the series; 3:06 The solitarly days of Israel; 4:23 Who is
+Prester John?; 5:50 Connecting to the Olmecs; 8:03 The first American civilization; 10:58 Olmecs
+and the She dynasty; 12:40 China in North America; 16:23 The Great State of White; 19:13 Location
+of the Tangu; 21:25 Military of the She dynasty; 23:36 Aztec origins; 25:51 Mapping Prester John;
+28:56 The Mongol connection; 32:28 Tangu and the She connection; 35:23 Tangu social classes;
+36:58 Conflicts with Genghis Khan; 41:28 Genghis Khan as King David; 44:51 The fall of the Tangu;
+47:27 Nestorianism and old kings; 51:01 Who was Wang Khan?; 54:57 Origins of Genghis Khan;
+58:56 Defectors and alliances; 1:01:05 Tangu as envoys; 1:04:02 Harold Lamb's perspective;
+1:06:52 War between Khan and John; 1:10:32 Lineage and abolition; 1:13:54 Unknown history;
+1:16:53 The Tangu as Priest-Kings; 1:19:32 Baruch's lineage; 1:21:52 New Chronology connections;
+1:24:37 Solomon and Ethiopia; 1:27:46 Prester John in Ethiopia; 1:32:01 Meaning of the title;
+1:35:03 Thomas in India; 1:37:20 Portuguese misinterpretations; 1:40:25 Scaliger's deception;
+1:45:23 Josephus and moussaka; 1:50:57 Origin of Cappadocia; 1:55:28 Conclusion.
+First segment — 0:00 "oh wow said to me go yet love a woman".
+Last segment — 2:02:27 "shaker a see our impressive child number 53 allow shadow ba Baracus".
+PDF cutoff 1:59:50 (878 segs built); tail appended 20 segs -> 898 total.

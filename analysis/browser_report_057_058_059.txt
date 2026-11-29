@@ -1,0 +1,102 @@
+BROWSER REPORT — #057/#058/#059 (browser task ran 2026-11-29 03:44-03:53 PST, measured, 9 min)
+Source: live-browser handoff (browser-task:a65ad490-6da0-5510-858e-f90e370586c2).
+Full report text saved at ~/workspace/agents/0cad0425-369d-4bf3-a3f9-a4d9c3894f03/subagent-output/fedde1dd-8062-455e-a0dd-df9769335fbe-result-e239a5d45cff.txt (863 lines).
+Method: pause-first; panel read live from ~1:40:00 to the end. All three
+captioned; panel PDFs saved (analysis/panel_pdfs/057_Ld6Yck9wLaw.pdf,
+058_oUJt2Dgy-Ps.pdf, 059_ZCKaPwnDxpc.pdf). No bot check. For #57 the full
+tail is given verbatim in the report; for #58 and #59 only the final
+segments are given (the report's 1:39:58 entries and, for #58, its 3:25:48
+entry are placeholders, '[see PDF f2]'). The verbatim tail text used for
+banking is preserved in analysis/tails/057_tail.json, 058_tail.json,
+059_tail.json (overlap + beyond-cutoff segments). Note on method (report):
+the panel's text view cuts some long segments off mid-word; truncations are
+reproduced exactly as shown. For the final few segments of each video the
+fuller wording visible in the panel screenshot at the bottom is used.
+Chapter times below are the first transcript segment under each chapter
+heading in the panel. The transcripts are YouTube auto-captions, heavily
+garbled throughout; the text is what the panel shows, not corrected speech.
+CC button: in every video the player CC button reads "Subtitles/closed
+captions unavailable" — #57, #58 and #59 all read exactly that. No language
+label was shown in any transcript panel; the transcript text is English.
+The CC line therefore STANDS on all three files (per the #044/#045/#048
+precedent).
+
+VIDEO #57 — https://www.youtube.com/watch?v=Ld6Yck9wLaw
+"khandrop 2020 | #56 | Prester John, or the Noble Ethiopian | Antarctica Khans of Rubani, Gadi & Mani"
+Player duration 3:09:36 (playlist 3:09:37). Published June 9, 2020. 8,280 views. 389 likes.
+Chapters (20): 0:01 Antarctica and ancient maps; 4:40 Shambhala and the icy
+world; 7:22 Piri Reis and Hapgood theories; 11:51 Pyramids and hidden
+civilizations; 17:13 Theories of shifting continents; 21:34 German maps and
+underground worlds; 27:09 Shambhala, Cibola, and the Seven Cities; 35:31
+Linguistic connections and philology; 44:58 Orkhon inscriptions and Prester
+John; 52:25 Queen of Sheba and Solomon; 1:01:18 Sunken lands and migration
+history; 1:09:16 Catalan maps and the Golden World; 1:18:57 The Magi and
+Prester John; 1:27:17 Antichrist iconography; 1:35:08 The quest for King
+David; 1:46:14 Tartars, Mongols, and the lineage of David; 1:58:37 The Chola
+and Pandyas dynasties; 2:10:36 Amazon Queens and Lady Hannah; 2:23:56
+Unraveling the lineage of the Three Indias; 2:57:56 Closing thoughts on
+historical truth.
+First segment — 0:01 "laughs whoa it's your power to do this again and".
+Last segment — 3:09:30 "soul we almost there you're shallow wha keep surfing the wave".
+Full tail 3:05:58-3:09:30 (28 segments) is in analysis/tails/057_tail.json.
+PDF cutoff 3:06:14 (1349 built, 1350 after repair); tail appended 25 segs -> 1375 total.
+Overlap 3 — 1 exact, 1 truncation (3:06:14, tail-fuller), 1 SUBSTANTIVE
+(3:05:58: tail 'you must keep the co...' vs PDF 'must keep the co...' — a
+segment-boundary word shift, the PDF's 3:05:50 ends '...seek Allah and you';
+PDF governs).
+Chapter 13 heading in the built file carries the bleed ("The Magi and
+Prester John [padding] Sign in (1:18:57)") — cleaned by the repair script.
+
+VIDEO #58 — https://www.youtube.com/watch?v=oUJt2Dgy-Ps
+"khandrop 2020 | Prester John #57 | Path of the Emerald Staff, Tribes of Moses Beyond the Sambatyon"
+Player duration 3:27:09 (playlist 3:27:10). Published August 31, 2020. 6,741 views. 307 likes.
+Chapters (17): 0:07 The holy land investigation; 3:05 Seeking truth and
+origins; 7:25 Israel as an adulterous wife; 12:27 Tribal survey and
+outreach; 14:28 Infrastructure and outreach; 20:47 Ether packs explained;
+30:47 The legend of the green king; 37:23 Kush, Ethiopia, and history;
+44:05 Central Asia and America; 51:19 The crusades and Prester John; 57:24
+Tangut and historical maps; 1:04:18 The mythical Sabbath river; 1:13:26
+Messianic prophecies and tribes; 1:23:45 The Sabbath river legend; 1:47:21
+Prester John's letter and roots; 1:59:39 Moses as king of Kush; 2:15:34
+Genealogies and the dismount.
+First segment — 0:07 "wow this is the prester john investigation".
+Last segment — 3:26:55 "surfing away with you pure water flowing keep the fire burning all praise our creator".
+Final segments 3:25:55-3:26:55 (9) are in analysis/tails/058_tail.json.
+PDF cutoff 3:24:04 (1408 built, 1409 after repair); tail appended 9 segs -> 1418 total.
+Overlap 0 — the report gives no verbatim text at/near the cutoff.
+SEAM HOLE 3:24:04-3:25:55 (111s): the report's 3:25:48 placeholder claims
+the text is in the PDF, but the PDF's actual last segment is 3:24:04
+(verified in the raw extraction — the print ends and the comments begin).
+The report's claim is WRONG; a follow-up panel re-read is delegated.
+The 1:39:58 entry is likewise a placeholder with no text.
+
+VIDEO #59 — https://www.youtube.com/watch?v=ZCKaPwnDxpc
+"khandrop 2020 | Prester John #58 | Hindu Kush Ethiopian Kofar-al-Turak Kinite Guardians of the GRAIL"
+Player duration 3:19:10 (playlist 3:19:11). Published September 2, 2020. 5,689 views. 272 likes.
+Chapters (38): 0:02 Introduction to series; 1:40 Flat earth investigation;
+2:30 Uncomfortable truths; 5:35 Exploring sacred maps; 8:08 Tribal
+shoutouts; 11:53 Prester John investigation; 17:14 Kefir and infidels;
+20:35 Future research plans; 23:45 Priest King David; 27:40 Avalon and
+time; 30:23 Chronological shifts; 33:38 False messiah and idols; 39:22
+Locating Prester John; 44:02 The Evil Eye device; 48:32 Prester John
+aliases; 52:43 Genghis Khan conflict; 57:52 Mythical journey; 1:02:04
+Khazars and lost tribes; 1:08:59 Slurs and infidels; 1:14:08 Cain and
+protection; 1:21:32 Sons of Cush; 1:25:54 Cappadocia history; 1:31:55
+Meshech founder; 1:37:36 Cain vs Abel sacrifice; 1:44:13 Recobites oath;
+1:50:32 Chin dynasty connection; 2:00:49 Moses in Kush; 2:08:38 Hindu Kush
+and Slurs; 2:12:28 Pangaea map evidence; 2:18:42 Ethiopian ancestry;
+2:23:01 Cain and Copper; 2:30:14 Canaanite relations; 2:36:34 Moses and
+the staff; 2:41:05 Canaanites and Moses; 2:46:46 Sabbatical River; 2:52:28
+Fisher King title; 2:59:14 Davidic descent; 3:05:40 Final summary.
+First segment — 0:02 "you believe in superheroes my nag".
+Last segment — 3:18:57 "john 59 man we did it again my nagas presta john 59 all day".
+Final segments 3:18:08-3:18:57 (7) are in analysis/tails/059_tail.json.
+PDF cutoff 3:15:55 (1374 built, 1380 after repair); tail appended 7 segs -> 1387 total.
+Overlap 0 — the report gives no verbatim text at/near the cutoff.
+SEAM HOLE 3:15:55-3:18:08 (133s): segments likely exist in this stretch
+that neither source captured; a follow-up panel re-read is delegated.
+CHAPTER TIME DISCREPANCY: the report gives Chapter 27 "Moses in Kush" at
+2:02:49; the PDF's first segment under the heading is at 2:00:49 (raw
+extraction line 1875). All 37 other chapter times match exactly. The PDF
+governs; the report's 2:02:49 is recorded as uncorroborated, not used.
+The 1:39:58 entry is a placeholder with no text.
