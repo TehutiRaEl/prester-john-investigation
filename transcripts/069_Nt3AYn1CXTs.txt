@@ -8,16 +8,16 @@ channel: 432 The Drop Radio (@432thedropradio)
 views_at_capture: 3142
 likes_at_capture: 169
 caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-29 06:07-06:23 PST
-transcript_status: PARTIAL — panel text as printed ends at 2:53:44; video runs to 2:57:49. Tail after 2:53:44 NOT yet captured; file ends mid-sentence.
-segments: 1220 (verified by count from the saved panel PDF; panel text only, 0:14–2:53:44)
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 1248 (verified by count from the saved panel PDF: 1220 panel segments, plus 28 tail segments 2:53:51–2:57:44 from the clean live-panel re-read)
 first_segment: 0:14
-last_segment: 2:53:44
+last_segment: 2:57:44
 fetched_date: 2026-11-29
 
 NOTES:
 - Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
 - Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/069_Nt3AYn1CXTs.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
-- PARTIAL: this file holds only the panel text the printed page rendered, ending mid-sentence at 2:53:44. The remaining tail (to 2:57:49) still needs a follow-up browser capture with the panel scrolled to the end and the video PAUSED (so "Sync to video time" does not drag the panel back). Do NOT present this file as the complete transcript.
+- TAIL APPENDED 2026-11-30 (clean re-read, browser task 49fbc16c, 2026-11-29 12:14-12:53 PST): 28 segments 2:53:51–2:57:44 after the 2:53:44 anchor. Anchor + context verified EXACT against the reread panel PDF (analysis/panel_pdfs/069_Nt3AYn1CXTs_reread.pdf). REPLACES the REJECTED tail read (analysis/tails/069_tail.json) — NOT used.
 - Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
 - The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
 - Repair 2026-11-29: 4 merged lines split (1:46:40/1:46:47, 1:51:48/1:51:55, 2:10:26/2:10:35, 2:29:12/2:29:18 — 'Skip navigation' interleaved; tokens stripped) + 2 token-only strips (19:59 'andnavigation Skip' reversed chrome, 2:34:14 trailing 'Skip ... navigation' — continuations kept) + Chapter 6 heading cleaned of trailing 'Sign in' bleed (title 'Forbidden history of America'); CC line STANDS (this run's report establishes the 'unavailable' reading); builder header window/fetched_date corrected. 'Sign in' bleed: 37 occurrences in segments remain (pj-signin-bleed).
@@ -1261,4 +1261,32 @@ NOTES:
 2:53:27 place so he was crowned king outside of tamar tomorrow was
 2:53:35 tamar was holding that time tamar initially sent negotiators but then had her loyalist army defeat the rebels
 2:53:44 in the field when the rebels surrendered tamar showed what became her charismatic or
---- END OF TRANSCRIPT (PARTIAL — tail pending) ---
+2:53:51 characteristic mercy yuri was sent back to exile so according to this she still didn't
+2:54:00 want to kill him he was later killed later when he rolled up on her to constantinople the rebels lost their
+2:54:09 lands and titles but kept their heads because tamar showed mercy sheba
+2:54:16 showed mercy when kusan rebelled again however david sauceland had him blinded
+2:54:24 before tamar could grant him clemency again david sauson said nah man
+2:54:32 no mas georgia was again secured in 1192.
+2:54:38 remember genghis khan rolled up on president john in 1202 10 years later georgia was secure
+2:54:47 ten years earlier for the dismount tamar gave birth to the future george the four
+2:54:54 to celebrate david sauce and launched two military campaigns capturing the city of badavari and the capital of albania
+2:55:04 yuri was defeated by george and duke in 1193 and therefore vanishes from the historical
+2:55:14 record and david sauceland had another battle at sham court in 1195
+2:55:22 david was victorious david so yuri was defeated by a georgian duke
+2:55:31 going up against queen tomorrow now the other link said tamar herself rolled out against uh
+2:55:40 old old david right i mean against the euro
+2:55:54 tamar herself led the troops and showing a remarkable talent for the commander defeated her husband
+2:56:01 of tibilisi all right so did tamar have someone else do it like they said or did tamar herself
+2:56:09 lead the troops my either way uriah was defeated
+2:56:16 the same uriah you know i mean that was put in the in the forefront
+2:56:24 of the hot battle and what battle is anyway david was victorious
+2:56:36 we can all say allah we're just talking david sausan
+2:56:47 father of has died brother of solomon and hannah
+2:56:53 son of jataron chola raja raja emperor of soli
+2:57:02 or preston john this has been press the job installment
+2:57:12 number 68 right here on your heart ball my naggie shabbat shalom look out for 69
+2:57:20 70 here because my niagara can we i mean i don't even know how to you know
+2:57:28 say this but i mean can we hear preston john 100 on a facebook hey stay tuned man
+2:57:36 we just surfing the way halawa ktc m-h-o-e trippin in that
+2:57:44 mem sauce shala
+--- END OF TRANSCRIPT ---

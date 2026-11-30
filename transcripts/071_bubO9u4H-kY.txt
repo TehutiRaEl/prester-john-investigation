@@ -8,16 +8,16 @@ channel: 432 The Drop Radio (@432thedropradio)
 views_at_capture: 3596
 likes_at_capture: 188
 caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-29 06:07-06:23 PST
-transcript_status: PARTIAL — panel text as printed ends at 3:20:32; video runs to 3:24:39. Tail after 3:20:32 NOT yet captured; file ends mid-sentence.
-segments: 1441 (verified by count from the saved panel PDF; panel text only, 0:05–3:20:32)
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 1470 (verified by count from the saved panel PDF: 1441 panel segments, plus 29 tail segments 3:20:40–3:24:34 from the clean live-panel re-read)
 first_segment: 0:05
-last_segment: 3:20:32
+last_segment: 3:24:34
 fetched_date: 2026-11-29
 
 NOTES:
 - Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
 - Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/071_bubO9u4H-kY.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
-- PARTIAL: this file holds only the panel text the printed page rendered, ending mid-sentence at 3:20:32. The remaining tail (to 3:24:39) still needs a follow-up browser capture with the panel scrolled to the end and the video PAUSED (so "Sync to video time" does not drag the panel back). Do NOT present this file as the complete transcript.
+- TAIL APPENDED 2026-11-30 (clean re-read, browser task 49fbc16c, 2026-11-29 12:14-12:53 PST): 29 segments 3:20:40–3:24:34 after the 3:20:32 anchor. Anchor + context verified EXACT against the reread panel PDF (analysis/panel_pdfs/071_bubO9u4H-kY_reread.pdf). REPLACES the REJECTED tail read (analysis/tails/071_tail.json) — NOT used.
 - Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
 - The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
 - Repair 2026-11-29: 3 merged lines split (1:47:01/1:47:09, 2:33:46/2:33:53, 2:42:27/2:42:35 — 'Skip navigation' interleaved; tokens stripped); CC line STANDS (this run's report establishes the 'unavailable' reading); builder header window/fetched_date corrected. 'Sign in' bleed: 46 occurrences in segments remain (pj-signin-bleed).
@@ -1636,4 +1636,33 @@ NOTES:
 3:20:15 so he's famous among the christian and the muslim right but he's the hebrew that's not down with their christian jesus
 3:20:23 or their muslim muhammad he's king david lend support to this prophecy right
 3:20:32 also as as proof of this we saw captive christians freed by king david's messengers in baghdad
---- END OF TRANSCRIPT (PARTIAL — tail pending) ---
+3:20:40 whom the king of babylon captured at the siege of damienta and sent to the khalifa as a gift
+3:20:48 while these things were taking place in egypt a christian attack okay seraphis king of the
+3:20:57 city of rages or edessa coradine the lord of damascus with the princes of hama
+3:21:04 and holmes and syria have a massive huge army with a multitude of cavernmen from the eastern parts they came together near their homes
+3:21:13 because of which a great fear struck the inhabitants of antioch accurate and the other coastal cities whose
+3:21:20 warriors were absent having been sent on an expedition those at the white council
+3:21:27 white castle in the city of tripoli more and more were especially concerned
+3:21:34 about his gathering of troops man these moors did not want that in tripoli right
+3:21:41 more and more right the aformed afroname princes deliberated long and earnestly whether they themselves should come to the aid
+3:21:49 of egypt or divide the christian armies by besieging one of the saracens fortresses they were influenced by the power of
+3:21:58 king david the conqueror who was powerfully driving forward against the king of the persians
+3:22:07 at the border of persia and baghdad and on account of him they were afraid to go far from their lands
+3:22:15 they also reflected that the castles of the hot pit tillers hospitalers or the templars cannot
+3:22:23 easily be captured in a short time finally the council of those urging
+3:22:29 advanced into egypt prevailed
+3:22:45 all these great you know drops are you know drops on the presta on the flow the mongol flow
+3:22:53 the advent of the mongol flow you know i'm saying presta john features in a number of these accounts and for the first time
+3:23:01 a number of european writers began to wonder whether his fame was justly deserved so now they want to say
+3:23:09 maybe he don't exist maybe his kingdom ain't what we thought it was you know i'm saying maybe president john never existed at
+3:23:18 all then why were you looking for him for 500 years
+3:23:28 huh come on hijack city this is presta john
+3:23:37 installment number 69 we did it you know
+3:23:45 we did 60 for the real one neighborhood nip next one up is uh 70. you know what i'm
+3:23:52 saying uh seven man you know for the day of rest man you know what i'm saying and we'll belly flop and have a good
+3:24:01 time enjoying you know some of our great work throughout the years and belly flopping impressive john's and i'm gonna fall back and belly flop it
+3:24:09 you know see where it takes this man but they've been searching for the priest king jose three you will wake up and remember
+3:24:17 and do the same thing but first you ktc all praise hawaii shalom to the tribe and it's an
+3:24:26 unbelievable vibe to fly drakkan style dracon comb you know nine above high and
+3:24:34 ether with my nagas stay up suit up choose
+--- END OF TRANSCRIPT ---
