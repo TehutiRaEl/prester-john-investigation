@@ -2,12 +2,1796 @@ n: 75
 title: khandrop 2021 | Prester John #73 | Emerald Foundation Stone, Emerald Scepter and Pillars of ANIAN!!
 video_id: hATIw-depPg
 url: https://www.youtube.com/watch?v=hATIw-depPg
-duration_seconds: 13558
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 13557 (3:45:57)
+published: Premiered 2021-11-04
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 4949
+likes_at_capture: 247
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-30 00:52-01:33 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 1692 (verified by count from the saved panel PDF + verified tail read: 1667 from PDF, 25 appended from tail)
+first_segment: 0:00
+last_segment: 3:45:50
+fetched_date: 2026-11-30
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/075_hATIw-depPg.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space. Tail (after the PDF cutoff at 3:42:28) from the live panel read in the same browser run (analysis/tails/075_tail.json), overlap-verified against the PDF.
+- The browser task's summary count and first/last segments were verified against this PDF and match.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
+- Repairs (7): Variant-A split 31:03/31:10; chapter-mangled restore ch17 'Prophetic signs' (35:36) from 35:29 line; chapter-mangled restore ch20 'Historical analysis' (43:24) from 42:55 line; token-only strip 1:13:30; Variant-A split 2:35:18/2:35:31; Variant-A split 2:58:16/2:58:24; Variant-A split 3:37:49/3:37:57.
+- 'Sign in' bleed: 51 segment(s) contain the trailing "Sign in" UI token (page-chrome bleed, same class as the 914 counted across #001–#074); flagged, NOT bulk-stripped — cleanup pass is ledger item pj-signin-bleed.
+- CONFLICTS (banked PDF governs; tail variants recorded, NOT inserted — same class as #72 3:19:49):
+  - 3:42:04: PDF 'sea what emoji' / tail re-read 'the word r and there'
+  - 3:42:09: PDF '[Music]' / tail re-read "see what i'm saying"
+- UNCORROBORATED anchors (text appears nowhere in the PDF; NOT used — same class as #74 1:39:51):
+  - 3:40:50: 'in the present day wadi mujeeb is a canyon through which the arnon river runs the arnon river and the arnon stream are the same stream'
+  - 3:40:57: 'the arnon river has its headwaters in the mountains of moab and empties into the dead sea'
+- FLAG: tail segment 3:45:44 "with structure allow to the home team" was NOT element-verified (panel query view only, browser task da55eaca report); kept as a single-read live-panel segment, flagged here.
+
+## Chapter 1: The celestial praise (0:00)
+0:00 [Music]
+0:02 wow presta john installment 73.
+0:10 [Music]
+0:21 praise hawa holy creatures in heaven dracons
+0:28 [Music]
+0:31 a host of angels on high dracons praise awhile
+0:41 praise him all dragons that minister in his presence praise him
+0:48 all his hosts praise him sun and moon praise him all stars of light
+0:57 praise him heaven of heavens and the waters that are suspended by his word above
+
+## Chapter 2: Creation and the abyss (1:04)
+1:04 the heavens we're talking that water david got that water
+1:13 let them praise the name of hawa for he commanded and they were created and he established them for all ages upon ages
+1:23 he gave a decree and none were violated praise hawaii in the earth jacobs
+1:31 and all abysses are we talking leviathans sea serpents we're talking dragons Sign in
+1:40 fire and hell snow and vapor storm wind fulfilling his command
+1:47 mountains and all hills every tree that produces fruit and all cedars
+1:55 [Music]
+1:56 animals and every beast creeping things in the wing bird that flies and the kings
+2:05 of the earth and all people rulers of all judges of the earth
+2:15 boys and girls old men and the youth let them praise the name of hawa
+
+## Chapter 3: Praise for the Creator (2:24)
+2:24 for his name is mighty he alone his praise is over earth and heaven
+2:33 and he has lifted up glory for his people praise for all his pious ones
+2:41 for the children of israel the people who are close to him praise awhile
+2:59 seeing in the presence of hawa a new song praise is in the assembly of the righteous
+3:07 [Music]
+3:08 day of the house of hasherah will rejoice in their maker and the children of zion will exalt in their
+3:17 kings they will praise his name with dances with drums and harps they will make music to him we talking tribe of
+
+## Chapter 4: Judgment and glory (3:26)
+3:26 music
+3:29 [Music]
+3:30 for the pleasure of hawaii's and his people he will glorify the humble with redemption the righteous will revel in
+3:39 glory they will meditate upon their beds the psalms of hawa are in their throats
+3:47 and in their hands like a two-edged sword to wreak vengeance on the gentile
+3:57 [Music]
+4:00 rebuke all the nations to bind their kings with chains and
+4:08 their nobles with fetters of iron to execute on them the judgment written in the torah
+4:17 this is the glory for all the righteous ones
+4:25 yeah hallelujah
+4:33 [Music]
+
+## Chapter 5: Musical worship (4:38)
+4:38 in his sanctuary praise him in the firmament of his strength praise him for the mighty deeds praise
+4:47 him according to his abundant greatness praise him with the sounding of the trumpet praise
+4:54 him with the harps and the layers praise him with drums and with dances praise him with flutes and pipes
+5:02 praise him with symbols that sound alone
+5:09 praise him with symbols that sound was shouted every breath
+5:16 will sing praise to our creator allah
+5:25 wow that's that targum you know that targum Sign in
+5:32 translation man psalms 148 to 150 man we are surfing the wave hosea 3 and 5.
+
+## Chapter 6: Prophetic latter days (5:44)
+5:44 you will seek your creator and king david jeremiah 30 whom i will raise
+5:53 up unto you unto the children
+6:00 and the latter days if these ain't the latter days and looking around i don't know what is
+6:09 [Music]
+6:13 it's all frequency energy and vibration man let's
+6:20 let's pop off the right way you know as we are talking about that water let's talk about the pillars of the
+6:28 world i'm in a great document called the mythology of judaism howard schwartz let's get it man the tree
+6:38 of souls and i just you know belly flop searching for some stuff you know some things
+6:46 let's get it man click the links and pull this up
+6:50 [Music]
+6:52 put all these feature links on the bottom so everybody got the drop pull them right up and you know again this is where we drop
+6:59 them whether here or the drop chatter well before you got the press to pack you already got the links by the time you get the press to pack
+7:07 my naga you know we got the you know we just got everything right there for you and don't trip we are in our presta
+7:15 pack right now i'm digging into the map pack and you'll see why let's go
+
+## Chapter 7: Pillars of the world (7:23)
+7:23 pillars of the world the world stands upon pillars
+7:30 some say it stands on twelve pillars according to the number of the tribes of israel
+7:34 [Music]
+7:40 others say that it stands or rests on seven pillars god like the seven cities ago
+7:48 [Music]
+7:53 it wouldn't be something if uh gonna be something if each of them seven cities they uh
+8:02 connected to one of these seven pillars and wouldn't be something if these seven pillars were just roots of a
+8:09 sacred tree yeah
+8:18 let's go
+8:20 [Music]
+8:24 now others say rest on seven pillars put stands on the water right like the tree would be
+8:32 [Music]
+8:34 this got to do with the center of the earth and you know all this magnetic north tree of life situation
+8:41 this water is on top of the mountains which rest on wind and storm still others say that the world stands on
+8:49 three pillars every once every 300 years they move slightly causing earthquakes
+8:57 but rabbi eleazar then shamu says that it rests on one pillar whose name is Sign in
+9:06 righteous one tree one pillar
+9:14 many roots twelve pillars seven pillars let's go now says one of the ancient creation
+
+## Chapter 8: Priest-king investigation (9:22)
+9:22 myths found in many cultures described the earth as standing on one or more pillars in this jewish version of the
+9:31 myth several theories are found that the earth stands on twelve seven or three pillars or on one
+9:39 rabbi eleazar benjamin gives that one pillar the name zadeek
+9:45 or righteous like mel ki zaddik which also connects to this
+9:54 priest melky or malek you have king and zedek
+10:00 you have priests or righteous right code keeping priest king is pressed to john now how does this relate
+10:09 to khan darwin and the foundation stone manager i'm literally just surfing the wave i
+10:16 haven't looked at this before i'm straight up surfing away with you i mean i i think we deserve to be on
+10:25 cruise control and just surf the wave and oppress the investigation and i definitely want to get you know back on that antion you know just touch on a
+10:34 couple things with that um you know get to that tango you know uh swords of the east
+10:41 you know dig on tangu and the connection with that and the almex and the western shi or shia the mongol
+10:48 get back in the forbidden histories talk some tibet some buddha some solomon maybe talk a little jeremiah
+10:56 you know uh afghan the son of jeremiah okay who also was raised in the house of david this afghan
+11:05 um you know whether we get impressive john 70 with this kabu this chief kabul and
+11:11 connection with this kabul missouri definitely got a touch on the romances back to the lost drives and promised
+11:19 land a big dizzle got some great drought coming out of korea you know talking about the ebaroo that's being found
+11:27 on um you know one of these major is it temples or structures there we're going we're going to dig on that left to my sister dove of zion who drop
+11:36 some damn damn drop man we're going to touch on some damn drop because we can't let our foot off the neck bone of hijack city
+11:44 and i would love to get back in that osp and talk some more china you know the the deliverer name
+11:51 china the you know the liver of the people uh maybe connect that with the capilla drop in the owasp
+12:00 and you know we love preston john and legend and its sources that'll be dope to get another couple of sources out of that so
+12:07 you know this is presta john 73 i can't promise we're going to touch on all these things but that's why we going to
+12:14 press the john 100 because we're on cruise control in the presta john investigation
+12:21 live
+12:23 [Music]
+
+## Chapter 9: Wisdom and correction (12:33)
+12:33 you know tearing down hijack city and again this ain't no history how could it be history when jose three
+12:41 and five tells you to do what oh yeah what what did mama tell you to do
+12:50 forsake all thoughtlessness and live man that means use your mind bone walk in the way of
+12:57 understanding and uh don't correct no scorner you just bring shame on yourself Sign in
+13:06 don't try to correct no uh wicked man it's gonna only be a block to that nugget
+13:13 avery prove not no scorner man cause they're gonna develop a very hard feelings you know and you know try not to
+13:22 you know correct nothing but wise nagas because the wise naga will love you
+13:29 yeah your wise naga will get wiser teacher righteous naga ktc
+13:39 and they will increase in learning we're talking about that wisdom
+13:48 yeah i'm a you know really loves her daiwe you know
+13:58 i'mma cares for david abba hey you talking about the image of hawaii you know when you
+14:06 talk about the press to flow because they have all the elements you know you can't be the image of a wah and just be fire
+14:15 you can't be the image of hawaii and just be water or just the ether
+14:22 or just the uh the earth you know you got to be all these things you got to be the last avatar
+14:30 you know it was a time when you felt your power you felt it so much that you kept going astray instead of searching for hawaii and we
+14:40 you started searching for every hijack in the book man yeah hawaii called you
+14:46 a harlot you know yeah hawaii said to me go yet love a woman beloved of her friend and
+14:54 adulteress even as hawaii loves the children of israel though they turn into other
+15:02 powers and love cakes and raisins because they're baking them to their other powers so i brought her to me i bought
+15:12 her who's her you
+15:19 [Music]
+
+## Chapter 10: Solitary time of redemption (15:22)
+15:22 15 pieces of silver homer barley half armor barley and i said it to her who's her you
+15:30 you shall sit solitary for me many days you're gonna sit down you're gonna sit right there
+15:37 and you will not play the harlot you ain't gonna be no ho no mo why i bought you back
+15:46 you ain't gonna be nobody's hoe you ain't gonna be nobody's harlot yeah manager hawaii is calling you a harlot
+15:54 right because we're going after all these other gods yeah the holidays full of it right
+16:03 hijack city's full of this right and you shall not be any man's wife man you can't be with them other guys man
+16:11 i'm going to destroy you you ain't going to be able to even be with the mother powers man nor will i be yours you're going to sit what solitary you're
+16:20 on time out because you going after other gods rule number one exodus 20 goddess in cold
+16:28 no power before your power for the children of israel verse will sit
+16:37 solitary many days without a king by the time you sir start connecting khan david
+16:45 that means your many days are up and that means it's time to pop off and without a prince no kind
+16:52 without a sacrifice pillar f5 tariff all your sacred things
+17:00 afterwards shall the children of israel return so it's not over my naga
+17:07 this is where we are right now we ktc mhoe we popping off
+17:14 we're looking for that water so condy we you know has to be on our mind bone after Sign in
+17:23 we seek the creator our power then we search for khanda we are
+
+## Chapter 11: The righteous pillar (17:33)
+17:33 we ain't speaking english we're talking david was anointed by hawaii
+17:42 so you seek the creator by ktc by keeping the code that's you seeking hawaii within
+17:50 yourself man within your heart bone then hawaii put you on this investigation
+17:58 we're on part 73 of it where we're seeking david arcane and here we are
+18:08 here we are searching for khan dowie
+18:16 [Music]
+18:20 who oh who is preston john let's go let's go
+18:39 so this zadar this priest this car
+18:43 [Music]
+18:47 this rabbi eleazar ben shamu gives that one pillar the name of zadak zaddik
+18:56 righteous underscoring an allegorical reading of his myth whereby hawaii is the pillar
+19:04 that supports the world this of course is the central premise of monotheism
+19:12 alternatively his comment may be understood to refer to zadak or zadek the righteous man who existed or whose
+19:21 existence is required for the world to continue to exist whoa
+19:30 okay y'all heard this monogamous so according to the jewish mythology you
+19:38 know we're just you know jumping into the mind of a hijack you know to see what kind of babies they got
+19:45 in the bathwater over here in judaism you know i mean stuff you might not know right so
+19:53 how does this connect to this priest or this righteous one right
+19:59 [Music]
+20:01 alternatively his comment may be understood to refer to the zadiq the righteous man whose existence is
+20:10 required who's requiring it do we have any script
+
+## Chapter 12: Seeking the David flow (20:17)
+20:17 stating any type of requirement after you ktc and start to seek hawaii
+20:29 after you connect directly with your frame and your shaper is there a requirement next
+20:39 before you come trembling to the creator in the end of days
+20:47 this can't be history if we're talking about prophecy come on man
+20:57 anybody i think we digging all history over here they stand way over there to the left but not because you can't see the difference
+21:05 between something that's you know behind you and something that's in front of you something that happened before
+21:12 something that ain't happening yet you seen a group of nagas ktc literally out of nowhere
+21:19 [Music]
+21:22 started keeping the code without anyone directing them to do that but the creator
+21:29 then get on the priest king president john king david investigation Sign in
+21:36 now they humble unto the creator and the goodness in these
+21:42 days end of days right i'm getting excited man i'm getting
+21:50 excited man you should too because we talk about you because you see the connection and we have never you know dug on this i'm
+21:58 belly flopping so alternatively i alright the righteous man whose existence is required for the world to continue to exist
+22:07 why would david be a requirement in the end of days for the world to continue to exist what is david
+22:17 bringing you we're talking about the deep
+22:24 we're talking about the water god david got the water right
+
+## Chapter 13: The foundation stone (22:35)
+22:35 you know this that mem you know that flows in the deep man that mem that is fresh-born popping out you know
+22:43 i mean my naga did a black man discover the fountain of youth right so
+22:51 you know my word surface no i mean we're talking the water that they're looking for over here the con david is baiting to try
+22:59 but it's not just some physical water that we're talking about you know i mean we're talking about
+23:05 the order of things we're talking about the water within you
+23:16 don't just get physical with it and say oh yeah there's water that turns me back to the age of 32 that's why we gotta find david it's not
+23:25 it's not that two-dimensional monarchy you know darwin is bringing you the
+23:31 frequency the water that's within you but you got a ktc you got to connect directly with our y
+23:40 first to even access the david flow you got to seek the creator first
+23:48 then access to david flow you know what i'm saying only in the end today so you can't be
+23:55 talking about his story when you talk about the connection
+24:04 seems like there's order popping off right
+24:14 righteous man whose existence is required for the world to continue to exist or it might refer to the principle of righteousness and how the world could
+24:22 not exist without it when we're talking about the cold cold keeper let's go
+24:28 that's why you see kawhi first let's go foundation stones getting good to us the world has a foundation stone this stone
+24:37 serves as the starting point for all that was created and served as a true foundation oh we must just be talking about
+24:46 that that uh good old structure right because proverbs chapter 9 says mama has
+24:54 built her house right wisdom has built her house with his structure the act of building
+25:01 oh we're talking about a foundation stuff we're talking about the frame and the shaper framing and shaping
+25:09 okay i mean that's how we got here i would think it's all happening so the world has a foundation stone this
+25:17 stone serves as a starting point for all that was created and served as a true foundation how did it come to exist in the beginning
+25:26 when a wild desire to create the world he took snow from beneath the throne of glory and cast it into the waters where it
+25:36 congealed into a stone in the midst of the deep this is the center of the universe and from it the earth expanded
+25:45 in all directions began the creation of his world at that foundation stone and built the world Sign in
+
+## Chapter 14: David's discovery (25:54)
+25:54 upon it others say that hawaii took a stone compounded with fire water air and
+26:01 casted into the abyss so that it held fast there holding back the waters of the deep
+26:09 yeah we're talking about that that mem flow man we'll talk about that i mean the fountain of youth must be connected with
+26:17 the primary men right let's go holding back the waters of the deep and the
+26:25 world was planted in that place then there are those who say that hawaii took the foundation stone and heard it to the
+26:33 place designated for the temple and raised his right foot and drove the stone down into the very bottom of the
+26:41 deep and made it the pillar of the earth and founded the word world upon it still others say that hawaii took an emerald
+26:49 stone and grave with mysteries of the alphabet or the a left back
+26:57 talking ebaru not english man and threw it into the water so that emerald stone reminds me of the
+27:04 emerald scepter you know that moshe has this emerald staff in the book of jubilees as well or excuse me the book
+27:11 of yashar as well so it says it drifted from place to place until it came to the holy land and
+27:18 there it sank and the whole world was firmly established on it and that is why it is called
+27:26 even the foundation stone now listen when king david decided to
+27:33 build the temple in jerusalem he commanded that shafts be dug to a depth of 1500 cubits and lo
+27:42 they struck a stone in one of those shafts as soon as he heard of it king david went there with ah
+27:50 he told fell his counselor and with other members of the court they descended into the pit and there at
+27:59 the bottom they saw the immense stone shining like the darkest emerald all those who saw it were amazed and they knew it
+28:08 must indeed be that fabled stone which serves as the foundation world's foundation yet all at
+28:15 once king david was possessed with the great curiosity to see what lay beneath it
+28:22 king david ordered it to be raised but a voice came forth from the stone saying be warned that i must not be lifted i
+28:31 serve to hold back the waters of the abyss hmm all of them stood up in all that voice
+28:40 but king david's curiosity was still not cited he decided to ignore the warning and once more he ordered the stone to be raised
+28:48 none of his advisers dare say anything for they feared his wrath after a great effort a corner of the foundation stone was lifted and king
+28:57 david bent down and peered into the abyss beneath it there he heard something like the sound of rushing waters
+
+## Chapter 15: Saving the world (29:06)
+29:06 why i mean even if this was make believe judae a mythologies is an
+29:13 interesting story because it connects to you know a lot of the the orientation right because ain't no
+29:20 way this is happening on a ball you don't got no waters beneath on the ball man you spinning on the ball
+29:29 on the waters it's just come on man you spin it at a thousand miles per hour or are you firm fixed and movable
+29:39 wow so king david bent down and peered into the abyss beneath it there he heard something like the sounds of rushing water
+29:47 and he suddenly realized that by lifting the stone he had set free the waters of the deep once again the world was in danger Sign in and
+29:55 being deluged deluged as in the time of noah
+30:06 so let's try to put this together with any type of flood that popped off after this uh you know time of david is
+30:14 popping off you know what i'm saying you know um is this how they knew that something was about to happen again
+30:23 king david trembled with fear and he asked the others what they might do
+30:29 to cause the waters to fall back
+30:39 i'm just thinking about this uh you know just a flood situation we got to get back in that flood of 899 again
+30:47 i think it's 8.99 889 something like that that's just breaking down some of these major you know just one of
+30:55 the most major floods and there's a couple other ones that we can try to pin together with chronology as well not just dealing with noah and atlantis
+31:03 but you know anything um you know similar that's happening elsewhere you know what i'm saying
+31:10 king david trembled with fear he asked the others what they might do to cause the waters to fall back but no one spoke then king
+31:19 david said perhaps if i wrote the name of hawa on a pot share and cast it into the depths we might be
+31:27 saved but does anyone know if this is permitted still the other said nothing in king david grew angry and said if any
+31:34 one of you knows this and still refuses to answer then your soul will bear the curse of the end of existence
+31:44 then i had to fail spoke surely the name can be used to bring peace to the whole world
+31:52 so david picked up a pot shirt and scratched the four-letter name of hawa
+31:58 into it and cast it into the bottomless pit all at once the roar of the waters grew
+32:06 fainter and they knew that they had been saved by the power of the name
+32:13 in the days to come king david repented many times for his sin and he gave thanks to a while by for sparing the
+32:22 world from another flood and his son solomon had the holy of holies of the temple
+32:28 built exactly above the foundation stone for both the stone and the temple bore the seal of hawaii's
+32:37 blessing hmm now this is the only time you ever hear
+
+## Chapter 16: The guarded name (32:46)
+32:46 about king david having any other type of sin other than what they claim was the murder of
+32:54 uh your uriel or yuri you know which we correlated in the chronology with this queen tamar
+33:02 and david sausalin relationship and this yuri that was you know supposed to be promised to her and
+33:09 you know sounded very similar with david and yuri and bathsheba you know if bathsheba is just the title and queen
+33:18 tamar you know it's also a title you know do these things match up so we talked about that before
+33:25 um but here we go with this other sin and can we venture to say that it's possible
+33:34 that his transgression was this and not that you know we don't know i mean are we
+33:43 saying he had you know this and that you know or is this his transgression you know that the
+33:50 uh translators were you know trying to you know kind of glaze over because they don't want us talking about no emerald
+33:58 stone in the waters of the abyss and the foundation stone i mean that's given too much into orientation man
+34:08 into hebrew you know cosmology right so others say that after king david found the stone resting on the mouth of the Sign in
+34:16 abyss with hawaii's name on it he put the stone into the holy of holies of the temple the sages were concerned that
+34:24 some young men might learn the true pronunciation of the divine name from the speaking stone and thereby
+34:33 destroy the world so they built two lions of brass where they placed by the holy of holies on the right and left if
+34:41 anyone entered and learned the divine name these lines would roar when they came out so frightening that
+34:49 he would forget the name further a divine blessing was said to emanate from the foundation stone
+34:58 which was bestowed upon israel from the holy of holies some say that this blessing came from the wings
+35:06 of the dragons and they say angels we know that there ain't no man with wings we're talking fire-breathing dragons
+35:13 like the seraphim yeah i mean like the burning the fiery ones monogamy let's go
+35:21 angels and cherubim okay that hovered above the foundation stone so these men with wings
+35:29 are these dragons that are hovering above the foundation stone and that the stars and planets join the blessing as well
+
+## Chapter 17: Prophetic signs (35:36)
+35:36 but when the temple was destroyed the blessing was lost others say that the angels above and israel below hold
+35:45 all hold fast to the foundation stone which rises up to heaven and comes to rest among the righteous
+35:53 and if that stone which hovers in the air should fall to the earth it would be a sign that the days
+36:00 of the messiah were at hand well who's the messiah i don't know
+36:08 all i know is that hosea 3 says you're gonna wake up israel's gonna return seek hawaii
+36:16 and david in the end of days jeremiah 30.
+36:23 let's get it i mean it's getting plainer and plain we're not over here making up no new doctor my naga we reading the script
+36:32 like you got the script but we're reading and putting it together with a dragon flutter perspective
+36:40 surfing away
+36:43 [Music]
+36:49 man we taking the time man we on cruise control
+36:57 i'm cruising with the cons right now jeremiah 30 verse 9.
+37:08 [Music]
+
+## Chapter 18: Prester John investigation (37:14)
+37:14 wow
+37:17 [Music]
+37:19 but they shall serve hawaii their power right just like isaiah 3
+37:27 seek hawai your power and david your king your car
+37:36 whom i will raise up
+37:42 unto them like what the end of days i will raise him up like when the end of
+37:49 days when you ktc and serve the creator your power see khawa and david like hosea 3.
+37:59 so why is jeremiah repeating the same thing that hosea or
+38:06 joshua is that there would be a con raised up Sign in
+38:14 they talking about the tree of souls the foundations
+38:22 there's something about this foundation stone you know they're talking about david raising the stone if this stone hovers in the air it
+38:29 should fall to the earth it would be a sign that the days of the mashiach were ahead
+38:39 whom i will raise up unto them
+38:47 [Music]
+38:52 yeah meditate on it man
+38:55 [Music]
+38:59 because it's all happening we're talking jeremiah we're talking jeremiah and my nagging
+39:07 we're talking jeremiah well you know we'll get there man we're going to talk some more today you know but just think
+39:15 about it you know what why would jeremiah be so close to david you know why would this be a thing you know
+39:23 you know why would jeremiah be you know so privileged you know to speak about the khan to talk about the con
+39:30 yeah i'm in the press to pack we in the press to pack hey let's let's dig on some presto links books
+39:38 and maps and the press to pack it nag is dropping on the drop deals of the week man and we got the presta packs
+39:46 with the nagavu shirts going out to all my noggins that ordered them last week this week some already went out the rest are going out
+39:54 today and tomorrow so you know love to share candy she's popping off my knock has got the press to pack and a
+40:01 free nagaville shirt this week for only 60 dollars and we might continue it for another week you know i mean if you haven't got yours yet we might have a
+40:10 couple i think i got like two or three press the packs left all me so i got to order some more so you know hey
+40:17 holla at you i'll let you knock if you need to press the pack and we'll still throw in a knackerville shirt hey how tall monaghan's popping
+40:25 off and uh we got new shipments coming in of the ether packs one twos we got a brand new shipment of flat packs with all your
+40:33 flat drop so you know get out of this music at four three two the drop dot com music at four three two the drop dot com
+40:42 and get your press to pack this is that thousand dollar book medieval empire of the israelites we're just asking about
+
+## Chapter 19: Afghan origins (40:50)
+40:50 jeremiah or jeremiah who or hermes love to the
+40:58 you know real one man you know neighborhood name whose name is hermes right so a lot of folks didn't know he's named
+41:06 after jeremiah right come on you're my who
+41:17 now that's a great source and it's also in the drop library at four three two the drive dot com look
+41:26 out for the new website oh boy i'm so excited because you know
+41:34 we ain't really got to pop it on the website in a little bit so you know i look forward to you know bringing all this together man and um you know making
+41:41 it our one stop spot of course for the drive let's belly fly man we're we're gonna uh
+41:48 better fly back man where's my little search bar okay there we go belly flopping to uh
+41:56 page three 323. Sign in
+42:03 of the pdf
+42:10 [Music]
+42:16 i'm just a little interested in this afghan royal family you know
+42:21 [Music]
+42:28 because why would jeremiah feel you know so confident to talk about the khan like this you know
+42:37 i mean you saying a lot if you saying that the most i will raise him up in the end
+42:44 of days you know you're saying a lot man let's get it bigger
+42:50 [Music]
+42:52 let's go man let's pop off
+42:55 [Music]
+
+## Chapter 20: Historical analysis (43:24)
+43:24 all right it's going to reload so i can get it bigger but i'm just going to read what i see here hopefully you can see that now it says according to the legend the
+43:33 rulers of afghanistan
+43:35 [Music]
+43:38 are the descendants of the ancient israelites and we have already you know pressed the john 7 and go get it connected to afghan
+43:47 with the corvair with the keeper you know with the hebrew you got to know that afghan is a hebrew
+43:55 you know that you start looking directly at the home of the ebiru which is what they call america today
+44:08 a lego
+44:13 [Music]
+44:19 we gotta get it bigger so we get man this is something that you ain't gonna really see
+44:26 talk nowhere you know i mean like you know this is something you gotta really dig on you know in real time i'm not you know what i'm saying
+44:35 because you might go over your head bone you know when jeremiah's popping off you know talking about
+44:42 this uh you know david flow you might say you know why man you know what's what's the significance of you
+44:50 telling us to search for the creator and condole we in jose 3.
+45:01 all right that's a little bigger all right let's go from here let's go so again according to
+45:10 the legend the rulers of afghanistan are the descendants of the ancient israelites from the tribe of benjamin
+45:18 all right so you already know we're talking about some straight up nagas it is extremely revealing that this
+45:27 assertion was expressed only in the 17th century wow
+45:35 1600s that is after the breakup of the empire
+45:42 so this is after the breakup of the empire of who you my naked 1600s come on man
+45:50 right after this you got the chickamauga wars right to come say hebrew last day trying to rally the tribes against all
+45:58 the hijacked man put it together with your american history we are connecting the mongol flow
+46:06 history we're connecting that with this you know um Sign in
+46:12 you know chinese uh hindu flow we're connected that with the american flow manager we're connecting all these flows
+46:21 man that they said you know should not go together you know no one said that the mongol history is gonna connect with the american
+46:30 history with the hebrew history and then you can see the duplicates in the chinese history the japanese history
+46:37 the hindu history oh man it's all happening so check it
+46:46 [Music]
+46:48 the adherence of this version maintain that king shah ooh
+46:57 all right so remember david replaced saul israel wanted a king hawa gave him saul
+47:07 saul ruled them like a king then they didn't like that they asked for help
+47:14 they got a course correction they got a car they had a king they got a con they got an anointed car
+47:22 and khan king david so now they had a real kind a priest king right
+47:30 a real cop so david replaces saw
+47:37 [Music]
+47:46 or jeremiah who also had a son named afghana
+47:57 so afghan where you get afghanistan originally and truly is the son of
+48:04 jeremiah grandson of king saul now you remember how david loved jonathan right so
+48:13 he took care of the whole house you know he took care of jeremiah
+48:22 the son of saul so he had to take care of afghani man
+48:30 who also had a son named afghani jeremiah died approximately at the same time as his father sau
+48:37 and afghanistan position in the rule of king david and renamed and remained at the court
+48:46 during the rule of solomon and then it goes on you know i'm saying to talk a little more we're gonna
+48:55 jump back in like we did before and maybe get back on these tribes of arab al rashid i mean
+49:02 this gets very interesting 400 years later during the troubles of israel the afghan family resettled in the province of gur
+49:11 they say now the center of afghanistan but we know they're not talking afghan there not when they're talking cabal
+49:19 cabal and we can connect the cabals we start connecting their cabals man
+49:28 oh man it's all happening i mean you got kabul
+49:38 you know afghan right i could spit if i could spare afghan man messed up
+49:46 i missed it here we go this is when it gets real funny man like
+49:54 we got on number 70 with this so you got cabal afghan
+50:02 cabal is the capital and largest city of afghanistan
+50:11 right
+50:21 [Music]
+
+## Chapter 21: Kabul and linguistics (50:37)
+50:37 now check out this other spelling of it c-a-b-o-o-l so you can spell this
+50:45 k-a-b-u-l or c-a-b-o-o-l or any other cabals right and now you got what's a cabal what's a Sign in
+50:54 cabal you know this is a whole other definition of a cabal now right so this cabal you know it's very important
+51:02 so cabal was known by different names throughout history its meaning is unknown but we're about to get some drop
+51:09 when we cross reference this with cabal in america back to the afghan flow but this is all
+51:18 substantiating drop giving you more validation that everything they're saying is over there was originally over here and all they're
+51:24 doing is photocopying it trying to trick us into thinking that that's the old world when we're in the ancient love
+51:32 song so over here they're gonna lie to us and say that the cabal
+51:40 k-a-b-u-l or k-a-b or c-a-b-o-o-l it's a
+51:48 you know the season k's are interchangeable obviously all right all right now they're saying the meaning
+51:55 is unknown but certainly predates the advent of his
+52:03 again this is a relatively new flow when it was an important center
+52:10 on the route between india and the hellenic world
+52:17 check it in sanskrit it is known as kuba
+52:25 monaka yeah man very yeah right
+52:33 what's up with this kubha kuba come on man sanskrip script it's cuba
+52:42 cuba's where where's cabal where's kabul let's go man
+52:49 come on man where is c a b
+52:58 o o l come on i'll help you out man i'll help
+53:05 you out yeah man i can't make this stuff man
+53:11 i can't make this stuff up my knock so you see this is why it's so
+53:19 fun digging on f afghan and we just went on this train of thought digging on
+53:26 jeremiah chapter 30 right he's talking about david whom i will raise up huh
+
+## Chapter 22: The prophecy of return (53:37)
+53:37 now we're surfing the wave that you know this is the same jeremiah although you know you know they'll put together you know
+53:46 you know whatever flow they want to in their own genealogies which may or may not be accurate you know we have to do our own
+53:53 digging but you know there's a jeremiah here right
+54:01 and this jeremiah here is telling you that hawaii's gonna burst your bass man break his yoke from off your neck get
+54:08 you out of captivity out of this time of jacob's trouble and you know what's gonna happen man the
+54:16 strangers will no more make you they slaves you're gonna be free with all this freedom comes what man
+54:22 that you serve the creator only and seek david your king again serve
+54:30 david your king or seek david your king either way you do that after serving and seeking out the creator first
+54:39 it ain't like christianity where you gotta go through a hijack to get to the creator you don't gotta go to know jc
+54:46 to get to know hawaii you gotta go directly to hawaii to even get on the david flow
+54:56 because this is who hawaii will raise up unto you but they just talking miss sheoks over Sign in
+55:04 there right nah man
+55:10 with sheox over here yeah man don't fear servant jacob man
+55:17 cause uh says why neither be dismayed or israel for low i will save you
+55:24 a while didn't say david is your savior a while came right back and said i am your savior just like isaiah 43.
+55:33 i will save you christians looking for jc everyone looking for somebody but
+55:41 no one's truly looking for the creator but to to get saved man you need to
+55:48 serve man you want to know what structure is what are you serving
+55:58 what are you building with your frequency are you building at all are you building anything with your frequency man
+56:08 you can't tap into the water you can't see that we raising up
+56:22 i will save you from afar and your seed from the land of their
+56:28 captivity and jacob shall be quiet and at ease and no one will make him afraid
+
+## Chapter 23: The legend of Kabul (56:40)
+56:40 let's go so jeremiah is saying that you will serve hawaii and david your
+56:48 king whom i will raise up unto you we thought about that connected that to
+56:55 what
+57:10 jeremiah the adherents of this version maintain that king saul had a son jeremiah
+57:18 who also had a son afghan we looking in this afghan business over here
+57:26 after after understanding that afghan served in david's court and solomon's court
+57:35 afghan over here you got the caboose pashto the capital largest city of afghan but
+57:42 is this the only place in america named kabul especially seeing that they're spelling it c-a-b-o-o-l
+57:51 we spell it c-a-b-o-o we find one more in missouri
+57:59 they say whoa if you could if you came this far make sure you don't confuse it with kabul with a k
+58:07 but then what are they going to say because they just told us in this kabul that this was an unknown
+58:14 situation right hey this is deep man this is why i had
+58:23 to come back to it they said it's unknown right
+58:35 oh there we go its meaning is unknown but certainly predates the advent the advent
+58:45 the invention of islam when it was an important center on the route between india and the
+58:53 greek world or the hellenic world in sanskrit it was known as cuba
+59:02 well then you say where's missouri have to do with cuba because we're just talking kabul
+59:14 texas county missouri let's go the city was named after kabul afghanistan
+59:21 why would the name of missouri city after a s city in afghanistan this is a coincidence you think there's
+59:30 a kabul city named after afghanistan and every continent why would it be here let's go the
+59:38 english spelling of the name in 1882 the british army had withdrawn from kabul at the end of the second anglo-afghan war
+59:45 the year before as the legend goes one of the construction engineers here we go some engineer who built the railroad
+59:54 through kabul also worked on the railroad in afghanistan so because an engineer Sign in
+1:00:02 building the railroad they said worked in afghanistan but now he's in missouri and this is how it got his name huh
+1:00:11 man y'all believe this hype y'all believe this man so it's named after
+1:00:20 a railroad construction person who thought who thought this area
+1:00:28 of southern texas county looked similar
+1:00:36 to kabul afghanistan so they named this city after kabul
+1:00:43 afghanistan because a railroad engineer thought it looked like kabul afghanistan
+1:00:52 prior to being called kabul the community was called cedar was known as cedar blood
+1:00:59 it remains the only kabul in the united states of america so this is the only one
+1:01:07 it's the only one and it gets deeper old legends claim that kabul was named after the
+1:01:15 indian chief wait a minute because didn't they just tell us its meaning is unknown we're just
+1:01:23 looking up kabul afghanistan yeah they tell us all this drop
+1:01:34 oh they're gonna throw that barber right on facebook
+1:01:49 hebrew word of the day yeah man we gotta surf the wave with the
+1:01:57 swan knights to understand the barbary war to understand what is a
+1:02:05 babar swan swan knights but let's go let's go because
+1:02:14 it's getting so good so good old legends claim that kabul was named
+1:02:22 after an indian chief they just said kaboom you know known for his gardens
+1:02:30 unknown origin let's go its meaning is unknown certainly predates the
+1:02:39 invention of islam let's keep going and sanskrit is known as cuba whereas greek authors of classic
+1:02:46 antiquity referred to it as coffin cafes or koa the chinese traveler shwan zhang
+1:02:55 recorded the city as kaff the name cabal was first applied to the cabal river
+1:03:02 before being applied to the area situated between the hindu kush and singh
+1:03:10 this area was also known as kabul star alexander cunningham noted in 19th century that confo
+1:03:18 as recorded by the chinese was in all likelihood the name of one of the five yushi or takari tribes cunningham
+1:03:28 added that this tribe gave its name to the city after it was occupied by them in the second century bce this supposition seems likely as the
+1:03:37 afghan historian mirror gulu muhammad wrote that in the avesta or sacred book of zoroastrianism
+1:03:46 kabul was known as vicar by cara
+1:03:55 carreta my naggy suffering away man we're talking nakara and the cariots and the karakatai and
+1:04:03 the connection with the presta connection with david now we're connecting this cabal with the afghan flow to connect it with
+1:04:11 david and they tell us that cabal was known as this vai carretta come on man
+1:04:19 kara means black or melanated in the turkic so you're just talking about a brother or ta
+1:04:26 karata manager just like kara cut thai let's go katai is the cat they
+1:04:34 whereas the greeks of antiquity referred to it as orto spana or the high place Sign in
+1:04:44 which corresponds to the sanskrit word or da hastana which was applied to cabal
+1:04:51 got it it remains unknown when the name cabal
+1:05:01 was first applied to the city however it came into prominence following the destruction of kappa
+1:05:08 and other cities in what is presently afghanistan by genghis khan
+1:05:17 in the 13th century so we always point to the 1200s when it comes to genghis and we've been talking david and
+1:05:25 since the very beginning we've researched that there was a war between king david and genghis khan in 1202
+1:05:32 look at the timeline right genghis's death is 12 27
+1:05:39 about 25 years after rolling up on the priest king president john right here in america we're going to get some of that in the swords of the east talking tan
+1:05:48 duke tango all this afghan talk man keeps going back to america
+1:05:56 genghis khan president back to america back to tangu back to uh any uh
+1:06:04 cover back to the flow the keyboard back to the flow yeah get pressed to john 70 man you know
+1:06:12 i'm gonna leave the lane so you can surf the way with all the prestas the entire playlist man you got on the drop
+1:06:19 so they're telling us
+1:06:22 [Music]
+1:06:24 according to the legend one can find a lake in kabul in the middle of which the so-called island of happiness
+1:06:32 could be found where joyous family and musicians live okay okay okay that's funny man i mean
+1:06:40 again they say all this but they started off with saying that its meaning is unknown
+1:06:48 we follow the same kabul to the only kabul in the united states just a small town they like to put these
+1:06:56 little towns oh just 2000 people you know just ghost town you know not nothing nothing to see here boss
+1:07:04 nothing to see here boss man you know i've been everywhere i've seen everything nothing to see here
+1:07:13 come on man slow down man slow down man kabul okay okay named after afghanistan
+1:07:23 old legends claim that kabul was named after the indian chief who lived there
+1:07:28 [Music]
+1:07:30 whose name was chief kabul
+1:07:33 [Music]
+1:07:37 the story continues with the narrative that chief kabul and his sweetheart jumped into the onyx pool
+1:07:45 to their deaths at cedar bluff kabul their parents disapproved their relationship so
+1:07:53 they're going to throw out completely out the window the fact that these people are at war right they're just gonna make it into a romance we're
+1:08:02 gonna talk some romance love to the templar but yeah you know we you know
+1:08:09 they're gonna throw out any other possibility for their death other than their parents disapproving of their marriage come on
+1:08:18 so this great chief just jumps to his death because his mama and daddy her mama and daddy don't like them
+1:08:24 [Music]
+1:08:26 this legend was depicted in 1903 poem legend of kabul written by tug wilson and ben durnell Sign in
+1:08:35 the yearbook at kabul are five schools or four schools is
+1:08:41 still known as the kabul named for chief kabul manager
+1:08:51 [Music]
+1:08:53 and then you're gonna go into the senses and stuff you know they're not gonna give you no more drop than that that's for you drop nation to pick up
+1:09:02 who is this chief kaboom you know see what we could find on it you know i mean you know might be some books out there
+1:09:10 digging on it you know you let me know pronounce k bull like cable like cable you know
+1:09:19 yeah okay okay okay okay
+1:09:24 [Music]
+1:09:31 we're just talking missouri what does missouri have to do with kabul
+1:09:38 the indian chief
+1:09:40 [Music]
+1:09:44 you know i don't know if they have any more stories arounds and i'll do a quick
+1:09:51 search for the fun of it
+1:09:55 [Music]
+1:10:02 let's put in chief kabul i'm gonna spell it the other way too
+1:10:10 [Music]
+1:10:29 [Music]
+1:10:36 yeah i searched this before man at least on google they try to hide this information i know some of my noggins y'all on some
+1:10:43 other search engines man you know let me know what you thought
+1:10:49 [Music]
+1:10:50 but everyone's pretty much repeating the same thing you know indian chief who lived there named chief kabul you know kind of like that
+1:10:59 show low you know arizona you know oh it's just named after a card game shiloh show low yeah
+1:11:08 kabul kabul yeah it's just named after an engineer who he worked in afghanistan
+1:11:17 damn i mean they just they can't be that creative these days they're just running out of you know creativity fast man
+1:11:34 [Music]
+1:11:41 [Music]
+1:11:42 yeah so this is the same thing as the wiki you know old legend clan that caboose named after the indian chief whose name is chief kabu cable
+1:11:51 so they're gonna keep you know repeating that talk about the love story but they're not really going to give you the drop of who this koopa is because then they
+1:11:58 say he's cuban i can't make this stuff up my knife
+1:12:05 what they say the sanskrit
+1:12:10 [Music] Sign in
+1:12:14 in sanskrit it was known as kuba so we're getting a little here
+1:12:23 a little there
+1:12:24 [Music]
+1:12:30 i'll leave this for you we got this before the legend of kabul and this whole you know poem this patsy
+1:12:38 watts situation with this onyx pool and the indian warrior romance
+1:12:49 [Music]
+1:13:01 [Music]
+1:13:14 and just the more we look into this stuff it always kind of reminds us of these damn damns you know i'm saying because they you know like to talk about this
+1:13:23 population rising in this 1891 now we know what that was doing around this time
+1:13:30 you know we know what they was popping off you know all these damn dams popping off so what really happened to this city you
+1:13:39 know anything that it looks like now could not have been what it looked like when it first you know popped in there
+1:13:47 yeah they're going in their own you know town history the church built in 1825 come on man this is after the
+1:13:55 chicago wars man matter of fact this is right after this column say war they moved into a lot of these spots
+1:14:03 right after the dakomsa war man this we gotta know so whatever they're claiming you know it's theirs and
+1:14:11 you know their history they always you know pretty much start right there in the 1890s they don't really connected nothing other than that
+1:14:18 because it's all about the indian chief man fights the lover chief kaboom
+1:14:32 just a beautiful poem i'm gonna leave it you know let me know if you get some drop out of it we're gonna keep surfing the waves man all the way in and
+
+## Chapter 24: Redemptive libations (1:14:40)
+1:14:40 getting back to this tree of souls just a little bit more in this because they talking about a messiah
+1:14:49 being there let's read the fine print a myth in the
+1:14:56 why sanhedrin 29a asserts that hawaii used a shard to hold back the waters in
+1:15:03 exactly the same way that david did
+1:15:13 so how did david know to pop off how did his advisors know to pop off in a safe exact way
+1:15:21 hawaii prevented to hone the lower water from rising up to place
+1:15:28 by placing a shard above the water you know it's interesting we know that
+1:15:35 to home is also
+1:15:43 what they would call you know thomas but in hebrew it would be to home and we read a lot about this apostle thomas
+1:15:51 situation you know i mean and interesting that his name is to home after these deep deep waters man
+1:16:00 to home you can spell it uh t-e-h-o-m some spell it with the t a or just t o
+1:16:09 but it's literally the deep or the abysmal
+1:16:18 so they're saying this pillar or here's you know she's showing the pillars of the earth
+1:16:25 the foundation stone that's you know trapping in these waters of the great deep and somehow david raises his stone Sign in
+1:16:32 even a little bit requires an enormous effort i mean what kind of magic was king david using to raise this stone
+1:16:42 he said it was a transgression right so you had to make atonement for this sin and was this the great transgression
+1:16:49 of kande david not the murder that they're trying to put you know what i'm saying but
+1:16:57 interesting his connection with the home and this thomas and you know i've been seeing this reflection of this new testament thomas
+1:17:05 with something much deeper you know i mean literally because you're talking about the great deep mine
+1:17:16 thomas is the great deep
+1:17:28 you know the gnostics you know have their own spin on it you know they use this text to propose that the
+1:17:36 original creator god pre-existed elohim and gave rise to such
+1:17:43 later divinities and spirits by way of emanations progressively more distant and removed
+1:17:50 from the original form then you got kabbalah kind of reminds you of the cabal right i can't make this
+1:17:59 up doesn't kabbalah remind you of kabul
+1:18:06 or cuba or kaboo like
+1:18:14 cable like chief kabu what does kabbalah got to do with kaboom
+1:18:22 huh come on man
+1:18:30 we just got to do it to home it's also mentioned in the first of seven infernal
+1:18:39 so oh we got more seven cities but now they're infernal habitations
+1:18:45 seven cities seven pillars that correspond to the 10
+1:18:58 q-l-i-p-h-o-t-h literally peels of jewish kabbalistic tradition often in place of sheol
+1:19:07 and of course you got the ab zoos and these other flood flows called anger
+1:19:14 back to that curve flow right it's the name of for fresh water from underground aquifers
+1:19:22 that mim is flowing which was given a religious fertilization quality
+
+## Chapter 25: The fountain of youth (1:19:31)
+1:19:31 fertilizing quality in sumerian acadian mythologies lakes springs rivers whales and other sources
+1:19:40 of fresh water were thought to draw their water from the abs ooh somebody's talking about that
+1:19:47 men be flowing right we're just talking to tahoe tohon
+1:19:54 what's it got to do with the tomas man
+1:20:14 [Music]
+1:20:17 right
+1:20:19 [Music]
+1:20:24 i i kind of got popped off man with these questions this i was asking on israel national news.com
+1:20:31 [Music]
+1:20:33 in this epic teaching of the opening two-part shot of the book of genesis better sheath and noah rabbi richmond
+1:20:42 reveals what went wrong with the world so perfectly created by awa himself declared it it was very good
+1:20:52 and how the world within the span of 10 generations descended into a mysma of human depravity Sign in
+1:21:00 in the role that water played in the creation of the world in the punishment of the wicked
+1:21:07 and in the redemption of the pure at heart listen up you know they just asking
+1:21:14 questions they say what was king david's connection
+1:21:20 to the hidden waters of the tahoe
+1:21:25 [Music]
+1:21:30 buried deep within the bowels of the earth what is the role that these hidden waters will play in the future
+1:21:37 redemption of mankind whoa oh
+1:21:43 we're just talking about the water but they shall serve the creator hawa
+1:21:51 and david there khan whom i will raise up
+1:21:58 unto them we're talking redemption
+1:22:05 right what was king david's connection to the
+1:22:13 hidden waters of the tahoma naga to home another to holman thomas in hebrew
+1:22:22 home my nugget yeah you know
+1:22:29 another reflection in the good old new testament right that has a deeper meaning a deep deep
+1:22:38 deep deep meaning though you know because we're talking to home or great d
+1:22:48 the abyss but it ain't this where the fountain might be popping off from
+1:23:06 right where do you think a fountain might be where do you think this
+1:23:12 healing water might be coming from right
+1:23:22 where do you think the water's coming from to account for the prester's age and
+1:23:34 work around it robert silverberg writes in his 1972 book the realm of press to john that the let i mean everybody's writing
+1:23:41 about the president you just catching up to this negro did a black man discover the fountain of view of negro
+1:23:50 who got the water who got the who who got the car who's connected with the waters of the abyss the great deep which means you
+
+## Chapter 26: Immortal monarchs (1:23:58)
+1:23:58 gotta connect to your levi leviathan we got some drop on that let's go
+1:24:09 oh this is too much fun man
+1:24:16 [Music]
+1:24:18 so whoever drinks of its water three times without having eaten will have no illness for 30 years and when he has drunk of it he will feel as if he has
+1:24:27 eaten the finest meats and spices for it is full of hawaii's grace this water that makes you feel like you ate the
+1:24:35 finest meat and spices a person who bathes in this fountain someone asked me is uh preston john john
+1:24:44 the baptist go get the drop all we could say is that before we talk
+1:24:52 about baptizing you in the name of the father's son in the holy spirit preston john was bathing his tribe in a fountain of
+1:25:01 youth whether he be of a hundred or a thousand years old he will regain the age of 32.
+1:25:10 that's real life this is living water Sign in
+1:25:18 this is water from the to home water from the abyss know that we were born the whole tribe
+1:25:26 and baruch in the womb of our mother 562 years ago what kind of water
+1:25:34 has made these people 562 years old and since then we have bathed or been
+1:25:42 baptized john the baptist pressed to john in the fountain six times
+1:25:49 [Music]
+1:26:04 uh
+1:26:11 [Music]
+1:26:15 you know we just surfing away that's all i can say who
+1:26:24 is press the child
+1:26:30 [Music]
+1:26:37 any uh we'll get we'll get to
+1:26:45 i just want to dig on the press this is the picture they took off the link about the fountain of youth you know so we gotta
+1:26:53 bring it up ourselves now el presta one emperor de los abbasidios
+1:27:02 this man is who they're searching for for how long
+1:27:22 [Music]
+1:27:29 500 years my night
+1:27:32 [Music]
+1:27:34 okay to the black man discover the fountain of you
+1:27:42 know that we were born and blessed in the womb of our mother 562 years ago and since then we have bathed in the fountain six times in other words
+1:27:52 president john was letting readers know by the miracle of the fountain of youth the waters
+1:27:58 the deep waters he was 562 years old and going strong
+1:28:08 as a result of this interpolation building on the fountain of youth herodotus has identified ethiopia which won
+1:28:17 1500 years before europe's difficulty in making contact with president john then was of no moment silverberg argues for he was
+1:28:25 immortal he got that wall presta got the wall
+1:28:35 for he was immortal and could wait a while longer to be discovered presta john was in that most exclusive
+1:28:44 club of personalities who had stay in power for centuries not just
+1:28:50 minutes but not okay okay the portuguese encounter yeah they're looking for press to chime right
+
+## Chapter 27: Crusades and truth (1:29:00)
+1:29:00 i just said the portuguese back to the portuguese monument this is a monument in portugal to the seafarers who search
+1:29:09 for president john from 11 45 16 45 or not
+1:29:15 searching for the preston
+1:29:31 everybody knows a copper colored con and if this is the kind of the world then you got to know what the people look like
+1:29:39 you got to know that this is a specific tribe of these so-called negroes today a specific tribe of these so-called Sign in
+1:29:47 african-americans today the lost ones that know nothing about their origin these days
+1:29:54 they have to rely on everybody every test possible to try to put them somewhere
+1:30:01 you are in the land of preston john and they kept searching for him
+1:30:10 all the way up into 16 45 man then we just dig on all this drop in the
+1:30:16 16th century 17th century and we talking afghan and
+1:30:26 you know all this drop popping off man
+1:30:35 you know i can't make this up am i not i'm they're talking 17th century not me
+1:30:45 all i can say is that it's all happening afghan from the tribe of benjamin
+1:30:55 extremely revealing that this assortation was expressed only in the 17th century that is after the breakup of the empire
+1:31:05 so something happened to break up the empire in this 1600s or this is you know the fall the
+1:31:13 final fall of things then you have another fall with the chicago up until the say
+1:31:22 1800s tribal war in america who are you
+1:31:30 the breakup of the empire the birth of this islam right jeremiah's son of saud
+1:31:38 afghan son of jeremiah served in the house of da we
+1:31:46 got it
+1:31:47 [Music]
+1:31:51 slow down man slow down they had some questions right
+1:32:02 in the israel national news what was king david's connection what was
+1:32:10 king david's connection to the hidden waters of
+1:32:19 the tahoe great question what was king david's connection
+1:32:28 to the hidden waters of the home good question good question
+1:32:37 we you know we could dig that because we ask the same thing you know in our own way we ask the same thing
+1:32:45 we're talking found the youth and all kinds of cool stuff right at the end of the day we keep asking the
+1:32:51 same question they ask which is great
+1:32:56 [Music]
+1:33:02 did a black man discover the fountain of youth what does
+1:33:10 these waters have to do with the great deep what does the fountain of youth have to do with the great deal
+1:33:17 what does it have to do with it the home and what is it the home have to do with uh
+1:33:24 to own thomas or twin
+1:33:32 hmm okay bury deep within the bowels of the earth
+1:33:43 what is the role of these hidden waters what role
+1:33:52 will these hidden waters play in the future redemption of all mankind
+1:34:00 [Music]
+1:34:03 of all knocks and how is this redemptive process presaged or
+1:34:11 you know prophesied and choreographed in the awesome collaboration of the water libation Sign in
+1:34:18 enacted each day in the sukkot pilgrimage festival and the whole attempt okay so they're they're acting
+
+## Chapter 28: Exilarchs and sects (1:34:26)
+1:34:26 it out they're enacting something about water libation
+1:34:33 liberation redemption of all
+1:34:41 nagas and they're asking what king david has to do with this hidden water
+1:34:49 [Music]
+1:34:51 okay
+1:34:52 [Music]
+1:35:01 but they shall serve hawaii and david the king whom i will raise up unto them they're talking about
+1:35:08 redemption right alas for the day is great so that none is like it is a time of
+1:35:17 trouble but we need redemption but out of it shall he be saved who
+1:35:24 jacob monaghan right it shall come to pass and that day says
+1:35:32 hawaii that i will break his yoke from off your neck and will burst your bands and strangers shall no
+1:35:40 more make you their slaves we talking redemption but you will serve hawaii
+1:35:48 and david your car whom i will raise up i will raise up i will raise up until
+1:35:56 the israelites the chickamauga
+1:36:07 the tribe therefore fear not jacob my servant
+1:36:15 don't be dismayed for i will save you we're talking redemption what does david
+1:36:22 have to do with the redemptive water for lo i will save you and your seed
+1:36:29 from the land of their captivity jacob shall again be quiet and at ease and none shall make him afraid for
+1:36:37 i am with you says the water save you we talking redemption
+1:36:45 for i will make a full end of all the nations that have scattered you whether i have scattered you but i will
+1:36:52 not make a full end of you for i will correct you in measure
+1:37:01 uh but you can't correct no scorner and you can't correct no scoffer
+1:37:09 you can only correct a wise knocker i will not make a fool into you but
+1:37:18 i will correct you and measure how i will discipline you in measure but will not
+1:37:25 utterly destroy you so you might still feel like you're getting corrected but don't fear you're not being utterly
+1:37:34 destroyed for thus says hawaii your power
+1:37:43 your hurt is incurable and your wound is grievous none deemed of
+1:37:51 your wound that it may be bound up you have no healing medicines
+1:37:59 you need to be healed my nagging we need healing and your lovers have forgotten you they seek you not
+1:38:08 for i have wounded you with the wound of an enemy with the chastisement of a cruel one
+1:38:16 for the greatness of your iniquity because your sins were
+1:38:23 increased what's saying man
+1:38:41 go love a woman beloved of her friend an adulteress even as hawaii loves the children of israel Sign in
+1:38:49 though they turn unto other gods
+1:38:59 but afterwards shall the children of israel return seek the creator the most high over everything
+1:39:07 and david their king and shall come trembling unto hawaii and his goodness in the end of days
+1:39:16 we're talking redemption
+1:39:23 [Music]
+1:39:26 what was king david's connection to the hidden waters what role will these hidden waters play
+1:39:34 in the future redemption of all nagaville
+1:39:42 you know what's it got to do with this water libation that they popping off on this cot okay
+1:39:51 okay let's let's keep it going man
+1:40:03 we're just popping on say it with me say it with me
+1:40:12 any uh are we just talking a non-being david
+1:40:20 you see how they put the straight of any uh right right where in the other preston map they had the
+1:40:27 bearing straight this map from the british museum 1530
+1:40:39 all right so this is this would be the strait of anon antion right here
+1:40:46 which they say the indians crossed over get to the other side right to the baron straight right over here
+1:40:54 you got the presta presta john land india superior cafe mexico monkey
+1:41:03 oh there's cuba or cabal and what's that got to do with missouri right
+1:41:10 it's all happening right here in america with the
+1:41:16 preston in the british museum in 1530 with the baron strait right here
+1:41:54 when we say any uh you're talking about the land of preston
+1:42:05 and we even you know made it a point to let you know you're talking about ana
+1:42:15 which is the son of david who wrote the code
+1:42:21 yeah remember that cepherham as well it's not hard to find my nugget you just
+1:42:31 got to put it all together
+1:42:41 they say that non-bin david wrote the code
+1:42:46 [Music]
+1:43:00 oh
+1:43:08 [Music]
+1:43:11 founder of the car like i said we keep saying it right which means black or
+1:43:19 dark melanated copper not you know i'm saying red ready
+1:43:25 and we have this anion or nah he's a son of david and he's you know
+1:43:35 he he pops off his hole you know i'm saying uh carried movement they're saying
+1:43:43 in the second half of the seventh century so now we're in the seventh century back to the anatoly for manco three major chronological time shifts
+1:43:53 333 years 1053 years and 1778 years Sign in
+1:44:01 them shifting the same king the same kingdom around pushing it back 300 years a thousand years 1800 years
+1:44:10 so don't get fooled by oh this is in the seventh seventh century this is in the 16th century
+1:44:19 they pushed it around especially with king david with margins of over
+1:44:27 1800 years splits man i don't care if you're in the bcs put the 1800 years on it you're back in
+1:44:35 the 80s right now you're in the 600s now you're with anonym david
+1:44:46 in the second half of the seventh century in the hall of the eighth as a result of the tremendous intellectual com commotion produced throughout the
+1:44:54 orient by the swift conquests of the arabs and the collision of the victorious islam with the older religions and
+1:45:03 cultures of the world there arose a large number of religious sects especially in persia
+1:45:10 babylonia so now you got the babylonian exilars like the davis sauce landing in
+1:45:18 syria judaism did not escape this general fermentation the weak remnants
+1:45:26 of the earlier schisms the sadducees the essenes picked up new life and flickered once more before their final
+1:45:34 extinction all these various hearsays or heresies
+1:45:45 would nevertheless have quickly disappeared or been assimilated by rabbinical judaism if the political conditions of the jews
+1:45:54 or hebrews in the eastern cali fate had not pushed to
+1:46:00 the front a certain energetic and determined man and placed him at the head of a new movement so great was his influence that
+1:46:10 he succeeded in uniting all anti-rabbitical elements under his standard
+1:46:18 [Music]
+1:46:22 so heterogenei heterogeneous anti-rabbitical elements were all united under his
+1:46:30 standards what is hetero you know let's do some recap
+1:46:38 heterogeneous diverse in character or content
+1:46:50 so anything that was diverse from what they were pushing with the rabbis were pushing came under his standard huh
+1:46:58 okay okay anti-rabbitical elements and informing a powerful sect out of them this man
+1:47:07 been david had been a candidate for the highest dignity existing among
+1:47:14 the jews at the time and then hawaii say man with david that you always you know have a
+1:47:23 have a car you know coming out this house right so even in this time of captivity
+
+## Chapter 29: The Ananite movement (1:47:31)
+1:47:31 they still have these exilearts popping off what's an xlr
+1:47:40 we gotta get back to that extra-large list man we had a whole list of them that we were digging on
+1:47:48 you know which are these leaders these hebrew leaders at different times in these captivities
+1:47:56 [Music]
+1:48:02 leader of the hebrew community not jew issues because those jewishes had not even converted
+1:48:11 yet we're talking the six hundreds man seven hundreds definition of exo-lark one of the line
+1:48:20 of hebrew civil and judicial rulers of the exile so this is a time of exile where you still Sign in
+1:48:28 have rulers now this is exiles in babylon from about
+1:48:35 the 3rd to 10th centuries to whom jews in all countries pay tribute
+1:48:43 yeah so if you if you're an exiler then you are the leader you are you know
+1:48:52 taking the function the press to function the david flow the car flow
+1:48:58 when about the year 760 the xlr probably isaac is kawi
+1:49:05 died it appeared that two brothers among the the nearest king probably nephews of his
+1:49:11 anon and josiah were net were next in order in secession to the exalted office the former was
+1:49:21 older and richer in theological knowledge than the latter and thus was the better fitted for the position of prince of exile
+1:49:32 he should have received the preference over his younger and less learned over the younger and less learned josiah
+1:49:40 nevertheless the nomination was given to the latter josiah was elected exiler by directors
+1:49:46 of the babylonian colleges this reminds me when you know king nebuchadnezzar you know was trying
+1:49:55 to find the wisest in this uh you know house of judah the wisest of the princes of judah
+1:50:03 you know i mean you know called in david and them you know or daniel in there you know what i'm saying
+1:50:10 you know daniel's name was killian meaning perfection of your father because he looked just like his
+1:50:18 father david this daniel but gotta get back on the daniel flow surfed the wave in the president investigation
+1:50:27 josiah was elected ex-large by the directors of the babylonian college so was he the true exiler or was he elected
+1:50:35 by the ops right if he was elected by the rectors of the babylonian colleges he was elected by
+1:50:42 the obstacles josiah but since the church was conf the choice was confirmed by the khalifa baghdad so he
+1:50:50 was definitely elected by the ops and by the nobles of the chief jewish
+1:50:58 congregations but these nobles was already hijacked by the ops so it says the following were the
+1:51:06 reasons for this extraordinary result if the accounts of the earliest authorities may be credited in the first place anon
+1:51:13 was of a presumptuous and imperious disposition while his brother was unassuming and modest then it said anon
+1:51:21 had shown evidences of lukewarmness towards traditional judaism amounting even to disdain so
+1:51:30 you know they wanted someone who's going to push their version of traditional yadda yadda anon wasn't on
+1:51:38 you know i'm saying whatever the rabbis was kicking so he was a little bit you know off the cuff and that was a wild card to the
+1:51:46 power structure you gotta wonder why
+1:51:58 this is deep you know what i'm saying i mean this all plays we're just talking about anon or are we talking
+1:52:06 any uh so what this you know i mean we already know that this is the land of president john so could this be the
+1:52:15 you know son of david uh you know kingdom you know what i'm saying this you know and on how does it connect with
+1:52:23 the r9 flow how does it connect with the r flowing about to get a piece of that man so
+1:52:31 you know anon anya arna so they changed it all to arnold you
+1:52:38 know we got that my way service no now in the script it's all talking are not it's not talking anyone but we caught them slipping in the
+1:52:47 algorithm where they're literally changing all the r knives to antion in real time in real Sign in
+1:52:55 time let's go man so you know you're in the land of the president we're talking annie yeah we're
+1:53:02 talking enough slow down
+1:53:08 let's get this story straight so josiah was
+1:53:16 pious and reverence conformity to the law whose law any disregard for rabitical judaism on
+1:53:24 anon's part may be accounted for by his longs adjourned east of baghdad and the persimmon mesopotamian borderlands
+1:53:33 which were then the chief hotbed of anti-rabbinical schisms so that's where they went to pop off at
+1:53:41 however that may be it is certain that anon's proud disposition would by no means permit him to submit tamely to his
+1:53:50 defeat and place himself in subordination to his younger brother his political partisans who seem to
+1:53:57 follow him in religious matters also did not desert him and so it came to pass that anon
+1:54:04 permitted himself to be proclaimed anti-xlr this step was naturally construed by the
+1:54:12 muhammadan authorities as rebellion it's like calling yourself an anti-christ
+1:54:20 but christ means anointed and you got to ask anointed by who in this case who were you uh made ex-lark by you know who anointed
+1:54:29 you exilar well we just got before that you know this excellent situation
+1:54:37 they were elected this josiah was elected exilar by the babylonian colleges
+1:54:46 and by the nobles that are under submission of course because it's captivity
+1:54:54 yeah i mean the nobles are just following orders at this point he's calling himself anti-xlr popping
+1:55:02 off this step was naturally construed by the muhammadan authorities right so
+1:55:09 when we talk moabite today we talk arnold antion and the moabite borders
+1:55:17 we're talking anon and these muhammadan authorities before the advent of islam these were
+1:55:25 muhammadan tribes worshipping muhammad and pagan gods that they still throw stones at today
+1:55:36 but their authorities as rebellion against the uh against the august authority of the khalif who had
+1:55:44 formally invested josiah with the position and such as in such an act on the part
+
+## Chapter 30: Rituals and rebellion (1:55:52)
+1:55:52 of dahimi follower of a religion tolerated by islam that is a jew or christian
+1:55:59 must and the muhammadan state appear serious in the extreme
+1:56:11 so if you're a christian they're tolerating that if you're a jew they're tolerating that
+1:56:18 as long as you are you know abiding by the hijack philosophy of being a jew but if you're going off of that script
+1:56:27 of the rabbis you know that's not tolerated right now you're an anti-xlr
+1:56:33 you know leading some rebellion right it's rebellion now right let's go
+1:56:43 yeah so these muhammadans construed it as rebellion
+1:56:52 therefore when anan's proclamation of himself as ex-larp became known he was arrested by the authorities one sunday
+1:57:00 in the year 767 thrown into prison to be executed on the ensuing friday as guilt of
+1:57:08 hydration treason but lucky for anon he met in jail a prominent
+1:57:15 and shrewd fellow prisoner no other than the founder of the great muhammad lien Sign in
+1:57:22 casualistic school of hannah fights whose ritual in dominant was dominant in turkey at the
+1:57:30 present day of the name of al-numan it had been tabit
+1:57:38 surname abu hanifa he gave the unhappy pretender to the ex-alark the following very shrewd advice which saved his life
+1:57:47 the pretenders should set himself to expound all ambiguous and doubtful precepts
+1:57:53 of the torah in a fashion exactly opposed to the traditional interpretation and making this principle
+1:58:02 the foundation of a new religious sect he must next get his partisans to secure by
+1:58:10 means of present and bribed presence and bribes to the highest officers of the court the presence of the khalif himself
+1:58:18 at the trial his presence not being an unusual thing at the more important prosecutions
+1:58:26 at the right moment anon was to throw himself at the feet of the caliph and exclaim o ruler of the faithful this
+1:58:33 thou point my brother josiah to a position of dignity in one religion or in two undoubtedly the khalif would
+1:58:41 answer only in one there upon anon was to was to declare that his religion was quite a different one from that of his
+1:58:50 brother and of the rabbitical jews and that if his followers entirely coincided with him in manners of
+1:58:58 religious doctrine which was an easy matter for anand to say because the majority of them were opposed to rabbis the
+1:59:07 pretender and his friends comply with the shrewd council given by abu hanifa and the presence of the khalif
+1:59:15 al-musar mansar anand defended himself most skillfully most skillfully
+1:59:24 moreover anand won for himself the special favor of the caliph by his protestations of deep veneration for
+1:59:33 muhammad as the prophet of the arab nation and that the world of islam by the declaration
+1:59:41 that his new religion in many points entirely coincided with the muhammadin instancing the fact that the setting of
+1:59:49 the festivals was not decided by the astronomical calculations of the calendar as with the rabbinical jews but
+1:59:58 by the actual observat observation of the new moon as with the followers of islam in this
+2:00:06 way the prisoner though he had already been condemned to death succeeded in gaining not only his freedom but also in
+2:00:14 winning the favor and the protection of the ruler and of all the arab authorities a circumstance
+2:00:21 was proved of the greatest assistance to this new sect so strangely found it
+2:00:30 reminds you of these biblical stories where the most high gave him favor even in hijack city right he's being raised
+2:00:38 up like cyrus like nebuchadnezzar did you know with daniel and all this so i told you he wrote the code right
+2:00:47 so we can we've been comparing the moses flow with the david flow they both wrote the code but you know this is a code
+2:00:55 that's being popped off in 770 a.d anon was now able to devote himself to development of his new religion and its
+2:01:03 new code but one thing was essential it must deviate from traditional judaism for that was the very
+2:01:12 rasande entry of his new sect and the justification for his release the fact that the majority of his followers were
+2:01:21 anti-rabbitical also made this course advisable his sephirah ms woe
+2:01:29 is the book of precepts which occupied him for several years and which was published about 770
+2:01:38 must be considered the basis of the newly found and a night sect it betrays very clearly
+2:01:47 that its author was anything but an original genius he simply appropriated interpret interpretational
+2:01:55 deviations already existing in ancient doctrinal differences an analysis of
+2:02:03 an analysis of anon's code exhibits the following aspects so you gotta nod's relationships to the Sign in
+2:02:12 radical and traditional legislation may be compared to that of a traveler in an unknown religion who
+2:02:20 though he deserves to separate from his god realizes that he is not able to find a way by himself and is thus
+2:02:29 compelled to follow his leader to keep his eyes riveted on his footprints and at that
+2:02:36 same time to select parallel paths and side lanes in order to maintain the
+2:02:41 appearance of independence ah yeah some noggers don't want to follow the path
+2:02:50 you know i'm saying they they want to maintain the appearance of independence
+2:02:57 thus we find that although this schematic made the total rejection of tradition
+2:03:04 his watchword he availed himself of the identical rules of interpretation
+2:03:10 framed in the tamu the so-called middle of our ishmael for the establishment of his religious
+2:03:19 views he makes many modifications in them it is true and forces many exaggerations upon them and with his
+2:03:27 imperfect philosophical word feel logical
+2:03:35 attainments elicit some very curious ideas he draws freely upon those divergent opinions that are set down in
+2:03:43 tamu but that he did not attain recognition as authoritative decisions for religious practice
+2:03:53 in the halaqah
+2:03:55 [Music]
+2:03:57 prudence he adopted some material with arbitrary modifications
+2:04:04 other details again he accepted bodily from the time moved as true in binding traditions these later
+2:04:12 the chariots designate as the inherited burden or the yarusha
+2:04:21 and since anon designatedly imitates the language style and fashion of the talmud
+2:04:28 most accurately it is not to be wondered at that of john at that joan of the 9th century could
+2:04:37 say that the schematic promise schismatic promise his followers
+2:04:46 to give them a talmud all them for themselves and in point of fact did furnish them
+2:04:53 with the most nps one so you know he pretty much said you know i'ma make sure you got this document
+2:05:01 make sure you got the full code and it says he made a most
+2:05:09 impeacant so you know they're gonna keep connecting a few
+2:05:17 you know what i'm saying of the major you know differences and you know some of these similarities
+2:05:24 um you know that this anonymous david drew from to write the set for home as well
+2:05:32 and to you know create or recreate a code for the nagas especially the nagas in captivity
+2:05:40 because it wasn't doing it for the nobles he wasn't doing it you know for the hijack
+2:05:47 know he was uh standing his ground man he was standing his ground against the rabitic flow
+2:06:01 yeah you know they have very specific rules man
+2:06:08 this is carry ism succeeded and anonymism be this as it may it is certain that the
+2:06:15 whole anonymite legislation was better fitted for the world renouncing recluse
+2:06:21 than for the free citizen of the world so the anonymity law to say is better
+2:06:31 fitted for the recluse than the person just popping off as a free citizen because that recluse Sign in
+2:06:40 wants to break away although the story that anon moved to
+2:06:46 jerusalem is a later invention it is true that sometime after his death his devoted followers who were called ananites the name
+2:06:55 carried appeared later could find no better course than to settle in the holy city and live there in a secluded life of
+2:07:04 ascetism ascetism asceticism they gradually disappeared the greater
+2:07:12 portion of the anti-rabbinical schematics schismatic separated themselves by degrees from the anonymites and created
+2:07:21 the much milder form carryism which is better fitted for secular life all right so they were saying it was
+2:07:30 too harsh too harsh right so they had to make a lighter version according to
+2:07:37 you know these translators you know as if they know something man but
+2:07:49 rules for the shabbat it was forbidden to go outside of one's dwelling on a sabbath except for purposes of prayer or
+2:07:56 necessity you know what would be a purpose for
+2:08:04 necessity like the uh maccabees when they're being rolled up on and murdered on the sabbath and they have to
+2:08:13 either flee or fight or reduce you know do something not just to pop off right so anything that is ordinarily carried on the
+2:08:22 shoulders owed to a size and way might not be carried around even in a room
+2:08:30 anon's law book insists that the sabbath evening friday must be passed in darkness
+2:08:39 lights kindled in the daytime on friday must be extinguished at nightfall for it is forbidden to pass the sabbath
+2:08:48 in a place artificially illuminating cooking and baking must be done by friday not only for friday and saturday but
+2:08:56 also for saturday night all right so you know some of these days you know might seem connected to judaism you know
+2:09:05 some might be you know more extreme based on what you know we ever you know heard of or read in the script but you know i mean this is how he was
+2:09:13 getting down according to him according to these translators so uh cooking and baking must be done by
+2:09:20 friday not only for friday and saturday but also for saturday night to forestall any impatient longing for
+2:09:29 the clothes of shabbat interesting you know if you're a cold keeper you already know sometimes you know
+2:09:38 something might be popping off you might have to you know you know get to you know in this case cooking or whatever
+2:09:46 and you might be impatient you might be like all right man i think it's dark enough i'm out of here you know i mean but he didn't want you to be impatient
+2:09:54 longing for the clothes of shabbat like that the ends already prepared must
+2:10:04 not be kept warm but eating cold unleavened bread mazza must be made exclusively of barley meal
+2:10:13 and that he prepares it out of the wheaton meal incurs the punishment appointed appointed for those that eat actual
+2:10:22 leaven nor may this leavened bread be baked in the oven but like the pasco or partial lamb
+2:10:30 it must be roasted on the coals the coals in spite of his pretended
+2:10:38 pretended tolerance utterances concerning the foundations of christianity
+2:10:47 and islam so although he you know just to win favor he acted like there were some similarities and he was
+2:10:55 tolerant towards islamic christian you know whatever they want to say this is a non-amplified very considerably
+2:11:03 the traditional injunctions designated to keep the jews distinct from from other nations but particularly in
+2:11:11 the manner of the dietary law okay that the founder of caryism had small Sign in
+2:11:20 respect for science is often shown in his law book he forbids the use of medicines and of medical aid in general
+2:11:30 for it is written he says i god am your physician
+2:11:36 he's reading from exodus is that uh 15 verse 26 this is held to prohibit drugs and
+2:11:44 doctors his opposition to the astronomical determination of the festivals of which he boasted
+2:11:51 to the khalif led him to declare astronomy as a branch of astrology and definition forbidden
+2:12:00 in the bible thus undermining the very foundation of the rabbitical calendar
+2:12:11 yeah i mean you know the more you recon
+2:12:19 and you know start connecting that with the other sons of daawi more and more starts to pop out
+2:12:27 as we dug on this anon and connected it with
+2:12:35 any uh i mean why have they taken these off the
+2:12:43 maps now right why did they confuse the anion and arnon
+2:12:52 flow once we know that anion is r9 like we
+2:12:59 looked at before you have r9
+2:13:05 and you have any
+2:13:18 let's get specific man oh man i put an r9 annie yeah man
+2:13:27 man drop nation man i guess we've been putting that work in you know i'm saying i get the playlist man it's all
+2:13:34 happening i love the baby girl she popped it off with her ah from part number one man that's dope
+2:13:41 that we've done that much recon that we pop into analytics but you got to be recounting the anion and the are not flow
+2:13:50 to get into the press to flow but let go
+2:14:00 oh boy oh boy i'm just looking at antioch man
+2:14:10 it starts to connect to the rna mat my noggin's doing some great recon man i'm seeing a lot of nuggets surfing the
+2:14:18 wave uh you know just digging on it on their own man and just just pushing it forward man you know just keeping it wavy you know keeping
+2:14:26 the water flowing and you know i'm gonna uh do a quick quick feature man someone dropped some great drop and i
+2:14:34 made sure i put it up on the ig what's up with this annie yeah and what's up with this arnold
+2:14:41 let's go man i mean you know let me try to take these links down man
+2:14:52 we talking moe advocate huh so you know when we talk subjugation of these arabs this and arabs that
+2:15:00 when i get this is what it looked like it looked like you you know they caught him the mad arab man the mad a river
+2:15:07 [Music]
+2:15:12 some members of the morse american community have taken a vested interest in the workings of the necromakhan by sama
+2:15:20 this may be the case partially because the simon necromaca necron named khan
+2:15:28 is a grimoire or spell of ancient mesopotamian magic what are they dealing with over here man
+
+## Chapter 31: Demonology and pacts (2:15:38)
+2:15:38 what are y'all dealing with and the moorish american legacy finds its origin and such traditions according Sign in
+2:15:45 to the holy quran of the more science table of america we read the key of civilization was and is in the hands of the asiatic
+2:15:54 nations the moors who were the who are the moabites
+2:16:01 so we talk moab now we could talk tribal but now we could really talk moab and uh arnon and ania
+2:16:09 the thorn dyke bernhard dictionary 1979 states a direct connection between the moor
+2:16:16 and moab so let's get specific right got it moabites from biblical moab which means
+2:16:25 they are the sons of lot which also means that uh
+2:16:33 you know lot rocking with abraham and all this is true story that means
+2:16:39 you know the israelite moabite wars are true story
+2:16:47 now pimienta bay's work gives a detailed history of moors in the united states and abroad however the
+2:16:54 ancestry of the moors lends itself to the hit tights and ammo rights too
+2:17:02 oh man okay
+2:17:05 [Music]
+2:17:08 see when they say northwest africa they're talking about america you did the moabites of the land of moab who
+2:17:17 received from permission of the pharaoh see that's the difference between us and name is that our permission comes from the most high
+2:17:26 theirs comes from the pharaoh of egypt atlantis right
+2:17:33 thothen them apollo right poly abaddon right to settle and inhabit
+2:17:41 america this is northwest africa is northwest of the other so-called
+2:17:48 africa right so they had got permission of the pharaohs of egypt to inhabit america
+2:17:57 but they claim it as their own right they were the founders and are the true possessors of the present moroccan
+2:18:05 empire america with their canaanite
+2:18:12 hittite ammo right brethren who's adjourned from the land of kanan
+2:18:20 seeking homes now are we talking are we talking anna right
+2:18:30 if we dug on that the kanan and non connection you know what i'm saying these one letter rules i mean horace
+2:18:38 butler told us this way okay
+2:18:45 just surfing away
+2:19:00 and i'm a little late because as you see it's a whole lot of digging to do you know we're just talking
+2:19:09 arnold they listen all their gods man
+2:19:20 oh boy oh boy
+2:19:46 says remember not to make the sacrifice either too large or too small this is out there necromonica
+2:19:57 this is the fact that the amorites were the ancestors of the moors brings us back to the necroman
+2:20:04 necronomicon by simon the mad era writes about remember the mad hair if they were calling noble drew ali
+2:20:12 writes about an amarite and the simon necromonica name abdul bin mark ii remember not to
+2:20:20 make the sacrifice either too large or too small for it if it's too small the demon will not come or
+2:20:27 if coming will be angered with thee so that it would not speak even when charged Sign in
+2:20:34 for that is the covenant what covenant the covenant that these moors or
+2:20:42 amorites or moabites or canaanites or whatever the covenant that they're making with
+2:20:49 the what the demon they just listed all their gods right so they had to make
+2:20:57 this sacrifice to these demons and they couldn't make it too small or he would be angry when he comes
+2:21:05 even when charged how they charging him up with these sacrifices and if it'd be too
+2:21:14 large it would grow too large and too fast and will become difficult to control
+2:21:22 what demon are they feeding man you know i mean of course
+2:21:31 you got dragons on different sides of the war right so are they feeding a dragon and worrying about this dragon being too large
+2:21:40 too fast difficult to control the demon
+2:21:49 they call leviathana demon they call leviathan to satan right in their etymologies
+2:22:05 etymologies leviathan monster c serpent right this is a wise dragon in the book of job
+2:22:14 oh yeah you know called the crooked serpent because it's twisted to turn to twist they say crooked like
+2:22:22 he's a bad guy no he's just crooked he's turning he's twisting this is a wise dragon and they say he's
+2:22:31 a form of satan wow sometimes regarded like what in the new test
+2:22:40 so if they would call this other thing a demon and they're calling this a satan but it's really a sea serpent
+2:22:48 or a dragon gotta make you think about what they're calling a demon
+
+## Chapter 32: Leviathan and dragons (2:22:56)
+2:22:56 if they're just calling levi then satan right let's go
+2:23:05 so read this with the dragon in mind it says remember not to make the sacrifice either too large or too small for it if
+2:23:11 it's too small the dragon will not come or if coming will be angered with you so
+2:23:19 that it would not speak so they want the dragon to speak when it is being charged these are necromancers right without the
+2:23:28 necronomicon right so they're doing spells to conjure the dragon or to charge it up
+2:23:37 doing a sacrifice that's not too large or small because that's their covenant with this dragon
+2:23:45 and if it be too large it will grow too large too fast will become difficult to control
+2:23:52 and one such dragon was raised by the priest of jerusalem
+2:24:00 abdul denmar ii and was fed extensively on the sheep of the flocks of palestine
+2:24:08 where upon it grew to frightening proportion and eventually devoured them
+2:24:15 but that was madness for ben mark to worship the old ones which is unlawful
+2:24:23 as it is written who are the old ones man
+2:24:40 let's go because don't make me pull up you know i'm saying that preston john and the gypsies were the
+2:24:48 moors or the uh ethiopians in western europe are eating the dragon to get uh more life to reverse their age
+2:24:57 against accidents of old age they lived around hebron
+2:25:07 where they allied with abraham they also lived around shechem later they settled the land on the east Sign in
+2:25:16 bank along the arnon river near maui
+2:25:27 so the arnon plays heavy yeah as the nephilim methane
+2:25:35 they were eventually attacked by king saul the benjamite so he wrote upon them
+2:25:44 the benjamin might saw who's king saul
+2:25:52 man we're making a great dish smile and presta john installment number 73 popping off the adherence of this version maintained
+2:26:01 that king saul had a son jeremiah had a son afghan so afghanistan
+2:26:09 is named after or is the namesake of his grandfather saul
+2:26:17 and saul was on the hijacked head bone you know along with all his other you know i'm saying uh endeavors but he
+2:26:25 definitely was on the high jack head ball and they were attacked by king saul the
+2:26:32 benjamin and had to escape to join their cinematic cousins in tibet anakin this is happening here
+2:26:41 they just said they came to northwest africa this is their northwest africa
+2:26:49 this is their north west africa they're coming here man matpat matpack hey man we're still in
+2:26:57 that presta pack we stealing that map pack man we still surfing away man
+2:27:05 oh man you know this is when we on crew
+2:27:13 who's control taking it real slow real easy we gotta get back in that rush map too
+2:27:27 let's do it like this a max
+2:27:37 oh a max let's get it man for the dismount man i'm out of here babe
+2:27:47 what do you see here i'm i'm just gonna leave it right here i'm just gonna leave it right here right
+2:27:57 there's an untold and a sort of hush-hush history about the moors that's like a big secret
+2:28:04 truth is the moors were and are the aboriginal indigenous inhabitants of north central south america oh man stop
+2:28:13 it man you just said you got permission of the pharaoh to even come over here now you claiming the entire land of the
+2:28:21 priests king press the giant nah man we ain't having it man
+2:28:28 we ain't having it man nah man
+2:28:36 this ain't happening man hold up man
+2:28:48 ah man so how do you get to this
+2:28:59 how do you get for north america or india superior to be called
+2:29:08 northwest africa and southwest africa
+2:29:16 [Music]
+2:29:18 how do you get moabite to north america or india superior being
+2:29:26 the land of ham and everything else over here being the land of kush
+2:29:34 where's israel where's ship shim don't exist no more i'm over by
+2:29:41 it's just ham and kush west of maxim east maxim northwestern maxim get it you get it you get it
+2:29:52 mobile how does the world look like this now to you all morocco
+2:29:58 all the maxim all atlantis ham and kush ham and kush right Sign in
+2:30:08 zeus can't have it no mo
+2:30:17 you know why i'm all about because it's one thing you do know that you've probably forgot to mention
+2:30:25 to the whole world that this same place you want to claim as ham
+2:30:32 in northwest africa is the land of the prestigious
+
+## Chapter 33: Empire and maps (2:30:41)
+2:30:41 is india superior and can't have it you don't go from this
+2:30:48 [Music]
+2:30:49 to that hijacked city you want us to believe in
+2:30:52 [Music]
+2:30:55 nah this is the preston land you don't go from that to this my noggin
+2:31:01 nah that's the land of the president man we don't do it here it ain't happening as we pop off
+2:31:10 we see clearly there's only one priest king presta john
+2:31:17 of the land of the three india's emperor of the abyssinians
+2:31:24 we're talking mo shape flow let's go we out of here we out here i mean they they talking
+2:31:32 tibet we're talking rush right
+2:31:40 we're talking to khan now we can't give up to die we flow no more
+2:31:47 to uh ham and kush nah
+2:31:55 what they say about tibet because as they're trying to make this northwest africa
+2:32:04 where's tibet though right here
+2:32:12 [Music]
+2:32:15 in northwest africa
+2:32:24 [Music]
+2:32:27 right here in uh tango
+2:32:36 tango right monkey all the drop same as here
+2:32:44 in the patella mass ah got scabby osgobi 1548
+2:32:52 india superior tango north america right florida right tan goo north america right florida right cathay
+2:33:01 china north america right mexico monkey
+2:33:08 monkey man it's like an easy lay at this point
+2:33:19 man who's the tango
+2:33:22 [Music]
+2:33:24 the tengu or the western she
+2:33:33 who's the western she apparently they're getting rolled up on by tomo jean or
+2:33:40 genghis khan who is a black man
+2:33:58 hey where's that uh picture of genka's khan
+2:34:05 where's that genghis khan picture man do we have it in our preston links Sign in
+2:34:11 on the presta pack i'm just belly flopping
+2:34:19 oh gang is kind of depicted as a black man live in full effect at 4 3 to the
+2:34:26 drop.com boy you better get this drop painted by vs smirnoff in 1883 of
+2:34:34 genghis khan depicted as a black man uh oh
+2:34:43 so he rolled up on the western sheet see this is a black on black war more and more war anybody else you got to get in where you
+2:34:51 fit in later on but this is the land of the preston and it's a mormon war
+2:34:59 prince michael of shernoff a ruse so you know this ain't no real ruse and we actually got the real picture um
+2:35:09 there was another painting that had this as a brother and this is a brother and all these were nagas and they repainted this iconic classic all these
+2:35:18 other people in but they left genghis khan as a black man right look at him boss
+2:35:31 can't make this stuff up go ahead and look at them boss this is gang's car
+2:35:38 they try to make them a chubby you know so-called oriental right so called but this is what the real great
+2:35:48 one look like the great ones the mongols he's a relative of king david
+2:35:59 or maybe he's just a foster son either way he wanted to be a david right
+2:36:08 prince michael chernoff was passed between fires in accordance with ancient turco mongol tradition batu
+2:36:16 khan stabbed him to death for his refusal to obey to do obeisance to genghis khan shrine
+2:36:26 so this is a painting of this ruse prince who's getting killed by batu khan
+2:36:33 because he wouldn't do a pagan ritual at genghis khan shrine
+2:36:40 so he got killed for being ktc not him but you know the ruse you know the and ruse right
+2:36:49 what does the roost really look like
+2:36:51 [Music]
+2:36:56 the roost the roost the roost is on fire they say he got passed through the fire
+2:37:04 but what does the and ruse look like your crest your shields
+2:37:13 your face lost tribes of israel identity
+2:37:22 this is a more and more war manager with this naga not that other
+2:37:30 hijacked city but this naga is supposed to be this
+2:37:39 right and he's getting killed for not worshiping this shrine of genghis khan
+2:37:47 but note that genghis khan is depicted as a black man oh man
+2:37:56 oh genghis what's popping man just popping with genghis over here
+2:38:04 it appears to be all happening with gang is over here
+2:38:16 and they're talking about tibet we're talking about the western she
+2:38:26 and how gang is not this not this not that man we're talking genghis
+2:38:33 though the black man you know the black man the real gangs
+2:38:41 [Music] Sign in
+2:38:46 he wrote up on top rule who is wang khan or priest king president john kong of the karyates
+2:38:56 there we go with the car again right
+2:39:06 western she is known about huang zhong's reign 1203
+2:39:14 president john was defeated they saved by gage khan
+2:39:23 [Music]
+2:39:27 so a so-called black man a so-called brother right that the black man discovered found him a
+2:39:34 so-called black man was rolled up on by an actual black
+2:39:42 man and i mean that by definition of the wickedness to roll up on somebody who
+2:39:49 was a pops to him you know was a was a protector to him you know i mean but he wanted to be a david he wanted
+2:39:57 prester's daughters in marriage and the president said man i'd rather burn them alive than give them to you because you ain't got
+2:40:04 no immunity you hijack city and genghis said for real for real and presta said for real for real man
+2:40:14 hey bust a move and gets busted and move and it was the biggest dragon war you ain't never heard about
+2:40:22 it was the biggest world world world world war you've ever seen this was the biggest world war we never
+2:40:31 talked about
+2:40:33 [Music]
+2:40:38 but it has to do with the western she right the western she
+2:40:52 is the tango
+2:41:02 and the tibetans whoa whoa whoa
+2:41:09 i don't know how i skipped this last time let's get it for the dismount clear my throat i'm getting let me get my uh
+2:41:16 copper water here man it's getting too good to me now
+2:41:24 how we doing on her you know how we doing for the death smell man you know ain't no time but how are we doing for the dismount
+2:41:38 my luck are you surfing the way with me cause i'm surfing away with you preston john 73
+2:41:48 so the western she or the tangu are the tibetans which is why on the
+2:41:56 roosh map you have what both
+2:42:04 tanku and tibet side by side which is on the other side of the map from
+2:42:13 you know i'm saying what they would call asia today and little india over there and africa here right but we're in north
+2:42:22 west africa right we're in the northwest africa this is the kush side we're over there in the ham side
+2:42:30 right where we got tara santa the holy land in tibet
+2:42:38 and tango and another tibet
+2:42:47 but it's over here it's not over there it's not over here this is where tibet should be so we're over here right
+2:42:55 so why is it over here in india superior my knife next to tangu and mongi
+2:43:03 why do we have a map of india superior monarchy in 1548
+2:43:10 with tangu and mongi where's tibet it would be like right around here right Sign in
+2:43:20 in north america where china is and you know india superior
+2:43:29 tangu who's the tango let's go let's go man this is this
+2:43:37 you know it's all making sense now the tango is the she shia shishia
+2:43:48 is the tibetans tango ruled empire a dynasty of china
+2:43:56 we keep saying where's china where's cathay
+2:44:04 [Music]
+2:44:07 katteya right here china cattail or cattail right here which is the katai as
+2:44:16 in kara katai which means a pure land like promised land
+2:44:26 who are the tango they are the she she
+2:44:33 who are the allman naga the allman are you
+2:44:43 and the allmark the almec referred to themselves as who
+2:44:52 [Music]
+2:44:54 the allman called themselves the sheer like shashi
+2:45:04 the almaq or the sheer or the tango on your map
+2:45:12 in your face bone tan goo it's very important with this genghis khan war with the hmong
+2:45:21 with the uh western shias manga war right so this tango is on your map of north
+2:45:28 america the tangu or the tibetans
+2:45:36 which is why you see tibet on your roosh map right here
+2:45:43 the tangu or the tibetans are the sheer she
+2:45:51 or the she the all men called themselves the she and just to body bag this one more time for the dismount man
+2:46:01 one more time for the dismount man it's too good it's too good
+2:46:11 it's too good to us man we're talking about the she
+2:46:19 remember this saying this michael roark blog and this is part of what was in the forbidden histories of america that they
+2:46:26 took out that when we talked about the solomon the builder and so vanessa told texas
+2:46:36 in the hebrew romani pomegranate nagas palmer grenadas and the exilars we're talking about the
+2:46:44 exilars all day this is the royalty the nobles that are the swan
+2:46:53 knights or the barber hot cuisine hebrew word of the day barbarica swan he also had a fleet of trading vessels
+2:47:01 known as the ships of solomon or swan boats these ships are shaped like a swan
+2:47:09 barber with its sails like a beautiful gliding white swan after the defeat of
+2:47:16 solomon the builders sylvanas to texas the members of the royals were sent back to europe
+2:47:24 or asia over there where they were under the protection
+2:47:31 of nehemiah theodore roose the roost is on fire right
+2:47:38 and his family the legends of doom and oh gear are based on the activities of this of this family descended from duwan
+2:47:46 antagon oh gear savannah's bravo solomon barber
+2:47:53 the legends of oak gear the dane son of god free cadre dundee mains actually referred to to Sign in
+2:48:02 watha de da nan or dunan who are also known as mana nan or
+2:48:10 get this mane of america get this
+2:48:16 where the giant ogre heads of the almond are found they took this whole line out of
+2:48:25 forbidden histories of america they don't say where the giant ogre heads of the almond because then you're looking at ogres
+2:48:32 differently in these shrek stories these shrek stories are about the almex not the ogre it's the alma
+2:48:41 and the almac are so venous in them the bravo's the swan knights
+2:48:49 are the almac or the shield because the armors all men called
+
+## Chapter 34: Tibet and origins (2:48:58)
+2:48:58 themselves to she we're talking man and ann and maine of america
+2:49:06 we're talking the bravos the ruses the swans
+2:49:13 the hebrews are the almag like the aztec following
+2:49:21 joshua maniac oh yeah the morris know about joshua they call him joshua the robber right
+2:49:29 the all men caught themselves to she the she are the tango
+2:49:36 and the tibetans in india
+2:49:43 period
+2:49:55 who are the roofs the real tsar said and sarah's sons
+2:50:06 who got the towel x marks the spot we're just talking
+2:50:14 the tribes of israel identity right
+2:50:22 we're just talking jeremiah the father of afghan who served and secured a high position
+2:50:31 in the rule of king david and solomon are we still talking solemn in
+2:50:37 the building sylvanas taught texas
+2:50:45 [Music]
+2:50:50 lost tries and promised lands for the dismount it's gonna be the best dismount of all time i'm not
+2:50:58 like drop you always say that nah man i mean man every time i mean let's belly flop
+2:51:08 in chapter three let's get it like it's the first time man let's just get this piece right
+2:51:16 we've been talking about that catalan map in the intro where they had that golden fruit get the last drop a sarah said king whoa we're just belly
+2:51:25 flopping to sarasota who else is a saracen oh the word
+2:51:32 sarasota talking about the arab tribes now we're not talking about noble jew alien then man we're talking about the
+2:51:40 lost tribes of israel identity yeah a saracens head is you
+2:51:49 [Music]
+2:51:58 a saracen king is described as being always at war with the christians
+2:52:07 at nubia of nubia who are under the rule of the emperor of ethiopia of the land of the president
+2:52:16 but ethiopia is below the southernmost edge of the map and we learn nothing more about this Sign in
+2:52:26 below the southernmost edge let's go the narrators of john the bethan court's canary and expedition speak of going to
+2:52:34 africa which one because they just said we in northwest africa to obtain news of president john and
+2:52:42 prince henry's chronicler gomez inius dezarara writes of the explorations
+2:52:49 along the african coast that the prince not only desired to have knowledge of that land but also the
+2:52:56 indies like india superior and of the land of the president if he could indeed to search for president
+2:53:04 john for the name which is presbyter in latin in pratra john in french
+2:53:13 is simply a variant of this was considered by zarara to be one of the main
+2:53:20 reasons for prince harry's whole enterprise they were searching my nugget
+2:53:28 this is what popped off the crusades monaka this is the reason for prince henry's entire
+2:53:35 enterprise the legend of a christian prince or we're talking
+2:53:42 nestor nestorian they like to call
+2:53:46 [Music]
+2:53:50 yeah man you already got to drive
+2:53:58 living at the other flank of the muslim world had excited europe they were excited so what they do they went searching
+2:54:13 they were filled with zeal to slay you to slay the prester to
+2:54:20 conquer your cities of gold your sibola your kalelus yahaku
+2:54:30 oh yeah now he was living on the other flank of the muslim world i guess that's just
+2:54:39 the maxim right excited europe for nearly 300 years
+2:54:47 they were searching for at least 500 years wow
+2:54:55 but henry the navigator zeal to find him may seem surprising in the light of the dismal history of
+2:55:02 race relations that was to ensue as a result why was the problem
+2:55:10 for by this time most educated europeans considered press to john to be
+2:55:18 black or melanated my naga
+2:55:29 body bag for the illusion you ain't looking for no white man you looking for your brother
+2:55:37 [Music]
+2:55:38 hosea three and five you search for hawaii and your brother your car
+2:55:49 he's the kind of the naga they gave us all these other images they took away the last noble image man we
+2:55:56 forgot about the nobility of the khan of the naga we lost faith we don't believe in
+2:56:04 prophecy we don't believe in jeremiah but jeremiah was serving in his court
+2:56:16 right most educated europeans consider
+2:56:25 black so we ain't talking about the dummies we're talking about the most learned europeans around
+2:56:37 but that does not mean that they have specifically identified him with the year the emperor of ethiopia as we understand that designation today why
+2:56:45 not wow man we're talking geography of the middle ages was too vague they
+2:56:53 don't understand geography in the middle ages and the length the legend more splendid Sign in
+2:57:01 than that monarch or any monarch ever been in fact president john had not originally been
+2:57:08 placed in africa at all i mean you know maybe not north
+2:57:18 west africa you know so there's a confused g uh geography the legend made its first
+2:57:26 known appearance in europe in the 12th century when bishop hugh of jambala arrived in rome to appeal for a second crusade
+2:57:35 on behalf of the beleaguer christian prince is then established in the near east as a result of the first hugh told a heart and story
+2:57:44 about a far eastern king oriental manager you're in the east name john
+2:57:52 a historian christian what is a nester for the dismount
+2:58:02 oh it's getting good to us man too good to us man nestor
+2:58:16 named for old king renowned for his wise
+2:58:24 council 1580s one who blesses huh
+2:58:35 blessed someone who's baruch is a nestor an old king is a nestor renowned for wise
+2:58:43 counsel so they keep differentiating as a christian he must be a nestor christian
+2:58:50 because he's connected to wisdom which makes him not what they are he's something else but they need to tie him
+2:58:58 into christianity because they're searching for for 500 years
+2:59:07 so he's a nestor christian an historian a wise king renowned for wise counsel
+2:59:15 right who had invaded persia not long before and conquered eckbactana so david was putting in work
+2:59:23 its capital john had then taken his army towards jerusalem intending to help its crusader
+2:59:32 king to defend it against muslim attack no that's conjecture because he didn't do that they just were
+2:59:40 hoping he would help them against the more right because he was already at war against them all
+2:59:48 [Music]
+2:59:51 but he just let him have it you just let these hike jacks you know
+2:59:58 battle their own fight you know fight their own battle but had been unable to get his troops across the tigris
+3:00:07 describing john as a descendant of those magi who got the magi original magi
+3:00:16 in the new test he's one of these ethiopians that he's the ethiopian that comes to visit
+3:00:24 baby jesus right he made obese senses that word again ob sense right
+3:00:33 to the shrine of baby jesus right and whose land he now ruled
+3:00:39 hugh said that he wielded an emerald scepter back to that drive from the very top with the emerald
+3:00:48 stone and and the pillars right so we got the ammo scepter now it's the same scepter that moses
+3:00:56 used or david used or joshua used to park the waters that adam used
+3:01:04 according to the book of yashar it was a sapphire staff so sapphire emerald just dig on
+3:01:12 just dig on it huge story may have been based on the exploits of an actual tartar king
+3:01:20 the tartars were often in contact with the far-flung historian communities of central asia
+3:01:29 central asia you know they always it always begs the question Sign in
+3:01:36 does north america even exist or we're just still in asia
+3:01:45 central asia would be weird tibet would be weird florida's here asia's here cathay's
+3:01:53 right here mancy which is also mongi or mangu or monkey
+3:02:01 right here it's all written on your facebook
+3:02:06 [Music]
+3:02:08 right in our facebook and next time you know we'll pick it up and
+3:02:15 i really you know want to get some more on this uh cabal man i mean named after this indian chief
+3:02:24 connected with this afghan scenario who is this indian chief man
+3:02:33 who is this cuba they said right yeah
+3:02:41 he said uh originally this cabal is just cuba or coop
+3:02:48 ha ha k-u-b-h-a
+3:02:57 man we really gotta dig on this man we really gotta dig on this man yeah
+3:03:05 who's the tan goo the tan guzu who's the kooba the kuba issue
+3:03:14 [Music]
+3:03:16 you know we might definitely get some more out this tree of souls you know what i'm saying at the time as well
+3:03:28 all would you say about this stone again
+3:03:37 for the dismount i'm not i'm out of here man i'm out of here all right so once again a myth in the
+3:03:48 sanhedrin asserts that hawaii used a shard to hold back the waters in exactly the same way that king david did
+3:03:56 a while prevented to hone the lower waters from rising up by placing a shard above the waters
+3:04:04 i mean is this the same staff connected with this emerald stone that has power over the water because the foundation
+3:04:12 stone is also of the same material is this shard is this shard
+3:04:20 the scepter would a shard of something as large as a
+3:04:28 foundation stone make a pretty good scepter my naga to hold back the waters like moshe in there
+3:04:36 we're talking emerald scepters right what is lost tribes and promised land just say
+3:04:45 right this magi dodged a hijack on infant jc
+3:04:51 and whose land he now ruled hugh said he wielded an emerald scepter and just
+3:04:59 i mean is this the shard my noggin that we're just getting that side note when they're talking about pain ob sets
+3:05:08 just like with the genghis khan situation
+3:05:21 they said this roost is mikhail roose he was slayed
+3:05:31 batu khan stabbed him to death for his refusal to do ob since to gain his khan's shrine
+3:05:39 this is a pagan ritual so what obesity is this
+3:05:47 uh presta john reflection is ethiopian supposed to be making obesity it's the baby jesus all of a sudden right baby jc
+3:05:58 went is this pagan ritual connected with genghis khan shrine and you know genghis khan called
+3:06:07 himself the sun oh genghis khan called himself the son
+3:06:13 the anointed the christ my knocking so did they make a reflection mocking press to john in the new Sign in
+3:06:21 testament now he's making obeisance to the sun whereas before the roosters were getting stabbed to
+3:06:30 death for their refusal to do so to make obesity
+3:06:36 things that make you go hmm suddenly this magi john this presta
+3:06:44 is now making obeisance to this son i don't think so man
+3:06:52 i don't think so man it appears to us that it's all happening and what's up with this emerald scepter
+3:07:02 holding back the waters is it the shard from the emerald stone
+3:07:09 the foundation star yeah
+3:07:18 oh yeah
+3:07:23 [Music]
+3:07:31 and what they say that the stone is made of what
+3:07:39 shining like the darkest emerald god
+3:07:48 is this shard connected with the emerald scepter of king
+3:07:55 david of moshe in the book of yashar says this scepter
+3:08:03 was the same that adam used you know that they all just kept passing it abraham everyone had this magic
+3:08:12 i mean we are talking about the magi you know so why can't we be talking about magic
+3:08:19 [Music]
+3:08:21 if we're talking about the same welded emerald scepter
+3:08:31 amen i love surfing the wave with my real ones my real knock is over here man i done
+3:08:41 talked myself into a great time of relaxation a great time of silence man surfing away with you
+3:08:49 we have so much more to do preston john 100 here we come next up preston john 74
+
+## Chapter 35: The dam invasion (3:08:58)
+3:08:58 but we always want more we always want more in the presta john investigation
+3:09:08 oh yeah a while and they have to my niagara man
+3:09:16 [Music]
+3:09:18 diesel fitty and his beautiful ah my ama land where they do and i just want to
+3:09:25 give the true hive to you and you know just a real wave surfers and wherever you are whoever you are
+3:09:33 it makes so much you know um it just makes so much sense you know that we can do this together you know
+3:09:40 and you see some drop you sent it in and you know we can talk about it you know for a great a
+3:09:48 great dismount man we're talking ancient hebrew on the roof
+3:09:55 tiles of gojo sean dynasty in korea and we ain't dug too much on the korea
+3:10:03 but you know we play with this um cara flow correa caracara
+3:10:12 you know you know leaders for you my naga but you know they say the koreans like the
+3:10:20 israelites went through hardship they're comparing okay chosen people hidden in the history of
+3:10:27 the world that achieved the miracle of the han or the jihad or the anon
+3:10:36 river oh yeah yeah we talking anon r9 steel overcoming numerous hardships and foreign invasions Sign in
+3:10:45 this paper is the result of a long-term study of the activities and immigration
+3:10:54 of the d or dan tribe among the israelites the dan tribe
+3:11:00 didn't we just talk about towards let's go man yeah
+3:11:09 dan goon so down dang going i'm just belly flopping but
+3:11:17 dan goon is the founder of korea the main topics and contents of this
+3:11:24 paper are explained in three parts in the first part by succeeding in deciphering the ancient hebrew patterns on the roll
+3:11:33 or the roof and tiles excavated in danger riverside
+3:11:39 in the korean peninsula i will reveal that dan goon the founder of korea was the lost dan
+3:11:47 tribe of ancient israelites wow this is amazing drop
+3:11:55 ah my land popping off hey hop to you hey hive dizzle fetty always holding his
+3:12:03 way up wow all right so they you know put together a lot of
+3:12:10 recon around his career and just like the philippines you know this is something we gotta study out the ancient israelite connection
+3:12:19 on all these you know islands and these asians because we just keep asking does north america exist you know if not
+3:12:29 if this is asia then korea will also have to connect here right this korea and this quivera situation might connect
+3:12:38 as well i think we played around with the korea caveris situation the cavarius also the the kibro or the hebrew or the
+3:12:45 hebrew or the hebrew or the eber you did
+3:12:56 the israelites only knew the oldest ancient hebrew were used in the dynasties of david and solomon
+3:13:04 we're talking about that picto that paley yo recently it is revealed that the place where moses received the ten
+3:13:13 commandments being recorded the law that the israelites should keep from awa is not mount zion
+3:13:21 sinai in the sinai peninsula which is one of the christian pilgrimages courses pilgrimage courses but mount laws
+3:13:30 located in south or saudi arabia the land of media okay okay
+3:13:39 now let's see you know check out this is the rooftop of the israeli 12 drive symbol 3200 years ago the
+3:13:46 period of judges when samsung leader of the dan tribe died in the war against the philistines the dan tribe did not
+3:13:54 owe the enterprise distributed by joshua they did not own the enterprise
+3:14:00 distributed by hawaii it seems to move to the northeast for the first time
+3:14:08 among the 12 tribes of israel and the period of judges arrived at the dang dong river
+3:14:15 basin in korea peninsula it established gojo shian
+3:14:21 goshoshan
+3:14:28 [Music]
+3:14:31 so figure one is the roof and tiles of the twelve tribes eleven tribes among twelve tribes occupied the tents
+3:14:38 distributed by joshua only dan tribe could not stay in the tent so they moved to the northeast the roof and tile
+3:14:46 express estate as a dot without a tent
+3:15:04 the roof in tile with floral design a figure one two is a one engraved with the name of
+3:15:13 jelly or the name of jonathan grandson of mo shea Sign in
+3:15:21 it is on display at loki holushi room of korean national museum okay
+3:15:30 all right
+3:15:32 [Music]
+3:15:34 whoa whoa what are you talking about here
+3:15:43 he proves that the american indians are korean people at home
+3:15:51 and abroad through the names of every area of south and north america so they tied in
+3:15:58 the so-called korean day right but really they're just tying in the ancient kara people kara like the cara liners in
+3:16:06 america right the kara ketai of wang kong president
+3:16:11 [Music]
+3:16:13 they're making a connection with the american indians not me but we know what the copper-colored tribes look like
+3:16:21 wow woohoo aqua lane got the drop there's a fitty ay hi my you know
+3:16:28 you got to drop whoa so relics indian tribal names customs
+3:16:37 clothing ornaments language astronomy calendar acupuncture interpretation of ending ancient
+3:16:44 records native americans are generally known as indians in academia as well and american indians
+3:16:52 have the characteristics of a mongolian birthmark with the blue spot on their hips recent analysis man we
+3:17:00 nagas man you been had these mongolian marks man they call them birthmarks right you always had that dark patch the
+3:17:08 mongolian birthmark blue spot they call it and then they're using their dna to try
+3:17:16 to connect the current korean with the current american indian just to throw you off but in reality you need to connect the
+3:17:23 ancient indigenous people with the ancient korean because
+3:17:31 north america don't even exist man if this is asia
+3:17:39 this is china cathay best believe korea or
+3:17:45 baba clever is over here you best believe japan or kapongu
+3:17:53 is right here it's all happening in india superior man it's an excellent link i'll make
+3:18:01 sure i leave it hey man to again aqua ah my land and the bro there's ophelia
+3:18:10 hey read through it man and let's keep sharing this drive because they're you know they're fighting ancient hebrew
+3:18:17 all over the place all over the place man we got some drop to get out of this drive
+3:18:25 la hawa and there's also some wonderful drive you know i'm saying
+3:18:32 you know ping pow love to my sister
+3:18:40 zion dove of zion still digging on these damn dams we talking about these great deep you know these rivers
+3:18:48 but we can't take our eyes off these man-made reservoirs man man-made lakes
+3:18:55 the arm said locks and damn is a locks and wicked damn wicked damn damn
+3:19:02 on the ohio river river mile 964.4 the project is intended to reduce tow
+3:19:09 and barge delays yeah right by replacing the existing older and frequently congested locks and
+3:19:18 dams number 52 and 53 the lots are located about 17 miles upstream from their confluence of
+3:19:25 the ohio mississippi so you already know man cahokia all that anxious stuff is being affected by these dams Sign in
+3:19:33 just like we dug under tennessee uh valley authority all that stuff man like all our stuff all the combs safe
+3:19:40 flow chicamagua underwater the project is operational while the removal of locks and dams 52 and 53 should be
+3:19:48 completed around 2020 they just did this man they just did this man
+3:19:55 the project is both the largest and most expensive inland waterway project ever undertaken in the united states
+3:20:03 they just did this man look to my sister double zion wow
+3:20:12 775 million budget man 775 mil a billion dollar budget
+3:20:19 in 1988 i mean a million dollar budget that's that's billions of dollars today
+3:20:29 this is 88 775 milli to flood and sink your naga cities
+3:20:36 because they know what lies beneath they are paying top dollar to get you out the way right
+
+## Chapter 36: Final reflections (3:20:45)
+3:20:45 they're paying a billion dollars in 1988 to get you out the way damn near back to the army corps of engineers
+3:20:52 they always behind it because it's a military invasion it's a military tactic it's a military
+3:20:59 operation the new dam and locks will reduce passage time to under one hour with the new system so
+3:21:08 it's all about just uh transportation i guess wow
+3:21:18 wow this has just happened
+3:21:29 so what do you think are under these man-made situations man
+3:21:35 how many naga cities are under here how much naga views under these water we're gonna
+3:21:43 definitely touch more on this my sister dove of zion man i mean you dropping that drop
+3:21:50 and the contributors y'all continue to drop this drop for the tribe
+3:21:58 for joy world ahab chauncey brown mahogany love eric mays popping off
+3:22:06 help us build our fence for joy world look at what we've done so far
+3:22:16 look at what we've done so far love to my sister carol hawk who also dropped some drop on venmo
+3:22:24 all the family dropping it on cash at my bro dizzle just drop some more drop on the cash for the fence by naga
+3:22:33 you might not get there in real time you know what i'm saying the reason why we so lined up my naga dizzle came out there days early before
+3:22:41 the tribe even gathered and make sure we got lined up so hey naga diesel fitty monagus
+3:22:48 help us build our fence hey uh and uh please don't stop the drive because we got a big project ahead of us and we're gonna need every bit of the
+3:22:57 drive to continue to build on our land and you know we're building you know this is something that is a vision for
+3:23:04 us to just learn how to build again just to be in a structure be in the act of building again managing
+3:23:13 with its structure but the act of building so
+3:23:20 can't come over here ask about structure
+3:23:23 [Music]
+3:23:26 unless you are not a witness to what we're building in order to get to a point of building a
+3:23:33 fence we had to build within ourselves we had to build our coal and the order and the flow Sign in
+3:23:41 comes natural because we are natural by law love to the bro help us build our fence
+3:23:49 help us build our structure my noggin you do that all the time by ktc you're building your structure and you
+3:23:57 surfing away for real you know this wave is real you know the reality that we're surfing in is real if all this hijack city is real all this
+3:24:05 hijacks going down all that's real then best believe that the fountain of youth is real
+3:24:12 that these waters of the deep that men flow is also real and your presta
+3:24:21 your presta john is the realist oh man you know next time we'll be back in that presta john legend and his
+3:24:29 sources will dig on the oasby get some more china china drop definitely go back into the romances
+3:24:38 because you know that's all about at night and that's all about a hero who is
+3:24:46 presta john you know
+3:24:51 [Music]
+3:24:52 what's up with adna and arna yeah
+3:25:03 definitely gotta get back on the anon r not flow vietnam been david
+3:25:15 who got the necromancy the hijack city with permissions of the
+3:25:25 pharaoh then with permissions of the mother sucking pharaoh today right
+3:25:35 that's how they move with their treaties of pieces and friendship
+3:25:58 thomas who's the twin
+3:26:07 you got to dig on this twin and get more details on this tomorrow situation man cause seems to be connecting the line with the
+3:26:15 presta with the emerald staff for the shard all those who saw it were amazed and they knew it
+3:26:24 that they they knew that it must indeed be the fabled stuff right
+3:26:32 which serves as the foundation yet all at once david was possessed he needed to see what was beneath so
+3:26:40 could that be the transgression we're just talking about the deep
+3:26:45 [Music]
+3:26:51 a while prevented to home from rising up by placing a shard above the waters
+3:26:59 on which he had engraved his name the seal was removed only once in the time of noah then to home united with
+3:27:07 the upper water and they together they flooded the earth in the sephirah zik roadnote
+3:27:16 z-i-k-h-r-o-n-o-t one verse six a clearly related midrash reports that the earth
+3:27:25 was created from the snow beneath the throne of glory hawaii took it up scattered it upon the
+3:27:34 waters and the waters congealed and became the dust of the earth this is linked to the verse for he says
+3:27:43 to the snow become earth in job 37 verse 6.
+3:27:49 the talmudic legend about king david demonstrates the immense sanctity of jerusalem and especially
+3:27:56 of the site of the temple there king david sets out to dig the foundations of the temple
+3:28:04 strikes the foundation stone of the earth upon which a while built the rest of the world this confirms
+3:28:12 that jerusalem is the very center of the world and it was portrayed Sign in
+3:28:17 as it was portrayed in ancient maps at the same time this tale is divine test not unlike the test of adam and eve
+3:28:27 of abraham in the akadah the binding of isaac and of job even though a voice
+3:28:35 from the stone wars of nothing lifted king david not unlike pandora
+3:28:43 lifts the foundation stone and sets free the power of chaos the water of the abyss
+3:28:51 which threatens to inundate the earth as in the time of noah in a desperate moment david writes the
+3:28:58 tetragrammaton the secret name of hawaii on a shard and throws it into the abyss and the power of hawaii's name causes
+3:29:07 the water to retreat so you know hawaii's name is written on
+3:29:19 the emerald scepter note the echo to nuclear ward
+3:29:26 in this episode david learns the foundation stone must not be tampered with as we have learned the dangerous pose by
+3:29:35 tampering with the atom wow
+3:29:43 yeah
+3:29:54 [Music]
+3:29:56 they settled the land on the east bank along the arnon river near moab
+3:30:05 benjamin had escaped benjamin saul the benjamin had escaped to join their
+3:30:12 syneptic or medic cousins in tibet
+3:30:21 pink pal oh man we getting that drop and i like how he mentioned that
+3:30:28 r9 flow because we're just talking annie on you know we've been showing you that they switched ania
+3:30:36 to arnhem right just put in
+3:30:46 [Music]
+3:30:51 [Music]
+3:30:54 and have fun man from that point just have fun after that
+3:31:19 oh to the reuben knights and the gadays i gave from gilead even as far as the valley of r9 huh
+3:31:29 oh we called him slipping balls the fort of antioch on the eastern river
+3:31:37 draining into the dead sea now last time we did this we noticed that it says antion
+3:31:44 in the description but when we clicked on it they still changed the text to r9 every single time so
+3:31:52 let's see what it says here you know
+3:31:58 [Music]
+3:32:05 oh this one actually kept annie on my knack
+3:32:15 the ford of antion in eastern river draining into the dead sea say isaiah 16 2 and forge leading to
+3:32:24 babylon now i just wonder in isaiah 6 2
+3:32:31 oh oh did they switch it back to r9 like fluttering birds like scattered nestlings
+3:32:39 so are the daughters of moab at the forts of arnaud my naga they changed
+3:32:46 antion in our facebook to arnon
+3:32:54 i can't make this stuff up now it says are not but before it said the ford of
+3:33:03 anya so what happened why are they switching it up in our face like this Sign in
+3:33:10 why are they doing this to us because something about these borders
+3:33:17 that uh you know noble jewel ali and then was trying to talk about the arnon river it's really the anion
+3:33:26 and once you know it's the anion manager and maybe you'll start to connect the
+3:33:33 the ana you know what i'm saying maybe you'll start to connect the presta
+3:33:42 or maybe you you know just start to connect
+3:33:50 you know the real thing man
+3:33:55 [Music]
+3:33:59 say it with me say it with me my knife
+3:34:11 any uh
+3:34:21 this is the presta out
+3:34:28 [Applause]
+3:34:30 allah
+3:34:32 [Music]
+3:34:42 oh yeah where's the four where's the brook of r9 where's the anion why is it so
+3:34:51 important left to my noggins dropping that drop on the ig man always dropping that drive
+3:34:59 man you know i love all my ig nagas
+3:35:07 you know they have such a good wave going right here man and you know it's a beautiful thing i appreciate all my knocks man surfing
+3:35:15 this wave steady water okay okay a lot of drop going down
+3:35:23 they surfed away with us on instagram you know chef kenny's cooking brussels sprouts and we're talking annie uh
+3:35:34 we got some brussels sprout drop going you know i'm saying it's all happening right here cause it's one tribe drop
+3:35:41 nation tribe
+3:35:43 [Music]
+3:35:46 but my naga we're just talking any uh
+3:35:55 [Music]
+3:35:58 the kingdom of ania
+3:35:59 [Music]
+3:36:02 so when they connect the arnon they're connecting this same area that they call northwest
+3:36:08 africa right the more right that's a border that's that's a very specific border this arnon
+3:36:16 this river this antion but the kingdom of antioch is what they're hiding
+3:36:23 yeah hey love to the family illustrious joking and more aboriginal because even though we talk more and
+3:36:31 more war there are some of them moore's that really do really want to dig on that water you know and they really are surfing the wave and giving us great
+3:36:39 energy so a hop to all the moabites the uh the uh you know um ammonites you know uh you know
+3:36:48 you know everybody rocking with the arnold antion flow you know everybody just surfing the wave man you know i Sign in appreciate all y'all we're not banging on nobody we're just
+3:36:57 digging on for truth you know uh we don't belong to no school of thought we just are surfing the wave and i appreciate my knockers were surfing
+3:37:06 away with me you know what i mean they have illustrious king and more aboriginal
+3:37:11 [Music]
+3:37:14 he's he's getting that drop steady water over here man you know he he dropped some of that press to drop
+3:37:23 and he put more antion maps for the dismount for nine he said the british museum shows the
+3:37:32 strait of antion and in the east shows america but it shows presta john in the area where udall
+3:37:39 would be president john aka priest john john patriarch of the india's ethiopian goose
+3:37:47 [Music]
+3:37:49 if we connect the dots and look at old maps we see the antion kingdom now when you do some investigating antion or
+3:37:57 a neon is also our non right if we tie that into udon
+3:38:08 we see the arnon river which is the antion river
+3:38:16 which is the jordan river uh oh which goes into the great salt
+3:38:25 sea or dead sea we're talking udall and in an old spanish map from 1847 we
+3:38:32 see udall judah was the ancient residence of the aztec
+3:38:39 aboriginal americas moore's hebrews and utah judah was part of president john's
+3:38:46 and eon kingdom hey shout out to 432 to drive a shout out to you my naggie because we just popping off and look at
+3:38:55 these great maps also love to bro groovy huey man you know surfing this wave and i'm saying beautifully as well man and
+3:39:03 sharing this great drop yeah annie on see straight savanniah
+3:39:11 right here you see it very close and other maps that has it connected
+3:39:19 this previous map has it right here right ania
+3:39:27 azareth mongi remember all that the monkey monkey
+3:39:43 oh we got a lot of drop today man we we've been surfing away remember the monkey is also the monkey all right
+3:39:53 monkey is monkey that's why you keep sitting on on all these maps in the monkey this is a mango khan also manga mango
+3:40:02 mango card born 1208 this is a real person he's the brother of kublai khan he's the
+3:40:10 son of genghis manager so of course there's a place
+3:40:17 named after him so why wouldn't there be a place named after son of david anon ben david anya i know
+3:40:25 right if monkey got a place named after him
+3:40:32 would any sons of david have places named after this you know such as anon which they could be connected with
+3:40:41 and young we're just talking about the car right
+3:40:46 [Music]
+3:40:50 right oh he's the grandson monkeys the grandson also mongoo of genghis khan
+3:40:57 right back to this great map where you see
+3:41:05 mongi right here monkey monkey all that right so let's go Sign in
+3:41:16 antion kingdom
+3:41:18 [Music]
+3:41:23 here's examples that we showed before of how they switched to anon to anion to arnhem my land from the antioch river to the
+3:41:32 jablock river and all the way to jordan but they never once crossed the arnon river into moab
+3:41:40 for the r9 you know i mean continue it which is the break of the river are not in numbers it is
+3:41:49 simply antioxidants so they're telling you it's interchangeable with are not an anion
+3:41:56 why are they changing it because this arnon stream is a river canyon in jordan which enters the dead
+3:42:04 sea what emoji
+3:42:09 [Music]
+3:42:11 r is mentioned in the hebrew bible several times as a city of ancient moab numbers 2115 while the exact location is
+3:42:20 unknown is likely to have been the south southern part of the arnhem valley or
+3:42:28 the kingdom which is the present day wadi mujeeb george in jordan the city was one of the moabs
+--- END OF TRANSCRIPT (PARTIAL — tail pending) ---
+3:42:37 moab's most prominent being listed by the prophet isaiah in his denunciation of the moabite nation in isaiah 15.
+3:42:47 the city was seated in an island in the middle of the river says matthew pool
+3:42:55 r or r or moab biblical town of the northern bank of the river arnaud or anya to the east of
+3:43:04 the dead sea in present-day jordan we're just talking utah great salt lake
+3:43:11 this is an ancient moabite settlement where's mount nebo my naga where's moab utah look it up
+3:43:20 the dead sea today mount pisgah jordan river river arnon annie honestly
+3:43:28 my nag is taking a step forward man and really pinpointing you know saying with hard facts and mad
+3:43:34 validation man ahab to all the kinds doing the recon man what river flows into the great salt lake
+3:43:43 [Music]
+3:43:48 and for real for real man
+3:43:56 [Music]
+3:44:04 [Music]
+3:44:12 it's all happening do you see clearly
+3:44:21 when we talk r9 we're really talking what
+3:44:30 any uh ai for surfing the way with me my night impressive john
+3:44:38 73 and it feels great to pop off with you on ig my naga
+3:44:45 and the yt my nagging cause we over here getting cozy man hey only the real ones can understand this
+3:44:54 flow only the real ones can have the glow as the drakon rises and we see clearly
+3:45:01 we are not alone we are united help us build a fence to unite our flow unite our tribe the
+3:45:10 right way in the right vibration you come correct man if you come correct in the first wave
+3:45:19 you better come correct in the fourth way if you come humble in the first way if you better be humble tenfold in the fourth way because you've
+3:45:27 been witnessing the whole time be humble for hawaii being humble for a while let you see what the order is
+3:45:36 that you see what the structure is that's being built around you because mama has built her house
+3:45:44 with structure allow to the home team
+3:45:50 keep the water flowing and keep the fire burning shalawah
+--- END OF TRANSCRIPT ---
