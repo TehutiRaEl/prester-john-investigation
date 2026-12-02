@@ -2,12 +2,416 @@ n: 119
 title: The KISS, The Embrace, The Fastening, The Equipping with a WEAPON | Addendum to Prester John #116
 video_id: T2jhNQMQjn8
 url: https://www.youtube.com/watch?v=T2jhNQMQjn8
-duration_seconds: 3121
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 3121 (0:52:01)
+published: 2023-03-12
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 2433
+likes_at_capture: 153
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-12-02 06:09–06:26 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 371 (verified by count from the saved panel PDF + verified tail read: 366 from PDF, 5 appended from tail)
+first_segment: 0:00
+last_segment: 51:59
+fetched_date: 2026-12-02
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/119_T2jhNQMQjn8.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space. Tail (after the PDF cutoff at 51:15) from the live panel read in the same browser run (analysis/tails/119_tail.json), overlap-verified against the PDF.
+- This report's first-3/last are PLAIN blocks: the first segment is PDF-sourced (the panel print is the source) and was checked against the report's first-3 block; the last segment was verified against the report's tail block.
+- Report format for this batch: numbered chapter lists ("N. TIME Title", time first), plain-line tail blocks, no separate overlap anchors; corroboration is from in-range tail segments where the PDF overlaps the tail (>=5 EXACT, or unanimous agreement where the overlap holds fewer than 5 segments -- thin-overlap rule), and from the report tail block + first-3/last check where it does not.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button was ignored for this batch per the assignment, so no CC-button reading is established — the "Show transcript" panel is the source of truth.
+- Repairs (1): staging PARTIAL footer dropped (finalize appends its own END footer).
+- 'Sign in' bleed: 11 segment(s) contain the trailing "Sign in" UI token (page-chrome bleed, same class as the 2627 counted across #001–#116); flagged, NOT bulk-stripped — cleanup pass is ledger item pj-signin-bleed.
+- CHAPTERS: the description lists NO chapters, so this file's 8 chapters come from the transcript panel's chapter headings. CORRECTION to the brief: the report's chapter times were obtained by clicking each heading and reading the player seek time -- that seeks to the chapter's NOMINAL start, not the first segment under it. No segment exists in the PDF at the report times 2:58, 16:49, 22:17, 25:55, 39:03; the first segments under those headings are 2:59, 16:53, 22:19, 26:04, 39:08. This file's times are first-segment-derived (0-9s after the report times, within the 0-30s rule, same class as #114/#115) -- the brief's first_seg_basis=True premise does not hold for this video, and the file is NOT forced to match the report times exactly.
+- DURATION: the stub said 3121s; the report player duration is 0:52:01 = 3121s, exact.
+- TAIL: 25 in-range segments (47:26-51:15), 24 EXACT + 1 TRUNC (47:42, PDF-fuller 'Sign in' bleed, PDF governs); 5 tail segments appended after the PDF cutoff at 51:15.
+- REPAIRS: none.
+
+## Chapter 1: The realm of Prester John (0:00)
+0:00 for we have in our court many officials who are more deserving of title and office as far as ecclesiastical honor is concerned and they are provided with
+0:08 Divine service even greater than ours in fact our Steward is a primate and King a cup bear and Archbishop
+0:19 and King are Marshall the king and Arch mandrick and our chief cook a king and
+0:27 Abbott everybody's serving in there and this is the letter press the job I mean everyone's serving in the Kingdom of
+0:36 President John is a king unless you know there's levels to this King business
+0:43 and the press to flow and all that account our highness has not allowed himself to be called by the
+0:52 same names or distinguished by the same ranks no he can't just call me King of which our court seems to be full of
+1:00 these Kings and therefore he chooses preferably to be called by a lesser name or inferior rank on account of his
+1:08 humility we cannot at present tell you enough about our glory and power but when you
+1:15 come to us you will say that we are truly the Lord of lords of the whole
+1:22 Earth
+1:26 [Music]
+1:29 in the meantime you should know this trifling fact that our country extends in bread for
+1:36 four months in One Direction indeed in the other direction no one knows how far our kingdom extends if you can count theSign in
+1:45 stars in heaven and the sand of the sea then you can calculate the extent
+1:53 of our kingdom and our power that's one amazing Kingdom
+2:03 that's coming out the legendary source by Keegan bro
+2:11 you got that up we got that up top battle make sure we had a copy in the drive library at 432thedrop.com
+2:20 password is one two three four to get through the dump yeah I mean this is where we're getting depressed to
+2:29 John letter Crusade tax 27.
+2:35 and they know we're talking Knights they know we talk at nights
+2:45 and they know we talking knockers and what it do Preston I see you holding your towel
+2:53 kind of car air pressure read Ethiopia
+
+## Chapter 2: The cavern of dragons (2:59)
+2:59 abyssinia
+3:19 what about these dogs what about these dragons that are so
+3:26 playful that they act like dogs what about them
+3:42 yeah and you remember all this is part of the same price of John Letter it's just so long many people don't have all of it written down
+3:50 but you know we got this you know time and time again talking about the cavern of dragons and the land of Prince John
+3:58 towards the south of that region a certain place of ours at which the world ends which is called the cavern of dragons
+4:07 what's this got to do with Antarctica boss it is large which gives me long and wide
+4:14 excessively difficult and most severe and severity and difficult with a deepness and death that
+4:22 is most deep and most cavernly and full of secret places
+4:29 indeed in this place there are infinite thousands of dragons which the residents of these cut surrounding provinces guard
+4:37 with the greatest diligence so you're guarding dragons lest any Wizards from
+4:43 India or elsewhere are able to steal one of those dragons for in fact the princes
+4:50 of the Indians are accustomed to having dragons at weddings
+4:57 dragons at the weddings my life and at other Banquets are theirs and without the dragons they do not consider
+5:04 the banquet to be complete say it again boss without their dragons they ain't got no
+5:12 celebration dragons are always present just like the seraphim and Isaiah 6
+5:19 saying it holy holy in the presence of Hawaii foreign
+5:26 dragons they do not consider the banquet to be complete and just as cattle and you herders are accustomed to Humble
+5:33 humanize the horses young to teach them and tame them to call them by their own names to place brittle and saddle on
+5:40 them to ride them wherever they wear so too these men have custody and command of the dragons in the land of Pastor
+5:49 John the dragon commanders humble the same Dragons by their incantations and Magic
+5:57 humanize them teach them subdue them call them by their own names Place brittle and saddle on them ride them
+6:04 wherever wherever they wish every year these Dragon people release to our magnificence for tribute 100 men Dragon
+6:13 Masters masters of the drag to come Masters huh a hundred dragons Sign in
+6:22 human eyes in this way which are like cows amongst these men which are like cows amongst these men
+6:30 and when the men play with them admirably by Leading them here and there by the head until the dragons are like dogs
+6:44 um truly these men with their dragons are our couriers when it pleases our clemency so they playing with the
+6:52 Dragons by the head and the tail just like doggies dragons
+6:59 and when it pleases the Presta Desiring to know all the news from every part we send them with those dragons flying
+7:06 through the air through every climate of the world
+7:16 so how they all get the letter the press to how they all get the news or the press that they didn't need no airplane they had dragons
+
+## Chapter 3: The waterless sandy sea (7:24)
+7:24 among the other things that occur miraculously in our land is a sandy sea without water now we're talking sand Banyan right
+7:32 the waterless sea that's supposed to be like a demarcation line between these
+7:39 certain group of lost tribes and this they're kind of an exile you know they can't cross this sabbath River on the
+7:47 Sabbath right and some saying turns into these Flames they can't cross it anyway but it's a waterless sea that's still
+7:56 got some fish in it according to Lost trials and Promised Land by Ronald Sanderson indeed the sand is moved and
+8:03 swells into waves and imitation of every sea and it's never come this sea cannot be crossed by any means and therefore it
+8:12 is impossible to know the nature of the land Beyond it so you got tribes Beyond this magical sandy sea and although it
+8:20 may be entirely devoid of water nevertheless they were found by the bank on our side diverse species of fish and
+8:28 this again is cooperated and lost tries and Promised Land by Ronald Sanders most pleasing to eat so they got fish in
+8:37 the waterless sea that's pleasing and tasty to eat cup which are seen nowhere else three days distant from the sea are
+8:46 certain Mountains from which a river of stones descends and similarly without water it flows through our land to the
+8:54 sandy sea so you've got a river of stones without water you got a sandy sea without water but it got fish
+9:06 it flows for three days out of seven small and large rocks slide down and they drag wood with them to the sandy
+9:13 sea and after the river enters to see the stones and wood vanish and do not appear on the other side nor can anyone cross it while it is flowing
+9:22 a Crossing lies open for four days only and some say it flows six days and rest
+9:29 on the Sabbath so they call it the Sabbath River I'm just thinking about
+9:37 how these letters are going out and it gets more uh mythological right now you
+9:44 got waterless Seas you got dragons all in the letter of press a child
+9:50 [Music]
+
+## Chapter 4: Witnesses to the empire (10:04)
+10:04 oh this is one of our favorites man and let's get a piece of this the history guide lectures on early modern European
+10:12 history met the President John his storyguy.org all right so this is coming out the Sir John mandible flow so
+10:20 you know you got a lot of witnesses to this president let me get it bigger
+10:30 this Emperor Preston John holds full great land and has many full Noble cities and good towns in his realm and
+10:37 many great diverse Isles or islands like America I like the Indies for all the Sign in
+10:44 countries and uh oh like India disappearing
+10:51 is devised in Isles or islands for the great floods that come from Paradise that depart all the lands and many parts
+11:01 and also this President John has under him many kings many islands and many diverse folk of diverse conditions mixed
+11:09 multitude and this land is full of good and Rich and not so rich as in the land of the great Khan right so this is this is John
+11:19 Mandeville writing about this Preston land but he still he can't piss off getting his cut
+11:27 so Genghis Khan is at this point he got the cop right or you know
+11:33 he got some portion of the prester's land he's still you know hearing about this Rich ass land so John is John
+11:43 Mandeville was like look you know it's rich but not as rich as your land great for the merchants come not thither
+11:50 no so commonly for it to buy merchandisers as they do in the land
+11:57 of the great Khan for it is too far to travel and on the other part in the Isle of
+12:06 Cafe right can you talk about India
+12:15 you talking about Asia you're talking cat hey Cathay you're talking Cat Day India Superior the land of end
+12:24 I will press to not be in India Superior why would he be in India in fear and Cafe is right here and China's right
+12:33 here Mexico Florida boss Tango where the Genghis Khan press a child war first popped off we're talking
+12:42 Upper Canada in the North America you see how you can cross Greenland all over back to Scotland and
+12:51 Ireland and Isles of Britain uh you take his play play do you think
+12:59 it's play play
+13:03 [Music]
+13:08 and on the other part in this island of Cathay men find all manner thing that is need to man clothes gold
+13:16 silk she got golden clothes silk spicy all
+13:22 manner of avorado avoi RDU b or p o i s and therefore albeit
+13:33 that men have great greater cheap in the Isle of President John nevertheless
+13:42 for many places of the sea be great rocks of stones and a diamond so here we go with this River of stones
+13:54 that of his proper nature draws iron to him and therefore their past no ships that have either
+14:01 bonds or nails of iron within them and if they're do Anon the rocks of the adamans draw
+14:10 them to them that never they go this I myself have seen afar in that
+14:18 sea as though it had been a great Isle full of trees and both Scalia buscarlia full of thorns and Briars great plenty
+14:28 and the shipment told us that all that was of ships that were drawn there dithered by the adamans for the iron
+14:36 that was in them wait wait okay okay
+14:46 and of the rottenness and other things that was within the ships called the bus scale
+14:54 and thorns and Briars and green grass and such a such matter of things
+15:01 and of the mass and cell yards it seems a great wood or Grove and such rocks be in many places they're about and
+15:09 therefore dare not the merchants pass there and if they know well the passages or else that they
+15:16 have good loads men and also they dread the long way and therefore they go to Cathay for it is
+15:25 more near or not and yet it is not so not but the man must be traveling by Sign in
+15:31 seeing that 11 or 12 months from Genoa or from Venice or he come to Cafe and
+15:40 yet is the land of President John far by many Dreadful Journeys
+15:49 and the merchants passed by the kingdom of Persia back to Persia here we go and to go to a city that is caught or
+15:58 clapped Hermes for Hermes right we talked about that thought situation the philosopher
+16:04 founded it and after that they passed an arm of the sea and then they go to another city that is called
+16:12 goldbach g-o-l-b-a-c-h-e and there they find merchandisers and of the popinjays
+16:21 p-o-p-i-n-j-a-y-s I spell it for my knockers that's listening it might be at work you know I mean so just spell it for you so you can imagine
+16:29 that's great many plenty of men great plenty as men found here of geese
+16:36 and if they will pass further they may go sickerly enough in that country is but little wheat and
+16:44 barley and therefore they eat rice honey milk cheese and fruit the emperor oppressor John takes always to his wife
+
+## Chapter 5: Geography and marvels (16:53)
+16:53 the daughter of the great Khan and the great cut also in the same wise the daughter of pressure job
+17:01 so is this why Genghis Khan expected President John to give him his daughter
+17:10 to wife because you know clearly this great car needs the daughters of the
+17:15 president to be Arab crappers to be uh what they say
+17:25 how they say to be genuine
+17:34 [Music]
+17:35 Arabs to be proper
+17:42 they have to enter Mary with genuine genuine knowledge right
+17:50 it's like Ishmael and to marry with the tribe of garhone and go home
+17:58 is the Sun of Qatar karakatta Qatar is Cafe we just talking
+18:06 Cafe you're talking Abram Heber
+18:13 quaver let's get a little more
+18:20 [Music]
+18:24 for these two be the greatest Lords under the farmer man Under the Dome
+18:33 in the land of pressure be president Johnny many diverse things many precious stones so great so large that men wake men make of them vessels and platters
+18:42 and dishes and cups and many other Marvels we're talking Marvel blue Marvel and many other Marvels be there that it
+18:51 that it were too cumbersome and too long to put in scripture books that's why you don't even get this in a script it's
+18:59 just too long it's too cumbersome man but of the principal islands and of this estate and of his law I shall tell you
+19:08 some Far all this President John is a nestorian not a Christian stop it and a
+19:15 great part of his country also but yet they have not all the articles of Faith as we have they believed well in the
+19:23 father and the son the holy ghost man yeah all right well who's the firstborn son maybe they believe in the real first born
+19:30 Psalms 89 King David flow holy ghost or maybe they talking about mama talking about wisdom Sign in
+19:38 and they be full devout and right true one to another and they sat not by no
+19:46 parents named by cartels nor by deceits and he has under him 72 provinces in
+19:56 each province as a king and these Kings have Kings under them and all be tributaries to press the time
+20:08 many Marvels man and they go into the San Manuel again right uh Sandy C for in
+20:16 his country is to see that men call the gravity that is all gravel and sand without any
+20:25 drop of water and it Ebbs and flows in great ways as other seeds do and it is never still made in peace and no matter
+20:34 sees it and no man may pass by that Sea by Navy Navy by no manner
+20:43 of craft and therefore if ain't no man no what land is beyond that sea
+20:51 so they say some tribes are in exile over there and albeit that it had no water yet men
+20:58 find they're in on the bank's good fish full of good fish of other kind other manner kind of shape
+21:06 that men find in any other sea and they'd be of right good taste and delicious to man's meat
+21:16 and three days journey along from that seep be great mountains and out of which go without a great flood that comes out
+21:23 of paradise we're talking Orinoco Cities of Gold and it is full of precious stones without any drop of water it runs
+21:32 through the desert on that one side so that it makes the sea Gravelly and buries it into the sea and there it
+21:40 ends in that phloem runeth also three days and we can bring with the great stones and the Rocks also therein and
+21:49 the great plenty and Ana anyhow as they be entered into the gravel
+21:57 Gravelly sea they be seen no more but lost forever
+22:05 in those days three in those three days that the river runs no man dare into it
+22:12 but in the other days men dare enter well enough we've got to talk more about this Sandy
+
+## Chapter 6: The Susa and Persian connection (22:19)
+22:19 Sandman yeah Sabbath see
+22:29 and I you know talked about that suicides they had sustained it or Society here says he dwelt calmly
+22:37 in the city of Susa and there is his principal Palace that
+22:44 is so rich and so Noble that no man will trout by estimation and so here comes the Sousa flow and they were just giving
+22:53 us this song called get the last drop picking up where we left off we actually
+23:00 we got cut off but picking right back up so you know now we're just connecting a
+23:08 little bit into side flow man and the society flow connects directly
+23:19 with the suicide and yeah flow you did named after the house of sasana
+23:28 you see that dragons I just talking about the dragons in the land of the Preston
+23:36 flying animals the Shah
+23:43 is like pecan they say sassan is a person
+23:51 some say a mouse some say a woman this is where you get the Susan flow but you got a great warrior and Hunter
+23:57 and as a raster and high priest well you know
+24:05 it's a raster flow we gotta get back on that one because that also has a very similar press to flow high priest of
+24:13 pars whoa whoa so Persia we still talking Persia Sign in
+24:22 or Pari Perry pars is purses or Persian
+24:30 is Paul's pars on the map
+24:39 where's Asia you have parius right
+24:47 p a r i a s like pars pars is Persian
+24:54 huh is Mexico
+25:10 we talking Persian suicide zarastrian high priest of pars
+25:19 and now we see we talk bars we're talking Persian and they're putting it on the map says
+25:26 price or Paris
+25:34 I said it's Paris originally old Persia or Paris or
+25:40 Paradise or Mexico
+25:50 okay what else they talking about
+
+## Chapter 7: Debunking myths on David (26:04)
+26:04 Alexander a lot of this suits of flow s out of this Alexander flows well and a
+26:12 lot of this press and flow connects to Alexander as well
+26:20 fabled stories territorial kingdoms you know what I mean so I got this up man we were definitely gonna have to start
+26:27 looking a little deeper you know back into the Alexander flow as we go as we go
+26:37 and let's talk about a popular Fable man
+26:46 all right I'm gonna belly flopping to this right so um just just clearing the name of Khan
+26:54 David man you know it's it's a daily Venture man to keep the blasphemy and the false
+27:01 Witnesses you know settling in their translations how they turn
+27:08 reality into some vague opportunity to tear down the character of the priest
+27:15 king oh was he gay was he kissing Jonathan man let's let's talk about this and
+27:23 we're gonna go quickly I ain't gonna spend too much time on it's gonna be so simple even a baby can understand
+27:30 claim is David's David states that Jonathan's love was more wonderful than a lovable woman
+27:38 Jonathan also loved day stripped in front of him kissed all these things okay
+27:46 Let's uh get to the bottom of language here before they get their hypersexual Christian translations
+27:55 to bear false witness and SMUD up the name of King David and not just David but we talked about Clayton tomorrow before as well your
+28:04 Riot flow right so the response this particular uh
+28:17 evidence unseen.com is kicking his David had multiple wives and concubine second Samuel five and a lust for naked
+28:26 women like that sheep okay we're going to talk about that moreover Jonathan was also married to a woman this doesn't fit with the narrative that David and
+28:34 Jonathan were attracted to each other additionally these passages do not teach at David and Jonathan was actually attracted to each other so get this
+28:43 hypersexuality out your mind bomb let's talk about these words and verbs like kiss right because they keep translating
+28:51 k-i-s-s right a close look at the proposed passages Sign in
+28:58 Jonathan loved David first Samuel 18.
+29:03 this Hebrew term for love or aha is never used once used to describe some same-sex attraction or homosexual acts
+29:13 right so he loved them they said oh hey uh we had a uh that was like his best homie his best friend
+29:22 okay so you gotta understand when King Saul is being you know when he dies you know what I'm
+29:29 saying all these things are happening or when he's looking to hunt David it's bothering Jonathan right it's
+29:37 it's getting in the way of of them just popping off and just having their friendship and growing like his dad is trying to kill
+29:45 David right the term used for sex in Hebrew uh is the Hebrew word known as yada
+29:52 that's funny so the Covenant that they make is one of
+30:00 loyalty not lust loyalty just like Genghis Khan and President John or Genghis Khan's father was known to be
+30:08 the blood brother of Preston John because of the Loyalty Covenant they had to protect one another and to Genghis
+30:15 got so Covetous that he wanted the crown he wanted to come he wanted to be a day
+30:23 this loyalty between David and Jonathan it's supposed to be forever it's a covenant we read that this Covenant
+30:32 refers to protecting each other from their enemies first Samuel 20 verse 16.
+30:38 like the roar shock test reveals our inner thoughts rather than the objective reality a
+30:46 sexualized reading of this text says more about The Interpreter than the text itself and that's hashtag facts get out
+30:55 the gutter man get out of your sick mindbone and get out the mind of a hajja
+31:02 let's keep going moreover throughout this book many people love David including Saul all Israel
+31:10 McCabe and all of Saul's servants so that same you know adjective of describing love is
+31:19 also being used from Sam from Saul is also being used from all the Israel all in first Samuel
+31:26 16 and 18 and 18 chapter 18 so Jonathan stripped in front of Dave okay
+31:34 let's talk about this first Samuel 18 Jonathan then strip himself with all his clothes he merely stripped himself of
+31:40 his robe this is in contrast to how David loved or how Saul loved David from
+31:47 first Samuel 16 21 but David rejects Saul's clothes for battle
+31:55 he's trying to get in battle time we got nothing to do with no sexuality or homosexualities or any other smut and
+32:04 false witness said they want to put on David and Jonathan let's keep going let's talk about the elephant in the
+32:11 room right David and Jonathan kissed each other okay first Samuel 20 verse 21 verse 41 in July we shouldn't project
+32:20 our cold Western view of physical affection back into this ancient near Eastern or Far East culture
+32:29 it was common for men to greet each other with the kiss at that time considered just a few examples now before they just say greet each other
+32:37 with a kiss we got to talk about this terminology this word used that's being translated
+32:46 as kiss but if they're just looking at it in terms of a kiss you know father to son you know what I'm saying or you know
+32:54 what I'm saying they're they're translating it out of something coming from embracing to embrace
+33:01 to you know lock up with each other like a like a handshake or like a handshake Embrace like you ain't see the homie in
+33:08 a minute you might hug a hug another you know what I'm saying but it ain't none of that you know what I'm saying
+33:15 that's how they're translating This Kiss terminology but even in the same way they're using that word kiss then we'll Sign in
+33:23 get more into it Isaac kissed his old son right Genesis 27 the bond kissed his nephew Jacob
+33:30 Genesis 29 LeBron kisses grandchildren and Daughters Genesis 31 Esau kissed his brother Jacob Joseph kissed his brothers
+33:39 Jacob kissed his grandson Joseph kissed his dead father Moses kissed his brother Aaron and his father-in-law Jethro
+33:48 Samuel kiss uh Saul Absalom kissed everyone who approached him in second Samuel chapter 15 verse 5 David kissed
+33:57 an old man barzilli in second Samuel 19 31. joab kissed amasa in second Samuel
+34:04 20 and the New Testament Believers should greet one another uh with a holy kiss right Romans 16
+34:12 Corinthians and all that stuff holy kids could be a kiss on the kissing a ring you know what I'm saying kissing
+34:20 the hair you know I don't know but that's if you are chilling with the kids flow chilling with the kids flow and we're
+34:27 gonna talk about this kiss flow as uh you know just getting into the Lexicon man
+34:34 so you know David and Jonathan kissed and wept together but John but David wept the more this does not refer to
+34:42 some make out session you hyper sensitive hypersexual hijack City gutter
+34:50 minded mother sucker but to affection for each other during a time of sadness and despair
+34:57 there was a lot of heavy emotion going on right David's life is
+35:05 you know on the gurney his life is in the balance right he has to you know figure that out Saul's life
+35:12 is in the balance everything's happening so before you start thinking of something uh erotic by like you're looking at a
+35:22 sad talk in a time of desperation the soul of Jonathan was knit to the
+35:30 soul of David these are soul brothers Man soul brothers man they say blood is thicker than water
+35:38 hey but sometimes you got some thick ass water and the water was flowing as a
+35:45 friendship and a Brotherhood with David and Jonathan and this is why you know David's seed is always protected under the House of David and
+35:54 so is Jeremiah afghana right Old Testaments calling Michael Brown asserts that this Hebrew expression is
+36:03 never used never once used in the Old Testament for a sexual or romantic relationship so
+36:10 this Hebrew terminology that they're getting this kiss from this knitting of a soul too is never
+36:19 used talking about sexual or romantic situations man all right I gotta clear the name of the car then we're gonna you
+36:26 know talk about the Uriah flow did he kill a man or are we just talking about an alternate version of his story
+36:34 and in reality you got the Uriah clean tomorrow and he him trying to serve plaque the kingdom and he had to be put
+36:42 down because he was covered it's like Genghis Khan trying to take the kingdom trying to take the con you're right
+36:51 King David David saucelyn or David IV had to come you know I'm saying to the aid of Queen
+37:00 Tamar and they popped off together now that's a lot different than this
+37:09 you know uh David slaying your ride to get Bathsheba but Bathsheba is clean tomorrow
+37:18 but let's go yeah man he's surfing away
+37:27 in fact the Hebrew expression is very close to the phrase she was in Genesis 44 verse 30 Genesis 44 describes a
+37:36 Father's Love for his son so you got deep masculine AI father for son a brother for brother
+37:45 best friends you know what I'm saying Jacob's love for his son Benjamin is also described in the same way Sign in
+37:53 Jonathan's love was more wonderful Than a Woman A.A Anderson knows that the love of women may also include a mother's love
+38:01 for her children and that of a wife for her husband
+38:09 that's deep aha he's like man they got more connection you know more AI than a mother could have for her son
+38:18 than a father could have for his son that's the deep bond of Brotherhood they share
+38:25 the Hebrew love may denote a wise love for his people so he concluded you know
+38:32 as we conclude Man David and Jonathan wasn't no uh freaky freaky going on man get out of your hypersexuality
+38:42 come come on home all right it's sad that the interpreters or translators cannot see the beauty of a safe sex
+38:50 friendship hypersexualized lens rather than reading
+38:59 our sexuality through a scriptural days all right man yeah all right so you know that's how he approached it
+
+## Chapter 8: Linguistic analysis (39:08)
+39:08 and again you know just running through all right this is first Samuel
+39:20 at the 1917 tonight version just digging on um
+39:27 41 verse 41 as soon as the lad was gone David arose out of the place towards the
+39:35 South fell on his face to the ground bowed three times and they kiss one another This Is How
+39:42 They translate and they kiss one enough or did they embrace and David Wetmore
+39:50 and Jonathan said to David go in peace for as much as we have sworn both of us in the name of the creator
+39:58 you can't you can't swear on no freaky freaky in the name of Allah you can't swear on nothing you know I'm saying abominable in the
+40:06 name of the Creator man this was a sworn oath in the name of Hawaii A brotherhood
+40:15 the Lord Hawa shall be between me and you and between my seed and your seed forever
+40:23 and he departed he rose at party Jonathan went to the city so a lot was going on
+40:32 first 33 Saul cast his Spirit him to Smite and whereby Jonathan knew that it was determined of his father to put
+40:40 David to death and this was what all this crying is because they had to separate you know David at the gate
+40:48 David had to lay low for me Jonathan you know he knows Mighty he
+40:55 said man this might be a wrap for my bro so that's one translation to knock seven 1917.
+41:04 now here's the fun thing here's the fun thing right when you first
+41:14 when you first click on Alexa bobblehub.com
+41:26 just like the same thing with the previous drives with bite the serpent uh Brazen serpent whoever it bites gives gives you more life you know
+41:35 upset and they translated that you know into you know some other version of bike first right
+41:50 the shock very similar group names actually right so this is not Shock
+41:59 now this bike you're gonna get all the drop you know I'm saying this is where we you know come to the understanding that
+42:06 we're talking about a stinging not just a bite but a sting like a fiery sting cause this Dragon whoever it
+42:15 breathe that fire on you got life not death it gave you life
+42:22 the stinging of the fire the breath gave you life but nah they didn't give us a shot at Sign in
+42:29 first now when we went to the Lexicon about this fiery serving
+42:38 what they give us we're taking this ball
+43:05 who is bitten when he looks at it shall live they give us five three nine one a so I'm coming to a conclusion
+43:14 that when they put these A's next to this man many times they're trying to deceive us
+43:21 or bring us to some limited version of this translation like now we just got bite bite bitten
+43:31 and creditors that's all they gonna give us they're gonna lead us to here you're not gonna go further and say wait let me take that
+43:40 a off right you know we're not gonna normally do that and when you take the a off
+43:48 that's when you get into stinging something nah shark
+43:58 this is when you get all the drive right now you can look clearly you mean stinging books
+44:07 as a certain in parentheses so what's it really saying make you a
+44:14 fiery whoever stings with that flame this fiery because it's a fiery
+44:21 whoever it stands with you with this flame gives you life
+44:33 it doesn't even say make you a serpent they put that in parentheses it just says make you a fiery we know
+44:41 the fiery connects with the burning ones or the seraphim don't they even give us a Wrath
+44:56 [Music]
+44:58 and the Lexicon yeah man
+45:07 to Moses make a fiery it doesn't even say surfing it's a fiery and so you know
+45:15 they thought from Dragon because it says Saran saraf is the highest orders of the Angels serafi
+45:24 with six wings singing Holy Holy right in Isaiah chapter six that's right so you they didn't have to put serpent
+45:31 or Dragon we can come to the conclusion that have nothing burning ones when you talk sir that's how we went further but
+45:39 when it went to bite it just left us with that limited uh you know lexicon breakdown then we
+45:46 had to go and take the a off of the gnaw shock and we gotta do the same thing with the
+45:54 kids situation we gotta do the same thing with the situation
+46:07 not Shock sounds a lot man like what we digging on
+46:19 no shock no shock
+46:28 n-a-s-h-a-k and they kissed right so here we go they
+46:40 give you 50 . they give you five four zero one a
+46:50 h
+47:01 no shock right
+47:11 come on man let's go no shark but look how they spell yeah with the Q
+47:19 instead of a k instead of n-a-s-h -a-k nausea
+47:26 now we got this kiss situation nausea crazy right this is what they give you when you're
+47:35 looking up this kiss man in New Mexico follow me now you know what I'm saying
+47:42 they try to jam up our neck but we stay patient we got that that water we got that water let them figure Sign in
+47:50 themselves out man they try to cut us off cut me off cut us off of being the nation man
+47:58 ain't that something man so how can both of these be in the shop
+48:05 to kiss you got a sharp n-a-s-h-a-k
+48:16 to bite yo this is crazy like I really can't make this up man how do we stumble on
+48:25 the same damn verb almost one is h5391 one is h5401 but this time instead of a k they
+48:33 have a Q there we go with the five four zero one a and all they gonna give us is kiss kiss
+48:41 kiss just like bite bite bite bite right and we go back without that
+48:52 do the same word the shark so what's the difference between the kids flow
+48:59 the bike flow the stain flow and what's this the shock about
+49:10 without the a and Just for kicks there's a
+49:16 let's do this one first so all right
+49:24 to fasten together range in order so this is getting a little different than just some hypersexual Behavior
+49:33 Brown driver Briggs is breaking it into a fastening together or arranging in order not of smacking other lips kiss
+49:43 but something that is being arranged in order fast together it means you came together and did a elaborate handshake
+49:51 we fasten our hands together we did an elaborate order to our handshake that would be considered enough shock
+49:59 but they want to translate it as a kiss right in the Syriac
+50:06 but we're just talking about a fastening together arranging in order right okay
+50:17 foreign
+50:49 now check this out verb exact meaning uncertain probably either handle or be equipped with man so you went from
+50:57 fastening arranging in order to handling and being equipped with
+51:03 so what is job making him equipped with any getting ready for war ain't Saul on his head bone
+51:15 Chronicles 12 and 2 equipped with the bow right using the same Hebrew words verbs
+51:27 equipped with A Primitive Rule and the strongest
+51:36 exhaustive nasak idea of Defending up compared Kazakh and cuss shock
+51:45 to kiss literally or figuratively touch
+51:51 also has a mode of attachment to equip with weapons manager
+51:59 uh oh
+--- END OF TRANSCRIPT ---

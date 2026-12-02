@@ -2,12 +2,1040 @@ n: 118
 title: Prester John #116 | The "Curse of CAINAN", Son of Arpachshad, Son of Shem | Annianus of Alexandria
 video_id: CB4gy6fpkeg
 url: https://www.youtube.com/watch?v=CB4gy6fpkeg
-duration_seconds: 8329
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 8328 (2:18:48)
+published: 2023-03-12
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 4691
+likes_at_capture: 233
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-12-02 06:09–06:26 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 987 (verified by count from the saved panel PDF + verified tail read: 972 from PDF, 15 appended from tail)
+first_segment: 0:01
+last_segment: 2:18:42
+fetched_date: 2026-12-02
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/118_CB4gy6fpkeg.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space. Tail (after the PDF cutoff at 2:16:29) from the live panel read in the same browser run (analysis/tails/118_tail.json), overlap-verified against the PDF.
+- This report's first-3/last are PLAIN blocks: the first segment is PDF-sourced (the panel print is the source) and was checked against the report's first-3 block; the last segment was verified against the report's tail block.
+- Report format for this batch: numbered chapter lists ("N. TIME Title", time first), plain-line tail blocks, no separate overlap anchors; corroboration is from in-range tail segments where the PDF overlaps the tail (>=5 EXACT, or unanimous agreement where the overlap holds fewer than 5 segments -- thin-overlap rule), and from the report tail block + first-3/last check where it does not.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button was ignored for this batch per the assignment, so no CC-button reading is established — the "Show transcript" panel is the source of truth.
+- Repairs (6): token-only strip 7:50; Variant-A split 1:02:57/1:03:04; Variant-A split 1:17:07/1:17:16; Variant-A split 2:08:53/2:09:02; Variant-A split 2:13:11/2:13:20; staging PARTIAL footer dropped (finalize appends its own END footer).
+- 'Sign in' bleed: 30 segment(s) contain the trailing "Sign in" UI token (page-chrome bleed, same class as the 2627 counted across #001–#116); flagged, NOT bulk-stripped — cleanup pass is ledger item pj-signin-bleed.
+- CHAPTERS: chapter times in the report are Chapters-tab times; this file's times are first-segment-derived (0-7s after the report times, as elsewhere).
+- DURATION: the stub said 8329s; the report player duration is 2:18:48 = 8328s, consistent with the last tail segment at 2:18:42. The report duration governs.
+- TAIL: 15 in-range segments (2:14:35-2:16:29), 14 EXACT + 1 TRUNC (2:16:21, PDF-fuller 'Sign in' bleed, PDF governs); 15 tail segments appended after the PDF cutoff at 2:16:29.
+- REPAIRS: 4 Variant-A splits (1:02:57/1:03:04, 1:17:07/1:17:16, 2:08:53/2:09:02, 2:13:11/2:13:20 + trail) + 1 token-only strip (7:50). The 2:13:20 split keeps the trailing 'descriptions made it a popular text and' on the second segment (same class as #115's 2:03:55/2:04:02 + trail). The 7:50 strip is a no-timestamp case: 'I Skip wannanavigation' carries the chrome tokens mid-phrase with no second timestamp, so 'Skip'/'navigation' are stripped and 'I wanna' is kept -- there is nothing to split, and no text is invented. Duplicate timestamp 2:17:49 in the tail ('[Music]' / 'um uh professor John Legend...') kept as separate segments -- the tail check is positional, so no collapse.
+
+## Chapter 1: Introduction (0:01)
+0:01 dang Charles say it ain't so Say It Ain't So Charles can't tell
+0:08 Charles can't tell they made you a uh a candy bar Charles Kanto
+0:15 transcendo they made you uh a chocolate candy bar
+0:25 a chocolate I wonder why they made Charles such a chocolate candy bar Charles can't
+0:33 tell we try to figure this out together man gotta feel bad for you on this one man normally I'm calling you hardly eye
+0:41 Charles man but I didn't know that the return of you into this Charles Kinto
+0:51 damn damn what happened Charles hey man yeah
+0:58 these people crazy right they made this dude a chocolate candy
+1:06 bar but they changed his image to a cupcakes did y'all know Charles character was a
+1:14 chocolate candy bar man shout out to shout out to my nugget drops in that drop I think on IG uh Hey shout out to you
+1:21 man uh yeah man chocolate candy bar Charles right but but they switch up the image right
+1:32 damn man that's just for kicks man let's let's get this party started man let's get some healing
+1:41 healing uh waterfall vibrations Holly Charles my shed a tear on this one
+1:50 damn I guess no one's safe for my kind of Sign in
+2:01 class in my job let's talk uh
+
+## Chapter 2: The Arpachshad connection (2:12)
+2:12 Arc Park shot let's talk our pox shot Arc box signs are very interesting
+2:22 connection um I mean you go all the way back to what the grandson grandson know
+2:29 son of shim yeah grandson and Noah really connects quite a few things on
+2:38 this belly flop man boys this interesting man let's let's just start right here
+2:54 I'm trying to see what this art box shot Arc pox shot connection got to do with everything
+3:00 oh man Drop Nation y'all dropping crazy driving someone uh kind of dropped a breadcrumb here as well I said you gotta look into
+3:09 it this Arc paksha connection as it relates to the Pressed investigation all right so
+3:17 you know we connected a little bit about you know this Asher flow before you know connecting this Asher with the Nimrod
+3:26 flow and you know get back on that man because that's extremely interesting a lot of phantoms a lot of duplications
+3:34 especially in the line of Asher man the ark pox shot
+3:41 has his own kind of phantom duplication he flow I remember hey after the Templar every kind of mentioning the
+3:49 significance of the timelines and going from David to David as you start recounting man and
+3:56 looking in between the timelines it does seem like things start to repeat itself
+4:04 they seem to be going kind of from a David to David flow but you gotta Dodge the titles you know
+4:12 whether you're talking priest con right you [ __ ] melchizer deck you're talking press the job so
+4:19 we're not just looking at President John in the timeline of you know where we think
+4:27 the Presta hard hit is you know 11th century 12th century War Genghis Khan on that floor but
+4:35 we got to kind of take it all the way back to the beginning I mean pretty much right after the flood type flow you know what I'm saying um let's just see how things connect
+4:44 because this is gonna get mighty Mighty hectic but uh mighty smooth at the same time I
+4:52 mean y'all ready and then we impressed the 116 installments all praise are why I can't do without
+5:00 you drop Nation and this constant drops you dropping and everyone that gives AI for this investigation to give it to drop Nation
+5:08 you know not the one man or one person this goes out to drop Nation this is for you but not because that continue to
+5:15 Recon they don't get swayed uh by no hijacking I'm saying that know how to buy the weave and see clearly man that
+5:23 appreciate what we do as you know a group of cars you know that's the Khan Dynasty and the con is
+5:31 so important the con is so important and so is Antioch so it's Hana we're gonna talk more Anan
+5:40 you know we normally kind of skip past it a little bit but the the brother of Solomon's son
+5:48 of uh Raja Raja Chola and Preston John as well as in this genealogy flow so
+5:54 we're gonna keep all this in play today the hand is still playing the Hannah and the flow all right Santa Ana right we
+6:04 got the Santa Ana out here Saint Anna uh mother of they say um
+6:11 uh Mary right we're talking about Mariam and the Quran Anna Anna flow but it's
+6:18 deeper than just a Hannah and a flow that's the title it's the same title as a a non-flo Canon flow Sign in
+6:32 [Music]
+
+## Chapter 3: Genealogical patterns (6:55)
+6:55 yeah even if you're just gonna go two of our favorite spots to talk
+7:02 genealogies to the Hong Kong Wong means king Commons priest so you
+7:10 got a priest king getting melchizo deck titles titles the hard hit that we normally see a lot falling right here
+7:18 when we talking Moses mama need is you know what I'm saying uh you know Wong Kong President John
+7:25 Lady Hannah you know all that flow keeps coming right to around this area you know what I'm saying obviously we know a
+7:32 lot is going on before this area this air right here this brings in the Forbidden histories of America Flow by Daniel Lowe
+7:41 I'm a wave surface it's for the way it's surface only I'm keeping it going keeping this series going for the wave surface only man not
+7:50 just those that been surfing away for six seven years with us but for what knock is that dare to be great man you say man I wanna
+7:58 I wanna understand I want to understand what these [ __ ] talking about so you're willing to drop everything you think you know and just investigate for
+8:07 a while and that's all we've been doing emptying our cup manager just so we can see clearly and get that water you know I mean every time we
+8:15 empty our cup our cup gets full again we empty it again we're seeing clearly so watch this man let's have some fun so
+8:23 just remember the huh is the car okay the harm is the car so when you're talking Hannah you still
+8:31 talking come come when you're talking online still talking Cod and Connor and all
+8:39 that all these alarms popping up in the timelines remember Dodge the hijacking
+8:47 the timelines we'll get the editory for the Manco drop but again there's three major chronological times 333 years 1054
+8:55 years 1778 years roughly 1800 years a bunch of uh you know I'm saying in between
+9:03 uh time shifts it's not just those three major ones but that's what we've been focusing on with the Recon of anecology for the mango in Russia and Russia we're
+9:12 gonna keep talking Bruce we gonna keep talking rules we're just like the Han is coming another variation would be
+9:21 Anon or a Nani right and yeah Orna right
+9:28 Anna like Anna so just like your David you have your
+9:35 devidas I Amazon Queens with the title David as well you got the Hannah's you got the hanas
+9:43 and the anas all right Saint Anna right okay
+9:52 you got it with a c and [ __ ] just remember as we get back in this Arc pox shot
+10:00 so Kana is not just uh coming out of this hamite line or Canaan sauna you
+10:08 know all that from the hand flow they are the same names over here on the shim side
+10:14 same with uh Sheba you got a ham Shiba you got a Hashem sheep you know what I'm saying oh first you know these things
+10:22 are repeated on both sides remember Moses was the king of kush for 40 years keep that in mind
+10:33 how does this all connect so know that the Khan is also the Han
+10:39 Don is also uh Sign in
+10:48 or you know they just say Kane
+10:59 we're talking Persian we're gonna talk a lot with Persia and don't think about Persia as Islam we're
+11:06 talking pre-islam Persian I'm talking pre-islam Iran
+11:13 I'm talking the Hebrew original American India Superior person
+11:22 follow the Babylons follow the Babylons I'm just talking I'm not I'm just talking about
+11:29 Follow The Babylon
+11:40 Follow The Babylon we got her nine right Jewish king of tahara
+11:49 son of Christ the child he's the king right he's a car this is
+11:58 hard is a car he's the son of a cup he's the brother of salima
+12:06 he's the brother of David the sixth Sosa and we got different breakdowns of that
+12:13 sauce line from sword and fiery looking and all that too right so back to
+12:20 uh Babylon sohamanda keep trying to put us in Persia they
+12:28 keep trying to put us in Babylon and what does sauce have to do with the
+12:35 Susa let's keep the Susa because they keep talking about this Kingdom and Susa
+12:44 connected with Persia you know we've been hearing this a lot as well gonna connect that all right so
+
+## Chapter 4: The mystery of Canaan (12:51)
+12:51 Babylon right Babylon
+13:00 or paksha Hebrew
+13:10 or faksha okay so that's is that a name let's go I'm just gonna
+13:16 read is one of the post that moving man and the shim territory genealogy the name is recorded in the
+13:25 Book of Genesis Hebrew Bible Old Testament Christian Bible subsequently copied in different biblical books
+13:32 including the Gospel of Luke and the new test yeah you know they gotta have some uh babies in the bathwater that they
+13:40 getting right out there tonight right so according to the Book of Genesis he was one of five sons of [ __ ] man
+13:52 five one of the five sons of shim so this is shams son
+13:59 Noah's grass here's the 12th name in The Genesis genealogy that traces Abraham's
+14:06 ancestry from Adam to Terror beginning with Adam nine anti-diluvian names are given
+14:15 that predate Noah in the flood nine post eluvian beginning with Noah's
+14:23 eldest son shim ending with Torah
+14:33 according to the text our pox shots brothers were Elon Asher lewd that's a whole nother one that they like
+14:41 to hide the genealogy era
+14:43 [Music]
+14:44 or [ __ ] shots sun is called Selah okay
+14:52 except in the Septuagint where his name is what
+15:00 what another Cane
+15:08 and you know we coming right out of shim I just broke down the genealogy right so cane Sign in
+15:17 also spelled with a q q e in it aura okay Kana
+15:26 Kanan is the son of
+15:30 [ __ ]
+15:38 and then they gotta hijack the JC you can put the JC genealogy to connect directly to the same kind of
+15:49 can God yeah you see how they gotta link JC in in the Book of Luke 3.
+15:57 he is described as a son of our Park Sean and father of Selah oh so shall I so
+16:06 this is the son of our pox shot who is the son of [ __ ] gotcha
+16:18 the poster movie in Canaan Kanai does not appear in a proto-masoretic text
+16:27 the most common Hebrew versions of Genesis were apocshad is noted as the father of Salah
+16:34 he is also omitted from the writings and Jewish history Josephus I wonder why boss
+16:43 so after the flood post uh deluvian they need they don't even want to mention this Canaan no more
+16:52 they got you focusing on the hemedicated but when some of them to Bronies I know they say hey you guys are Canaanite
+17:00 we're thinking you calling this hamsi right but do they know something we don't know
+17:08 that the Kanan they could be referred to could be
+17:16 at least according to this Septuagint
+17:27 our pockshot son is Kanan and Sheila or Selah
+17:34 is our podcast grandson so they have It reversed in a septuagy where they instead of
+17:42 Salah being the son of our pockshot he is the grandson of occupasha whereas canine or
+17:51 Kanna is the Sun I worked pakshad who is the son of
+17:58 sheer and would be the great grandson
+18:11 of uh Noah right so he is omitted from the writings of
+18:23 Josephus however Helen Jacobus has argued that the Omission from the masoretic text is
+18:31 deliberate man well so this ain't no conspiracy no more right right God this ain't no conspiracy no more
+18:40 you gotta
+18:41 [Music]
+18:42 you got this other you know historian Helen Jacob is arguing that the Omission from
+18:49 the masoretic text of Cana son of Arc paksha son of shim son of Noah
+18:57 they omitted him deliberately despite his name being omitted from the masoretic text a substantial number of
+19:06 traditions about this and other Cana history and the
+19:14 or exist in the history of literature all right so the book of jubilees
+19:20 canine was taught to read by his father and he found carved on the rocks by former Generations an inscription
+19:29 preserving the science of astrology as taught by the Watchers who have rebelled from God before the
+19:37 Deluge he has also stated to have married madai named milk
+19:48 the patriarch age or the history and religion of mankind 1854 George Smith writes
+19:58 it is remarkable that notwithstanding the omission of the name Canaan from the Hebrew text and the consequent General Sign in
+20:06 rejection of him by his stories so because he's omitted deliberately omitted because he's
+20:15 deliberately omitted he is now also deliberately rejected bye deliberate historians
+20:25 there are more Traditions preserved of him than of his son Selah I also still remarkable that there's
+20:33 more Traditions preserved of him even after they omitted him out the masoretic text post-diluvian
+20:42 even after they've rejected him man generally you know the alexandrine chronicle derives the
+20:51 Samaritans from Canaan whoa Samaritans okay
+21:00 August uh all stickiest anakinous and the
+21:06 sagodians George senseless the gas for me epiphenius
+21:17 all right so I guess it's all going back to okay besides the particulars already
+21:23 mentioned and it said okay now was the first After the flood who invented astronomy
+21:32 and that his sons made a god of him and worshiped His Image after his death
+21:39 that sounds familiar Israel seems to go after the same pattern you know the worship Moses you
+21:47 know uh images and idolatries and all this and you know most shades of graycon
+21:53 I mean there's nothing like them right uh but we only worship the Creator and that
+22:01 seems to be a repetitive thing man uh the founding of the city of Iran and
+22:07 Mesopotamia is also attributed to him cannot
+22:14 founded the city of homura it's so it's so called from the sun he
+22:22 had of that name so he has a son who run okay let's go back whoa
+22:34 ain't this something there's a document from Helen Jacobus called The Curse of cannot
+22:43 genealogies in Genesis 5 and Genesis 11 in the mathematical pattern whoa what did we just start this whole flow
+22:51 off saying that this cease to be like something repeating right
+22:56 [Music]
+22:58 and not only do you have his curse of Canaan good of the Hermetic flow which you also have
+23:06 was being referred cursive kinda and it wasn't because they worshiped him was because of this astronomy situation
+23:14 they're trying to bring him into this Watcher situation is it all one thing we don't know
+23:28 and down here you see the name k-e-n-a anti-doo moving patriarch first
+23:35 mentioned in the Book of Genesis right you got the K or c-a-i-n-a okay
+23:44 this is supposed to be some type of hijacked the picture number man you know what we talking about Noah's grandson
+23:55 great grandson we're talking about shims grandson talking about art Fox shots uh these are
+24:03 melanated guns stop the play anybody know how to read some Latin man
+24:12 do some translating for it vlogging let us know what's up man we talking Hebrews right okay okay
+24:25 well actually this is the line that Bieber comes out of it and say lie has Eber and we got you know before with the
+24:34 jockton coming out of Eber and now you got the Yucatan and the Katan and all that flunk the cafe all this coming out
+24:41 of eBay man so everything we're saying is related exactly to this genealogy I'm
+24:47 just belly flopping and uh we're right there right Shayla okay okay so he's still right there in line with Sign in
+
+## Chapter 5: Arab proper vs pretenders (24:56)
+24:56 the Uber and not the Eber comes to what the Arab problem that's what we were digging on
+25:04 the air proper flow
+25:13 the drop time flow this is why they call Air problems
+25:21 because it's Arab stock but these Ishmael Arabs were originally of non-arab stocks when I'm talking Persian
+25:28 I'm talking pre a Muslim Persia pre-islam Iran you know
+25:36 what I'm saying I'm talking about air proper not pretending to be
+25:46 I'm talking Eric proper coming out the loins of the Qatar in the Katan is jog time
+25:56 coming out the loins of evil yeah now we're talking Sheba now we're
+26:05 talking oh for her very time first came to Yemen his son your
+26:12 rules the first to speak Arab proper Arabic this is but the legendary form of the
+26:21 tradition that Katan was the progenitor of the Southern Arabs or Arab proper while the Israelite eras were originally
+26:28 of non-arab stock but pretending they adopted haircuts and Mary right Genghis Khan and Mary with the daughters
+26:38 with the wives of David with genuine Arabs the Arab Pretenders enter married with
+26:46 genuine Arab eyes Arab is a rabbi a law Giver
+26:54 not a pretender a proper a genuine okay
+27:09 another son of Catan who was called girl home like the girl Khan right
+27:16 immigrated to North West Arabia where's that man where's Northwest original Arabia
+27:24 founded the kingdom in her jobs this tradition was probably invented at a later date in
+27:32 order to establish a close relationship between the northern and southern
+27:39 a rabbis or northern southern tribes because it is added that Ishmael married
+27:47 a woman of the tribal Girl hall
+27:55 and gurham is the son of jonta his other son is yaru who's the first speak Arabic
+28:03 and his other son girl
+28:16 who popped off his King is saying Ishmael married a woman of his tribe
+28:25 to do what why did Ishmael marry a woman of garhone because this woman of girl who was a genuine
+28:33 rabbi she was a genuine era proper my Pretender
+28:43 proper genuine so they enter married so Ishmael
+28:51 enter Mary
+28:52 [Music]
+28:58 go home car
+29:07 I'm just talking proper son of evil right
+29:20 information arbacha Kana Shayla Abraham
+29:28 now you got the air proppers the genuine a rabbi that's right that's why the ishmaelites couldn't
+29:36 act like they was part of this particular organization here what you see right here is an order it's post flood it's ordered sons Sign in of
+29:44 Shem or paksha Kanan the real Canaan who they're calling you Canaanites right
+29:51 that's just calling you shimites Shayla Eber air proper
+29:58 now we got Abraham Isaac Jacob right Judah all the tribe all the way to
+30:07 David come on oh Dodge the hijack picture we're talking the United Kingdom of
+30:15 Israel so you don't you think this is an accidental order or just the most I know with the most
+30:23 signs do you want to be air proper but you out of order and instead of helping the tribes that
+30:32 are a part of the order get in order you dog them out right you make treaties
+30:39 on their head right here in America over there over here everywhere the president investigation helps us
+30:48 decipher see through a tribal perspective have discernment praise the why
+30:55 for the 360 degree Dragon flood eye perspective let's go
+31:02 the curse of Kanan huh but not that Kanan boss oh boy oh boy
+31:13 okay I'm just getting started this is just the intro all right
+31:20 okay sounds calm down because when I see that Canal like we just was looking at
+
+## Chapter 6: Investigating Davidic lines (31:29)
+31:29 I get to thinking about Hannah right let's go
+31:38 give you all I got I give you all I got please believe I give you all I got man let's go
+31:45 extra large David the sixth Saucony go cause we're about to get back in that Queen Tamar flow
+31:55 get back on that Uriah flow I keep saying Uriel but you're Riot flow and you know really uh
+32:03 I wanna I wanna focus on all the ways that they are slandering David you know they want to call them
+32:11 uh you know the David and Jonathan talking about oh they kissed uh there's
+32:18 a homosexual Behavior happening you know so that slander on Dave I want to search
+32:24 out that scripture first Samuel 20 uh are we talking about some type of sexual
+32:31 hypersexual Behavior Uh when they're translating this verb of Kiss what is it
+32:38 really uh you know I want to search out that verb because they're slandering David man they're trying to say he killed him man
+32:46 they say he killed a man I guess he got his dagger back we're gonna give it make sure he gets his dagger back man cause
+32:53 did he murder Uriah by sending him to the front line or is there another Uriah
+33:02 story we need to be focusing on and that gives us a little more input as we got before that this is a war going on and
+33:09 Uriah was trying to serve plant the queen at the time which is tomorrow
+33:17 and then you got the David and Tamara coming together after that so he had to come to her Aid or rescue he didn't just
+33:24 kill an innocent Uriah as they tried to translate but that's if you are connecting with their translating and writing you
+33:33 know in the Bible to what's happening around it you know what I'm saying the indigenous true all this genealogy flow you got to see
+33:41 it as you you know you gotta see clearly so you know real high on this canal flow
+33:48 because we have a we have a Hana flow a henna flow I mean like I said this is just the Sign in
+33:56 intro Mana all right so
+34:06 you you understand why is the kind son of
+34:13 Arc Fox shot who is the god who was the son of Shem who is the kind of oldest
+34:20 son right after the flood of Noah who is the kind right so praise praise praise praise let's depressed to John
+34:29 investigation we are investigating all the priests all the priests Gods right not just called David and Moshe you know I'm on
+34:38 our Fox shot right now because again anonymous
+34:48 or not con huh all right
+35:02 oh no now is this
+35:13 you know us you know we like to throw these deep balls you know I'm gonna throw one in I'm gonna throw one to the house hopefully somebody's there uh to
+35:22 go ahead and bring this one all home man uh I'm going to just toss this one up
+35:28 what is this what is this I have to deal with the son of
+35:39 arpaksha
+35:42 [Music]
+35:47 nothing okay I mean things just seem to be repeating themselves to me
+35:55 but at least we got another command we got at least two canines coming out of shin
+36:02 at least at the very least we're still talking Persia right still talking baby alive
+36:13 I remember you know the definition of Persia has nothing to do with where they're geographically put in person today you
+36:21 know has to do with a pure land just like cat day so just keep that in mind
+36:31 [Music]
+36:42 just remember this map that we had up you know we got a lot of stuff
+
+## Chapter 7: Cartography and history (36:48)
+36:48 of course we talking and disappear and the Katan like The Jock time the
+36:56 Katan is the cafe the cafe the cateo
+37:06 it's North America even exists you got to keep asking yourself that as you dig on this Persia Babylon situation
+37:13 where's Asia mage
+37:22 and just like talking Purge Purge we also
+37:28 like a Paris right pottery is Persia Perry
+37:35 Paris is the original Parish Persia and it's the original Persia Paris
+37:44 and when we're just talking Yucatan still Choctaw Mexico
+37:51 c-a-t-a-y katai Katan Yucatan
+37:58 Florida both Florida Florida you see Florida you see South America I don't see no North America though
+38:07 don't tell me oh it was just submerged stop it man all these great
+38:14 cartographers understood that there's a connection direct connection South America
+38:23 in Asia China Sign in
+38:33 Buffs Marco Polo called China Cafe
+38:46 pure land surprise captain
+38:55 let shine okay okay
+39:03 and this will be polarized powdery or Purge Mexico
+39:13 new Spade huh it's New Spain just the old is New Spain
+39:21 old person it's a good question that's a good question okay let's go press the 116.
+39:29 Persian Perez
+39:40 okay again and I watch this like let's just take a nice
+39:49 dive deep dive into genealogy y'all y'all like to talk genealogies man let's take a deep dive into Geniuses y'all ready all right so
+39:58 that's a non-bar chiffon hold on let me see this again
+40:18 I just remind me of this name Artpark shot man this is fine man but all right let's go the salon bars about 10th acts of Love
+40:26 remember the axolocks are the Jewish or Hebrew Israelite Kings uh or you know
+40:33 leaders during captivity whether they be a male or female right because we had a high Amazon Queens you know say lady
+40:41 dragons on the walls well during these captivities like Marion during this Exodus situation right so
+40:50 let's go son
+40:57 so so Anna's the son of shafa Ben yahana
+41:05 which just ping ping pow der is John
+41:17 so yeah we're talking a prester John John means king or a Wong is a yahana
+41:24 right right which is the car because the Han
+41:31 is the car okay
+41:45 is the giant title press the job all right preach John is
+41:59 keep going he's the son of John Barr akaya
+42:06 okay make this up third extra large John the
+42:13 second these are John titles you thought I was playing you thought this was a play play
+42:22 you thought you thought it was a Playbook you thought it was play play okay okay
+42:38 his brother is the second actual Arc of Judah right so you see how we getting real biblical right
+42:46 and this is not no play play look at the timelines man
+42:55 okay he's the son of akaya bar Aku baraku
+43:02 first exological the second Dynasty
+43:13 he's also known as ahaja David can't make the sub boss
+43:21 I'm just surfing away with the Anan Kana let you know how it all reflects and
+43:28 connects to your genealogies now look how far outside the Bible we
+43:36 got to go to verify validate so much of this to knock right and we do that's why I love the Press investigation because we always come Sign in
+43:44 with validation and we can see that to knock on the dragonfly perspective and really give a lot of uh you know credibility you know I'm
+43:52 saying to the history that connects with real Naga nagavil history our story our
+43:59 indigenous story now that we can get an orientation back
+44:06 so now we ran right into David right or a David okay so the David titles at
+44:13 play it's all we need to know I'm not here to tell you this is this this is that I'm gonna let you keep you gotta dig on it right
+44:21 so this is Ben Jacob yaka y'all cool
+44:31 all right now is David
+44:38 this particular no he's the son of yaakov or Jacob
+44:44 Ben [ __ ] oh God okay it's getting getting it's getting
+
+## Chapter 8: Solomonic and Davidic cycles (44:52)
+44:52 there it's getting there my nugget is it getting there my life okay
+44:59 you're not gonna get all this genealogies right out the KJV
+45:07 uh let's press the 116. I'm just belly flop cause we got so much work from these seven years and links and things
+45:14 we ain't even clicked on books we ain't even touched it'll be crazy for us to stop at Preston 50 or 60. man it'd be crazy for us to
+45:23 stop at 120 like you know saying this is such a unique thread that we carved in you know I'm saying how they be mining
+45:31 for our for our minerals we're mining for us and we've done such good mining we've got so many gems we shining on them man
+45:40 and this is why they mad son cause we shining I'll pray for a while but that greater light Allah drop Nation come on
+45:49 man we on the rise this is why you can open your eyes man no more ruach tardy Ma you see clearly
+45:57 you're cold then [ __ ] agilar of Avalon it's crazy right
+46:05 it's crazy tough just like this online right his brother is David David the sixth soul
+46:14 who is awesome agilar oh Babylon
+46:24 so Babylon is in play all the way through 1302 at least right
+46:31 but even in this genealogy we just doing a deep diving the babylon's still in place circus 75.
+46:44 how long is this flipping Babylonian captivity you got to ask yourself you gotta say
+46:52 either we were in Persian Babylonian captivity for a thousand damn years which is Asana
+47:00 or there's something wrong with the chronology here it might be factors and duplications maybe our timeline got pushed back a
+47:09 thousand years rather than you just giving them a thousand years of captivity maybe it got pushed back 1800 years how about 1200
+47:18 how about 13 honey because once you see him do it 1800 years what else are they capable of
+47:25 there's no veracity in their timeline there's no truth in it so that's the hijacked we're talking chronologies we'll get more in the
+47:34 canopy man I'm just saying we're talking Jacob son of [ __ ] okay
+47:41 now slow-mo remember man it's just selling man we're talking peace we're talking shallow
+47:50 Solomon is [ __ ] right these are the individuals often Sign in
+47:58 referred to by the name slo-mo first on the list is salima so keep it keep it in Play Let's
+48:05 Go son of [ __ ] Ben Hanya or you know
+48:17 we're just talking uh another car
+48:25 Hannah Hanya Anya Anya excellard and terregnum interagna
+48:34 okay birthplace Babylon government Iran okay
+48:44 son of Hanya Ben Nathan let's keep going I mean y'all want to keep going to this
+48:51 this uh this Wormhole man all right please the son of another night
+49:03 I'm gonna go quickly but if y'all see son leave a comment and I'll go back I'll go back you know we got I'm trying to keep this under
+49:11 I would say two but just being realistic 103 all right so let's go Nathan [ __ ] Shalom all right he's the son of Nathan
+49:19 the second bit it's Kaya it's a Kai as a guy okay
+49:28 now we're seen to be getting traction pretty much being identical now to the Biblical timeline
+49:37 Santa Hezekiah but look he's the 33 axillar see stuff like this and what she's going
+49:44 it for reading the translations of the script
+49:52 Sun love Shana [ __ ] Kanye
+50:02 David now we're back are we in the timeline
+50:11 so the names that you're gonna see repeated a lot of this a non-flow you're gonna get the yahanan or the John flow you're going to get the David
+50:19 repetitively and timeline and now that we're pretty much you know getting closer and closer to
+50:26 being synchronized pretty much with Biblical timeline you know what I'm saying you say how many Davids
+50:33 do we not know about how many press this how many cons how many herons how many handers
+50:41 do we not consider you know I'm saying by the Limited information we actually have
+50:49 son of David So this so he's the son of David he's a son
+50:55 of this David right uh
+51:01 [Music]
+51:03 or we're just talking [ __ ] man you know we talking Shimmer
+51:10 this is not no play play son of shamaya the first being [ __ ] so the Solomon title is repeating it's
+51:18 not just one Solomon like you got in the Bible it's not just one David like you're getting out the script you know what I'm saying you got a whole Hernan
+51:26 Antioch flow that they're calling RNR go get that job how they change all the anion anions the
+51:34 rnas the Arnon River yada yada very very slight stuff they doing man in the algorithm
+51:42 you're only getting the R9 you're not connecting it with the unknown and you see why because connects you all with the foundation man
+51:51 with the rule man uh let's go son of [ __ ] the Third
+51:57 Ben David axelar another son of David have you counted the Ben Davis the
+52:05 Bandai wolves and we've been counting so how many Davids Sign in
+52:12 how many Solomons son of David been a cool
+52:22 huh and keep going okay son of a Cuban
+52:28 alienoid Ellie XLR
+52:42 see some more yahanas is father of another yahana or John all right
+52:56 he's the son of mirror nariah naraja
+53:05 son of shamaya he's son of barai Ben shamaya
+53:12 aye son of shamaya been shakanya back to
+53:19 that Chicago Title we keep singing which is the Hanya or the Hanya they say
+53:26 man this ain't hard to put together at this point man all these are Hebrews man you know what
+53:37 I'm saying oh my job been a man or Arana or
+53:44 ana ana back to the Anna look at the anas
+53:53 or are we talking or no whoa whoa whoa so just like we know that they
+54:02 changed the anion to the R9 or wave surface did you know that there is an R9 man
+54:11 whoa so it's like they chained it to R now for a reason but we just don't know all right I mean how are we gonna connect it
+54:19 back to our not been rough fat yeah and Arnon as we already know is Ania right
+54:27 there's an R9 man there's an RNA hey this is Dave man we can keep going
+54:35 but this is deep water flow man and all this came
+54:44 man who was the first how do we start this thing uh what was
+54:50 it a nine okay let's go back to Kanna
+54:59 it's a long way back home to where we came from man
+
+## Chapter 9: Synchronization with the Bible (55:06)
+55:06 hold up right quick and we started with a knife
+55:16 just I keep going a little bit so I gotta keep going a little bit so we're fighting
+55:23 so we got now I got the hotline yeah they put the C in front right again just
+55:33 more examples of how they it's interchangeable with the c or k or Q or it's an age where they'll take the H
+55:40 off and it's just the Ana or Ania or RNA and he's the son of your Shire
+55:48 you're shy man no I ain't talking no geez I ain't talking that you're shy man
+55:57 you know there's already a shy son of Hanan I told y'all man we can do this all day
+56:06 we in genealogies man right man this is your shy right or Joshua
+56:15 right like Josh
+56:36 come on man look at this more validation right so
+56:47 now they just belly flop and land perfectly in the Biblical timeline once we went
+56:55 through all that wing wang all these Giants all these Davis all these shalomas and Solomons and Kanan
+57:03 Kanye's and kanayas and hanai and all that here we are
+57:12 with the Zara Babel can't make this [ __ ] up Sarah Babel he's the third actual logic Sign in
+57:20 you know did you know yeah man it's the same Jared but Bell
+57:28 who led the first group of Jews numbering 42 360 who returned from the
+57:36 Babylonian captivity
+57:45 in the first year Cyrus King so they still got to send Persia we are talking house of doubly
+57:53 Sarah Babel and the davidic line we're talking the Apocrypha though because again it went non-canonical on
+58:01 this now right but we still are lining up with these biblical Hebrews these biblical figures
+58:09 in the to not right so that just lets you know that all that wave surfing we just did with the Hanan
+58:15 kanans at least directly back but we're still in the House of David
+58:23 and you would have thought we went through David a million times already with all the Davis we'd have been through just to finally go through all
+58:30 that wave surfing belly flop and land on Zara LaBelle
+58:39 who's considered to be in the House of David I thought we passed that a long time ago in the timeline right
+58:48 But Here We Go Again son of [ __ ] yeah
+58:56 who's the second XLR God Son of jeconiah the 18th king of Judah
+59:03 Khan son of jeconiah or excuse me Jehovah Kim Ellie I came
+59:11 now in the in the Bible you ain't gonna get this king of Judah Elliott King you're gonna get like this Elliott King
+59:18 who's like the governor and he's like the uh he's still kind of that the head of the city but they don't call him King
+59:25 right but al-hawa cool and those that love me come and have a cold
+59:33 yeah man that's the 17th king of Judah now ha
+59:39 this Johor kid remember and uh yeah you know the same story
+59:47 you got good Kings you got bad kings so this particular Elliott game Jehovah can't you know according to the script
+59:55 he was going left right and then you had his wife nahosh now who's the host
+1:00:03 The holster in the Bible they say her name means copper
+1:00:10 [Music]
+1:00:11 that's funny because here it says brass back to the Brazen serpent you ain't talking no brass Brazen
+1:00:20 serpent you're talking about the copper copper dry now she was exiled right something like
+1:00:28 that daughter L Nathan daughter of Ellen
+1:00:36 Nathan of Jerusalem wife of Jehovah can mother Kings of Judah Second Kings 24 so
+1:00:44 they're lining her up right there okay after the fall of the city she was
+1:00:52 exiled with her son and his course so it went all bad right you got kids going left right so okay
+1:01:01 yeah man okay okay daughter of el Nathan I'm glad I went a little further
+1:01:11 all right if I click on the Houston what do they give us ah they gave you the daughter of L.A so
+1:01:19 yeah we right here it's now fully synchronized with the Bible right now 17.
+1:01:29 uh wife of the 17th King I host uh copper but there's a whole
+1:01:38 story about that whole Exile thing you know what I'm saying we actually touched on it before but I could see it's coming Sign in back around to
+1:01:46 it all right so we got there right we got to this we got to this uh King jeconiah
+1:01:56 son of Jehovah Kim Ella Elliott King
+1:02:04 what's up 5 15 okay okay okay and they still got Babylon like damn
+1:02:14 so from that to 1300s that's like 1800 years of Babylonian captivity man
+1:02:23 it's the same as yes yes sure yes or Joshua Josiah is Joshua all right
+1:02:31 another Josh all right all right so all right pretty much they're gonna surf the way with the Bible timeline at that point
+1:02:40 maybe they'll get some more drop too though I'm sure they will man we're just talking to Genie but again all this is coming out of us digging on
+1:02:49 Canal so I just want to let you know how deep the genealogy really flows how the titles repeat from that
+1:02:57 jahana's hanas uh hananas you know I'm saying the David's continuing the cycle
+1:03:04 in in Babylon
+1:03:14 even all the way to acts like David the sixth of Babylon we're talking 1302 now
+1:03:23 son of Roger here Roger Chota Jada Rod emperor of solely solely press the child
+1:03:38 who's press the child okay yeah
+1:03:45 try to give us a new Noble image destroy our frequency
+1:03:53 so the name of Israel is no more and Remembrance so we come across a lot of solid Minds a
+1:04:00 lot of Davids a lot of hanas but we also got them all right here
+1:04:07 11.95 what compressor John
+1:04:17 they say to death 1203 unless we know Genghis Khan with the word Preston China 1202
+1:04:25 switch David Fell
+1:04:43 which David
+1:04:56 was it this price of John or his Sunday what happened to annia
+1:05:04 and just to wrap up a little bit of that our Fox shot as I go back to that you know get just some um you know
+1:05:11 looking into these translation man uh how they be slandering the conduct we
+1:05:52 okay okay third Sunday sham born two years after the David his name appears ten
+1:06:01 times in scripture in Genesis First Chronicles and Luke died at the age of 438 man had that Memphis up
+1:06:09 he lived in Mesopotamia became according to Jewish historian Josephus remember Josephus skipped over the
+1:06:17 canine right the canine all right the progenitor of the khaldees which he
+1:06:24 identifies as child Deans now they say to some breakdowns that that was a mistake by Josephus but
+1:06:31 was it wasn't a mistake the tendency is to recognize in the word the name of the country nearest the
+1:06:40 ancient domain of Chaldean some regard the word as an egyptic-sized form of the terror
+1:06:48 [Music]
+1:06:53 and others believe that this is Babylon they got us in Babylon all throughout the genealogy so Babylon definitely got
+1:07:02 to be a generic term of just some type of mixed you know I'm saying multitude of Sign in
+1:07:09 captivity and you know just because they were in captivity they were they still had their
+1:07:16 they they had their images right there the Royal the Regals they had all these Davids and Solomon so
+1:07:24 it wasn't the type of captivity you know the Captivity that we're thinking of some hard labor uh Exodus Egypt thing
+1:07:32 what's really going on with this Babylon what's going on with this cane
+1:07:41 huh okay and what's going on with the timeline
+1:07:49 and I'm looking at this Arc Fox shot again you know they said 438 here
+1:07:53 [Music]
+1:07:54 his daddy is shin right uh now this is born 1650
+
+## Chapter 10: Chronology and calendars (1:08:02)
+1:08:02 56 and this is where we're gonna get into a different type of chronology uh they're counting from the day of
+1:08:10 creation all right so whether you rock with it or you don't believe that counted for the day of creation is still
+1:08:17 interesting to know is Ams right the animal Monday
+1:08:30 from Latin in the year of the world Hebrews to the creation of the world our year
+1:08:37 after creation all these things it says uh calendar error based on the biblical accounts of the creation of the world
+1:08:44 and subsequent history to such calendar errors have seen notable use historically
+1:08:52 since middle ages the Hebrew calendar has been based on rabbittity calculations of the year of creation from the Hebrew masoretic text of the
+1:08:59 Bible the calendar is used within the Jewish communities for religious purposes and and is one of two official
+1:09:07 calendars in Israel in the Hebrew calendar the day begins at Sunrise
+1:09:15 because some [ __ ] don't like to close their Gates you know they say hey man I wait until I see the sun ball
+1:09:24 that's when my day starts nah man your day begins at sunset
+1:09:31 when the sun has exhausted its life its energy it passes by you your hometown your city
+1:09:40 when you can't see that sun no more that's a new day it's a new beginning
+1:09:48 it's now brand new ingredients mama is using to create a brand new day so by the time you see the Sun come back
+1:09:55 around to you those ingredients have been prepared for a brand new day a brand new meal for you to feed store
+1:10:03 it's not just when you see the light after Sunset like Friday Sunset you know
+1:10:11 we close our gates right we rest cause today
+1:10:20 has ended and A New Day Has began you call it night it's a new day
+1:10:30 but let's go the Calendar's epic corresponding to the calculated date of the world's creation
+1:10:37 is equivalent to sunset on the Julian proleptic calendar all right
+1:10:49 Julian proleptic calendar produced by extending the Julian account backwards to dates preceding Ada when the
+1:10:57 quadrennial leap year stabilized the leap years were that were actually observed between the implementation of
+1:11:06 the Julian calendar 45 BC and 88 were erratic I see that man I see it
+1:11:13 was quite right We Gotta Die she's timelines man these calendars keep switching up
+1:11:22 but let's just talk about this am situation now since the new year begins at rush Hashanah and teshri Anu Sign in
+1:11:31 Monday 5783 meaning 5783 years since the creation of the
+1:11:39 world begin at sunset on the 25th of September
+1:11:45 2022 according to the Gregorian calendar so y'all believe that's the creation of
+1:11:53 the world was on September 25th uh sunset
+1:12:00 I don't know I don't know interesting all right uh the Byzantine calendar was used in the Eastern Roman
+1:12:07 Empire and many Christian Orthodox countries in Eastern Orthodox churches that was based on a Septuagint text of
+1:12:15 the Bible that calendar is similar to the Julian calendar except that its reference date is equivalent to the
+1:12:24 first of September the year 5509 BC on the Julian proleptic calendar
+1:12:33 so you see why they had to switch off this Julian because it might be connecting you too much to
+1:12:39 more of an original timeline that connects to a creation of the world whether it's it's the creation or a
+1:12:48 creation you know we have um you know they call them multiple atoms right they said the first atom and then
+1:12:55 they'll say that there's a second atom now there's a second atom uh Noah who is repopulating the earth
+1:13:05 which makes sense uh they try to make it in Christianity JC right Jesus got to be the second
+1:13:13 somehow he's populating things I don't know it makes no sense but you know how they do
+1:13:21 you know how them Christians so the second half all right so first and second Adam
+1:13:31 while both calendars repeatedly counted the number of years since the creation of the world world the primary reason for their disparities lies in which
+1:13:39 underlying biblical text is chosen the Earth seems to have been created roughly around 5500 BC based on the Greeks of tuition
+1:13:49 tax and around 3760 BC based on the Hebrew masoretic text most of the 17
+1:13:57 32-year difference resides in numerical discrepancies in the genealogies of the two versions of the Book of Genesis uh oh
+1:14:05 two versions of the Book of Genesis Patriarchs from Adam to Terror the father of Abraham are said to be older
+1:14:12 by as much as a hundred years or more when they begat their name son and the
+1:14:19 Greek Septuagint than they were in the Latin Vulgate or the Hebrew to not the net difference between the two major
+1:14:27 genealogies of Genesis is 1466 years ignoring the second year after the flood ambiguity 85 of the
+1:14:37 total difference wow so there are also these methods dating based on the text of the Bible
+1:14:44 versus modern academic dating of landmark events used to calibrate year counts such as the destruction of the
+1:14:52 first temple see the missing year okay all right you know just
+1:15:01 it's important because you see an am now you can say okay they are attempting to count all the way to
+1:15:08 the first day of creation when they do that and what's the real drop
+1:15:17 interesting take here on the Alexandria era it says the alexandrian era which was conceived
+1:15:25 and calculated in ad412 was the per precursor to the use of the Byzantine error after the initial attempts of
+1:15:34 HIPAA hippolytus if valitis Clement of Alexandria and other
+1:15:42 and others the alexandrian computation of the date of creation was calculated to be 25 of March
+1:15:52 5493 BC so now they got it to March 25th instead of September 25th Sign in
+1:15:59 ain't that something because now we actually got any New Year right I think they're trying to put the obviously you know the the New
+1:16:09 Years like whenever you celebrate your New Years that should that that should link up to
+1:16:18 the first day of creation you know what I'm saying it's a new year right so that year one should start right around the same time as your new year right
+1:16:27 now before they try to tie this into the resurrection of Christ incarnation just know that this is
+1:16:36 they take this job and they reverse engineered to fit around their new hero in the New Testament all right
+1:16:42 uh now you got some Resurrection Christ uh Easter situation now they got to try to fit their Easter
+1:16:50 in to the flow they're mystical Resurrection right
+1:16:58 okay but now you see what they really are marking
+1:17:07 so this alexandrian monk panodorus reckon 5904 years from Adam to ad412.
+1:17:16 hmm okay we could calculate then from 412 to 2023 I guess right so his years began on
+1:17:26 the 29th of August which corresponded to the first of thought whoa
+1:17:33 see say man oh thought they always tied himself in just like JC
+1:17:42 what does thought got to do with this man what is the resurrection of Christ got to do it this calendar stuff man is
+1:17:50 calculations this is star Easter flow huh what is star got to do with dogs man
+1:17:59 what is Easter got to do with their anointed called Christ the alexandrian monk all right so
+1:18:08 29th of August corresponded to the first of Thoth the first day of the Egyptian calendar
+1:18:15 so the first of thought is like their new year right is the first month of the ancient
+1:18:25 Egyptian and Coptic calendars it lies between the 11th of September and the 10th of October of the Gregorian calendar
+1:18:32 so they pretty much starting their new year you know in fall right hey pop off donkey popping off man
+1:18:46 all right so then we got this character coming out of nowhere this ananias right I can't make this son
+1:18:54 so now you got this annia this anion this this antionis all right
+1:19:01 any honest comes out of nowhere man come on man come on man we talking about chronology man here comes ananias or excuse me any
+1:19:11 honest Antioch all right so there's any honest of Alexander however preferred the uh
+1:19:19 enunciation staff for New Year's Day uh 25th of March and shifted panadors is
+1:19:27 error by circus six months to begin 25th of March so he said nah we're gonna we ain't gonna begin and fall man and we're
+1:19:35 gonna come over here to the actual New Year you don't get out that thought right so
+1:19:42 this created the Alexander era whose first day was the first day of the proleptic alexandrian Civil year in
+1:19:50 progress 29th of August 5493 BC so that's their hard hit date
+1:19:58 from the first day of creation with the ecclesiastical year beginning on the 25th of March I okay
+1:20:07 then this system presents in a masterly sort of way I wonder why because a reverse engineering
+1:20:15 if Mr Coco coincidence I wonder why it's a coincidence of the three main dates of the world's
+1:20:22 history the beginning of creation the Incarnation
+1:20:31 and resurrection of JCL stop it man cut it man cut the Millard Sign in
+1:20:39 cut the blood let's check out animes
+
+## Chapter 11: Prophetic figures and history (1:20:48)
+1:20:48 or uh I'm just barely fly but I mean come on
+1:20:55 come on any honest I'm uncle florish and Alexander during
+1:21:02 the bishopic of Theo Phyllis Theophilus of Alexander around the beginning of the fifth century he criticized the world
+1:21:11 of his contemporary monk patadors of Alexander for relying too much on secular sources rather than biblical
+1:21:19 sources so that's why he switched it to the New Year March 25th or you know that's like a real Passover right they
+1:21:27 call it Easter right we talking Pasto we're talking Passover Passat right
+1:21:37 so yeah he's critical of this panadors man as a result anions developed his own
+1:21:44 criminology which plays creation on the 25th of March does that make more sense then
+1:21:51 winter time or fall 5492 BC this creates the alexandrian heir whose
+1:21:59 first day was the first day of the prop proleptic alexandrian civil year in progress 29th August
+1:22:07 5493 BC this year was 11 Paschal cycles of 532 years each before the alexandrian
+1:22:17 year beginning 29th of August 360 which itself was four 19-year Cycles after the
+1:22:24 Epic of Diocletian air on the 29th of August in 284. the former is known as
+1:22:31 the era of Grace in the Coptic Church whereas the latter is known as the era of Martyrs he was the first computers to
+1:22:40 recognize that 532-year cycle of Easters in the Julian calendar so they got this cycle of Easters man
+1:22:49 which is really connected in their own cryptic way to the cycle of the beginning of
+1:22:57 creation right this cycle is often attributed to Victorious of aquatang
+1:23:07 a-q-u-i-t-a-i-n-e 4 57 the first to recognize such a cycle in the west none of ananias's
+1:23:15 or antionis's writings have survived so here we go all right uh you got our Fox shot you know you got
+1:23:24 Kanan and Joseph is no recordings of that right posts Maserati no recordings right
+1:23:33 deliberately being rejected and here's this Annie uh and none of his writing survived you
+1:23:40 think that's coincidence but watch this man as I get ready to move on start talking some
+1:23:48 some real cleansing topics man for real because this is a cleansing we don't man impress the 116.
+1:23:56 he is principally known for the discussion of his works by George since Ellis s-y-n-c-e-l-l-u-s
+1:24:05 during the 9th century okay so they're connecting it with a nice
+1:24:12 Sentry flow anyhow right we got a knob in David around that same time
+1:24:22 you know 800s you know something like that so foreign okay
+1:24:35 now he is principally known for his for discussion of his work so everybody's George and sellers during the 9th century through
+1:24:44 lesser fragments though lesser fragments appeared elsewhere Elijah
+1:24:52 of Mississippi cites him and his 11th century chronography
+1:25:04 don't pause right here man before you get too deep before we use too many Minds on these practical tables and
+1:25:12 Cycles it gets deeper in the world of chronography man but who is this Elijah coming out of nowhere man you know justSign in
+1:25:21 you don't just have a name Elijah for no reason right so this is what we do now so you got this random antio
+1:25:30 and everyone don't know about him because none of his works
+1:25:37 none of his Works have survived clearly he still has his fingerprint and his
+1:25:44 chronography situation right because he's the one that switched up this panadora's flow to the 25th of
+1:25:53 March instead of the dead of winter flow all right to the first from the first of thought hi Jack he says look man you're gonna
+1:26:01 talk creation you gotta talk spring man you gotta talk at New Year man all right thou says Elijah mentions him right so I
+1:26:10 said hold it you see me belly flop and I said who's Elijah and so far we've done non-stop belly
+1:26:17 flop since we started this 116 drop it's been a Non-Stop belly flop all right
+1:26:24 Elijah of Mississippi's n-i-s-i-b-i-s of course it reminds you a lot of Elijah
+1:26:33 the tishback I'm just going to put this to the side for a second man Elijah
+1:26:44 remember remember that drop
+1:26:54 foreign
+1:27:14 the qurans talking on it the Book of Mormons talking on it and the Baha'i writings I never heard about our writers
+1:27:22 have you the by our faith is a religion founder in the 19th century that teaches the essential worth of all religions and the
+1:27:30 unity of all people was all right school all right so Elijah is called the Tish by
+1:27:38 in the Bible and we don't look that word up before you know it's this Tish bite situation let's go back for a second
+1:27:49 unless they popping off yeah his name means my God my power is Hawaii all right
+1:27:57 he is characterized as a Tish bike so they never say where he came from in the script you know it's just he just
+1:28:06 pops up and we we've been over that right so he comes out of nowhere now he's sitting down fire from heaven right
+1:28:14 dragon fire burning up these hijacks until they put some respect on Hawaii's name until they come humble and then he
+1:28:22 leaves in the world with a fire all right a meteor siding I don't know what it is
+1:28:31 I don't know what it is so what's this Tish bite about quick quick
+1:28:48 predicated of the Prophet Elijah right Scholars just dispute the precise that uh
+1:28:57 denotation of the word so it's being disputed by Scholars experts boss what this Tish bite is some well
+1:29:06 description first king says Hey Elijah the Tish bite of Tish b as translated into English Tish bite is the demon M
+1:29:14 for Tish B the demon and is predicated of the Prophet to the know that his residence or possibly his birthplace was
+1:29:23 tishby that's how they trying to make it seem alternatively the words of first king 17
+1:29:30 what could be rendered Elijah the dweller
+1:29:42 from among the inhabitants of Gilead because in that verse tischbite and the word denoting inhabitants are very
+1:29:50 similar so touch body is not a place it just means that you know you are inhabiting
+1:30:00 this land like if you are a Chicago and you're you're inhabiting the land of Chicago that's not describing what tribe
+1:30:07 you're from or where you're from you just have residency in Chicago
+1:30:13 that would be a demon or a gentilic a word that identifies a
+1:30:23 group of people in relation to a particular place and don't describe who they are so you can't say oh he's a Tish bite he Sign in
+1:30:30 comes from a place that could be Tish b or we could be just talking about the dweller from among the inhabitants of Gilead man
+1:30:39 this is why the scholars are disputing us derived from the name of a place okay
+1:30:47 you're in Babylon you're in Babylonia you're in America you're an American that doesn't describe your tribe unless
+1:30:54 you see clearly that it's it's Tribal you know now you can say oh I'm an American
+1:31:02 not an American and even America doesn't describe your exact tribe it's still what they would
+1:31:10 call a demon but we're just talking about the dweller not the Tish bite
+1:31:17 dwelling so who's Elijah
+1:31:28 of nisbiss
+1:31:29 [Music]
+1:31:31 is that another demon in Boss is that describing this try
+1:31:37 [Music]
+1:31:41 also Elias right they call them Phantoms and duplication
+1:31:47 here we go this is happening you know 10th Century 11th century
+1:31:56 same as everything else is happening right same as Moses Mama needed the same as most Shades popping off right same as
+1:32:05 uh depressed this and all this stuff so cleric of the Church of these ride
+1:32:12 served as Bishop of Beth nahudra Archbishop of nescibius he had been called the most important
+1:32:20 Christian writer in Arabic or even throughout non-Christian Asia
+1:32:29 during the 11th century the most important writer behind the secret
+1:32:37 Elijah's being called the most important this this particular life right here of Nissi Beats
+1:32:46 this Elijah is being called the most important writer throughout non-Christian Asia
+1:33:06 where's powers for Rice was where's Pottery Perry Paris
+1:33:15 where's Asia the most important writer non-Christian Asian is this part of Asia that they came to claim
+1:33:23 under the Manifest Destiny of all non-Christian names like we got last time not the papal bull right
+1:33:31 okay you talk non-creation
+1:33:42 the Elijah who's the most important writer among non-Christian Asians
+1:33:50 you're talking about those that they were invading and searching out and capturing right we're talking Babylonian
+1:33:57 captivity with this 1452 papable when was Babylonian captivity over are
+1:34:05 we still in Babylonian captivity getting our kingdom taken or dukedum's principalities
+1:34:12 everything the minions possessions all movable and then movable Goods where's your things man they got you in
+1:34:21 forever slavery and they've subdued all nagas Israel
+1:34:29 because your enemies of their cries and this Elijah is the most important
+1:34:40 writer and non-Christian Asia enemies of their Christ
+1:34:48 non-Christian right which is why you don't hear nothing of this stuff man Sign in
+1:34:55 this is all they're going to give us pretty much they don't give us too much
+1:35:02 [Music]
+1:35:03 but you know hey I ain't gonna say there ain't nobody try he wrote defenses of nestorianism
+1:35:12 come on man come on man I'm out of here boss been belly flopping
+1:35:19 for an hour and a half at least now we ran right back into next door Old King renowned for wisdom right old
+1:35:29 Kingman Alpha wise Council wow
+1:35:40 hero defense is historianism because they keep trying to call President John in his story and Christian historian
+1:35:46 creation ain't Christian you talking about connected to an old wise king or Kingdom
+1:35:53 [Music]
+1:35:54 about Israel at the root of Nestor now this Elijah not the biblical Elijah right or is it
+1:36:04 or is it Elijah also composed other theological
+1:36:14 and scholarly Works management flow right so he wrote the fences of historianism
+1:36:22 against both Islam and other Christian denominations and treaties
+1:36:28 he like prester was a Hebrew that wasn't rocking with no Islam that was fighting against these
+1:36:36 Sultans fighting against this Muhammad flow Genghis Khan flow
+1:36:47 fighting against Christianity these denominations because he's nestorian or connected to the old wise
+1:36:56 magi the Hebrew the Israelites hashara come on I can't make this up he could
+1:37:03 have been any Elijah but he's the one that happens to be the most important writer
+1:37:11 he's being lifted up in the Arabic flow right
+1:37:25 according nestorian because he ain't no Christian writer in Arabic
+1:37:33 in Arabic we know to the Khan Eber Hebrew cavera
+1:37:41 and Arabic we know we're talking Arab problems
+1:37:48 huh this is he's he's renowned and Eric
+1:37:55 proper because the Arab uh pretending improper the non-arab stock they don't want you to know this drive
+1:38:04 they're not big up in this Elijah they're hiding these words man they're
+1:38:11 hiding these writings we're talking Arab crap
+1:38:17 we're talking genuine Arabs right proper Arabic
+1:38:28 so he's being bigged up in this Arabic flow Elijah the touch bite now this is the
+1:38:37 Elijah Elijah so the biblical Elijah
+1:39:00 oh yeah even Johnny the Baptist right press the job baptizing in the holy Living Waters turning the tribe back to the age of 32.
+1:39:14 Johnny Johnny is Elijah that's what they say in a new test I mean is that could be something could be nothing
+1:39:23 and if president John's Elijah it just it explains how it comes out of nowhere just disappears in the world where the fire is all I'm saying and he's promised
+1:39:32 to come as well and if president John's Elijah and the president John's David and that matches up with Hosea 3 and 5. Sign in
+1:39:42 you gonna wake up Israel returns we it matches up with Jeremiah 30.
+1:39:49 seek Hawaii who I will return who I will return
+1:40:01 who I will raise up in the end of days
+1:40:08 okay talking to lies talking Tiss back
+1:40:18 oh there we go Elijah let's go back
+1:40:28 presses to Elijah appear in this Iraq New Testament Mission at the time move the Quran The Book of Mormon so Elijah's
+1:40:36 still been spoken up in the Quran we're talking Arabic right
+1:40:44 that's the biblical Elijah who's still being raised up in the Quran still being spoken of and this Elijah
+1:40:51 it's the hottest thing Smoking Man I mean he's the most important writer in Arabic and not and even throughout
+1:41:00 non-Christian Asia that's Hebrew that's that's the Hebrew world that's the Hebrew world
+1:41:10 and then they say Elijah Barr Shania which we saw this Shania shania's
+1:41:18 title all throughout the genie go back get the genie drop that we just got
+1:41:26 Shina and Anna okay it's getting too good
+1:41:35 wow okay okay it's a lot going on so whose name means my God is Jah or we just talking about
+1:41:43 Hawaii right now they're linking that with this Elijah nispers man I'm just saying who's
+1:41:52 popping up in the timeline around 1000 A.D all right well they're calling the Archbishop of Mississippi's
+1:41:59 all right and for the kicker he is best known for his chronography which is an important
+1:42:08 source for the history of the assassinated person you're like what's that man
+1:42:16 oh yeah well assassinated s-a-s-s
+1:42:27 or excuse me uh Ania is he talking to Zeus
+1:42:34 like sauce like sauce and we know in the Greek they got super
+1:42:43 Zeus meaning swai you know what I'm saying but are we finding some of the foundational pieces of what they're spinning off of
+1:42:50 you know that they spin Zeus to mean swine when the sauce you know had a whole nother title similar to
+1:42:58 the con and English just c-o-n means bad things and Pros are good but cons
+1:43:05 are bad like but Khan means priests to Hebrew so you can switch languages and completely switch definition
+1:43:12 we're still talking earlier man I can't make this stuff up I can't make this stuff up just like Elijah
+1:43:19 was you know speaking uh to uh you know writing to come to the defense of the
+1:43:27 historians of the Hebrew of the cause of the code keepers they're connected in with this sauce
+1:43:39 officially known as Iran now the Shah in Arabic is the car
+1:43:48 right you put in shock and the Arabic flow you're gonna start getting some kind
+1:44:12 you start putting these the autism man this is just coming from you know years and years away so I'm
+1:44:19 just remembering how these things are connected man you got the moves of flow which also means Moses all these Sultans are also
+1:44:28 shots this is a solely my salima Sign in
+1:44:33 [Music]
+1:44:35 so did I put in the shot you see these rulers Emperors Sultans right
+1:44:45 it's also priest king you know what I'm saying uh Caesar Caesar priest king
+1:44:53 titles as well as the Shah title which they might also spelled s-y-h
+1:45:03 or s h a h now when you start getting to the shines
+1:45:13 aquarism now you start tidying back into the cards man and I guarantee this is gonna connect
+1:45:20 somehow back to the Genghis Khan investigation the gang is Khan side of things as well
+1:45:29 um you know but we also got the car yet flow that connects with the car Catan you know I mean but Genghis was definitely also considered the Shah he
+1:45:38 also had the Muhammad title that we got before right all right
+1:45:45 Xerxes shot Persia right okay
+1:45:51 [Music]
+1:45:57 so this auron Shah all right you see clearly we talking constant
+1:46:05 land Empire of the Iranians where is that exactly
+1:46:11 was the last Iranian Empire before the early Muslim conquest of the 7th to 8th
+1:46:18 centuries A.D so I ran didn't turn into Muslim until it was conquested in the early
+1:46:27 Muslim Islam conquest of the 7th 8th centuries A.D before the service before
+1:46:34 the sixth seven hundreds at least on this timeline you ain't talking about no Islam when you talk about
+1:46:42 Persia or Iran or Middle East
+1:46:48 not Muhammad and all that didn't pop off you know the birth of Muhammad around that seven eight hundreds or something
+1:46:56 like that right so this is all relatively new a new flow coming in right and Genghis
+1:47:04 Khan is right in that way Genghis Khan is riding all these ways
+1:47:11 Kang is over here in the timeline time traveling riding all these ways
+1:47:18 after defeating the last parthenian Shah ansha or taban is the fourth at the Battle of
+1:47:27 uh uh hormoz.com uh 224 A.D he established the
+1:47:33 Society got this thing set out to restore the legacy of
+1:47:41 argumented Empire by expanding Iran's dummy so you start tying in this Babylon
+1:47:49 Persia you start getting into the Darius flow you know you got a lot of Hebrew connections Genghis Khan you know again took
+1:47:57 the wives or Daughters of David and here comes Cuba right so Kublai his mother is a Hebrew is a daughter of
+1:48:06 Judah think about that by time I get the cool black con and back to
+1:48:12 kublai's mother is a Hebrew Queen Mother of Judah
+1:48:20 she's a mother of Judy she's a clean mama in the house of Judah who gets kidnapped
+1:48:28 and then now you know most likely raped you know what I'm saying unfortunately right and then Here Comes Kublai right
+1:48:36 so that's how they tied themselves in again that's how they enter married with Sign in
+1:48:45 genuine Arabs that's why they called musty man musty wraps man
+1:48:53 that's why Ishmael married for the tribe of a woman from the tribal girl and girl home is the son of katana
+1:49:02 who is the son of Eber they needed to be air proppers they did it through stealing our women
+1:49:11 so these Arabs today are they the original proper or pretending
+1:49:18 adopting the customers and their only Khan or Shah or Genuine
+1:49:27 arabness is coming from the marriage of the women of Judah and the house of Israel
+1:49:36 to get the genuine frequency of the Arab proper
+1:49:44 of the Arab Pro okay okay quite interesting when you talk to
+1:49:53 society and then of course you have this house of sassa sassad which reminds me of the Sousa flow
+1:50:00 the Sousa flow also connected with the Persia flow and it tied in a lot of the presser flow as well with the with the Sousa you know
+1:50:09 it's about this Kingdom of suicide House of Susa most likely is the Sun
+1:50:17 and look at the dragon look at the Dragon yeah house that was founded found at the
+1:50:25 sasanian sauce or sauceland anion Empire
+1:50:32 got it ruling from 2 24 to 6 51 A.D
+1:50:42 who named the dynasty as a Sandia in honor of his grandfather it's a son
+1:50:49 and after the name of his tribe which we got another link that has this
+1:50:55 house of susaness as Susan and it says uh some um translator has it as a woman and some
+1:51:04 has it as a man you know what I'm saying so some would say sassan is a man someone say Susan or Susan is a is it
+1:51:13 aqua all right let's keep that you know in your mind bro all right either way
+1:51:22 this is the last empire and Iran or Persia before the early Muslim conquest or
+1:51:30 invasion the Arab Conquest they talking about is
+1:51:37 not Arab property it is the pretending it is
+1:51:43 the non-arab style initiated in the 7th Century by Muhammad because that's when he is prophesied and popping off going
+1:51:51 you know I mean and going crazy so we watch this he established a new
+1:51:59 unified polity in Arabia that expanded rapidly under the rashidun Khalifa and
+1:52:07 who are the machines this is cray cray come on man I'm just I'm trying to get this I got some stuff
+1:52:16 to talk about but who are the Machines man
+1:52:26 ain't the Rasheed al-rasheed the same as king Saul's father Kish
+1:52:34 and Saul's father kiss King Saul's father kiss who made some deal with Prophet Muhammad
+1:52:40 you know got got down with the flow and he got his name changed to Al Rashi letting you know that these are
+1:52:48 benjamites by birth whether they are following the Islam religion or under the banner
+1:52:56 they're coming out of the house of Benjamin
+1:53:02 [Music]
+1:53:05 ah I can't make this stuff up you know Sign in
+1:53:13 I didn't expect to keep running into these hard hitting points man
+1:53:22 it's getting too good to us man medieval Empire is realized one thousand
+1:53:30 dollar book right one thousand dollar book I'm just belly flying I'm going I
+1:53:37 literally just belly I mean check this out I'm just looking at it it's talking about the Palazzo collegi
+1:53:46 and the Palazzo labia then directly behind them at the Confluence of the northern Canal into it it's located the
+1:53:53 cannon kind of factor in powder Warehouse is Raising with the name ghetto
+1:54:01 g-h-e-t-t-o now if I say you in the ghetto today who you thinking about what kind of people what kind of people
+1:54:09 coloration black people black people in the ghetto right black people and poor white poor white
+1:54:17 trash right that's what they'll call ghetto no one was even able to dream
+1:54:25 that the word geta g-h-e-t-a a Conan a Canon casting shot
+1:54:31 would become through the centuries the name itself of the Jewish quarters in many countries
+1:54:40 uh who's in the ghetto so who's the truth that easy said
+1:54:48 Kanye said it man this is another body bag to validate with the Bro Yeezy was saying so
+1:54:57 ghettos are all about Jews and they're not about Jews today because they're about you they didn't just change it is
+1:55:05 what it is it is
+1:55:19 so what is Al Rashid have to do with all this dry because they just went
+1:55:27 there man they just went there
+
+## Chapter 12: Prester John's legacy (1:56:00)
+1:56:00 yeah we talking about uh John's can't impressed the job right the Empire of the great Khan
+1:56:09 so who would have thought that you know when we talk Khan father we know we're talking the image of a
+1:56:18 so-called negro so-called black man bring it up in Black History Month but we've been talking about in my knowledge all praise a while because
+1:56:26 we've been seeking a while the idea of the Holy Grail is the idea of Imperial power
+1:56:35 Emperor abyssinia Rex neck ghouls kind of cars
+1:56:42 President John Khan father let's go
+1:56:51 okay President John by Hawaii's Grace Lord of our Lords who are only beneath the
+1:56:58 Heaven from the rising of the sun to Paradise on Earth President John controls and holds back the tribes of
+1:57:06 God can make God and controls the scene and unseen worlds talking worlds Beyond a pose
+1:57:14 balls what's this got to do with Arab proper irashi
+1:57:23 400 years later during the Troubles of Israel the afghanist family because Afghan is who
+1:57:33 the adherence of this version maintained that King Saul shall had a son Jeremiah or Jeremiah
+1:57:40 who also had a son Afghan Jeremiah died approximately at the same time as his father
+1:57:48 now this is important because when I get into this David Jonathan uh you know situation and them trying to make it
+1:57:55 seem like oh did David and John Jonathan have some type of uh on uncouth relationship man we bout to Coop
+1:58:04 it up around here man all right so we talked David and Jonathan how close they are how close the seeds of Jonathan and Sign in
+1:58:12 David are forever it's a covenant they have so who succeeded Jonathan today no one talks about that that's the
+1:58:20 benjamites Afghan is the Sun
+1:58:28 of Jeremiah Jeremiah
+1:58:36 is also the son of King Saul okay and we know that
+1:58:44 in the script King David had you know Jonathan's people in his court you know I'm saying he made sure Jonathan's
+1:58:51 people was taken care of as promised cause so not just Jonathan but Jeremiah
+1:58:59 now is Jeremiah the real Jonathan I don't know man but is it another son either way he's the
+1:59:06 brother of Jonathan This Jared Jeremiah both sons of King Saul all right who had a son Afghan so Afghan
+1:59:15 would be the nephew of Jonathan all right TF Afghanistan but that's the nephew of
+1:59:22 Jonathan the Benjamin Jeremiah died approximately at the same time as his father
+1:59:30 and Afghan King Saul's grandson secure the high position in the rule of
+1:59:38 King David and he remained a court during the rule
+1:59:45 of Solomon so David did definitely make good on his promise to take you know care of not
+1:59:54 just the season Jonathan but probably all us all seeds because he had a lot of love for Saul he didn't want to go to Wards or plant them and do all that but
+2:00:01 Saul was going off man he was going left Hawaiian said the course correction right Israel wanted a king but Hawaii's
+2:00:09 arcade to be like these other nations you wanted a king so Saul came and you know he was very
+2:00:17 Baruch but he still ruled as a king he went off and then you pray you know I'm saying for deliverance and here comes David
+2:00:24 anointed directly from Hawaii so David is the course correction
+2:00:33 he don't rule like a king he rules as a cop right so here we go 400 years later during the Troubles of Israel the
+2:00:41 afghanist family resettled in the province of ger they stayed there or here to live and went into trade with
+2:00:49 the arrival of Islam right so now we're talking about this um uh Muslim invasion you know Muslim
+2:00:58 expansion right into Persia and all that keep it in mind seven representatives of the Jews who
+2:01:05 lived in gur member Jerka Jerka
+2:01:12 was also a son of uh what do they say which it's reminding us man we're just getting
+2:01:20 reminded girl
+2:01:27 is also the son of Choctaw cut time so who's the girl Khan
+2:01:33 who's the girl cop who lived in girl headed by their leader
+2:01:44 Kish Kish is the father of Saul Ka appeal to the Prophet Muhammad
+2:01:52 so Kish LED them these representatives to appeal to Muhammad to bend the knee possibly to my house
+2:02:02 the prophet rewarded them and the Jewish name Kish was changed by
+2:02:08 Muhammad to the name Arab arashi now we're talking Arab Pretender air prop
+2:02:16 well that you know my bloodline we're talking Eric proper but is he now converting to this pretending
+2:02:25 situation so when you look at the Arab a Rasheed or arashi
+2:02:32 this is how you trace the benjamites you know I'm saying Into the Heart of this muhammadin flow Sign in
+2:02:39 who receive instructions to spread Islam among his people so just like you have a Christian Missionary you have an Islam missionary
+2:02:47 and it looks like the first Islamic missionary to spread Islam Into the
+2:02:53 Heart of the Hebrews is Big Boy Kish and this is where you get the Rasheed
+2:03:02 title
+2:03:11 Arab Pretender or Arab proper I'm Gonna Keep it with the genuine era man
+2:03:19 I'ma stay right here with the genuine error she
+2:03:28 I'll talk another Rashida Khalifa ping pow
+2:03:42 the first the first Khalifa to succeed the Islamic Prophet Muhammad because Big
+2:03:49 Boy Kish why would it be the first why would they be the first Khalifa
+2:04:04 why would it be the first Khalifa to succeed the Prophet Muhammad because Kish
+2:04:11 father of Saul kiss father of Saul
+2:04:24 cause back up it says we're talking about the family tree or
+2:04:31 the Afghan royal family let's bring it down here according to the legend the rulers of Afghanistan are the descendants of the ancient
+2:04:40 Israelites from The Tribe of Benjamin is extremely revealing that there's a this assertion was expressed only in the
+2:04:49 17th century that is after the breakup of the Empire and the birth of Islam
+2:04:59 so according to this Robert Grisham and this one thousand dollar book medieval Empire Israelite I mean why does it cost a thousand bucks
+2:05:08 man say that's too much you know I don't agree with everything in any book but a lot of stuff is validating especially
+2:05:15 when you talk timelines man because they would say Islam's popping out of the 700s you know Bahamas being
+2:05:23 born in the 700s 800s being bowed Here Comes Islam or did they just add another Thousand Years
+2:05:31 and when you take that back you back in the 17th century as the birth of Islam
+2:05:44 and if that's where the Muhammad flow is happening that means that's where the kiss flow is happening
+2:05:51 that's where the jeremiahu flow afghanaflow is happening it's all happening and it's all very recent
+2:06:00 and why are these rashidins just popping out as the first Khalifa you know getting bigged up by old
+2:06:09 Muhammad is because Saul's pops kiss appeal to the prophet Muhammad got his name changed as a reward to Arab
+2:06:18 uh Rashi
+2:06:30 now he's supposed to spread the hijack right so he's supposed to spread the hijack
+2:06:39 so this is the Benjamin flow it was ruled by the first four
+2:06:46 successive khalifes of Muhammad after his death at 6 32.
+2:06:51 during its existence the empire was the most powerful economic cultural military force in Western
+2:06:59 Asia and I keep asking you where's Asia
+2:07:13 where's Benjamin where the where do the more say Morocco is
+2:07:21 let's just start there what are the more say Morocco where's Asia
+2:07:28 where's Northwest and Maxim huh this is why this is that Promised Land flow Jerusalem flow everybody think they got Sign in
+2:07:36 a piece of it everybody think they are proper but I know everybody's a proper you have a whole lot of pretending to be
+2:07:45 Arabs adopting a rabbi Customs which is the law
+2:07:52 because the first kind of pop-off Arabic is Ja Rule Qatar
+2:08:02 Eber proper errors
+2:08:12 wow okay okay bro let's keep it flow
+2:08:28 and just keep all this in mind as we think [ __ ] right gray ones which is all the same history this module history is the same Muhammad in history it's the
+2:08:36 same history we coming up with over and over again we talk you know all this any uh flow back to our indigenous American
+2:08:44 or Asia major India Superior story and even when they bring in like the Civil War that's happening with the
+2:08:53 Sunni and the Shia Muslims I mean I can't help but look at this [ __ ] situation and say you're just talking about the [ __ ]
+2:09:02 you're just talking about the [ __ ] [ __ ] and all those [ __ ] Muslims the original ones the ones that spell with the x i a
+2:09:11 the Western she the all mag flow right is that the original connection
+2:09:19 because they since the Civil War permanently Consolidated The Divide between Sony and Shia Muslims with Shia Muslims believe
+2:09:26 me I lead to be the first rifle Khalif and Imam after Muhammad favoring his
+2:09:33 bloodline connection to Mom we're just talking about a bloodline connection to the Arab problem man all right all right all right man let's go
+2:09:43 let's go let's say the play play y'all surfing away man how y'all really man y'all really good y'all reeling up
+2:09:52 okay you you won't come there you wanna come come on
+2:10:00 so here's another look at the press to John Letter uh it's from blackcentral euro.com mythological figure of President John
+2:10:08 captivated the imagination of Christian Europe for centuries he was first conceived in the 12th century for example and Ottawa freezing his
+2:10:15 Chronicle as a mighty Christian King who could Aid Crusaders in the Holy Land besieged by Muslims now put all this air
+2:10:24 properness and play Mohammed and flow al-rasheed flow let's go as Keegan Brewer suggests it is not
+2:10:32 clear how much Europeans in the Middle Ages fully believed in The Tall Tales associated with the King however it is
+2:10:40 clear that they firmly believe that such a king or Lion of Kings we're talking David's ruled a
+2:10:48 Kingdom because David ain't no Christian just beyond the reach of their own known world
+2:10:58 and generations of travelers from Marco Polo through to the era of European Maritime more
+2:11:06 time expiration eagerly saw details to confirm this professor John was imagined first to reside in quote the Andes my
+2:11:15 Naga where's India Superior right somewhere vaguely to the east vaguely to the east
+2:11:22 vaguely to the east and in the context of the Mongol expansion his Legend moved into their
+2:11:30 Realm so through this expansion now he's no longer vaguely to the east he's now in
+2:11:38 their room right by the 14th and 15th centuries would grow in knowledge of India and Coastal
+2:11:45 Africa through Maritime expiration now president had migrated to Africa and
+2:11:54 was often associated with the rulers of the Christian kingdoms of Ethiopia nine balls Sign in
+2:12:01 talking abyssinia right this is Presta of the abyssinios which is the old name for Ethiopia
+2:12:10 which relates to a mixed a mixture of tribes a mixed multitude and they they knew it
+2:12:18 was a copper color Naga so-called black man right that's why they're now looking in Africa Ethiopian Africa got nothing to do no
+2:12:26 white people right so okay so that's a body bag this is a [ __ ] Naga King a Rex negus let's go
+2:12:36 they're looking in the Indies first right the letter below written originally in
+2:12:46 Latin and by an author in German Lance was critically important for spreading the legend of President John all those soldiers or excuse me Scholars debate
+2:12:54 the author's original intent it is clearly an anti Byzantine text to let it reports to be written in the Byzantine
+2:13:01 air by professor John himself okay yeah this is interesting it says the
+2:13:11 author insults the emperor's pretensions to Grandeur by noting his own Fantastical wealth power humility these
+2:13:20 descriptions were not necessarily taking at face value by contemporaries but the letters wondrous even utopian descriptions made it a popular text and
+2:13:29 it circulated widely for centuries later scribes adapted the text introducing for example the mythological Amazons and
+2:13:39 bragmani yeah okay because they're gonna go into the
+2:13:46 kingdom of Georgia which looks like where we're going to be at next and Preston 117. can you believe it man hello the
+2:13:55 water drop Nation if we go into them bracket Tony's and bragmani's we're going to the kingdom of Georgia since we've been you know
+2:14:03 digging on Babylon this whole time Persia Iran now we're going to go into Georgia back to Georgia in 117. let's go
+2:14:12 expanding on the long established thing of Oriental riches Far East and you know you got different versions
+2:14:20 of this throughout our investigation you know they like to throw Christ in there we know he didn't write about no JC
+2:14:28 hijack City but I'll read it without the JC let's say uh President John by the virtue
+2:14:35 by the power and virtue of Hawaii to Emmanuel governor of the red money
+2:14:42 wishing him health and extended enjoyment of divine favor and has been reported to our Majesty that you esteem
+2:14:50 our Excellency and that mentioned or knowledge of our high one has reached you we're talking most high most high
+2:14:58 over everything false and we have learned through our delegate that you should wish to send us some
+2:15:05 entertainment and truffles Trifles which would satisfy our righteousness of course we're only human and take it in
+2:15:13 good faith and through our delegate we transmit to use some things for we wish and long to know as with us you hold the
+2:15:21 true faith and if you through all things believe in Hawaii and talk about no JC
+2:15:29 while we know ourselves to be mortal the little Greeks regard you as a god while we know that you are Immortal and
+2:15:38 subject to human infirmities uh oh boss because of the usual money money fits
+2:15:47 munificence of our liberality if there is anything you should desire for your pleasure make it known to us
+2:15:54 through our delegate through a small note of your esteem and you shall have it for the asking all right
+2:16:05 so we get into our land flow with that milk and honey huh Promised Land in a particular part of our country no
+2:16:12 poisons harm nor noisy frog croaks there is no scorpion there's no serpent creeping in the grass venomous animals
+2:16:21 are not able to live in that place nor harm anyone because it's at a higher frequency amid the pagans and through Sign in
+2:16:29 one of our promises flows a river which is called yadavis
+2:16:36 hmm In this River flowing out of paradise extends its
+2:16:44 windings by various courses throughout the entire provinces and in our found natural gems Emerald sapphires
+2:16:50 carbuncles topaz crystallites Crystal lights onyx's barrels amethysts
+2:16:58 sardon exists sardonyx is and many other previous genes
+2:17:06 hey there's a plant that grows it called the asiados ACI adios
+2:17:13 a-s-s-i-o-d-i-o-s the root of which if someone carries it upon its person he puts the flight the unclean spirit and
+2:17:21 causes it to announce who and where from where it may be in his name man that Spirit gotta come clay and no
+2:17:29 unclean spirits never dare to invade anyone in that land hey imma leave it for you but you know
+2:17:38 this is another look at the press to John Letter you tell me if it's play play because it was translated and every letter in every language box and these
+2:17:47 letters went out according to
+2:17:49 [Music]
+2:17:49 um uh professor John Legend and his sources you know these dragon these Dragon Riders were taking you know
+2:17:58 whatever messages from the presser to any place he desired across the Earth playing on the good flying dragons car
+2:18:08 yeah you remember that good flying dragon
+2:18:42 foreign
+--- END OF TRANSCRIPT ---
