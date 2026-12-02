@@ -2,12 +2,1661 @@ n: 85
 title: Prester John #83 | "The Races Darken As We Approach the Poles, on the Outskirts of the Land of Fire"
 video_id: YqjEih2K52g
 url: https://www.youtube.com/watch?v=YqjEih2K52g
-duration_seconds: 12467
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 12466 (3:27:46)
+published: 2022-05-22
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 13996
+likes_at_capture: 672
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-30 02:49-03:04 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 1491 (verified by count from the saved panel PDF + verified tail read: 1460 from PDF, 30 appended from tail, 1 hole-anchor segments)
+first_segment: 0:00
+last_segment: 3:27:42
+fetched_date: 2026-11-30
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/085_YqjEih2K52g.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space. Tail (after the PDF cutoff at 3:23:53) from the live panel read in the same browser run (analysis/tails/085_tail.json), overlap-verified against the PDF.
+- The browser task's summary count and first/last segments were verified against this PDF and match.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
+- Repairs (11): Variant-A split 26:42/26:49; chapter-mangled restore ch26 'Indian Wars and Resistance' (57:22) from 57:13 line; chapter-mangled restore ch46 'Saracens and David' (1:51:08) from 1:51:00 line; chapter-mangled restore ch56 'Chronology Manipulation' (2:18:24) from 2:18:17 line; token-only strip 2:26:48; heading Sign-in strip ch3; heading Sign-in strip ch8; heading Sign-in strip ch22; heading Sign-in strip ch30; heading Sign-in strip ch57; heading Sign-in strip ch67.
+- 'Sign in' bleed: 40 segment(s) contain the trailing "Sign in" UI token (page-chrome bleed, same class as the 1307 counted across #001–#083); flagged, NOT bulk-stripped — cleanup pass is ledger item pj-signin-bleed.
+- TRUNC anchors (one side is a prefix of the other; the banked PDF text governs, tail variant recorded):
+  - 3:23:51: PDF '[Music] Sign in' / tail '[Music]' (PDF longer) — the difference is only the trailing 'Sign in' UI bleed on the PDF line, counted in the Sign-in total above.
+- HOLE: the PDF print ends at 3:23:53; the tail starts at 3:24:12. 1 segment(s) in the hole were recovered from the browser's overlap-anchor read (single-read live-panel text, report-verified verbatim, NOT PDF-corroborated): 3:24:04. The remaining gap 3:23:53–3:24:04 (11s) has no captured segments.
+- Duplicate timestamps in the PDF build (the panel shows two entries at one second; kept as separate segments): 1:41:24, 2:29:39.
+- READ NOTE: the first tail read (from parallel queries) returned a different closing sequence that did not match the visible panel — a fresh text search for one of its phrases returned nothing, while the re-read's phrases were confirmed — so that first read was discarded entirely and only the fresh sequential re-read is banked here.
+- CHAPTERS: this video has no Chapters tab and no chapter list in its description; chapter times in the report and in this file are the first transcript segment under each transcript chapter heading (first-segment-derived, exact match).
+- NEW REPAIR VARIANT (Variant-D, same class as #82 ch17/ch42/ch46/ch51): three chapter headings (ch26/ch46/ch56) print split across three lines ('Chapter' / 'Skip N: Title' / 'navigation') and land joined onto the previous segment; repaired by the chapter-mangled handler.
+
+## Chapter 1: Introduction to Priest Kings (0:00)
+0:00 this is not one man's vision this is our ma the home of the presta then the goose
+0:09 the the niagara the kings the dragon queens
+0:16 this is the land of the amaroo khan manager this is nagavir
+0:23 welcome to the 83rd installment of the investigation of the priest king press to child
+0:32 king david moshe joshua we're talking priest kings and this is where we uh
+
+## Chapter 2: Frequency and Reconnection (0:41)
+0:41 really look through the phantoms and the duplications you know searching for us that's been splintered out
+0:50 split apart putting us back together again
+0:53 [Music]
+0:55 you know they've indoctrinated re-doctrinated and re-doctorinated and mixed us into
+1:02 [Music]
+1:04 confusion but this frequency this is 432 this code we keep
+1:12 it's bringing all the right pieces you know right back to the table man it's it's putting things back together again
+1:21 humpty dumpty is getting put back together again and that's why we've been popping off so consistently but not
+
+## Chapter 3: Sources and Resources (1:29)
+1:29 all praise our creator let's get here i'm in the races of men a fragment by robert knox we're gonna drive library
+1:39 dot 432thedrop.com one two three four gets you through the door let's get it from here
+
+## Chapter 4: America as a Unique Land (1:47)
+1:47 when columbus and those who followed him first set foot on the islands and mainland of that vast continent destined to play so important apart in the future
+1:56 destinies of mankind that land where the greatest of all experiments to be solved
+2:02 alone by time is now progressing namely the practicability of self-government or
+2:09 democracy that land where liberty driven from europe asian africa by whisker dragons i mean dragoon
+2:18 [Music]
+2:20 i can't make this stuff up i'm reading the razors of men by robert knox he's talking about whisker dragons not
+2:28 me man but if you can put it together in your mind bone he's saying
+2:34 the land where liberty driven from europe asia and africa
+2:41 by whisker dragons or dragoons and church militants found that shore resting place that
+2:50 fulcrum with which she may perhaps one day upturn the strongholds of
+2:57 fanaticism and violence the land which first of all brought out a true character of the saxon race of
+3:06 the saxon mind in fact in that land columbus and his followers most of whom were men of great ability
+3:15 though he alone had genius and that land these great men found nothing to resemble strictly the
+3:23 countries they had left nor trees nor shrubs nor fish nor foul
+
+## Chapter 5: The Unique Nature of Races (3:30)
+3:30 i want you to understand this i don't agree you know what everything that's all to talk about i don't agree with everything
+3:38 any of these authors talking about but this is a key point right here what they found here in america whether
+3:46 we're talking humans or what this author calls human animals right
+3:54 we're talking apes we're talking monkeys but this author is talking about human animals right but that's how they like
+4:02 to refer uh you know to these natives right these these indians as savages
+4:11 but it's gonna have to give it up and i want you to pay special attention to what he's actually saying let's go
+4:19 back we popping off man we just had a great fence building flow man my nagas came came through in the
+4:28 clutch so many times man in real time and out to the fence building nice because we built it because naga's building niagara feel
+4:37 but let's read about what to find in the niagara fair you know what i'm saying um so they didn't find nothing
+4:45 that resembled anything that they knew whether they're talking trees fish
+4:54 birds everything was different in america
+5:01 everything is different what but you but these are the same you know brown skin or dark skin you
+5:10 know these people must be from africa they sell us on this thing as if you can have all these different species
+5:17 all these original species of birds yes they're still birds yes they have bird families they have connections
+5:26 to what they're calling the old world which we already know what america is Sign in
+5:33 but these birds can't be unique or these people can't be unique but these birds are unique these people
+5:41 can't be unique but these fish are unique these people can't be unique but these trees are unique but the people
+5:49 must be from africa because that must be the old world but no scientific proof is backing that
+5:57 up but let's get it nothing which lived resembled
+
+## Chapter 6: American Races and Ancient World (6:06)
+6:06 what they had previously said nothing that lived resembled anything
+6:13 they had seen before i had better say nothing was identical
+6:21 with the productions of the old world man was there no doubt
+6:28 but he was not identical with any other race you see this chapter is called
+6:39 american races
+6:41 [Music]
+6:43 we know in 1828 talking about the cop of color races found here the copper color con found here
+6:53 but now you must be identical to every other you know uh dark skinned race on the earth plane
+7:01 or did they find a specific breed or tribe specific to the americas
+7:08 which is the ancient world that's the part that a lot of these authors aren't tying in one that
+
+## Chapter 7: Differences in Species and Men (7:16)
+7:16 america's the ancient world two that the so-called lost tribes of israel tribes of jacob these hebrews
+7:25 are at home here weren't brought here you didn't bring these hebrews here this is eber right or keeper ki bear
+7:34 right this is antion with the connection with ana
+7:42 son of david and i've been david this is khalifa right this is cali man
+7:50 it's all happening right here he's saying nothing he's saying in america
+8:01 nothing which lived resembled what they had previously said that includes you because they don't get into the copper
+8:09 cutter nag is going to get into the so-called dark skinned people in america
+8:17 they didn't say yes they're the same negroes we found in africa they're gonna say
+8:24 well let's read about it i had better say nothing was identical with the productions of the old world man was there no doubt but he was not
+8:33 identical with any other race what man was here by night that wasn't identical in any other race
+8:39 [Music]
+8:42 in his bodily and mental qualities he differed widely from others his bodily and mental qualities now
+8:52 i don't care if he goes into calling the savages or he's calling us a genius your mental qualities and your bodily qualities
+9:01 were different that's enough to construct a new species right if you found a frog with different
+9:09 bodily qualities he had an extra you know tongue he had two tongues you know an extra you know
+9:17 a lung he had two lungs yeah five legs bodily qualities mental qualities he
+9:24 differed widely the naga found here the horse was not there nor sheep nor cattle nor
+
+## Chapter 8: Climate Theory Challenged (9:33)
+9:33 the beautiful beauteous wild of africa lions and panthers giraffe and antelope
+9:41 in the virgin forests of america stock no elephants the river horse and the terrible renoir rhinoceros were nowhere
+9:48 to be found but other equally strange forces presented themselves okay okay i mean this
+9:56 this is the way we surfing in real time now think about it
+10:14 lions oh how that could email about that panthers huh
+10:22 so like i said i don't agree with this although all these things weren't in that in america where we have other authors telling us the exact opposite
+10:30 but you know neither here nor there either way there's other equally strange
+10:38 forms so whether they had the horse or giraffe they had equally strange forms of animals presenting
+10:46 themselves kind of like you see an avatar right similar but not exactly the same as you thought you
+10:54 as you thought it was people in the fields and rivers and forests all differing specifically
+11:03 and generically as we express this grand and solemn fact in technical language i call it a silent
+11:12 fact seeing that it gives rise to profound reflections once came this new race of men we're just talking about
+11:20 america they're asking like all these scholars be asking where did you nagas come from
+11:29 now what has this got to do with press the job it's all about the theories of this
+11:37 great mysterious land with these specificities that are differing from what they think they know
+11:48 whether we talking animals or nadas you know or people where did they come from where this new
+11:57 race copper color race is found here by the european whence come
+12:04 whence came this new race they didn't say you were from africa
+12:11 they called you a new race but get this through your mind bone
+
+## Chapter 9: Scientific Truth vs. Romance (12:19)
+12:19 they didn't say hey y'all came from africa y'all migrated but we're going to talk migration
+12:27 but we're going to talk the migration of ishmael in a minute when it comes to america man love to the oc minister
+12:34 informing but let's get it man um they're asking where did you come from right
+12:43 whence came this new race of men and animals the answer was easy upon the old
+12:49 hippocratic theory of the effects of climate so here's the bs the climate right based on climate you
+12:58 look darker or lighter right if you're in cold temperatures you're very albino
+13:06 right and if you're in the heat like africa you're very melanated right you're very dark that's
+13:14 what they'll say so what is this although saying about the climate first he's poking fun at these hippocratic theories
+13:22 about the effects of climate the men of the men were europeans excuse
+13:30 me what does it say the man were europeans burnt to a copper color by the sun and wind so that's what they
+13:39 would want everybody to think that because you live in a different climate your
+13:46 european pale skin got burnt to copper color because of the sun and the wind and other things including the smoke of
+13:54 their wig wabs we call it wing webs so in other words it's all the same they're blowing smoke they on that wing
+14:03 wear saying that oh you're just this color you know because of the sun Sign in
+14:10 but let's keep going and the animals were just the same as those of the old world careless observers
+14:19 man had journeyed without the horse and sheep and ox he had also i think
+14:27 forgotten the cerealia a theory was easily got up to explain all this last
+14:35 came men of science lovers of truth enemies of romance and falsehood their laborers prove that everything there
+
+## Chapter 10: Confederacy and War (14:45)
+14:45 that lived was specifically different specifically different from living beings on any other land don't that
+14:53 sound like they found a new planet right don't that sound like they find a new world
+15:01 don't just kind of sound like avatar except they're on pangaea
+15:08 but that pangaea kind of reminds me of this pantagonia flow a little bit you know but
+15:15 let's go let's go let's go because my logarithm is popping off their labors prove that everything there
+15:23 that live was specifically different from living beings on any
+15:32 other land they found you in a new world yes
+15:41 we have a human family connection with melanated nagas all across niagara fair we know that
+15:49 but you are indigenous specifically to the land of america that they're calling the new world whether we're talking
+15:58 south america central america north america or we're just talking asia monaghan or russia
+16:06 because all this is connected now it's talking about these apes let's
+16:13 let's see about these apes that even the apes differ specifically from the apes of the old world come on
+16:20 man this is a body bag for the illusion and we impressive john 83 all you're
+16:26 gonna get is body bags on body bags so we gotta keep the water flowing
+16:36 by keeping the water flowing you know we got to keep the fire burning man alive
+16:45 [Laughter]
+16:53 even the apes differed specifically from the apes of the old world
+17:01 or their world right they left their world their planet right substitute worldwide planet you'll
+17:10 see what this star trek is really about traveling through outer space
+17:17 boldly going where no man has gone before
+17:27 colonizing the universe to make it a melting pot that they control
+17:36 federation right confederacy
+17:44 they are confederate against you right we're going to get some of that psalms 83 confederacy
+
+## Chapter 11: Biological Distinctions (17:51)
+17:51 because we're about to get into the more and more war as we dig on this press to flow because this presta flow has everything to do
+17:59 with the more and more war even the apes of the old world
+18:06 differ specifically by having an additional two so the apes of america
+18:16 have a another tooth in their mouth huh what else
+18:26 and by being without the central spot or hole in the retina of the eye so they don't have a hole Sign in
+18:34 in the retina of their eye found in man and in apes in the old world
+18:41 whoa old world meaning what europe all that right so you're saying to us
+18:50 robert knox robert knox
+18:58 you're telling us that these people allow these people in europe and in your world
+19:06 they got a hole in their retina but only there
+19:14 and over here these apes and people because they just said
+19:21 found in man and in the apes of the old world you know there were
+19:29 that the new world was an erroneous phrase saying that it was a very old world
+19:38 thank you uh robert knox you just said a lot but he gonna say one more thing before we get into uh
+19:46 i mean we about to go there man we about to go there i've been waiting to drive this job i've been in youtube jail i was banned
+19:55 for one week then they banned me for another two weeks because they pretty much going into all my old drops from damn near a
+20:01 year ago finding anything against the you can't speak tenderoni so they gave us two strikes you know they
+20:10 have until i think july to find another one to terminate our channels so you know until the end and i'll be popping off you know just
+
+## Chapter 12: Mapping the Ancient World (20:18)
+20:18 make sure you're checking in in the backup channel man you know we're going to be popping off over here contra i'm getting wavy in the back of
+20:27 channel and we're going to do that you know more and more you know what i'm saying just in case they come after this one but either way you know where to find
+20:35 this man 4 3 2 the drop radio man you know we're going to be over here popping off period man so make sure you're in
+20:44 the drop drop chatter chat to chat chatter getting these links man hey shout out to slow cool dragon canoe and everybody checking in
+20:53 big timmy what it do yeah i'm saying they just drop and drive man then y'all know e carter what it do hopefully i'm not spamming or being a
+21:01 new man drop that drop man you ain't spamming us man i see you drop and drop man everybody come over here man keep dropping dropping yeah we're gonna dig
+21:10 on this map yeah i'm about you know i ain't gonna show you too much i'm just gonna say
+21:17 we're gonna be digging on this map you know love to the bro minister informing man go go dig on it
+21:25 man yeah this is uh this is america underneath the great lakes
+21:33 uh right by indianapolis indian apples right all the indians is popping off
+21:40 they got harmonic mountains morocco i mean this is america and they got tippecanoe
+21:49 this is very important that's what the combs saying man is uh you know final stand your dragon
+21:57 canoeing man so a lot going on uh with this map and this special mountain of harmonics man
+22:09 yeah they got mohammed over here chilling right let's talk about preston john and his relation with all that
+22:16 you did but i'll be back now i'll be back in this i'm just saying we're gonna be popping off exclusively coming out of four Sign in through two to try
+
+## Chapter 13: Support and Community Building (22:26)
+22:26 so if one day you look up and they've snatched our channel off youtube we will keep the backup channel going
+22:34 but only to make sure we guide you you know real gently over here to the spot man we're going to be popping off
+22:41 exclusively at you know what i'm saying um you know for whatever time you know i'm saying we're going to pop off on the internet
+22:50 after that you know where to catch us man we over here enjoy the world we're over here building our fence for joy world making nagaville oatmeal man
+22:59 and shout out brother nature so hey zion train zion marley my noggs is popping off you know what
+23:06 i'm saying i mean you know who zion marley is man you know hey i'm my sister lauren hill that's her son man and you
+23:14 know he's supporting nagas man in niagaraville i think that's real dope man so allow uh you know that we get to you
+23:22 know bring the cons together man you know i mean you know do it in a way that we know the support is real
+23:30 lloyd dave uh eric mays contestant taylor fred big fred would not be go far man clavon huh
+23:39 delores wallace marion hope david norvez man you know supporting the con so a lot of why you know i mean that nagas
+23:48 have seen what we're doing and at the end of the day all the job we're doing is to get us here man to get us to this checkpoint
+23:56 you know what i'm saying to bring us home you know back to nagasville yeah i mean so we was never meant to be on youtube
+24:04 forever we was on youtube you know for as long as we needed to be you know what i'm saying we we've been popping off before youtube been popping up you know what
+24:13 i'm saying and we're just grateful manager that you know this is something you know that we've been able to gain you know a lot of
+24:21 you know a lot of real ones man so just know all all my real ones make sure you come back home make sure we over
+24:28 here checking in every day at four three two the drive dot com and we will be having the exclusive flow coming right out of this
+24:36 uh you know our secluded alcove you know our drop you know what i'm saying and it's gonna be set up to where you can drop your drop and you know we'll
+24:44 have a place that we could pop off without the middleman without the without the wind wearing man so hey hop
+24:51 to y'all man the water for your support man we you know got a whole line down on our fence man you see it man and we're going
+24:59 right back out there so continue to support click the links to support joy world as inaugura builds their fence man
+25:06 blue purple red white linen gold thread our fence is a boundary and that's what they're going to press the time drop and as we continue the ktc
+
+## Chapter 14: The New World as Old World (25:15)
+25:15 keep the goal we know how important it is to have a boundary of our very own for the nagas to know like this is where we make an effort
+25:24 this is where we make our stand you know what i'm saying so support the kind support the cause and keep supporting we're going to raise it up to 20
+25:32 thousand and we're going to keep going until we get it done so monogamy the job ain't done the work ain't done continueSign to in
+25:39 support and be a consistent kind supporting the cons let's get it to twenty thousand asap so the nagas can continue to get
+25:47 out there and get it up and just you know have it ready it could be ready for you you know what i'm saying it could be ready for your children who knows i mean
+25:55 it could be ready for you know any naga at niagara field so let's get it ready for my cons you know what i'm saying this is what we do it
+26:03 for our separation if you ain't doing it for that you don't want it to be included with hijack city this ain't for you
+26:10 you're doing it to separate keep the code is separation keep the code means that hey you're
+26:17 gonna mind your own thorns on your own rose man yeah i'm saying every rose got his thorns keeping the cold helps you
+26:25 pluck them thorns off your own rules man you know what i'm saying so keep the cold and keep supporting the cause
+26:32 and keep helping us man build our fence let's reach twenty thousand my night for joy world con up pornography
+26:42 our wall of protection live to see naga's out here building
+26:49 um in real time you know gives us just a few you know i mean when we feel tired
+26:57 we feel like anybody listening we feel like sometimes you know what i'm saying we just ain't getting through to the knockers
+27:05 and nagasville this right here is like it's not internet based it's just us you know it's just building it's just
+27:12 us trusting each other you know giving each other a hive picking each other up and learning and growing and and you know building our tribe it's not
+27:21 just defense we're building it's our tribe so all we're doing is keeping it cold and the water for your support because i see that you notice you know what i'm
+27:29 saying that that's what it's all about man allah for support and join the world let's get it man as you can see
+27:38 you know this is what we're passionate about that's what we're popping off for let's get it man we're popping off
+27:46 so even the apes are different here than they are there so the people
+
+## Chapter 15: Scholarly Questions (27:55)
+27:55 uh just by process of uh you know just by default allow why
+28:03 you're going to have specifically different people here they're asking where these people come from from whence did they come right
+28:12 where'd these people come from let's keep going found in man they got these
+28:18 retinas the hole in the retina found in manning and apes in the so-called old world that the new world was in rooney's
+28:27 phrase seeing that it was a very old world so the new world is a very old world
+28:37 cup in every sense of the word that the copper color race of america that race which extended throughout the
+28:45 length and breadth of the land were neither metamorphosed welshman nor connaught men
+28:54 nor norwegians nor polynesians the last hypothesis i believe offered the credules for the peopling of america
+29:02 and now even though he calls this credulous like it has no credibility you need to know that it's a theory
+29:09 that exists and even if he doesn't you know give it no credence he's also not going to tell you why it can't be true
+29:18 he's just going to throw it out there for you to either catch it or not catch it right but for us we've been searching for the
+29:26 president so we are on high alert for anything related to the president we've been digging on all these specific
+29:34 differences of the animals and the people in america but let's talk about the people in of america Sign in
+29:43 always accepting that standby of the thoroughbred theorists namely
+29:52 that the copper indians that is the true americans are the copper indians not
+30:00 the non-copper but the copper indians the swarthy nagas are the true americans
+30:08 are the lost tribes of israel right those are the two greatest questions in
+30:17 the scholarly community according to you know some of these scholars the two greatest questions are
+
+## Chapter 16: Prester John and India Superior (30:25)
+30:25 you know where did these indians where did these people in america come from and
+30:32 uh where did those lost tribes of israel go right or you know where are they from you know what i'm saying are they from
+30:40 the middle east over here or you know is israel is jerusalem somewhere else
+30:47 is the land of preston john king david somewhere else where did these indians come from where did these israelites go those are
+30:55 the two main questions in the scholarly communities keep going
+31:04 these copper indians the true americans were the lost tribes of israel who fled there on rafts
+31:13 headed i suppose by presto john or that these copper indians
+31:20 are indigenous to america and so is your president john especially my niagara i mean especially
+31:30 my nagging when they're putting it on the map and the british museum
+31:42 presto john america or south america north america
+31:51 uh they don't say that huh this just does north america even exist
+31:58 or are we just still talking haiti asia asia who we definitely talking to british
+32:07 music outline copy of ms map and the british museum showing connection between marco polos asia
+32:14 and the new lands like he said these new lands are very old that's why it's called
+32:22 superior india or india superior where presta john is stationed
+32:30 [Music]
+32:31 or just say with me say it with me man any uh
+
+## Chapter 17: Idolatrous Neighbors (32:40)
+32:40 yeah we're just talking about the mythical straits of annie right gotcha
+32:50 the relationship between the new spanish discoveries and terra nova the new world
+32:58 and the asian continent was not yet fathomed but all of marco polo's kingdoms were placed close at hand in the northwest
+33:05 ready to be absorbed by forthcoming expeditions developing the idea a little further after the discovery of the mainland
+33:14 north of the isthmus we find that the maker of the ms map illustrated in outline has placed presta
+33:22 john and his idolatrous neighbors not far from mexico
+33:33 someone had to keep the hijack in check so of course president john would have
+33:41 idolatrous hijacked neighbors i mean israel was surrounded by hijacks
+33:50 king david was encompassed by hijacks all around him moab is right there mine is right
+33:59 everybody idolatress is surrounding the kingdom of israel everybody covetous it's surrounding the kingdom Sign in
+34:07 kingdom of israel joshua was told to take these people away out the land
+34:17 the tribes of israel were told to remove these covetous out of cold idolatrous nations and neighbors
+34:26 far from their borders but they did not do that do did they listen to the creator did they keep them around and did the created the
+34:35 hawaii say they gonna be a thorn in your side bone oh you want to keep them around you
+34:44 you want to keep they're going to be confederate against you my children they're gonna be a thorn in your side
+34:52 these are idolatrous neighbors but for now just know that they ain't far from mexico and know that mexico is mexico and meshi
+
+## Chapter 18: Moses, David, and Prester John (35:02)
+35:02 is moshe mexico is named after moses you see
+35:09 and if mexico is named after moshe then uh
+35:17 moshe ain't very far from king david or the priest king presta john
+35:25 mexico press the job i mean moshe is a prester child
+35:34 and you can even surf the wave and say that moshe is prestigious and so is king david
+35:42 and that their stories were spliced and split apart and one became this
+35:48 you know prophet moses you know and one became this king david but the
+35:55 press there is both you know the preston combines the attributes of
+36:02 king david and moshe the emerald scepter
+36:12 splitting the waters back to the kids of kawada flow we're seeing what they did right here
+36:22 with our priests kings and our queens how they've made phantoms and duplications and gave us some regurgitation in
+36:31 english in a bible and now we got to put the story together and that's called surfing the way
+36:40 as long as you ktc you got a cold you're anchored in the cold and all these details
+36:48 because of your vibration will get reassembled reassemble monaka we'll get rejoined together you know you the
+36:57 proper order will be restored but you got to know allow why
+37:03 you must be searching for the pressed all their doctrines will have you
+37:11 searching for everything else but the only the only
+37:21 the only kind according to hawaii say unto me
+
+## Chapter 19: Solitary Confinement and Return (37:30)
+37:30 go yet love a woman beloved of her friend and adulterers so we're talking about idolaters even as kawaii loves the children of
+37:38 israel though they turn into other gods we're talking about idolatrous nations you don't have to you don't need
+37:47 idolatrous neighbors my nugget when you are idolatrous and it's because you got idolatrous
+37:55 neighbors you keep trying to keep up with the joneses that they keep you in idolatry which is a thorn in your side because
+38:03 you're still the tail and not the head and they rule over you as a confederacy behind the scenes behind the veil
+38:12 you're being ruled off because of your idolatry
+38:21 turning unto other powers baking cakes of raisin bacon raisin cakes Sign in
+38:30 so i bought her to me i bought that hoe for 15 pieces of silver a homework barley a half homer
+38:37 ball and i said to her thou shall sit solitary for me many days you shall not be a whole nomo you shall not play the
+38:46 harlot because you wandering around with loose eyes
+38:55 going after these other powers whether you know it or not and i said it to her you shall sit solitary
+39:04 many days and while you were solitary according to the book of isaiah
+39:11 shout out my aqua as a car while you're solitary for many days
+39:21 a while took our ability to even remember a way we were in a deep
+39:29 ruach tarde ma we were fully asleep because if we would have woke up too
+39:37 soon and started keeping it cold by default hawaii would have forgiven us but it wasn't our time to be forgiven
+39:44 there's a time for that when you're in punishment you're in punishment you don't get to get out of punishment early because you start being
+39:52 good nah man you need to serve this sentence out you need to be in punishment
+
+## Chapter 20: Seeking the Shepherd (40:00)
+40:00 shallad you you don't get to be good and end your punishment early so you were in the ruach tardy ma you
+40:08 were so asleep that none of this could make any sense that you had no inner standing you had no amma flowing through you like you do
+40:17 today oh boy you were in solitary for many days
+40:25 but i said you shall not play the harlem night and thou shalt not be any man's wife nor will i be yours we can't be
+40:34 connected we can't have an oath for the children of israel shall sit
+40:43 solitary many days without king without prince without sacrifice without
+40:51 pillar without ephod without team without your holy sacred things
+41:02 afterwards shall the children of israel return oh boy we popping up because you're out of your
+41:09 ruach tardy ma it's making sense to you again you're keeping the code again
+41:18 to keep the code is to return ashara
+41:30 and seek hawaii right you don't seek anybody else anything else first
+41:39 seeking hawaii means you're keeping the cold car monogamy
+41:50 you're keeping the cold right keeping the cold to see kawhi means you're keeping the
+41:57 call to return to hawaii it means you're seeking it means you are
+42:05 searching when you seek when you search i'm like you're you're going after something
+42:14 you know with extreme desire you're you're desiring a while you're desiring your frequency
+42:22 your salvation your connection that was severed by you because you wanted to play the harley
+42:30 you you wanted to be the whole jumping around with all these frequencies oh yeah y'all do this let me try that
+42:38 universal spirit universal this god that guy
+42:47 son of god angel of this worshipping everything
+42:54 but hawaii your breath your security but when israel returns and seeks a Sign in
+43:01 while after you seek after you keep the coal my luggage
+43:09 then you also search for david your king just like ezekiel 37 and ezekiel 34
+43:18 breaks down one shepherd and last time that i checked one shepherd
+
+## Chapter 21: Restoring Order (43:27)
+43:27 means one chef one means one right so
+43:34 you tell me when you find some prophet talking about a future shepherd you know
+43:41 um that's not one shepherd and it's not referring to the seed of jesse
+43:49 it's not referring to that we because over and over again we keep running right into david you're asking us why we're searching
+43:56 because over and over again just like jeremiah 30 is letting you know that dave is being risen up again in the end of days can we
+44:05 talk about the days when you return right israel returns seeks the creator
+44:13 first most high over everything that opens that gives you the key
+44:21 to get the key right to get da wee and with da wee
+44:28 okay comes uh dragon fire psalms 18
+44:35 smoke out of his nostrils fire out of his mouth without weed comes that press to flow
+44:43 with that we without we comes that ma'am sucks
+44:50 then you shall come trembling because you are you know full of humility
+44:58 you are humbled by the frequency you're keeping the cold you got humility
+45:07 unto hawaii right there's something about seeking the creator and something about seeking
+45:14 david brought you to a humble state when you deal with your creator
+45:24 to hawaii you don't seek you don't seek hawaii and david and come traveling trembling to
+45:31 david or j jesus jc you need to get to jc
+45:38 you need to know who they call christ right to get to god right
+45:46 got to go through christ to get to god a lot
+45:52 you only seek your creator first man there is no scripture saying
+46:01 in the tanakh before the hijack to go through anything or anybody but to seek the
+46:09 creator directly but that frequency when it's in cold when it's in coal
+46:17 you start your david investigation you start to seek david
+46:24 only to come trembling back to hawaii because there ain't no separation so seeking david ain't to get away from
+46:32 the career or to put your energy into david more than the creator but when you do it right seeking david let
+46:40 you know this is real it's really popping off that covenant exists your creator exists and it makes you humble you go trembling
+46:48 to the creator into his goodness when in the days
+46:57 in the days
+
+## Chapter 22: Joshua and the Sun (47:15)
+47:15 we don't have to bend scripture we don't have to make nothing up we just got to put it together and put the story
+47:23 back together you know search look at the chronology click on anatoly
+47:30 and see that they added time they had a thousand years for this reason to make room for this jc to duplicate
+47:38 another joshua when you already have a joshua that led you to the promised land
+47:47 who moses in deuteronomy 34 touched him passed his rule passes his energy his spirit
+47:55 and gave superpower to to joshua man and now joshua is partying the jordan now joshua's over here
+48:03 stopping the sun in its place making the sun stand still holding back the waterfalls
+48:11 that's super magi flow that ain't no walk on water jc in the new test that's how the water falls parked
+48:19 the rivers park all the water stop the sun in its tracks that's a different type of magi
+48:28 but you don't care about that joshua you care about jc who they say translates to joshua
+48:36 which it don't you just talking zeus but they gonna tell on themselves man
+48:43 [Music]
+48:45 jeremiah chapter 30 verse 8
+48:53 and it shall come to pass in that day says a wife hopes that i will break his yoke from off your neck i will burst
+49:00 your bands and the strangers shall no more make them their slaves
+49:06 but they shall serve a while their power and david their king
+49:15 whom i will raise up unto them body bag for the illusion therefore fear
+49:24 not oh jacob my servant says neither be dismayed or israel for lo i i will save you from afar
+49:33 not jc not there muhammad i will save you
+49:42 i personally will do it because you're my children you're my seed
+49:49 and your seed from the land of their captivity i will save you i will save your children
+49:57 and jacob shall again be quiet and at ease and none shall make him afraid for i am with you says why to save you
+50:06 who he didn't say imma send my son so you can go through him to get to me to save you that's not that's a new doctrine man
+50:15 that is a hijack that's a push sandwich that's sin cretinism 101 man iconic
+
+## Chapter 23: The Remnant of Israel (50:22)
+50:22 classic 101 man because everybody makes us afraid and not i can't drive nowhere without being
+50:31 afraid of getting pulled over afraid of getting caught in some you know crossfire with some hijack
+50:38 you know whatever the case is they put they pump fear with now we're afraid of some magical something you know going on
+50:46 that's gonna turn us into you know little green man i don't know like it's constant fear but
+50:54 one day none shall make him afraid for i am with you says to save you
+51:02 so who's your savior only the creator most out of everything
+51:10 most i over everything for i will make a full end of all the nations whether i have scattered you that's why they afraid
+51:18 because the creator promises to make a full end of these hijacks wherever you've been scattered Sign in
+51:26 but i will not make a full end of you which means one thing that the remnant exists
+51:34 that you are the remnant because hawaii has not made a full end of us for i will correct you and your measure
+51:42 i'ma give you that work though you will get disciplined you will come trembling you will be humble when you come into
+51:50 this frequency but i ain't going to make a full end of you for i will correct you in measure and
+51:58 will not utterly destroy you but you know i will raise up david because you're going to serve the
+52:06 creator and david joe king jeremiah 30 100
+52:13 i can't make this stuff but this is what we're talking about when we say we popping off
+
+## Chapter 24: Original American Races (52:23)
+52:23 so this author here robert knox is breaking down that the copper indians is the true
+52:31 americans well you know at least this is a theory that he calls credulous
+52:39 the true americans were the tribes of israel or hashem who fled the air all right
+52:48 i suppose led by preston child
+53:10 let's get it from here but i have already explained this let me therefore speak to you of the original american races the race
+53:20 found on the american continent and its islands by columbus vespuccio pizarro cortez and others not forgetting
+53:28 our countrymen pen and his troop of saints these races still exist these nagas still exist apparently there's still a
+53:37 remnant right can't make this up my night apparently there's still a remnant
+53:46 because hawaii said i would not make a full end of you i will
+53:56 save you from afar and your seed from the land of their captivity
+54:17 these races still exist in a century or two they may cease to be because they know we getting ij
+54:25 but these races still exist these american races found
+54:31 on the american continent right yeah they they
+54:41 they got this webster dictionary back up you know i mean i don't know if it's the original sauce you know what i'm saying
+
+## Chapter 25: Defining the American (54:50)
+54:50 aquatic battle said there's some differences in here man i don't trust this reboot i don't trust
+54:56 this reboot do you do you my knight well you know they still have the definition of an american in 1828
+55:06 which coincides with the author robert knox is kicking that the american is the native
+55:14 is the original originally applied to the originals
+55:19 [Music]
+55:20 or the copper color races that were found here not brought here found here so
+55:28 you see from the definition of an american that found here are the copper-colored races now everybody want to be copper colored
+55:37 now okay everybody want to fit into this mole but everybody didn't want to be a when
+55:44 it it was time to be a but now that these know that they were just found here everybody want to be in there
+55:52 everybody want to be the copper gun and now everyone everyone's copper cop stop it
+56:01 just stop because you have a race of so-called black people that have no idea who they are Sign in
+56:10 all these other people knew what they were right all these natives knew they were natives these europeans knew they were europeans
+56:17 the africans knew they were african the asians knew they were asian all in the paradigm but these black folk
+56:25 they didn't know who they were they've been told they're from africa in public school all their lives
+56:33 so when they find out they're just being found here not brought here sort of a big issue
+56:40 that we gotta work out the race is found on the american continent
+56:49 in its islands by columbus vespucci pizarro cortez and others
+56:56 including penn and his troop of saints these races still exist in a century or
+57:04 two they may cease to be the american human animal what i'll tell you why what else do you got to call us
+57:13 animals right human animals right are we human are we an animal are you just saying that scientifically the animal and the human
+
+## Chapter 26: Indian Wars and Resistance (57:22)
+57:22 or all mammals you know what i'm saying like alright but look i'm just going to read it to you without this
+57:29 uh degradation the american human the american knock
+57:36 is one which seemingly cannot be domesticated cannot be civilized
+57:45 but then he's going to admit that they found kingdoms and civilization already popping off so what are you saying that
+57:54 to be civilized by you is to be brainwashed by you to be enslaved by you to be
+58:02 uh controlled completely mind body and soul by you right so in other words these nagas found here
+58:10 ain't taking ain't putting up with none of your bull crap right these nuggets here don't make good slaves because they just keep fighting so when we start
+58:19 looking at these american walls and we're gonna come right back into this oh boy because it's about to get real
+58:26 with that map we was just looking at tacoma say war 1811 right we're gonna
+58:33 bring this back into the typical new that we just saw all the way up to these barbers swan
+58:41 night wars chickamauga wars all this stuff these these weren't no slaves
+58:48 you was fighting these same people for two decades straight and continue to fight these same seminoles and creeks
+58:56 that were fighting with the kumsay and continue to fight the same seminoles and greeks that you were fighting with the cops say and the sheikah bhagavata it
+59:05 continued and continued and continued and continued when did you make a good slave this is what he's saying
+59:13 that the same shikamaga that made no deals that made no treaties with the hijack with all the other
+59:22 so-called cherokee or hebrews or confederacy of
+59:29 of uh you know moab uh edom uh amalek uh whoever man whoever man
+59:37 they would all classify themselves as cherokee or whatever you know they would all classify themselves as evil rule to
+59:45 an extent but these chicago were different they made no deals they may know
+59:52 treaties what are you saying robert knox that these humans
+59:59 animals not that these israelites could not be tamed
+1:00:08 so either they made deals and turn on each other but there were a group of them such as these shikamagua Sign in
+1:00:17 that would not make a deal with you so you went to war for 20 years straight plus call it 40 50 60 100 years because all
+1:00:26 this is the same chickamauga all the way up to the 1900s when you're finally getting into the philippines philippines and we're going
+
+## Chapter 27: Images of Filipino Nagas (1:00:34)
+1:00:34 to talk about this what the philippines look like because you just
+1:00:41 all you talking about is nagas man just research philippine
+1:00:50 negro comics or whatever they're gonna start showing all these naga babies being carried around these are filipino immigrants look how
+1:00:58 melanated these naga babies are so when they finally go to war with the philippines stereotyping filipino immigrants in
+1:01:06 california by melissa g flores in 2004 let's just let's just you know i'm gonna leave it for you you can do all this
+1:01:14 you know reading but sometimes a picture is worth a thousand words but not just look at it man drink my copper
+1:01:25 water that's a copper color nagashi look at this man
+1:01:35 look at this man you think it's an african baby no it's a philippine baby
+1:01:45 it's a philippine baby a confused uncle sam cradles a temper
+1:01:53 temperamental or he's just an angry filipino child let's get it bigger man
+1:02:03 can't make this stuff up confused uncle sam cradles a mad
+1:02:12 temperamental filipino child
+1:02:18 we got any more uh these filipino images navigating visions conference
+1:02:25 proceedings okay let's just let's get to it man where you at where you at
+1:02:32 let's get it bigger let's get it bigger
+1:02:42 look at this manga baby getting baptized he's mad that they trying to put another
+1:02:49 spirit in power in here got his locks all frailing out another night of baby
+1:02:57 the filipinos first bad is he bathing in that water
+1:03:05 are they over here dipping him in that he zeus in that hijack city
+1:03:24 the filipinos first bath oh you dirty boy
+1:03:34 i can't make this stuffer so you telling us that when they went to war against the filipino
+1:03:44 this is what they were going to war against more nappy-headed cons right
+1:03:56 damn and look at these filipino wars just as long as they was in
+
+## Chapter 28: Banana Wars and Colonialism (1:04:04)
+1:04:04 fighting the shikamaga they fought in the philippines the banana wars they called
+1:04:18 so now you see clearly this is still the same indian wars called philippines because they give you
+1:04:26 a different image of the filipino today a different image of the chinese today a different image of the japanese today a
+1:04:34 different image of the so-called mexican today a different image of all these countries man
+1:04:43 if the filipino look like this you best you best damn well damn well best know
+1:04:50 that all these islands were looking like this all these items were looking like this Sign in
+1:04:58 which is why you're the copper color races found here and which is why
+1:05:06 they went to war against you from the beginning all these banana wars are still against the philippines naga
+1:05:15 and mexico you think these mexicans didn't look like this
+1:05:24 the og meshi khans didn't look like this too they just were going against two separate groups of people
+1:05:32 at the same damn time mexico mexico mexico mexico philippine
+1:05:41 philippine philippines they didn't start talking about korean chinese into the
+1:05:48 40s world war ii that means world war one and all this is still about you whether they call you philippine
+1:05:58 mexico
+1:05:59 [Music]
+1:06:00 texas india all that is mexico right all the way back to the seminole creek
+1:06:07 all the way back to the cherokee india all the way back to the cold states war of 1812 which was
+1:06:15 you know what looks like israel's last true stand right here when they made deals
+1:06:23 treaties and tecumseh's own people he's trying to unite won't unite with him but is making more
+1:06:32 of these more treaties at the same damn time
+1:06:43 the same damn time they talent on themselves boss
+
+## Chapter 29: Tippecanoe and Tecumseh (1:06:52)
+1:06:52 the sultan muhammad iii in 1777 morocco formally recognized the united
+1:06:59 states by signing a treaty of peace and friendship in 1786 1786
+1:07:06 is right in the mix of the shika magua war
+1:07:15 that means some of these cherokee didn't want to fight against the high jack they wanted to unite with the hijack to take
+1:07:22 out those who weren't down for no treaties this is who we're talking about
+1:07:31 found here these americans this is who robert knox is talking about the races that still exist
+1:07:40 in a century or two they may cease to be because there's war all on their head bones he said in about a couple hundred years
+1:07:49 they might not even exist and here you are and here we are found here still here
+1:07:58 and we still exist but we couldn't be domesticated or
+1:08:05 civilized because we was fighting the whole damn time how you gonna be some slave when you've been fighting the whole damn time
+1:08:14 those are two different narrations that's two different narratives of the same story either you was a slave
+1:08:22 with some you know random slave revolts and that turner here and there or you were fighting the whole damn time
+1:08:30 and you were never a homeboy sleigh they couldn't make you no slay
+1:08:38 they couldn't tame a knock because of naga it's just gonna be a knock
+1:08:46 a dragon is gonna keep being a dragon and you name you one dragon that appreciates captivity
+1:08:54 you name me one dragon that appreciates captivity man love to skywalker man dropping on this ig
+
+## Chapter 30: The Green Dragon Symbol (1:09:02)
+1:09:02 hey make sure you over here because if they cut our youtube page we're gonna keep dropping right here too as we transition
+1:09:09 fully to four three two hey free phoenix man
+1:09:17 free fitness man they one dragon that appreciates being in captivity i know it ain't the homie phoenix man
+1:09:25 hey free phoenix man because we popping up let the sky walk with you katy and great
+1:09:33 dragon they claim not to know where the boston tea party is but now we dig in deep bartholomew
+1:09:42 gosnell recorded the first dragon funny how his map on slide six looks exactly like the acadian green dragons
+1:09:49 habitat or habit and look on the map acadia y'all need to get with the contra
+1:09:57 432 to drop and raise up the dragon knocking wisdom a moroccan skywalker got to drop scott walker 47
+1:10:06 got to drop because yeah i mean we have to revisit and pop off for phoenix in real time and
+1:10:14 pick up our investigation the first recorded account of the green dragon was 1602 when english explorer betholmu
+1:10:24 gosnold while mapping new england reported citing a large dragon species inhabiting many of the arbors it is
+1:10:32 understood that dragons have lived for millennia along the new england coastline of north america
+1:10:40 ranging as far north as newfoundland and as far south as the hudson river valley oh man the green dragon became the
+1:10:48 source of pride for early americans early americans early americans sounds a lot like the
+1:10:57 copper color race is found here boss who's the american
+1:11:05 so who's phoenix a source of pride for early americans
+1:11:14 and all they did hijack did was try to hijack this symbol that was already very important to you
+1:11:23 it was often used as a standard during the revolution for strength and independence
+1:11:28 [Music]
+1:11:30 bunker hill overlooking boston had at one time been inside of a dragon lair uh-oh benjamin franklin proposed that the
+1:11:38 great dragon become the national emblem but it lost out to the bald eagle
+1:11:48 it's a lot going on with this green dragon tavr man we gonna jump into it my bro sky walker man because we know
+
+## Chapter 31: Dragon Symbolism and Prophecy (1:11:57)
+1:11:57 that phineas is the only great dragon alive in captivity in america if they got him over there for trial
+1:12:06 new york city they build a new dragon enclosure use the templeton dragon fun now trade
+1:12:13 it as tdf to fund it it's all right in your
+1:12:20 facebook yeah we gotta dig deeper on the boston tea party phoenix's nesting grounds
+1:12:30 and yeah you see acadia allah so he you know he knew these were the
+1:12:38 nesting grounds of the dracon this particular you know drakan this particular dragon we just say free phineas the last great
+1:12:47 american drag but it goes even deeper don't it i mean don't it they love the skywalker doing great work
+1:12:54 man we appreciate you bro i mean we can't make this stuff up wow
+1:13:02 wow this is why you couldn't be domesticated because you was popping off with your dragons but knocking and they take the dragon down they have
+1:13:10 to take you down to take you down they had to take the dragon down vice versa the dragons were still popping off even Sign in while nag was in
+1:13:18 captivity dragons were burning down these castles given the hijack hail they were scared to death of these dragons watch that movie rain and fire and
+1:13:27 you'll see what the future prophecies are let the dragons rise
+1:13:35 just like darwin rises huh just like darwin's being raised up huh
+1:13:44 and david their king whom i will raise up after they serve hawaii or keep the cold
+1:13:53 then you get your king then you get your prester
+1:14:02 so we got a lot out this raises a man i like this part
+
+## Chapter 32: Regional Distinctiveness (1:14:11)
+1:14:11 when brought within the saxon house and pale he becomes consumptive in parishes he is the man of the woods differing from
+1:14:19 all other men as the apes of this continent differ essentially from those of the old world quote unquote
+1:14:28 as we term the european african and asiatic continents but not to the same extent for their exist
+1:14:36 and so far as i know no remarkable or specific differences between them and us for the apes of the new
+1:14:44 continent have an additional tooth distinguishing them from the old world and the structure of the eye is essentially different i allude more
+1:14:52 especially to the race known by the name of red or copper color indians
+1:15:01 extending as it would see from node from nuke nutka sound and the borders of the arctic circle to
+1:15:09 the rock bound shores of the land of fire slow down
+1:15:18 robber knox you're saying a lot robert knox you say from nuke
+1:15:25 nuke sound and the borders of the arctic now when do you ever hear about nagas in
+1:15:33 the arctic unless we're now talking about worlds beyond the poles and nagaville across the plains right
+1:15:43 because they would have it science would tell us that anybody around the arctic must be blonde hair blue eye or you know have
+1:15:52 less melanation to him but what is he saying let's keep going that these nagas stretch from his arctic
+1:16:02 to the rock bound shores of the land of fire come on my nugget have we heard about this land of fire before
+
+## Chapter 33: Terra de Fuego (1:16:10)
+1:16:10 this is preston john 83 we powered off have we heard about this land of fire yeah see
+1:16:19 what he's saying is over here this would be what they call the new world which he said is very old right
+1:16:27 which is why it says india superior right so
+1:16:35 florida china indie superior cafe cathedral mexico manager this is the whole world tango
+1:16:42 where the battle of genghis khan and preston china is going down that it's all right here south america
+1:16:51 and then you have what terra de fuego
+1:16:54 [Music]
+1:16:56 land of fire is antarctica
+1:17:06 they're talking about the arctic circle right the circle is antarctica because antarctica is not just a little land Sign in
+1:17:14 connecting to south america but antarctica is a circular circular boundary
+1:17:22 so they nickname it the arctic circle connor are we seeing clearly monogamous
+1:17:29 we're just getting started so he's saying that these red copper color nagas extending as it would seem
+1:17:37 from nuclear sound to the borders of the arctic circle to the round up to the rock bound shores
+1:17:46 of the land of fire including probably all of west indian islands and the tribes of brazil and the
+1:17:54 carobs and again love to andre defect
+1:18:01 it's a map from 1575 and right here you can look at it man
+1:18:16 south america
+1:18:32 see if i can move this thing out the way there we go let's back it up
+
+## Chapter 34: Patagonia and Giants (1:18:42)
+1:18:42 south america right and right here you got patagona region
+1:18:49 of the giants and just like that other map with india
+1:18:56 superior this is connecting right connecting to antarctica the land of fire and as you
+1:19:04 see this big fire popping off and a group of these nagas dancing around the fire
+1:19:10 monaka do you see any ice in 1575
+1:19:18 so we talked before about this great american freeze-over that happened when they crossed over there their boundary into
+1:19:25 our world and slaughtered so many nagas you know what i'm saying that it caused a freeze over
+1:19:36 i mean is that when this ice appeared even on the perry reese map no ice no cap on antarctica's chest bone right
+1:19:45 no cap on antarctica's chest bump right dog is just popping off animals trees
+1:19:52 it's all happening fire somebody blowing the horn over here man patagonia
+1:20:01 region is popping off right okay okay
+1:20:08 all right land of fire right terry de fuego right
+1:20:17 so from 1577 or 1548 walt or wild card tape and tyler mayes or gossipy
+1:20:25 1548 ain't no ice man on antarctica man
+1:20:37 so we're talking about copper color red copper color nagas stretching from the arctic circle to the land of
+1:20:45 fire all the way through west india let's go at the extremities of this long and
+1:20:51 singularly shaped continent it seems to me that two other races which may be termed polar arctic exists
+1:21:00 to the north we are certain that the eskimo differs essentially from the red indian and in the south it is probable that the
+1:21:10 miserable dark colored population so they're so blighty black i
+
+## Chapter 35: Dark Races in Polar Regions (1:21:18)
+1:21:18 am wondering on the outskirts of the land of fire oh
+1:21:24 [Music]
+1:21:26 let me get my teeth man let me let me in my teeth so you're telling me
+1:21:35 that on the outskirts of the land of fire Sign in
+1:21:55 on the outskirts of the land of fire you got a leggetty black race
+1:22:02 they call a miserably dark color so you see the clear you know
+1:22:10 hatred this author has you know what i'm saying for our people but he's letting you know that on the
+1:22:18 outskirts of this arctic circle this land of fire this terra de fuego
+1:22:27 or more nagas now we would think these noggins would be in mississippi somewhere
+1:22:35 but in the outskirts of this land of fire or this charity fuego right
+1:22:47 let's take our time are not red indies but a race
+1:22:55 analogous to the australia you know i mean like the aborigines right
+1:23:03 and to the former inhabitants of van diemen's land oh was that some type of devil and
+1:23:11 we got to look at vandeman's land because i want to see what he talked about polar or arctic races of men
+1:23:19 color so these polar arctic races of men are dark in color or swarthy
+1:23:27 peculiar now why would these dark people
+1:23:36 be way in the polar arctic regions and he wants to know the same thing he says i speak particularly of the eskimo
+1:23:45 thus in america the race is darkened as we approach the poles whoa
+1:23:52 body bag for the illusion when i go are you counting the body bags we're just
+1:24:00 over here right now but are you counting the body bags
+1:24:08 so the eskimos are black right but these eskimos today are not right i'm just saying black so
+1:24:17 you know we talk about i got to break the spells somehow black people are in the polar regions
+1:24:26 black people are in the arctic black people are the eskimos right and then the more red
+1:24:34 you know red copper you know or you know a little less melanated that they're finding everywhere but they're saying it
+1:24:42 gets darker as you get to the polls man that doesn't make sense it should be colder you should get lighter he's
+1:24:50 telling you the opposite of what they're telling us today in our science the race is darkened as we approach the
+1:24:58 poles the race is darkened as we approach the poles
+1:25:07 i speak particularly of the eskimo thus in america the race is darkened as we approach the
+1:25:16 poles the eternal snows which ought to have whiten them
+
+## Chapter 36: Civilization and Empire (1:25:25)
+1:25:25 according to the theorists from hippocrates to barton smith have failed
+1:25:32 to bleach them because these nagas get darker
+1:25:39 as we get closer to the outer circles which means one thing
+1:25:48 that naga view is popping off beyond the polls and to me this is our first
+1:25:56 you know circumstantial evidence according to this author robert knox that yeah
+1:26:05 just as we theorized and just as we imagine the worlds beyond a poles beyond the ice
+1:26:13 must be teeming with more nagas like us because
+1:26:19 according to robert knox thus in america the racing the races
+1:26:28 darken as we approach the poles wow you never thought you never saw that Sign in
+1:26:37 coming this historian is breaking it down right
+1:26:45 that this eternal snow of this arctic regions and antarctic regions so-called
+1:26:53 ought to have made them white but uh apparently
+1:27:00 it's failed to bleach them yeah
+1:27:10 yeah let me first speak of the red indian next of the two other races that is if the southern one be a distinct race
+1:27:18 which has not yet been proved so they're all the same family when the european race is within the
+1:27:26 well-authenticated historic period discovered america they found in his tropical portions organized kingdoms in him but i thought
+1:27:35 we were savages i thought we were human animals boss
+1:27:42 but apparently when these european races found these copper color nagas
+1:27:50 in america especially in its tropical portions
+1:27:58 in the paradise paradisical portions they had organized kingdoms organized
+1:28:07 empires when we talking any uh
+1:28:22 we start talking anya and it says regnum
+
+## Chapter 37: Anion and Anti-History (1:28:29)
+1:28:29 and we connected with the non-bin david who's the son
+1:28:36 of the president that's riding the cold
+1:28:43 on this timeline in 770 ana who they call a
+1:28:50 jewish leader and a knight who's having beef with some of his brothers during this
+1:28:57 babylonian exile as these sons of david have notably done fighting amongst each other
+1:29:06 who's going to be the xlr who's going to be the leader and on or are we just talking
+1:29:14 you know anyhow right in this kingdom which is right at the same place
+1:29:23 that the prestige kingdom was shown on the british museum
+1:29:30 in the 1500s
+1:29:39 the exact area of america right south america north america right
+1:29:47 mexico mexico india superior again
+1:29:54 preston john right where
+1:30:01 antioch is popping up
+1:30:11 right over corvair wow
+1:30:20 and we got that this corvair is also spelled with the k h e e v i r a
+
+## Chapter 38: Preserving the Narrative (1:30:27)
+1:30:27 key vera in that cage
+1:31:33 wow hey as they try to
+1:31:41 try their best to hijack man we just keep this water
+1:31:44 [Music] Sign in
+1:32:10 any uh
+
+## Chapter 39: Savage Narratives Refuted (1:32:38)
+1:32:38 wow
+1:33:12 so these nagas get darker
+1:33:14 [Music]
+1:33:15 as we approach the poles they darken when the european race is within the
+1:33:24 well authenticated historical period discovered in america they found in its tropical portions organized kingdoms
+1:33:32 empires anya prestigious arts tolerably advanced
+1:33:41 in an appearance of domestic domesticity
+1:33:46 [Music]
+1:33:48 so they were already civilized had domestic flow they just didn't get re-domesticated
+1:33:55 because when you rolled up all these noggies they fought back and they kept fighting back
+1:34:03 and they kept fighting back and they kept fighting back to this day
+1:34:18 then in the dense woods of south america the indians still roamed about a naked savage and in the woods of north america
+1:34:26 northern america they still found the red man as savage though with somewhat peculiar institutions man hijack city don't know
+1:34:34 what they talk they were probably all of one race the bato kudo and the patagonian now then we just see
+1:34:44 this name patagonian popping up right
+1:34:52 right in this uh andre the bad man 1575 at the bottom of south america
+1:34:59 connecting with the land of fire you know i mean where it's all happening
+1:35:13 patagonia connecting with this land of fire where it's all happening there where there's no cap on there's no ice
+
+## Chapter 40: Ice Wall and Gateways (1:35:20)
+1:35:20 my night so where did all his eyes come
+1:35:33 you know this pantagonia also reminds me of man let's see we have that uh pterosaur map
+1:35:46 let me take this pterosaur
+1:35:59 love to the oc seku who dropped this great taurus song to tarzan that means holy
+1:36:08 land and now they talking about these arctic nagas you know we might as well talk holy land right
+1:36:19 we gotta ask ourselves why are they calling this land right here we go again with this
+1:36:26 panagonia except they go patagoni's right in south america
+1:36:40 and underneath patagonia's in that same way that we just saw
+1:36:47 antarctica connecting look how detailed they're mapping out antarctica when they're saying that these nagas get darker
+1:36:55 the further they go out where the climate is cold and it should be white according to science
+1:37:02 but look at tara sanctuary over here chilling so somehow according to this map
+1:37:10 love to sakai saku as you get closer to this ice wall Sign in
+1:37:20 you can see the gateways to get that extend all the way through
+1:37:28 to get out you know to other land masses these pantagonies nagas
+1:37:36 seem to be guarding that in this lake of fire these rocky mounds seem to be all popping off this
+1:37:45 pamphlet this pamphlet look at all these virginia like
+
+## Chapter 41: The Controversy of Origins (1:37:54)
+1:37:54 virginia varlana who are these noggies and all these
+1:38:02 places that they're mapping out and why do you think it's just all ice today why do they tell us all ice
+1:38:10 and is there a crack in the ice are these ways that you can take to get
+1:38:18 to more worlds beyond so when they be bringing like i'm not bringing it they bringing up patagonia they're bringing up the pantagonies man
+1:38:27 they're bringing up these noggins they get darker as they get into the arctic circle right the lake of fire the land
+1:38:35 of fire right yeah man we're talking taurus sunk the holy land right
+1:38:44 new world i don't think so see over here you got this direct connection with these gateways
+1:38:51 that you might not have over here so you can't come over here saying you know where these knocks is from with all this gateway connectivity
+1:39:00 that's just asinine man that's hijack city
+1:39:10 yeah last part we'll get from this races of man is
+1:39:27 but it may but be as it may i must decline entering into any controversy with those who derive from
+
+## Chapter 42: Asia as America (1:39:36)
+1:39:36 derive them from the welsh or the danes or the mongols so here we go it's wide open we need to research because it's wide
+1:39:45 open right it's wide open they trying to figure out if you're all
+1:39:54 one race they're trying to figure out where you came from the mexican the peruvian and the red indian the caribbean the flat-headed
+1:40:02 indian of the oregon i say this however with hesitation ready to be
+1:40:09 put right on a point respecting which i have had so few opportunities
+1:40:16 for observation so he don't know nothing right but be as it may i must decline entering any controversy
+1:40:25 with those who derive them these nagas from the welsh well we've talked about that connection in the forbidden
+1:40:33 histories of america booked by daniel lowe the danes like to watha de dani
+1:40:42 or the mongols which means the great ones or the asiatics
+1:40:49 manager where's asia does
+1:40:56 north america exist it's a fundamental question
+1:41:04 i think it's one we should all be asking if we're serious about this recon
+1:41:12 looking at these maps orontius finds math 15 31 south america
+1:41:21 cafe
+1:41:22 [Music] Sign in
+1:41:24 florida
+1:41:24 [Music]
+1:41:26 asia
+1:41:27 [Music]
+1:41:30 so you can't talk asian without talking america see because north america is asian according to this horizontal map
+1:41:39 north america is asia according to the carton marine and novella tavola map
+1:41:46 where you got south america going right into china c-h-i-n-e chinese china
+1:41:54 grant or terry mexico uh-oh but yeah there's no north america you just got asian
+1:42:02 asian right a la carte de novo tomasso 1620
+1:42:11 says the same damn thing south america connects directly to india superior tango cafe
+1:42:21 india china mexico florida right there is no north america but
+1:42:29 it's just asia so they are
+
+## Chapter 43: Prester John and India Superior (1:42:39)
+1:42:39 you know all these people these mongols are these asiatics because asia is american and the mongol
+1:42:47 means great and these mongols you know are connected with these great ones or
+1:42:54 hebrews or israelites or even from the ten tribes uh-oh
+1:43:02 of israel headed by prester john
+1:43:14 so they don't know if you come from the wells to danes the mongols the asiatics or the lost tribes of israel
+1:43:22 headed by the priest king president john
+1:43:32 presta john indian superior
+1:43:39 president john's in asia same spot
+1:43:46 talked about the ganges being connected to the rivers of paradise the conquer river
+1:43:54 yeah the con car india superior cafe indian superior cafe
+1:44:10 you can be a superior cathay prester child headed
+1:44:19 bye preston john asia
+1:44:29 mangos mangoes
+1:44:46 we see clearly the further you get out the darker these nagas get huh
+1:44:54 right here is asia is indian superior the home of the president but they're not putting it all together they think it got to be this or that
+1:45:03 when this is that and this is that
+1:45:12 very interesting stuff here about this presta john legend and sources book ty battle made a complete pdf copy for
+1:45:21 it not gonna get it have to drop the library you can get it you know just click on book drop click on these links you can download it
+1:45:30 straight up like we already did you got it on your presta packs you popping off look out for presta pack two
+1:45:38 get it out the drop shop pre-order get all the drop right now it will contain preston john 62 all the way to this one right here Sign in
+
+## Chapter 44: Chronology and King David (1:45:47)
+1:45:47 83 and then look out for preston three but we're gonna keep the links going keep preserving the links and keep our time capsules flowing
+1:45:55 allow uh and while you're in the drop shot get your reconstruction pack in my pack and keep popping off man
+1:46:03 for the cons making tribal music let's jump into this letter by john keys davitry and then we're going to get back
+1:46:12 on that uh migration israel uh ishmael migration map left to the bro informing minister
+1:46:21 informant man so it's all happening right now so much great information coming in from so many
+1:46:29 you know great cons man making great recon and uh we don't catch everything but you
+1:46:37 know we do try to support and you know i'm saying lead you to the water of all the nagas drop and drop so you know look out for us man this is
+1:46:44 what 42 is all about bringing the drop together as we bring the tribe together now this map or you know this uh source
+1:46:54 work right here is from 1221 dated april 18 12 21 jockey's day victory
+1:47:02 and then you know they're going to go into king david and just keep all that great drop by robert knox as we
+1:47:09 look into this and you know make a you know great uh connection here man uh with this more and more
+1:47:18 more and more warm we're also going to bring in some chronology real soon man we just you know got a lot to talk about and we
+1:47:25 surfing away this letter written from egypt details jockey's state of mind about the stories that were
+1:47:34 being broadly circulated about king david in short he believed them according to jacquise the muslim enemy did too
+1:47:42 and in fear sent letters of entreaty to make peace with the crusaders which they refused
+1:47:52 king david so they always try to
+1:47:55 [Music]
+1:47:57 you know make terms of peace with each other to fight against who king david about to see how this connects
+1:48:05 with chronology surfed away king david was for jockeys the ultimate destroyer coming
+1:48:13 to help the crusaders vanquish islam forever so king david is the anti
+1:48:22 there anointed anti there christ right but he's also the anti
+1:48:29 muslim anointed right he's he's anti anybody outside of hawaii king david only serves the creator king
+
+## Chapter 45: Crusaders and Prester John (1:48:37)
+1:48:37 david keeps the cold no power before his power right so he's against all these hijacks
+1:48:44 all these doctrines but it's taking place more recent than these 700 bcs when you realize they added 1800 years
+1:48:53 they added a thousand years they added 300 years they made numerous chronological time shifts according to
+1:49:00 anatoly for the manko let's get it so king david
+1:49:08 was the destroyer okay you manage to them are destroyers of
+1:49:16 their hijack so they want to become your destroyer they want to be confederate against you
+1:49:25 king david was coming to vanquish islam according to jack keith
+1:49:33 and of course there's zeus but we're about to get it his discovery in egypt of two prophecies
+1:49:44 for telling the end of islam seemed to confirm this we dug on the dijon get the dijon drop Sign in
+1:49:52 get them preston john's man get that presta pack all right so the jaw drop you know referring to this
+1:50:01 destroyer coming and all this all that is related to king david their antichrist in christianity is king
+1:50:09 david king david the hebrew khan is the anti-therapy
+1:50:17 at the end of the letter john keys mentions that they had been waiting for several months for further word from king david but had heard nothing
+1:50:26 jacquies and his fellow crusaders were however waiting patiently and hopefully this delay of several months was a major factor in the failure of the fifth
+1:50:34 crusade all this was about these black people man this black man this black king right
+1:50:43 but not all this is about the copper color americans the crusades was about nagas just like
+1:50:51 their wars were about nagas from philippine to mexico it also seems likely that jacques
+1:51:00 preached to the crusaders that preston john's arrival was imminent so these christians try to
+
+## Chapter 46: Saracens and David (1:51:08)
+1:51:08 uh recruit president to help them fight against islam and islam is trying to make treaties because they need some help because of
+1:51:16 this foretelling of this destroyer king david or the dijon
+1:51:26 let's get it from here so when we held four forts in egypt
+1:51:37 namely dementia demieta thomas tor ronum
+1:51:44 in the sand in the castle of batuvan on the most large lake with our situation always getting better the
+1:51:52 condition of our enemies taking a turn for the worst especially since the saracens were having quarrels and battles amongst themselves
+1:52:00 i told you we're gonna bring it into the more and more war because you know what a saracens head looks like huh
+1:52:10 yeah you see this naga here this copperhead copper color curly hair nugget
+1:52:18 they call this the serious write the word sarasota right a saracens hey
+1:52:26 are we talking arab tribes well we're talking to more and more war
+1:52:33 who's on the other side of that the lost tribes of israel identity right so this saracen here
+1:52:41 is you so they say these saracens are at war they're talking about the royals are at war
+1:52:55 the saracens were having quarrels in the battle amongst themselves so they trying to get in where they fit in because you're at war
+1:53:03 with each other the king of damascus cora dean who had besieged the castle of the pilgrims withdrew with
+1:53:12 great confusion many of his men haven't been killed but his brother called sarah uh-oh hearing that dragon i mean hearing that
+1:53:21 david because seraph is the bernie was right but let's go hearing that david
+
+## Chapter 47: David as Hammer (1:53:28)
+1:53:28 king of the indians man whoa so they're calling david the king of the indians in the 1200s
+1:53:37 had invaded his land and was compelled to return from our parts along with his army but this king david the most
+1:53:45 powerful man in the night who's the knights who's the knights the saracen
+1:53:54 hey who's the knights who's the royals you Sign in
+1:54:01 i said i said you so they're in the land of the preston
+1:54:09 encompassing these nights right with this king david as powerful
+1:54:18 powerful man most powerful men and the knights strenuous in arms fiery in nature
+1:54:26 and most victorious in battle room hawaii aroused in our times
+1:54:32 to be the hammer of the pagans king david is the hammer of the pagans
+1:54:43 exterminator of the pestilent chilled traditions detestable laws of faithless
+1:54:50 mohammed so you notice the land of the preston
+1:55:02 right like we got on the british museum man
+1:55:14 this is america 15 30.
+1:55:19 and that this look just look at the location of preston john andy's superior now i say we're going to get to this i
+1:55:27 just want to show you a quick a quick tip you know a quick tip
+1:55:47 love to minister minister informant lake michigan chicago right indianapolis
+1:55:55 holy mountain of harmonix this is the tribe of ishmael migration
+1:56:02 and look at the dates right 1785 to 1905 1785
+1:56:14 yeah they're migrating while you're at war while
+1:56:20 you're fighting these hijacks they're migrating right
+1:56:29 ishmael's popping off and under this mountain of harmonix they have my hobbit right
+1:56:38 and it's the same muhammad that we're reading about that king david
+1:56:45 king of the indians victorious in all these battles
+1:56:53 [Music]
+
+## Chapter 48: The Mecca Connection (1:56:54)
+1:56:54 he's the hammer of the pace exterminator
+1:57:01 of the faithless mohammed he is the man whom the common people
+1:57:07 call president john and you telling me that the common people calling preston
+1:57:16 john he's right here on the map in the same place because this is america as muhammad
+1:57:25 right so you see that there's a more and more war going on
+1:57:31 why presta is over here exterminating these pagans this bail right all these
+1:57:40 false gods you got mecca over here near indianapolis right
+1:57:48 and you got tippecanoe popping off and i told you about that ganja or that
+1:57:55 right because the g's and k's are interchangeable and you see where asia
+1:58:05 and florida and cathay and over here you got the ganges which is the kankka
+1:58:14 and what does it got to do with the kankakee river near morocco in america
+1:58:21 under chicago right and what's this typical new x marks the spy business about i mean for some
+1:58:29 reason they got a tip of canoe and a big x in the middle right
+1:58:40 and x just like you got on your shield right these sarah says having war with each other Sign in
+1:58:48 tip a canoe i mean i really
+1:59:00 we really can't make this stuff up battle of typical new 18 11.
+1:59:17 1811 battle a typical new conflict between the confederacy of native warriors led by tacomse
+1:59:31 so we talked about preston to comb say his leading is a priest king he's also a prester
+1:59:39 he's fighting all hijacks that are making treaties you know he's fighting those other tribes right that are confederate
+1:59:47 against israel they have on their map typical who are x marks the spy
+1:59:55 and they've claimed morocco on top of it right and a holy mountain of harmonics but not
+2:00:06 and mecca tippecanoe
+2:00:16 we're there now migrate 1785
+2:00:26 right on top of the head bone of the chickamauga led by dragon canoe and to come say
+2:00:35 which culminates in the dakota war in 1811 all the way through 1812 1813 and beyond
+2:00:44 he's fighting at the battle of tippecanoe against these other moors and hijacks under the treaty
+
+## Chapter 49: Ishmael's Migration (2:00:52)
+2:00:52 called united states corporation 1811 typically
+2:01:00 while they're migrating at the same time as these wars on your head bonus popping off
+2:01:08 right around mother sucking tippecanoe
+2:01:17 so while you're fighting your last stand they just migrating man mort's moore science temple that pin
+2:01:26 broke small old african tap they're just setting up science temples don't mind us boss we know you're at war
+2:01:34 but we made treaties morocco formerly recognized the united
+2:01:43 states by signing a treaty of peace and friendship 1786 while they're migrating right they made treaties
+2:01:50 a document that remains the longest unbroken relationship in u.s history because they would never break from the pharaoh with
+2:01:58 permission of the pharaoh they migrate with permission from the pharaoh they migrate through
+2:02:05 northwest africa southwest africa a maxim with permission of egypt
+2:02:16 confederacy talking to more and more whoa which means we must be talking psalms 83
+2:02:25 mana no matter how many times we get this
+2:02:34 it still cuts like the very first time when you see
+2:02:42 the extent the hijacks gone to steal everything you are to steal you
+2:02:51 to replace you with phantoms and duplication iconic clasp
+2:03:06 you know what i'm talking about sangritanism said
+2:03:12 cretinism what does it mean to be syncretic man
+2:03:19 let's get it like that
+2:03:29 syncretism there we go hey man i'm trying man trying boss
+2:03:38 the amalgamation or attempted amalgamation of different religions cultures are schools of thought they're trying to bring Sign in it all into one thing
+2:03:45 same thing they're trying to do today with these doctrines christianity islam is now one trying to bring it all that to what the
+
+## Chapter 50: Syncretism and False Doctrines (2:03:52)
+2:03:52 sin criticism is the combining of different beliefs or idols or pagans right
+2:03:59 paganism syncretinism involves emerging or assimilation of several
+2:04:05 originally discrete traditions or powers especially in the theology and mythology
+2:04:12 theology means their godhood and mythology of religion or
+2:04:19 their own pagan you know mythos thus asserting an underlining unity and allowing for an inclusive approach
+2:04:26 to other faiths to open doors they bring it all together to make it more uh
+2:04:33 approachable right so that the pagan can be a peggy
+2:04:50 so now uh with their treaties
+2:04:57 where's the preston where's israel where's hasherah
+2:05:10 it's all about ham and kushner we're shim the tribe of ishmael had an exuberant
+2:05:20 uh musical tradition all its own and produced many gifted musicians well gold ishmael
+2:05:29 y'all go man y'all pop off man cause it seems like while you're doing all this musicianship
+2:05:36 we're popping off for survival psalms 83 the tents of edom
+2:05:44 the ishmael lights whoa we just body we just barely flopped into that body bag
+2:05:54 then they just tell us about this ishmael migration and we read it and we reading about the
+2:06:04 tribe of ishmael and their exuberant tradition of music psalms 83
+2:06:14 verse 3 for low your enemies hawaii your enemies are in an uproar and they that hate you have
+2:06:22 lifted up their head to hate hawaii means they they don't care about the code they don't care about the frequency they ain't listening
+2:06:30 they hold crafty converse against your people and take counsel against your treasured
+2:06:38 ones they have said come and let us cut them off from being a nation
+2:06:46 let's start our migration that the name of israel may be no more in remembrance for they have consulted
+
+## Chapter 51: Psalms 83 and Confederacy (2:06:54)
+2:06:54 together with one consent against you do they make a covenant the tense of edom
+2:07:02 and the ishmaelites and moab and the hagrix hag rights
+2:07:10 cabal amman malik felicia tyree assyrian
+2:07:18 they have been an arm to the children of life which means that it's all popping off out of our own cousins right because
+2:07:25 they're hebrews right they're they're from eber they're from you know they're popping off from
+2:07:34 abraham but you know a lot wasn't satisfied with his lot
+2:07:50 through an act of incest with his own daughter's forms this moab and a ma
+2:08:00 they don't got the vibration you know what i'm saying coming out of this frequency of
+2:08:07 from jacob through isaac from abraham Sign in
+2:08:16 so they joined with all the high jacks including ishmael to make a covenant
+2:08:24 to make a consultant consent they consulted together
+2:08:32 so that you israel may be no more in remembrance
+2:08:41 that you will be cut off from being a nation
+2:08:48 because you are the treasured ones what does it say in the book of amos
+2:08:53 [Music]
+2:08:57 chapter three allah
+2:09:06 it's a while i have treasure once as it says in psalms 83.
+
+## Chapter 52: The Treasured Ones (2:09:12)
+2:09:12 i mean to be attracting one of hawaii means that you're going to get that baroque but you also get that work if you don't listen because you got so much baroque you know
+2:09:21 what i mean so hear the word that hawaii has spoken against you oh children of israel against the whole
+2:09:30 family which i brought about the land of bondage egypt saying you
+2:09:37 only have i know of all the families of the earth plane
+2:09:47 this is why they ate chumanage this is why they confederate against you malaga because they never knew the creator my
+2:09:54 naga they only knew that you had a special relationship with hawaii so they mimicked you
+2:10:02 created their own powers and idols fell for anything made deals with the devil with
+2:10:11 with the absolute worst of the worst frequencies so that they can overtake you
+2:10:20 because hawaii only knew you you only have i known of all the
+2:10:27 families of the earth therefore i will visit upon you all your iniquities because i'm your
+2:10:36 father i'm your mama i'm going to discipline my children
+2:10:46 you don't you don't go around disciplining anybody's child you you take care of your children right
+2:10:54 it's not for you to discipline nobody else's child right so i said so i'm gonna
+2:11:02 visit your iniquities not theirs they'll pop off for a time but
+2:11:09 you are forever so i'm gonna make you fall back and get this work until you realize i created you your frequency
+2:11:16 i molded and framed and shaped you tribes to be forever
+2:11:23 will two walk together except they agree
+2:11:32 well because uh
+
+## Chapter 53: Historical Duplications (2:11:40)
+2:11:40 we couldn't walk together because we failed to agree with our creator as treasurer was
+2:11:48 we were cut off from being a nation and israel is no more remember
+2:11:59 it's not the fault of edom it's not the fault of ishmael manager or moab you
+2:12:07 only has hawaii known of all the families of you
+2:12:15 so our iniquities are on us for not listening to whom much is giving much is you know
+2:12:24 expected right more power more responsibility we didn't agree Sign in
+2:12:33 and because we only are hawaii's children we only got that work work
+2:12:42 and the whole world has suffered but you got that work work you know what i'm saying
+2:12:49 this is what's happening
+2:13:00 let's get it from here back to preston john legends sources how we doing on time i'm nothing because you know i know we'd be flowing in the
+2:13:08 presta investigation you know the press the hour it ends up being pressed to ours man but
+2:13:16 we surfing away let's go so hearing that david king of the indians
+2:13:24 of indian superior right had invaded his land whose led come on
+2:13:32 hijacks want to call it their land right compelled to return from our parts along with his army but this king david the
+2:13:40 most powerful man in the night strenuous in arms fiery and nature most victorious in battle
+2:13:48 over a while rouse and our times to be the hammer of the pagans exterminator of the pestilential
+
+## Chapter 54: King David as President John (2:13:55)
+2:13:55 tradition and law of the faithless mob he is the man whom the common people
+2:14:04 call press to john also he was the smallest of his brothers as we have read of david the prophet
+2:14:11 the holy king of israel i'm not putting this together
+2:14:18 they're comparing this king david in the 13th century with the king david
+2:14:24 in the bcs right but we're going to get chronology to put it together and say that this ain't crazy because they added
+2:14:33 1800 years to your time a thousand years 300 years those are the three major
+2:14:41 chronological time shifts so check it something in the bcs in the 700s
+2:14:48 plus 1800 years brings you right back to the 1200s eleven hundreds twelve hundreds third
+2:14:58 come on man so let's get it let's put humpty dumpty back together again la why
+2:15:07 this king of israel was placed before all and crowned as king by divine inspiration but oh
+2:15:15 how hawaii has marvelously pushed him forward these days and amplified his acts
+2:15:24 directing his steps and subjecting to his dominion countless peoples races
+2:15:31 tribes and languages are under the dominion of prestige
+2:15:41 as will be known from the copy of the following track with which we manage as well as we are able to translate from arabic into latin
+2:15:51 through trustworthy translators excerpts from the history of the deeds of david king
+2:15:59 of the indians who was called president john by the common people
+
+## Chapter 55: The Remnant's Return (2:16:09)
+2:16:09 david is president john which is why we are seeking
+2:16:19 because you only of all the famous of the entire earth playing that's a y
+2:16:28 taught this code personally so when israel returns hosea 3
+2:16:37 and seeks the creator and david their king kondawe
+2:16:45 this is the culmination of the return of the khan man Sign in
+2:16:53 that you went all these days many days without
+2:17:02 okay without a car
+2:17:22 we got so much drive you know to really start uh connecting man and
+2:17:32 we're paying close attention to these treaties not to cause no
+2:17:39 hatred towards our brothers but to see clearly so that they see clearly
+2:17:47 because you're not following them they're following you and the nervousness they feel when you
+2:17:55 pop off is warranty because they made treaties on the top
+2:18:03 of your priest kings and queens because please believe your queens were
+2:18:10 fighting side by side 1811
+2:18:17 to comb say what has it got to do with the bcs
+
+## Chapter 56: Chronology Manipulation (2:18:24)
+2:18:24 what's got to do with the 1200s let's let's talk chronology let's talk right now this is a good time
+2:18:32 to talk about these chronological top shifts jumping into
+2:18:40 [Music]
+2:18:46 history fiction or science chronology the first book from pharmaco
+2:18:56 you know we're on page 271 of the pdf click the links below get the drop now let me get this bigger but on this page
+2:19:05 you can see these comparisons of timelines you got the holy roman empire
+2:19:12 in the 10th to 13th century a.d being compared with the holy roman empire in the first century bc the third
+2:19:20 century a.d now that's a difference of it says 1053 years and again specifically
+2:19:29 this researcher of chronology in russia he's comparing these three
+2:19:36 major chronological touches whether he's talking uh 1778 years
+2:19:43 1053 years and 333 years now it varies in between all that but those are the
+2:19:50 major chronological timeshifts and then he's comparing the holy roman empire from the 10th
+2:19:58 10th to 13th century a.d to the kingdom of judah in the last 395
+2:20:06 years now what do we take from this based on the astrological data and
+2:20:15 everything he's using to find the phantoms and duplicates his theory based on chronology and putting it back
+2:20:23 together what scholar batavius did so much to destroy
+2:20:32 the holy roman empire in the 1200s
+2:20:39 1100s would be comparably the same as what's going on in their first bc
+2:20:48 third century but which one is the phantom and which one is the duplication
+2:20:55 and according to fermanco it's all happening much more recent after the 900s
+2:21:02 after the 900s and we talked about the difference
+2:21:12 between these roman empires before because the roman empire maybe in the 1200s ain't the same as what we're reading about
+
+## Chapter 57: Phantom Roman Empires (2:21:20)
+2:21:20 you know these other later hijacked time periods but a lot of these names sound very familiar we've talked about this presta
+2:21:28 investigation frederick the first and all those that were being involved in these presta john letters otto of friesland right here you got out of the
+2:21:36 gray and all the other autos like i said i'm getting bigger
+2:21:45 but if the holy roman empire in the tent is the 13th century it's been compared to this first bc and a
+2:21:53 10 53 year time shift gap a thousand years being added then there's a comparison with the
+2:22:02 kingdom of judah you gotta say look at i mean you see
+2:22:09 just based on the reigns of these kings and these kingdoms very similar patterns and is it possible
+2:22:18 these remini remember the remind just means pomegranate which means connected to the promised land these romans are
+2:22:26 still in the title of the promised land that the original roman or the ramadi
+2:22:34 is the exact same as we talked when we talked judah or israel
+2:22:43 i know but this ramadi got hijacked into what they call the roman empire
+2:22:51 you know in later later historical terms could
+2:22:58 the original romani or roman empire be the exact same as what we're reading about in biblical times
+2:23:05 with different titles different places so-called
+2:23:12 but really the same history being hidden by the later you know cartographers or
+2:23:19 chronographers you know uh people dealing with the timelines gallagher and the hypotenuse and then
+2:23:27 and what does it mean now when we talk about knights and the forbidden histories of america and all
+2:23:35 these romani artifacts and this roman connection there's a definite roman connection when you talk about the kingdom of judah
+2:23:42 because you're talking david which means you're talking to president which is the same as the holy roman empire of the 10th century
+2:23:51 because you're just talking about the ramadi in the hebrews that are connected to the promised land
+
+## Chapter 58: Skeletarian Chronology (2:23:59)
+2:23:59 whether they change the titles of the kings or whether they change the titles of these patriarchs
+2:24:06 it's the same pattern
+2:24:18 so
+2:24:38 when you pay attention to the reign of the kings what are you talking about rhett obama in the script
+2:24:46 it's happening at the same time that there's the same similar rain going on with henry the first right or laughter
+2:24:54 in his short three-year reign is the same as abijah i mean just look at these similarities
+2:25:01 as uncanny wow according to the kingdom of judah
+2:25:11 according to this uh you know this pattern we're seeing this diagram
+2:25:19 the kingdom of judah started 920 abc shift approximately equals
+2:25:26 928 plus 910 which equals 18 38 1838 your time shift by logging right in Sign in
+2:25:36 your face somebody added 1838 years
+2:25:47 and essentially all they did was push back what was happening more recent they pushed it back 1800 years you know what
+2:25:54 i'm saying they pushed king david into the bcs they pushed the kingdom of judah deep into the bcs
+2:26:02 to make room for new history so that you think all your stuff is so old you can't connect to it no more but
+2:26:11 it's just happening in the 1200s 1100s 1300s 1400s they found you you just got rolled
+2:26:21 up on because the start of the judean stream corresponds to 910 a.d which is close to
+2:26:29 the 1778 year or 1800 year time shift but uh
+2:26:39 is this play play remember when anatoly flamenco was breaking down
+
+## Chapter 59: Subjective History (2:26:48)
+2:26:48 right we was talking about these timeshifts you know there's some great video corresponding with these books of the aqua time we got
+2:26:58 i think all of his books all of his chronology books right there in the drive library and this particular link right here you
+2:27:06 know and oldie but goody but really corresponds to how they just dropped us off all over
+2:27:15 the place how he was dropped off everywhere in history man and like i said
+2:27:23 we can't make this stuff up how many times have they dropped off our patriarchs
+2:27:32 our major yards how many times have they severed our connection
+2:27:40 so that the name of israel it's no more in remembrance
+2:27:49 and every time they attempt to hijack us all we do is keep the water
+2:27:55 flowing it's the only way we got this phone
+2:28:08 you see what a lager gotta go through to get you this drop
+2:28:16 steady water flow so anatoly broke down
+2:28:27 that they would use the same name or you know use the same story add time to it and create a history
+2:28:36 around it add time to it
+2:28:43 push it back just to create something that they can now
+2:28:49 you know teach us to get us off track change the
+2:29:00 images change the titles but it's all talking about the same
+2:29:07 situation same kingdom same characters
+2:29:22 i mean the psychological warfare is deeper than psalms 83 because it's happened repeatedly and
+2:29:31 repeatedly over and over again i mean just look at us man just look at
+2:29:39 us man
+2:29:39 [Music]
+2:29:42 it's happened repeatedly over and over and over again whether they dropped us
+2:29:50 333 years and you know god is talking about the i mean basically it's like
+2:29:58 finding us right now in the 2000s rewriting our history and saying that everything happening in the 2000s really Sign in
+2:30:05 happened in the 1700s i mean that's just one time then they'll
+2:30:14 say everything that happened in the 2000s happened in 1000 a.d that's another time shift so
+2:30:21 our people in the future are now reading about what really happened in the year 2020 but the reading about it in the year 10 10.
+2:30:32 or the year 200 a.d i know it sounds quite correct but
+2:30:39 this is what they do i'll be looking on top because we're about to get this quick flow from anatoly
+
+## Chapter 60: Doomsday and Columbus (2:30:48)
+2:30:48 and the water my nagas you know for keeping the water flowing man throughout all this hijack be patient around here
+2:30:56 you know i mean let's just keep going man a while goddess let's just keep going impressive john 83.
+2:31:05 let's pick it up from right here anatoly from mako love the tardeus
+2:31:24 foreign so he says this material was evaluated using the techniques developed by me and
+2:31:31 my colleagues is anatoly breaking down how he's getting these time shifts and how you know where the validation is with the
+2:31:40 mathematics let's i noted on this map where there were
+2:31:50 duplicates that is periods that were shown to be similar
+2:31:58 by these methods how was this done anatoly fomenko divided the history of the world at certain points then every era's detail
+2:32:07 was displayed on the time axis periods which had similarities were
+2:32:14 moved to be simultaneous on the time scale to show how much overlap there is in the traditional chronology of historical
+2:32:23 events for mako assigned each time interval a letter for example the era of the second roman
+2:32:30 empire was marked by the letter k the same letter was used to make its duplicates flamenco had discovered
+2:32:40 other historical periods as well as their duplicates were identified by other letters for example c and p
+2:32:48 were also marked on the map so a structure emerges that shows both the time axes and repetitions duplicates
+2:32:57 of historical events this map was named global chronological map wow
+2:33:06 that is it shows that it shows what should be the true chronology of historical events it became apparent that in the
+2:33:15 traditional chronology there are three major time shifts
+2:33:24 so when we talk king david you gotta add eighteen hundred years man i get this by default a thousand years three hundred years by
+
+## Chapter 61: Kanan and Genoa (2:33:32)
+2:33:32 default because this is what they've done to hide the truth by approximately 300 years a thousand
+2:33:41 years in 1800 years they pushed your people back all these years so that you wouldn't figure it out who
+2:33:50 you are the importance of who you are a lot of
+2:33:57 real historical events in the middle ages were copied on paper by medieval chroniclers and sent into
+2:34:04 the past mother how could this happen if the chroniclers that the ages made unintentional
+2:34:11 mistakes take the four ancient chronicles they all describe the same events that occur
+2:34:19 for example in europe in 1400s if they talk about europe and 1400s then you need to think about america in the Sign in
+2:34:27 1400s let's go but the authors of these chronicles were living not only in different countries
+2:34:35 but even at different times they spoke and wrote in different languages and used different
+2:34:42 calendars not surprisingly intelligent the same king city or battle they gave them totally different names
+2:34:50 now this is if it was unintentional but we know they did it on purpose they're forward chronicles of the 15 to 16 hundreds read these records they
+2:34:57 decided that they were talking about four very different errors and instead of putting these accounts simultaneously
+2:35:04 on the same time axis they arranged them in sequence that is one after another
+2:35:13 so they all go together right all four of these books are the same chronicle but they
+2:35:21 separated them into different stories so you got a hindu king david you got a
+2:35:28 mongol king david you got a christian version bit a biblio's version you know what i'm saying you got all these
+2:35:37 different versions of the same king you got all these promised lands you got all these heavens agarthas and paradises
+2:35:48 you got this uh sam and young popping law you got all this mythical stuff being separated why
+2:35:57 because they left one chronicle in the 1400s where they probably started at a second they pushed back 300 years now
+2:36:06 you in the 1100s 12th century a third they pushed back a thousand years in the fourth
+2:36:13 1800 years now you're finding king david in the bcs
+2:36:22 wow look at this look at this look at this they're just dropping you off in the bcs you put them all together you get a very
+2:36:29 long history but it's really all the same story only with the help of mathematical
+2:36:37 statistics can we have a truly objective analysis of text without them unfortunately it is impossible
+
+## Chapter 62: Anion vs Arnon (2:36:45)
+2:36:45 to construct a chronology so whatever they did just don't add up
+2:36:53 it's not mathematical it's not statistical
+2:37:10 therefore to us the current chronology was never truly established it was based on very subjective
+2:37:18 methods as long as the chronology did not use
+2:37:26 the methods of mathematics statistics and astronomy the field of history will be very subjective and have a very
+2:37:33 shaky foundation man go get the drop go get the drive because i'm just surfing away with some history or some science
+2:37:42 fictions man you know i mean i'm just you know all these
+2:37:50 are long you know saying well calculated you know what i'm saying i mean all the experimentation is shown
+2:37:59 right before your eyes mandy you know just just surfed away with females see you know how this adds up to you
+2:38:07 he's talking skeletarian chronology he's talking about you know what's happening in the biblios you know and again i don't agree with
+2:38:15 all his conclusions because he wants to bring everything to russia but i ain't mad at that knowing that russia you know is us you know we are
+2:38:24 this asian all this is one however he don't want to see it from the american perspective either so
+2:38:32 you know all this is that all this is you know what we are we say dodge our own hijack you know
+2:38:39 we gotta get the babies out the bad for
+2:38:52 let's back it up a little bit it's getting too good to us let's back it up a little bit Sign in
+2:39:16 there we go
+2:39:29 i'm just digging on this doomsday stuff and he's going going to the apostles you know john and all that i'm gonna leave it here for you man just
+2:39:38 it's just amazing and i'm saying how much trickery was going down with this chronology 1492
+2:39:46 a.d which was the year 700 from adam of the byzantine era so amaze 1492
+2:39:55 is the year 700 from adam of the byzantine era according to the the tradition of the
+2:40:03 epic doomsday was supposed to have happened that very year well bang here comes columbus doomsday
+2:40:11 wow the apocalypse is thus concerned with the advent of the judgment day
+2:40:18 expected in 1492 the first lines of the apocalypse stayed explicitly because the time is near
+2:40:27 that should mean proximity of the year 1492 or the year 7000
+2:40:34 since adam note that it was in 1492 that columbus set out to see in the age of tombs day expectations
+
+## Chapter 63: Anion and Son of David (2:40:44)
+2:40:44 so their oracles was like yeah go get them this is the time therefore our independent astronomical
+2:40:51 dating of the apocalypse or the year 1486 that is 6994 years from adam from adam
+2:40:59 corresponds ideally with the content of the book the apocalypse was written only six years before
+2:41:06 the expected end of the world in the 15th century
+2:41:14 go get the drive man oh there is uh one other drop i wanted to surf on
+2:41:23 over here in this chronology man what is
+2:41:36 so
+2:41:56 oh boy they getting into the births and the phantom births
+2:42:04 of all these hijacks that's supposed to be they say page 51 let us quote several examples the bible
+2:42:12 says the lord our god spoke to us in her rap
+2:42:22 saying yey have dwelt long enough in this mountain turn you and take your journey
+2:42:31 to the land of the canaanites theologians vocalize canoed as
+2:42:38 canine and localize it in the desert near the dead sea coast but another vocalization
+2:42:46 is possible kanan in sinoa kenora as a variant of gino
+2:42:54 genoa the area of genoa in italy apart from that the word kanan
+2:43:02 sounds like the land of the cubs
+2:43:12 is a lot of times either with this k or even they drop the k and they leave the anon
+2:43:20 and then you're back to say it with me any uh you know what i'm saying
+2:43:28 so sometimes they put the seeds sometimes they don't so we don't know if they're talking kanan like kanan you know in the lineage of ham and all
+2:43:36 that or are you talking about kanan as in canada or anyone or not you know i'm saying we see that a lot
+2:43:44 when we look at that genie site they put the c's they put the ck or excuse me the ch or sometimes they just
+2:43:52 put it h like han on or sometimes they just go on uh these are they're different one letter rules that horse butler was trying Sign in to
+2:44:00 warn us about shout out to loris butler man it's all to the good because we're just talking any uh
+2:44:07 and anand or anyone you know i mean is arno right arnon has to do with a border with moab and back to the mormon
+2:44:16 war andyon same thing remember we were trying to you know get that drop
+2:44:23 about antion back in preston john 41 and you know he was very interested in searching
+
+## Chapter 64: Algorithm Interference (2:44:30)
+2:44:30 surfing through that and you know i think that's where we're going to pick back up in 84 is getting back on this antion flow and
+2:44:38 it's it's pretty uh i mean look they've done so much to cover up these places and titles and you know
+2:44:47 turning anion into arnon and harna into antion and all that stuff so you know this is going to be
+2:44:54 really a perfect place to pick up as the hijack is never late man um
+2:45:02 you know any uh you know referring to this anon or this kana
+2:45:11 you know also connects you know directly with this uh uh who is it um
+2:45:20 what we talked about hannah right but hannah was also the brother of salima according to certain
+2:45:26 genealogies and all of them are you know sons of the presta sons of darwin
+2:45:35 and every time they try to hijack me we've learned all we got to do is keep the water flowing
+2:45:44 and keep the fire burn we'll be talking the lake of fire with all the melanated nagas be yeah you know excuse
+2:45:53 me the land of fire the terra fuego that they want to make it you know into this you know devil palace you know devil
+2:46:03 lands antarctica you know all these places must be devil this and when they say that they're just
+2:46:08 referring to the dragon the dracon the dragon the seraph
+2:46:16 not the devil the adversary is them and the adversary loves making something
+2:46:24 else the adversary yeah we're just talking the borders the boundaries
+2:46:32 r9 is very important in the script we've got many scriptures you know talking about that a lot of my
+2:46:39 nagas left a groovy huey you know breaking down great drop man um around the r9 antion flow as well
+2:46:47 so i mean my lag has been building on this r9 and yeah because they've done so much to separate
+2:46:58 reality and turn it into some type of fantasy duplication
+2:47:04 some type of fiction then they even
+2:47:11 took antion out the script right and they replaced anyone not just in the script with all these books and we got
+2:47:19 we called them slipping in the algorithm that they replaced all the r nines or
+
+## Chapter 65: Straits of Anion (2:47:26)
+2:47:26 all the anions and they put an r right there they just say arnaud
+2:47:37 if you don't know that r9 is ania if you don't know that anion is a kingdom if you don't know that andyon is the
+2:47:46 kingdom of the son of david and david pressed to himself then you'll be missing the whole story
+2:47:54 when you talk about these border wars this moab or non anion situation you know i'm saying
+2:48:04 that all this was about a recent time period that's connected with an ancient time period Sign in
+2:48:12 that connects to you to my noggins to this day because they've been on that play play
+2:48:20 and impressive john 41 dodging her own damn ij just to get back here
+2:48:28 for the dis smile and we'll pick it up in r9 and eon you know for the next one but just look at the extent they went
+2:48:37 through to hide anya and change it in the algorithm even in google
+2:48:45 everything was changed to arnon man i can't make this stuff
+2:48:54 in numbers it is antion river antion
+2:49:04 antion river river anya in numbers it is simply arnold
+2:49:13 all right so you see this antion and r9 sort of switcheroo so i say
+2:49:21 can i find any of these translations that are still using this antion instead of are not because we're about to get on this
+2:49:29 antioch man we bout to blow it wide open man allah hawaii shabbat shalom
+2:49:38 home team stand up let's get press the job 41 let's go from the river or not so let's click on it all right so
+
+## Chapter 66: Kingdoms and Civilization (2:49:46)
+2:49:46 it tells you here from the river arnott unto mount hermon antion was the bounty boundary coast
+2:50:00 wow all right so we click on it now do we find anything about anya
+2:50:09 from the river arnon into the mount vermont all the planes of the east side king of the amorites dwelt in heshbach all right
+2:50:17 so that might be connected to that giant same bank of situation river arnold from the river middle of the river onto the river to
+2:50:26 both from the river arnon unto mount hermon
+2:50:34 herman arnon was the boundary of all the southern coast and what does it say here
+2:50:43 from the river arnott unto mount hermon antion was the border and then it's changed it's almost like the matrix is switching all this up
+2:50:51 in real time man because how could it say anyone right here in the search and then you
+2:51:00 click on it instead of any on it says from the river arnon until mount hermon
+2:51:09 r was the boundary of all the southern coast so this is supposed to be antioch but they switched it up
+2:51:17 i mean even if you just take out the are not in the search
+2:51:29 i know it's small but you're gonna be still still going to give you are not even though i'm just searching anya so antion is going to come up arnold
+2:51:37 so it's pretty conclusive that r9 is antion and why is that important i mean keep going new living translation
+2:51:45 my land from the antion river to the job river all the way down to jordan
+2:51:53 but they never once crossed the arnon river into moab why is moab important we're just talking the moabites right the more
+2:52:01 the more they go man a goat you click on this
+2:52:10 from the arnon river to the job oak river it doesn't say
+2:52:16 anyone they switched it to are not so they're not going to give you it's like they're doing this in real time in the matrix man i'm just trying
+
+## Chapter 67: Mapping the Promised Land (2:52:25)
+2:52:25 to say i've never seen this before where it says this many you know i'm saying subsequent consecutive times
+2:52:34 antioch anya anya antion and every time we click on this you're not going to find it from my lands my lands from the
+2:52:40 antion river to the job oak river from the anti-arnon river to the job so they switch it there
+2:52:49 every text i mean there it's like a computer algorithm and they've switched it all in real time man it's like they just did it
+2:52:58 psychopedia biblical theological ecclesiastical literature in numbers it simply says anion but in
+2:53:06 deuteronomy and joshua generally to be tbc river are not so they're telling you
+2:53:14 right now straight up that in numbers it's just called anion so if they switch this to arnon
+2:53:21 it would just read in numbers it is simply called arnon but in deuteronomy and joshua it's called the river are not it wouldn't make no
+2:53:30 sense instead it says in numbers it is simply anion a-n-i-o-n
+2:53:36 in numbers but then you click on it
+2:53:47 we're looking up that r9 here
+2:54:07 here we go right here says in numbers it it's simply then they switched it r9 you see
+2:54:19 in numbers it is simply are not so now it's not going to make no sense watch this the numbers that it simply are not but in deuteronomy and joshua
+2:54:27 generally the river are not so why even make that point that in numbers it's called arnon but in
+2:54:34 deuteronomy it's also called are not they don't make no damn sense so they they're clearly switching this in real time
+2:54:42 like some algorithm man in numbers it is simply any uh but in deuteronomy and joshua it's
+2:54:50 arnold now go get the drop man preston john 41
+2:54:56 right now we're on 83 going into 84 and when we say annie yeah man
+2:55:03 we connect in all these sources and documents man you know what i'm saying we're connecting the mythical straits of
+2:55:11 any on which is the bearing straight which would be right here in the middle you know connecting atlanta presta john
+2:55:20 to marco polos asia and we know that this is still asia because according to the oriontas and
+2:55:27 according to you know i'm saying all these maps man you know i mean 1500 maps this is still asia this is
+2:55:35 still asia this is just asia man
+2:55:41 we're just talking anyhow which marco which press the giants place right there
+2:55:50 not far from mexico right you can check out the day david rumsey
+2:55:59 uh collection he's breaking down these maps as well of who the ania
+2:56:09 the antion regnum
+2:56:18 [Music]
+2:56:21 in america these are kingdoms just like robert knox said that they were already kingdoms and
+2:56:28 civilization popping up you know i mean and but they want us to believe that the more would like us to
+2:56:35 believe in their migrations of ishmael
+2:56:42 this is all about uh morocco you know
+2:56:49 not any uh no not kaveri iber iberia no Sign in
+2:56:56 morocco and muhammad not the prester naga this is 17
+2:57:03 85 well after everything's been popping off with king david
+2:57:11 genghis khan invasion and all that here man and what's this holy amount of harmonics about
+2:57:20 y'all got this map again left of the broad minister informing it go dig on it man this is pretty crazy but you see what's happening at the same
+
+## Chapter 68: Ishmael's Migration and War (2:57:28)
+2:57:28 time oh mecca popping off right
+2:57:40 yeah you know i love my maps man and i'm also going to drop this corresponding link because you can actually you know tell
+2:57:48 how it was migraine curio americana been ishmael's tribe huh that's where we're getting this
+2:57:56 map from you know he's gonna break down you know how he came across this map
+2:58:03 and you know hey read up on it man cause they're all over here
+2:58:11 acting like we ain't over here you know what i'm saying black america struggling to survive out
+2:58:18 of slavery you know what this black america was struggling to survive man
+2:58:26 they were struggling to survive and all these damn wars on their head this is where they were struggling
+2:58:34 and these treaties that the more ish we're making the great ish we're making
+2:58:41 made it even harder for us but easier for them to migrate
+2:58:48 on us so antion is no longer in remembrance right
+2:58:58 the alien kingdoms cavera no longer in remembrance
+2:59:08 another great map breaking down the corvair ragnar it's noted
+2:59:16 in the north american west the city described the coronado as rich and gold this is why
+2:59:24 cover is no longer in remembrance because it was a city of gold with lordly rulers
+2:59:32 1540 these maps are all in the 1500's ain't they india superior
+2:59:40 all artist british museum kovari continued to appear on maps throughout the 18th century then it
+2:59:48 disappeared anion another mythical kingdom noted in the
+2:59:56 northwest reflecting more of the stories told by the conquistadors of gold and wealthy empires papa boo do my doom
+3:00:06 divers 1452 said to take out these empires take out these kingdoms subjugate these nagas
+3:00:14 because you had kingdoms you're not no savages you are the founders
+3:00:24 the highest level of science mathematics arts
+3:00:30 right here in india superior found in the north american continent
+3:00:40 they got kingdoms on cadence on kingdoms land of the parrots south america's corrected shape is surprisingly accurate and fanta
+
+## Chapter 69: Conclusion and Acknowledgements (3:00:48)
+3:00:48 a fascinating view of the world 1602 india
+3:00:56 and we'll get back to this because we have a lot to dig on with anon ben david back to the daniel el cumisi
+3:01:04 opal sons of david antion or anna and i've been david head of the jews Sign in
+3:01:12 during babylonian exile which would make him an egg's lark
+3:01:21 the office was a hereditary one hexalog to be a leader of the cons was hereditary
+3:01:28 needing the confirmation of the ruling khalif which anand failed to obtain
+3:01:36 because the ruling caliph made who acts a lot daniel right
+3:01:43 during babylon babylonian dick said exile so you know this uh
+3:01:51 persian captivity babylonian captivity daniel was you know brought high he's chosen by the ruling khalif and
+3:02:00 anan was chosen by his people not that's like the president of the united states
+3:02:06 choosing the leader of black people but black people are supposed to choose the leader of black people right that
+3:02:14 doesn't make daniel you know hijack it means that he was brought up you know specifically
+3:02:22 within those ranks you know what i'm saying because of his talent and abilities being
+3:02:29 you know david's bond this is killian killian means perfection of the father he was a perfect
+3:02:37 perfection of david himself and he was raised up high because of his prophetic ways and his abilities
+3:02:46 you know it's just what it is so he was raised up high but to the doctors in captivity hey
+3:02:54 they can't choose our ex-alarm they can't choose our leader we're going to choose our own leader and that became the you know beef between these you know
+3:03:02 factions or brothers or you know who's the real exiler who's the real leader of israel right he therefore declared himself anti- xlr
+3:03:11 an action that caused him to be jailed by civil authorities so he was going against the grains and uh
+3:03:18 oh boy then we gotta dig back in to carry innocent but the kara is the kara katan
+3:03:27 and car just means melanated for the dismount best dismount of all time let's get it
+3:03:39 a few things to remember as we go on the president john 84.
+3:03:44 cathay is just china and when you're seeing these on the map
+3:03:52 cattail la china it's all one thing connor china
+3:03:59 cat dale is the katai cat taiyo is cat day which means pure
+3:04:07 land we're just talking about the promised land cafe is china
+3:04:14 the name cathay originates from the word kata kara katan kara means black or melonated
+3:04:23 promised land kate cathay a melanated promised land cop of color
+3:04:30 cons found here right come
+3:04:47 amen existed as a great empire in central asia where's asia
+3:04:55 during the later two-thirds of the 13th century the word katan or ketai is the source of cafe
+3:05:03 so we're reading about the sherlock about the mongol history they keep talking katai they're mean cathay and cathay is right
+3:05:12 with you and me right in india superior even on their oriantis maps
+3:05:21 of asia america south america there is no north america it's cafe right
+3:05:30 can't stay all over the place or they just say china china
+3:05:37 or cat day india superior same as here over and over again four or five maps on your headphones saying the Sign in
+3:05:45 same thing in the 1500s including this one out of the british museum
+3:05:56 presto john right cat day it disappeared let's go
+3:06:02 [Music]
+3:06:05 kara katah cathay use it you know i just marinate all this for preston john 84 monogamy as we make
+3:06:14 this dismount and they try to you know throw a lot of salt on the karakatai
+3:06:22 because of who is leading the carcass they want to throw sodom king david
+3:06:32 cathay the name for north china and medieval europe as
+3:06:39 reported by marco polo and katai the russian name for china whoa so katai is cathay but it's specifically
+3:06:48 the russian name for china when we talk about marco polo's h
+3:06:59 you know what i'm saying asia
+3:07:12 this asia is rush right roosh same thing as you will see
+3:07:20 you know on a map like this right
+3:07:24 [Music]
+3:07:27 which would all be called asia but it's moscow moscow is also moses moshe all this is connected with moses
+3:07:36 russia are the ruse deruss monagha are you
+3:07:46 also called clan c all andreas connected with the scotland flow but it's just ruse which is where
+3:07:54 they're getting russia the land of the ruse
+3:08:01 which we know connects directly according to the british museum man
+3:08:10 connects directly through the bering strait of the straits of anand anion to the atlantic presto china india superior
+3:08:18 cathay mexico and so on and so on
+3:08:22 [Music]
+3:08:23 this is an enormous amount of lamb or not so you know we're talking about the house of ruse
+3:08:31 connected with the land of presta john
+3:08:35 [Music]
+3:08:44 oh yeah yeah we got a lot to get into my duck yeah
+3:08:54 because first he said it was a russian connection with this katai and china and then his carcass now applied by the
+3:09:00 mohammedans and other western authors to the 13th century to what people originated in eastern asia where's asia
+3:09:11 for nearly a century the carcatide maintained their power and turkish standing to their power their empire was destroyed by genghis khan
+3:09:19 why not get some more and more wars you know because the gang is kind
+3:09:24 [Music]
+3:09:26 is depicted as a black man yeah
+3:09:33 1883 they say venus smeared off
+3:09:40 this is gays this naga was going up against the preston
+3:09:48 they call him the uh foster son or nephew of the presta the Sign in
+3:09:56 knock yeah it's all happening
+3:10:06 genghis khan is depicted as a black man via smirnoff
+3:10:18 just remember these things for president 84 because we're going right in taking our time genghis khan
+3:10:26 the black man destroyed the karakatai right right he went to war with the prester
+3:10:34 then took the title khan who after having subdued the tardis tries in mongolia made several
+3:10:42 interruptions into china and the tangu empire manager where's tango
+3:10:51 tango is also in so-called north america
+3:10:59 see it at the top tango t-a-n-g-u-t india superior florida
+3:11:08 can't make this stuff up tangu is over here with you tan goo t-a-n-g-u-t
+3:11:16 is over here with you and me and genghis khan
+3:11:22 destroyed the karakatai made several interruptions into china
+3:11:32 and the tangu empire directed his armies towards the west and there it was next the turn of the
+3:11:40 karakata who dominions was the mains then
+3:11:49 bordered upon the expanding empire of the conqueror to experience the invincibleness of
+3:11:57 his arms the car could tie in the 12th century had caused much trouble in the muhammadin countries it is
+3:12:05 needless to say that the nankar khattai was not invented in western asia it seems to be of turkish
+3:12:11 or mongol origin for car means black in both languages
+3:12:18 and ketai is intended for ton of people who originally see were in southern manchuria and who in the 10th and 11th
+3:12:28 centuries were in possession of the northern part of china but where's china let's go
+3:12:36 let's go it's getting too easy now my name is these dismounts are getting easier and
+3:12:43 easier because this is nakavir kara could also be spelled with a q
+3:12:52 as you know that's also interchangeable can be q-u-m or k-u-m
+3:13:00 or the black katan or black cafe you know just take your time
+3:13:07 and dig on these links because we in this investigation combine this mongol history with the hebrew history
+3:13:14 with the indigenous american history and that's why we got to try that's why we got to drop because the indigenous american history and the hebrew history
+3:13:24 biblical history and the mongol history are all the same thing
+3:13:34 yeah black catons kangaskhan's fighting the black attack
+3:13:44 black genghis khan is fighting the black guitar and the black katan are fighting the
+3:13:52 muslim and genghis khan cafe a four name for china
+3:14:02 right in america then what do they do to the car at the time and what does the uh
+3:14:09 animation world you know how do they use the fandoms to disqualify
+3:14:16 the car yes these fandom pages are funny because they take some truth and they twist the
+3:14:24 out of it oh they twist us up trying to make a nice little knot right
+3:14:33 yeah man Sign in
+3:14:34 [Music]
+3:14:36 oh the car can tie our central asian tribe whose main property is lack of honor whoa
+3:14:44 we just we just read that these are the melanated noggins of the promised land but now they have a lack of honor in
+3:14:51 the fandom genghis khan campaign they troll genghis khan by stealing his sheep hiding kush looks
+3:14:59 they are primarily antagonists of the second scenario the genghis khan campaign so in anime
+3:15:06 or in fandom they turn the carcati into no honor having they don't ever have an intention of having honor
+3:15:15 they're just horrible people and this is what's happening man this is what they're doing to us man
+3:15:22 this is america man no honor now they trolling
+3:15:29 now they trolling gang is kind well another fandom page
+3:15:38 now they gonna go cray-cray they're gonna call the karakatai straight up chaos
+3:15:50 well love to the bro natural by law let the bro come fresh you know chaos ain't nothing but
+3:15:58 something they don't understand so maybe deep down they're trying to tell us that they really don't understand
+3:16:06 these cars they really don't understand these prestons
+3:16:15 and to this day they really don't understand us
+3:16:29 we gonna dodge every single hijack they throw one by one we taking them out a lot
+3:16:41 cara
+3:16:57 which is pretty much the group of cons
+3:17:09 the empire was usurped the kargatans also called the holla kadam okay
+3:17:17 as they refer to themselves blac chyna but china ain't black no more right
+3:17:24 china can't be black no more right can't be nagas no more right you see what's happening
+3:17:31 you see what's happening oh yeah we're going to dig more on this man we we see they they ain't hijacking them
+3:17:38 all heavy
+3:17:53 they don't like us digging on these cars and these guitars they're trying to make us
+3:18:00 uh unhonorable you know they do in this hijack city
+3:18:10 chinese historians generally refer to the empire as the western liao which is why we got to dig on the gins more the liao
+3:18:18 and of course the uh who's that the shishi xiaox xi who they say the almond refer to
+3:18:27 themselves as the she and when we find the same type of uh groups you know that are tribing up as
+3:18:36 we do with these creeks and seminoles you know under this chickamauga flow you know what what they have to do with
+3:18:45 these laos and these she's and these gins that are fighting together and the mongol flow again like i'm saying this
+3:18:53 history hebrew history in american history we got to put it all back together which is why we're done in chronology
+3:19:02 so that we can put it all back together the katan's ruled from the capital bala
+3:19:12 saigon huh they directly control the region of the empire
+3:19:25 the rest of their empire consisted of highly autonomous
+3:19:31 vassalized state primarily quarrism and carlux
+3:19:38 and gao kong and these ogres you know connect back to this ogre flow i Sign in
+3:19:46 putting it all together man in real time just getting up to this other uh
+3:19:53 paragraph here the girl cons the jerk cops referred to the empire as da she connected back to the yellow dash
+3:20:02 after their founder to reduce any claims the empire may have had to the old territories of liao
+3:20:10 dynasty muslim historians initially referred to this state simply as qatar
+3:20:17 or cafe it was only after the manga conquest that the state began to refer to
+3:20:25 in the muslim world as kara ka tai and again on the same line karkatai
+3:20:34 literally means blac chyna
+3:20:44 hey it's all happening and every time i dig on it i find something new
+3:20:52 something new to connect to the truth as we put it back together again
+3:21:02 may only for the tribe try can we have the patience you know i'm saying to sit through you know all this all this history
+3:21:11 carved through you know dedicate ourselves to finding the phantoms finding them duplications left to the bro yo seth the
+3:21:19 real for all that great work in the caesars messiah look out for the fifth wave popping off i believe is what june and june 4th and
+3:21:28 we popping off man at four three two the drop radio and we're gonna go right back into the press the hours right back in
+3:21:36 the door kev but not hey five eyes my we popping off man you know thinking out loud shw so close
+3:21:45 nice spirals popping off forbidden scripts man all day time battles and battle time chef connie got designed
+3:21:53 cook flow and so many more man shout out to my sister cop of color one for coming in hot
+3:22:00 i love it man aqua yeah she coming in hot let's get it man it's a fun flow right here make sure you tune in and tuned up man
+3:22:09 and you know just know that we do it for you we dodge all these hijacks in real time for you and we never give up man
+3:22:17 no matter what obstacles you know they putting in front of us we're hitting our goals man
+3:22:24 we're popping off for joy for the cons for the tribe try
+3:22:33 ain't no denying us now my knocking ain't no denying our flow
+3:22:41 and we're keeping the flutes going for the big homie to comb say
+3:22:49 who had to overcome all hijacks just to tribe up with the naga
+3:22:58 as we've overcome hijacks you know the tribe up with each other in these times but
+3:23:05 [Music]
+3:23:09 you know the
+3:23:10 [Music]
+3:23:12 the nagas wanted to make treaties before you know what's gonna happen this time
+3:23:22 the hijack presented an offer some nagas couldn't refuse before what's gonna happen this time
+3:23:35 our best and our only option monogamy is to separate and keep the cold
+3:23:43 pornography
+3:23:44 [Music]
+3:23:46 this is what we're learning to do because of you your faith in us
+3:23:51 [Music] Sign in
+3:23:53 is building our faith in each other your faith in us
+--- END OF TRANSCRIPT (PARTIAL — tail pending) ---
+3:24:04 is restoring and validating why are we doing this
+3:24:12 and they have the a hive from the copper colored cars all across the plane and all those down with us
+3:24:19 [Music]
+3:24:20 our 500 cold keepers you giving us that baruch have such a great beginning to a massive
+3:24:29 project that you know there's no timeline all you know we just doing the best we can when we can and
+3:24:38 allow that our 500 coal keepers continue
+3:24:46 the spread of the mem's sauce you know the support
+3:24:52 for us to manifest in real time you know you are
+3:24:58 brendan savala you know you are anonymous family
+3:25:02 [Music]
+3:25:04 you know you are continuing your support because it means so much to take care of my lockers as they build
+3:25:12 the best way we can with gas and food you know a place to stay you know we
+3:25:19 we're pushing it to the you know all the way you know i'm saying we're pushing the line all the way with 500 goalkeepers
+3:25:28 putting in a double piece whether you do it once a month or whatever you do to keep it going 20 times five hundred is ten thousand
+3:25:37 dollars and we are building nagaville with 500 cold keepers and we know we gonna build and have five thousand cold keepers and fifty thousand
+3:25:46 coke keepers but look what we've done with 500 kids
+3:25:51 [Music]
+3:25:54 miss d a la hawa slokum ko ko a
+3:26:02 lao ah david i pray you allow for you and for all
+3:26:10 our supporters you know however you support it in all the different ways in all the different places you're
+3:26:18 supporting the drive you're supporting mhoe supporting the reconstruction packs of my past all this is helping us
+3:26:26 [Music]
+3:26:29 without you we got no breath my nuggets saw we got to drive up like the comb say was
+3:26:37 talking about you know what i'm saying so that we can't have breath because breath is life
+3:26:52 this has been the 83rd installment
+3:26:59 of the preston john investigation and we couldn't got here without steady
+3:27:06 drop steady water from all the kinds contributing with recon all across this earth plane
+3:27:15 you've been giving us that work work you've been dropping it in the chatterbox email and spreading the flow all across
+3:27:25 you know nagaville and all your platforms we appreciate you look out for us man and stay up
+3:27:33 sooner and forever ever forever ever ever choose uh
+3:27:42 oh praise the world
+--- END OF TRANSCRIPT ---

@@ -1,78 +1,105 @@
-# Prester John — Compound Analysis (v2.0, transcript-based, 2026-11-29)
+# Prester John — Compound Analysis (v3.0, transcript-based, 2026-11-30)
 
-Date: 2026-11-29. Status: v2.0 — the second TRANSCRIPT-BASED
-compound, built from the 51 full verbatim transcripts on file (#1, #4,
-#6–#15, #17–#28, #30–#56; 2016–2020 arc). It supersedes v1.0's claims
-wherever transcript evidence contradicts them — see "Corrections to
-v1.0" below. The v1.0 Verified / Claims / Inference / Unverified
-sections are carried into this version, updated where noted; no new
-live web checks were run for v2.0. The v0.2 sections that rest only on
-descriptions are preserved at the end, clearly marked
-DESCRIPTIONS-ONLY, and must not be read as transcript-verified.
+Date: 2026-11-30. Status: v3.0 — REVIEWED and PROMOTED 2026-11-30 ~03:30 PST by the overnight cron (review below). Supersedes v2.0 (archived as analysis/COMPOUND_v2.0.md); the pre-review draft is preserved as analysis/COMPOUND_v3_DRAFT.md.
+The third TRANSCRIPT-BASED compound, built from the 75 full verbatim
+transcripts on file (#1, #4, #6–#15, #17–#28, #30–#80; 2020–2022 arc
+added). It supersedes v2.0's claims wherever transcript evidence
+contradicts them — see "Corrections to v2.0" below. The v2.0 Verified /
+Channel claim / Inference / Unverified sections are carried into this
+version, updated where noted; no new live web checks were run for
+v3.0. The v0.2 sections that rest only on descriptions are preserved
+at the end, clearly marked DESCRIPTIONS-ONLY, and must not be read as
+transcript-verified.
 
-Coverage: 51 of 169 videos compounded here (30.2%), 92.7 of 471.1 hours
-(19.7%). 5 videos confirmed without captions (#2, #3, #5, #16, #29 —
-Whisper-from-audio only). 54 full transcripts are banked as of this
-version's review (through #59); #57–#59 landed after this version was
-built and are NOT represented here. 115 videos not yet transcribed.
-Nothing after #56 is represented here: the #57–#169 material, the late-era
-Qum/Patreon era, and the books/genealogy/maps workstreams are outside
-this version's evidence base.
+REVIEW NOTE (v3.0, 2026-11-30 ~03:30 PST, overnight cron review of the 02:54 PST draft):
+- Headline counts re-verified by script from the 75 transcript files on disk: 72,528 segments, 1,234,791 segment-words (1,162,263 caption text-words), 1,805 chapter headings, 166.2 hours — all exact. The 51-file range reproduces v2.0's published review totals exactly (40,337 / 702,456 / 975 / 92.7h). The 24-new table counts all match the files.
+- All 152 quoted citations with (#NN, timestamp) references checked verbatim against the transcript files (ellipsis + cross-segment-span tolerance): 146 pass cleanly. The 5 carried-from-v2.0 flags are presentation choices, not errors (ellipsis-compressed spans cited at the end timestamp; "prestor" vs "priest" is the captions' own alternate rendering of the same name in #1). ONE genuine misquote found in new v3.0 content and fixed here: §22 (#62, 1:14:25) quoted "who's the shaper of worlds man..." — the file says "who's the shape of worlds man..." (first occurrence "shape", second "shaper"); corrected to verbatim.
+- Term tables: all 178 rows checked. 110 script-counted rows reproduce exactly from analysis/count_terms_v2.py patterns over the 75 files (files, hits, v2.0, delta). 63 direct-grep rows were internally inconsistent (hits − v2.0 ≠ delta): the v2.0 column in those rows held the new-24 FILES count, not the 51-file hits — e.g. Sheba 18 (should be 95), MHOE 10 (should be 0), Emerald 7 (should be 22). The Hits and Delta columns are correct (Delta = Hits − true 51-file hits, verified against disk where the pattern is known: Sheba 544−95=449, Templar 218−124=94, Emerald 65−22=43). All 63 v2.0-column values are corrected here to (Hits − Delta). The prose cites the correct values throughout ("Sheba" 95→544), so no prose changes were needed.
+- Claims ledger numbering verified complete: V-1–V-18, C-1–C-89, I-1–I-13, U-1–U-32 = 152 items, matching the header counts.
+- Limit recorded: the draft's counting work files (/tmp/count_terms_v3.py, /tmp/term_counts_v3.json, /tmp/count_terms_v2disk.py, /tmp/term_counts_v2_disk.json, /tmp/survey_v3_new.txt, /tmp/quotes_v3_new.txt) were built in /tmp and are NOT saved in analysis/ — the counts are reproducible from analysis/count_terms_v2.py + the transcript files (done in this review), but the subagent's intermediate artifacts are not preserved.
+- Bank note: this version's evidence base is the 75 transcripts (#1, #4, #6–#15, #17–#28, #30–#80). The bank has since moved to 81 FULL (#84–#86 banked 2026-11-30 ~03:15 PST, 1212/1491/1461 segments) — #81–#86 are NOT in this version's evidence base; the next compound milestone (100 transcripts) will cover them.
 
-REVIEW NOTE (2026-11-29, overnight cron — the v2.0 review before
-promotion): the draft's counts were verified against the 51 transcript
-files by independent re-count (segments, words, chapter headings,
-hours, and a sample of 30+ term counts all reproduce exactly from
-analysis/term_counts_v2.json; 20+ quoted timestamps checked verbatim
-in the files). TWO corrections were applied before promotion. (1)
-"Tangu" was miscounted: the draft said 75 hits in 5 files, but the
-script's own method (substring, case-insensitive, segment lines only)
-gives 83 hits in 8 files — the draft missed #51 (1), #55 (3) and
-#56 (4); corrected in the Method section, the term-counts table, and
-Correction 7. (2) The #55/#56 seam fills landed after the draft was
-built: #55 1,001 → 1,006 segments, #56 1,288 → 1,290; totals
-40,330 → 40,337 segments and 702,279 → 702,456 segment-words; the
-13 new add 12,717 segments (not 12,710); the Dragon total is 741
-(not 740) because #55's seam segment 2:14:13 contains "dragon
-sponsor" (8 sponsors, not 7). The "Coverage holes" paragraph below
-is updated to record the fills. METHOD NOTE: "segment-words" as
-counted by analysis/count_terms_v2.py includes one timestamp token
-per segment line (40,337 of the 702,456); true caption text-words are
-662,119. No other count in this version changed on re-verification.
+Coverage: 75 of 169 videos compounded here (44.4%), 166.2 of 471.1
+hours (35.3%). 5 videos confirmed without captions (#2, #3, #5, #16,
+#29 — Whisper-from-audio only). 94 videos not yet transcribed.
+Nothing after #80 is represented here: the #81–#169 material — the
+Black Saracens / Cathayans arc, Tusayan and the Grand Canyon,
+G'birah/Rusadan and the Amazons, the Qum/Patreon era, the books,
+genealogy and maps workstreams — is outside this version's evidence
+base. Titles of untranscribed videos are quoted in "What remains"
+only as titles, never as transcript claims.
 
-Coverage holes in this version (recorded, not filled): NONE OPEN.
-#55's 45-second seam gap (2:13:36–2:14:21) was FILLED 2026-11-29 by
-a follow-up panel re-read (5 segments 2:13:43–2:14:13; the re-read
-confirms the 2:13:36 overlap segment and the 2:14:21–2:15:23 final
-segments verbatim; the seam is now continuous, max jump 9s). #56's
-24-second seam gap (2:55:08–2:55:32) was FILLED 2026-11-29 the same
-way (2 segments 2:55:15, 2:55:25; max jump 10s). Three segments
-reported for #55 (1:41:06, 1:41:15, 1:41:23) were excluded from the
-banked transcript because their text appears nowhere in the saved
-panel PDF; they are not used anywhere in this compound.
+REVIEW NOTE (v3.0 draft, 2026-11-30): counts were computed by script
+from the 75 transcript files on disk (segment-line grep, same method
+as v2.0; see Method). The 51-file range reproduces v2.0's published
+review totals exactly (40,337 segments, 702,456 segment-words, 975
+chapters, 92.7 hours), so every delta in this version is the pure
+contribution of the 24 new files plus the six seam-affected terms
+noted in Corrections item 20. Every new quote in this version was
+extracted verbatim from the transcript files with its timestamp and
+checked against the file it came from; no quote is taken from a
+browser summary. "Segment-words" as counted here includes one
+timestamp token per segment line (72,528 of the 1,234,791); true
+caption text-words are 1,162,263.
 
-## The 13 new transcripts (#44–#56)
+Coverage holes in this version (recorded, not filled): the #58
+(111s) and #59 (133s) seam holes from v2.0 are FILLED (see
+Corrections item 15). OPEN holes: #76 4:07:13–4:07:34 (21s; 3
+hole-anchor segments recovered from a single-read live-panel text,
+NOT PDF-corroborated); #79 3:56:56–3:57:12 (1 hole-anchor segment,
+3:57:05, same status) plus a genuine 52-second caption gap
+3:59:52–4:00:44 inside the tail region; #80 a genuine 20-second
+caption gap 1:33–1:53 (chapter 2 heading to first segment); #78 a
+genuine 31-second gap 1:31:23–1:31:54 (PDF cutoff to first appended
+tail segment). #75 and #77 each carry uncorroborated anchor segments
+(text appears nowhere in the PDF; NOT used). The #72/#73/#74 holes
+were FILLED 2026-11-30 by clean live-panel re-reads (20 / 24 / 14
+segments). The #67/#68 seams were FILLED 2026-11-29 (14 / 13
+segments). Every transcript header records its own caption gaps
+(timestamp jumps over 20s, nothing invented); those small gaps are
+normal caption behaviour, not holes to fill.
+
+## The 24 new transcripts (#57–#80)
 
 | # | Video ID | Published | Duration | Segments | Chapters | Title (short) |
 |---|---|---|---|---|---|---|
-| 44 | yDEcXBXeiZ0 | 2019-08-21 | 2:19:03 | 975 | 25 | #43 "The BLACK Christ", Wang Khan, and Etzanoa City of Gold |
-| 45 | sos6GzuwbrU | 2019-08-23 | 2:30:55 | 1,036 | 19 | #44 Anan Ben David = MOSES who wrote "The Code of Laws" \| "ATLANTICA" |
-| 46 | zM8T48ETxac | 2019-08-26 | 2:28:26 | 1,036 | 27 | #45 Daniel the Second Son of David \| Kublai Khan, Ethiopia and Eden! |
-| 47 | 2hEnSsOILrg | 2019-08-27 | 2:22:33 | 1,006 | 35 | #46 Moses (Anan) Maimonides, Sefer Ha-Mitzwot |
-| 48 | lp3mkby5RL4 | 2019-08-29 | 2:15:25 | 951 | 18 | #47 Kingdom of Georgia, Georgiy, Ghenghis Gurkhan \| Bagratuni Dynasty |
-| 49 | rM0PrOQxo48 | 2019-08-29 | 2:09:40 | 942 | 11 | #48 The Three Moses, Mendelssohn, Cathars-Katai \| Khan of Appalachia |
-| 50 | qW6BDCe00vU | 2019-09-06 | 2:44:04 | 1,194 | 22 | #49 Swords, Scepters, Khans & Presters \| Rome-Georgia, Tangut-America |
-| 51 | sYwkR9rvJyg | 2020-01-24 | 2:00:39 | 854 | 16 | Pt 50 Daniel al-Kumisi, Who Wrote the Code? |
-| 52 | Nh7ZM_8siPU | 2020-02-12 | 1:47:22 | 760 | 38 | Pt. 51 Rise of the Karaite, Persia (Promised Land of Plenty) |
-| 53 | 6WpBjxgYius | 2020-04-12 | 2:02:37 | 898 | 39 | Pt. 52 The World War, Genghis Khan vs. King David and the Xia Dynasty |
-| 54 | PtmOZ14Xj3Q | 2020-05-05 | 1:45:48 | 769 | 18 | #53 A Romance of Swan Knights & Tangut Kings |
-| 55 | oqFJF6uLsOI | 2020-05-17 | 2:15:26 | 1,006 | 13 | #54 ELIJAH "John The Baptist" King of Kings |
-| 56 | 4uzIin943Z8 | 2020-06-01 | 2:56:46 | 1,290 | 10 | #55 Amazon High Queens & Rajadhiraja Jadaron |
+| 57 | Ld6Yck9wLaw | 2020-06-09 | 3:09:37 | 1,375 | 20 | #56 Antarctica Khans of Rubani, Gadi & Mani |
+| 58 | oUJt2Dgy-Ps | 2020-08-31 | 3:27:10 | 1,432 | 17 | #57 Path of the Emerald Staff, Tribes of Moses Beyond the Sambatyon |
+| 59 | ZCKaPwnDxpc | 2020-09-02 | 3:19:11 | 1,403 | 38 | #58 Hindu Kush Ethiopian Kofar-al-Turak Kinite Guardians of the GRAIL |
+| 60 | vthTNWjK6sA | 2020-09-07 | 3:40:27 | 1,535 | 24 | #59 Kush, Kash, Ashur, & Nimrod the Kassite |
+| 61 | r7PDZArmusM | 2020-09-29 | 3:13:30 | 1,374 | 10 | Pt. 60 "Break His Yoke From Off Your Neck" |
+| 62 | PUZT8SqM-vE | 2020-10-01 | 1:46:15 | 780 | 24 | #61 [DA BONUS] Animated Suspension of the Magi \| Imagination of a Child |
+| 63 | oIPiupaTLAk | 2020-12-21 | 2:53:39 | 1,346 | 26 | #62 A Deified "Phoenician Naga King" Kuvera (Quivira), Kheeber, HEBER |
+| 64 | 0gXtnwc3iug | 2020-12-23 | 2:57:36 | 1,337 | 103 | #63 Adam's 1st Wife Sheba (Lilith) Mother of Dragons & Nebuchadnezzar |
+| 65 | xrHSgSncWV8 | 2020-12-27 | 2:56:32 | 1,255 | 35 | #64 Queen of Heaven, Reine de Saba "Marking Cakes With Her Image" |
+| 66 | IOwHe0RDkmI | 2021-05-28 | 2:16:47 | 1,047 | 16 | #65 Are YOU Living? We Want No Mo' SMOKE with our Creator Halal HAWAH |
+| 67 | aR3WmXwLKb8 | 2021-06-01 | 3:02:29 | 1,322 | 37 | #66 Queen Maakhah TAMAR = Bath-Sheba, Wife of DAVID, Daughter of RUS |
+| 68 | suL2NTBRFTo | 2021-06-03 | 2:34:11 | 1,132 | 35 | #67 Meskh, Meshekh, Mosokh and Hebrew Exilarchs of Georgia & Babylon |
+| 69 | Nt3AYn1CXTs | 2021-06-05 | 2:57:49 | 1,248 | 9 | #68 David "The Innocent" King and Queen |
+| 70 | tiNmEDHcJUg | 2021-06-23 | 0:45:19 | 327 | 16 | The Prester's Five Magical Stones and His Cavern of "Infinite Thousands" of DRAGONS |
+| 71 | bubO9u4H-kY | 2021-06-07 | 3:24:39 | 1,470 | 86 | Prester John 69 Spiritual Superhero Holy Grail, more of a Dragon than Human Being |
+| 72 | a0dGdiWEQxM | 2021-06-20 | 3:20:54 | 1,581 | 25 | #70 AFGHAN, Son of Jeremiah, Grandson of SAUL the Son of Kish RASHID |
+| 73 | S7bLNunWE44 | 2021-10-26 | 3:39:01 | 1,543 | 60 | #71 "Church of the East", Mongol Khans, and Japan CIPANGU Land of Gold |
+| 74 | MPh7h3S1qI4 | 2021-10-31 | 3:42:28 | 1,657 | 20 | #72 Deliverer Called CHINA, Romance of Parsifal, and the GOLDEN Fruit |
+| 75 | hATIw-depPg | 2021-11-04 | 3:45:57 | 1,692 | 36 | #73 Emerald Foundation Stone, Emerald Scepter and Pillars of ANIAN!! |
+| 76 | WQXKjMNOQ3c | 2021-11-09 | 4:12:09 | 1,928 | 42 | #74 THE LAST NOBLE IMAGE OF THE NEGRO "Whom I Will Raise Up For Them" |
+| 77 | rOsjZHT_ib8 | 2021-11-17 | 4:08:07 | 1,805 | 5 | Part 75 "Red Jews" Beyond the Sambatyon River |
+| 78 | 1rDr6ct0HzE | 2022-02-01 | 1:33:26 | 756 | 10 | #76 Did a "BLACK MAN" Discover the Fountain of Youth? What is ZZYZX? |
+| 79 | QX8MDtPLBiU | 2022-02-02 | 4:02:13 | 1,661 | 116 | Part 77 Greatest of Earthly Rulers |
+| 80 | goN0NShfvCw | 2022-02-13 | 2:45:26 | 1,185 | 20 | Pt 78 Mongols, Israelites, Indians and ICONS |
 
-The 13 add 12,717 segments and 209,482 segment-words, ~29.7 hours.
-All 13 are captioned (panel-verified); the run is unbroken from #44
-to #56, Aug 2019 – Jun 2020, with a four-month gap between #50
-(2019-09-06) and #51 (2020-01-24).
+The 24 add 32,191 segments and 532,335 segment-words (500,144
+caption text-words), 830 chapters, ~73.5 hours. The run is unbroken
+from #57 to #80, Jun 2020 – Feb 2022, with three publication gaps:
+#65 (2020-12-27) to #66 (2021-05-28, ~5 months), #72 (2021-06-20)
+to #73 (2021-10-26, ~4 months), #77 (2021-11-17) to #78 (2022-02-01,
+~2.5 months). #71 was published 2021-06-07, before #70 (2021-06-23):
+the numbering and the publication order disagree for that pair.
+#70 is the shortest video in the whole compounded set (45 minutes,
+327 segments — a reading of the Letter's stones passage, not a
+survey). #79 has the most chapters of any video so far (116);
+#64 has the second most (103).
+#76 is the longest video compounded so far (4:12:09, 1,928 segments).
 
 ## Method and bias separation
 
@@ -88,235 +115,331 @@ Every claim is tagged one of:
 No channel belief is adopted as fact. No emotional/narrative framing
 is presented as fact. Auto-caption text is quoted exactly as it
 appears in the files, misspellings included ("prestor", "gangas",
-"Wang Kong", "car is", "exile art"); a quote is caption text, not
-cleaned speech.
+"Wang Kong", "car is", "exile art", "hawaii", "monkey", "rhubari");
+a quote is caption text, not cleaned speech.
 
 ### How this version was built
-- **Counted by grep:** all 51 full transcript files
-  (analysis/count_terms_v2.py, results in
-  analysis/term_counts_v2.json, deltas in
-  analysis/v2_delta_report.txt). Counts cover SEGMENT lines only
-  (lines beginning with a timestamp); headers and chapter headings
-  are excluded. A "hit" is one segment line containing the term;
-  "files" is how many of the 51 transcripts contain it at least once.
-- **Methodology fix vs v1.0:** the on-disk v1 count script differed
-  from the script that generated the v1 JSON for 9 terms (Star, Love,
-  Tribe, Heir, Tree, North, South, East, West used substring patterns
-  on disk but word-boundary patterns in the JSON). The v2 script uses
-  the word-boundary patterns and reproduces the v1 JSON exactly on
-  the 38 v1 files for all 9. Deltas in this version use the corrected
-  patterns. One count could not be reconciled: see "Phineas" in
-  Corrections to v1.0.
-- **Surveyed:** #44–#56 by chapter list + first/last segments
-  (analysis/survey_v2_new.txt) and by targeted verbatim quote
-  extraction per video (analysis/quotes_v2_new.txt). #1 ch. 9 and #4
-  remain the only full reads from v1.0; no video was read fully for
-  v2.0.
-- **No new live web checks were run for v2.0.** The Verified section
-  is carried from v1.0 unchanged; every new claim in this version is
+- **Counted by grep:** all 75 full transcript files (same script
+  method as v2.0: analysis/count_terms_v2.py patterns, segment lines
+  only; results recomputed from disk for this draft — the v3 JSON was
+  built in /tmp and is NOT saved in analysis/, because this is a
+  draft; the counting script itself is unchanged from v2.0). Counts
+  cover SEGMENT lines only (lines beginning with a timestamp);
+  headers and chapter headings are excluded. A "hit" is one segment
+  line containing the term; "files" is how many of the 75 transcripts
+  contain it at least once. Four terms v2.0 tabulated are NOT in the
+  v2 count script and were counted by direct grep for this version:
+  Tangu, Fountain of Youth, Mansa Musa, Koba. Deltas use the
+  disk-51 baseline (the same 51 files re-counted from disk today),
+  which reproduces v2.0's published totals exactly except for the six
+  seam-affected terms — see Corrections item 20.
+- **Surveyed:** #57–#80 by chapter list + first/last segments and by
+  targeted verbatim quote extraction per video (every new quote in
+  this compound comes from a transcript file on disk, with its
+  timestamp checked against that file). #1 ch. 9 and #4 remain the
+  only full reads from v1.0; no video was read fully for v3.0.
+- **No new live web checks were run for v3.0.** The Verified section
+  is carried from v2.0 unchanged; every new claim in this version is
   a channel claim, an inference from the files, or unverified.
 - **Caption-spelling limit (material):** auto-captions misspell proper
   names, so term counts UNDERCOUNT them. New renderings established
-  in #44–#56: "Killya"/"Killian"/"Kelly I'm" is the channel's name
-  for Daniel, second son of David (#45 4:20, #46, #48 12:53, #51,
-  #52); "Karaite" is rendered "car is"/"carry" (#52, 9 "car is"
-  hits); "exilarch" is rendered "exile art"/"exile arc"/"XLR"/
-  "eggs a lark" (#46 1:39:20, #56 25:25); "Anan" is rendered "anon"
-  (#52 1:17:04); "al-Kumisi" is rendered "Kumasi" once (#52 8:07);
-  "Septimania" is rendered "scepter mania" (#44 2:08:44, #45 49:00);
-  "Tangut" is spoken as "Tangu" (83 segment hits in 8 files: #53 (37),
-  #50 (15), #54 (14), #52 (8), #56 (4), #55 (3), #51 (1), #17 (1);
-  "Tangut" as spelled appears once, in #17);
-  "Georgiy" is spoken as "Georgie" (#48); "Rajadhiraja Jadaron" is
-  spoken as "Raja Raja Chola II" (#56, 18 segment lines with
-  "raja"). A zero count therefore means "the word as spelled never
-  occurs in the captions", not "the topic is absent". Title and
-  chapter-heading words are NOT counted in the transcript totals.
+  in #57–#80: "HaWah" is rendered "hawaii" (#66, throughout — the
+  Creator's name, spoken as HaWah, captioned as the island);
+  "Möngke/Mangu Khan" is rendered "monkey" (#73–#74; the channel
+  says so: "this mangi is monkey", #74, 42:07); "Meshech" is the
+  spoken form of the title's "Meskh/Meshekh/Mosokh" (39 hits, all in
+  #58–#72); "Karaite" is rendered "car is" (#60 2:41:53, #68
+  2:14:30 — but "car is" also occurs as ordinary English, so no clean
+  count is given for the new 24); "Ogier" is rendered "olgier"/"oh
+  gear" (#71); "Bagrationi" is rendered "bagrats" (#68 45:16);
+  "Kebra Nagast" is rendered "ethiopian camera" (#65 1:48:26);
+  "Cipangu" is rendered "kapangu" (#73); "Rubani/Gadi/Mani" are
+  rendered "rhubari/gaudy/money" (#57 6:36) but the channel names
+  them as Reuben/Gad/Manasseh in the same breath; "Khyber" is
+  rendered "kyber/kiber/keever" (#63); "exilarch" is rendered
+  "ex-larp" (#75 1:56:52) and "exile arks" (#68 24:06); "Uriah" is
+  rendered "yuri/jury" (#68); "Hittite" is rendered "hit type"
+  (#68 1:00:00); "Targum Sheni" is rendered "targum shani" (#64
+  23:54); "Chemehuevi" is rendered "kame hawaii" (#78 1:14:21);
+  "Piri Reis" is rendered "perry reis" (#57); "Calalus" is rendered
+  "kalelus" (#63–#65, #74); "Anan" is rendered "anon" (v2.0) and
+  "Killya" as "kelly/killy" and now also "achilleb" (#65 38:33).
+  A zero count therefore means "the word as spelled never occurs in
+  the captions", not "the topic is absent". Title and chapter-heading
+  words are NOT counted in the transcript totals.
 
-## Verified scale (updated 2026-11-29)
+## Verified scale (updated 2026-11-30)
 - Channel: 432 The Drop Radio, @432thedropradio, UCInS9NQEpFedHXP0lyuzPgQ.
   45.6K subscribers, 2,361 videos, joined July 2014, music@432thedrop.com.
 - Playlist: "Priest King Prester John", PLgUAWdp3QxDNQZIrxRcUsIg4w2bDn-rS1.
-  169 videos, 471.1 hours total, avg 167.3 min, 81,706 views (screenshot).
-  Description: Hosea 3:4-5.
+  169 videos, 471.1 hours total (verified by summing
+  playlist_index.csv: 1,696,033 seconds), avg 167.3 min, 81,706 views
+  (screenshot). Description: Hosea 3:4-5.
 - Series span: kingdrop 2016 pt 1 through Prester John #164 (2026-era posts).
-- Transcripts on file: **51 FULL** compounded here (#1, #4, #6–#15, #17–#28, #30–#56),
-  **40,337 segments, 702,456 segment-words, 975 chapter headings**,
-  92.7 hours = 19.7% of the playlist. 54 full transcripts are banked
-  as of this version's review (#57–#59 landed after this version was
-  built and are not compounded here). 115 stubs remain (5 confirmed
-  no-caption, 110 unchecked).
+- Transcripts on file: **75 FULL** compounded here (#1, #4, #6–#15,
+  #17–#28, #30–#80), **72,528 segments, 1,234,791 segment-words
+  (1,162,263 caption text-words), 1,805 chapter headings**,
+  166.2 hours = 35.3% of the playlist. 94 stubs remain (5 confirmed
+  no-caption, 89 unchecked).
 - Descriptions with text on file: **169/169** (168 with description
   text in analysis/descriptions.jsonl + n=1 via template_ref in
   analysis/template_description_video001.md). Failed: none.
 - Links: **5,803 occurrences, 1,288 unique URLs, 570 domains**
   (analysis/all_links.md, link_stats.json, 2026-11-27). 1,228 complete,
   4,489 truncated with "...", 86 null-url. Truncated URLs are flagged,
-  never guessed. (Unchanged from v1.0 — the descriptions set is complete.)
-- Caption coverage checked so far: 56 videos — 51 with captions, 5
+  never guessed. (Unchanged from v2.0 — the descriptions set is complete.)
+- Caption coverage checked so far: 80 videos — 75 with captions, 5
   without (#2, #3, #5, #16, #29, all panel-verified). Captions are
-  the rule in the videos checked so far (51 of 56).
+  the rule in the videos checked so far (75 of 80).
 
-## Transcript term counts (51 transcripts; segment-line hits)
-Method: see above. "Files" = of 51. Concentrations matter more than
+## Transcript term counts (75 transcripts; segment-line hits)
+Method: see above. "Files" = of 75. Concentrations matter more than
 totals: several big totals sit in a handful of videos. Deltas are vs
-v1.0 (38 transcripts).
+v2.0 (51 transcripts), baselined on the disk-51 re-count; the six
+seam-affected terms are marked with an asterisk (see Corrections
+item 20). Terms marked [grep] were counted by direct grep, not by
+the v2 count script.
 
 ### People (names the channel returns to)
-| Term | Files | Hits | v1.0 | Delta | Concentration |
+| Term | Files | Hits | v2.0 | Delta | Concentration |
 |---|---|---|---|---|---|
-| David | 48 | 1,937 | 1,027 | +910 | everywhere; new peaks #45 (115), #46 (134), #51 (89), #47 (81) |
-| King | 51 | 2,469 | 1,856 | +613 | generic; includes "king" generally |
-| John (rough) | 51 | 2,448 | 2,091 | +357 | includes "Prester John" + gospel references; #55 (76) |
-| Priest | 50 | 702 | 508 | +194 | |
-| Khan | 50 | 737 | 488 | +249 | |
-| Moses | 42 | 613 | 351 | +262 | new peaks #47 (51), #49 (54), #51 (30), #52 (30) |
-| Solomon | 46 | 398 | 283 | +115 | #56 (34), #46 (29) |
-| Prester | 49 | 396 | 310 | +86 | absent in #4 ("press John") and #49 |
-| Genghis | 30 | 347 | 117 | +230 | new cluster: #53 (46), #50 (32), #46 (30), #48 (27), #55 (25) |
-| Mongol | 41 | 326 | 220 | +106 | |
-| Daniel | 26 | 339 | 36 | +303 | THE new-arc name: #46 (119), #51 (86), #52 (49); was 13 files / 36 hits |
-| Jesse | 13 | 64 | — | new | #43 (25), #44 (8), #48 (8), #46 (6), #49 (6) — David's father, "sinless man" |
-| Elijah | 8 | 26 | — | new | #55 (14), #56 (4) |
-| John the Baptist | 11 | 36 | — | new | #55 (17), #48 (5) |
-| Anan (Ben David) | 13 | 28 | — | new | #47 (8), #45 (2), #51 (2); captions also render it "anon" |
-| Maimonides | 6 | 11 | — | new | #52 (4), #48 (2), #49 (2) |
-| Mendelssohn | 2 | 6 | — | new | #49 (5), #48 (1) |
-| Marco Polo | 28 | 115 | 74 | +41 | #51 (15), #55 (8), #48 (7), #50 (7) |
-| Alexander | 20 | 134 | 127 | +7 | #13 (29), #15 (42) still dominate; new 13 add 7 |
-| Mansa Musa | 6 | 6 | 2 | +4 | 1 hit each in #9, #10, #41, #47, #50, #52 — still barely named aloud |
-| Kenite(s) | 9 | 49 | 46 | +3 | #23 (16), #25 (9), #38–#40; new 13 add 3 |
-| Cush | 14 | 63 | 58 | +5 | #39 (32), #40 (11) — late cluster holds |
-| Canaan | 17 | 51 | 48 | +3 | #39 (11), #40 (11) |
-| Tamar | 18 | 50 | 33 | +17 | #19 (10), #25 (9); new peaks #47 (4), #49 (4) |
-| Enoch | 7 | 11 | 10 | +1 | |
-| Isaiah | 14 | 23 | 20 | +3 | #1 (7) |
-| Jeremiah | 17 | 75 | 56 | +19 | #23 (14), #27 (10), #39 (9) |
-| Hosea | 19 | 36 | 23 | +13 | #51 (5), #55 (3); playlist description cites Hosea 3:4-5 |
-| Ezekiel | 11 | 32 | 11 | +21 | new cluster: #46 (12), #44 (5); was #39 (7) |
-| Joseph | 28 | 84 | 62 | +22 | |
-| Abraham | 26 | 114 | 104 | +10 | #11 (49) dominates |
-| Jacob | 21 | 62 | — | new | #51 (12), #52 (10) |
-| Cain | 4 | 34 | 33 | +1 | #39 ch. 17 "Cain, Abel, and the Kenites" |
-| Chola | 47 | 256 | — | new | SERIES-WIDE, not a late topic: #56 (36), #14 (34), #35 (17), #13 (15), #10 (13) |
-| Queen | 35 | 255 | — | new | #56 (55), #25 (25), #10 (20) |
-| Prince | 50 | 372 | — | new | #56 (32), #19 (23), #10 (22) |
-| Phineas | 5 | 60 | 70 | −10 | CORRECTED count (see Corrections); #30–#32 core; 0 in #44–#56 |
-| Exilarch | 7 | 18 | — | new | ALL in #10–#27; ZERO in #44–#56 despite chapter titles in #46/#56 — captions render it "exile art" |
-| Kublai | 3 | 4 | 3 | +1 | rare; #46 adds 1 |
+| David | 72 | 3,736 | 1,937 | +1,799 | everywhere; new peak #67 (258), #69 (130), #71 (124), #68 (111) |
+| King | 75 | 4,142 | 2,469 | +1,673 | generic; includes "king" generally |
+| John (rough) | 75 | 3,993 | 2,448 | +1,545 | includes "Prester John" + gospel references |
+| Priest | 74 | 1,013 | 702 | +311 | |
+| Khan | 74 | 1,363 | 737 | +626 | |
+| Moses | 65 | 903 | 613 | +290 | |
+| Solomon | 67 | 785 | 398 | +387 | #65 (78 Nebuchadnezzar context), #67, #68 |
+| Prester | 71 | 532 | 396 | +136 | absent in #4 ("press John") and #49 |
+| Genghis | 54 | 597 | 347 | +250 | #74 (29), #73 (22), #75 (22), #80 (22) |
+| Mongol | 60 | 476 | 326 | +150 | |
+| Daniel | 45 | 507 | 339 | +168 | new peaks #65 (69), #60 (39) — the arc continues |
+| Jesse | 19 | 77 | 64 | +13 | |
+| Elijah | 15 | 67 | 26 | +41 | |
+| John the Baptist | 24 | 105 | 36 | +69 | |
+| Anan (Ben David) | 19 | 37 | 28 | +9 | |
+| Maimonides | 6 | 11 | 11 | 0 | arc ends at #49 |
+| Mendelssohn | 2 | 6 | 6 | 0 | arc ends at #49 |
+| Marco Polo | 48 | 178 | 115 | +63 | #73 (10), #74 (9) |
+| Alexander | 34 | 167 | 134 | +33 | #13 (29), #15 (42) still dominate |
+| Mansa Musa [grep] | 7 | 7 | 6 | +1 | 1 hit each in #9, #10, #41, #47, #50, #52, #57 — still barely named aloud |
+| Kenite(s) | 10 | 51 | 49 | +2 | #59 adds 2 |
+| Cush | 26 | 112 | 63 | +49 | |
+| Canaan | 27 | 80 | 51 | +29 | |
+| Tamar | 28 | 223 | 50 | +173 | THE new-arc name: #67 (84), #68 (31), #69 (34) |
+| Enoch | 8 | 12 | 11 | +1 | |
+| Isaiah | 25 | 54 | 23 | +31 | |
+| Jeremiah | 36 | 330 | 75 | +255 | THE new-arc prophet: #72 (83), #75 (29), #77 (23), #76 (21) |
+| Hosea | 41 | 134 | 36 | +98 | #73 closes on Hosea 3:5; #66 ch. 4 "Hosea 3 and captivity" |
+| Ezekiel | 26 | 94 | 32 | +62 | |
+| Joseph | 49 | 264 | 84 | +180 | #72 (Grand Canyon Joseph), #58 (emerald staff) |
+| Abraham | 38 | 153 | 114 | +39 | #11 (49) dominates |
+| Jacob | 38 | 125 | 62 | +63 | |
+| Cain | 9 | 44 | 34 | +10 | |
+| Chola | 66 | 400 | 256 | +144 | #56 (36) still the peak; #67 (11 Rusadan) |
+| Queen | 58 | 818 | 255 | +563 | THE new-arc word: #65 (112), #64 (102), #67 (100) |
+| Prince | 74 | 655 | 372 | +283 | |
+| Phineas | 10 | 65 | 60 | +5 | RETURNS, thinly: #61, #62, #69, #70, #79 (1 each) |
+| Exilarch | 7 | 18 | 18 | 0 | as spelled; renderings continue ("exile arks", "ex-larp") |
+| Kublai | 10 | 24 | 4 | +20 | #73 (10), with dates 1260–1294 |
 
 ### Places and peoples
-| Term | Files | Hits | v1.0 | Delta | Concentration |
+| Term | Files | Hits | v2.0 | Delta | Concentration |
 |---|---|---|---|---|---|
-| America | 51 | 945 | 658 | +287 | every transcript |
-| Israel/Israelite | 51 | 872 | 587 | +285 | every transcript |
-| Tribe | 48 | 306 | 240 | +66 | corrected pattern; every transcript but 3 |
-| Ethiopia/Ethiopian | 46 | 657 | 555 | +102 | #12 (94), #38 (73), #15 (52), #46 (38) |
-| Abyssinia | 13 | 33 | 14 | +19 | #46 (11) |
-| Maya | 7 | 10 | 6 | +4 | #1 (1), #11 (3); the Maya texts chapter is #1 ch. 7 |
-| India | 49 | 687 | 500 | +187 | |
-| China/Chinese | 49 | 600 | 339 | +261 | #50 (46), #53 (44), #48 (34) |
-| Georgia | 34 | 330 | 196 | +134 | new peaks #50 (49), #56 (33), #48 (24) |
-| Tartaria/Tartar | 38 | 159 | 130 | +29 | genuinely recurring, spread out |
-| Egypt | 40 | 253 | 194 | +59 | #54 (24) |
-| Rome/Roman | 40 | 226 | 171 | +55 | #54 (22) |
-| Babylon | 38 | 312 | 152 | +160 | #46 (66), #56 (17), #50 (15), #51 (14) |
-| Jerusalem | 36 | 180 | 121 | +59 | |
-| Africa | 45 | 337 | 281 | +56 | |
-| Asia | 41 | 219 | 144 | +75 | #55 (25) |
-| Europe | 48 | 397 | 346 | +51 | |
-| Russia | 35 | 200 | 114 | +86 | #46 (31) — the Fomenko/Russia strand deepens |
-| Atlantis | 27 | 91 | 77 | +14 | #32 (18), #42 (12), #18 (10), #45 (9) |
-| Antarctica | 6 | 66 | 60 | +6 | #33 (47), #34 (9) — and #56 (6), now tied to the Amazon queens |
-| Eden | 23 | 63 | 60 | +3 | |
-| Paradise | 25 | 115 | 99 | +16 | |
-| Zion | 25 | 73 | 68 | +5 | |
-| Amazon | 29 | 161 | — | new | SPLIT: river/region #43 (23), #45 (11) vs Amazon Queens #56 (66) |
-| Appalachia | 2 | 8 | — | new | #49 (5), #47 (3) — "Khan of Appalachia" |
+| America | 74 | 1,641 | 945 | +696 | every transcript but one |
+| Israel/Israelite | 75 | 1,531 | 872 | +659 | every transcript |
+| Tribe | 71 | 576 | 306 | +270 | |
+| Ethiopia/Ethiopian | 67 | 978 | 657 | +321 | |
+| Abyssinia | 27 | 136 | 33 | +103 | #60 (10), #76 |
+| Maya | 12 | 15 | 10 | +5 | |
+| India | 73 | 1,157 | 687 | +470 | |
+| China/Chinese | 73 | 1,201 | 600 | +601 | #73 (31 Japan/Cipangu context), #74 (15) |
+| Georgia | 48 | 501 | 330 | +171 | |
+| Tartaria/Tartar | 54 | 273 | 159 | +114 | |
+| Egypt | 61 | 370 | 253 | +117 | |
+| Rome/Roman | 59 | 331 | 226 | +105 | |
+| Babylon | 57 | 454 | 312 | +142 | |
+| Jerusalem | 56 | 271 | 180 | +91 | |
+| Africa | 68 | 520 | 337 | +183 | |
+| Asia | 62 | 436 | 219 | +217 | |
+| Europe | 69 | 577 | 397 | +180 | |
+| Russia | 51 | 260 | 200 | +60 | |
+| Atlantis | 38 | 128 | 91 | +37 | |
+| Antarctica | 20 | 196 | 66 | +130 | RETURNS: #57 (41), #64 (30), #73 (16), #77 (16) |
+| Eden | 32 | 94 | 63 | +31 | |
+| Paradise | 40 | 171 | 115 | +56 | |
+| Zion | 37 | 103 | 73 | +30 | |
+| Amazon | 45 | 324 | 161 | +163 | queens arc continues: #57 (40 "queen" context), #64–#65 |
+| Appalachia | 3 | 9 | 8 | +1 | |
 
 ### Topics and objects
-| Term | Files | Hits | v1.0 | Delta | Concentration |
+| Term | Files | Hits | v2.0 | Delta | Concentration |
 |---|---|---|---|---|---|
-| Dragon | 31 | 741 | 655 | +86 | #32 (146), #34 (93), #30 (90), #31 (73), #33 (72) still dominate; new 13 add 86 at ~6.6/video — the arc cools but does not end |
-| Copper | 38 | 180 | 135 | +45 | #44 (19), #42 (18), #38 (17) |
-| Gold | 39 | 140 | 106 | +34 | |
-| Holy Grail | 11 | 76 | 55 | +21 | #31 (32), #55 (10), #32 (8) |
-| Vibranium | 1 | 28 | 28 | 0 | #33 only — unchanged |
-| Fountain of Youth | 39 | 113 | 81 | +32 | #26 (18), #9 (14); new 13 add 32, incl. #51 (5), #55 (6) |
-| Naga | 36 | 174 | 110 | +64 | the channel's word for the dragon peoples; #37 (16), #44 (12), #35 (10) |
-| Koba | 1 | 11 | 11 | 0 | #32 only ("Koba=Pan") |
-| Voynich | 5 | 29 | 16 | +13 | #35 (13), #56 (12) — RETURNS in #56; #50 (1); still ZERO in #20 despite its title |
-| Sambatyon (as spelled) | 0 | 0 | 0 | 0 | caption-spelling artifact — see Method; the river IS #4's subject |
-| Sambatyon variants | 9 | 15 | — | new | #19 (5), #38 (2); none in #44–#56 |
-| Lost Tribes | 33 | 105 | 81 | +24 | |
-| Bloodline | 16 | 34 | 27 | +7 | |
-| Serpent | 21 | 88 | 83 | +5 | #24 (38) |
-| Firmament | 9 | 14 | 12 | +2 | |
-| Flat earth | 4 | 5 | 5 | 0 | small — not a leading topic |
-| Gog/Magog | 17 | 38 | 16 | +22 | new cluster: #48 (11), #45 (3) |
-| Nephilim | 1 | 1 | 1 | 0 | |
-| Anunnaki | 0 | 0 | 0 | 0 | never spoken in any of the 51 |
-| Reptilian | 4 | 9 | 9 | 0 | |
-| Melanin | 7 | 8 | 6 | +2 | #55 (2) |
-| DNA | 5 | 13 | 13 | 0 | #25 (9) — Columbus DNA |
-| Islam/Muslim | 34 | 218 | 158 | +60 | |
-| Quran | 4 | 17 | 0 | +17 | NEWLY SPOKEN: #49 (12), #48 (2), #50 (1), #56 (2) — was 0 in #1–#43 |
-| Vatican/Pope | 29 | 112 | 73 | +39 | #45 (11), #51 (11) |
-| Jesuit | 4 | 11 | 11 | 0 | #32 (7) |
-| Freemason | 4 | 13 | 2 | +11 | #54 (10) |
-| Illuminati | 2 | 2 | 2 | 0 | #1 (1), #18 (1) |
+| Dragon | 55 | 1,139 | 741* | +398 | REIGNITES: #66 (34), #64 (33), #70 (30), #74 (30); ~16.6/video in the new 24 |
+| Copper | 59 | 308 | 180 | +128 | #63 (Kuvera = copper) |
+| Gold | 60 | 289 | 140 | +149 | |
+| Holy Grail | 26 | 183 | 76 | +107 | #71 (Grail dynasty), #59 (Kinite Guardians) |
+| Vibranium | 1 | 28 | 28 | 0 | #33 only — still unchanged |
+| Fountain of Youth [grep] | 59 | 203 | 113 | +90 | #78 (16), #79 (12) — the Zzyzx turn |
+| Naga | 60 | 805 | 174 | +631 | THE new-arc word: #61 (61), #63 (56), #76 (52) — the dragon peoples |
+| Koba [grep] | 1 | 11 | 11 | 0 | #32 only — still unchanged |
+| Voynich | 9 | 46 | 29 | +17 | #76 (12, Ethel Voynich history), #68 (3) |
+| Sambatyon (as spelled) | 0 | 0 | 0 | 0 | caption-spelling artifact — see Method; the river IS #58/#77's subject |
+| Sambatyon variants | 14 | 36 | 15 | +21 | #58 (8), #77 (6), #76 (4) — the river RETURNS |
+| Lost Tribes | 50 | 221 | 105 | +116 | |
+| Bloodline | 22 | 42 | 34 | +8 | |
+| Serpent | 32 | 124 | 88 | +36 | |
+| Firmament | 16 | 36 | 14 | +22 | #77 (15, long reading) |
+| Flat earth | 6 | 7 | 5 | +2 | small — still not a leading topic |
+| Gog/Magog | 30 | 65 | 38 | +27 | |
+| Nephilim | 2 | 2 | 1 | +1 | |
+| Anunnaki | 0 | 0 | 0 | 0 | never spoken in any of the 75 |
+| Reptilian | 5 | 14 | 9 | +5 | |
+| Melanin | 8 | 9 | 8 | +1 | |
+| DNA | 6 | 14 | 13 | +1 | |
+| Islam/Muslim | 55 | 480 | 218 | +262 | #72 (8 Quran context), #65 (7) |
+| Quran | 14 | 42 | 17 | +25 | #72 (8), #65 (7) — the Sheba passages |
+| Vatican/Pope | 41 | 181 | 112 | +69 | |
+| Jesuit | 5 | 12 | 11 | +1 | |
+| Freemason | 7 | 22 | 13 | +9 | |
+| Illuminati | 4 | 4 | 2 | +2 | |
 | Rothschild | 0 | 0 | 0 | 0 | |
 | Rockefeller | 1 | 5 | 5 | 0 | #31 only |
 | CIA | 2 | 2 | 2 | 0 | |
-| NASA | 3 | 3 | 3 | 0 | |
+| NASA | 4 | 4 | 3 | +1 | |
 | Smithsonian | 1 | 5 | 5 | 0 | #24 only |
-| Silk Road | 2 | 2 | 0 | +2 | FIRST SPOKEN: #48 (1), #55 (1) — was 0 in #1–#43 |
-| Great Wall | 3 | 6 | 1 | +5 | #50 (3), #48 (2) |
-| Sabbath | 17 | 70 | 67 | +3 | #4's river rests "on the Shabbat" (0:33) |
-| Code | 28 | 163 | 32 | +131 | THE new-arc term: #51 (30), #47 (23), #52 (18); "who wrote the code" |
-| Sword | 25 | 106 | — | new | #50 (46), #53 (6) — "King Arthur's legendary blade" (#50 2:11:35) |
-| Scepter | 23 | 40 | — | new | the emerald scepter: #48 (3), #45 (3) |
-| Knight | 33 | 172 | 121 | +51 | #54 (9), #52 (8), #48 (7), #49 (7) |
-| Romance | 11 | 46 | — | new | #54 (18), #55 (10) — the Swan Knights romance |
-| Swan | 8 | 20 | — | new | #54 (5), #55 (5), #27 (3) |
-| Olmec | 4 | 43 | — | new | ALL in #53–#56: #55 (15), #53 (11), #54 (10), #56 (7) — "the first civilization in the Americas" |
-| Cathar | 4 | 27 | — | new | #49 (21), #47 (2), #48 (2), #50 (2) |
-| Katai | 8 | 15 | — | new | #47 (3), #48 (3), #49 (3) |
-| Qumran/Qum | 2 | 6 | 0 | +6 | FIRST SPOKEN: #52 (3), #55 (3) — all "Qumran" / Dead Sea Scrolls; see Corrections |
-| Tangu | 8 | 83 | — | new | the spoken form of Tangut: #53 (37), #50 (15), #54 (14), #52 (8), #56 (4), #55 (3), #51 (1), #17 (1) |
-| Tangut | 1 | 1 | — | new | as spelled, once, in #17 only |
-| Xia | 1 | 1 | — | new | as spelled, once, in #53 only — despite #53's title |
-| Three Moses | 2 | 7 | — | new | #49 (5), #48 (2) |
-| Fomenko | 8 | 19 | — | new | NOW SPOKEN BY NAME: #46 (5), #54 (4), #56 (3), #48 (2), #51 (2), #45 (1), #53 (1), #38 (1) |
-| Scaliger | 5 | 6 | — | new | #53 (2) |
-| Petavius | 4 | 4 | — | new | |
-| Sefer/Mitzvot | 2 | 2 | — | new | #45 (1), #47 (1) |
-| Aleppo Codex | 1 | 10 | — | new | #49 only (10 hits, ch. 9 "The Aleppo Codex mystery") |
+| Silk Road | 10 | 20 | 2 | +18 | #74 (9) — "the silk road ain't over there" |
+| Great Wall | 4 | 7 | 6 | +1 | |
+| Sabbath | 28 | 152 | 70 | +82 | |
+| Code | 52 | 402 | 163 | +239 | in ALL 24 new videos; "KTC" is the community form |
+| Sword | 43 | 147 | 108* | +39 | v2.0 printed 106; disk-51 is 108 — see Corrections 20 |
+| Scepter | 32 | 87 | 40 | +47 | the emerald scepter: #75 (12), #71 |
+| Knight | 56 | 361 | 172 | +189 | |
+| Romance | 32 | 154 | 46 | +108 | #74 defines it; #71, #73 |
+| Swan | 22 | 118 | 20 | +98 | the Swan Knights run on |
+| Olmec | 4 | 43 | 43 | 0 | arc ends at #56 |
+| Cathar | 7 | 30 | 27 | +3 | |
+| Katai | 23 | 72 | 15 | +57 | |
+| Qumran/Qum | 4 | 8 | 6 | +2 | #60 (1), #65 (1) |
+| Tangu [grep] | 19 | 136 | 83 | +53 | #74 (21), #75 (8) — still the spoken form of Tangut |
+| Tangut | 1 | 1 | 1 | 0 | as spelled, once, in #17 only |
+| Xia | 1 | 1 | 1 | 0 | as spelled, once, in #53 only |
+| Three Moses | 2 | 7 | 7 | 0 | arc ends at #49 |
+| Fomenko | 10 | 21 | 19 | +2 | nearly silent now: #57 (1), #65 (1) |
+| Scaliger | 5 | 6 | 6 | 0 | |
+| Petavius | 4 | 4 | 4 | 0 | |
+| Sefer/Mitzvot | 2 | 2 | 2 | 0 | arc ends at #47 |
+| Aleppo Codex [grep] | 8 | 19 | 10 | +9 | pattern "aleppo"; v2.0 counted the phrase in #49 only — see note below |
 
-### Absent from the spoken transcripts (0 hits in all 51)
-Patreon, JoiWorld, MHOE, Rafinesque, "American Nations", Sambatyon
-(as spelled), Rothschild, Anunnaki, Armageddon, Rapture, Kaiser,
-Lapis, Mizraim, Phut, Quartz, Mosque, Myrrh, Solstice, Karaite (as
-spelled), Kumisi/al-Kumisi (as spelled), Etzanoa, Georgiy, Gurkhan,
-Jadaron, Rajadhiraja, Soslan. (Qumran and Silk Road leave this list
-in v2.0; Quran leaves it too.) Note the caption-spelling caveat:
-"Karaite", "Kumisi", "Etzanoa", "Georgiy", "Gurkhan", "Jadaron",
-"Rajadhiraja" and "Soslan" are title/chapter words whose topics ARE
-discussed under other caption renderings — see Method and
-Title-vs-spoken gaps.
+Note on Aleppo Codex: v2.0 reported 10 hits in #49 for the phrase
+"Aleppo Codex". The v3 direct grep for the word "aleppo" gives 19
+hits in 8 files, 7 of them in the new 24 (#57: 1, #64: 2, #69: 1,
+#73: 2, #74: 1). The two counts use different patterns, so the +9
+delta is not clean; what is clean is that "Aleppo" is spoken in 5
+new videos.
 
-### Chapter-title inventory (975 headings, 916 distinct)
+### New vocabulary of the #57–#80 arc (first counted in v3.0)
+All counts are direct grep over the 75 files; "new24" is the
+contribution of #57–#80 alone.
+| Term | Files | Hits | new24 files | new24 hits | Concentration |
+|---|---|---|---|---|---|
+| Sheba | 42 | 544 | 95 | 449 | #67 (116), #65 (87), #64 (81) |
+| Lilith | 6 | 100 | 0 | 100 | ALL in the new 24: #64 (48), #65 (33), #63 (12) |
+| Nebuchadnezzar | 18 | 181 | 59 | 122 | #65 (78), #64 (27) |
+| Afghan | 12 | 292 | 5 | 287 | #72 (145), #77 (49), #75 (42) |
+| Saul | 21 | 110 | 7 | 103 | #72 (45), #75 (12), #77 (10) |
+| Kish | 6 | 45 | 2 | 43 | #72 (33), #77 (7) |
+| Rashid | 4 | 8 | 0 | 8 | #72 (5) |
+| Uriah | 5 | 69 | 0 | 69 | ALL in the new 24: #68 (27), #69 (24), #67 (10) |
+| Bath-Sheba | 14 | 72 | 4 | 68 | #67 (23), #68 (11), #69 (11) |
+| Rusadan | 4 | 16 | 0 | 16 | ALL in the new 24: #67 (11) |
+| Zzyzx | 2 | 38 | 0 | 38 | ALL in the new 24: #79 (23), #78 (15) |
+| Springer | 2 | 32 | 0 | 32 | ALL in the new 24: #79 (26), #78 (6) |
+| Hawah | 25 | 116 | 7 | 109 | #66 (21), #75 (11) — captioned "hawaii" |
+| KTC | 15 | 141 | 0 | 141 | ALL in the new 24: #66 (27), #69 (20), #71 (20) |
+| MHOE | 10 | 15 | 0 | 15 | ALL in the new 24; defined #77 1:06:10 |
+| Joy world | 9 | 22 | 0 | 22 | ALL in the new 24; two-word form of description-era "JoiWorld" |
+| Meshech | 6 | 39 | 0 | 39 | ALL in the new 24: #58 (19), #59 (7), #68 (6) |
+| Kabul | 5 | 77 | 0 | 77 | ALL in the new 24: #75 (37), #77 (17), #72 (14) |
+| Kheeber/Kyber | 5 | 113 | 0 | 113 | ALL in the new 24: #72 (57), #63 (21), #77 (21) |
+| Kuvera | 7 | 17 | 5 | 12 | #63 (6) |
+| Heber | 12 | 25 | 9 | 16 | #63 (7) |
+| Calalus/Kalelus | 13 | 41 | 0 | 41 | ALL in the new 24: #65 (8), #63 (6) |
+| Templar | 50 | 218 | 124 | 94 | #79 (33) — the trial chapters |
+| Japan | 30 | 114 | 35 | 79 | #73 (31), #74 (15), #76 (13) |
+| Cipangu/Kapangu | 4 | 10 | 0 | 10 | ALL in the new 24: #73 (4), #76 (4) |
+| Cathay | 28 | 108 | 23 | 85 | #74 (15), #76 (10), #78 (8), #80 (8) |
+| Church of the East | 8 | 28 | 10 | 18 | ALL 18 in #73 |
+| Green King | 1 | 15 | 0 | 15 | ALL in #58 |
+| Magi | 38 | 139 | 60 | 79 | #57 (18) |
+| Suspended animation | 7 | 39 | 5 | 34 | #62 (20) |
+| Marvel | 37 | 120 | 54 | 66 | #62 (27) |
+| Shaper | 23 | 77 | 27 | 50 | #62 (24) |
+| Dante | 2 | 6 | 0 | 6 | ALL in the new 24: #71 (4), #62 (2) |
+| Grand Canyon | 24 | 65 | 22 | 43 | #72 (11), #68 (9) |
+| Noble image | 38 | 163 | 109 | 54 | #71 (14), #73 (10), #76 (10) |
+| Emerald | 19 | 65 | 22 | 43 | #75 (17), #80 (12), #58 (9) |
+| Fisher King | 4 | 6 | 0 | 6 | ALL in the new 24: #59 (2), #71 (2) |
+| Ananite | 2 | 2 | 0 | 2 | ALL in the new 24: #65 (1), #75 (1) |
+| Jadaron | 6 | 12 | 0 | 12 | ALL in the new 24: #67 (4), #60 (3) |
+| Rapture | 2 | 2 | 0 | 2 | ALL in the new 24: #58 (1), #73 (1) |
+| Red Jew | 5 | 32 | 10 | 22 | #58 (10), #77 (8), #79 (4); #41 had 9 — v2.0 never counted it |
+| Saracen | 18 | 71 | 49 | 22 | #74 (8) |
+| Icon | 12 | 20 | 10 | 10 | #80 (8) |
+| Britannica | 10 | 19 | 8 | 11 | #80 (8) |
+| Piri Reis | 1 | 6 | 0 | 6 | ALL in #57 |
+| Hapgood | 1 | 5 | 0 | 5 | ALL in #57 |
+| Targum | 7 | 17 | 0 | 17 | ALL in the new 24: #57 (6), #64 (3) |
+| Leviathan | 8 | 47 | 11 | 36 | #64 (28) |
+| Lady Hana | 19 | 110 | 20 | 90 | #60 (24), #67 (15), #77 (11), #72 (10) |
+| Shambhala | 18 | 104 | 50 | 54 | #57 (40) |
+| Tanduk | 2 | 6 | 0 | 6 | ALL in the new 24: #74 (5), #68 (1) |
+| Black Cathay | 2 | 2 | 0 | 2 | ALL in the new 24: #74 (1), #78 (1) |
+| Asherah | 5 | 8 | 0 | 8 | ALL in the new 24: #64 (3) |
+| Esther | 15 | 30 | 13 | 17 | #57 (4), #64 (4) |
+| Meshach | 5 | 12 | 1 | 11 | #65 (6) |
+| Ashur | 12 | 27 | 8 | 19 | #60 (10) |
+| Ogier | 7 | 22 | 1 | 21 | rendered "olgier"/"oh gear": #71 (15) |
+| Ethel Voynich | 5 | 8 | 4 | 4 | #76 (4) |
+| Book of Jubilees | 3 | 4 | 3 | 1 | #75 (1) |
+| Phoenix | 19 | 50 | 38 | 12 | |
+| Quetzalcoatl | 1 | 2 | 0 | 2 | ALL in #68 |
+| Hyborian | 6 | 8 | 5 | 3 | #68 (2) |
+| Meru | 4 | 5 | 2 | 3 | |
+| Septimus | 2 | 4 | 0 | 4 | ALL in the new 24: #68 (3) |
+
+### Absent from the spoken transcripts (0 hits in all 75)
+Patreon, Rafinesque, "American Nations", Phut, Mizraim, Rothschild,
+Anunnaki, Quartz, Lapis, Myrrh, Solstice, Mosque, Kaiser, Armageddon,
+Karaite (as spelled), Kumisi/al-Kumisi (as spelled), Etzanoa,
+Rajadhiraja, Sambatyon (as spelled), Soslan, Georgiy, Gurkhan,
+Kassite, Maakhah, Orkhon, Kinite, JoiWorld (one-word spelling —
+"joy world", two words, has 22 hits in 9 files), "Scepter of Adam"
+(exact phrase — the content is spoken in #71, the phrase is not).
+(MHOE, Jadaron and Rapture leave this list in v3.0.) Note the
+caption-spelling caveat: "Karaite", "Kumisi", "Etzanoa", "Georgiy",
+"Gurkhan", "Rajadhiraja", "Soslan", "Kassite", "Maakhah", "Orkhon"
+and "Kinite" are title/chapter words whose topics ARE discussed
+under other caption renderings — see Method and Title-vs-spoken
+gaps. "Tusayan", "Nehushta" and "G'birah" are 0 in the 75 because
+they are #82–#83 titles, not yet transcribed.
+
+### Chapter-title inventory (1,805 headings, 1,694 distinct)
 Nearly every chapter title is unique to its video — no fixed chapter
-template is reused. Most-repeated titles: "conclusion" 5x, "the
-fountain of youth" 4x, "the quest for prester john" 4x, "the legend
-of prester john" 4x, then "introduction and context", "the tribe of
-moses", "historical connections", "introduction to prester john" 3x
-each. Recurring chapter subjects across videos: the Three Indias,
-the Fountain of Youth, the Voynich manuscript, Genghis Khan, the
-Sambatyon/Sabbath river, the Lost Tribes, Georgia, the Holy Grail,
-dragons (late arc), the Kenites/Rechabites (late arc), and — new in
-#44–#56 — Daniel and the code, the Karaite sect, the Three Moses,
-the Cathars, the Olmec, the Amazon queens, and the Swan Knights.
+template is reused. Most-repeated titles: "the fountain of youth" 7x,
+"prester john investigation" 7x, "the quest for prester john" 6x,
+"conclusion" 5x, "the voynich manuscript" 5x, then "introduction and
+context", "introduction to prester john", "locating prester john",
+"investigating prester john", "the legend of prester john",
+"historical analysis" 4x each. Recurring chapter subjects across
+videos: the Three Indias, the Fountain of Youth, the Voynich
+manuscript, Genghis Khan, the Sambatyon/Sabbath river, the Lost
+Tribes, Georgia, the Holy Grail, dragons, the Kenites/Rechabites, the
+Daniel/code arc, the Three Moses, the Cathars, the Olmec, the Amazon
+queens, the Swan Knights — and, new in #57–#80 — Sheba/Lilith and
+the queens, the Afghan/Kabul genealogy, the Emerald Staff and the
+foundation stone, the Church of the East and Cipangu, the Templars,
+Zzyzx and the Fountain of Youth, and the "noble image of the Negro".
 
 ## What the transcripts actually say — the channel's thesis (channel claims, quoted)
 
@@ -325,7 +448,8 @@ jaw is he David is he Joshua is he Jesse is he Moshe is he
 Melchisedec" (#43, 0:01–0:22, https://www.youtube.com/watch?v=l9I66MytixQ).
 The investigation is an identity hunt: one figure under many names.
 #44–#56 keep asking it and keep adding names to the list — Daniel,
-Anan, Killya, Jesse, Elijah, John the Baptist.
+Anan, Killya, Jesse, Elijah, John the Baptist. #57–#80 keep asking
+it and add Sheba, Lilith, Tamar, Afghan, the Green King, the Magi.
 
 ### 1. The identity chain: Prester John = King David = the Great Khan
 - #7 opens on it: "just cuz they put you back in 750 BC we ain't
@@ -380,6 +504,19 @@ Anan, Killya, Jesse, Elijah, John the Baptist.
   https://www.youtube.com/watch?v=qW6BDCe00vU); #55: "Genghis Khan
   uh becomes press teacher he becomes king day" (#55, 1:09:49,
   https://www.youtube.com/watch?v=oqFJF6uLsOI).
+- **v3.0 — the chain extends in #57–#80, and "David" gets denser
+  than ever:** "David" adds 1,799 hits (3,736 total), with #67 alone
+  contributing 258 — the densest David video in the series. #57:
+  "and this David King Reuben is the exact same person is Roger here
+  raja chola ii" (#57, 2:53:25,
+  https://www.youtube.com/watch?v=Ld6Yck9wLaw) — David = Reuben =
+  Roger/Raja Chola II. #67: "david his mother is rusadan" (#67,
+  1:23:13, https://www.youtube.com/watch?v=aR3WmXwLKb8). #69: "king
+  david is innocent of murder" (#69, 2:22:25,
+  https://www.youtube.com/watch?v=Nt3AYn1CXTs) — David "the
+  Innocent". #71: "King David and Prester John" is ch. 56 (2:04:39).
+  The chain now runs through the queens too: Sheba, Tamar and
+  Rusadan are David's mother, wife and line (section 17).
 
 ### 2. The 1165 Letter is the load-bearing document
 - #8, ch. 9 "The 1165 letter" and ch. 11 "The hoax letter": "the
@@ -405,6 +542,19 @@ Anan, Killya, Jesse, Elijah, John the Baptist.
   Genghis Khan Wars supposedly was" (#45, 53:43); #55 reads the
   emerald-scepter passage again: "have such wealth that he used a
   scepter of solid emerald" (#55, 1:53:51).
+- **v3.0 — the Letter is read again, whole, in #70:** the shortest
+  video in the set (45 minutes) is a reading of the Letter's stones
+  passage: "so let's belly flop right here in the interpolation e of
+  the presta john letter" (#70, 2:23,
+  https://www.youtube.com/watch?v=tiNmEDHcJUg); "precious stones my
+  this the president john letter 11 65 let's go our serenity abounds
+  in gold and silver" (#70, 17:30). #70 also reads the river-of-
+  stones passage: "truly beyond the river of stones are the 10
+  tribes of jews" (#70, 15:06). #75 reads the Letter's foundation
+  stone and pillars: "the world has a foundation stone" (#75,
+  24:28); "hugh said that he wielded an emerald scepter" (#75,
+  3:00:39, https://www.youtube.com/watch?v=hATIw-depPg). The Letter
+  is still the load-bearing document at #80.
 
 ### 3. The Three Indias are the Americas
 - #1: "prestor John must be related to these Indies these Americas"
@@ -437,6 +587,22 @@ Anan, Killya, Jesse, Elijah, John the Baptist.
   promised land the three India's is the ruler of Atlantica scepter
   mania Seven" (#45, 49:00) — Septimania joins the Three Indias as
   a promised-land kingdom; #46, ch. 26 "The three Indies" (2:00:21).
+- **v3.0 — the Americas strand is now read off the maps:** #78:
+  "will the real asia please stand up because i see america but i
+  don't see north america i see india superior" (#78, 31:54,
+  https://www.youtube.com/watch?v=1rDr6ct0HzE); "i see cathay i see
+  mexico i see india superior prestige" (#78, 32:04); "black cathay
+  as they call him these nagas in india superior" (#78, 32:49).
+  #74: "which meant black cathay or these melanated tribes of the
+  promised land right here in asia or india superior" (#74, 1:02:49,
+  https://www.youtube.com/watch?v=MPh7h3S1qI4). #68, ch. 33–34 "The
+  three Indias" / "The three Indias civil war" (2:15:21 / 2:20:20) —
+  the Three Indias are now at war with each other. #63: "so sibola
+  is interchangeable with kalelus they talk roman jewish colonies
+  we're talking hebrew" (#63, 2:22:13,
+  https://www.youtube.com/watch?v=oIPiupaTLAk) — Cibola = Calalus,
+  a Roman-Jewish colony. #65: "kalelus means promised land" (#65,
+  1:57:48, https://www.youtube.com/watch?v=xrHSgSncWV8).
 
 ### 4. The Sambatyon and the Lost Tribes (the Eldad ha-Dani strand)
 - #4, read in full, is the channel reading a scholarly account of
@@ -467,6 +633,20 @@ Anan, Killya, Jesse, Elijah, John the Baptist.
   arc (section 10) and into Josephus: #53 reads Josephus on the ten
   tribes at length (ch. 26–27, 37–38; 23 "Josephus" hits, the most
   in any video).
+- **v3.0 — CORRECTION: the Sambatyon RETURNS, as the series' stated
+  goal.** "Sambatyon" variants add 21 hits in the new 24 (#58: 8,
+  #77: 6, #76: 4, #59: 2, #73: 1). #58 closes on it: "fifty seven
+  and together we are searching for the sambanyan" (#58, 3:26:39,
+  https://www.youtube.com/watch?v=oUJt2Dgy-Ps). #58 reads a second
+  source on the river: "the gentile pliny so here's another source
+  on the sabbath river" (#58, 2:13:18); "once they have called it
+  the seb sabbatical river" (#58, 2:12:50). #77: "we've been talking
+  about this sabbath river since presta john 3.5" (#77, 2:17:28,
+  https://www.youtube.com/watch?v=rOsjZHT_ib8); "this sabbatical
+  river plays heavy places where now they are hidden away" (#77,
+  2:15:59). "Lost Tribes" adds 116 hits (221 total). The strand's
+  energy now runs through the Red Jews (section 19) and the Afghan
+  genealogy (section 18).
 
 ### 5. The hijack / chronology frame
 - #7: "they invented these timelines" (#7, 10:06); "the creators of
@@ -497,6 +677,17 @@ Anan, Killya, Jesse, Elijah, John the Baptist.
   duplications" (#54, 28:32). "Phantom"/"duplicates" language runs
   through all 13 new videos (e.g. #47 ch. 20 "Phantoms and
   duplicates", #50 ch. 4, #46 ch. 25 "The phantom chronology").
+- **v3.0 — the chronology-method strand goes nearly silent:**
+  Fomenko adds 2 hits in the new 24 (#57: 1, #65: 1); Scaliger and
+  Petavius add 0. The "phantom"/"duplicates" vocabulary continues
+  (e.g. #61 ch. 1 "The chronological investigation", #67 ch. 11
+  "Typology and phantoms", #79 ch. 2 "Chronological shifts", ch. 113
+  "The timeline contradiction"), but the named method drops out.
+  The hijack frame itself does not: #73 ch. 12 "Hijacking of
+  history" (16:55), #79 ch. 23 "Distinguishing the hijack" (33:33),
+  ch. 64 "Hijacked royalty" (1:54:50), #80 ch. 11 "Refuting False
+  Unity Narratives" (30:23) and ch. 15 "Cartography and Historical
+  Erasure" (52:11).
 
 ### 6. The copper-colored Americans (Webster 1828 strand)
 - #30: "the 1828 Noah Webster dictionary the definition of an
@@ -521,8 +712,18 @@ Anan, Killya, Jesse, Elijah, John the Baptist.
   over here in America for the Fountain of Youth in the last 500
   years" (#55, 10:46–10:54); #55, ch. 9 "Mongolian blue spots and
   melanin" (1:03:01) — the melanin/body-mark strand, first in #55.
+- **v3.0 — the strand gets its etymology:** #63: "we derived our
+  word copper from kuvera's name eventually the nagas" (#63,
+  1:26:59, https://www.youtube.com/watch?v=oIPiupaTLAk); "so they
+  derive the word copper from kuvera or keever they say the
+  bulgarian king" (#63, 1:55:53). "Copper" adds 128 hits (308
+  total). #77: "red ruddy copper colored khan the red jewels are
+  best known from classic yiddish writing" (#77, 3:09:17,
+  https://www.youtube.com/watch?v=rOsjZHT_ib8) — the copper-colored
+  people are now also the Red Jews. #78: "black cathay as they call
+  him these nagas in india superior" (#78, 32:49).
 
-### 7. The dragon arc (#28–#43) — a late-series turn, now revised
+### 7. The dragon arc (#28–#43) — a late-series turn, now revised twice
 - Dragons are nearly absent from #1–#27 (6 segment-hits total) and
   dominate #28–#43 (649 of 655 hits). #30: "Phineas is the last
   great dragon still alive today" (#30, 1:21); "Fort Triion Park Zoo
@@ -564,6 +765,24 @@ Anan, Killya, Jesse, Elijah, John the Baptist.
   opened glowing coals blazed forth", 24:59), #44 (12). Phineas is
   never named again after #32. Vibranium is never named again after
   #33. The arc's peak is behind the series; its vocabulary lingers.
+- **v3.0 — CORRECTION: the dragon arc REIGNITES.** #57–#80 add 398
+  "dragon" hits (1,139 total), ~16.6/video — back at #28–#43
+  levels in several videos (#66: 34, #64: 33, #70: 30, #74: 30).
+  "Naga" adds 631 hits (805 total) and is now the dominant dragon
+  vocabulary: #61 (61), #63 (56), #76 (52). #70 is a whole video
+  of dragons: "The Prester's Five Magical Stones and His Cavern of
+  'Infinite Thousands' of DRAGONS" — "infinite thousands" against
+  #30's "Phineas is the last great dragon still alive today": the
+  two claims sit in direct tension (see Claims ledger). #71: "more
+  of a Dragon than Human Being" (title). #74 gives the etymology:
+  "they call it the kundalini rising we say the dragon the dragon
+  etymology just means to see" (#74, 33:14,
+  https://www.youtube.com/watch?v=MPh7h3S1qI4); "then we're talking
+  the burning ones the fiery looking" (#74, 33:31). Phineas DOES
+  return, thinly (5 hits: #61, #62, #69, #70, #79): "we might have
+  to free phineas huh is that what you say do they move phineas"
+  (#79, 1:18:47, https://www.youtube.com/watch?v=QX8MDtPLBiU).
+  Vibranium and Koba still never return (0 new hits).
 
 ### 8. Georgia, Chola, and the Eastern kings
 - #14: "three ancient Tamil Empires... chera Chola and pandia"
@@ -599,6 +818,22 @@ Anan, Killya, Jesse, Elijah, John the Baptist.
   was always there (#14: 34, #13: 15, #10: 13), and it peaks again
   in #56 (36, "Raja Raja Chola II", the spoken form of the title's
   "Rajadhiraja Jadaron").
+- **v3.0 — Georgia is now Tamar's kingdom, and the exilarchs return
+  under a new spelling:** "Georgia" adds 171 hits (501 total).
+  #68 is the exilarch video ("Meskh, Meshekh, Mosokh and Hebrew
+  Exilarchs of Georgia & Babylon"), but the exilarchs are spoken as
+  "meshech" (39 hits, all in the new 24) and "exile arks": "about
+  the exile arks about to unite and collect the jews to collect his
+  nagas who live in the mountains of" (#68, 24:06,
+  https://www.youtube.com/watch?v=suL2NTBRFTo). "Jadaron" is now
+  spoken as spelled (12 hits, 6 files): "jadaron presterjah" (#67,
+  1:28:51, https://www.youtube.com/watch?v=aR3WmXwLKb8); "presto
+  john was roger roger chola the second jadaron" (#60, 1:58:39,
+  https://www.youtube.com/watch?v=vthTNWjK6sA). "Bagrationi" is
+  spoken once, as "bagrats": "the georgian kings georgian feudal
+  family of bragging toning the bagrats play" (#68, 45:16). #67
+  ties Georgia to the queens: "queen tamar ii is bathsheba" (#67,
+  46:23); "david his mother is rusadan" (#67, 1:23:13).
 
 ### 9. The 1122 Patriarch of the Indians (#37)
 - "calling himself John patriarch of the Indians appeared in Rome
@@ -611,8 +846,18 @@ Anan, Killya, Jesse, Elijah, John the Baptist.
 - **v2.0 — no new material:** the 1122 patriarch is not named in
   #44–#56. The Letter strand continues (section 2) but the 1122
   event drops out of the series after #37.
+- **v3.0 — CORRECTION: the patriarch returns in #75 and #80.**
+  #80: "president john was patriarch john of india who visited pope
+  collects this ii in 11 22 uh man so" (#80, 2:44:32,
+  https://www.youtube.com/watch?v=goN0NShfvCw); "the patriarch of
+  the indians man and now naga's claiming to be indians today don't
+  understand that they got a" (#80, 1:36:04). #75: "would be
+  president john aka priest john john patriarch of the india's
+  ethiopian goose" (#75, 3:37:39,
+  https://www.youtube.com/watch?v=hATIw-depPg). The 1122 event is
+  back in the series' closing video of this version.
 
-### 10. NEW — The Daniel arc (#45–#52): Daniel, Anan, and who wrote the code
+### 10. The Daniel arc (#45–#52): Daniel, Anan, and who wrote the code
 This is the largest new development in v2.0. "Daniel" goes from 36
 hits in 13 files to 339 in 26; "Code" goes from 32 to 163. The arc
 runs #45–#52 and is the series' second major turn, after the dragon
@@ -666,8 +911,28 @@ arc.
   Khan is who had the son of David captured" (#48, 26:54); "Genghis
   Khan hold King David's boy hostage who resembled him" (#52,
   12:58); "Genghis Khan rode upon King David" (#52, 50:16).
+- **v3.0 — the Daniel/code arc continues through all 24 new videos:**
+  "Daniel" adds 168 hits (507 total), "Code" adds 239 (402 total),
+  and "Code" is now spoken in 52 of 75 files. #65 is a Daniel video
+  (ch. 16 "Uncovering Daniel's origins", 37:44): "who's daniel man
+  y'all remember this man" (#65, 37:44,
+  https://www.youtube.com/watch?v=xrHSgSncWV8); "killian also known
+  as daniel was the second son of david king of israel" (#65,
+  39:52); and a new name variant: "this is achilleb also known as
+  daniel" (#65, 38:33). #60 peaks again on Daniel (39 hits). The
+  Karaite rendering continues: "now all you need to really know
+  about this car is man it's a jewish religious movement okay" (#60,
+  2:41:53, https://www.youtube.com/watch?v=vthTNWjK6sA); "goes into
+  the car it's the royal dynastic tribe of the tartars which press
+  the john belong the car is" (#68, 2:14:30). The Ananites are named
+  in #75: "his devoted followers who were called ananites" (#75,
+  2:06:46, https://www.youtube.com/watch?v=hATIw-depPg); Anan "when
+  anan's proclamation of himself as ex-larp became known he was
+  arrested by the authorities one sunday" (#75, 1:56:52). The code
+  is now also the community's own code: "ktc that mean keep the
+  code" (#67, 0:00) — see section 24.
 
-### 11. NEW — The Three Moses (#48–#49): Maimonides, Mendelssohn, the Cathars, the Aleppo Codex
+### 11. The Three Moses (#48–#49): Maimonides, Mendelssohn, the Cathars, the Aleppo Codex
 - The channel announces "these three Moses's": "about that other
   Moses and we're gonna get on these three Moses as well" (#48,
   9:53); "we talked about these three Moses's right so we got these
@@ -703,8 +968,14 @@ arc.
   (#49, 1:47:35); "Charles direct Ford wrote a book that included a
   chapter on the Appalachian Kingdom in North Georgia" (#49,
   1:48:03). "Appalachia" appears only in #47 (3) and #49 (5).
+- **v3.0 — the Three Moses arc ENDS at #49:** Maimonides, Mendelssohn,
+  "Three Moses" and "Sefer/Mitzvot" add 0 hits in the new 24. The
+  list is still never enumerated in one sentence. "Katai" adds 57
+  hits (72 total, 23 files) and "Cathar" adds 3 (30 total) — the
+  Cathar/Katai vocabulary outlives the Moses arc. "Aleppo" is spoken
+  in 5 new videos (#57, #64, #69, #73, #74).
 
-### 12. NEW — The Black Christ (#44, #47) and Jesse
+### 12. The Black Christ (#44, #47) and Jesse
 - "Black Christ" goes from 1 hit in #8 to 41 in 6 files, with #47
   (21) and #44 (13) carrying it: "images of their lord right of
   esque pulis we're talking black Christ we're talking the OG we're
@@ -723,8 +994,12 @@ arc.
   his handsome gifted in all" (#46, 21:43). Jesse is David's father,
   "sinless", and himself a Prester John — the chain now runs
   Jesse → David → Daniel → Solomon, all "Davids".
+- **v3.0 — the Black Christ arc ENDS at #47:** 0 new hits in the
+  new 24. Jesse adds 13 (77 total). The "black Christ" image is
+  replaced in the new arc by the "noble image of the Negro" (#76;
+  section 23) and by the Black Cathay (#74, #78).
 
-### 13. NEW — Elijah = John the Baptist (#55) and the Swan Knights romance (#54–#55)
+### 13. Elijah = John the Baptist (#55) and the Swan Knights romance (#54–#55)
 - #55's title: ELIJAH "John The Baptist" King of Kings. "Elijah"
   peaks here (14 of 26 total hits): "behold I was senior Elijah the
   Prophet before the coming of the Great and dreadful day" (#55,
@@ -752,8 +1027,23 @@ arc.
   he's turned he's time turned back to the age of thirty", #50,
   1:13:51). The channel gives two ages for the same renewal; the
   discrepancy is recorded, not resolved.
+- **v3.0 — the romance runs on, and the age discrepancy leans to
+  32:** "Romance" adds 108 hits (154 total, 32 files); "Swan" adds
+  98 (118 total, 22 files). #74 defines the term from a dictionary:
+  "romance a story written or recited in a verse telling of the
+  adventures of a" (#74, 1:50:43,
+  https://www.youtube.com/watch?v=MPh7h3S1qI4); "call it a thorian
+  romances but these are king david stories camelot is kalelus and
+  sir lancelot" (#74, 1:52:04). "Elijah" adds 41 (67 total); "John
+  the Baptist" adds 69 (105 total, 24 files). The Fountain age: "age
+  of 32" now has 25 segment hits in 18 files vs "age of thirty/30"
+  with 5 hits in 5 files, and #78 confirms 32 twice: "some say
+  preston was 1200 at least so he'll regain the age of 32" (#78,
+  54:45, https://www.youtube.com/watch?v=1rDr6ct0HzE); "turned back
+  to the age of 32 whether it be of a hundred or a" (#78, 1:11:16).
+  The 30 reading now stands alone in #50 against 32's 25 witnesses.
 
-### 14. NEW — The Amazon Queens and Antarctica (#56); the Voynich returns
+### 14. The Amazon Queens and Antarctica (#56); the Voynich returns
 - "Amazon" splits in two. The river/region: #43 (23), #45 (11 —
   deforestation as media blackout: "what's going on in the Amazon we
   don't talk Amazon here's a deforestation is it a cover-up is a
@@ -782,8 +1072,23 @@ arc.
   (#56, 3:37). #50 adds 1 ("it kind of reminds you of the Voynich
   manuscript a little bit right", #50, 2:18:21). Total now 29 in 5
   files; still zero in #20 despite its title.
+- **v3.0 — the queens and Antarctica become standing arcs:**
+  "Amazon" adds 163 hits (324 total); "Queen" adds 563 (818 total),
+  with #65 (112), #64 (102), #67 (100) passing #56's peak.
+  "Antarctica" adds 130 (196 total, 20 files): #57 (41, the
+  Antarctica video), #64 (30), #73 (16), #77 (16). #57 opens the
+  arc with maps: "piri Reis map another of my favorite maps this
+  baffling Perry Reis map of 1513" (#57, 8:01,
+  https://www.youtube.com/watch?v=Ld6Yck9wLaw); "this controversy
+  was precipitated when Professor Charles Hapgood published" (#57,
+  12:08). The Voynich adds 17 (46 total, 9 files), led by #76 (12):
+  "in new york city 1960 a musician and writer by the name of ethel
+  voynich died in her home at the age of 96" (#76, 3:49:32,
+  https://www.youtube.com/watch?v=WQXKjMNOQ3c); "of voynich it of
+  course had another name the cipher manuscript at least that is
+  what ethel called it" (#76, 3:54:00).
 
-### 15. NEW — The Olmec and Tangu/Xia (#53–#56); the World War; Septimania
+### 15. The Olmec and Tangu/Xia (#53–#56); the World War; Septimania
 - "Olmec" appears for the first time in the series in #53 and runs
   through #56 (43 hits, all in #53–#56): "are the Shia who were the
   Shi the Olmec were the first civilization in the" [Americas]
@@ -819,8 +1124,16 @@ arc.
   the channel's Theodoric is the historical Theodoric of Septimania
   (d. ~793) — the name is garbled in captions and no source is
   cited on camera.
+- **v3.0 — the Olmec stop, the Tangu run on, the war gets a
+  battlefield:** "Olmec" adds 0 hits in the new 24 — the topic ends
+  at #56. "Tangu" adds 53 (136 total, 19 files), led by #74 (21).
+  #74 names the war's battlefield: "he went against him with all
+  his people and they went so far that they came to the plane of
+  tanduk and there they made camp" (#74, 1:09:23); "mistook this for
+  a place name and so tanduk was interpreted as a plane somewhere in
+  asia" (#74, 1:07:15). Septimania adds no new material in #57–#80.
 
-### 16. NEW — What #44–#56 do NOT do
+### 16. What #44–#56 do NOT do (carried) — and what #57–#80 do NOT do (new)
 - The Sambatyon variants stop after #42. "Vibranium" stops after
   #33. "Phineas" stops after #32. "Koba" stops after #32. "Flat
   earth" (5 hits), "Nephilim" (1), "Reptilian" (9), "DNA" (13),
@@ -838,14 +1151,291 @@ arc.
   channel reads/discusses the Quran in the Cathar/Moses context.
   "Silk Road" crosses too: "we're talking Ganga sky Silk Road"
   (#48, 1:09:36); "spice routes in the Silk Roads" (#55, 11:16).
+- **v3.0 — what the new 24 do NOT do:** the Three Moses,
+  Maimonides, Mendelssohn, Sefer/Mitzvot, Black Christ, Olmec,
+  Exilarch (as spelled), Karaite (as spelled), Scaliger, Petavius,
+  Vibranium, Koba, Rockefeller, CIA, Smithsonian, Tangut (as
+  spelled), Xia (as spelled), Rajadhiraja, Etzanoa, Soslan, Georgiy,
+  Gurkhan, Kassite, Maakhah, Orkhon, Kinite add ZERO hits in #57–#80.
+  The small "conspiracy" vocabulary breaks its v2.0 zero: "Flat
+  earth" +2, "Nephilim" +1, "Reptilian" +5, "Illuminati" +2, "DNA"
+  +1, "NASA" +1, "Jesuit" +1 — all small, all passing mentions.
+  "Quran" adds 25 (42 total), "Silk Road" adds 18 (20 total),
+  "Qumran" adds 2 (8 total) — the late-era description terms keep
+  crossing into speech. "Patreon" is still never spoken in any of
+  the 75 transcripts.
+
+### 17. NEW — The Sheba/Lilith queens arc (#63–#69): Adam's first wife, the Queen of Heaven, Tamar
+This is the largest new development in v3.0. "Sheba" goes from 95
+hits in the first 51 transcripts to 544 in 42 files; "Lilith" goes
+from 0 to 100 in 6 files; "Queen" goes from 255 to 818; "Tamar"
+from 50 to 223. The arc runs #63–#69 (Dec 2020 – Jun 2021) and is
+the series' fourth major turn, after the Daniel/code arc.
+- The core claim, in #64's title: "Adam's 1st Wife Sheba (Lilith)
+  Mother of Dragons & Nebuchadnezzar". Spoken: "how to get from
+  sheba to lilith" (#64, 1:08,
+  https://www.youtube.com/watch?v=0gXtnwc3iug); "the targum connects
+  her directly with lilly sheba with lilith directly" (#64, 23:45);
+  "in kabbalah and zohar sheba isn't identified as a queen of a
+  prosperous land but as lilith" (#64, 29:19). The channel attributes
+  the identification to the Targum (specifically Targum Sheni, the
+  second Targum of Esther: "this targum shani is the second
+  elaboration of the book of esther", #64, 23:54) and to Kabbalah
+  and the Zohar. Whether those sources actually identify Sheba with
+  Lilith was not checked — see Unverified.
+- Sheba is the mother of dragons: "but were we just talking about
+  queen khalifa and her dragons her queen sheba and her dragons and
+  when she's being called the goddess of destruction" (#64, 19:05).
+  And of Nebuchadnezzar: "if nebuchadnezzar is the son of solomon
+  and sheba clearly he has a lot of a lot of swag" (#65, 12:48,
+  https://www.youtube.com/watch?v=xrHSgSncWV8); "we have to get
+  nebuchadnezzar's side of" (#65, 33:24). "Nebuchadnezzar" adds 122
+  hits in the new 24 (181 total), led by #65 (78).
+- #65 is the Queen of Heaven video: "we're digging on lilith we're
+  digging on the queen of heaven" (#65, 0:22); "sheba is also a gin
+  she's also a demonist" (#65, 7:02); "a jewish and arab myth right
+  we're going to get the koran connection a little bit more
+  maintains that the queen was actually a gin half human have them"
+  (#65, 21:55) — the queen as a jinn, half human, half demon, in the
+  Quran's telling. The channel compares three versions of the
+  Sheba/Solomon meeting: "queen sheba bill keis and king solomon in
+  the quran" (#65, 1:48:12); "in the quran with the event as
+  depicted in the hebrew bible and the ethiopian camera" (#65,
+  1:48:26) — "ethiopian camera" is the caption rendering of the
+  Kebra Nagast.
+- #67 is the Tamar video, and the densest "David" video in the
+  series (258 hits): "queen tamar ii is bathsheba" (#67, 46:23,
+  https://www.youtube.com/watch?v=aR3WmXwLKb8); "who had solomon
+  yeah that's his mother okay so queen tamar" (#67, 43:18); "david
+  his mother is rusadan" (#67, 1:23:13); "rusadan is a title sheba
+  is a title" (#67, 1:23:53). The channel also reads the standard
+  Bathsheba story aloud: "bathsheba became pregnant during an
+  adulterous affair with david while her husband was on a military
+  campaign" (#67, 24:30). #68 adds the husband: "and uriah who's
+  married to sheba" (#68, 59:41,
+  https://www.youtube.com/watch?v=suL2NTBRFTo); "ex-husband is jury
+  and sheba's ex husband is uriah the hit type manager" (#68,
+  1:00:00) — Uriah the Hittite, rendered "yuri"/"jury". "Uriah"
+  adds 69 hits, all in the new 24 (#68: 27, #69: 24).
+- **The channel corrects itself on camera:** #68: "we got it wrong
+  but keep that in mind the sheba tamar connection" (#68, 58:57).
+  The Sheba–Tamar connection is revised, not just asserted — the
+  only self-correction of this kind in the 75 transcripts.
+- **Internal tension, recorded not resolved:** "Sheba" is at once
+  Adam's first wife (Lilith, #64), Solomon's mother-figure
+  (Bathsheba/Tamar II, #67), and a title (Rusadan/Sheba as titles,
+  #67 1:23:53). The channel's "title" logic (v2.0: "David" is a
+  title) now extends to Sheba — but #64 treats Sheba as a person.
+  The two readings are not reconciled in the transcripts on file.
+
+### 18. NEW — The Afghan/Kabul genealogy (#72, #75, #77): Jeremiah's son, the Chief, the Missouri town
+- #72's title: "AFGHAN, Son of Jeremiah, Grandson of SAUL the Son
+  of Kish RASHID". Spoken: "afghan son of jeremiah who's the son of
+  king saul" (#72, 29:17,
+  https://www.youtube.com/watch?v=a0dGdiWEQxM); "jeremiah had a son
+  called afghan" (#72, 36:13); "in the timeline jeremiah had a son
+  afghan king saul had jeremiah" (#72, 40:38); "saul's father is
+  kish and the leader of the sons of israel was kish" (#72, 32:35);
+  "kish's hebrew name was changed to arab arashi" (#72, 33:42).
+  "Afghan" adds 287 hits in the new 24 (292 total), led by #72
+  (145); "Jeremiah" adds 255 (330 total), led by #72 (83); "Kish"
+  adds 43 (45 total), led by #72 (33); "Saul" adds 103 (110 total),
+  led by #72 (45). The genealogy is worked out live and left
+  tangled: "afghan now if king saul had jonathan that means jeremiah
+  would be" (#72, 30:31 — the sentence trails off); "afghana
+  jeremiah died approximately at the same time as his father saw"
+  (#72, 51:42).
+- Kabul is a place in America: "is this the only place in america
+  named kabul especially seeing that they're spelling it c-a-b-o-o-l"
+  (#75, 57:42, https://www.youtube.com/watch?v=hATIw-depPg);
+  "old legends claim that kabul was named after the indian chief who
+  lived there" (#77, 40:44,
+  https://www.youtube.com/watch?v=rOsjZHT_ib8); "just like the kabul
+  missouri they want to put you in afghanistan" (#77, 39:17).
+  "Kabul" adds 77 hits, all in the new 24 (#75: 37, #77: 17, #72:
+  14). The channel's Kabul is Kabul, Missouri — spelled "Cabool" —
+  and the "Chief Kabul" of its chapter titles (#77 ch. 2 "The legend
+  of Chief Kabul", 39:17).
+- The Khyber strand runs alongside: "kyber is the hebrew heber"
+  (#63, 1:29:04); "the hebrew heber h-e-b-e-r pronounced kever"
+  (#63, 1:30:51); "heber so where's the land of eber where's the
+  quivera kingdom" (#63, 1:32:07). "Kheeber/Kyber" adds 113 hits,
+  all in the new 24 (#72: 57, #63: 21, #77: 21). #72 also reads the
+  Grand Canyon material: "why are they finding you know these
+  egyptian bodies in the grand canyon" (#72, 22:29); "reports of
+  them finding the body of joseph so you know within this grand
+  canyon" (#72, 23:19); "this is where the press to be right that's
+  where the grand khan is right the grand canyon right" (#72,
+  1:04:23).
+
+### 19. NEW — The Red Jews and the Sambatyon (#58, #77): the return of the river
+- #58 announces the segment as a reading: "we're going right into
+  entangled stories the red jews of pre-modern yiddish" (#58,
+  1:11:38, https://www.youtube.com/watch?v=oUJt2Dgy-Ps); "the jews
+  knew that when the exile will come to an end the red jews" (#58,
+  1:29:56); "this ain't no christ business man they were sure that
+  the red jews would have come a long way to liberate us if it
+  weren't" (#58, 1:31:06). #77 reads the same material at length:
+  "other side of the sand beyond there lives a nation known as the
+  red jews my naga" (#77, 3:09:10,
+  https://www.youtube.com/watch?v=rOsjZHT_ib8); "red ruddy copper
+  colored khan the red jewels are best known from classic yiddish
+  writing most notably from mendel's kitchens" (#77, 3:09:17); "the
+  christian traditions of presterjah there we go and the red jews so
+  they put them together preston john and the red jews" (#77,
+  3:37:35). The source is named on camera as "Daniel Stein"
+  ("sabbatical river legend by daniel stein stein coquin", #77,
+  3:27:01) — see Unverified.
+- **Correction to v2.0:** "Red Jew" was never counted in v2.0. It
+  has 32 hits in 5 files — 9 of them in #41, 1 in #46 — so the Red
+  Jews predate the new arc; #58 and #77 are a return, not a debut.
+  The Sambatyon and the Red Jews arrive together in both videos:
+  the river separates the lost tribes, and the Red Jews beyond it
+  will liberate them at the end of exile.
+
+### 20. NEW — The Templar/Zzyzx turn (#78–#79): the Fountain's address, the trial
+- #78 asks the title question and answers it with a place: "i did a
+  black man discover the fountain of you" (#78, 25:12,
+  https://www.youtube.com/watch?v=1rDr6ct0HzE); "to say prestigious
+  like 1200 years old he took six baths to the fountain of youth"
+  (#78, 25:59); "research the zzzyzx role something tells me this
+  is where the fountain of youth is" (#78, 1:04:41); "1944
+  everything changed for zzyzx a man named curtis springer" (#78,
+  1:15:26); "called soda springs which was used by the mojave and
+  the kame hawaii people" (#78, 1:14:21). "Zzyzx" adds 38 hits, all
+  in the new 24 (#78: 15, #79: 23); "Springer" adds 32 (#79: 26).
+  #79 continues the history: "zzyzx by curtis howe springer there he
+  started the zz yzx mineral springs and health spa" (#79, 15:11,
+  https://www.youtube.com/watch?v=QX8MDtPLBiU); "the spa ran for
+  about 30 years" (#79, 49:09).
+- #79 is the Templar video (116 chapters, the most in any video):
+  ch. 57 "The Templar connection" (1:42:10), ch. 67 "The Templar
+  truth" (2:01:04), ch. 102–110 the arrest and trial. Spoken:
+  "nearly 5 000 templars were arrested simultaneously throughout all
+  france and put in prison" (#79, 3:19:03); "for the dismount five
+  thousand templars were arrested" (#79, 3:23:49). "Templar" adds 94
+  hits in the new 24 (218 total, 50 files), led by #79 (33).
+- #79's title claim, read from a source: "the greatest of earthly
+  rulers chooses to be known by the simple title prester instead of
+  by some more" (#79, 3:11:23). #79 also reads Columbus: "because
+  the book of prophecies was compiled by christopher columbus" (#79,
+  2:08:49); "columbus wasn't just looking to discover some new
+  lands he was looking" (#79, 2:10:55 — for Mount Zion, per the
+  surrounding passage); and names a scholarly study on camera:
+  "exegesis of empire towards a post-colonial reading of christopher
+  columbus's el libro de la profess" (#79, 2:06:46).
+
+### 21. NEW — The Emerald Staff, the foundation stone, and the pillars (#58, #70, #75)
+- #58 is the Emerald Staff video: "we're going to follow the path
+  of the staff we're going to dig on the green king" (#58, 12:37,
+  https://www.youtube.com/watch?v=oUJt2Dgy-Ps). The staff's journey:
+  "from the garden of eden he took the stick this sapphire staff
+  emerald scepter in his hand and went" (#58, 3:22:26); "after the
+  death of jake joseph the nobles of egypt came into the house of
+  joseph and they took the emerald staff the sapphire" (#58,
+  3:23:55). "Emerald" adds 43 hits in the new 24 (65 total).
+- The Green King is #58's new figure: "found in the concept of the
+  green king found in eastern christian apocalyptic literature"
+  (#58, 31:47); "arab arabic that tells of a green king from the
+  east to come in the last days" (#58, 32:05); "he's the original
+  pope manager he's the original preston david anointed green king"
+  (#58, 34:59); "noah green king the green one" (#58, 35:08).
+  "Green King" has 15 hits, all in #58. The Green King is Noah, is
+  David, is Prester John.
+- #75 is the foundation-stone video: "pillars of the world the world
+  stands upon pillars" (#75, 7:23,
+  https://www.youtube.com/watch?v=hATIw-depPg); "some say it stands
+  on twelve pillars according to the number of the tribes of israel"
+  (#75, 7:30); "others say that it stands or rests on seven pillars
+  god like the seven cities ago" (#75, 7:40); "the world has a
+  foundation stone" (#75, 24:28); "hawaii took an emerald" (#75,
+  26:41); "emerald scepter you know that moshe has this emerald
+  staff in the book of jubilees as well" (#75, 27:04) — the Book of
+  Jubilees is named as a source for Moses's emerald staff. The
+  title's "ANIAN" is never spoken in #75 (0 hits) — a title-vs-spoken
+  gap.
+
+### 22. NEW — The Magi, the Shaper, and the Marvel register (#62)
+- #62 is the "[DA BONUS]" video — a different register from the rest
+  of the series: "Animated Suspension of the Magi | Imagination of a
+  Child". Spoken: "john prepared to sit upon the seat of survival
+  which would place him in suspended animation" (#62, 34:54,
+  https://www.youtube.com/watch?v=PUZT8SqM-vE); "what is suspended
+  animation spinning animation is the temporary slowing or" (#62,
+  37:01); "we're going to talk about the imagination of a child"
+  (#62, 43:29). "Suspended animation" adds 34 hits in the new 24
+  (39 total), led by #62 (20).
+- The source is Marvel's Shaper of Worlds: "when the shaper formed
+  the world presto john was one of the four muses" (#62, 1:15:36);
+  "who's the shape of worlds man while we deal with ij city who's
+  the shaper of worlds" (#62, 1:14:25). "Shaper" adds 50 hits in the
+  new 24 (77 total), led by #62 (24); "Marvel" adds 66 (120 total),
+  led by #62 (27). Comic-book cosmology is used as source material
+  alongside the Bible, Josephus and the Letter — the first time in
+  the compounded set that a Marvel concept carries a whole video's
+  argument. "Dante" is named the same way in #71: "he didn't know
+  that dante inferno was so closely correlated with this mongol flow
+  and the great khan flow" (#71, 2:52:22,
+  https://www.youtube.com/watch?v=bubO9u4H-kY).
+
+### 23. NEW — The noble image and the 1911 Britannica (#76, #80)
+- #76's title: 'THE LAST NOBLE IMAGE OF THE NEGRO "Whom I Will
+  Raise Up For Them"'. Spoken: "all hope of a noble image of the
+  negro so when they demystify" (#76, 3:28:10,
+  https://www.youtube.com/watch?v=WQXKjMNOQ3c); "but until then all
+  hope of a noble image now you got obama you got martin luther king
+  what you got" (#76, 3:32:50); "that's a reflection of your noble
+  image over here my naga" (#76, 3:33:05). "Noble image" adds 54
+  hits in the new 24 (163 total, 38 files) — the phrase runs through
+  the whole series, but #76 makes it the title and the endpoint:
+  the noble image was destroyed and will be raised up. #71, ch. 11
+  "The noble image of the negro" (15:06) is the earlier statement.
+- #80 is the Britannica video: "1911 encyclopedia britannica we're
+  just gonna pick it up over here" (#80, 7:07,
+  https://www.youtube.com/watch?v=goN0NShfvCw); "i got the
+  encyclopedia britannica that was in the library i went right"
+  (#80, 24:19) — the channel says he read it in prison ("my days
+  behind the wall", #80, 23:47). "Britannica" adds 11 hits in the
+  new 24 (19 total), led by #80 (8). #80's recurring figure is
+  Charles V: "holy roman emperor charles v 1500 to 1558 say it with
+  me naga" (#80, 26:57); "and every time we talk about our press to
+  flow we always gotta bring it back to old charlesy boy" (#80,
+  0:18). #80 also names iconoclasm as a chapter subject (ch. 9
+  "Iconoclasm and Identity", 22:58; ch. 12 "Iconoclasm and Image
+  Erasure", 33:41) and reads the Letter's self-description again via
+  the Britannica entry.
+
+### 24. NEW — KTC and MHOE: the community code (#66–#80)
+- Two acronyms appear for the first time in the series, both defined
+  on camera, both used as sign-offs from #66 on. KTC: "ktc that mean
+  keep the code enjoy shabbat chillin in my role" (#67, 0:00,
+  https://www.youtube.com/watch?v=aR3WmXwLKb8); "return and when you
+  return you ktc you keep the code by what seeking hawaii" (#67,
+  2:28:38). "KTC" has 141 hits in 15 files, all in the new 24
+  (#66: 27, #69: 20, #71: 20). MHOE: "that's mhoe most high over
+  everything hey for joy world my keeps" (#77, 1:06:10,
+  https://www.youtube.com/watch?v=rOsjZHT_ib8). "MHOE" has 15 hits
+  in 10 files, all in the new 24. "Joy world" has 22 hits in 9
+  files, all in the new 24: "support joy world help us build a
+  fence" (#80, 2:45:12); "you do that by mhoe support mhoe get your
+  mob pack one in the drop shop" (#80, 2:45:04). The code is no
+  longer only the thing the investigation is about (who wrote the
+  Code of Laws) — it is also the community's rule: keep the code,
+  most high over everything, support the work. #66 is the Creator's-
+  name video that opens this turn: "let there be light so when
+  you're seeing was and be and is all that is hawah" (#66, 44:21,
+  https://www.youtube.com/watch?v=IOwHe0RDkmI) — HaWah, captioned
+  "hawaii", is the name of the Creator: was, and be, and is.
 
 ## Claims ledger
 
-### Verified (checked live, 2026-11-28, or by script against the files)
-Carried from v1.0 unchanged — no new live web checks were run for
-v2.0. Every item below was verified in v1.0; the new 13 transcripts
-add no contradiction to any of them.
-- **The 1165 Letter exists as a historical document, and the
+Counts: Verified 18, Channel claims 89, Inferences 13, Unverified
+32 — 152 items total. Every item is numbered so the counts are
+auditable. "Carried" items come from v2.0 unchanged unless a v3.0
+note says otherwise; no new live web checks were run for v3.0.
+
+### Verified (checked live in v1.0/v2.0, or by script against the files)
+- **V-1. The 1165 Letter exists as a historical document, and the
   channel's account of it is close to the scholarship.** A letter
   purporting to be from Prester John reached the Byzantine emperor
   Manuel I Komnenos in 1165; Alberic de Trois-Fontaines records it;
@@ -859,26 +1449,25 @@ add no contradiction to any of them.
   ebsco.com (Prester John myth). The channel's #8/#1 readings
   (1165, Manuel Comnenus, 72 kings, 30,000 at table) match these
   accounts; the 13,000 figure in #1 is a variant recension.
-- **Hugh of Jabala, 1145.** In 1145 the Syrian bishop Hugh of Jabala
-  reached the papal court and told of a Christian king-priest named
-  John in the East who had defeated the Persians and was marching
-  toward Jerusalem, blocked at the Tigris — the first mention of
-  Prester John (Otto of Freising). The channel's #1 ch. 9 reading
-  ("Bishop Hugh... arrived in Rome to appeal for Second Crusade...
-  a Fa[ar Eastern] King named simply John a nestorian Christian who
-  had invaded Persia... taken his army toward Jerusalem... unable to
-  get his troops across the Tigers") matches this. Source:
-  historyskills.com (Prester John), 1911 Encyclopædia Britannica
-  (Prester John), catholic.com/encyclopedia/prester-john.
-- **The 1122 Patriarch of the Indians.** In 1122 a man calling
-  himself "John, the patriarch of the Indians" appeared in Rome under
-  Pope Calixtus II and told of St Thomas's shrine in India; recorded
-  by Odo of Reims. Long treated as an origin point for the legend,
-  though scholars note the patriarch and the priest-king were only
-  united in one person later. The channel's #37 reading matches the
-  event. Sources: 1911 Encyclopædia Britannica (Prester John),
-  scalar.usc.edu (International Prester John Project, De Adventu).
-- **Rafinesque, *American Nations*, 1836.** C. S. Rafinesque,
+- **V-2. Hugh of Jabala, 1145.** In 1145 the Syrian bishop Hugh of
+  Jabala reached the papal court and told of a Christian king-priest
+  named John in the East who had defeated the Persians and was
+  marching toward Jerusalem, blocked at the Tigris — the first
+  mention of Prester John (Otto of Freising). The channel's #1 ch. 9
+  reading matches this. Source: historyskills.com (Prester John),
+  1911 Encyclopædia Britannica (Prester John),
+  catholic.com/encyclopedia/prester-john.
+- **V-3. The 1122 Patriarch of the Indians.** In 1122 a man calling
+  himself "John, the patriarch of the Indians" appeared in Rome
+  under Pope Calixtus II and told of St Thomas's shrine in India;
+  recorded by Odo of Reims. Long treated as an origin point for the
+  legend, though scholars note the patriarch and the priest-king
+  were only united in one person later. The channel's #37 reading
+  matches the event; #80 restates it ("visited pope collects this
+  ii in 11 22", #80, 2:44:32). Sources: 1911 Encyclopædia
+  Britannica (Prester John), scalar.usc.edu (International Prester
+  John Project, De Adventu).
+- **V-4. Rafinesque, *American Nations*, 1836.** C. S. Rafinesque,
   *The American Nations; or, Outlines of a National History of the
   Ancient and Modern Nations of North and South America*,
   Philadelphia, 1836, 2 vols; full text on archive.org at the URL
@@ -887,12 +1476,13 @@ add no contradiction to any of them.
   the book title, not the author — the attribution is verified
   externally. Note: vol. 1 also publishes the Walam Olum, now
   regarded as largely or entirely a fabrication.
-- **Gene Matlock, *India Once Ruled the Americas!*** A real book by
-  Gene D. Matlock (iUniverse, ISBN 978-0-595-13468-7). The channel
-  reads from it in #24 ("This is a uh book called India Once Ruled
-  the Americas", 0:25). Its thesis is fringe/revisionist, heavily
-  criticized; Matlock himself says his "Atlantis" may not be Plato's.
-- **The Granada Columbus DNA study is real — but the channel's
+- **V-5. Gene Matlock, *India Once Ruled the Americas!*** A real book
+  by Gene D. Matlock (iUniverse, ISBN 978-0-595-13468-7). The
+  channel reads from it in #24 ("This is a uh book called India
+  Once Ruled the Americas", 0:25). Its thesis is fringe/revisionist,
+  heavily criticized; Matlock himself says his "Atlantis" may not be
+  Plato's.
+- **V-6. The Granada Columbus DNA study is real — but the channel's
   version of it is wrong.** A 22-year study by José Antonio Lorente
   (University of Granada, not Cambridge) on remains attributed to
   Columbus, presented in the RTVE documentary *Colón ADN* (Oct
@@ -904,35 +1494,37 @@ add no contradiction to any of them.
   (5:02–5:09) and "DNA is clear Columbus was 100% African" (8:50) —
   gets the institution, the conclusion, and the certainty all wrong.
   See Corrections below.
-- **Templeton Dragon Fund (TDF) is real.** A closed-end fund, NYSE:
-  TDF, investing in China companies, incepted 20 Sep 1994. The
+- **V-7. Templeton Dragon Fund (TDF) is real.** A closed-end fund,
+  NYSE: TDF, investing in China companies, incepted 20 Sep 1994. The
   channel's #31 claim that it trades on the NYSE under TDF is true;
   the "World Dragon Fund" name and any connection to literal dragons
   are the channel's own reading. Source: franklintempleton.com.
-- **Webster's 1828 "American" definition is real.** "AMER'ICAN, n. A
-  native of America; originally applied to the aboriginals, or
-  copper-colored races, found here by the Europeans; but now applied
-  to the descendants of Europeans born in America." The channel's
-  #30 reading quotes the first clause; the caption cuts off before
-  the second clause, which the channel does not read aloud in that
-  segment.
-- **Operation Highjump is real.** The United States Navy Antarctic
-  Developments Program, 1946–47 (Task Force 68), 4,700 men, 13
-  ships, 33 aircraft, organized by Rear Adm. Richard E. Byrd;
-  commenced 26 Aug 1946, ended late Feb 1947. Byrd's 5 Mar 1947
-  *El Mercurio* interview warning of "hostile planes coming from the
-  polar regions" is real and is the usual source of the Highjump
-  lore. The channel's #33 framing (military mission, US Navy funded)
-  matches the record; "got his ass kicked" and the dragon/cover-up
-  reading are channel claims. Source: en.wikipedia.org/wiki/Operation_Highjump.
-- **Fomenko's New Chronology is real — and is pseudohistory.** Russian
-  mathematician Anatoly Fomenko (from the 1970s, popularized in the
-  1990s) argues ancient history is "phantom reflections" of medieval
-  events, with a global empire called Great Tartaria before 1600;
-  universally rejected by mainstream scholars. The channel's #13
-  "Fomenko's Chronology Method" chapter and "phantom" language match
-  Fomenko's terminology. Source: en.wikipedia.org/wiki/New_chronology_(Fomenko).
-- ***Dum Diversas* (18 June 1452) and *Romanus Pontifex* (8 Jan
+- **V-8. Webster's 1828 "American" definition is real.**
+  "AMER'ICAN, n. A native of America; originally applied to the
+  aboriginals, or copper-colored races, found here by the Europeans;
+  but now applied to the descendants of Europeans born in America."
+  The channel's #30 reading quotes the first clause; the caption
+  cuts off before the second clause, which the channel does not read
+  aloud in that segment.
+- **V-9. Operation Highjump is real.** The United States Navy
+  Antarctic Developments Program, 1946–47 (Task Force 68), 4,700
+  men, 13 ships, 33 aircraft, organized by Rear Adm. Richard E.
+  Byrd; commenced 26 Aug 1946, ended late Feb 1947. Byrd's 5 Mar
+  1947 *El Mercurio* interview warning of "hostile planes coming
+  from the polar regions" is real and is the usual source of the
+  Highjump lore. The channel's #33 framing (military mission, US
+  Navy funded) matches the record; "got his ass kicked" and the
+  dragon/cover-up reading are channel claims. Source:
+  en.wikipedia.org/wiki/Operation_Highjump.
+- **V-10. Fomenko's New Chronology is real — and is pseudohistory.**
+  Russian mathematician Anatoly Fomenko (from the 1970s, popularized
+  in the 1990s) argues ancient history is "phantom reflections" of
+  medieval events, with a global empire called Great Tartaria before
+  1600; universally rejected by mainstream scholars. The channel's
+  #13 "Fomenko's Chronology Method" chapter and "phantom" language
+  match Fomenko's terminology. Source:
+  en.wikipedia.org/wiki/New_chronology_(Fomenko).
+- **V-11. *Dum Diversas* (18 June 1452) and *Romanus Pontifex* (8 Jan
   1455) are real.** Pope Nicholas V authorized Afonso V of Portugal
   to subjugate Saracens, pagans and other unbelievers; *Romanus
   Pontifex* extended the grant. The channel's #1 reading ("to invade
@@ -941,7 +1533,7 @@ add no contradiction to any of them.
   closely. The channel garbles the second bull's date as "January
   5th 1452" (#1, 1:35:25–1:35:35); it is 8 January 1455. Source:
   en.wikipedia.org/wiki/Dum_Diversas, en.wikipedia.org/wiki/Pope_Nicholas_V.
-- **Cooper's Protocols note is verbatim.** *Behold a Pale Horse*
+- **V-12. Cooper's Protocols note is verbatim.** *Behold a Pale Horse*
   (Milton William Cooper, 1991) reprints the *Protocols of the Elders
   of Zion* with the author's note the channel reads in #1: "This has
   been written intentionally to deceive people. For clear
@@ -955,365 +1547,765 @@ add no contradiction to any of them.
   #1, 1:51:59–1:52:14). Sources: en.wikipedia.org/wiki/Milton_William_Cooper,
   skeptic.org.uk (Bill Cooper's book), stopthecrime.net (Cooper PDF
   of ch. 15).
-- **David Soslan is real; "Exilarch David VI" is not.** David Soslan
-  (d. 1207) was an Alan/Ossetian prince, second husband of Queen
-  Tamar of Georgia (reigned 1184–1213, the Georgian Golden Age),
-  father of George IV and Rusudan, a subordinate king consort. The
-  channel's #19 title "Exilarch David VI Soslan of Georgia" fuses
-  him with a Babylonian exilarchate title that has no "David VI";
-  the fusion is channel synthesis. The channel's #34 line "the
+- **V-13. David Soslan is real; "Exilarch David VI" is not.** David
+  Soslan (d. 1207) was an Alan/Ossetian prince, second husband of
+  Queen Tamar of Georgia (reigned 1184–1213, the Georgian Golden
+  Age), father of George IV and Rusudan, a subordinate king consort.
+  The channel's #19 title "Exilarch David VI Soslan of Georgia"
+  fuses him with a Babylonian exilarchate title that has no "David
+  VI"; the fusion is channel synthesis. The channel's #34 line "the
   beautiful sister who reigned as the Queen of Georgia 1184 for
   1213" matches Tamar's reign. Sources:
   en.wikipedia.org/wiki/David_Soslan, en.wikipedia.org/wiki/Tamar_the_Great.
-- **Benjamin of Tudela is real** (12th-century Jewish traveler,
+- **V-14. Benjamin of Tudela is real** (12th-century Jewish traveler,
   1159–1173), named in #19's chapter 7 title but never spoken in
   #19's captions. Source: Wikisource, *Curious Myths of the Middle
   Ages* (1876), Prester John.
-- **No zoo exists in Fort Tryon Park.** The park (67 acres, Upper
-  Manhattan) holds The Met Cloisters, a medieval-art museum opened
-  1938. Manhattan's zoos are the Central Park Zoo (and the Bronx Zoo,
-  in the Bronx). The channel's #30/#31 claim that "Fort Triion Park
-  Zoo in upper Manhattan is home to Phineas, a 140-year-old Aadian
-  green dragon" is false on its face. See Corrections below.
+- **V-15. No zoo exists in Fort Tryon Park.** The park (67 acres,
+  Upper Manhattan) holds The Met Cloisters, a medieval-art museum
+  opened 1938. Manhattan's zoos are the Central Park Zoo (and the
+  Bronx Zoo, in the Bronx). The channel's #30/#31 claim that "Fort
+  Triion Park Zoo in upper Manhattan is home to Phineas, a
+  140-year-old Aadian green dragon" is false on its face. See
+  Corrections below.
+- **V-16. [NEW, script-verified] The 75-transcript scale.** 75 full
+  transcripts on file (#1, #4, #6–#15, #17–#28, #30–#80): 72,528
+  segments, 1,234,791 segment-words (1,162,263 caption text-words),
+  1,805 chapter headings, 166.2 hours — verified by counting the
+  files on disk. The 51-file range reproduces v2.0's published
+  totals exactly (40,337 / 702,456 / 975 / 92.7h).
+- **V-17. [NEW, script-verified] The playlist totals.** 169 videos,
+  471.1 hours total, verified by summing playlist_index.csv
+  (1,696,033 seconds). The compounded 166.2 hours are 35.3% of the
+  playlist; the 75 videos are 44.4% of the playlist.
+- **V-18. [NEW, script-verified] Caption coverage.** 80 videos
+  checked: 75 with captions, 5 without (#2, #3, #5, #16, #29, all
+  panel-verified). Captions are the rule in the videos checked so
+  far (75 of 80).
 
 ### Channel claims (recorded, not adopted)
-Carried from v1.0, plus the new arc (marked NEW):
-- Prester John = King David = Genghis Khan = Mansa Musa = Alexander
-  = Arthur = Solomon (variously); Wang Khan = Moses; Mosoch/Mosak =
-  Moses; Khan = Cohen; the Kenites/Rechabites = the lost tribes'
-  law-keepers; Georgia = the exilarchs' kingdom; Chola II = Prester
-  John; the Three Indias = the Americas; the Euphrates = a river in
-  America; Anian/Anion = the biblical Arnon, in Peru; Quivira =
-  a Hebrew kingdom; the Sambatyon separates the lost tribes; the
-  Fountain of Youth is in America; 750 BC is really the 1200s;
-  chronology was invented by Scaliger/Petavius and rebuilt by
-  Fomenko's "Russian scientists"; the Act of 1871 formed a
-  corporation that replaced the Constitution; dragons are meteors
-  and are real, living animals (Phineas, in captivity in New York);
-  Antarctica holds dragons and "vibranium" (Wakandan and
-  "anti-metal"); the Voynich manuscript is 600-year-old "encrypted
-  Hebrew"; the copper-colored race of America are the true Americans
-  and the lost tribes of Israel; Columbus was "100% African" by DNA.
-- NEW: Daniel is the second son of David, older than Solomon, also
-  called Killya; Anan Ben David = Moses, who wrote the Code of Laws;
-  the Justinian Code IS the Mosaic law; Anan founded a faction of
-  the Karaite sect but not the sect itself; Daniel al-Kumisi is put
-  forward in #51's title as the answer to "Who Wrote the Code?" (a
-  question, not a stated claim); Genghis Khan took the title King
-  David after capturing
-  David's son; Charlemagne called himself David; Jesse (David's
-  father, "sinless") is Isa and also Prester John; Joshua is the son
-  of David; the Three Moses are Moses, Maimonides and Mendelssohn;
-  the Cathars are the Katai; the Khan of Appalachia is Prester John
-  in North Georgia; the Black Christ is Daniel/the indigenous image;
-  Elijah returning IS John the Baptist IS King of Kings; the Swan
-  Knights are Davidic romance; the Olmec were the first civilization
-  in the Americas; the Tangu are priest-kings and the Tangut in
-  America; Genghis Khan fought a World War against King David; the
-  Amazon queens (Tamar among them) held seats on Antarctica, in
-  Africa and in South America, and the Antarctic Prince Charles
-  Mountains were part of the Amazonian queendom of Sunda; Septimania
-  is a Hebrew principality in France ruled by Jewish kings Theodoric
-  I–II over the Seven Cities of Gold; the Fountain of Youth turns a
-  man back to age 32 (or 30); the Arnon is the Amazon.
-- The "hijack" frame: identities, timelines, scriptures and histories
-  were deliberately falsified by a "they" (Vatican, Holy Roman
-  Empire, Romanovs per Fomenko; "the Invader", the Pope, per #1);
-  the investigation recovers the true identity.
+Carried C-1–C-44 from v2.0 (the first bullet is v1.0's list, the
+second is v2.0's NEW list, the last is the hijack frame); C-45–C-89
+are new in v3.0. Each claim carries the video number and, where a
+verbatim quote grounds it, the timestamp and link.
+- **C-1.** Prester John = King David = Genghis Khan = Mansa Musa =
+  Alexander = Arthur = Solomon (variously).
+- **C-2.** Wang Khan = Moses.
+- **C-3.** Mosoch/Mosak = Moses.
+- **C-4.** Khan = Cohen.
+- **C-5.** The Kenites/Rechabites = the lost tribes' law-keepers.
+- **C-6.** Georgia = the exilarchs' kingdom.
+- **C-7.** Chola II = Prester John.
+- **C-8.** The Three Indias = the Americas.
+- **C-9.** The Euphrates = a river in America.
+- **C-10.** Anian/Anion = the biblical Arnon, in Peru.
+- **C-11.** Quivira = a Hebrew kingdom.
+- **C-12.** The Sambatyon separates the lost tribes.
+- **C-13.** The Fountain of Youth is in America.
+- **C-14.** 750 BC is really the 1200s.
+- **C-15.** Chronology was invented by Scaliger/Petavius and rebuilt
+  by Fomenko's "Russian scientists".
+- **C-16.** The Act of 1871 formed a corporation that replaced the
+  Constitution.
+- **C-17.** Dragons are meteors and are real, living animals
+  (Phineas, in captivity in New York).
+- **C-18.** Antarctica holds dragons and "vibranium" (Wakandan and
+  "anti-metal").
+- **C-19.** The Voynich manuscript is 600-year-old "encrypted
+  Hebrew".
+- **C-20.** The copper-colored race of America are the true Americans
+  and the lost tribes of Israel.
+- **C-21.** Columbus was "100% African" by DNA.
+- **C-22.** Daniel is the second son of David, older than Solomon,
+  also called Killya.
+- **C-23.** Anan Ben David = Moses, who wrote the Code of Laws.
+- **C-24.** The Justinian Code IS the Mosaic law.
+- **C-25.** Anan founded a faction of the Karaite sect but not the
+  sect itself.
+- **C-26.** Daniel al-Kumisi is put forward in #51's title as the
+  answer to "Who Wrote the Code?" (a question, not a stated claim).
+- **C-27.** Genghis Khan took the title King David after capturing
+  David's son.
+- **C-28.** Charlemagne called himself David.
+- **C-29.** Jesse (David's father, "sinless") is Isa and also Prester
+  John.
+- **C-30.** Joshua is the son of David.
+- **C-31.** The Three Moses are Moses, Maimonides and Mendelssohn.
+- **C-32.** The Cathars are the Katai.
+- **C-33.** The Khan of Appalachia is Prester John in North Georgia.
+- **C-34.** The Black Christ is Daniel/the indigenous image.
+- **C-35.** Elijah returning IS John the Baptist IS King of Kings.
+- **C-36.** The Swan Knights are Davidic romance.
+- **C-37.** The Olmec were the first civilization in the Americas.
+- **C-38.** The Tangu are priest-kings and the Tangut in America.
+- **C-39.** Genghis Khan fought a World War against King David.
+- **C-40.** The Amazon queens (Tamar among them) held seats on
+  Antarctica, in Africa and in South America, and the Antarctic
+  Prince Charles Mountains were part of the Amazonian queendom of
+  Sunda.
+- **C-41.** Septimania is a Hebrew principality in France ruled by
+  Jewish kings Theodoric I–II over the Seven Cities of Gold.
+- **C-42.** The Fountain of Youth turns a man back to age 32 (or 30).
+- **C-43.** The Arnon is the Amazon.
+- **C-44.** The "hijack" frame: identities, timelines, scriptures
+  and histories were deliberately falsified by a "they" (Vatican,
+  Holy Roman Empire, Romanovs per Fomenko; "the Invader", the Pope,
+  per #1); the investigation recovers the true identity.
+- **C-45. [NEW] Sheba IS Lilith, Adam's first wife, mother of
+  dragons (and of Nebuchadnezzar).** #64: "how to get from sheba to
+  lilith" (1:08); "the targum connects her directly with lilly
+  sheba with lilith directly" (23:45); "in kabbalah and zohar sheba
+  isn't identified as a queen of a prosperous land but as lilith"
+  (29:19). https://www.youtube.com/watch?v=0gXtnwc3iug
+- **C-46. [NEW] Tamar II IS Bathsheba; David's mother is Rusadan;
+  Rusadan and Sheba are titles.** #67: "queen tamar ii is bathsheba"
+  (46:23); "david his mother is rusadan" (1:23:13); "rusadan is a
+  title sheba is a title" (1:23:53).
+  https://www.youtube.com/watch?v=aR3WmXwLKb8
+- **C-47. [NEW] Nebuchadnezzar is the son of Solomon and Sheba.**
+  #65: "if nebuchadnezzar is the son of solomon and sheba clearly
+  he has a lot of a lot of swag" (12:48).
+  https://www.youtube.com/watch?v=xrHSgSncWV8
+- **C-48. [NEW] Uriah (Yuri) was Sheba's (ex-)husband; David slew
+  him and took Sheba.** #68: "and uriah who's married to sheba"
+  (59:41); "ex-husband is jury and sheba's ex husband is uriah the
+  hit type manager" (1:00:00).
+  https://www.youtube.com/watch?v=suL2NTBRFTo
+- **C-49. [NEW] Afghan is the son of Jeremiah, who is the son of
+  King Saul; Kish is Saul's father and leader of the sons of
+  Israel.** #72: "afghan son of jeremiah who's the son of king saul"
+  (29:17); "jeremiah had a son called afghan" (36:13); "saul's
+  father is kish and the leader of the sons of israel was kish"
+  (32:35). https://www.youtube.com/watch?v=a0dGdiWEQxM
+- **C-50. [NEW] Kabul is Kabul, Missouri (spelled Cabool), named for
+  an Indian chief.** #75: "is this the only place in america named
+  kabul especially seeing that they're spelling it c-a-b-o-o-l"
+  (57:42); #77: "old legends claim that kabul was named after the
+  indian chief who lived there" (40:44).
+  https://www.youtube.com/watch?v=hATIw-depPg
+- **C-51. [NEW] The Green King (Noah) comes from the east in the
+  last days, from Eastern Christian apocalyptic literature.** #58:
+  "found in the concept of the green king found in eastern christian
+  apocalyptic literature" (31:47); "noah green king the green one"
+  (35:08). https://www.youtube.com/watch?v=oUJt2Dgy-Ps
+- **C-52. [NEW] The emerald/sapphire staff passed from Eden to
+  Joseph to Egypt.** #58: "from the garden of eden he took the stick
+  this sapphire staff emerald scepter in his hand and went"
+  (3:22:26); "after the death of jake joseph the nobles of egypt
+  came into the house of joseph and they took the emerald staff the
+  sapphire" (3:23:55).
+- **C-53. [NEW] Kuvera is the origin of the word "copper"; Khyber =
+  Heber = Eber; Quivira is the land of Eber.** #63: "we derived our
+  word copper from kuvera's name eventually the nagas" (1:26:59);
+  "kyber is the hebrew heber" (1:29:04); "heber so where's the land
+  of eber where's the quivera kingdom" (1:32:07).
+  https://www.youtube.com/watch?v=oIPiupaTLAk
+- **C-54. [NEW] HaWah is the Creator's name: "was and be and is".**
+  #66: "let there be light so when you're seeing was and be and is
+  all that is hawah" (44:21).
+  https://www.youtube.com/watch?v=IOwHe0RDkmI
+- **C-55. [NEW] Zzyzx is where the Fountain of Youth is; Curtis
+  Springer founded it in 1944.** #78: "research the zzzyzx role
+  something tells me this is where the fountain of youth is"
+  (1:04:41); "1944 everything changed for zzyzx a man named curtis
+  springer" (1:15:26); #79: "zzyzx by curtis howe springer there he
+  started the zz yzx mineral springs and health spa" (15:11).
+  https://www.youtube.com/watch?v=1rDr6ct0HzE
+- **C-56. [NEW] The Magi were placed in suspended animation; the
+  Shaper of Worlds formed the world with Prester John as one of four
+  muses.** #62: "john prepared to sit upon the seat of survival
+  which would place him in suspended animation" (34:54); "when the
+  shaper formed the world presto john was one of the four muses"
+  (1:15:36). https://www.youtube.com/watch?v=PUZT8SqM-vE
+- **C-57. [NEW] The five magical stones of the Letter heal, and
+  beyond the river of stones are the Ten Tribes.** #70: "a stone a
+  stone mine of extraordinary power having the strength in it you
+  may say of incredible medicine" (8:26); "truly beyond the river of
+  stones are the 10 tribes of jews" (15:06).
+  https://www.youtube.com/watch?v=tiNmEDHcJUg
+- **C-58. [NEW] Calalus (Kalelus) = Cibola = the promised land,
+  founded 1st century BC by a Babylonian exodus; Camelot is
+  Calalus.** #63: "so sibola is interchangeable with kalelus they
+  talk roman jewish colonies we're talking hebrew" (2:22:13); #65:
+  "kalelus was founded in the first century bc by babylonian exodus
+  known as sylvanus" (54:45); "kalelus means promised land"
+  (1:57:48); #74: "camelot is kalelus and sir lancelot" (1:52:04).
+  https://www.youtube.com/watch?v=oIPiupaTLAk
+- **C-59. [NEW] Tanduk/Tenduc is the plain where Prester John fought
+  the Khan.** #74: "he went against him with all his people and they
+  went so far that they came to the plane of tanduk and there they
+  made camp" (1:09:23).
+  https://www.youtube.com/watch?v=MPh7h3S1qI4
+- **C-60. [NEW] The dragon's etymology is "to see"; dragons are the
+  burning ones; kundalini is the dragon.** #74: "they call it the
+  kundalini rising we say the dragon the dragon etymology just means
+  to see" (33:14); "then we're talking the burning ones the fiery
+  looking" (33:31).
+- **C-61. [NEW] The greatest of earthly rulers chooses the simple
+  title "Prester".** #79: "the greatest of earthly rulers chooses
+  to be known by the simple title prester instead of by some more"
+  (3:11:23). https://www.youtube.com/watch?v=QX8MDtPLBiU
+- **C-62. [NEW] Nearly 5,000 Templars were arrested simultaneously
+  throughout France.** #79: "nearly 5 000 templars were arrested
+  simultaneously throughout all france and put in prison" (3:19:03).
+- **C-63. [NEW] Columbus compiled the Book of Prophecies and was
+  looking for Mount Zion/the lost tribes, not just new lands.** #79:
+  "because the book of prophecies was compiled by christopher
+  columbus" (2:08:49); "columbus wasn't just looking to discover
+  some new lands he was looking" (2:10:55).
+- **C-64. [NEW] The 1122 patriarch (John, patriarch of the Indians)
+  visited Pope Callixtus II.** #80: "president john was patriarch
+  john of india who visited pope collects this ii in 11 22"
+  (2:44:32). https://www.youtube.com/watch?v=goN0NShfvCw
+- **C-65. [NEW] Kublai Khan ruled 1260–1294.** #73: "in the meantime
+  in china where's china kublai khan 1260-1294" (1:44:06).
+  https://www.youtube.com/watch?v=S7bLNunWE44
+- **C-66. [NEW] Charles V (1500–1558), Holy Roman Emperor, is the
+  recurring "Charlesy boy".** #80: "holy roman emperor charles v
+  1500 to 1558 say it with me naga" (26:57); "and every time we talk
+  about our press to flow we always gotta bring it back to old
+  charlesy boy" (0:18).
+- **C-67. [NEW] Dante's Inferno correlates with the Mongol/Great
+  Khan flow.** #71: "he didn't know that dante inferno was so
+  closely correlated with this mongol flow and the great khan flow"
+  (2:52:22). https://www.youtube.com/watch?v=bubO9u4H-kY
+- **C-68. [NEW] A king of the Nubian Christians will destroy
+  Mecca.** #71: "in addition foretold that a certain king of the
+  nubian christians would destroy the city of mecca and cast out the
+  scattered bones of the" (3:14:44).
+- **C-69. [NEW] Joseph's body/Egyptian bodies were found in the
+  Grand Canyon; the Grand Canyon is where the Grand Khan is.** #72:
+  "why are they finding you know these egyptian bodies in the grand
+  canyon" (22:29); "reports of them finding the body of joseph so
+  you know within this grand canyon" (23:19); "this is where the
+  press to be right that's where the grand khan is right the grand
+  canyon right" (1:04:23).
+- **C-70. [NEW] Black Cathay = the melanated tribes of the promised
+  land in Asia/India Superior.** #74: "which meant black cathay or
+  these melanated tribes of the promised land right here in asia or
+  india superior" (1:02:49); #78: "black cathay as they call him
+  these nagas in india superior" (32:49).
+- **C-71. [NEW] The Red Jews of pre-modern Yiddish folklore will
+  liberate the Jews at the end of exile.** #58: "the jews knew that
+  when the exile will come to an end the red jews" (1:29:56); "they
+  were sure that the red jews would have come a long way to liberate
+  us" (1:31:06).
+- **C-72. [NEW] The Church of the East operated freely throughout
+  China around 1275.** #73: "the church of the east could operate
+  freely throughout china around 1275 and east syria arc diocese"
+  (1:51:07). https://www.youtube.com/watch?v=S7bLNunWE44
+- **C-73. [NEW] Prester John is ~1,200 years old, took six baths in
+  the Fountain of Youth, and regains the age of 32.** #78: "to say
+  prestigious like 1200 years old he took six baths to the fountain
+  of youth" (25:59); "some say preston was 1200 at least so he'll
+  regain the age of 32" (54:45).
+- **C-74. [NEW] MHOE = "Most High Over Everything"; KTC = "Keep the
+  Code" — the community's code.** #67: "ktc that mean keep the code"
+  (0:00); #77: "that's mhoe most high over everything" (1:06:10).
+- **C-75. [NEW] The Sambatyon is the series' stated goal again:
+  "searching for the sambanyan".** #58: "fifty seven and together we
+  are searching for the sambanyan" (3:26:39).
+- **C-76. [NEW] David is "the Innocent," innocent of murder
+  (Uriah).** #69: "innocence see king david is innocent of murder so
+  i will compass your altar" (2:22:25).
+  https://www.youtube.com/watch?v=Nt3AYn1CXTs
+- **C-77. [NEW] The Voynich manuscript is a 15th-century copy; Ethel
+  Voynich died in NYC in 1960 at 96; she called it "the cipher
+  manuscript".** #76: "the so-called voynich manuscript is a 15th
+  century copy" (3:42:16); "in new york city 1960 a musician and
+  writer by the name of ethel voynich died in her home at the age of
+  96" (3:49:32); "of voynich it of course had another name the
+  cipher manuscript at least that is what ethel called it" (3:54:00).
+  https://www.youtube.com/watch?v=WQXKjMNOQ3c
+- **C-78. [NEW] The Piri Reis map (1513) and Hapgood's work show
+  Antarctica.** #57: "piri Reis map another of my favorite maps this
+  baffling Perry Reis map of 1513" (8:01); "this controversy was
+  precipitated when Professor Charles Hapgood published" (12:08).
+- **C-79. [NEW] The Ananites are Anan's followers; Anan proclaimed
+  himself exilarch and was arrested.** #75: "his devoted followers
+  who were called ananites" (2:06:46); "when anan's proclamation of
+  himself as ex-larp became known he was arrested by the authorities
+  one sunday" (1:56:52).
+- **C-80. [NEW] The Fisher King is the keeper of the Holy Grail.**
+  #59: "you know excalibur swords fisher kings is a title given to
+  the keeper of the holy grail" (2:54:07).
+  https://www.youtube.com/watch?v=ZCKaPwnDxpc
+- **C-81. [NEW] The scepter passed from Adam to Moses.** #71: "he
+  supposedly carried a scepter carved with pure ammo same scepter
+  adam had same scepter you know uh moshe head right" (2:20:11);
+  "the scepter the same scepter that moshe had to pluck out of the
+  garden of red" (49:23).
+- **C-82. [NEW] Phineas is still captive and must be freed ("free
+  Phineas").** #61: "or dragons and dragons or real free phineas for
+  in fact the princes or the khans of these indians are accustomed
+  to" (3:03:06); #79: "we might have to free phineas huh is that
+  what you say do they move phineas" (1:18:47).
+- **C-83. [NEW, chapter-title level] The Three Indias are at civil
+  war.** #68, ch. 34 "The three Indias civil war" (2:20:20) — the
+  spoken text does not state it in so many words.
+- **C-84. [NEW, chapter-title level] The Queen of Heaven is marked
+  with cakes bearing her image.** #65, ch. 5 "Ritual and spiritual
+  baking" (7:27) and ch. 13 "The symbolism of cakes" (29:05) — the
+  Jeremiah 7:18 motif, stated in chapter titles; the spoken text
+  discusses the cakes without one clean sentence.
+- **C-85. [NEW] The "noble image of the Negro" is the last noble
+  image, destroyed and to be raised up.** #76: "all hope of a noble
+  image of the negro so when they demystify" (3:28:10); "but until
+  then all hope of a noble image now you got obama you got martin
+  luther king" (3:32:50).
+- **C-86. [NEW] The world stands on pillars (twelve by the tribes,
+  or seven by the Seven Cities); the world has a foundation stone.**
+  #75: "some say it stands on twelve pillars according to the number
+  of the tribes of israel" (7:30); "others say that it stands or
+  rests on seven pillars god like the seven cities ago" (7:40); "the
+  world has a foundation stone" (24:28).
+- **C-87. [NEW, chapter-title level] Shambhala has seven kingdoms.**
+  #67, ch. 5 "Seven kingdoms of Shambhala" (8:24) — chapter-title
+  level; "Shambhala" is spoken 5 times in #67.
+- **C-88. [NEW, title level] The Emerald Foundation Stone and the
+  Pillars of Anian.** #75's title; the foundation stone and the
+  pillars are spoken (#75, ch. 7, 13), but "Anian" is never spoken
+  in #75 (0 hits) — a title-vs-spoken gap.
+- **C-89. [NEW] Rubani, Gadi & Mani are Reuben, Gad & Manasseh;
+  David King Reuben is Roger/Raja Chola II.** #57: "we're gonna talk
+  a little about the rhubari the gaudy the money the reuben gad
+  manasa connection" (6:36); "and this David King Reuben is the
+  exact same person is Roger here raja chola ii" (2:53:25).
+  https://www.youtube.com/watch?v=Ld6Yck9wLaw
 
-### Inferences (labelled)
-- **The series now has three arcs, not two.** #1–#27 (2016–2017) are
-  a text-and-map investigation: the Letter, the Three Indias, the
-  Sambatyon, Georgia/Chola, Fomenko, the papal bulls. #28–#43
-  (2017–2019) turn to dragons, Antarctica/Vibranium, the Kenites,
-  Anian/Quivira — 649 of 655 "dragon" hits sit in #28–#43, and
-  "Antarctica" (60 hits) sits almost entirely in #33–#34. **#44–#56
-  (2019–2020) turn again, to Daniel and the code:** "Daniel" adds
-  303 hits (339 total), "Code" adds 131 (163 total), "Babylon" adds
-  160 (312 total), "Genghis" adds 230 (347 total), and the new topics
-  — the Three Moses, the Karaite sect, the Black Christ, the Olmec,
-  the Amazon queens, the Swan Knights — all arrive here. The dragon
-  arc does not end but cools to ~6.5 hits/video, and the Sambatyon
-  strand stops entirely. The three-arc shape is a real structural
-  break, not a gradual drift.
-- **The channel reads aloud from books and articles on screen.**
-  Long passages in #1 ch. 9 (the Letter, Hugh of Jabala, Dum
-  Diversas), #4 (Eldad ha-Dani/Sambatyon), #24 (Matlock), #38
-  (pp. 166–167, copper-colored race) are read verbatim with the
-  channel's interjections between them. The read passages track
-  published sources closely (verified where checked); the
-  interjections are where the channel's own synthesis lives. The
-  boundary between "read" and "said" is usually audible in the
-  transcript (a shift to first-person address: "let's go", "whoa",
-  "can you see that"), but the captions do not mark it. **v2.0:**
-  #53 reads Josephus on the ten tribes at length (ch. 26–27, 37–38);
-  #47–#49 read from Maimonides/Mendelssohn material and the Aleppo
-  Codex discussion; the $999 book ("medieval history/Empire of the
-  Israelites", author garbled in captions) is cited repeatedly
-  (#47 23:38, #48 5:19, #50 2:13:05, #51 1:24:32) but never
-  identified on camera.
-- **The channel is aware its sources are contested.** It raises the
-  Letter's possible forgery itself (#8, 34:51), notes the Netflix
-  *Marco Polo* "does not follow historical records" (#9, 48:30),
-  and asks "is he a hijack or not hijack" (#1, 1:16:33). The
-  investigation's stance is not "everything is true" but "the
-  official story is the hijack; sort the rest by reading".
-- **Hosea 3:4-5 (the playlist description) is programmatic, not
-  incidental.** "Hosea" appears in 19 of 51 transcripts (36 hits,
-  up from 12 of 38), and #43 devotes ch. 9 to "Hosea and the return
-  to David" — the return of the Davidic king is the series'
-  endpoint, not just its premise. #51 (5 hits) and #55 (3 hits) keep
-  citing Hosea 3:5 ("David Hosea three and five man search search",
-  #51, 1:13:15).
-- **The Three Moses are Moses, Maimonides and Mendelssohn.**
-  Inference from structure: the channel announces "these three
-  Moses's" (#48, 9:53; #49, 45:24) in videos whose chapters are
-  "The three Moses figures" (#48 ch. 3, #49 ch. 8) and names exactly
-  two other Moseses — Maimonides ("Moses Maimonides foremost
-  intellectual", #48, 13:44) and Mendelssohn ("Moses Mendelssohn",
-  #48, 21:18; #49, 54:43) — but never states the three-name list in
-  one sentence in the transcripts on file. Treat as inference, not
-  channel claim, until a transcript states it outright.
-- **"David" is a title in the late arc, not a person.** #51: "if
-  Daniel is the son of David he's a David Solomon's are David"
-  (12:47); #53: "Genghis Khan calling himself King David after
-  that" (18:27); #49: Charlemagne "called himself David" (15:40).
-  The identity chain's logic shifts in #44–#56 from "X IS David"
-  (one man, many names) to "X holds the title David" — which is why
-  the chain can keep growing without contradiction. This is an
-  inference about the channel's method, drawn from the counts
-  ("David" 1,937 hits, 48 of 51 files) and the quotes above.
+### Inferences (by the investigator, from transcript text)
+- **I-1. Four arcs, not three.** v2.0 said three arcs (hunt, code,
+  war). v3.0: the new 24 add a fourth — the queens/genealogy arc
+  (#63–#69) — and a fifth, the community arc (MHOE/KTC, #67/#77),
+  is now visible. The arcs are named by the series' own chapter
+  titles and by counts: "Queen" 255→818, "Sheba" 95→544, "Lilith"
+  0→100, "KTC" 0→141.
+- **I-2. The channel reads aloud from books.** v2.0's inference
+  stands and is extended: in the new 24 the sources named on camera
+  are more scholarly (Baum & Winkler, Hapgood, the 1911
+  Encyclopaedia Britannica, the Book of Jubilees, Dante, Targum
+  Sheni) and less self-published. The channel still reads long
+  passages verbatim — the method is unchanged, the shelf is better.
+- **I-3. The channel is aware its sources are contested.** v2.0
+  inferred this from the channel's own caveats. v3.0 adds the
+  channel's on-camera self-correction: "we got it wrong but keep
+  that in mind the sheba tamar connection" (#68, 58:57). A channel
+  that corrects itself on camera is a channel that knows its
+  identifications are revisable — which makes the identifications
+  hypotheses, not findings.
+- **I-4. Hosea 3:4-5 is the series' programmatic text.** "Hosea" now
+  134 hits in 41 files (v2.0: 44 in 26); #79 alone adds 6. The
+  chapter "Hosea 3:4-5 — The Children of Israel" recurs across the
+  series. The series' thesis — Israel without king or priest,
+  restored at the end of days — is Hosea 3:4-5 read as prophecy.
+- **I-5. The Three Moses inference still stands unresolved.** v2.0
+  inferred three Moseses (biblical Moses, Maimonides, Mendelssohn)
+  from the title "The Three Moses" (#46) and the "Moses" counts. The
+  new 24 add 0 hits for "Maimonides" and 0 for "Mendelssohn"; "Three
+  Moses" is still never spoken as a list. The inference remains an
+  inference, and it is now weaker than it was in v2.0: the channel
+  has not returned to it in 24 videos.
+- **I-6. "David" is a title — and now "Sheba" is a title too.**
+  v2.0 inferred that "David" functions as a title in the channel's
+  usage (a role, not a person). #67 makes it explicit for Sheba:
+  "rusadan is a title sheba is a title" (1:23:53). The channel's
+  resolution to its own identity pile-ups is to turn names into
+  titles — which means any equation (X = Y) can be re-made by
+  changing which title a person holds. The equations are therefore
+  unfalsifiable within the system.
+- **I-7. [NEW] "Monkey" is Möngke Khan — and the channel says so.**
+  #74: "this mangi is monkey" (42:07). The caption renders the
+  Mongol emperor's name as "monkey"; the channel's gloss is the
+  evidence for the reading, not the caption alone. Inference: other
+  grotesque caption renderings in the new 24 ("hawaii" for HaWah,
+  "hit type" for Hittite, "ex-larp" for exilarch) are the same
+  phenomenon, and the channel's spoken gloss — where it exists — is
+  the only safe way to resolve them.
+- **I-8. [NEW] "Joy world" is the spoken form of description-era
+  "JoiWorld".** "Joy world" (two words) has 22 hits in 9 files, all
+  in #57–#80; the one-word spelling "JoiWorld" still has 0 hits in
+  the transcripts. The description-era "JoiWorld" (v0.2) is therefore
+  a description artifact; the spoken form is two words. Inference
+  only — the channel never says "joy world is what I wrote as
+  JoiWorld" on camera.
+- **I-9. [NEW] The series' center of gravity has moved from
+  identity-hunt to genealogy and queens.** The new 24's dominant
+  terms are genealogical: "Sheba" +449, "Tamar" +173, "Afghan" +287,
+  "Jeremiah" +255, "Saul" +103, "Kish" +43, "Queen" +563, "Lilith"
+  +100, "Kabul" +77, "Kheeber/Kyber" +113. The hunt terms ("Prester
+  John" itself, "Fountain of Youth", "Sambatyon") are still present
+  but are now the background; the foreground is who begat whom.
+- **I-10. [NEW] The Khan-vs-John war is now a named war with a
+  battlefield.** v2.0 inferred a "war" arc from the Khan counts and
+  the "Genghis Khan fought a World War against King David" claim
+  (C-39). #74 names the battlefield (Tanduk, C-59) and #73 names the
+  Khan's reign (Kublai 1260–1294, C-65). The war is now a dated,
+  placed event in the channel's system — which makes it testable
+  against the historical record of the Battle of Yehuling (1211) or
+  the Mongol campaigns, none of which the channel cites.
+- **I-11. [NEW] The channel's method in the new arc is: read a
+  source aloud, then equate its figures with the Davidic line.**
+  #64 reads Targum Sheni/Kabbalah/Zohar, then equates Sheba with
+  Lilith; #65 reads the Quran, then equates Nebuchadnezzar with
+  Solomon's son; #72 reads a genealogy, then equates Afghan with
+  Jeremiah's son. The reading is verifiable (the source is named);
+  the equation is not (it is the channel's move). Separating the
+  two is the whole of this compound's method.
+- **I-12. [NEW] "Title" is the channel's resolution to identity
+  pile-ups.** When two identifications collide (Sheba is a person
+  and also Bathsheba; David's mother is Rusadan and also Sheba),
+  the channel resolves it by declaring the name a title (C-46).
+  This is a productive move for the channel (it lets the system
+  keep growing) and a fatal one for falsifiability (any
+  contradiction can be dissolved the same way). The compound records
+  the move; it does not adopt it.
+- **I-13. [NEW] The community code (KTC/MHOE) is the
+  investigation's endpoint turning into an organization.** In #67
+  KTC is "keep the code"; in #77 MHOE is "most high over
+  everything" and is spoken as the community's name for itself
+  (15 hits in 10 files). The investigation is no longer only
+  studying a code; it is naming a community by a code. That is a
+  new kind of claim in the series — a claim about the present, not
+  the past — and it is the only claim in the new 24 that can be
+  checked by looking at the community rather than at history.
 
-### Unverified (stated in the material, no check run in this version)
-- The book read at #38 pp. 166–167 ("copper color race of America")
-  — title and author not identified from the garbled captions
-  ("metamorphosis" / "Hakata battle" are caption fragments, not a
-  citation).
-- The book the channel reads for Phineas / the "World Dragon Fund"
-  in #30–#31 ("Conell and I made a stop..."; "the Acadian green
-  dragons in the wild") — title and author not identified.
-- "The Fountain of Youth, a fantastic tragedy in five acts by Eugene
-  Lee Hamilton" (#9, 37:56) — named by the channel, not checked.
-- "The cipher of the monks" (#20, 54:49) and "Newbery... decipherment
-  in the 20s" (#20, 1:12:12, i.e. William Romaine Newbold's 1920s
-  Voynich claim) — named, not checked.
-- Benjamin Franklin's essay on complexion (#40, 19:41–30:57; "Franklin
-  wrote the essay [in] 1750") — the essay is not named on camera;
-  date not checked.
-- "The Book of Jehovih" (#10, ch. 7 title only) — never spoken; not
+### Unverified (the channel asserts it; no live check was run, or the check failed)
+Carried U-1–U-15 from v2.0; U-16–U-32 are new in v3.0. "Unverified"
+means no check was run in this version — not "false".
+- **U-1.** The book read in #38, pp. 166–167 ("The first American
+  president was a black man", "John Hanson" — never identified on
+  camera, no author named in the extracted segments).
+- **U-2.** The "dragon book" read in #30–#31 (the source of the
+  Phineas material — no author or title named in the extracted
+  segments; the Templeton Dragon Fund is the only dragon source
+  that checks out, V-7).
+- **U-3.** Hamilton's *Fountain of Youth* (play, named in #4's
+  chapter 9 title, never spoken) — not identified.
+- **U-4.** The "cipher of the monks" and Newbold's Voynich work
+  (#1, 3:01:04–3:01:14) — named, not checked.
+- **U-5.** Franklin's "Observations Concerning the Increase of
+  Mankind" / essay on complexion (#3) — named, not checked (and #3
+  has no captions, so the reading cannot be verified from the
+  transcript).
+- **U-6.** The *Book of Jehovih* (#1) — named, not checked.
+- **U-7.** The 1507 English version of the Letter of Prester John
+  (#1, 2:32:31–2:32:40) — named, not checked.
+- **U-8.** Alberic's *Chronica* (1232) as the source for the 1165
+  Letter (#1) — named, not checked against a specific edition.
+- **U-9.** The "Qum Drop Nation GPT" (#1, ch. 7) — a character in
+  the series' descriptions; no such GPT is identifiable from the
+  transcripts.
+- **U-10.** The $999 book (and now "a thousand dollar book", #68,
+  56:25 and 56:33) — still unidentified; it is the channel's most
+  expensive source and the source of the Uriah=Yuri equation.
+- **U-11.** The origin of the name "Killya" (#2) — not identified
+  (and #2 has no captions).
+- **U-12.** Theodoric of Septimania (#21) — not checked against the
+  historical Theodoric.
+- **U-13.** The Amazonian queendom of Sunda and the Prince Charles
+  Mountains (#16/#17) — not checked (and #16 has no captions).
+- **U-14.** Harold Lamb's *Genghis Khan: The Emperor of All Men*
+  (#20, ch. 6) — named, not checked.
+- **U-15.** The Fountain of Youth ages, 30 vs 32. v2.0 left this
+  open; v3.0 updates the count: "age of 32" now 25 hits in 18
+  files, "age of thirty/30" 5 hits in 5 files, and the 30 reading
+  stands alone in #50. Neither age has been checked against any
+  source — the count now favors 32, but the count is not a source.
+- **U-16. [NEW] Curtis Springer and the Zzyzx history as told in
+  #78/#79.** The channel reads a Zzyzx history aloud; no live check
+  was run in v3.0. The 1944 date and the "mineral springs and health
+  spa" account are the channel's reading, not a checked fact.
+- **U-17. [NEW] The Targum Sheni identification of Sheba with
+  Lilith.** #64 attributes it to the Targum ("the targum connects
+  her directly with lilly sheba with lilith directly", 23:45) and
+  to Kabbalah and the Zohar (29:19). Whether the Targum Sheni says
+  that was not checked in this version.
+- **U-18. [NEW] "Daniel Stein [Kokin]" and the Sambatyon/Red Jews
+  source.** #77: "i'm reading to daniel stein k-o-k-i-n" (3:27:01).
+  The name is garbled in the captions; no identification was made.
+- **U-19. [NEW] "Entangled Stories" and the Red Jews source.** #58
+  names a source for the Red Jews material ("entangled stories");
+  it was not identified in this version.
+- **U-20. [NEW] The Kabul, Missouri "Indian chief Kabul" legend.**
+  #77: "old legends claim that kabul was named after the indian
+  chief who lived there" (40:44). The legend was not checked.
+- **U-21. [NEW] The Uriah = Yuri equation and its source.** #68
+  reads it from the $999/"thousand dollar" book (U-10); the book is
+  unidentified, so the equation is doubly unverified.
+- **U-22. [NEW] Calalus as a Roman-Jewish colony founded in the 1st
+  century BC by a Babylonian exodus.** #65: "kalelus was founded in
+  the first century bc by babylonian exodus known as sylvanus"
+  (54:45). The founding date and the "Sylvanus" figure were not
   checked.
-- The "1507 English version" of the Letter cited in #4 (1:19) — not
-  checked.
-- "Alberic Chronica 1232" (#41 title; "Fontaine's chronica", 1:06:54)
-  — Alberic de Trois-Fontaines' chronicle is real, but the 1232
-  date's significance for Prester John was not checked.
-- The "Qum Drop Nation GPT" descriptions (n=160–161) postdate this
-  version's transcripts; the GPT itself was not examined.
-- NEW: the $999 book ("medieval history/Empire of the Israelites",
-  #47 23:38, #48 5:19, #50 2:13:05, #51 1:24:32) — title and author
-  garbled in captions ("Robert Gish" in #47), not identified.
-- NEW: "Killya"/"Killian" as Daniel's name — no external source
-  found in the transcripts; the name's origin is unverified.
-- NEW: Theodoric/Theodore I–II of Septimania as Jewish kings of the
-  Seven Cities (#44 2:08:44–2:09:18, #45 1:50:40) — whether this
-  matches the historical Theodoric of Septimania was not checked.
-- NEW: the Amazonian queendom of Sunda and the Prince Charles
-  Mountains claim (#56, 1:50:34) — not checked.
-- NEW: "Harold Lamb's perspective" (#53, ch. 24 title; spoken in
-  #48, 35:28 and #56, 1:25:25 as "lambu") — which Lamb work the
-  channel means was not checked.
-- NEW: the Fountain of Youth ages — 30 (#50, 1:13:51) vs 32 (#54,
-  44:19). The channel gives both; the discrepancy is recorded, not
-  resolved, and neither age was checked against any source.
+- **U-23. [NEW] The 1911 Encyclopaedia Britannica Prester John
+  entry as read in #80.** The channel says it read the entry while
+  in prison; the entry itself was not checked live in this version.
+- **U-24. [NEW] The Ethel Voynich / Voynich history as told in
+  #76.** The dates (died NYC 1960, age 96) and the "cipher
+  manuscript" name were not checked live in this version.
+- **U-25. [NEW] "MHOE" as a community name.** Defined on camera
+  (#77, 1:06:10) as "most high over everything", but its origin
+  beyond the expansion — who coined it, when — was not checked.
+- **U-26. [NEW] Whether "joy world" = "JoiWorld".** The two-word
+  spoken form (22 hits) and the one-word description form (0 hits
+  in transcripts) are the same term only by inference (I-8). Not
+  verified.
+- **U-27. [NEW] The "Achilleb" name for Daniel.** #65: "this is
+  achilleb also known as daniel" (38:33). The variant is new and
+  its origin was not identified.
+- **U-28. [NEW] The Green King / Eastern Christian apocalyptic
+  literature source.** #58 names the literature but not the book;
+  the source was not identified.
+- **U-29. [NEW] The "Book of Prophecies" study ("Exegesis of
+  Empire...").** #79: "exegesis of empire the exegesis of empire i
+  think it's called the book of prophecies" (2:06:46). The title is
+  named on camera; the author is not named in the segment, and the
+  study was not checked.
+- **U-30. [NEW] The Piri Reis / Hapgood reading in #57.** The
+  channel reads from a source on Hapgood; the source's title was
+  not given on camera in the extracted segments, and the reading
+  was not checked.
+- **U-31. [NEW] The "noble image" quotation ("Whom I Will Raise Up
+  For Them").** #76 reads a passage on the noble image of the Negro;
+  the biblical source (Jeremiah) was not checked against the
+  transcript's wording in this version.
+- **U-32. [NEW] The "Rapture" mentions (#58, #73).** Two hits, both
+  passing, no source named on camera. The channel's eschatology is
+  not developed in the extracted segments; nothing further can be
+  said.
 
-## Corrections to v1.0 (stated plainly)
-1. **Qumran is now spoken — v1.0's "Zero occurrences" is wrong as
-   a count.** "Qumran/Qum" has 6 hits in 2 files: #52 (3) and #55
-   (3), all "Qumran" / "Dead Sea Scrolls of Qumran": "remember the
-   scrolls of death Dead Sea Scrolls of Qumran" (#52, 3:51); "we've
-   been connecting this with the Dead Sea Scrolls we've been
-   connecting this with the Qumran" (#52, 8:00); "they say all this
-   stuff about the Dead Sea Scrolls in Qumran but remember Matt"
-   (#55, 2:09:29); "when you talk Qumran you're talking cold"
-   (#55, 2:09:37). The SUBSTANCE of v1.0's correction #3 stands:
-   this is Qumran the place, not the "Qum Drop Nation GPT"
-   character, and "Qum" as a standalone name is still never spoken.
-   But the zero is gone, and the nuance matters: the channel does
-   connect its investigation to the Dead Sea Scrolls, from #52 on.
-2. **The Silk Road is now spoken.** 2 hits: "we're talking Ganga sky
-   Silk Road" (#48, 1:09:36); "spice routes in the Silk Roads"
-   (#55, 11:16). v1.0's "never spoken in #1–#43" was true for its
-   range; it is no longer true of the series.
-3. **Fomenko is now spoken by name.** 19 hits in 8 files (#38, #45,
-   #46, #48, #51, #53, #54, #56), e.g. "Anatoly Fomenko true
-   chronology" (#46, 7:33) and "also connected with the chronology
-   of Anatoly Fomenko and Navasky" (#53, 1:22:00). v1.0 said the name
-   was never spoken in #13's captions — true then, and the name is
-   still never spoken in #13; but from #45 on the channel says it
-   aloud, and names Nosovsky ("Navasky") too.
-4. **The dragon arc does not end at #43 — it cools.** v1.0's "LATE
-   ARC only" framing (649 of 655 hits in #28–#43) is revised: #44–#56
-   add 86 hits (741 total) at ~6.6/video, spread across all 13
-   videos. 8 of the 86 are "dragon sponsors" (the supporter tier)
-   and 6 are "dragonfly perspective" (the channel's idiom), so the
-   literal-dragon rate is lower still (~5.5/video). Phineas and
-   Vibranium, however, do stop: zero hits after #32 and #33.
-5. **Phineas count corrected: 70 → 60.** v1.0's JSON said 70 hits in
-   9 files. The name-only pattern (phineas|phenius|phenas) gives 60
-   segment-line hits in 5 files; the v1 JSON's 70 comes from a
-   broader substring pattern (r'phin|phen'), which also sweeps in
-   "phenomenon" (5), "phenotypes" (1), "pheni" (2) and "phenia" (2)
-   — 10 extra lines that are not the name. The corrected count is
-   60 in 5 files; 0 hits in #44–#56. The dragon-captive claim is
-   unchanged.
-6. **"Chola" is series-wide, not a late topic.** First counted in
-   v2.0: 256 hits in 47 of 51 files, with #14 (34) and #56 (36) the
-   peaks. v1.0 discussed Chola as a late-arc Eastern-kings topic;
-   the counts show it was always there.
-7. **"Tangu" is the spoken form of Tangut.** 83 segment hits in 8
-   files (#53: 37, #50: 15, #54: 14, #52: 8, #56: 4, #55: 3, #51: 1,
-   #17: 1); "Tangut" as spelled appears once, in #17. v1.0 never
-   counted either term. The Tangut topic is real and spoken — under
-   the name "Tangu". (Review correction: the draft first said 75
-   hits in 5 files; the script's own method gives 83 in 8 — the
-   draft had missed #51, #55 and #56.)
-8. **Caption renderings, not absences — eight title words that ARE
-   spoken under other spellings:** "Exilarch" (0 in #44–#56 as
-   spelled, but rendered "exile art"/"exile arc"/"XLR"/"eggs a lark"
-   throughout #46 and #56); "Karaite" (0 as spelled, rendered "car
-   is"/"carry" 9+ times in #52); "Anan" (28 hits as spelled, plus
-   "anon" renderings, e.g. #52 1:17:04); "al-Kumisi" (0 as spelled in
-   #51, rendered "Kumasi" once in #52, 8:07); "Septimania" (rendered
-   "scepter mania", #44 2:08:44, #45 49:00); "Georgiy" (rendered
-   "Georgie", #48); "Rajadhiraja Jadaron" (spoken as "Raja Raja
-   Chola II", #56, 18 segment lines); "Etzanoa" (discussed as the
-   city of gold / Seven Cities / "corvara", #44 54:07, never named
-   aloud). A zero count in this compound means "the word as spelled
-   never occurs in the captions" — nothing more.
-9. **The Quran is now spoken.** 17 hits in 4 files (#49: 12, #48: 2,
-   #50: 1, #56: 2), after zero in #1–#43. v1.0's absent list must
-   drop it.
-10. **Voynich returns.** v1.0: 16 hits in 3 files, zero in #20. v2.0:
-    29 in 5 files — #56 adds 12, #50 adds 1. #20 still never says it.
-11. **"Amazon" is two topics, not one.** The river/region (#43: 23,
-    #45: 11) and the Amazon Queens (#56: 66) must not be added
-    together as one claim. The queens arrive only in #56.
-12. **Mansa Musa: 2 → 6.** One hit each now in #9, #10, #41, #47,
-    #50, #52. Still barely named aloud despite being a title topic.
-13. **Captions are the rule, confirmed at larger n.** v1.0 (38 of 43
-    checked) is now 51 of 56 checked with captions. The "most videos
-    have no captions" assumption stays overturned.
-14. **Methodology fix.** The v1 on-disk count script used substring
-    patterns for 9 terms (Star, Love, Tribe, Heir, Tree, North,
-    South, East, West) while the v1 JSON used word-boundary patterns.
-    The v2 script uses the word-boundary patterns and reproduces the
-    v1 JSON exactly on the 38 v1 files for all 9. Deltas in this
-    version use the corrected patterns; the unpatched first v2 run's
-    deltas for those 9 terms (e.g. Tribe +432, Star +504) were
-    artifacts and must not be used.
+## Corrections to v2.0
 
-## Books and sources cited in the transcripts (direct vs indirect)
-Carried from v1.0, with v2.0 additions marked NEW.
-- **Read aloud on camera (direct quotation, garbled by captions):**
-  the Letter of Prester John (#1, #8, #37, #45, #55); Eldad ha-Dani /
-  Sambatyon scholarship (#4); *Dum Diversas* and *Romanus Pontifex*
-  (#1); Gene Matlock, *India Once Ruled the Americas!* (#24);
-  the *Protocols of the Elders of Zion* via Cooper's *Behold a Pale
-  Horse* (#1); Webster's 1828 dictionary (#30, #31, #37); Josephus,
-  *Antiquities of the Jews* (#23, #27) — NEW: read at length on the
-  ten tribes in #53 (ch. 26–27, 37–38; 23 "Josephus" hits, the most
-  in any video); the *Chronicles of Malabar* (#41); an unidentified
-  book, pp. 166–167, on the copper-colored race (#38); an unidentified
-  dragon book (#30–#31); NEW: Maimonides' *Sefer Ha-Mitzwot* (#47,
-  discussed, ch. 13 "The code of precepts"); NEW: the Aleppo Codex
-  (#49, ch. 9, discussed, 10 hits).
-- **Named or discussed (indirect):** Mandeville's *Travels* (#6
-  ch. 3, #15, #18 — spelled "Manderville" in captions); Wolfram von
-  Eschenbach's *Parzival* (#31, 1:07:06); Fomenko's *History: Fiction
-  or Science?* (by chapter title, #13 ch. 7; name never spoken in
-  #13 — NEW: spoken by name from #45 on); the Voynich manuscript
-  (#11, #20, #35 — NEW: #50, #56); "the cipher of the monks"
-  (#20); *The Fountain of Youth* by Eugene Lee Hamilton (#9);
-  *The Book of Jehovih* (#10, chapter title only); the Bible
-  throughout (Isaiah 40 in #1; Hosea in #43, #51, #55; Ezekiel's dry
-  bones in #39; Jeremiah on the Rechabites in #40; NEW: Ezekiel's
-  wheel/chariot in #46, ch. 22–23; Deuteronomy/Numbers on the Arnon
-  in #44); NEW: the Quran (#48–#50, #56); NEW: Harold Lamb (#48,
-  #53 ch. 24, #56); NEW: the $999 book, "medieval history/Empire of
-  the Israelites" (#47, #48, #50, #51 — title and author garbled,
-  unidentified); NEW: Nosovsky ("Navasky", #53, 1:22:00).
-- **Linked in descriptions but never spoken in #1–#56:** Rafinesque's
-  *American Nations* (template link only); the archive.org texts
-  generally. Description links are not evidence the channel read the
-  book on camera.
+Numbered, each with the evidence. "v2.0 said" is quoted or
+paraphrased from analysis/COMPOUND.md; the correction is verified
+from the 75 files on disk.
 
-## Title-vs-spoken gaps (a standing caution)
-Several videos' titles name a figure or source that the captions
-never say aloud. This does not mean the topic is absent — the
-speaker may discuss it under another name, or the captions may
-mangle the name — but a title claim is weaker evidence than a
-spoken claim. Recorded cases: #17 (Gushtasp, Zarathustra, Monte
-Corvino — spoken as "Wang Kong" and "ISU"); #19 (Benjamin of Tudela,
-Soslan, David VI — spoken as "Georgia exilarch David"); #20
-(Voynich — spoken as "cipher"); #22 (Mosoch — spoken as "mosak" /
-"mazaka"); #32 (Ha-Khan — spoken as "high priest"); #36 (Chingis,
-Moal — spoken as "Genghis", "Moab"); #37 (IL PRETEIANNI — spoken as
-"patriarch of the Indians"); #41 (Alberic — spoken once as
-"Fontaine's chronica"); #42 (Anian — spoken as "ante on"); #13
-(Fomenko — spoken as "the Russian scientists"); NEW: #44 (Etzanoa —
-discussed as the city of gold / Seven Cities, never named aloud;
-Wang Khan spoken twice); #45 ("ATLANTICA" — spoken as a continent,
-ch. 11–12); #46 (Kublai Khan — spoken once, 2:20:24; the exilarchs
-— spoken as "exile art"); #48 (Georgiy, Gurkhan — spoken as
-"Georgie"; "Gurkhan" never rendered); #51 (al-Kumisi — never spoken
-in #51; rendered "Kumasi" once in #52); #52 (Karaite — rendered
-"car is"); #53 (Xia — spoken once as "ning xia", 21:49); #56
-(Rajadhiraja Jadaron — spoken as "Raja Raja Chola II"; the
-exilarchs — spoken as "exile Ark"/"exile art"). Compound claims
-should cite the spoken text, not the title.
+1. **Phineas returns.** v2.0 said Phineas is "never named again after
+   #32". The new 24 add 5 hits: #61, #62, #69, #70, #79, one each —
+   including "free phineas" (#61, 3:03:06) and "we might have to
+   free phineas huh" (#79, 1:18:47). Phineas is now a prisoner to be
+   freed, not a forgotten dragon. Vibranium and Koba still never
+   return (0 new hits) — that part of v2.0 holds.
+2. **The Sambatyon returns.** v2.0 said it "stops after #42". The new
+   24 add 21 hits across the Sambatyon variants (#58: 8, #77: 6,
+   #76: 4), and #58 closes on it: "together we are searching for
+   the sambanyan" (3:26:39). The series' stated goal is the
+   Sambatyon again. "Lost Tribes" likewise rises 105→221 (+116).
+3. **The dragon arc reignites.** v2.0 said the dragon arc "cools".
+   The new 24 add 398 "Dragon" hits (741→1,139), ~16.6 per video,
+   and "Naga" adds 631 (174→805) to become the dominant dragon
+   vocabulary. #70 is a whole video of dragons ("Infinite Thousands"
+   vs #30's "Phineas is the last great dragon still alive today" —
+   a direct tension, recorded in §23).
+4. **The 1122 patriarch returns.** v2.0 said the first 51 had "no new
+   material" on the 1122 patriarch after #37. True for that range;
+   overturned for the new range: #80 restates it ("president john
+   was patriarch john of india who visited pope collects this ii in
+   11 22", 2:44:32) and #75 mentions it (3:37:39).
+5. **The Amazon queens are a standing arc, not a passing claim.**
+   v2.0 listed the Amazon queens as one claim (C-40) among many.
+   The new 24 make it the fourth major arc: "Sheba" +449 (95→544),
+   "Lilith" 0→100, "Tamar" +173 (50→223), "Queen" +563 (255→818).
+   #64–#69 are, in effect, a queens arc.
+6. **Antarctica returns — as a map, not as a dragon's lair.** v2.0
+   treated Antarctica as part of the cooling dragon/Highjump arc
+   (60 hits in the first 51, concentrated in #33–#34). The new 24
+   add 135 hits (60→195 total, 19 files): #57 alone has 43, #64 has
+   34, #73 has 17. The new Antarctica is the Piri Reis/Hapgood
+   Antarctica (#57) and the Amazon-queendom Antarctica (#64) — a
+   cartographic and genealogical setting, not the Operation Highjump
+   setting of #33.
+7. **Fomenko is nearly silent.** v2.0 treated Fomenko's New
+   Chronology as a live method in the series. The new 24 add 2 hits
+   (#57: 1, #65: 1). The chronology-war arc that Fomenko anchored
+   in the first 51 is not carried forward; the new arc is genealogy,
+   not chronology.
+8. **The Fountain of Youth age leans 32, not 30.** v2.0 left the
+   30-vs-32 question open. The new 24 settle the count, not the
+   source: "age of 32" now 25 hits in 18 files vs "age of
+   thirty/30" 5 hits in 5 files, and the 30 reading stands alone in
+   #50. #78 confirms 32 twice (54:45, 1:11:16). Neither age has been
+   checked against a source (U-15).
+9. **Mansa Musa 6→7.** v2.0 counted 6 hits. #57 adds one
+   (1:16:34). The identification "Mansa Musa = Prester John" is
+   not re-argued in the new 24; it is simply re-asserted once.
+10. **MHOE, Jadaron and Rapture leave the zero list.** v2.0 listed
+    them as never spoken. MHOE: 15 hits in 10 files, defined on
+    camera (#77, 1:06:10). Jadaron: 12 hits in 6 files, now spoken
+    as spelled. Rapture: 2 hits (#58, #73). All three are new-24
+    vocabulary.
+11. **"Joy world" is spoken 22 times — as two words.** v2.0's
+    zero-list item "JoiWorld" (one word) still has 0 hits in the
+    transcripts. But "joy world" (two words) has 22 hits in 9
+    files, all in the new 24. v2.0's zero list was right about the
+    spelling and wrong about the term: the spoken form is two
+    words (I-8).
+12. **"Red Jew" was never counted in v2.0.** v2.0 discussed the Red
+    Jews as a new-arc topic but never counted the term. It has 32
+    hits in 5 files — 9 in #41, 1 in #46 — so the Red Jews predate
+    the new arc; #58/#77 are a return, not an introduction.
+13. **The #58/#59 seam holes are FILLED.** v2.0's "What remains"
+    item 2 asked for the #58/#59 seam holes to be filled. Done
+    2026-11-29: #58 +14 segments, #59 +16 segments, banked from
+    the tail reads. The same applies to #67/#68 (+14/+13) and
+    #72/#73/#74 (+20/+24/+14).
+14. **Three Moses, Maimonides, Black Christ, Olmec, Exilarch
+    (as spelled), Karaite (as spelled) — the arcs END.** v2.0
+    carried these as live arcs. The new 24 add 0 hits for each:
+    "Three Moses" 0, "Maimonides" 0, "Mendelssohn" 0, "Black Christ"
+    0, "Olmec" 0, "Exilarch" 0 (as spelled; "ex-larp" and "exile
+    arks" are the spoken renderings), "Karaite" 0 (as spelled; "car
+    is" continues in #60 and #68). The inference I-5 (Three Moses)
+    is now weaker than v2.0 left it.
+15. **KTC and the Code continue — the Code is now the community's
+    code, not only the object of study.** v2.0 counted "Code" 224
+    in 42 files; v3.0 counts 402 in 52 files. KTC (141 hits, 15
+    files) and MHOE (15 hits, 10 files) are new-24 vocabulary, and
+    the code is now what the community keeps (I-13), not only what
+    the investigation decodes.
+16. **Four arcs, not three.** v2.0 said three arcs (hunt, code, war).
+    v3.0: the queens/genealogy arc (#63–#69) is a fourth, and the
+    community arc (MHOE/KTC) is a fifth in formation. The war arc
+    is now a named war (Tanduk, C-59) rather than a motif.
+17. **Chapter inventory: 1,805 headings, 1,694 distinct.** v2.0
+    counted 975 chapters in 51 files. The new 24 add 830. Most
+    repeated: "the fountain of youth" 7, "prester john
+    investigation" 7, "the quest for prester john" 6, "conclusion"
+    5, "the voynich manuscript" 5. #79 has the most chapters (116);
+    #64 is second (103).
+18. **Six seam-affected term counts.** Re-counting the 51-file range
+    from disk reproduces v2.0's published totals exactly — except
+    six terms, which differ by 1–2 hits because of the #55/#56
+    seam-fill segments banked after v2.0: Dragon 740→741, Nation
+    497→499, Restore 434→435, City 310→311, Wall 145→146, Sword
+    106→108. Only Dragon was corrected in print in v2.0; the other
+    five are recorded here.
+19. **The Karaite "car is" rendering continues.** v2.0 noted "car
+    is" as the caption rendering of "Karaite". It continues in the
+    new 24: #60 (2:41:53) and #68 (2:14:30). No clean count is
+    possible — the phrase also occurs as ordinary English.
+20. **Qumran 6→8, Silk Road 2→20, Quran 17→42.** v2.0's zero-list
+    and low-count items move: Qumran is now spoken in #52, #55,
+    #60, #65; "Silk Road" rises 2→20; "Quran" rises 17→42 (#65
+    alone reads the Quran's Sheba passages). The v0.2-era claim that
+    these terms never appear is now doubly dead.
+21. **Scale: 54→75 transcripts banked, 115→94 stubs,
+    19.7%→35.3% of playlist hours.** v2.0 covered 51 transcripts
+    (92.7 hours). v3.0 covers 75 (166.2 hours). The compounded
+    corpus is now 72,528 segments and 1,234,791 segment-words.
+    The remaining work is 94 stubs and 5 no-caption videos.
+22. **Koba and Vibranium still never return — the hold stands.**
+    v2.0 said Koba and Vibranium never return after #32. The new
+    24 add 0 hits for each. This is the one v2.0 "never returns"
+    claim that survives the new 24 intact, alongside Three Moses
+    and the Black Christ.
+
+## Books and sources cited (direct vs indirect) — updated for v3.0
+
+**Direct (read aloud or named on camera in the transcripts):**
+Baum & Winkler, *The Church of the East: A Concise History*
+(#73, 1:20:56 — author names garbled in the captions, the
+identification is inference); Columbus, *Libro de las Profecías*
+(the Book of Prophecies, #79, 2:08:49) and a study the channel
+calls "Exegesis of Empire... El Libro de las Profecías" (#79,
+2:06:46 — author not named in the segment); Hapgood, *Maps of the
+Ancient Sea Kings* (#57, 12:08 — the Piri Reis map of 1513 is
+discussed at 8:01); Targum Sheni (#64 — the Sheba=Lilith
+attribution, U-17); the 1911 Encyclopaedia Britannica, Prester John
+entry (#80 — read in prison per the channel, U-23); Dante,
+*Inferno* (#71, 2:52:22 — correlated with the Mongol flow); the
+Book of Jubilees (#75, 27:04 — Moses's emerald staff); the Letter
+of Prester John, stones passage (#70, 8:26 and 15:06 — the five
+magical stones and the river of stones); Josephus (continued
+through the new 24); the Quran, Sheba passages (#65 — read aloud
+in the Sheba arc); "Entangled Stories" (#58 — the Red Jews source,
+unidentified, U-19); Daniel Stein [Kokin] (#77, 3:27:01 — the
+Sambatyon/Red Jews source, unidentified, U-18).
+
+**Indirect (named in chapter titles or descriptions, not read aloud
+in the extracted segments):** the *Book of Jehovih* (v2.0, U-6);
+Hamilton's *Fountain of Youth* (v2.0, U-3); Harold Lamb's
+*Genghis Khan* (v2.0, U-14); the $999/"thousand dollar" book (U-10
+— the channel's most expensive source, still unidentified).
+
+**Carried from v2.0 (direct):** Rafinesque, *American Nations*
+(1836); Matlock, *India Once Ruled the Americas!*; Cooper, *Behold
+a Pale Horse* (Protocols note, verbatim, V-12); the 1165 Letter
+(V-1); *Dum Diversas* and *Romanus Pontifex* (V-11); Webster's 1828
+dictionary (V-8); Fomenko's New Chronology (V-10); the *Book of
+Jubilees* is new in v3.0 (see above).
+
+## Title-vs-spoken gaps — updated for v3.0
+
+Carried from v2.0: #19 Benjamin of Tudela (title only, never
+spoken); #46 "The Three Moses" (title only, never spoken as a
+list); #51 Daniel al-Kumisi (title only). New in v3.0:
+- **#57:** "Orkhon" — 0 spoken hits despite the title.
+- **#59:** "Kofar-al-Turak" — 0 spoken in #59; "Kinite" — 0 spoken
+  in #59.
+- **#60:** "Kash"/"Kassite" — 0 spoken in #60.
+- **#67:** "Maakhah" — 0 spoken despite the title.
+- **#68:** "Bagrationi" — spoken as "bagrats" (45:16); a rendering,
+  not a gap.
+- **#70:** the report's chapter titles ("The five magical stones")
+  do NOT occur in the PDF — the PDF's titles govern; the stones
+  themselves ARE spoken (8:26, 15:06).
+- **#71:** "Scepter of Adam" / "Guardian of Adam's body" — the
+  exact phrases have 0 hits; the content (the scepter passing
+  from Adam to Moses) IS spoken (49:23, 2:20:11).
+- **#74:** "Parsifal" — 0 spoken in #74 despite the title; the
+  single hit is in #71.
+- **#75:** "ANIAN" — 0 spoken in #75 despite the title. The
+  emerald, the foundation stone and the pillars ARE spoken
+  (emerald 17 hits in #75; "the world has a foundation stone",
+  24:28; "hugh said that he wielded an emerald scepter", 3:00:39).
 
 ## What remains
-1. Transcribe #60–#169 (110 unchecked; next #60 vthTNWjK6sA, #61
-   r7PDZArmusM, #62 PUZT8SqM-vE, per PROGRESS.md). Whisper-from-audio
-   for the 5 confirmed no-caption videos (#2, #3, #5, #16, #29) once
-   audio is obtainable.
-2. DONE 2026-11-29: the two seam holes are FILLED (#55 +5 segments
-   2:13:43–2:14:13, #56 +2 segments 2:55:15, 2:55:25; see the Review
-   note at the top). NEW seam holes, recorded not filled: #58
-   3:24:04–3:25:55 (111s) and #59 3:15:55–3:18:08 (133s) — follow-up
-   panel re-reads delegated; confirm the finals (#58 3:25:55–3:26:55,
-   #59 3:18:08–3:18:57) at the same time.
-3. Identify the #38 pp. 166–167 book, the #30–#31 dragon book, and
-   the $999 "medieval history/Empire of the Israelites" book.
-4. Resolve the Three Moses list: find a transcript passage that
-   enumerates the three names in one sentence, or keep it an
-   inference.
-5. Re-run term counts on the full 169 when banked; the Daniel/code
-   arc, the Amazon-queen arc, and the late Qum/Patreon era may
-   reorder every ranking here.
-6. Build the myth-deciphering synthesis only on transcript-verified
-   claims, keeping Verified / Channel claim / Inference / Unverified
-   separate throughout. Next compound milestone: 75 transcripts.
-7. Re-resolve the 4,489 truncated description URLs via a live
-   browser (unchanged from v0.2).
-8. Check the "Qum Drop Nation GPT" descriptions (n=160–161) against
-   the transcripts once the late era is banked — Qumran is now spoken,
-   and the GPT character must not be confused with it.
 
----
+1. Transcribe #81–#169 (next: #81 O4FOdzIHWm4, #82 A5JUrQ8UiBc,
+   #83 WTz5KOjMJGU). 94 stubs remain.
+2. Whisper-from-audio for the 5 no-caption videos (#2, #3, #5,
+   #16, #29) — the only route, not yet done.
+3. Identify the #38 book (U-1), the #30–#31 dragon book (U-2),
+   and the $999/"thousand dollar" book (U-10).
+4. Resolve the Three Moses list (I-5) — still unresolved after 24
+   more videos; the inference is now weaker, not stronger.
+5. Re-run the term counts at 100 transcripts (the next compound
+   milestone).
+6. Build the myth-deciphering synthesis only on
+   transcript-verified claims — the Verified pile (V-1–V-18) and
+   the channel claims as recorded, never as adopted.
+7. Re-resolve the 4,489 truncated description URLs via live
+   browser (carried from v2.0 — not done in v3.0).
+8. Check the "Qum Drop Nation GPT" descriptions against
+   transcripts once the late era is banked (carried from v2.0).
+9. Fill the open holes: #76 4:07:13–4:07:34 (21s, 3 hole-anchor
+   segments, NOT PDF-corroborated); #79 3:56:56–3:57:12 (1
+   hole-anchor, 3:57:05) and the genuine 52s gap 3:59:52–4:00:44;
+   #80 the genuine 20s gap 1:33–1:53; #78 the genuine 31s gap
+   1:31:23–1:31:54. The genuine gaps are recorded, not filled —
+   the captions simply do not cover them.
+
 # APPENDIX — v0.2 sections, preserved, DESCRIPTIONS-ONLY
 
 Everything below is v0.2 (2026-11-27), preserved verbatim except for
 the notes in brackets. It rests ONLY on video descriptions (and, for
 the external flags, on live site checks) — NOT on transcript text.
-Do not cite it as transcript-verified. Where v1.0 or v2.0 contradicts
-it, the transcript-based version governs; the contradictions are
-listed in "Corrections to v0.2" (v1.0) and "Corrections to v1.0"
-(v2.0) above.
+Do not cite it as transcript-verified. Where v1.0, v2.0 or v3.0
+contradicts it, the transcript-based version governs; the
+contradictions are listed in "Corrections to v0.2" (v1.0),
+"Corrections to v1.0" (v2.0) and "Corrections to v2.0" (v3.0) above.
 [v2.0 note: "Qum 9" is the Qum Drop Nation GPT character, not Qumran
 — but Qumran is now spoken in the transcripts (#52, #55), so the two
 must be kept apart with extra care. "Silk Road" and "Quran" have also
 left the zero list since v0.2.]
+[v3.0 note: "Qum 9" is the Qum Drop Nation GPT character, not Qumran
+— Qumran is now spoken in #52, #55, #60, #65. "Silk Road" (2→20)
+and "Quran" (17→42) have left the zero list since v0.2. MHOE,
+Jadaron and Rapture have now left it too — MHOE is defined on camera
+in #77 ("most high over everything"), Jadaron is spoken as spelled,
+and "joy world" (two words, 22 hits) is the spoken form of the
+description-era "JoiWorld".]
 
 ## Top linked domains (by occurrence) — DESCRIPTIONS-ONLY, 147-description base, NOT re-run on the final 169-description set
 en.wikipedia.org 516; 432thedrop.com 460; books.google.com 259;
@@ -1334,6 +2326,10 @@ Solomon 283, India 500, Dragon 655. "Qum 9" is the Qum Drop Nation
 GPT character, not Qumran. See Corrections above.]
 [v2.0 note: the transcript counts are now Ethiopia 657, Moses 613,
 Solomon 398, India 687, Dragon 740, Qumran 6 (spoken, #52/#55).]
+[v3.0 note: the transcript counts are now Ethiopia 657→(see term
+tables above), Dragon 1,139, Qumran 8 (spoken, #52/#55/#60/#65),
+"Silk Road" 20, "Quran" 42. The v2.0 note's Dragon 740 is the
+pre-seam-fill count; the corrected 51-file figure is 741.]
 
 ## Format evolution (channel claim, from descriptions) — DESCRIPTIONS-ONLY
 - Early: template link-dump, progressively truncated.
@@ -1356,7 +2352,7 @@ Solomon 398, India 687, Dragon 740, Qumran 6 (spoken, #52/#55).]
   link, not the author "Rafinesque"; the attribution is verified
   externally in v1.0.]
 
-## Caption coverage (live-browser checks, 2026-11-26–27) — SUPERSEDED by v2.0's Verified scale (51 of 56 checked have captions)
+## Caption coverage (live-browser checks, 2026-11-26–27) — SUPERSEDED by v3.0's Verified scale (75 of 80 checked have captions)
 Checked: 40 videos. With captions: 35. Without captions (panel-verified):
 5 (#2, #3, #5, #16, #29). Not yet checked: 129.
 CORRECTION (2026-11-27): the v0.1 inference is OVERTURNED — captions are
@@ -1368,8 +2364,10 @@ found "no captions" on #2–#7 was method-flawed and is retired.
 Blockers: audio cannot be downloaded via yt-dlp in the sandbox (YouTube
 cloud-IP block + bot check); faster-whisper 1.2.1 installed as the
 Whisper fallback.
+[v3.0 note: 80 videos now checked; 75 with captions, the same 5
+without. The 5 no-caption videos are still un-transcribed.]
 
-## v0.2 "What remains" — status at v2.0
+## v0.2 "What remains" — status at v3.0
 1. Re-fetch the 3 failed descriptions (n=144, 145, 146); fill n=1's
    description_text from the template file so the count is unambiguous.
    [DONE 2026-11-27: n=144–146 recovered; descriptions 169/169;
@@ -1379,6 +2377,8 @@ Whisper fallback.
    #41–#43 resume at midnight, 12:00–7:00 AM window. Never invent
    transcript text. [PARTLY DONE: #41–#43 banked 2026-11-27; #44–#56
    banked 2026-11-29; 51 full transcripts on file. Next: #57–#59.]
+   [v3.0: #57–#80 banked 2026-11-30; 75 full transcripts on file.
+   Next: #81–#83. The 5 no-caption videos are still un-transcribed.]
 3. Re-resolve the 4,443 truncated URLs via a live browser. [OPEN;
    now 4,489 truncated.]
 4. Build the myth-deciphering synthesis only on transcript-verified
@@ -1387,24 +2387,30 @@ Whisper fallback.
    transcripts banked) — the next compound version must be
    transcript-based, not descriptions-only. [DONE in v1.0: 38
    transcripts. v2.0: 51 transcripts. Next milestone: 75.]
+   [v3.0: DONE — this draft is the 75-transcript milestone. Next
+   milestone: 100 transcripts.]
 
 ---
-## Work files for v2.0
-- analysis/count_terms_v2.py — term-count script (segment-line grep;
-  word-boundary patterns; reproduces the v1 JSON exactly on the 38
-  v1 files for the 9 corrected terms).
-- analysis/term_counts_v2.json — full counts with per-file breakdowns,
-  plus totals (51 files, 40,330 segments, 702,279 words at build time;
-  40,337 segments, 702,456 words after the #55/#56 seam fills — see
-  the Review note at the top; 975 chapters, 92.7 hours).
-- analysis/v2_delta_report.txt — v1→v2 deltas for every v1 term, plus
-  the v2-only terms and the zero-hit list.
-- analysis/survey_v2_new.txt — chapter lists + first/last segments for
-  #44–#56.
-- analysis/quotes_v2_new.txt — targeted verbatim quote extraction per
-  video with timestamps for #44–#56 (every new quote in this compound
-  comes from a file listed here).
-- analysis/COMPOUND_v1.0.md — v1.0 (38 transcripts), archived on promotion.
-- analysis/COMPOUND.md — this file (v2.0, 51 transcripts, reviewed and
-  promoted 2026-11-29; v1.0 archived as analysis/COMPOUND_v1.0.md).
-- analysis/COMPOUND_v2_DRAFT.md — the pre-review draft, preserved.
+## Work files for v3.0 (DRAFT — not in analysis/, per the draft-only instruction)
+- /tmp/count_terms_v3.py — term-count script (the v2 script with FULL
+  extended to 75 files; segment-line grep; word-boundary patterns).
+- /tmp/term_counts_v3.json — full counts with per-file breakdowns,
+  plus totals (75 files, 72,528 segments, 1,234,791 segment-words,
+  1,805 chapters, 166.2 hours).
+- /tmp/count_terms_v2disk.py and /tmp/term_counts_v2_disk.json — the
+  51-file re-count from disk, reproducing v2.0's published totals
+  exactly (40,337 / 702,456 / 975 / 92.7h) except the six
+  seam-affected terms (Dragon 740→741, Nation 497→499, Restore
+  434→435, City 310→311, Wall 145→146, Sword 106→108).
+- /tmp/survey_v3_new.txt — chapter lists + first/last segments for
+  #57–#80 (1,837 lines).
+- /tmp/quotes_v3_new.txt — targeted verbatim quote extraction per
+  video with timestamps for #57–#80, 80 topics (660 lines; every new
+  quote in this compound comes from a file listed here).
+- /tmp/new_terms_v3.txt and /tmp/new_terms_v3.json — the new-vocabulary
+  scan (terms with 0 hits in the first 51 and hits in the new 24).
+- analysis/COMPOUND.md — v2.0 (51 transcripts, reviewed and promoted
+  2026-11-29; v1.0 archived as analysis/COMPOUND_v1.0.md). NOT edited
+  by this draft.
+- analysis/COMPOUND_v3_DRAFT.md — this file (75 transcripts, draft
+  only, 2026-11-30; not promoted, not pushed).
