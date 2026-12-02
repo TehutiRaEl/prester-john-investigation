@@ -2,12 +2,1381 @@ n: 111
 title: Prester John #109 | Battle of the DAVIDS in the Empire of America, Daniel al-Kumisi, Jacob Qirqisani
 video_id: XSR-Xljq3Cs
 url: https://www.youtube.com/watch?v=XSR-Xljq3Cs
-duration_seconds: 11468
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 11468 (3:11:08)
+published: 2023-02-10
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 5666
+likes_at_capture: 304
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-12-02 03:18–03:29 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 1317 (verified by count from the saved panel PDF + verified tail read: 1296 from PDF, 21 appended from tail)
+first_segment: 0:00
+last_segment: 3:11:00
+fetched_date: 2026-12-02
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/111_XSR-Xljq3Cs.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space. Tail (after the PDF cutoff at 3:07:33) from the live panel read in the same browser run (analysis/tails/111_tail.json), overlap-verified against the PDF.
+- This report's first-3/last are PLAIN blocks: the first segment is PDF-sourced (the panel print is the source) and was checked against the report's first-3 block; the last segment was verified against the report's tail block.
+- Report format for this batch: numbered chapter lists ("N. TIME Title", time first), plain-line tail blocks, no separate overlap anchors; corroboration is from in-range tail segments where the PDF overlaps the tail (>=5 EXACT, or unanimous agreement where the overlap holds fewer than 5 segments -- thin-overlap rule), and from the report tail block + first-3/last check where it does not.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button was ignored for this batch per the assignment, so no CC-button reading is established — the "Show transcript" panel is the source of truth.
+- Repairs (5): token-only strip 3:23; token-only strip 7:48; Variant-A split 48:19/48:27; Variant-A split 1:01:55/1:02:04; Variant-A split 1:20:03/1:20:21.
+- 'Sign in' bleed: 40 segment(s) contain the trailing "Sign in" UI token (page-chrome bleed, same class as the 2378 counted across #001–#110); flagged, NOT bulk-stripped — cleanup pass is ledger item pj-signin-bleed.
+- CONFLICTS (banked PDF governs; tail variants recorded, NOT inserted — same class as #72 3:19:49):
+  - 3:06:59: PDF "um seems like they're saying he wrote" / tail re-read '[Music]'
+- TRUNC-tail-fuller: the printed PDF cut these lines short; the tail's fuller text replaces the truncated built text:
+  - 3:07:33: "and it's real safe to call them commentaries without saying oh he's authoring anything you know yeah he's giving commentary on Genesis and"
+- Duplicate timestamps in the PDF build (the panel shows two entries at one second; kept as separate segments): 3:06:59.
+- CHAPTERS: chapter times in the report are Chapters-tab times; this file's times are first-segment-derived (0-6s after the report times, as elsewhere).
+- DUPLICATE TIMESTAMP: 3:06:59 has two segments ('[Music]' / 'um seems like they're saying he wrote'); kept as separate segments (the panel shows two entries at one second, same class as #110 tail 3:18:26). The tail's first 3:06:59 ('[Music]') classifies SUBST against the dict's single 3:06:59 value -- it is the duplicate pair, not a genuine conflict; the PDF governs the dict comparison and both segments are preserved in the file.
+- DURATION: the stub said 11468s; the report player duration is 3:11:08 = 11468s, consistent with the last tail segment at 3:11:00. Stub and report agree.
+- TAIL: 9 in-range segments (3:06:21-3:07:33), 6 EXACT + 2 TRUNC + 1 SUBST (the 3:06:59 duplicate); 21 tail segments appended after the PDF cutoff at 3:07:33. TRUNC-tail-fuller: 3:07:33 (the tail's fuller text replaces the truncated built text). TRUNC 3:06:30 is PDF-fuller 'Sign in' bleed (PDF governs).
+- REPAIRS: 3 Variant-A splits (48:19/48:27, 1:01:55/1:02:04, 1:20:03/1:20:21) + 2 token-only strips (3:23, 7:48). The 1:01:55 split is a mid-phrase judgment call ('is what I / mean I'm gonna get some sleep') -- the G/A precedent + timestamp rule + regular spacing (1:01:55 -> 1:02:04 -> 1:02:18) govern; flagged, not smoothed over.
+
+## Chapter 1: The importance of unity (0:00)
+0:00 thank you this is the Preston hour
+0:07 let go
+0:31 we've been getting it in man we've been getting it we out of here ain't no time to think no
+0:39 more you know gather around the campfire it feels good to be tribal right now man
+0:47 not just with people we think we know but people that we were actually connected to we are realizing our connection is real
+0:55 that the hijackers real the hijack might come looking just like us talking just like us
+1:02 we gotta keep our vision you know uh expanding you know what I'm saying we got to see greater
+1:12 accomplishments as nagas or it goes from uniting in our house to uniting in our Street you know our block
+1:22 you know I mean to uniting in our city you know until you're not in our state to uniting all across the plain where
+1:30 the California knocking is the Texas number
+1:36 you know I'm saying Arkansas Naga is the idea to hold nothing you know what I'm saying but a New York
+1:45 nugget is the Virginia nugget you know what I'm saying we all come together the unity is our greatest weapon man
+1:53 Preston lets us know this is real they writing all this stuff in the 16th 15th century 14th century
+2:04 we got an American Empire popping off in the 700s man Sign in
+2:12 we know it's even more recent than that they came over here for a reason these are fabled fairy tale mythological you
+2:21 know Conquest for a reason we can't be hijacked not when we got the fire burning my night you still got the
+2:30 Firebird but not in the back of the class do you still got the fire burner
+2:37 you got the vision don't let no Naga take away your vision
+2:44 don't let no jabroni you know what I'm saying take away your flow hijack your flow
+2:51 be learning our flow like a boxer in a boxing ring you're learning how to move around a little bit how to create angles
+3:00 kind of moving angles gotta keep that jab in a face ball how to keep bobbing and weaving
+3:08 you're getting your endurance of you you realize that you're a whole nother type of nugget you stronger than you thought you were
+3:17 you've got here cause you ain't quit you had bad days you had bad moments you made mistakes
+3:23 nobody it's no perfect code keeper around here we never advertise to be perfect cold keepers we all make you know I'm saying our
+3:33 mistakes are we fall when we follow we you know always Inspire burn we always keep that water moving
+3:40 it's okay to trip you fail you fail you might be learning a new kick you might be learning the tornado kick you
+3:49 might have to follow a few times but we impressed the one oh nah
+
+## Chapter 2: Navigating the hijack (4:05)
+4:05 here we are and the price going up price is going up money
+4:17 what is the prices going up mean to you man to me it means that hijack came by their way out man the hijack can't maneuver you know if money
+4:26 is their God that God can't save them there ain't no recompense you know what I'm saying um
+4:33 there ain't no trade they can make there ain't no sacrifices they can make there's nothing they can do
+4:40 to make it right Redemption is Hawaii's and their
+4:48 destruction is near and your Revival is all happening
+4:54 and we on the search we ktc and we seek it kind of we let go
+5:12 Jacob owl corcosani Abu Yusuf
+5:19 yakub Isaac
+5:28 okay so this is Isaac's Sons they like to say Saxons you're just talking about Isaacs right
+5:41 my life you didn't come over here for more information you came over here beginning straight off the balcony man
+5:48 you know what I'm saying same nagging same purpose same flow same try our tribe is all across the plain we
+5:56 gotta have a greater Vision we're gonna think bigger but uh our Unity is bigger than we think it is drop nation is bigger than you think it
+6:05 is because all these knockers got that water all these knockers got to drive
+6:12 trick is you know people thinking that oh unity means that we all got to be on the phone together and be on Skype and
+6:21 uh Zone ladies and and agreed to all these things now you keep the code that's what you agree to we don't ever
+6:28 have to meet ever you can pop off with your family and the people you trust around you manager and that's all we're asking a view of the of Sign in
+6:38 each other anything more than that is a bonus us meeting in person and talking on the phone and having some other type
+6:45 of relationship that's bonus man we at War right now right now we have War right now we are at War right now man ain't got
+6:54 time for his phone he's up this Valley you standing with me you standing strong are you a code keeper
+7:02 it's your heart to give Ahab to your bro again ain't no perfect goalkeeper
+7:10 situation it's just is that in your heart bomb or is your heart to be a false witness and tear your brother down to be a false
+7:18 witness a true false witness is someone who meditates on tearing a brother down or whoever down and they mad at all making
+7:26 that mistake they meditate on trespassing on their brother's name and bringing them down to some situation
+7:33 that they got nothing to do with being a false witness is like someone pulling a trigger they knew they was holding a gun
+7:40 they pulled that trigger to harm you to hurt you ain't nobody a false witness on you you know what I'm saying unless they got
+7:48 them intentions man there ain't no accidental false Witnesses there's people that make accidents or mistakes there ain't no act
+7:57 a false witness is someone who's there to purposely bring your ass to the destruction to destroy your flow
+8:09 someone can witness falsely without being a false witness
+8:18 hey this is the press the hour this ain't gonna be no Blast for me on the plastic
+8:24 ain't gonna be no blast me or condo they said he killed him man ain't gonna
+8:31 be no blessing me on the car who is this Uria
+8:37 so our vision is not so that we create something that I'm saying is
+8:45 really Beyond beyond the flow that people can you know
+8:52 I'm saying really Vibe with you know to to create something and say hey trust everybody it's not something that anybody can vibe to people got families
+9:00 they got babies you know meeting people on the Internet is a rough thing man it's a sketchy thing man so you gotta be
+9:07 very careful on social media we move we move at a snail's pace sometimes you know what I'm saying we we slowed down
+9:16 and let Noggins reveal themselves you know what I'm saying as much as possible before we you know put our families in them situations you know what I'm saying
+9:24 because we realize that the hijack is real but the ab is real too so the quest
+9:31 continues the search continues not just for Khan David but for each other you know we're also searching for each other
+9:38 you know what I'm saying um and along the way you're gonna might you might find some you know amazing people
+9:47 amazing Ox amazing Aquas you know but you still got to be very careful you know I mean and how you build your flow your truck we ain't saying all that
+9:55 you know that we could step over all these boundaries and and be best friends we just say manager we need a tribe of
+10:03 code Keepers that are seriously serious about ktc that that understand that's our greatest weapon that's our Unity
+10:11 right there before we meet is in the cold we don't have to use the code against each other to make each other look bad
+10:19 feel bad this that that nah my knocking you know but we can use it as a measuring stick to know who to let
+10:28 close and who to keep at a distance when we talk about building for a family for a tribe
+10:36 I'll build for 10 years before I say this is my Foundation you know what I'm saying a black belt
+10:45 and whatever martial art many times gotta put serious work in for at least 10 Sign in
+10:52 years at least 10 years you know to get that black belt so you know we're talking about Mastery here we don't got it all right we didn't
+11:01 form the perfect Unity we didn't afford a perfect try but we're mastering our particular Foundation that got something
+11:09 to do with building you know what what we build is hawa's plan but we build is a wise plant you know what I'm saying
+11:17 but we're gonna find our you know Foundation our foundation and we only ask that you find your foundation you
+11:24 know what I'm saying it might be people you grew up with might be People You Meet along the way in this journey even on social media that's all good but you
+11:33 know do your due diligence and make sure you trust somebody before you let them in your house before you letting them in your environment around your kids around
+11:40 around your children and your droplets you know what I'm saying just do your due diligence man I just felt the need to get that off my hard balls so let's
+11:48 pop off man let's talk about Jacob curtising man this is the Preston
+
+## Chapter 3: Jacob al-Qirqisani (11:57)
+11:57 hahaha you know sometimes you gotta let not
+12:06 know what you're doing it for you can't just keep reading books on them like this headphone y'all let them know how you feeling about it you know what I'm saying you know this is what we doing it
+12:14 for not just for the books itself but so that we can connect to a higher vibration right
+12:21 of what they call truth and the truth is there's a Jacob kirkest scene
+12:31 there's a Daniel kumisi there's an Anon Ben David
+12:38 this is something they can't take away and say oh that's the white man's book that's the Bible okay okay if these [ __ ] are the type of nagas I
+12:48 think they are they're going to show up everywhere even outside of the canonized version of the Bible
+12:55 so who's Jake courtesy
+13:03 Abu Yousef yaku right first half of 10th Century Korean scholar his surname has
+13:12 been variously derived from kirkusia the ancient kercession in the midriffe
+13:21 cursesion and upper Mesopotamia and from carcassan a small town in the vicinity
+13:28 of Baghdad the sequence of his names implies that he was called Jacob his father Isaac and his son Joseph
+13:38 foreign reproducing the sequence of the biblical
+13:45 Patriarchs come on man I mean I'm not tripping I'm not going crazy
+13:53 reproducing the sequence on purpose you know okay all right just just to be like Mike I want to be
+14:03 like Mike is this is a situation that they trying to be like the Patriots or are we fighting Phantoms and
+14:11 duplications yourself take the wheel later carried authors remember Cara
+14:22 means black and turkic with a qrk I'm just gonna go I'm assume y'all wave surfing so I'm just gonna pop
+14:30 off man all right I assume you know I'm talking about by now and we gotta leticarian authors thought erroneously
+14:38 that his four name was Joseph it confused him with the card it's College Joseph B or son of Ben Abraham Abraham
+14:48 so he is Jacob his father is Isaac
+14:56 his son is Joseph yeah it's kind of reproducing the Sign in
+15:03 sequence of biblical Patriarchs and then later they confused him with this other scholar Joseph's Ben Abraham
+15:11 Harrow a or like that Ruah who lived a century later ain't no time
+15:20 on the way we know how they Shuffle you know chronological time shifts around right so nothing is known about
+15:28 kirkasani's personal life beyond what may be inferred from his own words you know that's crazy cause ain't nothing
+15:35 known of Jesus JC's uh personal
+15:41 life beyond him being 12 years old and suddenly he's 37 right you don't miss
+15:49 his entire 20s boss come on man
+15:56 if he's that important where is the story man where's the 18 years he pops up at 30 years old
+16:04 come on all right so so nothing's load of Kirk casino's personal life beyond what may be inferred from his own Works he was
+16:12 thoroughly acquainted with the Contemporary Arabic theological philosophical scientific literature and
+16:21 had a substantial knowledge of the mishnah the jamorah submitrific works and the Revenant liturgy he also read
+16:31 the New Testament and the Quran and perhaps some other Christian hatred patristic literature
+16:39 so if there was a writing about us today we read all these books right because we are referring to them or getting the
+16:47 Dropout but let's keep you know let's keep our mind let's keep our vision focused on this Kari
+16:55 and let's see how it connects to Daniel and you know I got no planning I'm just I'm just I'm literally belly flopping
+17:03 and Jacob kirkuson all right so let's keep going if it's not carried Associates he mentions the Revenant scholar Jacob BF
+17:11 Friday and Jacob son of Ephraim and the Christian bishop or rather Deacon yasu
+17:19 with whom or whom he was on terms of personal fresh
+17:26 a like somebody Fanatics he avoided personal vitup parrot vituperation vituperation v
+17:34 i d u p e r a t i o n anybody getting it on the audio and his anti rabbinic polymix all right
+17:43 hold up I gotta decode some of this man I never seen vituperation before
+17:50 so let's see what they talking about oh
+18:07 oh okay okay bitter and abusive language and why not just say bitter you know why
+18:16 not just say abusive let's go so he avoided personal
+18:24 bitter abusive and his anti-rabbinic parliaments and Al carcassani LED the logic of his
+18:34 thought and the range of his learning speak for themselves so that he was by far the most formidable champion of charism of his age
+18:43 but I talk about being a formidable champion of cars am I not gonna let that just Smooth by your ear bone man
+18:55 okay let's just slow down for a minute everybody slow down
+19:03 formidable champion cardism is someone who's like a Bonafide goalkeeper like
+19:11 you know a Bonafide axolot a Bonafide leader ruler don't let that sense by your eye bones
+19:20 man let's just take a break you know what this car is
+19:27 in case you missed it we know our good time we're gonna get on a car to type what this car is
+19:48 we know the drive we know that this is really stemming from the Hebrew Israel like code Keepers called the car or
+19:55 black Cafe melanated copper colored cons of Cathay Sign in
+20:03 nagas of the promised land Promised Land you know India's Superior Noggins you
+20:10 know what I'm saying like that's all we say but they're call Keepers and they're just taking it as a religious thing and
+20:18 they call it cara-ism like Judaism is a study of Judah Judah is a tribe it's the
+20:25 ism of Judah right yeah you're not black well you you're not copper-ish right you're copper right
+20:34 okay they don't call they don't call you black blackish people they call you black people right so that's what they
+20:43 call us right
+20:55 car also spelled with a Q
+21:04 tourism Cara Cora so you see how they replace the q's in K's right
+21:11 from Hebrew car to read some turkic card means black but in the
+21:21 evil room lecara means read I think you might have your own interpretation once you understand the
+21:28 pictopaleo evil group uh well let's do it man hey let's press the
+21:38 108 man let's do it man let's bring up that Hebrew chart man let's move here let's do it
+21:44 [Laughter]
+21:50 thank you
+21:51 [Music]
+21:59 [Music]
+22:06 [Music]
+22:19 hey we'll get back at this we'll be back in this Ravine everybody flow
+
+## Chapter 4: Deciphering names and titles (22:26)
+22:26 we're just investigating David rubini anybody else investigating Dave uh with being everybody
+22:33 so we got a very unique investigation we got a very unique investigation drop
+22:43 Nation you know anybody else you know investigating David will be why Trump well
+22:51 David rabini seems to connect to a part of the storyline
+22:58 that they don't want you to go you know uh Recon like they don't want you to read that story
+23:05 that's not in your textbooks in any formal education that they're giving us man so once you're on the Jacob Kirk
+23:13 assanies the Daniel l commises what you are the David robinis you
+23:21 talking about some other talk in their history books they got to bring out the dusty books for this they got to bring
+23:27 out the dusty books for this I was behind the wall
+23:36 and other the prison libraries you know any handle books on press the job
+23:44 so y'all got our books on the Preston said we never heard of them boss I pulled out the encyclopedia Botanica
+23:52 whatever year that was turned to press the job in the encyclopedia botanic
+24:00 and it said also known as King David in their Facebook and I say we out of here boss call me I know
+24:15 um out of here boss we on the war path man
+24:23 the frequency War around here man they're talking about car
+24:30 the Turkish say Cara means black they just said in Hebrew car means to read okay Sign in
+24:38 all right so what does it mean to you just looking at paleo Hebrew
+24:45 let's go to the queues you know let's go to the car ride all right let's do it like this because it's always backwards in me or you know we we backwards so we
+24:54 got to reverse everything to get back into our inner mindful what they're calling Raw as they
+25:03 hijacked the main their Egyptian gods and all that they're getting it from the Hebrew Rush which is the head right so
+25:12 it's kind of like when they say I lie but they really they're just referring to uh above and you know
+25:19 the one above the power above in a general sense when they talk rather also talking General hey
+25:28 the hair rather the head the first the top
+25:34 beginning right so they turn this into a deity you know what I'm saying but really we're just
+25:43 talking about a head of a man okay car ride
+25:49 so we got the head right hey Naga type thing right okay raw let's go
+25:57 let's go to the car again explain it with a k or with a Q
+26:04 now is it something you know connected to what will be a cue they got
+26:12 the koof okay side of the horizon condense Circle time so you got like
+26:22 Cara Cara it's something to do with the head of time
+26:28 the head of the Circle con dance con Dance I mean I'm just
+26:37 showing you how you can put your own story and your own interpretation together without this they just saying
+26:43 card means to read I think that's all car means in Hebrew
+26:51 it can mean all these different things you got to come up with your own interpretation your own perspective your own flow don't just don't let nobody
+26:58 just teach you Hebrew Hebrews deeper than that Hebrew is within you you know what I'm saying so you gotta understand it first by
+27:06 understanding that you know the meanings and the letters you know I'm saying the vibration English got ABC to e f g none of that
+27:14 got no vibration the beat don't mean nothing the eight on me nothing the D don't mean nothing the Q don't mean nothing the r Domina
+27:29 doesn't mean anything maybe English man but in the Eber room
+27:35 you can come up you know with much more understanding of the meeting you know which is alive it's life
+27:44 it's life so whether they spell it with a Q they
+27:51 could go to the K right the car bed allowed or been here allow open tank
+28:00 so you got the head that's taming or the head that's allowing or opening the head opening
+28:08 they had that's bending what man bending what bending time open Park
+28:16 so there's a meeting within this Kara deeper than to read is all we thinking of
+28:23 it's much deeper than to read let's go car is Cara Cora right
+28:32 okay all right it's already ending my name so the Jewish religious or the Hebrew
+28:41 they say just religious so come on man Sign in
+28:48 but they say card to read right okay so this uh Jewish religious movement
+28:55 that repudiated oral tradition as a source of Divine Law and defended the
+29:01 Hebrew Bible as the sole authentic font of religious Doctrine and practice hold up
+29:12 you got to pay attention to these cards now You Got Hijacked carism but they're calling it ISM for a reason
+29:25 uh do you study blackism brother are you are you a black brother or do you study black is a
+29:33 come on man whatever you identify but it isn't by it it ain't the same thing
+29:40 so you're talking about these car rides and what you do know with this rise that you're talking the rest and the rashes the head
+29:47 of a man of a woman yeah I'm sad sisters all right all right everyone leave my sisters out let's put the energy
+29:55 together also this car got to do with the dragon but that's a whole nother thing
+30:04 so QA or k a you know takes on different flows but why they keep you know switching it
+30:11 around now what you need to know about these cards is that by default they ain't messing with none of these hijacked oral
+30:20 traditions and they dismissed the town Moon
+30:30 all right so in dismissing the town move has man-made laws substituted for God given to Torah Guardian set itself in
+30:38 the right opposition to Rabbit Judy's uh so when they saying somebody is a
+30:45 formidable card they messing with no time move they ain't messing with none of the hijacked oral Traditions they stick into the
+30:53 script you know what I'm saying let's check into the laws of Moses the real prophets to the best of their
+31:01 ability period period you know what I'm saying period that's just an introduction to cardism
+31:09 let's go back to uh Jacob carcassan
+31:17 all right
+31:39 Al carcassani led the logic of his thought and the range of his learning speak for themselves so that he was by far the most formidable champion of car
+31:49 is of his age so I said but not gonna let that go over your head bone let's slow it down
+31:57 car is if we know we are doing what dismissing the time oh as that bull crap
+32:05 right and all their little oral traditions that they want to substitute
+32:12 instead of what it says in the script but Rabbi such and said but Rabbi such and such say nah man none of that man
+32:21 they sticking to the script around here that's car it ISM right but check it
+32:30 charism is just a knockoff of the car and the car could tie
+32:38 it's the tribe because the Qatar is the cafe carism right that you can put in
+32:46 something like uh Cara Qatar
+32:55 Preston or yellow Dashie
+33:04 and you're gonna find a whole nother Lane of history of of the story
+33:13 or they're just going to say uh I don't know what you talking about Paul uh
+33:23 oh you know we talking about boss I never heard of this one before the Masala history by Siva all you were
+33:32 okay okay let's check it out oh man I know I got all this time look man this is what I'm talking about we impressed the 109. Sign in
+
+## Chapter 5: The myth of Prester John (33:41)
+33:41 we just found a brand new book about Preston yeah
+33:51 [Music]
+33:56 I'm trying out with you I'll turn that with you
+34:04 [Music]
+34:09 oh man this is just an intro man y'all thought man look man this is what we do
+34:17 it only gets better it don't it only gets better man you know what I'm saying
+34:25 y'all think that this is a series and when it ends I know you're used to unhappy endings that this this series
+34:33 got a happy ending too this President John investigation got to happen in my [ __ ] we turn it up man shallow world
+34:43 [Music]
+34:48 my bad back I get a little emotional I get a little emotional sometimes I don't expect all these books to be
+34:56 popping out bad but that's how many books were written about President John that even when you search and pinpoint
+35:03 for President John a brand new book always pops up about president
+35:11 but you never saw no books in your high school by President John but suddenly you start looking into President John and what did I have to
+35:20 type in to find this book that's the crazy thing who who on yours who on your street right
+35:28 now who on your block right now is going to type in Cara Katana press the John yellow Dashi I'll wait I'll wait
+35:37 even people that know about President John ain't about to type in car guitar Preston John yellow Dutch they're not they're not gonna do it I
+35:46 got five results from Google I might as well go to duck duck goo Duck Duck Go
+35:53 hijack I'm trying to figure out where I can go to search for the truth my nugget about
+36:01 President John and I'm impressive John installment 109 and these are two three four hour videos Man
+36:10 still searching for the Preston so excuse me if I get a little hyped a little emotional and a little turnt up
+36:18 and start saying
+36:30 excuse me excuse me all right we're doing this a long time I got to I
+36:37 got time for the play play the message is way too important to play with these jabronis out here
+36:44 everybody want attention but the attention should be on Hawaii the intentions to be on the Creator
+36:52 that's where our attention is man what's your intention your intention your intention should be to bring the Noggins to the water so that they can surf the
+37:01 wave to be direct with tawa direct with the Korean if that's not your intention I don't know what to do for you if you
+37:08 don't want that to be my intention Our intention I don't know what to do for you you can't check my heart boss you don't know what's in my heart bone man
+37:15 only I know that right so that gives me the drop over any jabroni and tries to tell me what's in my heart pump I know
+37:23 what I'm doing this for I want that glow my knocking you know that glow that that comes when
+37:30 you are doing what you love to do you know that glow that fires up your ruach when you're
+37:38 doing what you love doing I love doing this right now in this moment and I'm talking to you I love it I got that glow Sign in
+37:47 money can't buy that glow I believe in Hawaii I believe in that fire
+37:54 that don't go out that that burning bush that speak to you man that speak to you man I got depressed during me you got
+38:03 depressed during you we impressed the 109 man what it do
+38:11 let's go okay
+38:20 sorry man that's just the introduction get a little emotional sometime this new book we just now founded and I
+38:29 never ever heard of and no one ever dropped on me it's called Masala history by Siva volume
+38:37 one I guess there's more the history they don't teach at school maybe it's somebody that's been in the
+38:44 classroom I don't know man by Siva Kumar Seth Roth
+38:51 mine last name is spelled s-e-t-h-u-r-a-n-a-n but not just getting
+38:58 the audio you know they might be hearing this on 432 to drop radio so I gotta spell things out sometimes but this is awesome
+39:08 assistant they're Travelers and Chronicles report Preston John's Empire was set up in a
+39:15 Syria abyssinia in Africa I thought Abyssinian was Ethiopia
+39:24 and when Ethiopia be African unless abyssinia is someplace else
+39:30 [Music]
+39:34 right
+39:55 prester pad
+40:06 press it down
+40:18 imperato de los abisinos abyssinias is this Africa let's see what they want to sell us on today that we're just
+40:26 talking about Ethiopia because I haven't seen it it's the old name for Ethiopia right
+40:48 old name for Ethiopia boss
+40:58 how about saw
+41:09 look at the shoes Emperor de los abasinos this is the kind of cars
+41:17 another bodybath for the illusion we're not talking Africa boss the abyssinios had nothing to do with Africa or else
+41:25 around spots they wouldn't be making a
+41:35 separation between abyssini and Africa straight up so they're looking for president John's Kingdom everywhere they're searching
+41:43 right the search of Preston Johnson Empire ended in the late 15th century when final year it woke up to the fact that they weren't getting any support
+41:51 from the Orient so this you know already this author seems like he wants to you
+42:00 know put the blame on oppressed or they're not getting no support wake up Europe
+42:06 yeah who's President John okay he must be a figment of your imagination huh
+42:13 if you're still reading this I hope you are sure of one thing President John was largely a figment of a match see what
+42:21 happens when you get more and more impressive John documents is that you're either going to get one thing or the other you know someone really searching
+42:29 for Pastor John or someone there to poke holes into the veracity into the truth Sign in
+42:39 it's hard for them to Big up a black praise King a negro a Naga a copper color car you know what I'm saying it's
+42:46 hard for them to do that they gotta say it's just a what impressive job it's largely a figment of imagination largely
+42:54 but not all the way they didn't say it's a complete myth okay
+43:01 even the hater can't hate too bad even the hater gotta be like ah he could Uber yada yada yada
+43:11 you know oh yeah he could fight but you know he don't move his face so I already know man I'm just gonna walk him down I'm gonna walk him down
+43:20 so they say he's drawing Inspirations for multiple stores there are reasons to believe that the President John actually
+
+## Chapter 6: Patriarchal sequences (43:27)
+43:27 referred to a story created by the Indian Bishop at 11 22 so here we go
+43:33 with these dates 12th century here we go a lot points to this Dark Ages 12th
+43:41 century you know uh pop offness yeah I'm saying um even when we go back to Jacob uh uh
+43:51 Kirk Casino you know I'm saying they're putting him around what 12th century
+44:00 we're gonna get it or or knife I think uh 10th Century so it could be like 900s
+44:08 yeah I mean so they're putting that Jacob around the 900s so where would David be if they put Jacob on the 900s
+44:18 right let's let's make sure I'm not making stuff up they put Jacob
+44:27 the card who's not dealing with no hijack oral tradition and dealing with no time move
+44:36 they're putting him first half of the 10th Century all right okay
+44:43 laughs so Jacob since they're saying it is a sequence or
+44:51 reproducing the sequence of biblical Patriarchs let's talk about the biblical Patriarchs
+45:02 Abraham Isaac Jacob is it a reproducing or are we catching them slipping in the Phantoms and the
+45:10 duplications and that history is not so antique the BCS are non-existent when it comes
+45:19 to what they've given us as history in the BCS a lot of that is happening in the 1500s 16th century in this case
+45:26 we're talking about a 10th Century situation gets a co-op or Joshua with a model Jesus after but the real Yeshua
+45:35 the real yahuwah Shah the real Joshua is popping off way and more we Maurice probably around the same time as
+45:43 quinceaque the Mayan priest came who wears the robe filled with crosses
+45:50 the cross is the Tao in Hebrew the mark the side the Covenant Joshua leads his people to the promised
+45:57 land Jesus talks about leaving leading coming back and leading his people to promise not Joshua does it leads his
+46:05 people to the promised land Parts the water stops the sun makes the sun stand still makes the Moon stand still makes
+46:13 the waterfall stop flowing the crosses people on dry land that Joshua foreign
+46:23 you just enter the duplication but not drop Nation
+46:29 so this jacob could be a hard hit on the actual timeline it could be
+46:37 of where Jake of the patriarch who they call it carcassadi Abu Yousef
+46:44 or father of Joseph Frank because this Jacob has a son yourself
+46:55 and his father is Isaac we just got a hard hit could be something and you already know could be nothing we're just
+47:03 looking we're searching for president and all the Patriarchs will be a press Sign in
+47:11 turned on title prester means priest job he's cake a priest cat Jacob will be a priest king Isaac would be a priest king Abraham would definitely be a priest
+47:20 king but he was visited by melchizo deck that got him on call with the priesthood and
+47:28 that is the press to Preston you know all these could have the title of priest came but the press to energy is special
+47:36 that's when you got King David before that you know it appears that David being anointed by the most high probably with the most
+47:45 highest holy oil psalm 89. it appears that this is an extension of the energy
+47:53 of the Melchizedek flow you know what I'm saying this child is special this this priest kind is special Jacob is
+48:02 special uh Abraham is special Isaac is special David is forever you know what I'm
+48:11 saying so all this is leading to this one Shepherd flow David had to cover the Lords of Judah
+48:19 out the Lords of Jacob out the laws of Isaac hell the Lord said Abraham but here we go
+48:27 but his son Joseph reproducing the sequence of biblical Patriarchs
+48:35 so we're talking about we're talking old name for Ethiopia
+48:45 and out this new book here we just stumbling on and press the 109 whatever this author's perspective we're gonna
+48:53 get the babies out to bath water I'm just belly flopping literally so they say he's a favorite imagination
+48:59 okay like Moses uh Mozart the founder he's just a uh you know an ancestor and
+49:07 an intriguing ancestor right
+49:18 they bring up uh yellow Dashi there are reasons to believe that the President John actually referred to a story created by the Indian
+49:26 in 11 22 to gain importance or it could have been
+49:32 the king yelladashi of Cara Qatar right now they're practicing car is a car
+49:42 and I said it before I say it again the cut tie is Cafe in the cafe
+49:49 the cafe is also called kateo
+49:57 Kata Kata is right here in India
+50:05 Superior foreign
+50:15 [Music]
+50:17 this is America boss let's go China's here all right so this is not just some
+50:26 revisionist history but Naga this is that mind-bone uh shattering uh Revelation that you've been waiting on
+50:34 that you are already home that you're in the East not the West they flipped the map that Jesus is a
+50:41 hijacked all their hijacks religions all them are giving you a distraction
+50:49 the lack of traction from keeping the cold shout out to the Bro 19 Keys distraction
+50:58 means you are off track man you supposed to be seeking Hawaii in King David Hosea 3 Jeremiah 30.
+51:08 Ezekiel 37 and Ezekiel 34. Psalms 89 over and over again
+51:15 Cathay is put the k on it Kata good time
+51:25 is the character I ain't making this stuff up Malaga this is reality [ __ ] all right yellow Dashi
+51:34 is one of the presses that's rocking as an extra large he will be called a Biblical excellent yeah I'm saying Sign in
+51:42 rolling the car tire rocking with the carcata Genghis Khan was typically referred to
+51:49 straight up as a model right but President John was always connected with the car the car at guitar
+52:00 it's very different the [ __ ] just means gray one so you got a bunch of tribes claiming to be gray
+52:07 ones a bunch of tribes claiming to be more there more I'm more than you you more than me nah I'm more than you
+52:17 so you got a bunch of tribes claiming to be gray a bunch of tribes claiming to be more than the other
+52:24 more and more so we got here just by looking at the
+52:33 car it ism now we got to the root of the car time you see how that happens and they put Genghis Khan in the mix and
+52:41 we know the Press of John Genghis Khan's story of Genghis Khan wanting to marry president John's daughter
+52:48 and President John say nah man you ain't no real David I just took you in because I was cool with your pops you know me and your pops were old that
+52:56 I'll look after you but now you trying to marry my daughter act like you from my bloodline oh you want to be the kind so they went
+53:04 to war is the greatest War World War you never heard of man right right 1202 talking 1200 talk
+53:11 ages Dark Ages spooky right
+53:18 king yellow Dodge C of time they throw again Scott or perhaps Genghis Scotty yeah Genghis
+53:26 took the title David and Preston after the invasion in Tango
+53:34 and in the experience so it's frustrating you know what I'm saying because he stole the car he stole
+53:43 the title car he thought he deserved it but he still took the title you know what I'm saying and and now we got
+53:50 confusion happening especially since he destroyed the opposite califazid
+54:00 it's the same as the Abyssinian and the Khalifa Khalifa and he talked about the tribes of Khalifa man and you know what
+54:09 I'm saying so especially since he destroyed the opposite Khalifa
+54:17 you know now what they talking about the hijacked the Muslim you know Islamic Khalifa you know we know it starts with
+54:25 Khalifa but again they're taking titles so if they're saying that yellow dashio carcataya destroy
+54:33 the opposite Khalifa then we got another more and more war happening right and we got to get to the bottom of it it is
+54:40 also highly likely that Roman Emperor Barbosa use an imaginative story to
+54:48 generate enough propaganda and Garner support for the Third Crusade and then Eastward Travelers enjoyed these stories
+54:55 and continued to build on them even Shakespeare's much to do about nothing features a reference to Preston did
+55:02 y'all know that he can't be mythological right even Shakespeare's talking about President
+55:10 John also if you are a Marvel fan then you should know that Marvel Comics features press the job will
+55:19 Preston is a Marvel he's the definition of a Marvel anaga you're a Marvel right
+55:31 and a Marvel a Wonder Man and a monologies
+55:41 yeah marvelous ain't you marvelous man to be filled with one
+55:51 to wonder at to be astonished on it yeah
+56:00 they were astonished at King David they are astonished at you you're the seed of Judah you to see the Ephraim they're
+56:09 astonished at your abilities right you're gonna see the God but NASA you're the seed of ashore Sign in
+56:17 another year the seed of uh semen and Reuben of Benjamin oh they're astonished
+56:26 they are astonished at you you're a Marvel and you have inspired
+56:38 all this Marvel characters and Creations and all these stories all these Fables
+56:46 and they turn around and they say that you are imaginary that the comic books are imagined they
+56:53 just came up with all this stuff like nonsense out their brains right they just came up with a bunch of stuff
+57:01 Star Wars Star Trek that's just imaginary
+57:10 George Lucas is imagining things he knows what a Marvel is
+57:18 DC Comics and all they all know I yeah
+57:28 so yeah Shakespeare is much you do about nothing features a reference to press the child
+57:36 yeah Marvel well you know President Johnson Marvel we didn't dropped about the Press
+57:43 of John the Marvel we might have to get back in today I don't know but we'll see where it goes uh I know they got a new King series I
+57:52 guess Kane was already part of Loki series I ain't been following but I am now man I'm paying attention because
+57:59 Kang might become right and I think Kane traveling through time or jamming people up might be Genghis
+58:07 Khan and if Genghis Khan had the time travel piece and he could be Charles V himself
+58:15 man he could be Christopher Columbus like he's just traveling through time jamming
+58:23 people up Kangas but we're just talking to Marvel and who's the Marvel who's the wonder who
+58:30 are they astonished by okay all right
+
+## Chapter 7: Prester John's timeline (58:38)
+58:38 okay you know
+58:47 it's a good little you know a good little one too you know coming from this uh
+58:55 civil Kumar Seth roama the Masala history of Siva
+59:01 and then we know Siva is really Sheba but let's go imma check this book out man you know we
+59:10 just barely flopping them I got more to dig on but I'ma check on this man I'm gonna check this I believe the legs so
+59:17 y'all can check on it for me really professor John and supporting character in Fantastic Four and Thor comments and
+59:25 you know supported character he's the main character they just trying to damn play the the press to become such as the story of the imaginative
+59:33 Indian Christian emperor that ran across ran around for more than four Centuries by the way did India ever have a real
+59:42 Christian King at all before the British kings that is that's for another time oh you think these Brits pre-date the
+59:50 Preston oh I know you heard it or maybe maybe they just refer to the Christian
+59:58 christianism Christian Christianity is a birthday because we know he ain't no Christian
+1:00:05 because they're trying to convert the Mongols and you're talking about one of the head markers right the rexner goose so
+1:00:13 ain't no way he was some converted Christian so stop it that's why you keep calling him historian Old King renowned for wise counsel Old
+1:00:22 King renowned for wisdom Ama all right all right I mean that's a good
+1:00:32 little one too that we missed a little bit up here but I'll leave it for you that went into some history on the Sign in
+1:00:40 Preston you're gonna see King David keep popping
+1:00:48 up when it comes to the Preston I don't care if you're looking at Genie and it talks about Roger here Roger and
+1:00:55 then we look at the same person married to the same lady Hannah having the same son Hannah and you're gonna give what
+1:01:05 David the first David keeps coming up now with the real Christian emperor of
+1:01:11 India President John stand up okay to meet the Invincible and Powerful you know I'm a doctor Christian Isaac we
+1:01:19 already know that's hijack the Invincible and Powerful emperor of India press the job and his descended
+1:01:27 King David we go back a thousand years or or let me just
+1:01:37 you know we belly flop it but or you know Pastor John
+1:01:55 okay I'm gonna get some men's sauce man I guess get my teeth flown man you know and popping off get some sleep is what I
+1:02:04 mean I'm gonna get some sleep first I'm Gonna Leave You with this man Preston John
+1:02:18 his son is David so you don't got to go that far to connect hey prester John who has a son
+1:02:26 who is an excellent David and we're at the same point in the timeline as to whether you're talking about
+1:02:33 you know Genghis Khan 1200s 1300s we're right there with them right there in the stride
+1:02:41 President John they're estimated before 11.95
+1:02:49 all right give me water for this one it's about to
+1:02:56 get uh wavy I got so many documents up let's get it
+1:03:06 Preston John has a son David okay so let's not go crazy
+1:03:14 in the Messiah history to meet the Invincible and Powerful press the job and here's the Senate King
+1:03:22 David on this timeline we surfing that's his son David is a son of David
+1:03:31 Preston has a son who would also be a pressed we go back a thousand years okay this
+1:03:38 was the time of the Crusades all right 1073. I'm gonna go I'm gonna jump back to David kirkasani
+1:03:47 in the you know late or early 10th Century right so let's go 1073
+1:03:55 Pope Urban II kick started the Crusader Times by asking every Christian emperor of Europe to go and claim the Holy Land
+1:04:04 that's what this is about manager the Holy Land of Jerusalem from Muslim rulers all
+1:04:10 right more and more the First Crusade was successful in retrieving parts of the Holy Land all
+1:04:19 right this is all about American boss it was always believed by many Western European Emperors or powers that there
+1:04:27 was a Christian came to be on Persia this was owing to the fact that many believe that Saint Thomas one of the 12
+1:04:34 Apostles of JC had come to Malabar Kohl's but Saint Thomas I think that's a
+1:04:41 phantom of duplication as well tomato and how the disability this time
+1:04:48 has flow it's really connecting you know with a whole nother level of pre-conflow
+1:04:57 I may call it Tau right call it town right so let's go
+1:05:06 martyrdom in modern day can i c h e n n a i 72 CE
+1:05:13 and that he had built a large Following also remember the three Magi from the Sign in
+1:05:19 East who brought gifts to baby JC okay hi Jackson City they turned press the John into a magi bringing gifts to baby
+1:05:29 Zeus we're talking about Joshua that would make more sense
+1:05:37 that would make more sense if you're talking about the Moses Joshua flow you know because Moses is also a presser John
+1:05:46 it was believed that one of them was from Persian basically modern day India and Pakistan
+1:05:54 hijack that's Cavalry that's Cappadocia man another natural bylaws Cappadocia
+1:06:02 it was believed that one of them was from person where's Persia because the Persia today is not the Persia of antiquity
+1:06:10 that India today is not the India of antiquity the Pakistan is definitely not the
+1:06:16 backsnares and dignity Afghanistan or you know Afghan son of Jeremiah
+1:06:25 son of Saul the Vegemite Benjamin is over here with his brothers right so
+1:06:32 Capri that his descendants had built a strong Christian kingdom cut it out man with the Christianity hijacked City
+1:06:42 these are Hebrews these are Hebrew priest Kings Hebrew Queens
+1:06:48 in any case when patriarch John of India Church visited Rome in 11 22 he kept
+1:06:55 talking a lot about a powerful capital of ulna u-l-n-a which preserved the body of
+1:07:02 Saint Thomas or Tao it was the capital city of
+1:07:10 Indian Christian now look look at that uh Cartoon cities ago right we already pinpointed this Esteban
+1:07:19 child of the sun business black uh black Stephen right we came with his hijacked energies they
+1:07:28 try to hijack the indigenous Naga and it looked like a monkey right he's the first they said non-native
+1:07:37 African the step foot in America especially the Southwest the Coronado Expeditions will get back in today
+1:07:45 now you know you could act this uh
+1:07:52 Saint Stephen flow with this Esteban cartoon and his homie
+1:07:59 towel right which could easily just be the Saint Thomas because he will be a saint to them as well
+1:08:06 you know it would be a mystery person imagine Tower in real life if Esteban in the cartoon is real then Tower is real
+1:08:14 right but they would try to christianize style even though Tao is from the heave of people the Hawa people right he's
+1:08:22 from the indigenous lands that are even above water right now he's from the
+1:08:30 Atlantis lemaria era you know I'm saying where the war was fought and the land
+1:08:36 suck right so he's from that he ain't from no Europe Christian he don't know about that but they'll make him a martyr
+1:08:45 right so they'll bring up some Saint Thomas Martin of a situation like he died for
+1:08:52 Christianity like he died for JC this is Tyler child's connected with you know most high over everything he's
+1:09:01 connected with the indigenous truth you know sad before the hijack he wants to be hijacked free so you know I
+1:09:10 don't want the bearing false witness song Tao or Thomas left to the Bro Dizzle fitty for all that great drop
+1:09:17 you've been dropping my eye let's go oh yeah we popping though
+1:09:25 11 45 CE with Jerusalem fell okay Jerusalem fell 1145.
+1:09:35 Preston Johns wrote up on my Genghis Khan 1202 let's put this time out again the bishop of Syria met Pope eugenius
+1:09:44 the third where the bishop told the pope to the Crusaders were going to be supported by an unexpected power the Sign in
+1:09:52 great emperor Pastor John from India every time they say India just like lost tries and promised lands by Ronald
+1:10:01 Sanders you got to be like which one box because that's a generic term meeting a region of dark skin people but
+1:10:11 this is India Superior we're just talking about Indios like in Hawaii
+1:10:17 the most highest people the superior knock
+1:10:24 out they though it can't they all
+1:10:34 let's go I love the fact that we just barely flopped on a brand new book man after all these years
+1:10:42 and even if it just has a chapter about processes it's interesting to get all these perspectives man you know write her Facebook for us to
+1:10:51 have some discernment and get the babies out the bath water surfed away you know how we do man we
+1:10:58 are experts by now that Bob of the Weedman and Dodge Niger staying on our spirals staying spiraled
+1:11:07 up around here man keeping the cold having a hard bone to build our nuggets
+1:11:16 up not break our nuggets down man that's a treacherous knock so we got to stay clear you know that
+1:11:24 frequency and we know it's hard you know it's hard you know what I'm saying to
+1:11:32 use discernment with expertise level because at some point you're gonna trust somebody that don't need to be trusted
+1:11:40 at some point you're gonna have to really trust yourself man and Trust Hawaii you know that's rocking
+1:11:47 within you to continue to seek and stay on this investigation and if you're still here you're still in this wave man I applaud you
+1:11:55 salute you manage cause you done done a lot of bombing and weaving to still be in this classroom man it would do it for
+1:12:03 our real ones man we do it for you manager you know what I'm saying so salute to you and this is what we're
+1:12:10 doing for you know what I mean let's go allow the great emperor press the job
+1:12:18 from India which one this meeting was recorded by German Chronicle Otto so they say no play play press the John
+1:12:25 from India is not mythology but they're gonna later say oh it's just a figment of your imagination it must be this
+1:12:34 Mongol person it'll go to the Mongols immediately but the Bongo means great one the manga means great one
+1:12:42 apparently Emperor press the job was on his way to support the Crusaders but was unable to cross the Tigris the Tigris
+1:12:52 sounds like one of them rivers of paradise you know what I'm saying would the Tigers have anything to do with the Euphrates
+1:13:00 and why would these hijacks thing Preston John is coming to save them maybe the president was just playing
+1:13:07 them playing his hand getting them hijacks all jumpy for no reason
+1:13:17 let's go Jacob currency so
+
+## Chapter 8: Codifying the truth (1:13:28)
+1:13:28 let's get it nothing is known about Sandy and Kirk
+1:13:36 cassini's personal life and I don't know about Jacob his personal life just like JC let's get it from here
+1:13:48 since he was a firm believer in his use of reason and intelligence and Theology and jurisprudence his views in
+1:13:56 this field are characterized by Common Sense and moderation although he did not hesitate to Ally
+1:14:04 himself or Ally himself with the partisans of such rigoristic laws as the
+1:14:11 canary theory of forbidden marriages so he had to use the sermon on what he's Sign in
+1:14:18 going to Ally himself with Al kirkasani's principal workers divided into two parts of which the first
+1:14:27 entitled Qatar al-anwarmara keep books of life and watchtowers is a systematic code of
+1:14:36 Corey at love all these nagas wrote
+1:14:45 the code you know what I'm saying just to clarify it to those that you know were around them or they always needed
+1:14:54 a pure water cold you know what I mean and they did they did their best to bring that out you know whether it was
+1:15:01 Jacob carcassini or Daniel alkumis he wrote the code Moses my lead as well to
+1:15:10 call I not been David wrote the code you know the president had a cold all the kings all the cons had to have
+1:15:18 their code like this is what let there be no uh
+1:15:27 misunderstanding you know what I'm saying this is what you think about this it's not like oh okay this is with Prophet thinks like what do you think
+1:15:35 about what the prophet thinks you know they wanted that to be verified and stamped before
+1:15:42 you know he was somebody that they rocked with so the Corey long the systematic code
+1:15:50 what they call the book of lights and watch Towers might have to dig on that he also wrote the good top hour Riyadh
+1:15:58 while uh had daik the book of Gardens and Parks okay in a commentary on the non-legal parts
+1:16:06 of the Torah prefaced by the details of this course of the methods of biblical exegesis the
+1:16:14 book of Lights is divided into 13 discourses what history of the Jewish
+1:16:20 sex or the Hebrew tribes 2 on the validity of the application of
+1:16:27 rational investigation theology had jurisprudence three refutation of
+1:16:34 the doctrines of the first sex including Christianity and his love so he's refuting those doctrines man they ain't
+1:16:42 all no Christianity but if you call them Christians treaties are the methods of interpretation of the law number four
+1:16:49 number five on circumcision and the Sabbath the Shabbat six on the Commandments rather than the
+1:16:57 Sabbath including a detailed treaties on the liturgy or on the Commandments under the other
+1:17:05 than this uh Shabbat so they got one on circumcision and Direction back then
+1:17:12 they got one all the Commandments other than the shot okay
+1:17:22 seven on new moves eight other Feast of Weeks nine on the remaining holy days 10 on cleanliness and uncleanliness living
+1:17:30 on incest 12 on dietary law right and 13 all inheritance all right this is how he
+1:17:37 broke down I mean I think that's pretty smooth right there you know a car gotta
+1:17:46 you know figure out the formula right so the book of life that was his formula in 13 discords is to break down the code
+1:17:54 the law the interpretation of the law the Shabbat new moves face wigs holy days you know
+1:18:01 I'm saying dietary inheritance throughout kirkesini makes
+1:18:08 constant reference to views of other character jurors particularly a non and Benjamin B Moses
+1:18:18 windy as well as those of the rabbits the rap thighs right so a nod and uh
+1:18:26 Anonymous David a nun bin tape
+1:18:43 so we got a little you know I'm just getting a little breathing you know a little breath on these uh you know Patriarchs and Sign in as
+1:18:52 it seemed weird the duplications are and it could be something that could be nothing you know that could be the Jacob it could be a
+1:19:00 descendant of Jacob it could be you know the patriarchical you know flow or it could be a what they call a uh
+1:19:08 reflection or reproduction you know I mean a duplication but no but nobody is
+1:19:17 you know bringing us any type of information on this they are not teaching us about this
+1:19:27 where they press the job investigation number 109.
+1:19:38 you know how far we go had to travel to have these type of conversations and I love going back
+1:19:47 to the drive and some information because we could be reading something impressive John number 36.
+1:19:54 and have a dragonfly perspective impress the job number 96 on the same topic so it's all the spiral right you spiraling
+1:20:03 up or you spiraling down a nine right
+1:20:21 so Mr Jacob Kirk is Sadie makes constant references
+1:20:29 to the views of other couriers and the cards
+1:20:38 even to this day the qari in the issues
+1:20:45 the Jewish right that's what they say Jewish
+1:20:54 I mean this is this is just too much exercise for me you know
+1:21:02 it's a lot of issues there's a lot of Islams
+1:21:20 but would you do know that even the issues in the isms defend the Hebrew
+1:21:28 Bible or that to not get upset as the sole authentic
+1:21:36 religious Doctrine or you know that's where the sources are going to be found not in the translators and the
+1:21:43 translations but what they're spending and what they say foundational Legend of
+1:21:52 foundational root a truth a baby in the bathwater like we say
+1:22:01 they're not trying to switch up out because if the Bible was on some BS they
+1:22:09 wouldn't be trying to curve out of it you wouldn't be having to go to theology school to get the christianized doctrine
+1:22:16 and then the whole new testament added to it they wouldn't be having to add to it all the Quran is a correction of the
+1:22:25 Bible you wouldn't be having to add to it if you got the root
+1:22:36 you don't got to add to the rules gotta get the room and the world is tribal
+1:22:42 but these Muslims in Islam and Quran you know tribal you know their tribe
+1:22:49 doesn't want you as a root to be the root right so they got to teach that you
+1:22:56 know instead of Isaac Ishmael is this chosen Naga and it's all flowing through Ishmael and Arab flowing I'm a flow they
+1:23:06 gotta tease that their tribes are special Moab had to be for Moab
+1:23:15 yeah somebody gotta defend the Torah the tonight
+1:23:22 the Christian gotta be for Christianity you gotta be for the New Testament for JC they gotta you know run it up all day
+1:23:30 who's going to defend King David one Shepherd forever who's going to defend what's actually in the Bible
+1:23:40 because it feels on some way way you wouldn't have to be adding all this stuff to it Sign in
+1:23:48 you would just let it flow but you don't want it to flow because you don't want it to be tribal you you want a church right be included in the Promised Land
+1:23:57 so the Muslim can't rock with Jacob and Daniel and David and Joshua nah man they want their tribe to be
+1:24:05 on the Forefront of the Holy Land now we got a more war for longitude and
+1:24:12 latitude the Christian can't rock out was was actually in the script as once one
+1:24:21 Shepherd forever Ezekiel 34 Ezekiel 37 9. they need everybody to be in charge so they can run it up on their belief
+1:24:30 system and hijack our nagas what all these churches in the neighborhood
+1:24:38 somebody gotta defend the Asian love song I'm not saying these Curry ISM Jewish
+1:24:46 are doing it right I'm saying that this is where they're shaming from the car this is with a car
+1:24:54 is coming from
+1:25:05 by the time I come in with the car I could tie which we barely fly
+1:25:13 yellow Dashie the car tie and Kata is okay you gotta know where the car is coming from
+1:25:25 ain't you doing katas and karate they're putting it in your Facebook this ain't no play play this ain't no
+1:25:34 accident you do katas in karate karate
+1:25:40 man come on man we out of here it was president
+1:25:51 foreign
+1:26:18 stop trying stop trying hi Jack you can't do you don't got jurisdiction over here we
+1:26:26 in the cold RJ throughout kirkesini makes constant constant constant reference to the views of other
+1:26:34 carryouts including a nod and Benjamin son of Moses remember it is also a
+1:26:42 sinless man Benjamin is also a sinless man
+1:26:57 along with who else What's that name but we got Daniel in there
+1:27:04 kill you also known as Daniel Second Son of David king of Israel ain't gonna play play
+1:27:12 but you didn't know this whole time when you read the book of Daniel that he was the second son of King David
+1:27:20 see the Bible is all out of order back you didn't understand when you're ready you know when
+1:27:28 Nebuchadnezzar kidnapping Daniel that he was kidnapping the son of
+1:27:35 which is why he was raised up so high he is the son of David not just any son of
+1:27:41 David but his name Killian literally referred to him resembly David
+1:27:50 the translation is perfection of his father
+1:27:58 he's the Perfection of thy way he didn't just look like him he's a Perfection of Darwin Daniel is an excellent
+1:28:07 also known as Killian one of four ancient Israelites
+1:28:14 but the four ancient Israelites who died without saying the other being Benjamin Jesse and amra okay
+1:28:22 Benjamin right could it be the same Benjamin we're talking about are we just
+1:28:31 they called us the Dark Ages we are zeroing in in the Dark Ages before they push your history to the BCS
+1:28:39 before they dropped you off in the B6 all right
+1:28:49 flamingo Sign in
+1:29:14 before they dropped you off in the BC it's right
+
+## Chapter 9: Chronological time shifts (1:29:32)
+1:29:32 only with the help of mathematical statistics can we have a truly
+1:29:44 oh yeah we're gonna add the math up if we don't have to math
+1:29:51 it ain't gonna make no sense man
+1:30:01 for the man called divided the world history of the world at certain points every air is detail all right so periods
+1:30:09 which has similarities were moved to be some Italians on the time scale this is the methodology of anatomy from America
+1:30:16 to show how much overlap there is in traditional chronology of historical because of the medical aside each time interval a letter for example the error
+1:30:25 the second Roman Empire was marked by the letter K this same letter we used to Mark as duplicates
+1:30:33 duplicates would make way I discovered other historical periods as well as the duplicates were identified by letters
+1:30:40 for example C and P or also march on the map uh
+1:30:46 come on managers methodologies so a structure structure emergence that shows both the time axes and repetitions of
+1:30:54 historical events this map was named Global chronological math
+1:31:03 that it that is it shows what should be the true chronology of historical events and became apparent in the traditional
+1:31:12 chronology there are three major timeshifts not just one boss not two there are three
+1:31:22 major types of by approximately 300 years one thousand years in 1800 years
+1:31:28 how did Daniel get to the PCS how to King David get Soul ancient to
+1:31:38 you how did King David conduct weed because you've been a long time without a a car right Hosea 3. it's been a long
+1:31:46 time before you had any type of Royal royalty right it's been it's been a long
+1:31:53 time since you've seen a royal Regal negro you see president vice presidents I hope
+1:32:01 they wear their nice little monkey suit you hope they got their their certain time I hope they all pressed up you look
+1:32:09 nothing like we're supposed to look like they didn't change your identity you ain't seen no royalty boss
+1:32:18 your suit and tie ain't royal man you ain't seen no realities you think the
+1:32:26 you think the royalties and Britain you think that's the Royal Family
+1:32:34 you must be thoughtless because they didn't shifted your time at least three major time shifts
+1:32:43 that's major balls imagine them taking your story today and shifting it back damn near 2 000 years
+1:32:54 2 000 years and they said such and such is popping off and 23 A.D
+1:33:00 you would not connect to it boss you would say that was in 23 A.D oh [ __ ] ain't got nothing to do with me that was
+1:33:08 two thousand years ago psychologically that's what happens but it took place
+1:33:15 very recently like 1800s like early like it just happened all this just happened
+1:33:22 and if you realize they shifted time A Thousand Years then 18 out of the year should be mind-blowing even 300 years will mess
+1:33:30 you up because you think it's happening in the 1600s when it's really popping off in the 1900s that's major
+1:33:38 they talk they talk about the Rodney King situation and they say that was 1600s balls you'd be like all right that's for history Sign in I guess
+1:33:47 we say just happened it's like whoa so that that happened to my grandparents great grandparents
+1:33:56 three major time shifts 300 years and the reality is 333 years
+1:34:06 1053 is at eight or excuse me 1 778 years almost
+1:34:13 1800 years I need you to dig on this and lots of
+1:34:22 real historical events of the Middle Ages were copied on paper by medieval Chronicles and set into the past
+1:34:30 how could this happen no it wasn't no unintentional mistake this was an intentional hijack
+1:34:37 they purposely hijacked you Skylake or batavia's take the four ancient Chronicles they all describe the same
+1:34:45 events that occur all right I need you to really focus man sister I need you to [ __ ] aqua
+1:34:53 my sister I think you the Focus right quick if you don't get nothing else out of
+1:35:01 this get this right here just tell the babies go go fall back pause the video until you're ready to
+1:35:10 really see clearly and understand what's happening I need you to understand what's happening take the four ancient
+1:35:18 Chronicles they all describe the same events that occurred for example in Europe
+1:35:25 they said Europe in the 1400s I say America in the 1400s 1492 Columbus find
+1:35:32 you so they talking 1400s we talking 14 hundreds
+1:35:39 but remember what they just said the same event right
+1:35:48 ancient Chronicles is just history right so they all describe
+1:35:54 same events that occur same event manager not
+1:36:03 something like it the same event might not
+1:36:11 when you read these articles what they say his father Isaac we're talking about
+1:36:22 Jacob uh Kyrgyzstan and they're going to say the sequence of his name implies that he was called Jacob his father
+1:36:29 Isaac and his son Joseph reproducing the sequence
+1:36:36 of biblical patrons or or
+1:36:47 we found one of the duplications in Phantoms but when did it take place was it actually
+1:36:55 taking place when they say it was taking place in the first half of the 10th century that would be before 9 50.
+1:37:09 what is genie.com got to say about this I don't know if I put the person here in the genie.com
+1:37:17 Birdman it's getting you it's getting spicy around here man
+1:37:24 I haven't too much fun I say man I got that glow because I'm doing what I love and can't I'm gonna take that away
+1:37:32 if you like the Hopscotch if you like the double dutch then Double Dutch you know what I'm saying and that glow you
+1:37:40 feel is your glow and anybody hating on you cause you double dutch so often and so well
+1:37:48 they're just a hater man they coming over to you your circle your spiral where you double dutch in that you
+1:37:55 popping off man so we could play this a couple ways you know with a qrk
+1:38:06 just having fun man making a victory laughing Genie genealogies
+1:38:20 yeah boss I like I like how we belly fly
+1:38:26 [Music] Sign in
+1:38:29 all right so they put yellow Dashi right around 1100s they put uh with the 11 22
+1:38:37 flow this is Circ 11 30. the Wong Kong right we're talking about the car Qatar right
+1:38:45 Wong means what what is wrong mean what is one me W or
+1:38:53 j-u-a-n what does John mean all this comes from the wa Wang Han is
+1:39:00 the Wong Khan which is why we gotta dig on the ha and what has got to do with the uh
+1:39:08 man cool Bongo the man cool man true is also connected with the Han Dynasty too
+1:39:17 honest the car okay okay
+1:39:25 look at his dad 1203 where Genghis Khan with the word Preston
+1:39:31 1202 1203 they say he died or a David or a prester was slain by Kangaskhan in
+1:39:40 there or by friendly fire or nobody really saw it boss it was reported right
+1:39:49 you know he could have got away he could have got away
+1:39:58 yeah this is one car you know you could do the genealogies man he's son of Barton bartar all right
+1:40:08 let's stay focused we're talking about Kirk assigning
+1:40:18 let's put it in one by one man I know that made it all fancy
+1:40:28 all right I'll put it in without without the fancy stuff let's just go Kirk okay sorry
+1:40:43 never heard of it boss okay should we do it with a cube
+1:40:58 come on JD I know you got something for nothing you always do
+1:41:10 even with a Q this is ah Genie
+1:41:17 you must be trying to hijack Cheney
+1:41:36 q i r q i mean
+1:41:52 i s a we gotta find this jacob car I know they
+1:42:04 got a version of the spelling I know they got it in jail I'm not gonna
+1:42:16 what if I pull this other name up I'll do yourself I know they got him in here man
+1:42:32 what ah I mean the dates are matching up
+1:42:43 they don't know when between 10 61 and 11 21.
+1:42:49 after yourself y'all cool this is a different it's like a quamma like a cool okay
+1:42:58 we are talking Daniel [ __ ] flow I should have given all like the Arabic
+1:43:08 titles and stuff this is all right son of who
+1:43:20 a ball whose side of Mary baby it's a long time
+1:43:35 I'm just going back playing with it because what happens son of yahudah right you right back to Judah you
+1:43:42 thought you was in some Arabic flow and I just kept saying who and it says son of Judah zakai and Nathan Ben Abraham
+1:43:51 right I'll and do so Lucy Nazi we're back on the Nazis in the Yehuda which is
+1:43:59 Judah uh oh
+1:44:04 and he's a dead bot son of David Benson
+1:44:13 so this was the priest Queen right shout out to my Aguas let's let's go uh dig on Sign in
+1:44:21 some of that feminine energy man let's talk about the aqua so haja
+1:44:31 all right I'm willing to to gamble a big wager that this is
+1:44:38 connected with Lady Hannah somehow you know what I'm saying the Hannah title but these are the Bots right these are the daughters
+1:44:46 Daughters of Judah right hot da bot David benzakai
+1:44:56 she's the wife of Yehuda and this is the mother or grandmother
+1:45:02 of this uh Jacob carcassadi or this other code name that we had to search for to find him
+1:45:11 and Jenny this is why you keep looking cause you went right back to the Hebrews and his mother is a daughter of David
+1:45:17 bed it's okay right
+1:45:31 because zakai seem to be a big title the wife of Yoda is a car and
+1:45:40 yahoodasakai Natan I mean mother of Abu salima so she's also the
+1:45:47 mother of solid mine it's got a big Lady Hannah connection man mother of salima
+1:45:55 David son of yaish Vineyard and another zakai there's a car all
+1:46:04 right now all right all of Toledo which I remember coming up a lot in the
+1:46:11 investigation Toledo floor reminds me yourself
+1:46:21 reminds me of that Arizona chilling in Sedona tribal vipers high mountains on the side life and Arizona
+1:46:31 hey man we digging the aroma artificial soldiers
+1:46:37 hey man we taking this [ __ ] over and that's word to my mama man who is the aqua
+1:46:49 who's Abu Suleiman might as well you know dig on it we're
+1:46:57 searching for the president all right so they're taking us to that
+1:47:03 spot yeah remember getting back in the timelines same event
+
+## Chapter 10: The Davidic connection (1:47:11)
+1:47:11 same people dropped off in different places in the timelines different places though they'll take the same king and queen and drop them off in
+1:47:20 Spain and swish up the timeline we're still talking dog
+1:47:25 [Music]
+1:47:28 David is the woo yeah
+1:47:36 yeah and then they they gave you a little more of these titles for you to look at but you're back to the axolars
+1:47:44 back to the eggs alone so even though they're playing around
+1:47:55 the 1000 and 1100s we're still there in the same hit I think what we're digging on
+1:48:03 and the Arabic flow that they're breaking and remember we got the air proppers and the joktan Eber flow which kicked off the Arab flow so don't get
+1:48:12 shy about the Arab we just talking a rabbi
+1:48:19 a rush right the head the head the eggs alone
+1:48:32 yeah I think that flow is connected a lot with the extra lock Dave brother of Solomon that's why you got
+1:48:39 the saloon man Salomon flow happening over there Sign in
+1:48:47 and lebana is the queen Lynn boo claim everybody got anybody
+1:48:57 man so that puts us right back on the David rubini flow that we was getting
+1:49:07 because you're just talking Ruby gather about and Manassa and you know being the kind of cons the
+1:49:14 wrecks that goes the leader of all the 12 tribes of Israel
+1:49:21 shout out to the Queens Life Is salima Right
+1:49:33 Jewish king of taliman so they they just talking about Toledo and tahama
+1:49:41 which uh shout out to the aqua you know Tahoma California right so there's a lot
+1:49:48 of time and Flow Lady Hannah flow
+1:49:56 is all over the place because David's mother who's married to the Raja Raja Preston
+1:50:04 is also Lady Hammond shout out to the Queens
+1:50:15 mother of solid and Hanan or Anna or Ania
+1:50:23 so this could be the same Anon flow the same Hannah which is also a Hanan flow
+1:50:32 connected with the soothing mind here it's like we got over there David here
+1:50:40 and the Sakai title which is playing NV and what does tail mods have to do with
+1:50:49 Toledo let's go back
+1:51:02 David
+1:51:15 Abu Bak Muhammad bini Nazi so all these titles
+1:51:23 and when you break it down even my holiday is a title like they would say Lord or Baal or ball
+1:51:31 all these are titles of you know king or great one or ruler you know I'm saying whatever they're connecting with
+1:51:40 so it's crazy that you're gonna find Israel even with the Muhammad titles same way that King Saul's pops Kish
+1:51:48 got his name changed to uh Rabbi or uh El Rasheed or
+1:51:56 was it all Rasheed or Rob Al Rashid something like that so we gotta dig on these rasheeds man because it connects
+1:52:03 to the Benjamins as well back to Israel so even when they're talking about their lost tribes and Shabazz and all their
+1:52:11 flow all their Arab properness all their uh promised
+1:52:18 land connection all their Israelite Connection in terms of you know I'm saying the Blessed Seed of
+1:52:25 Abraham flow you know all this stuff is coming out the Lord is literally you know what I'm saying of the 12 tribes of of Isaac of
+1:52:35 Jacob you know what I'm saying uh that's the hidden part of it all the titles are then taken and the religion isn't informed around it
+1:52:43 now you think it is connected to another tribe and the blast for me is that you're talking about the wrong tribes and the tribes that don't know who they are
+1:52:51 most likely are these tribes you know that have been literally disenfranchised
+1:53:00 I'm just belly flopping man you know who's this
+1:53:10 who is Saeed Al andalusi here or Hawaii
+1:53:23 Judah Moshe son of David I see so
+1:53:31 all these are titles right Solomon David zakai Sign in
+1:53:48 we just take it mother forbidden history and the tribes that traveled to Spain and this whole Spain connection with
+1:53:56 things and where's the original Spain they say this is New Spain Mexico but they sure are talking a lot of Moshe
+1:54:05 talk yeah it was Spain really made what is hispania really mean is that a duplicate
+1:54:13 Spade over there Seville who is this
+1:54:25 Judah Moshe son of David very interesting
+1:54:32 10 29 they say it's his birthday 1070 Toledo Toledo
+1:54:48 let's go to the drive Library let's go to the driver
+1:54:55 if I ever want to go to the old school library we're at the old school library so okay so let's go
+1:55:08 they have to all my [ __ ] keeping the water flowing keeping the fire burning keeping the lights on at four three two to drive the
+1:55:16 dragon sponsors you guys are single ahead and we keeping this website up and I appreciate y'all man
+1:55:23 I might be able to eat break bread every month we appreciate all the sponsors become a sponsor but it's clicking on
+1:55:30 Dragon sponsors man go to four three to the drop this is how you support us as a squad you know what
+1:55:38 I'm saying it's a team of educators we're able to break bread evenly whatever you drop we split evenly every
+1:55:45 single month with all my nagas that's over here you know I'm saying dropping that drop and staying hijack free man and that's all we can ask you know of
+1:55:54 anybody man battle up all my toe taxes not as I see y'all Arch I see y'all can't be what it
+1:56:02 do type bad son CJ all the real ones Kyrie all the Realms Yeah man so
+1:56:10 you know Copper Dragon Silver Dragon gold we appreciate all y'all that dedicate monthly you know what I'm
+1:56:17 saying energy man to keeping the water flowing over here so take the time man check us out we talk about the job
+1:56:24 library because I want to get into that forbidden histories and just kind of revisit what he talked about
+1:56:32 with Spain Buddha and Israel popping off in Spain all right we gotta we gotta see what's up
+1:56:40 oh yeah where we going uh forbidden history is all right man so
+1:56:48 I'm going to slow oh so you know what's in here what's been in here we got a lot more to it but
+1:56:56 you know if you wanna somebody asked for like for our Master book list I'm like man just go to the drive Library that's
+1:57:03 pretty much what you would consider our book list but it's always growing always increase it man
+1:57:12 and we try to keep it updated sometimes to the PDFs go you know miss it so we always try to find a new one
+1:57:20 to replace man the flow I'm gonna go quickly I think it's a little further down you see we working with over here though
+1:57:28 man if I go slow it's gonna take quite a while a lot of work over there the driver
+1:57:36 Library man so much we haven't got to yet you know in the fifth wave man we still got a lot of work to catch up here
+1:57:45 in a drop lap Enlightenment of the world man let's keep going
+1:57:53 oh yeah oh yeah see uh
+1:58:03 Gotta Get It gotta get it we got the possible flow it's got a lot of Presta John in there so-called
+1:58:11 romances remember we got the Opera flow that they tell a lot of their operas and romances
+1:58:17 this has a lot of truths about Preston boy oh boy okay Sign in
+1:58:26 okay that's a magical drop okay I forget what's in here sometimes man
+1:58:36 history of the Negro race all right all right let's go let's go and we got all the Anatolia from Mexico's history
+1:58:42 fiction Science History fiction or science a lot of uh was bad type battles make
+1:58:50 sure we had all the attitude different Vehicles so when we talk about Anatomy for medical way just talking crazy we got it in the library and we got a line
+1:58:59 we got all the volumes and it's all happening man all right hey this is all for free so
+1:59:07 but I can we do it we get the word out first you know what I'm saying then we come back here
+1:59:14 we dig on it you know we we form our investigation in real time in battle time
+1:59:26 secret is uh secret Destiny of America this is what we want right here man forbidden history it's America bad by
+1:59:33 Daniel low a Lego we pop off the legs are good hit of the
+
+## Chapter 11: Spain and America (1:59:40)
+1:59:40 drop line grass first one two three four to get through the door I Let Go
+1:59:50 so we're talking about uh Spain right Spain okay so let's talk Spain but we're gonna have
+1:59:57 to go to page like 60 let's go to like 65.
+2:00:06 65 of the book itself I'm just gonna skip right over all these Goods that we've been getting I'm gonna
+2:00:14 get it from right here because how does Spain factor into Israel out of Spain factor into
+2:00:20 Jerusalem right so when they bring up Spain on you you don't feel so disconnected and we're gonna get back into chronology don't
+2:00:29 trip I got you I got you so after you already know
+2:00:35 that 70 75 Nehemiah Theodore also connected with this makir of Mary which
+2:00:43 is where you're getting America from reconquer the American Empire collabos you learn about Solomon the Builder it
+2:00:51 was already here and what appears to be a David on David battle you know popping off of the promised land you know what I'm saying you know
+2:01:00 somebody always think they got the code you know more than somebody else but this also matches up with this you know
+2:01:07 biblical account of King Solomon and after the death of Solomon the kingdom is divided right so
+2:01:16 Solomon and now you have some type of davidic War popping off he has a trading vest it was known as
+2:01:25 the swad knives the barbar the burger right which just means swan because he has a fleet of swan
+2:01:34 boats the ships are shaped like gliding white
+2:01:44 swans Swan Boats the ships are shaped like swans with the cells and the wings like a
+2:01:52 beautiful gliding white Squad and Swan means Babar in Hebrew means Babar
+2:02:03 Hebrew word of the day right Babar in Hebrew SWAT
+2:02:17 and like I can't make this stuff up we just surfing a wave I ain't no PhD I'm another from Inglewood California
+2:02:26 man all right I didn't have no master teacher breaking down none of this I had real old G's real pedigree
+2:02:35 but in terms of all this this is coming man with this is all coming you know straight with all of us
+2:02:43 involved we're all involved in this Awakening all right so barbar is Swan huh
+2:03:04 Baba you also had to flee the trading vessels Sign in
+2:03:13 known as the ships of solid man all right we're talking about Solomon the Builder Sylvanas told Texas Texas
+2:03:21 taxes taxes toll taxes Israel the third went South what has got
+2:03:30 to do with Spain drop let's go let's backtrack to Spain Israel the Third
+2:03:38 went South to the tall Tech tall taxes told taxes told taxes right
+2:03:50 is Solomon son of David same thing president
+2:03:59 there ain't no separation between King Solomon and King David you know I mean they they Rock hand in hand right so let's go
+2:04:08 what's good for Solomon's good for dog we was good for Davis good for silent that's the theory of it right father and son
+2:04:16 Israel the third went South to the tall taxes tall Tech lands of Mexico Moses
+2:04:26 and his grandson makir and Maverick oh where's the a
+2:04:33 America right they want to trick us into calling this Al Morocco
+2:04:40 they want to trick us into calling this um you know some type of Amerigo versus
+2:04:46 whatever and I get this is your Kingdom and it named after praise Kings and
+2:04:54 specifically this is mixed call to all the tall Tech
+2:05:02 this ain't no hijacked going against King Solomon this is mixed call to
+2:05:09 Messi this was ordained this is priesthood you
+2:05:16 know what I'm saying so after the days of Solomon the kingdom is divided right according to the biblical
+2:05:25 account Solomon's going after you know putting up these Idols putting up yada yada right so there has to be a
+2:05:31 correction in comes this my care flow right
+2:05:38 who is America ain't no Al Morocco he's a man al-marik
+2:05:48 grandfather tapu Zine Israel the seventh who is the priest of ketsukuato who is Joshua
+2:05:56 of the Bible we're talking Israel we're talking Israel
+2:06:03 quetzu is like the beautiful rainbow cloud Dragon cloud bird culture we're
+2:06:10 talking Dragon they call it surfing we're talking dragon so we're talking rainbow dragon right he's the priest of the rainbow dragon
+2:06:18 who left cholola for Rhoda in about 1 000 A.D look at the timeline
+2:06:31 1000 A.D ain't this matching up with karkassani in there early 10th Century flock
+2:06:45 just look at the Timeline he rejoined the remnant of the road read my
+2:06:52 red ready Rhode Island red right
+2:07:03 he rejoined the remnant of the rodon who he led East and then back to Europe and
+2:07:09 some of the Latin Jewish rodents they're calling him right so daja hijack we're
+2:07:16 talking about the Hebrew Redmond Latin uh oh
+2:07:21 settled in North Western Spain boss whereas trained Warriors they were
+2:07:29 welcome in the fight to preserve the freedom of Northwest Spain from the Muslim
+2:07:39 it's a more and more War Boss they're fighting against the muhammadan tribes and all this hijacked don't let Sign in
+2:07:47 them Islam you today this war been all this is a Biblical War
+2:07:55 Rodrigo L seed was topozine's great-grandson that whole TV show called el seed I think on Amazon
+2:08:06 [Music]
+2:08:11 which is Camelot and King Arthur is King David author stole the David geology
+2:08:20 genealogy and lancelin is Lancelot and kale loses camera line Rodrigo El Sid
+2:08:27 and his father Diego laniz uh oh we're back to Jacob married into the davidic axelock family
+2:08:35 of Barcelona so they combined the families of what Spain and Barcelona
+2:08:44 and Jacob's family right his daughter Maria Rodriguez because Rodriguez is the
+2:08:51 Rhoda Rodrigo is the road on became Rodrigo Rodrigo
+2:09:00 Rodriguez so these are notches Latin Spanish names they got nothing to do with the Negro this is still davidic
+2:09:08 family from the road on comes Rodriguez from the road on because Rodrigo get it together
+2:09:15 his daughter Maria Rodriguez was the wife of Raymond Behringer IV Arnold counter of Barcelona the senate in the
+2:09:24 direct mail line from gold Bailey ngui Albert Berlin who is yakar Ben Judah
+2:09:35 we're talking David we're talking Judah of narbone the youngest son of makir to
+2:09:41 throws of septimania SEPTA means seven Seven Cities of Gold and my kid is
+2:09:49 America got married
+2:09:55 which is why on the maps my nugget when you talk uh covera
+2:10:02 we talk a very boss do we talk a nod or anyone
+2:10:10 there's a nine this is mapped out for you man and I marry it's right here
+2:10:20 it is to say America all right but this is America not a Morocco
+2:10:29 this is a Hebrew ancestor of ours my character throws amarique
+2:10:38 Who is the axillar of the American Empire
+2:10:45 foreign
+2:11:04 [Music]
+2:11:08 Father and Son my care my Care at the Mark the mock the mark the sign the Covenant
+2:11:16 yeah Israel the third went South to the topic lands of Mexico from what India Superior
+2:11:25 we're talking North America the David family is in play Judah is in play my character draws of
+2:11:33 septomania Elaine Cowboy sister shamina now we're talking Amazon queens now we're talking Wonder
+2:11:41 [Music]
+2:11:42 Woman's married Fernand Nunez of the Council of Amaya Amaya family
+2:11:51 some genealogists have confused the ancestors of this family of the LC then they get to the prince of my dog in
+2:11:59 there and that's a whole nother type of drop so this is why we're talking about Spain man
+2:12:06 this is why we're talking Spain that these davidic Warriors
+2:12:14 these Latin Jewish rhodons these Hebrew rhodods which they later called
+2:12:20 Rodrigo's and you know uh Rodriguez is yeah I'm saying these rhodods were Sign in
+2:12:29 welcome in the fight to preserve the freedom of Israel they call spay this is Israel from the
+2:12:39 mall from Moab in it from the Confederacy Psalms 83 it was in play because they were Confederate against
+2:12:48 the Naga oh yeah yeah boss
+2:12:56 they were confederate confederate against a DOT Psalms 83 boss
+2:13:05 I can't make this stuff up I can't make this stuff for a while I
+2:13:17 keep not your silence so not your peace and be not still while pop off for your enemies are in the Uproar and they that
+2:13:24 hate you have lifted up the hand the whole crafted Council against your people and take counsel against your treasure it was and they have said come
+2:13:32 and let us cut them off for being a nation that the name of Israel that the name of Israel be no more
+2:13:39 remembrance you don't know who you are you've got a long time without a kid about it without a car they have
+2:13:47 consulted together with one consent against you do they make a covenant man treaties of peace and friendship it's a
+2:13:56 more and more war against the treasured one can't make this stuff
+2:14:06 and this is why we're talking about Spain
+2:14:19 is why we're getting busy like this so when they bring in
+
+## Chapter 12: Anan ben David (2:14:27)
+2:14:27 these cards these law keepers there's a non and this been David
+2:14:39 we started not been David and we see anyone on the map say play play Man
+2:14:53 they say a lot of means a nine which means cloud oh man we're talking cloud forest and
+2:15:02 Cloud dragons and cats or quarters again we're talking Nehemiah who's flying on a dragon in Nehemiah was
+2:15:10 that Nehemiah tomb flying on something
+2:15:21 what's it got to do with Spain anaga you tell me what it's got to do
+2:15:27 with Spain Seville Spang oh Spain Spain Spain
+2:15:39 yeah we got the drop on you Spain
+2:15:47 took a 1000 A.D please to grandfather type of John tapuzine Israel the seventh priest against quad
+2:15:57 left Cholula right Recon the Cholula Mounds
+2:16:03 for Rhoda Rhoda is near Arizona they turn into red Rhode Island like
+2:16:13 they turned Maine to something on the East today
+2:16:20 but manine is in the Southwest I'm talking about original orientation
+2:16:30 Maine was in the four corners Rhode Island or Rhoda is in the four corners
+2:16:42 watch take a play type in a
+2:16:55 Rhoda America Arizona
+2:17:02 [Music]
+2:17:10 yeah you're gonna get a lot of clay loose you might run into US man you might run right into us
+2:17:22 just a wave circus Arizona
+2:17:35 and a size e the one that's disappeared the ones that Sign in
+2:17:43 disappeared did you disappear that's what they say whole comments the whole God
+2:17:50 rhodon kalelu's King manane or mayonnaise right all this is
+2:17:59 happening in the Four Corners New Mexico Colorado we got receipts I'm not just saying this stuff we've been talking about it let's
+2:18:08 go right so tomorrow
+2:18:20 who are also known as the Mana name or main of America Maine of America
+2:18:27 is in the fourth quarter Utah all this is Judah Kingdom of Judah okay
+2:18:42 Kingdom of Judah and you see how it connects to Spain so when these Moors were expelled out of Spain it's kind of
+2:18:51 trickery because more just meets gray ones and which great ones were expelled out of Spain it's the same Israelites
+2:18:58 the rodon the rodent Knights the same knockers of kaleos that were trained up to fight against
+2:19:06 these Muslims to fight against whoever's raising up this bahamat Muhammad this thought right
+2:19:16 right on our Hardball man because you're hijacking the heart of a nugget when you take him away from his source
+2:19:25 you hijack us at the heart bone when you take us away from our power and bring us these no powers that can't save us
+2:19:35 God Allah yada yada where's Hawaii
+2:19:47 a Naga where's Hawaii
+2:20:07 like where's the love is always saying where's your breath
+2:20:18 where's your security
+2:20:29 n-w-a-h and what are they recently added a w
+2:20:37 you're just talking wow I don't care what letter they want to you know it's wow
+2:20:45 your framing your shape that's all we talking about around here
+2:20:53 we talking Kaleo you can't talk Solomon in the building
+2:21:07 they've been in search for sibo live in search for the garden
+2:21:16 what does the Seven Cities have to do with the garden eat it uh maybe nothing maybe something and maybe everything this is something the reader will have
+2:21:24 to decide so this great author uh Daniel Lowe been connecting the gardener Eden with the
+2:21:31 Utah flow what the hell Violet flow with the so-called new world
+2:21:41 and they got nothing but scriptures in that you know different things to back it up and connected
+2:21:47 to a place known as Adam on the armor in the present day Davey Davies County
+2:21:56 of Missouri uh oh it is recorded in the Doctrine and Covenants that Adam blessed his Prosperity there and that he will return
+2:22:05 to that place at the time of the final judgment and fulfillment of a prophecy set forth in the Book of Mormon
+2:22:13 yeah we gotta dig deep for our mom look out for the serious Mormons digging deeper but if we just get stuck y'all
+2:22:20 thought we was we just getting started it's the fifth wave okay
+2:22:27 we on a war path
+2:22:39 hit up tuscorro get some of this drop over here man for real for real because he bandaged on it
+2:22:51 so we see how Spain connects as we're fighting against the hygiene Sign in
+2:22:57 Recon Rodrigo LC we're talking about the David family
+2:23:08 see what it got to do with Spain and how we can use these uh titles and their names and suddenly you're in Spain
+2:23:17 right you got dropped off in another place but you're still Right Where You Belong you know what I'm saying you're
+2:23:25 still connected with the Davids no matter where you're at Muhammad
+2:23:32 is still connected with Saeed out I'll do Lucy
+2:23:39 here or here or higher or Hawa Al dawi still gotta connect with David still
+2:23:47 gotta connect with Judah still got connect with Moshe Ben's a kind I see titles of the
+2:23:55 priesthood right okay so that's just us digging up Kumasi
+2:24:04 right ain't that how we got here
+2:24:18 yeah they're talking about the same people the team no boo why Miami
+2:24:30 ain't that what they call
+2:25:00 let's see where I see that teeth flow
+2:25:11 XLR rush or Rush right um Judah let's go let's go
+2:25:21 foreign
+2:25:52 [Music]
+2:26:27 [Music]
+2:26:31 throughout Kirk assigning makes constant references to the views of other carrier jurors particularly
+2:26:37 Anna which is what we're just digging on
+2:26:49 a major founder of the cars right they are against the time move they're against that oral hijack
+2:26:58 from the second third of the 7th century and until middle of the eighth as a result of the
+2:27:05 tremendous intellectual commotion or a commotion produced throughout the Western Asia by
+2:27:12 the Swift early Muslim conquest of the Arabs and collision of Islam with other religions and cultures of the world
+2:27:20 there arose a large number of religious sects especially in Persia Babylonian and Syria Judaism did not escape this
+2:27:29 general for mention the remnants of the second temple sex picked up a new life and
+2:27:36 flickered once more before their final Extinction and new sex also arose unknown which means Cloud was never a
+2:27:45 very common name among Jews but it is attested in the Bible the original Anand was one of the Israelites who sealed the
+2:27:54 Covenant not Jewish right Israelites who sealed the Covenant after the return from
+2:28:02 Babylon so we're digging on Hana they just put an H in front
+2:28:11 you take the H off you got Anna or any uh
+2:28:19 right who's the son of Lady heaven and Preston
+2:28:32 John also called Hana Jewish king of Taha
+2:28:43 or annia and we got the last drive now with the
+2:28:51 CH as well right
+2:29:03 his brother is David Connor they put the title Georgia in
+2:29:10 Babylon to follow the Babylon Sign in
+2:29:20 this is a time of captivity axillars right so anad sealed the Covenant after the return from Babylon
+2:29:29 Nehemiah 10 26 the reasons why his name was bestowed on the 7th Century man or not no
+2:29:37 they don't know why a non is enough
+2:29:44 some political accounts Supply a non the typical background story often used of Heretics namely that he was frustrated
+2:29:52 and a bid for power within the religious community and as a result broke away to form his own sect according to these
+2:30:00 accounts when about the year 760 the Jewish exolog in Babylon probably Isaac
+2:30:07 is is Kai Wing die two brothers among his nearest Ken probably nephews of his
+2:30:14 Anan and Josiah or Hassan or next in order of succession to the exalted office eventually Josiah was
+2:30:23 elected excellark by the rabbis of Babylonian Jewish colleges and by the notables of the chief Jewish
+2:30:32 congregation and the choice was confirmed by the Khalif of Baghdad the story continues that hernand was proclaimed exiled by
+2:30:41 his followers right so you got some people being elected by
+2:30:48 these rabbis of Babylon Babylonian Jewish colleges which might not be speaking for the people but and I was
+2:30:55 proclaimed excellent by his people his fault and act construed by the Muslim authorities as Rebellion so the Muslim
+2:31:04 authorities wanted Josiah to become the people
+2:31:13 selected a nod as their leader or axillar the Muslim authorities saw it as
+2:31:20 Rebellion but remember we talked in Spain and you know how he was fighting against these
+2:31:28 Muslim authorities and the Forbidden history is the forbidden histories of America the fight to preserve the freedom of
+2:31:37 Northwest Spain from the Muslims this is what these rotors were about fighting against
+2:31:44 Muhammad right okay
+2:31:53 we're just talking or not tied some things together for the death metal all right so the story contains
+2:32:01 that a nine must proclaimed acts alert by his followers and act construed by the Muslim authorities that's Rebellion against the authority of the Khalid who
+2:32:09 had formally invested your side with the position same thing with Daniel right Daniel Cole
+2:32:18 he was lifted up by in the scriptures you know Nebuchadnezzar so he's being lifted up by the hijack Authority
+2:32:27 even though he's lifted to the top because he's favored by Hawaii the people on the house side and the streets is like nah we're gonna
+2:32:36 lift up our own people we ain't gonna let them lift up nobody for us we ain't gonna let them appoint nobody over us
+2:32:42 now Daniel's coming hijack free he's been you know giving you know I'm
+2:32:49 saying the the breath from Hawaii to survive to show that he is who he is you know
+2:32:57 what I'm saying Perfection of his father David but the people on the outside is like
+2:33:05 nah we got our own eggs and large we go to anoint Anna or you know we're going to appoint Ana so here's the rift
+2:33:13 between Anand and Daniel who are brothers is the brother of David according just
+2:33:23 to this waiver sir David's brother is
+2:33:30 Hanan and Solomon so Solomon is his brother right so in the script you got Solomon taken
+2:33:37 charge but you're not seeing all the other Davids and what's happening other people are anointing Sign in
+2:33:45 other people are annoying damn you kill you but that's within the Baghdad Persian captivity
+2:33:53 okay we're just talking converted this man
+2:34:03 [Laughter]
+
+## Chapter 13: Biblical interpretation (2:34:09)
+2:34:09 instead of them made these around the two hour mark because I know my nuggets you know I ain't trying to over overwhelm nobody but we are popping off
+2:34:18 man make no mistake about it man we are popular so this is an act construed by
+2:34:29 the Muslims as Rebellion that anion is proclaimed axolot by his people
+2:34:36 because he wanted Josiah to be the puppet right of the Muslim Authority he was arrested by the
+2:34:44 authorities one Sunday in 767. pay attention to the days where the 700 is here right forbidden history of America
+2:34:53 we are in the what 700 is here
+2:35:01 I can't make it up boss I'm not doing this I'm not making up this timeline
+2:35:09 okay keep the dates in mind we're still in the 700s so you know
+2:35:17 we're talking about it American Empire of kaleus
+2:35:25 [Music]
+2:35:28 kaleos means Promised Land by not for this man
+2:35:37 767 he's arrested this uh thrown into prison to be executed
+2:35:47 on the ensuing Friday as guilty of high Tracy against the Muslim Khalifa right
+2:35:56 the Muslim Khalif so luckily for Anna praise The Story Goes he met in jail a
+2:36:03 prominent fellow president the founder of the Muslim school so they had a Feats and the fights Abu hanifa
+2:36:12 um Newman ebenez like Tibet he gave and I've been doing advice which
+2:36:20 saved his life he should set himself to expound all ambiguous precepts of the Torah in a fashion opposed to the to the
+2:36:29 traditional interpretation so Abu say hey man look man won't you
+2:36:34 expound on the log of the Torah opposed to the traditional
+2:36:42 interpretation and make this principle the foundation of the new religious sector of your flow he must next get his partisans to secure
+2:36:51 the presence of the Khalif himself at the trial his presence not big and unusual thing at the most important prosecution
+2:37:00 a nod was to declare that his religion was different from the rabbitical Judaism and that his followers entirely
+2:37:08 coincided with him in matters of religious Doctrine which was an easy man for not to say because the majority of
+2:37:15 them were opposed to the rabbis hijack free complying with this advice a
+2:37:22 non-defended himself in the presence of the Khalif al-man Sor who granted his favor
+2:37:30 this story so closely fits polemical cliches about the personal motives of
+2:37:37 Heretics that is it is open to grave doubt moreover Leon nemoy knows that
+2:37:44 Natrona scarcely 90 years of a non-secession tells us nothing about his
+2:37:50 aristocratic davidic descent or about the contest for the office of Sign in
+2:37:58 x-lock which allegedly served as the immediate cause of his apostasy he later knows that Natrona a devout rabbitical
+2:38:06 Jew lived where anan's activities took place and that dakaria Sage yaakov Jacob
+2:38:13 Al carcassadi never mentioned the nas purported lineage or candidacy for as
+2:38:20 long so they just hate right they say oh man Jacob never mentioned you ha
+2:38:28 remember Jacob father of Judah and Joseph
+2:38:36 and Anna Judah comes David and these are cars living for a mighty long time back then I mean Noah lived for a thousand years
+2:38:45 they had that water that that Fountain and now Ben Davis said for high Miss World the book of precepts was published
+2:38:52 770 so he wrote the code you know himself he adopted many principles and opinions of other
+2:39:01 anti-rabbitic forms of Judaism so he was not playing with these Jewish uh
+2:39:08 interpretations at all he was doing his best man to keep it 100 hijack free
+2:39:17 son of David all right and there's a connection with this yako
+2:39:25 a conquistani right for many things
+2:39:32 constant references and Benjamin son of Moses as well as those of the
+2:39:42 rabbit nights it's your addiction detailed and exorcists exorcists
+2:39:49 on various subjects such as dialectics witchcraft the Psychopathology of sleep and dreams
+2:39:57 suicide very pronunciation Hebrew words give the book of Lights permanent
+2:40:04 importance as a source book a lot of nagas heard of it man
+2:40:11 a lot of nuggets never heard of the book of precepts the book of the cold who's
+2:40:18 keeping it cold we're just talking about the cold
+2:40:26 so we got Daniel Ben Moses alchemisi 9 10th centuries carrying scholar right
+2:40:35 back at Daniel leader of the Avella Zion morning Society I'm born and I'm God prophets of kumi's right we got that
+2:40:43 before now Daniel started having this belittling
+2:40:51 situation with her now I'm in David before you say he's the truth and then he said our names
+2:40:58 he must be uh you know coming with something different than me so both of them started having their quarrel but
+2:41:05 both of them are sons of David and brothers of Sodom according to this investigation we're flowing with you
+2:41:13 know could be something could be nothing man I'll check you
+2:41:20 Daniel also consistently mentioned this principle in regards to himself
+2:41:27 according to the Korean scholar Kirk Cassini back to Jacob garcini he would accept any conclusion arrived at by
+2:41:36 reasoning and would accept changes whatever they occurred in regards to opinions he had witnessed in his
+2:41:43 writings in matters of law Daniel was more rigorous than any fellow carrier remember he's still one of these cars
+2:41:51 that they defend you know what I'm saying the scripture I'm saying as as what they're
+2:41:59 supposed to be they also don't rock with no oral flow no time move right so they're they're trying to keep the purity of really the Books of Moses you
+2:42:08 know what I'm saying I don't know about the Cara isms but this is what the Kara could tie is on right the Pastor John flow Sign in
+2:42:17 this is the King David flow on the other hand he is said to have
+2:42:26 Exempted males age 20 from the duty to observe all biblical ordinances and admitted the testimony of Muslims and
+2:42:33 matters connected with the determination of the Jewish calendar so you know they're going to point out their differences or their interpretation of
+2:42:42 their differences Daniel occurred or occupied himself to a considerable extent in biblical exegesis while we're fighting from exhortation he
+2:42:50 supplies brief comments intended to explain the simple meaning of the biblical text and a rationalistic manner he interprets for instance the concept
+2:42:59 of angels as Natural Forces here we go dragons everywhere such as fire water
+2:43:07 sent as Divine emissaries and consequently in the game the existence of angels Natural Forces he caused huh
+2:43:17 Daniel's commentaries on the Bible served him as a means of propagating his
+2:43:23 view on Corey ISM and ascetism ascetism a-s-c-e-t-i
+2:43:34 getting it on the audio f432 to drop.com alright so
+2:43:40 it's most complete exit work patronim assar
+2:43:51 p-i-t-r-o-n-s-h-e-n-e-i-m-a-s-a-r a commentary on the Minor Prophets contains better criticism of the rabbinate and the degeneration of Jewish
+2:44:00 people through pursuit of worldly occupations and Pleasures Daniel blamed the prolongation not the eggs that have all the neglect
+2:44:10 of the Divine troops I.E the Bible due to the negative influence of the rabbinate Shepherds of the of the of the
+2:44:17 diaspora he especially condemned the arrogance of the rabbis and their officials and their economic exploitation of the people according to
+2:44:27 Daniel Torah was at first in the possession of a restricted group the priest of Levites together with King
+2:44:37 however after the destruction of the first temple it was handed over to the entire Jewish people in order that each individual should bear responsibly for
+2:44:45 its own action Daniel became the leader and spokesman of the at Valley a-v-e-l-e-i Zaya he was probably the
+2:44:54 author of their official program he enjoyed Perpetual public mourning for the destruction of the temple and constant Suffocation for Redemption all
+2:45:03 to be practiced while living in Jerusalem he proposed a collection of funds from Korea it's above abroad to a
+2:45:10 naval chosen members of the sect to live in Jerusalem and represent the community as Martyrs and if you do not come
+2:45:18 because you yearn for your merchandise send five people from each City supplied with means of substance substance that
+2:45:27 we may form one Association to appeal to Hawaii constantly from the mountains of Jerusalem
+2:45:35 how come easy homolytical commentaries daughter shot have been published and of his brief
+2:45:45 commentary of the Bible the part of the Minor Prophets has appeared though its attribution to Daniel has been
+2:45:53 questioned David Abu salamanisi huh
+2:46:03 I thought we're talking about Daniel folks they just jumped into David Abu
+2:46:09 Solomon father of solid remember Daniel is the son of David
+2:46:18 if we're putting this all together you know if not cool but if we are Sign in
+2:46:26 for the dance man remember Kelly if also known his daddy
+2:46:35 is the Second Son of David King of heart Sharon
+2:46:44 sinless man right he's a sinless man perfection of his father
+2:47:09 David lived in Jerusalem okay okay I'll come easy
+2:47:18 it's as though it's attribution to Daniel has been questioned right so then it goes into David's son of Solomon out of comisi
+2:47:26 they put him around 9 45 Karen apparently his son
+2:47:36 so they have it David as Daniel's son which Daniel could have easily had a son David we just don't know about it right
+2:47:43 it's just not in our history David lived in Jerusalem all right okay okay let's go
+2:47:51 y'all having fun yet are you having fun yet so it's Daniel
+2:47:58 is the son of David this Daniel is the brother of Solomon and Hanan or online
+2:48:08 got this B for riff over the cold but they're both carrots and the both code Keepers you know it's just a matter of
+2:48:16 who's cold uh is it anyway you know who's cold got the most um
+2:48:24 veracity man truth to it you know I'm saying who's code's the most accurate
+2:48:35 and they're mentioned by this Jay carcassini which is like a a big homie to him right
+2:48:44 and if we're just talking about you know David then we're talking about Judith we're talking about you know
+2:48:51 Jacob so back to Jim carcassin so these are just titles man titles man
+2:48:58 Jacobs is enough okay it's lining up but they're just saying it's a reproducing of the
+2:49:07 sequence of biblical Patriarchs is it a reproducing or are we just talking about parallel
+2:49:14 and timelines in history uh Flamenco
+2:49:24 and a totally we're just talking about chronology right so again we just got this
+2:49:34 as we tiptoe out the door and press the 109 man this was really just a free flaw I didn't have nothing written down on
+2:49:41 this I just wanted to flow of what we already got sometimes it's important to say man what do we already have and how
+2:49:50 you know can we maximize that knowledge maximize that inner static
+2:49:57 before we come to a conclusion how can we Mac maximize you know what I'm saying our perspective our Dragon flood eye
+2:50:06 let's go and a true chronology that's actually been
+2:50:13 laid out there everyone's been doing it for their own purpose or whatever
+
+## Chapter 14: Returning to history (2:50:25)
+2:50:25 say look we need to stack this up correctly of course
+2:51:00 a list of stuff
+2:51:27 so we got all this job about Jacob kirkasani in the first half of the 10s that she
+2:51:35 and this is when the real history's actually popping up that we can really trace and really stand on and Stamp
+2:51:44 and it happened after the 900 so now we're in jail commises and uh Jacob carcassanis and Daniel comisi's
+2:51:53 we're all about our code flow they've been dropping off
+2:52:03 history all over the place David sauce lens of Babylon in Georgia Sign in
+2:52:13 now we got to get into the Bracken Tony Dynasty now we gotta get into the island Dynasty right because they've been dropping history
+2:52:20 all over the place what did we just get before oh yeah
+2:52:33 because eventually man you gotta ask yourself hey is it play play
+2:52:43 I mean are they just playing with us at this point thank you it's everything we've
+2:52:51 learned has been somebody's joke and now we can put the timeline back
+2:52:58 together and say whoa oh man we see clearly
+2:53:07 I mean was all this just some play play Man because for some reason they're describing the same events that
+2:53:15 occur but the authors of these Chronicles were not living not only in different countries but even at different times
+2:53:23 they spoke in a lot of different languages and used a different the boss
+2:53:31 so it couldn't be unintentional they're forming Chronicles in the 15th and 1600s read these records they describe hold on
+2:53:40 you gotta slow down before you start dropping us off all over the place
+2:53:47 this can be intentional they describe man they're talking about the same King
+2:53:55 City or bad they gave them totally different names right
+2:54:04 now we over here with the Abu days so this David Ben Moses
+2:54:12 they over here got us with the Abu Solomon Davids which over the place man because the
+2:54:22 Chronicles did this on purpose but if you look closely
+2:54:30 if you can see clearly and Dodge your own damn high chair you still gonna find the dolly
+2:54:39 you still gonna find Solomon and you're still gonna fine tune
+2:54:51 [Music]
+2:54:59 [Music]
+2:55:01 my name is current cartographer breaking down the
+2:55:13 enlightenment world uh you ain't spinning on a damn ball how the water is always flat
+2:55:24 yeah Purge is also you Babylon is also to you and all these titles are also you
+2:55:31 cause we still talking yeah Moshe
+2:55:43 still talking Judy David Moses you know
+2:55:51 Presa for the mango
+2:56:05 not surprisingly and telling of the same King City or battle but they're putting them in different places and giving them
+2:56:12 totally different names they're forming Chronicles of the 15 and 1600s read these records They decided that they
+2:56:20 were talking about very different eras and instead of putting these accounts
+2:56:27 simultaneously on the time access they're random and sequence that is one after another
+2:56:37 oh how could it be they started drop in history over the place
+2:56:47 or on purpose unintentional or intentional instead of putting these accounts a simultaneously on the time
+2:56:54 axis they arranged him in Siemens one after another King David here let's put another King David
+2:57:04 a few years back here hey how about we just throw a thousand years back how about we throw David in Sign in
+2:57:11 the BC's Ball but it's the same King same city
+2:57:21 here comes the medical with this mathematical statistics finding the fashion duplications
+2:57:29 for Recon for the man called Anatoly and just realize what this really
+2:57:39 you know what is it this is really portraying you know what
+2:57:48 what vision is this really portraying we want to stay on cool you want to keep Rising
+2:57:56 Daniel can't rise right we're just talking Israel
+2:58:04 he urged his fellow couriers call Keepers to return to History right
+2:58:15 who do they say Daniel cumisi is man let's let's hear it from the hijacked see what they got to say about
+2:58:22 uh Daniel Kumasi a new addition of the works of Daniel
+2:58:34 come easy all right let's get a piece of this for the dish man we'll be right back in this and we'll be talking about
+2:58:42 uh David Rule Body you know what I'm saying and you'll see how all this is connected because this is all timeline wise
+2:58:50 we're right there and everything's connected David it's David Daniel is Daniel let's go
+2:59:01 [Applause]
+2:59:04 first and then yes sir
+2:59:13 the first presentations and it's sad but we got to get it from
+2:59:21 these people it's sad but we got it from us first we're three hours in this video I said I'm gonna try
+2:59:29 to cut it off round two so forgive me uh we're three hours in and we have enough substance and
+2:59:36 Foundation to go in hijack City and see what they're saying about our Hebrew priest case right
+2:59:44 they're talking about you they're talking about us they're talking about Daniel let's go
+2:59:57 among scholars in the field carrier and carrot studies sorry because of the nature field I think it Blends itself
+3:00:04 well to such cooperation foreign
+3:00:47 in the uh passage in Leviticus it's earliest to survive
+3:00:55 and he's credited with appropriating the terminology
+3:01:03 and it's also probably the first Jewish or otherwise
+3:01:10 Daniel is also a crucial figure in the development of the most important literary genre in classical Judaism the
+3:01:18 biblical commentary most General accounts of the history of Jewish biblical likes of Jesus began
+3:01:25 with Sadia yet Daniel by at least a generation and he deserves benefit being
+3:01:33 the first historical and literary context right I mean Daniel I mean think about this
+3:01:41 being the biblical Daniel this would kind of make sense right let's go this development provide full study and Judaism cannot be overstated
+3:01:51 literature approach the Bible as an organical in which relations can be found into this
+3:01:59 were parts and connections made between biblical passages on the basis of Association of alliteration without regard to the rules of language
+3:02:08 for the most the most cases it was an animistic approach which disregarded
+3:02:15 context of the Legacy features of the text that was very effective in the conveying the didactic and the spiritual Sign in
+3:02:22 messages in Islamic countries has applied to the Quran was soon taken
+3:02:31 up a new Scholars who apply these disciplines to the Hebrew language in the biblical text the earliest Hebrew of the marians who
+3:02:40 were ninth to the 10th Century carrots authors in origin 9th and 10th centuries man we just got
+3:02:48 it from Flamenco and and another uh researchers breaking down his work that most of the real histories happening
+3:02:56 after the 900s and the 900s is so pivotal and the fact that this Daniel is right there and David is right there and Jacob is
+3:03:05 right there going into the kitchen indigenous flow remember we combined and this investigation we're pressed it
+3:03:13 we combined a Biblical Hebrew accounts history right with this uh
+3:03:21 you know [ __ ] so-called [ __ ] Genghis Khan you know all that stuff man and we combined all that with
+3:03:30 the indigenous America history so the Biblical history with the indigenous
+3:03:37 American history with the Mongol flow is what God is popping way off then you you know uh understand the Russian history
+3:03:45 the Russian flow right and then you got the cons and the Hans and the China flow right
+3:03:52 keep going the Hindu hindu's flow back to India Superior let's go
+3:03:58 [Applause]
+3:04:04 military genre developed in order to explain the biblical text in its context while deciphering the meaning of the words systematically and scientifically
+3:04:13 Daniel development program
+3:04:20 to the commentary he took the grammatical and legislative teachings of the spiritual Patriots
+3:04:27 along with his own insights and all them into his commentaries in a seamless way commentary
+3:04:39 another one that Daniel's Innovations in which the events
+3:04:46 connects took place this is especially significant for biblical prophecy which could have sometimes
+3:04:58 it's so significant that this is why they change the times and laws going to say the scripture to hijack
+3:05:05 gonna change the times and laws because they trying to affect prophecy at least you're conscious Vibe you know I'm
+3:05:13 saying they they don't want you to be conscious of the prophecy if if at the very least they want to affect
+3:05:20 your Consciousness connected to these prophecies so that you don't have the Hope because a slave can't have no hope
+3:05:27 to be a good slave if you have hope you're going to be Rebellion right you're going to be rebelling right yeah you're going to be on your Jacob floor
+3:05:35 on your Daniel flow and your David flow you're gonna be in your press to flow you're gonna know that there's a good
+3:05:43 you know sweet Savory you know sad you're gonna know that there's some mem sauce on the other end of that of that
+3:05:52 tunnel man so you're gonna keep going You're Gonna keep trying to get that water but if you don't know you're connected to the water you're not conscious of the prophecy
+3:06:00 you're not conscious of the Covenant you're chasing Jesus instead of chasing the Creator and seeking David let's get
+3:06:09 it and moral and ethical values it was also
+3:06:21 the medium through which Jewish sex and movements developed their identities differentiated themselves from the other and carried on their polemics of both
+3:06:30 insiders and Outsiders of various Persuasions marked the beginning of a new faith in Sign in
+3:06:40 the history Revolution biblical interpretation he's reading but let's go these are all fragmentary uh Genesis
+3:06:49 Exodus Numbers Deuteronomy Minor Prophets
+3:06:56 and then
+3:06:59 [Music]
+3:06:59 um seems like they're saying he wrote
+3:07:06 Daniel right let's get that it seems like they're saying Daniel wrote Daniel right
+3:07:33 and it's real safe to call them commentaries without saying oh he's authoring anything you know yeah he's giving commentary on Genesis and
+--- END OF TRANSCRIPT (PARTIAL — tail pending) ---
+3:07:41 commentary on Moses's books easy gaming commentary on Daniel or is he writing Daniel I mean it's a sub
+3:07:48 subjective let's go right
+3:08:00 Virginia
+3:08:16 alternative
+3:08:39 ly Isaac um
+3:08:58 [Music]
+3:09:06 is fairly minimalist s references
+3:09:16 deviations and explains the Arabic losses
+3:09:26 Arabic a rabbi remember airproper.com man we'll get back in it man all this is connected to the Hebrew all this is
+3:09:34 connected to the Eber to the cavera to the Anand to the any uh to the Preston they say uh the intro is missing in
+3:09:43 these works and like the first six commentaries like what do you think that intro was saying what do you think the intro had to be saying for it to be
+3:09:51 missing oh the intro is missing the introduction is missing that that that lays out the foundation that lays out
+3:09:58 the blueprint of what he's kicking on how's the entire introduction missing and the first six commentaries man we
+3:10:05 gonna get back on this man we're talking Daniel hahaha we talking Killian
+3:10:15 after the 900s boss yeah after the nine hundreds
+3:10:23 son of David all this time like is
+3:10:31 are reading Daniel and all these prophecies and not connecting Daniel with David but I'll pray so while for
+3:10:38 the Preston investigation because we are seeking Hawaiian and come that way and
+3:10:45 you know uh praise and why man we are seeing clearly this is the
+3:10:51 109th and stomach of the Preston John investigation from the Harpoon from us
+3:11:00 to you drop Nation the water Hawaii and the water to you for tuning in stay up suit up
+--- END OF TRANSCRIPT ---

@@ -2,12 +2,1362 @@ n: 113
 title: Prester John #111 | "A Flight to the Land of Prester John", Genghis' War on Wang Khan David's Xi Xia
 video_id: iDfCX0oi4r0
 url: https://www.youtube.com/watch?v=iDfCX0oi4r0
-duration_seconds: 10297
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 10296 (2:51:36)
+published: 2023-02-20
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 3399
+likes_at_capture: 207
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-12-02 03:18–03:29 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 1260 (verified by count from the saved panel PDF + verified tail read: 1238 from PDF, 22 appended from tail)
+first_segment: 0:00
+last_segment: 2:51:30
+fetched_date: 2026-12-02
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/113_iDfCX0oi4r0.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space. Tail (after the PDF cutoff at 2:48:13) from the live panel read in the same browser run (analysis/tails/113_tail.json), overlap-verified against the PDF.
+- This report's first-3/last are PLAIN blocks: the first segment is PDF-sourced (the panel print is the source) and was checked against the report's first-3 block; the last segment was verified against the report's tail block.
+- Report format for this batch: numbered chapter lists ("N. TIME Title", time first), plain-line tail blocks, no separate overlap anchors; corroboration is from in-range tail segments where the PDF overlaps the tail (>=5 EXACT, or unanimous agreement where the overlap holds fewer than 5 segments -- thin-overlap rule), and from the report tail block + first-3/last check where it does not.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button was ignored for this batch per the assignment, so no CC-button reading is established — the "Show transcript" panel is the source of truth.
+- Repairs (5): Variant-A split 20:18/20:27; Variant-A split 1:05:12/1:05:19; Variant-A split 1:19:14/1:19:22; heading Sign-in strip ch21; heading Sign-in strip ch24.
+- 'Sign in' bleed: 37 segment(s) contain the trailing "Sign in" UI token (page-chrome bleed, same class as the 2378 counted across #001–#110); flagged, NOT bulk-stripped — cleanup pass is ledger item pj-signin-bleed.
+- CHAPTERS: the description contains no chapter list, so this file's 36 chapters come from the transcript panel's chapter headings, with each chapter's start time taken as the first transcript segment under its heading -- the report's times ARE first-segment times, and this file's times match the report exactly (36/36). Two headings were cleaned of trailing 'Sign in' bleed (ch21, ch24). Chapter 3 is titled 'Steady water and navigation' -- 'navigation' there is a genuine chapter-title word, not chrome; it is untouched.
+- DURATION: the stub said 10297s; the report player duration is 2:51:36 = 10296s, consistent with the last tail segment at 2:51:30. The report duration governs.
+- TAIL: 8 in-range segments (2:47:15-2:48:13), 7 EXACT + 1 TRUNC (2:47:40, PDF-fuller 'Sign in' bleed, PDF governs); 22 tail segments appended after the PDF cutoff at 2:48:13.
+- REPAIRS: 3 Variant-A splits (20:18/20:27 + trail 'some', 1:05:12/1:05:19, 1:19:14/1:19:22). The 1:19:14 split is a mid-phrase judgment call ('we're talking / about all Mex in them') -- the G/A precedent + timestamp rule + regular spacing (1:19:14 -> 1:19:22 -> 1:19:29) govern; flagged, not smoothed over.
+
+## Chapter 1: The necessity of leaving (0:00)
+0:00 sometimes you gotta leave a knocking behind you can't take everybody which
+0:05 [Music]
+0:07 sometimes you gotta leave a loved one behind sometimes you gotta leave Family behind not for good
+0:14 but you got allow a Naga to catch up sometimes you feel like you're going real slow because you're trying to drag
+0:22 everybody with you you trying to make everybody see your vision I understand understand what you're saying they don't they still don't get
+0:29 it they still popping off you know I'm sad whatever they want to do they still out of code the purpose of the press to John investigation is to get on code
+0:37 let's not make it you know no more complicated life's life is complicated enough right
+0:45 the purpose of us talking about King David is not to you know toot our horn about how good of an investigation you
+0:53 know this is or how good of investigators we are you know the purpose is to seek the career
+
+## Chapter 2: Visualizing our greatness (1:02)
+1:02 con David brings us back into the mythological
+1:13 things that they say were fables and just fancies and dreams
+1:21 and we begin to visualize again our greatness and when we see our greatness it's impossible
+1:28 be blind it's impossible not to see Hawaii impossible not to see the Grand Vision Sign in
+1:35 the Greater Life and it makes you humble man because you're like how could I fall so far
+1:42 or I thought I was in North America but hey after the tribe man welcome to the 111th
+1:53 investigation of President John I'm proud to serve this way with you click the links below you get the full playlist let's get out of here man cause
+2:02 uh we out of here babe yeah man sometimes you know you feel a little heavy because you're
+
+## Chapter 3: Steady water and navigation (2:10)
+2:10 trying to drag everybody with you man you know sometimes you gotta fight you know that fight for nagada you know stay
+2:17 on stay on the wave with you and other times you're going to let that nugget get wavy let that not uh swim you know what I'm
+2:25 saying let the Naga see that the wave is real
+2:33 that you're not just giving them some inconsistency you're giving them steady water you know I mean if that's too much
+2:40 if that's going to drown or knock it because it's too much water too much mem sauce what you gonna do man
+2:47 you gotta let that Naga sink or swim they're gonna have to choose up because at the end of the day and in the beginning of the top of the song we need
+2:55 nagas that's gonna keep us going keep us motivated we can motivate you all day but we need
+3:03 to be motivated too you know what I'm saying we need nagas you know I'm saying pushing us for we can't try to slow down
+3:10 and make sure you see our perspective okay so if you surfing the wave and press the John 111 and if we popping off
+3:17 it's because we've taken a long time to slowly figure things out so we start speeding up don't act like
+3:26 we're leaving you'll be we ain't leaving nobody behind we just popping off because sometimes the wave swells up and
+3:33 you gotta say Hawaii as you pop off again man get your breath
+3:40 your security man yeah man we're getting Mappy already cartography 101 hey hop to
+
+## Chapter 4: Cartography and history (3:47)
+3:47 the con I believe it's uh uh God's where God's wear something like that I'm gonna check it out in the drop chat hey after
+3:55 my nagas in the drop chat popping off let me know what you you know our uh inspired by by the press
+4:03 to John investigation I'm inspired by this map not sure what year it is but it's very you know I mean this is something that
+4:11 you can get a lot of the stories just by seeing what the cartographers are putting together just by getting a little nappy
+4:20 Sherlock okay I got my tea let's pop off man you already know it's gonna be a great one
+4:28 we see cateo let's see the island this island Harbors the Giants okay
+4:38 12 something in height pitch black okay black black ass Giants okay
+4:45 it says the Sea of India are 7 548 Islands crammed with gold
+4:58 7548 Islands cram would go now I know you're probably thinking uh
+5:06 this is Asia Asia uh on the other side of the Earth plane
+5:13 now I'm not gonna say hey Shawna on the side of her plane
+5:21 this is India's Superior this is Cathay Cattail
+5:30 you know can't tell
+5:45 I wish that goes starving I'm gonna get Mappy we get Mappy yeah Sign in
+
+## Chapter 5: Grand Tartary and Asia (5:55)
+5:55 we're gonna get into this land of press to John a flight to the land of Preston John by James Baldwin and just take our time with it because
+6:03 he's talking about some pretty mythological things all right
+6:10 and disappear you can't they cateo
+6:20 we ain't slowing down man y'all nuggets man hey hold on to your boot balls
+6:29 Asia America so we got mass for 15 15 30s
+6:40 1540s 1560s all this Grand tartery and tartery talk we're just talking North America on
+6:49 these Maps we're talking China which Marco Polo calls Cathay India right
+6:58 we got South America and Asia connect right Asia major so they call it Asia Minor over there man I
+7:07 love the my Jiggy was saying you know someone he was talking to you know was talking about you know uh
+7:14 Africa and you know all that over there and he called it Asian man Asia Minor he's like yeah so that lets you know by
+7:22 default there's an Asia mahesha foreign
+7:34 the wave surface notice so we see Cafe
+7:42 we see Asia right parais or Mexico or Paradise or
+7:48 Florida in America the land of prestige
+8:12 so when we see Asia don't go crazy have some cognitive dissonance
+8:22 he's just Asian in cathay's Cafe there's a bunch of stuff on this map we
+8:30 talking tar to rewrite Prince of tartare it's the prince of tartaria
+8:41 and Grand tartarium or none
+8:51 according to cartoon Marine 1561 Grand military
+9:02 I mean come on man dig on it man I can't make this stuff up
+9:13 can't do it Asia
+9:21 Cafe and Grand Theft Auto
+9:28 [Music]
+
+## Chapter 6: Personal investment and truth (9:30)
+9:30 so this card ULU big b-e-g something like that
+9:37 uh the greatest Prince of all tartari the richest ruler in the world man sounds like massive moose is he holding
+9:46 up the golden apple too desert of the Indies which one right the
+9:58 NDS there's multiple Indians and now we got all these islands right now we're in the islands where there's
+10:05 seven thousand islands with nothing but gold come on man we we know we're talking American balls Asia major Qatar
+10:13 India Superior this is amazing Snapchat right here I'm just surfing wave
+10:22 chat I'm just getting me in what I can where
+10:30 I can't I see an opening I'm taking it pop off to share a great moment with y'all knock
+10:37 is right here that I know you are equally invested man you know we've been through so much Sign in
+10:45 in our personal lives you know some people got you know a lot of people there for some people don't got a lot of people there
+10:52 for you know sometimes we gotta just figure out what what we made of you know what I'm saying you know what's on the
+10:59 inside of us man um you might be surprised what's on the inside of you you know you might be
+11:08 surprised what a nog is made of man you know when you really get that opportunity to find out
+11:16 and when you know can't nobody take that away from you you know what I'm saying when you've been through a situation or two
+11:24 um that you got to know you you realize you know you know you now more than you knew you before and you know you definitely more than all these
+11:33 jabronis know you and you know they don't know what's inside of you they don't know what's in your heart
+11:39 they can only guess right they can only um inquire but the proof is that you don't stop I'm
+11:48 not gonna proof is that you don't quit managi can't nobody question that can't nobody question us
+11:56 because we still here what's an R it must be something that keeps us going
+12:03 it might it must be something that keeps us you know with the breath and with the security
+12:12 you know we we staying on code man you know you know we still taking the wheel
+
+## Chapter 7: Community testimonials (12:23)
+12:23 they have to research guy man dropping this book drops yeah the French you know the French you know
+12:31 the NDS the indigenous knives they just found here rocking them feathers let's go
+12:40 hey after the con draining car man I'm gonna read this man you know with great honor my heart ball and I asked the cons
+12:47 you know a few of the cons to come over here and just let me know with the Preston John investigation means to them you know I'm saying with
+12:55 it uh how is inspired man and you know how the energy has been flowing and ain't hard to the kind dreland car let's go
+13:03 man what'd it do drop next yeah yeah yeah okay mhoe forever ever hey after the
+13:12 cons man M.A man most high over everything forever forever even but now real talk drop
+13:21 Nation drop five odds tie badazz on J stool and his lady man nice spiral crazy
+13:29 ass man and y'all changed my life and lead me to my purpose and the most high
+13:35 100 can't forget that in Callaway and cootie Mayo y'all changed my life when I first heard of the investigation it was
+13:43 from Cootie Mayo but when I made it to Corey after Self most High graduation
+13:50 from Dane Callaway on up to cootie mayo and he was dropping that fire that enriched the sharing I got from octane
+13:59 he always said if you want more on it check out king drop the name at the time after I got finished with the American
+14:08 Indian to African-American or something like that my spirit said okay let's
+14:15 check drop out man I just took off from there it gave me such a purpose a child that was lost always asking the
+14:23 questions where do I come from where did I come from and why am I here why are
+14:31 you and or why are you and what if as I fell
+14:38 to the ground crying and praying asking and begging the universe since I didn't know who our
+14:45 was but I knew for Dan's show it wasn't the hijack drop nation was at least at Sign in
+14:53 Preston part 20 when I started in the two first two videos opened my heart and soul with the mountains were trees and
+15:02 trees singing and crying out to us and so hard the somatics and the Eber flow which was already one of my favorites
+15:11 from the book with Jay stew and his lady put the icing on the cake for me a young 2021 year old just learned that the
+15:19 world that the world is at war with us the of America I don't know at that
+15:26 time while the world hated us so much and why the BS in school and all around me like if I was an alien here dropping
+15:36 the whole entire drop Nation help answer all them questions for me and even more because of y'all I'm able to teach my
+15:43 children correctly and righteously wow praying for the most I forever
+15:51 all glory praise and esteemed to the most high oh wow power of my
+16:00 father's fathers Abraham Isaac Jacob Moses and awashua and Joshua our power
+16:08 alive wow laughs
+16:16 come on guys come all cars man let's let's just uh absorb that you know let's
+16:24 let's absorb just a moment to absorb
+16:37 that you drop Nation have put together
+16:46 a fine meal for a con to enjoy with his family with his children
+
+## Chapter 8: Clothing line and support (16:53)
+16:53 you have allowed Hawaiian you you know to ensure you you're choosing up to the
+17:01 highest frequency you know what I'm saying to make something like this possible for this Arc right here trailing car who's a wonderful eye you
+17:10 know a steady eye a real eye and I appreciate you all draining for sharing this man and I know this wasn't
+17:18 about no hoodies God I promise uh I promise uh the first few cons up here you're gonna get the animation released
+17:25 so for sure you getting that mhoe Sky logo ahob the my man but I know that's it's not about the MHL well it is
+17:33 about mhlwe but not about the hoodie man I thought about that but it is about mhoe man most time for
+17:41 everything you know giving us these moments like this to share and I really appreciate you sharing this I know the tribe do he said a mini testimony of the love and
+17:50 glory of the most high in my life made the most high aloha Hawaii
+17:58 Baruch and protect and make abundant tenfolds The Works of our hands for the
+18:05 glory and praise of our alua and
+18:13 my this is pure water flow man the water draining car I'm not just giving him testimonies they
+18:20 have to ask Timmy say shalom your peace tribe think I hopped on the investigation somewhere around 50 when I
+18:27 fell asleep on it I picked back up on the last thing I remembered LOL might be a one or two new ones I ain't
+18:37 get to yet but do whatever you feeling at the time when I first realized what was happening I thought it was nothing
+18:44 less than breaking news hardly anyone I knew seemed to not feel that way I used to watch camp videos though something
+18:52 seemed off to me around that time I ran into the Moses in America video by kurimeo He said I know I butchered that
+19:00 and that's how I found four three two man hey kurimeo man uh you know what I'm saying has
+19:08 always let it roll you know saying that connects us you know you know everybody you know needs to be connected and we Sign in
+19:17 appreciate all the connectivity that's come from the classroom included Mayo um you know as we've always been you know connected you know I'm saying with
+19:24 his classroom and and uh you know the Bros always give an extensive read comment to add to the investigation so
+19:31 you see how we all work together you know we all do what we do you know saying it all comes together like a fine meal you
+19:39 know I mean that the Bro said uh that's how I found four three two oh and seems nine may have found
+19:47 a video of a cow kicking the candle over in Hawaii
+19:55 man big tell me what to do I appreciate y'all man make sure y'all hit me with some emails man I wanna make sure you
+20:01 get you a fly fresh colorful m-h-o-e Sky hoodie man
+20:10 and I'm feeling uh the PJ series I'm freeing the PJ series uh surfing the wave I'm waiting on the
+20:18 pick Drive I know alcohol I got you I got to tell her that I've been talking about the pick series since 2016 or something I said it's coming
+20:27 because we just popping off but you already know like that frequency got to be right for because that's gonna put together some
+20:34 of the final pieces for us I already I already know that man I don't want to do it too soon ready for the soul bomb hey look out for
+20:43 the soul bone podcast man we're not we're a con could be a car yeah it's a drop chatter man deal with it man
+20:52 deal with it man we got all the cars in here popping off top battles just dropping that drop like she always do hey after the copper bread brutal come
+21:01 my dropping that drop shout out to you man guys we're at man here we go with the great map Drive Shadow one
+21:10 can real Mappy man you know calm fat what it do oh he's popping off with some trial of music you know what man we're gonna come
+21:18 back I'm gonna get this uh Preston John you know uh James Baldwin drop as promised we're gonna come back and do
+21:25 this man surf the wave here I'm a belly flop might want to get back in that David rubini flow I don't know man I I just got some tabs up if you don't mind
+21:34 my nuggets if you got some time for me I got some time for you we're gonna surf the wave man and spend some of that time matter of fact before we even get the
+21:43 press to flow foreign like I said mhoe is popping off and
+
+## Chapter 9: The priestly flow (21:53)
+21:53 y'all been y'all wasted no time or nothing and uh you know letting us know man that you care and that you want to support
+22:01 and that you feel like rocking this Con on your chest man this mhoe man this Priestly Priestly foe you know first
+22:09 commandment flow you know no power before our power flow you know that's that priesthood on your chest man Ma you know just gave such a
+22:18 beautiful look excellent designed to it and you know all the colors are just popping off with it so you know we just
+22:25 hitting you big and bold with the logo we gonna get the joints where it got the smaller patches and stuff like that letterman jackets my Noggin punch you
+22:34 know we stepping up with most high fashion so this is stuff we want to wear this is stuff that you know we trending with you know what I'm saying trending
+22:42 with the most high on her Harpo and uh we're going all the way up with it hey I have all the cons that supporters hey hey I'm Sign in you know what I'm
+22:51 saying just uh the Marley family man this is giving a lot of support to this man they really are enjoying it Lauren Hill gaming you know great you know
+22:59 shout out on it that we shared before so they have the aqua Lauren Hill man for support mhoe as well and you know we got all the colors available everything's 36.
+23:09 you know what I'm saying and um you know just pop off man how you looking man how you flowing kind of me which flow is
+23:19 your flow okay oh yeah yeah that that Phineas flow yeah you know I had that Royal on today I love that sky blue flow
+23:27 you got that fuchsia yeah man I mean another which flow is
+23:34 your flow you know you let me know all black okay yeah the white joint the gray joint
+23:41 which flows your flow man like we talking MH o e man so keep supporting cause keep supporting the drop and just
+23:50 know that we're doing it for y'all it's happening in real time and this helps us build in real time hey how for support enjoy World allowing us to build our
+23:58 flow steadily you know we're almost at 20 000 that we raise for a fence project and other projects that will be
+24:05 continuing on the land so we got y'all and you gotta and that's what we care about mhl-e click the link below choose
+24:12 your color right now we got you know this one hoodie flow we're going right now then we're gonna get some beautiful garments going after this as well some
+24:20 more some more shirts you know what I'm saying some some more athletic gear but some more you know upscale gear you know what I'm saying we're gonna go crazy
+24:27 have a good time man this is mhoe man enjoy man my ahop to UConn yeah
+24:35 I'm saying for just believing and what Hawaii gave you you know saying as as a rhythm as a flow as tribe of Music
+24:43 we call it you know I'm saying um this mhoe is truly coming man from the purest of ruach's man my who
+24:52 really wants to do it for the most high over everything and build for the tribe you got the tribe on his heart so everything he's designing
+25:00 everything five eyes miles popping off with no it's coming from that ruach man that heart bone and drop Nation so y'all
+25:10 supporting I'm getting your orders already and we working on them and getting them out and popping off already so the water to the cause let's go man
+
+## Chapter 10: Psalm 24 analysis (25:19)
+25:19 let's get some Psalms 24. this was on my hard bone this is going to lead us right where we
+25:26 want to go man hey Preston One Eleven can you believe it man can y'all believe it man
+25:33 wow
+25:36 [Music]
+25:40 Wow Wow Let's Go
+25:45 [Music]
+25:51 and you came here for the vibration not just the information you came in for the vibration
+25:59 this is a Psalm of diary psalm 24.
+26:07 the Earth is so wise and the fullness thereof
+26:12 [Music]
+26:13 and I don't want to just skip right past that that's really sad quite clearly Sign in
+26:21 that the entire Earth plane is Hawaii's is the courage they doing wars for longitude and
+26:30 latitude my land Your Land the whole earth is a wise if you wait if you ain't in cold
+26:38 you don't deserve none of it it don't belong to you no more
+26:42 [Music]
+26:44 it's like you gave your child the best you know gift ever for whatever you know you're getting the best gift
+26:51 ever but they ain't listening so you take it back it is theirs I mean you gave it to them
+26:58 but it's yours you know because it's yours you know what I'm saying you paid for
+27:05 you know it's that type of situation man the Earth is alive so why I gonna take the Earth back if you had to come all
+27:13 right the fullness of it the world and they that dwell in it for he has founded
+27:19 upon the Seas founded it to be founded is to be fixed is to be
+27:29 not movable but not right it has been founded upon the Seas you're
+27:37 not you're not on a spinning ball you can't be on the spinning ball and be founded upon the Seas
+27:45 and Hawaii established it upon the floods established
+27:52 who shall Ascend into the mountain of awah and who shall stand in his holy place he that has Clean Hands and a pure
+28:01 heart he who has not taken my name in vain he who has not sworn deceitfully he
+28:07 shall receive Baruch a blessing from Hawaii and righteousness from AWA of his
+28:15 salvation such is the generation of them that seek after him that seek
+28:22 thy face even Jacob
+28:30 when Jacob seeks the face of the creator Jacob gets that Baruch
+28:42 Jacob gets salvation this is it this is all about Jacob
+28:49 you know yeah the Gentile has a role right but we gotta still address our tribe and US addressing our tribe doesn't mean
+28:58 we are boasted ourselves above anyone outside the tribe that they would call agenta all right we're not putting
+29:06 nobody down but a family has to have family business right you can you can go about your day
+29:14 and have your friends and all that but sometimes you need to have a family conversation right you could be in a relationship and you
+29:22 know have all these people y'all know but sometimes you got to see eye and eye with your partner right like a marriage right and this is what
+29:31 it's like this is a oath we have with the Creator
+29:39 sometimes we gotta have a conversation sometimes Jacob got to have a conversation Israel got to have a conversation how
+29:47 should I gotta have a conversation yeah the cars got a conversate right
+29:58 so when the cons encodes you receive a blessing God because you have not sworn deceitfully
+30:06 you have not taken Allah's name in vain what's rule number two no vanity right you want Clean Hands you want a pure
+30:15 heart such as the generation of them the
+30:25 generation that seek like Hosea 3 see Kawai and Khan David this is Khan a Psalm of David
+30:34 talking about seeking Hawaii yeah we ain't talking about going through a Sign in
+30:42 sign to get to your to get to the father you need to go through the sun Christianity stop it
+30:51 when I'm hearing these Bros and these caps and these sisters and these caps and different things and they they still talking Christ
+30:59 using Greek words talking about the anointed of the Greeks Christ can only mean one thing manager
+31:07 you speaking Greek it's a Greek word anointing who's the anointed of the Greeks
+31:19 and you're lifting it up I mean they're more Christians than Christians
+31:27 they love Christ so much they say that we ain't got no problem really with Christianity at least they
+31:34 recognize the true Messiah wow yeah I heard this I'm I'm listening to
+31:42 this you know it's turning he's turning my stomach muscles
+31:51 it's a real frequency War they would rather be side by side
+31:58 [Music]
+32:00 with Christianity not just Christians because we all got family that's in Christianity and we're not talking about Waging War on people and not now we're
+32:08 talking about the actual frequency war of this Doctrine telling you that no you don't need to be
+32:15 connected directly to Hawaii you don't need to be connected directly to the Creator no you need to go through the sun
+32:24 through a hijack and they say oh well if you don't acknowledge the sun you don't know the
+32:31 and we deal with these Christians because at least they acknowledge the Sun so we just the words of the Heathen to
+32:39 them because we don't even deal with that object we read right we see clearly see Kawa
+32:46 and King David King David whom I will raise up again Jeremiah 30.
+32:53 one Shepherd forever King David Ezekiel 37 Ezekiel 35.
+32:59 Psalms 89 my covenants with David my firstborn whom I have Anointed with my holy oath
+33:08 Prince forever it doesn't say that about JC anywhere in
+33:15 the tuna but they gotta use conjunction Psalms 110 your lord said to my Lord that's JC
+33:23 no that's that's that's David whom Hawaii has made his enemies his footstool Psalms 18 now we're in Psalm
+33:31 24 let's go verse 7 lift up your heads oh you Gates and B you lift it up you
+
+## Chapter 11: The true king of glory (33:40)
+33:40 Everlasting those that the king of glory may come in who is the king of glory ah
+33:48 a wild strong and mighty Hawaii Mighty in battle lift up your heads oh you Gates lift
+33:57 them up you Everlasting doors that the king of glory may come in who then is the king of glory
+34:06 Malaga who's the king of glory a while of hosts he is the king
+34:15 of Glory praise a while for real for it
+34:27 Israel wanted the king so
+34:35 and Saul was a you know truly marvelous not you know powerful not tapped in Naga
+34:44 high frequency nothing or why was really rocking with Saul but mainly Iraq was Saul so that everybody knew he was
+34:52 rocking with Saul you know he wanted them to know this is your king you know it ain't no mistaking about it Sign in
+34:58 he's powerful he's all these things this is your king but then when he really started rolling him like a king they started you know
+35:08 crying out and Hawaii gave them a card that we
+35:15 a prince forever and David is Hawaii's Prince for him shows and
+35:23 from the Lords of that melchizo deck priest king
+35:28 [Music]
+35:33 with this Khan can only be found when you recognize the true king
+35:42 the Christians would say Jesus is King Kanye will say Jesus king who is the king of glory
+35:56 who then is the king of glory Hawaii
+36:03 he is the king and let's go
+36:13 [Music]
+36:18 [Music]
+36:24 [Music]
+
+## Chapter 12: James Baldwin and Roland (36:27)
+36:27 a flight to the land of prestige and James Baldwin so I'm gonna get it
+36:37 we're gonna take it slow we're gonna keep it going we got some other job I want to touch base with back and press the John Legend
+36:44 and sources I want to uh re-read a couple things that you know we might have you know looked over
+36:53 and uh oh yeah you know we still got that lost tribes I want to get back into as well kind of take it back to the roots with this one man this is press
+37:00 the one one one man yeah I'm saying so let's have some fun
+37:08 King Charlemagne sat in his Council Hall and the noblest peers of the rim
+37:16 before him who now for the love of our dear nephew said he will seek for him and bring him
+37:24 back that we may see him happily restored to his right mind
+37:32 and Duke Naaman answered my Lord such Wonder was never known that a Madman should recover his senses and however
+37:40 much we have loved him the rolling whom we once knew is now no
+37:48 more only Shadow remains where there was a man before and Renault of mental Bond
+37:54 said there are other knights in your Loyals in your service as loyal and brave
+38:01 and as true as ever our cousin Roland was trust them to uphold your power and defend your kingdom so just right
+38:10 quick I mean this is amazing work story of Roland um man I mean I don't know if I stumbled on
+38:17 it I don't know if somebody dropped it I don't know but I I it's here it's here now it's here now man and I just love
+38:25 how a lot of this is coinciding with the kaleidos flow The Forbidden history of
+38:33 America flow you got the old gear you know the swan night flow you know what I'm saying this uh Cafe flow you know
+38:43 I'm saying we just talked about Cafe right Cafe is guitar right back to the jock time because jock Todd is also kitta and
+38:52 kitan is also Qatar and Qatar is also Kathy so joktan is kitan is kathdayan is also Sign in
+39:01 Yucatan jaktanas Yucatan yeah man then you got the Mexican Moshe
+39:08 flow you know all this is right here and it's right on her Facebook Cafe is Yucatan you know what I'm saying Cafe is
+39:16 Mexico which is why
+39:25 [Music]
+39:26 cat days right here with Mexico and India Superior
+39:34 so you're gonna get a lot of that Swan knife flow over here man
+39:42 the ships of Solomon right that were shaped like a beautiful lighting White Swan these are the
+39:49 the vessels of Solomon Sylvanas Silvius the swan night
+39:57 come on man I can't make this stuff up that there's so much documentation whether
+40:06 it's poetry whether it's operas you know I'm saying Shakespeare himself was writing about President John the
+40:13 academius world is going crazy Harvard and Yale going crazy all these Ivy Leagues are going crazy
+40:23 he's in everywhere we want to look you know you want to look into the Bible then you're going to be in King David flew one
+40:30 Shepherd forever so no matter what you looking at you're gonna see a priest king which is a
+40:38 melchizo day this is where they got their story
+40:46 Camelot and King Arthur and Lancelot from kalelu's King David and lancelin of
+40:54 caledos let's go we're gonna talk Dragons It's Gonna Get
+
+## Chapter 13: The swan knights (41:00)
+41:00 Real mythological but I think my nagas are seen clearly it ain't no joke
+41:08 this is not fakery these nights these Magis this magic
+41:15 it's not good magic it's got to be in code you can't be out of control with your mad job with your
+41:22 energy with your frequency with your vibration you can't be out of Coleman
+41:30 in ganilin the Old Trader smiled and said me thinks that this Roland is now
+41:37 well out of our way and that we shall Nevermore hear it said behold the king's nephew the king without fear and without
+41:44 reproach but Oliver said my Lord I will follow my brother to the ends of the Earth rather than not find him I will
+41:53 bring him back to France to his home to his kindred to those that love him that through
+42:00 their care and kindness he may be healed and I still follow the poet night said I also will go in search of The Lost Hero
+42:09 for although I have never the strength nor the skill of a warrior yet who knows
+42:16 but that my fancy and its highest flights may discover the Lost senses of
+42:22 Roman and bring them back to their owner then Oliver estofo mounted their steeds
+42:31 and rolled away and they pledged themselves that they would never come back to France nor undertake any other Adventure until they should find Roland
+42:41 and see him whole again in mind and worthy to be called the Peerless night
+42:47 now a chance that a starfo owned a wonderful winged horse uh oh here he
+42:53 goes getting mythological again he got a flying horse
+43:03 or are we just talking flying dragons I mean you tell me flying horse or flying dragon man Sign in
+43:10 the same creature that I once belonged to Atlantis the Moorish wizard really
+43:19 really more name Atlantis huh like Atlas
+43:28 and he had a wing flying horse huh or Dragon right a Starfall had long kept his Steve with
+43:35 care and secrecy in his own Council Castle among the mounted Peaks Where the wild Eagles soared
+43:42 and the air was fresh and pure and the busy hum of the laboring world was seldom heard sometimes merely to amuse
+43:50 himself the Knight had mounted his winged coarser and taken short flights into Fairyland
+43:57 flying on a flying horse or flying dragon soared Aloft towards the Sun
+44:05 and he often thought that when Charlemagne's wars were over he was no longer needed either at the court or in
+44:13 the field he would take a long flight and stop not until he had reached the
+44:20 farthest boundaries of the earth oh where's the farthest Indies man back to
+44:28 Lost tries and Promised Land man the farthest India hmm the farthest boundaries of the Earth
+44:37 so now he hastened back to his mountain castle resolved to make use of the winged Steed in his search for The Lost
+44:45 Hero and as they mentioned these these uh Charlemagne Wars remember the davidic kings in the time of Charlemagne right and the Forbidden histories of America
+44:54 by Daniel long so you got them a care theodorus and all
+
+## Chapter 14: Research library insights (45:01)
+45:01 that uh that time going to war with other Davids you know Solomon's in them you know what I'm saying so the Solomon
+45:09 Sylvanas flow um but this was you know the axolars during these times of Charlemagne
+45:16 according to forbidden histories of America so out of that comes the swan nights and
+45:24 all this which is why I say yo James ball was really surfing the wave with this forbidden histories of America man I mean he at least got the
+45:33 drop on the context you know what I'm saying of what's happening right here in America that if we didn't know that this was America
+45:41 if we didn't know that these Swan nights and all this stuff was referring to America's man I mean what would we do
+45:50 what we do
+45:56 [Music]
+46:00 just take a ride with me right quick man I gotta pull this document up just just take a ride with me man
+46:07 because I want you to see how close at first let's see what he's talking so wait man right and then you're gonna say yo this is American history we're
+46:15 talking about all right guys let's take a ride with me man let's go to the driver Library
+46:20 [Music]
+46:27 you surfing away
+46:28 [Music]
+46:30 We're Not Gonna feel surfing away
+46:35 [Music]
+46:41 wow Sign in
+46:45 [Music]
+46:51 yeah I'm just thinking about the Forbidden histories of America man it's hard to get to this library and not
+47:00 get a little off track sometime because this is so much drive but I'm gonna go real quickly to find this book for the
+47:08 benefits of America man just hold on to your boot balls oh the pop over oh we gotta get back in
+47:18 the box all right here we go oh American Holocaust you already know
+47:25 the animals of the Cox oh
+47:34 man a lot of drop in this Library
+47:41 [Music]
+47:43 a whole lot of drop in the library
+47:56 [Music]
+48:08 okay a whole lot of drop in the library
+48:19 my nugget all the true history the true all the yeah it's gonna break down all them factors and duplications man
+48:27 for real for real Two Babylons yeah
+48:36 Enlightenment of the world that is hey let it let us find the truth man
+48:43 sparked off our original I'm Library man Behold a Pale Horse who
+48:50 goes by Polo President John the gypsies oh this got some Dragon Drive hold up
+48:58 man I'm about to pull this up too Gotta Do got to do
+49:10 just to have it you know maybe for a dish smile man or maybe for a dismount
+49:19 foreign
+49:34 drop and I got some Dragon we don't need that on the way out the door
+
+## Chapter 15: Biblical Hebrew history (49:44)
+49:44 hey I caught a higher Mar let you know about them duplications and Phantoms and
+49:51 the Caesars beside and yo Seth man he took it all the way home and I appreciate the bro for finishing the
+49:58 great work of the con icon to the family man out to the track man let's go
+50:08 oh Benjamin today this is when King David uh walked on water and turned invisible with the magic ring
+50:15 remember that okay why not this is President John 111 so we'd have been surfing the wave now
+50:26 [Music]
+50:29 yeah drop on drop on drop
+50:34 [Music]
+50:38 just take a walk with me man just take a walk with me
+50:42 [Music]
+50:46 hey we are getting some Dragon drop today I'm gonna keep this one in mind keep it in mind
+50:56 oh yeah oh manly P huh talking about hey
+51:07 America came out the waters first man cootie Mayo broke that down hey how to the bro history of Mexico's Mexico and Sign in Peru
+51:15 America's man forbidden histories of America the book of Columba law journey of the Royal
+51:22 Institution of Cornwall you think we playing a wasp Lost Child my Naga do you think we playing you think we over here
+51:30 Africa was beyond do you think we play
+51:38 you ain't gotta like us you know you ain't got like what we talking about but at least you know we are not
+51:48 I'm saying so if you're over here surfing waves because you know we ain't play
+51:55 we could do our music we could do most high fashion sobone podcast
+52:02 and you know at the heart of all these things we are not playing we keep a cold
+52:10 we keep our code and we keep the most out of everything
+52:20 okay uh pay 63 yeah yeah let's go pay 63.
+52:33 all right let's go get you happy with this book when this book is open I get too happy you know
+52:42 we're talking shibas and shambala's all kind of fun stuff man
+53:00 [Music]
+53:06 so as I read this you know fly to the land to press the John book just be mindful
+53:13 there's a whole history happening in the American Empire of kaleus and kale loose
+53:22 means prom and Slack
+53:34 huh they say Jewish you know that we ain't talk about no Jews and 700 A.D ruling in
+53:42 America stop it boss just just get that up out of here man them people ain't wielding no swords
+53:50 with no dragons on them like they find it in kalelus in Arizona and New Mexico and all that so that's not the same people
+53:58 these people here and I'm reading about these became the tall tax and then the Allman hashtag flow all the indigenous
+54:06 flow are coming out of Israel foreign
+54:13 this is a Promised Land conversation 's records speak of theodorus as a
+54:21 leader of the many peoples who leave the Roman lands for kale loose in 775 A.D theodoros is none other than the Jewish
+54:28 king of septomania a Roman Jewish state in a southern France he is his son of the first Jewish king of septomania also
+54:37 called Theodore Theodore Thierry a Mary America but they don't even
+54:44 don't even attribute America to my care right
+54:52 who is the king of septimania they don't attribute the name America to
+54:58 America the king of septimania seven cities ago we're gonna get back on the corvera flow what they're looking for
+55:06 with the Coronado Expeditions and you're seeing how the indigenous American history is coinciding a whole lot with
+55:14 the Biblical Hebrew history is coinciding a whole lot with this Genghis Khan karakatai Wonka press the job
+55:22 flow and you see it's all the same thing and I said body bag for the illusion
+
+## Chapter 16: Theodorus and septimania (55:29)
+55:29 foreign
+55:39 [Music]
+55:41 but which more right which great I want more you want to be more if you're coming out Sign in
+55:49 the lawns of David
+55:55 [Music]
+55:57 of Jacob we're talking about
+56:04 more you know I'm saying this is what this world war is about this is what the power struggled to this
+56:12 day is about keeping these kinds docile keeping them in the NBA and NFL
+56:19 keeping them busy keeping them chasing money sex drugs and alcohol Fang
+56:27 man they got social media distracted
+56:34 [Music]
+56:35 but pay attention that he says he and his brothers were great warrior David davidic princes
+56:43 or cons of the time of Charlemagne right so I ain't making this stuff up we
+56:52 got receipts when we talk when we talk Charlemagne this is what we are thinking about we thinking about the Forbidden
+56:58 histories of America by Daniel long we thinking about the time of Charlemagne with the great warrior David princess
+57:07 that means we're talking David
+57:08 [Music]
+57:10 on the death of his father my kid so his dad was also a Mary or Mercure which is the mark
+57:19 Theodore in about 765 Nehemiah Theodore becomes the western
+57:27 axillar or the leader of all the Hebrew
+57:34 of the revived Western Roman Empire so the Eastern Romani were different
+57:42 than the Western Romani which one was connected to the actual Romani
+57:48 when you know that Ramon Ramon Redmond means what
+57:58 where am I and Hebrew means what right
+58:07 [Music]
+58:09 and Caleb and Joshua had to find the what to prove that they were in Calais or Promised Land
+58:16 they had to get the pomegranates right so the pomegranates come with the title remon
+58:24 and the Remy is what they're hijacking as the Roma
+58:37 the one letter rule horse Butler he don't told you
+58:43 the Redmond is the pomegranate right so all right I mean I'm just covering some bases for my nagas in the
+58:51 back of the class man so kaleos means Promised Land
+59:00 and the red line is the pomegranate proven that you were in The Promised Land
+59:09 and we're talking about Nehemiah reconquering which means that he must
+59:17 have already felt like his family had it at one point and he's going to war against Solomon the Builder and
+59:24 matching up to you know in the days after Solomon the Kingdom's being divided man and this is right around
+59:31 this type of turning point where the American Empire or Jerusalem or Israel you know is being
+59:41 divided by an infighting of my cares and xlrx
+59:48 and davidic princes now match that up with the brothers Sign in
+59:55 David's Sons like Antioch like Daniel like oh man who's the other one Hanan Kana
+1:00:03 you know what I'm saying and just the end fighting that was even going on between Daniel and Anan and both of them being raised up as x-larks but by who
+1:00:12 Daniel's in the court of Nebuchadnezzar being raised up but to his brothers on the outside who are not in or you know
+1:00:21 or in captivity but you know not in not in the castle right they're not these are the field Negroes right so
+1:00:29 to the field negro outside the castle of Nebuchadnezzar Daniel looked like he's being raised up
+1:00:36 by the hijack right oh man you ain't no extra large to us you ain't no extra large to the field
+1:00:43 negro Nebuchadnezzar the king of Babylon made you ruler leader of the Jews nah man
+1:00:51 even though they knew that he's Daniel Son of David but another son of David any uh
+1:00:59 he's he's being raised up by his people man right so you got the Anna Knights popping off and all that so you have
+1:01:07 these warring sections of David in history all over the place whether biblical or this or that
+1:01:14 um and you know this time of Charlemagne seems to be really active in our investigation
+1:01:22 and Charlemagne just means great king so let's just remember these are just titles Charlemagne just means great king
+1:01:30 thank you 775 Nehemiah theodoric reconquered the American Empire of Calais Calais was
+1:01:39 ruled by Savannah's tall Texas Solomon the Builder the ruler hereditary ruler
+1:01:45 of this Israelite ruled Redmond Roman Rima
+1:01:54 colony
+1:01:56 [Music]
+1:02:03 Promised Land okay searching for the president
+
+## Chapter 17: Sylvanus and Toltec history (1:02:10)
+1:02:10 we looking in between the timelines collelas was founded in the first century BC by the Babylonian axolot
+1:02:19 known as sylvanus oh God excellence excellence
+1:02:26 whether we talking 700s here whether we're talking 1200s here 1300s here
+1:02:35 we still talking about angel Locs and Davids this one being the son of rajahir Raja
+1:02:43 chola chattera press the child
+1:02:51 panda father of Solomon who they call the Jewish king of teles
+1:03:01 so these are all areas to Recon this talmist later we'll get this to harm a flow
+1:03:08 husband of lebana limbo queen of rubati Gotti and Monty
+1:03:17 and would this be Sheba if that's Solomon would this be a Sheba if it's not these Sheba would it be a Sheba
+1:03:26 because the Queens are also you know I'm saying you know that they were coming in a long line of
+1:03:33 highly high frequency titles as well High Amazon queen titles man so
+1:03:40 Sheba you know these are rumors Queen Tamar you know what I'm saying you know you got the prophetess Deborah papa no
+1:03:48 houses flowing in actual history right not their story but our store
+1:03:59 she's the queen of all of them wife of Solomon the first solely Sign in
+1:04:07 [Music]
+1:04:09 but this solely title even goes back before President John which is very interesting when you look at these type
+1:04:17 of genealogies and we got it you know because they always cut it off so they don't say who his father was but when we start
+1:04:25 comparing it to the other Jada Rod there's more Solomons and more Davids and it's like yo that's not the first that's not the first Solomon and David
+1:04:33 nah it's like we're just picking it up in the store and we talk you know biblical situations they're giving us
+1:04:41 one shade one degree of the whole pie of the whole Vision you know I'm saying we got to see clearly
+1:04:48 with a 360 degree dragon fly perspective
+1:05:02 axilar David axelock David Western exilar and leader of all the
+1:05:12 Jews yeah now we're talking Solomon right
+1:05:19 because the American Empire could live was ruled
+1:05:26 by sylvanus told Tech salima the Builder
+1:05:33 who is the hereditary based on bloodline car
+1:05:40 of the Romani colony Calais was founded in first century BC by the axillar
+1:05:49 sylvanus Olga who I believe might be King David himself or a David
+1:05:57 or sylvanus Bravo who would also be a solid Mind by title when I
+1:06:05 these are titles a Nazi by title ruler of Summer they say Sumer said in
+1:06:15 Britain in parentheses for time
+1:06:24 we're just talking soon like Samaria oh but now we're back on them timelines again
+1:06:32 a great reminder Israelite King and they say Roman Jewish ruler
+1:06:41 reminding Israelite King all right so Venus oh God is a great Promised Land
+1:06:49 America Hebrew Israelite all right Soldier and ancestor of the Swan right
+1:06:58 so we're gonna get back on that James Baldwin fly to the flight to Atlanta Preston but they had all the Swans in their titles and
+1:07:06 cafes so I just want you to see man they coming right out of this particular you know uh frequency
+1:07:15 of the story right of the American Empire kelela this American Empire is popping off they
+1:07:24 say 775 A.D hey love to the Templar man this could easily be 17.75.
+1:07:32 it could have been man your takedown could be so recent it's crazy man it's really embarrassing you know what I'm saying
+
+## Chapter 18: Royal families of Europe (1:07:40)
+1:07:40 really embarrassing how they changed history so quickly ancestor the swan nice or the Babar
+1:07:50 which is why Hebrew word of the day he also had a fleet of trading vessels known as the ships of swallow them into
+1:07:57 the swamp boats the ships are shaped like swans with their sails like this wings of a beautiful gliding White Swan
+1:08:04 right and then after the defeat of Sylvanas or Solomon the Builder told Texas
+1:08:11 this royal family were sent to Europe where they were under protection of my
+1:08:18 care Nehemiah theodorus so they weren't destroyed they were protected but they had to bounce about Sign in
+1:08:25 the spot right they had to go it was still a takeover but it was a family takeover a royal family takeover
+1:08:35 you know they were sacrificed and slaughtered nah they were sent and protected
+1:08:43 in Europe now you got these Royal houses of Europe popping off right but where'd
+1:08:49 they come from they came from the American Empire
+1:08:56 they came from the American Empire and the Royals the royal family the rail
+1:09:03 the real Royals were sent to Europe and this is 1775. 775
+1:09:12 so they're trying to get there you know uh royalty from these hereditary Bloodlines nah man
+1:09:21 you are the hereditary swans man you are the swan nights
+1:09:29 you are the Royals you are the Royal Family this is your
+1:09:37 American Empire this is your Promised Land
+1:09:46 and septimania means seven
+1:09:48 [Music]
+1:09:51 cities of I'm talking about I'm talking about America you too you talking about I married
+1:09:59 huh okay Swan nights
+1:10:09 Swan Boats Swan night Swan Boats so we're gonna
+1:10:17 take our time and get some more of these chapters I'm just getting a little bit of this one but you 'll get to the princess of Cafe
+1:10:24 how old gear won the sword in the night of the Swan
+1:10:32 yeah when they start talking Swan on a night we know where it's coming from there
+1:10:41 they didn't tell us we had to Recon it right they talked about uh oh gear oh man oh
+1:10:48 gear one to sword
+1:11:16 okay okay here we go
+1:11:31 so the royal family was sent back to Europe under the protection of Nehemiah and his family
+1:11:37 the legends of oakir the day actually referred to toward the day nine to nine who were also known as many Nan
+1:11:46 or Maine of America America balls America so the legends of oh gear is all about
+1:11:54 America today my Doom days
+1:12:03 all this is about America the Irish Legend of ragamon also allude to this family and this is what they took out
+1:12:10 right there what about the almac flow right that's what we missing
+1:12:19 the way to get it before it was cut out this book we had to get that last sentence boss think a
+1:12:28 whole sentence out on another they took a whole sentence out we still talking about the Empire Charlemagne
+
+## Chapter 19: Dragons and the Olmecs (1:12:36)
+1:12:36 this is off the conspiracy Cafe man talking about the latest artifacts in Tucson
+1:12:44 [Music]
+1:12:51 they breaking down the swan nice Remembered in America has kept the guadal the white Bears stop and cut it
+1:13:00 man cut it gonna give us a half truth I have truth they were talking about kids Sign in
+1:13:09 [Music]
+1:13:15 [Music]
+1:13:19 so this is what they ain't telling us Mara Joseph was a grandson of sylvanians
+1:13:25 oh God or Bravo Barbara or David the great Romani Israelite Warrior who
+1:13:34 defeated the giant right and then David fight a giant American Emperor of ogam or ogir called
+1:13:43 Drew on this is oh gear flow anti-gold later European Legends Geron means Oak
+1:13:52 describe the stature of anti-going like an oak tree man the ogam script was named for Sylvanas oh God
+1:14:01 or David we gotta dig on that how it relates to the voting manuscripts I've been saying that for years but
+1:14:09 it's gonna click one day this morning manuscript man we're going to code this thing we might use that oh God script
+1:14:17 to help Dakota Solomon II shalom shalom Salim salavis all this is
+1:14:26 Solomon Solomon is Sylvanas same name as shalom shalom or Salim or Salvo
+1:14:35 who brought it to America or from America to Europe so this ogon script all this Celtic flow
+1:14:43 connects to it comes from America oh God or oh God
+1:14:50 is the Legendary home of the ogres like Shrek and I believe that they refer to
+1:14:58 the all-mag culture of Mexico
+1:15:12 the sheer the sheer because the omen called themselves the
+1:15:21 she the she EP come on
+1:15:34 all Mega had nothing to do with this neanderthal I even a little bit boss
+1:15:41 all make is the she ep the she is the tango
+1:15:58 people
+1:15:59 [Music]
+1:16:00 yeah they big strong swarthy knockers the tangoos were Valiant right we're
+1:16:08 talking about the video Warriors big swarthy man Tangled people I saw were tall but
+1:16:17 swarthy come on man William Rubik let you know
+1:16:24 Tango or the sheer taguar people
+1:16:32 inhabited the Shia Dynasty and the sheer were at war with Genghis Khan
+1:16:41 Genghis Khan was at war against the great Shia or the tango the sheer are
+1:16:48 the all mankind and that acts
+1:16:58 that x marks the spot man that as is the Tau
+
+## Chapter 20: Genghis Khan and Western Shia (1:17:05)
+1:17:05 the towel is the mark my key
+1:17:19 I'm talking to Israel right we're talking Hebrew we're talking about the letter Tau Wisdom I'mma is the Conqueror
+1:17:28 of all Fortune with hurricanes rain head according to proverbs 4 and Proverbs eight you know
+1:17:36 what I'm saying With Many Kings by me ruler's Road case Rags you need wisdom
+1:17:44 to conquer your fortune what's the time right so okay Sign in
+1:17:54 the town follow the tile to all make time follow the town
+1:18:08 follow the time she she
+1:18:21 our world Genghis in there hmm
+1:18:31 gotta get back on them gin dynasties man we got some good drop on that chin last time
+1:18:38 and it it's easy Once you kind of figure out who's who almost what to say okay if they was fighting with Genghis then
+1:18:47 they're part of the more and more or you know that they're part of the Psalms 83 Confederacy right if they are fighting
+1:18:56 against Genghis and then most likely rocking with the president you know what I'm saying I mean just by default you can start coming to some of them you
+1:19:05 know suggestions you know I mean and then you can Recon from there and see you know just search it out even even clearer man but
+1:19:14 so by 650s right we just talked about 700 and coleus in America we're talking
+1:19:22 about all Mex in them we talking India Superior they're gonna bring into BET right
+1:19:29 so I'm saying this mile go flow with it the bad flow the indigenous America flow with the Biblical history is going to blow
+1:19:37 to blow your socks off man it's gonna it's gonna mind blast you man it's gonna help you see
+1:19:46 that this whole time you're you're more important than even you thought you were still and you knew you was important but
+1:19:53 you're more important than that you're more important than you thought you were
+1:20:01 by the 650s the tangoos had left their Homeland to escape pressure from the Tibetans
+1:20:09 and migrated Eastward where's East to what is now modern shangshi shanxi
+1:20:16 provinces five four five eighty four to five eighty five tawaba ning Zhong let
+1:20:23 the first group of tangoos to submit to the sui as shui 628 another group under
+1:20:30 the leadership of zifing boulay surrender to the Tang after the two Lai home or the Hun were defeated in 6 35
+1:20:39 the tangoos under tawaba shishi or Shiki also surrender
+1:20:45 340 000 tangoos were divided into 32 Jimmy or Jimmy j-i-m-e
+1:20:55 in autonomous administrative political organization system used in China between the 7th century and 10th Century
+1:21:03 should not it should not to be confused with the tributary system the term Jimmy was
+1:21:11 first seen uh I mean instrument interest Perfections under the control of Tango
+1:21:20 Chieftains appointed as prefix so you're gonna see this
+1:21:30 Genghis flow creep up in here
+1:21:42 I mean they talk Dark Ages you're gonna have to fill that up with something right so you go searching
+1:21:49 saying why is it so dark balls it's a lot that went in to this more and more war for hundreds
+1:21:57 and hundreds and hundreds of years okay okay
+1:22:05 [Music]
+1:22:08 okay
+1:22:09 [Music]
+
+## Chapter 21: The fall of Prester John (1:22:29)
+1:22:29 so 70 year old Chong Yong succeeded his father Emperor resin rezong of Western Shia's Emperor posthumously emperor
+1:22:38 huzong of Western or Western Shia little besides the rise of Tablo Jean right now
+1:22:45 we're talking that Genghis flow and his conflict with the Western Shia
+1:22:51 is known about the Huang songs reign 1203 talk world was defeated
+1:22:59 which we got last time was just talking about the press to the Wong Kong and he was the blood brother
+1:23:07 of the Chief yasukui who was the father of Genghis
+1:23:14 so not Blood Brother like blood related but Blood Brother like they had a Blood Oath to protect each other like they
+1:23:20 were in in battle in war sworn to protect each other that's called a blood brother
+1:23:28 so he was supposed to protect Genghis gangs is fine you know what I mean in Genghis got close to him obviously like
+1:23:35 a son but then he wanted everything he turned on his you know on this father figure this Uncle figure
+1:23:44 this Uncle he turned on the Preston because he wanted to be a David
+1:23:57 was defeated by Tam Eugene takuru son nilka nilka sangum fled through tagu
+1:24:05 territory and although the tangoos refused to provide him with Refuge he raided their
+1:24:13 territory Genghis Khan used his pretext to raid Western Shia the result the
+1:24:19 resulting attack in 1205 causing one local Tango Nobu or Shia Nobu to defect
+1:24:28 to the Mongols the plundering of several fortified settlements and
+1:24:34 lost loss of livestock 1206 the museum was formally proclaimed Genghis Khan so before that he was in Genghis Khan
+1:24:43 until he took out taguruwon Kong press to John
+1:24:53 this was the turning point
+1:25:08 Wong Khan was a name given to Ka taguru by gerk and Gurkha
+1:25:15 dynasty of China Wang means king or Prince turned into 12 excuse me 13th century takuru was one of
+1:25:24 several Asian lead where's Asians who was identified with the legend of President John but also
+1:25:32 King dawi they say a brother to John man stop it
+1:25:39 man there's no credible proof he was a Christian I know right I know that's crazy right
+1:25:51 so you telling me that as the story starts to unfold right as we start to see clearly clear and
+1:26:00 clear because we got that dragonfly perspective we see clearly Genghis Khan see no one really doubts
+1:26:08 though the Genghis Khan really live or not he's just a crazy Mongol going around
+1:26:15 conquering everybody a conquering Monk let's talk about the car guitar right
+1:26:24 because the successor of tag rules Earth car right
+1:26:30 Q or K car okay back it up this press the job flow
+1:26:40 which connects to the Fountain of Youth flow which is the King Arthur flow Camelot flow but we're just talking kaleo's
+1:26:48 promised land and America code word kalalos but also King David
+1:26:57 so I don't have to go far to connect King David to press to John it's all over the place you could just find that but who who
+1:27:06 searching for Todd grew how many nuggets out there digging on till I grew come on
+1:27:15 understanding that that's professor John understanding that that's King David understanding that that is who Genghis Sign in
+1:27:24 Khan is rolling up on King David
+1:27:30 but which David I don't think it was the press to Preston you know what I'm
+1:27:38 saying I think it was this if I was a Gambling Man after all these years
+
+## Chapter 22: The Davidic lineage (1:27:45)
+1:27:45 I think this is the David that went head up with Genghis Khan son of President
+1:27:52 and possibly he was defeated possibly you know he was uh you know killed you know what I'm saying murder
+1:28:01 killed on the battlefield or killed by Friendly Fire I don't know or not at all maybe he got away but I don't think he went to war with the
+1:28:10 Roger Roger cello to say I don't think so or you know
+1:28:17 he did but possibly this is the David that lost um in that particular incident you know I mean that we keep
+1:28:26 hearing about I told you I was the greatest story you
+1:28:33 never heard of right greatest war war you never heard of
+1:28:43 Tom Cruise defeated by Genghis King David
+1:28:50 David Son of Roger then it says Tiger's son nilka or
+1:29:00 what they said before uh Nika Kara fled through Tangled territory
+1:29:09 Tango territory again is in North America or India Superior
+1:29:20 also known as tandook right Florida Tango Florida Tango Florida
+1:29:31 Mexico Tango let's go okay
+1:29:43 so president's son fled through Tango territory and although the tangles refused to
+1:29:52 provide him with refuge and he raided their territory Tam Eugene used this as a pretext
+1:30:00 to to raid Western shears so what was it about nilka that he couldn't
+1:30:07 get the time goes to rock with them I never heard of this milk right so
+1:30:15 I don't know I mean did he you know turn his back on his people or something I mean something happened because normally you
+1:30:23 would think the tangoos would be rocking with created their territory okay well there we go
+1:30:31 Tammy Eugene used this as a pretext to raid Western Shield the resulting attack at 1205 caused one local Tango Noble to
+1:30:39 defect to the Mongols the plundering of 745 settlements and livestock all right then 1206 10 Virginia Genghis
+1:30:49 is proclaimed Genghis Khan now he got to come who did he take the car from
+1:30:57 Wong Khan right this is the con he took right here
+1:31:04 sir planted and took the same kind stole that cup
+1:31:12 the press to come ruler of all Mongols that's the kind of cons right because the means great
+1:31:19 ones Mark and the official start of the Mongol Empire so the Mongol Empire as we
+1:31:28 know it did not officially start until the defeat of King David
+1:31:47 until King David Fell the Presta
+1:31:56 the agilar to that happen there was no official Sign in
+1:32:04 if I already know it today which tells you a few things but these great ones
+1:32:12 Mongols are not the same Mongols under the Preston and this is what the more and more war is all about and this is
+1:32:20 why it's all happening it's all going up in the Empire American Empire
+1:32:29 Promised Land Empire bodies and bodies and can lay loose
+1:32:37 Ike's on August the amaroo I'm talking Sylvanas to Texas
+1:32:43 genealogy never connect this cause out of this
+1:32:52 comes the Israel flow right Israel the third went
+1:32:58 to the Toltec lands of Mexico oh Savannahs took taxes
+1:33:06 Texas shout out to my taxes in August his grandson makir at Maverick man all you gotta do is put an a at the end come
+1:33:15 on man stop playing that's his name all you gotta do is put an a at the end they will say Facebook
+1:33:22 event um Amerigo no man America
+
+## Chapter 23: Swans and Quetzalcoatl (1:33:50)
+1:33:50 is the Son Of Who David Solomon the Builder is the Son Of Who David
+1:33:57 imanrique all this flow are David cars grandfather top Jose who is Israel the
+1:34:07 seventh idoah or Prince or priest of Quezon who the Mormons call JC
+1:34:16 this is their JC gets a co-op you know that's the Mormon flow but they're now worshiping it's a quad
+1:34:25 or as a pal nah man this is because is a priest king
+1:34:34 and his priest is tapose who is the grandfather or the grandson of Mexico
+1:34:42 amariq who America got his name who is the grandson of Israel III
+1:34:53 back to the swans and the Swan Boats and the swan nights let's go
+1:35:03 let's go back to the Swarms right
+1:35:11 the night of the Swan I mean that that might got to be next right now we're focusing on Atlantis and
+1:35:18 the Moorish Wizard who's riding on the wonderful wing horse all right all right so styrofoam and long kept his
+1:35:28 Steve with care with secrecy in his own castle among the mountain peaks with a wild eagle Sword and the air was fresh
+1:35:36 and pure and the busy hum of the laboring world was selling her sometimes merely to amuse himself the Knight had a
+1:35:44 mountain had mounted his Wayne Court of syrup and taking short flights into Fairyland what's that or sword Aloft
+1:35:52 towards the Sun and he had often thought that when Charlemagne's wars were over when Charlemagne's wars were over
+1:36:00 because we just talking about The Vedic Kings and the time of Charlemagne
+1:36:10 this is real history my life come on
+1:36:22 he had often thought that when the Charlemagne's wars were over he was no longer needed either at court or in the field it would take a longer flight
+1:36:31 and not stop until he reached the farthest boundaries of the Earth so now he hastened back to
+1:36:38 his mountain castle resolved to make use of the wing Steve in his search for The Lost Hero he's about to go to the
+1:36:45 farthest boundaries of the Earth and a Starfall's command to wander his
+
+## Chapter 24: The cavern of dragons (1:36:56)
+1:36:56 horse was led out of marble halls where he had been stabled and occult treat a cow treat for a flight longer than any
+1:37:05 had ever taken it was early morning the sun was Rising dripping from the Waters of the great Midland sea the Crags and
+1:37:12 Peaks Shone like burnished silver against the dark blue sky the Crimson clouds turned golden and then
+1:37:20 melted away into nothingness the mountain eagles flew down from the rock built Aries and screamed around the hero
+1:37:28 and his Steve and then sword High towards heaven
+1:37:35 and if daring him as if daring him to loftier flight to a loftier flight
+1:37:42 astofo vaulted into the saddle the noble Steve spread his wings and leaped into the air upward and still upward he swore
+1:37:50 until the green fields of france and the rugged mountains of the snow Crown Peaks dwindled almost out of sight the
+1:37:58 Screaming Eagles were left far behind the great Sun seemed not much higher uh-oh The Sun Ain't That high but the
+1:38:06 whole earth was transformed into a scene of beauty such as the night had seldom dreamed of sweet friends laid directly beneath them spread out like a map it's
+1:38:15 rivers and mountains and forests and Fields dimly outlined in the hazy distance to his right was fair Spain
+1:38:24 bounded on three sides by the Sea and on the fourth by the Great Wall of Pyrenees in front of him was the Midland sea
+1:38:33 stretching away in way as far as the eye could reach until its shining Waters seemed hidden under the sun and there he
+1:38:41 saw blind Clan Italy basking in the morning light and farther away lay the Isles of Grease where the gods and the
+1:38:49 golden time taught men the sweet secrets of music and soul and the wings deed sailed onward toward
+1:38:58 the Rising Sun faster than falcon or swifter bird that flies over the Midland sea he flew in over many strange
+1:39:05 countries and it made many beautiful scenes he came to the land where it growled the date and the Palm he soared
+1:39:13 above the Shaggy tops of the Atlas Mountains and the great desert um great desert
+1:39:24 the great desert got me thinking about that man my knob just dropped on a knocking man
+1:39:32 huh whoa okay we still talking cateo
+1:39:42 or Cathay Campbell lock rack desert of the NDS all right keep all
+1:39:49 this in mind ah on these islands are the great girl Falcons for the mighty
+1:39:59 Lord an emperor of cartel Cafe
+1:40:06 and you got the King of the North okay like Game of Thrones man
+1:40:13 king of Delhi he is a mighty Sultan his elephant's number 700 his Knights a hundred thousand
+1:40:22 a lot happening in the desert of the Indies Alexander the Great founded these cities we're gonna get back on that Alexander
+1:40:31 drop because we connected that with the press that flows well and of course you got Asia and the great desert
+1:40:41 the great desert the mighty tartar Prince
+1:40:47 Magog is over here his subjects eat no raw meat
+1:40:56 and his realm did Alex Zana the great see trees reaching the clouds
+1:41:06 so his subjects eat no raw meat all right and Alexander Grace saw trees reaching
+1:41:14 the clouds man I'm out where rhyme I used to be and we're talking tartar prayers back to
+1:41:23 the Grand tartery flow and mega which has a lot to do with depressive flow you know in that medieval history Sign in
+1:41:31 um medieval Empire of America talks about how Preston John held back you know kept in checked gogame right so
+1:41:41 yeah Preston has everything to do with the keeping and the boundaries of Gog and Magog
+1:41:49 but what's this great desert about what's the Great and just remember when we talk
+1:41:58 Catan or Cafe and I'm just talking Dr
+1:42:07 who is the proper heir you know cause uh
+
+## Chapter 25: The land of Prester John (1:42:15)
+1:42:15 a rabbi right a rabbi this is but the legend legendary form of
+1:42:21 the tradition that Qatar is Qatar and Qatar like Kata
+1:42:33 is Cafe and this Promised Land got everything to do with the Yucatan doctor
+1:42:41 just keep that in mind katana's drop top we'll get back on Sheba oh fear hell Villa and the cities ago
+1:42:51 oh boy wow
+1:43:03 get a little more of this you know we're just popping off so I do want to get back on that side man yeah oh man okay so
+1:43:12 all right all right go check it check it check it he came to the land we'll grow the date in the Palm sword above the
+1:43:19 Shaggy types of the Atlas Mountains and the great desert right which lies Sultry and bear Beyond he he winged his way
+1:43:28 over Nubian in the land of the pyramids and then now Okay so
+1:43:35 great desert now Mississippi pyramids American Empire
+1:43:42 Mexico he had a Starfall allowed not his deed to stop he heard
+1:43:50 and heard of another land still farther where you hope to learn tilings or Tidings of the sad minded roller
+1:44:00 from Egypt his course now lays Southward he followed the Great River now even to his mysterious headspray and over the
+1:44:09 boundless regions of Ethiopia which one he directed his flight he came at length
+1:44:17 to the wondrous realm ruled by the mighty prestature
+1:44:24 and their esteed alighted the land in which the Starfall now found
+1:44:31 himself seen to be a very Paradise of the light so he found himself in Paradise
+1:44:37 what is Presta got to do with Paradise I don't know
+1:44:47 she I mean what does Preston got to do with David and what does David got to do with the promised land of kalelu
+1:44:57 it was the promised land got to do with Paradise and with his paradise have to do with
+1:45:04 uh grand tar Tata or fairize
+1:45:13 yeah what does Paradise got to do with Parise Paris Pottery Paradise
+1:45:20 what's it got to do with Cafe right oracate or Qatar
+1:45:34 so he's already flying on his flying is flying animal I'll just say that
+1:45:41 and he's over paradise and he sees The Wanderers round
+1:45:48 rule by the mighty president it was governed by an ancient Christian prince stop it man
+1:45:59 we're talking about a Hebrew priest kid whose birthday menus were unknown and
+1:46:05 whose Dominion stretch Eastward to India and India is India
+1:46:15 period boss next to Cafe o Sign in
+1:46:22 India Superior next to Cafe got it
+1:46:35 India Eastward Southward to the great sea and that land every man was a hero
+1:46:42 not one who wins a name and fame through Bloodshed or on the battlefield but one whose heart is free from gal Gill
+1:46:52 whose brain is clear whose every deed is Noble they are code keepers
+1:46:59 they don't sound like no Christian it's like a goalkeeper man you know power for your power most high
+1:47:07 over everything whose every deed is Noble in that Land There were temples and palaces and
+1:47:14 cities surpassing in riches and Beauty anything that'll stop whatever scene so we're
+
+## Chapter 26: The fountain of youth (1:47:22)
+1:47:22 talking about cover we're talking about Antioch every kind there every kind of gemstone
+1:47:30 was found emeralds sapphires carbuncles
+1:47:39 Onyx barrels gold was more plentiful than iron there are two every strange and useful animal live
+1:47:47 it was the home of the elephant the camel the white and red lion the white bear
+1:47:54 the Wild Horse the wild ox they're also roamed those wondrous
+1:48:01 creatures of which we read in the old myth stories of Greece such as centaurs
+1:48:07 and funds Saturn's pikmi strange Camaros and their dwelt the Phoenix
+1:48:16 solitary bird which after Rising Thousand Years Burns itself on its own funeral path and
+1:48:25 afterward Rises with renewed youth From the Ashes
+1:48:31 well renewed youth Fountain type of talk press the giant top of the top
+1:48:40 near the pile or near the place where I start from first alive I lied it there was a garden and then the garden was a fountain come
+1:48:49 home man on either side of the fountain sat to saintly men who were dressed in long white robes
+1:48:57 all right so then they want to say oh then they say hey man you're a Christian man stop it man stop it man
+1:49:05 but yeah you know he had to get covered by this water standing within the fountain was a Pure
+1:49:12 White Stone shaped like a muscle ship covered by a few inches of water if you say if what you say is true said the
+1:49:21 Elder who had first spoken step now into the muscle shell staff who did as he was burning and the
+1:49:28 water began of its own accord to rise above them three times it lifted itself and gushed over its head and then the
+1:49:36 age man paid him step out of the fountain and as he did he felt as if the bomb missed days of
+1:49:44 his youth had returned and that he should never again be oppressed with awareness or pain
+1:49:54 so they went to the land and pressed the child and they got a baptism right that's what that's what they tied in
+1:50:01 this Christianity like it's a Baptist but uh this is John right Preston John the Baptist
+1:50:09 Johnny the Baptist is a duplication of Preston John where they were getting dunked in this water and turning back to the age of 32
+1:50:18 getting their youth back different variations of this Fountain we
+1:50:26 keep coming across but you know even when we just look at the toggle Tango flow right
+1:50:34 Genghis Khan fighting attack they're connecting they would press the Johnny King David Sign in
+1:50:43 you click on press the job then they start getting into these nestorians they call them Christians but
+1:50:51 none of these are cons connected to him priesthood Old Kings renowned for wisdom
+1:51:00 Magi flow this is where they get in the Marvel flow at the strange creatures
+1:51:08 yeah and then they start connecting that with the Fountain of you matter of fact you can't even dig on the Fountain of you without them saying hey it must be
+1:51:16 connected to press the child let me just put it Fountain of you
+1:51:28 yeah and immediately they go get into the Alexander Road masses and the stories of
+1:51:35 prestor job right so Preston John's gonna pop right up as soon as you start digging them Fountain of you and it's
+1:51:43 the same prester well they're connecting with the Mongol Genghis Khan you know War more and more all that takeover
+1:51:51 stuff happening in 1202.
+1:52:00 and King David back to the new stories now they don't
+1:52:08 say in the story in Christian but it's a term used in Christian theology
+
+## Chapter 27: Nestorian theological confusion (1:52:16)
+1:52:16 in church history to refer to several mutually related but doctrinally
+1:52:23 distinct sets of teachings
+1:52:28 [Music]
+1:52:32 I was just interested I kind of wanted to see what else they say the first meaning of the term is related
+1:52:40 to the original teachings of Christian Theologian the stories who promoted specific doctrines in the fields of
+1:52:47 Christianity and marrying the mariology
+1:52:50 [Music]
+1:52:52 yeah theoretical study of Mary oh okay gotcha seeks to relate the doctrine or Dogma
+1:52:59 about married to other doctrines other faiths such as those concerning JC and Notions about Redemption
+1:53:06 intercession and Grace okay you gotta now you gotta go through second term
+1:53:14 meaning of the term is much wider and relates to a set of later theological teachings that were traditionally
+1:53:21 labeled as a story so this is the confusion man this this hijacked space in the fourth time first
+1:53:29 they want to connect it with the term they use in Christian theology because they use the term in Christian
+1:53:36 theology does not in any way mean that this person that they're talking about being in the story is a Christian
+1:53:43 they're just using the term in theology they're just guessing that they're
+1:53:50 they're just throwing some ideas around you know what I'm saying and they're labeling it Christian right nestorianism
+1:54:00 then they say the second one is a much wider term right so it could mean anything boss
+1:54:08 relating to later theological teachings traditionally labeled as an historian but different from the teaching of their stories
+1:54:17 so it has nothing to do in the stories the Christian uh yada yada that they want to connect it to has nothing to do
+1:54:23 with that they differ from the teachings of the stories and origin scope and terminology
+1:54:31 the Oxford English Dictionary defines the story as a master doctrines of the stories patriarchalant Constantinople by
+1:54:39 which Christ is started to have had distinct human and divine persons Sign in
+1:54:47 hey man make it make sense man but then we get the definition that the story and connects to an old King
+1:54:54 renowned for wisdom or wise counsel you know
+1:55:03 just putting a story Old King right now
+1:55:12 for a while
+1:55:23 you know what I'm saying
+1:55:37 yeah this is the one that they like to uh make you work to find the
+1:55:44 the final drop I'm gonna put quotations on it to be
+1:55:51 real specific to be real specific yeah man
+1:55:59 [Music]
+1:56:06 should type bad I don't know how much we got keep fighting because they keep taking down and taking down definitions
+1:56:18 [Music]
+1:56:22 that's crazy too hey pretty soon there's gonna be nothing left on this internet man
+1:56:32 oh man that Shion stelich
+1:56:41 yeah they're talking about China's first encountable Christianity okay
+1:56:56 here we go let's do it like this Nestor that's what it is that's what it is
+1:57:04 a nest I take off the story okay
+1:57:17 yeah so they go in the stories and they start talking about Nestor king of pilos
+1:57:25 known for his wise counts old wise man so now you see he's
+1:57:32 starting to get into this wisdom too something to do with wisdom when it comes to master man so
+1:57:41 you know I'm just taking a trip down memory Road seeing how much they done switched up
+1:57:51 all right these definitions
+1:58:02 yeah that'll change a lot of man Old King renowned for wise cows
+1:58:33 let's see what it says here right quick and then we off to uh press the Giant Legend and his sources
+
+## Chapter 28: Returning to the Creator (1:58:43)
+1:58:43 Nestor old wise man etymology Nestor king of pilos who's the oldest and wisest of the
+1:58:50 Greeks that's what I would do put in etymology man let's get some etymologies on Masters
+1:58:59 man etymology
+1:59:13 yeah there we go you see the work we got to put in for the definition
+1:59:20 etymology name for a counselor Wise from
+1:59:29 experience all right man so when we talk about historians let's just be clear
+1:59:37 that story always refers or returns to Mama refers to wisdom experience
+1:59:46 the cons connected to our mind also connects to the Blessed being blessed one who blesses so if you're a nester you're one who
+1:59:54 gives that Baruch that frequency you know what I'm saying you you're one that carries the wisdom you're a counselor
+2:00:01 you have a council of wisdom there's nothing to do with Christianity boss I just wanted to make that real clear Sign in
+2:00:10 real clear man so they talking Fountain Drive when it
+2:00:18 comes to the prester for a reason got that water he got the wisdom to guide you to the
+2:00:26 war but you can't come out of code you can't come seeking David and not being cold with Hawaii
+2:00:33 you can't come investigating con dot week the catons and the job times
+2:00:42 and the Hebrew rules can't come investigating us
+2:00:49 into your first seeking seek him or not a war
+2:00:58 you don't get to the Creator by seeking David
+2:01:04 you seek the Creator first directly and then in that water that starts to flow and you start to seek your
+2:01:13 your things again your nobility again because you got a long time without a king you know you've been a Harley
+2:01:21 we've gone after everything else but being in code you know what I'm saying verse
+2:01:29 verse 3 and I said to her Thou shalt sit solitary for me many days so we got sat down this is
+2:01:36 that rule of tardema you know this is that deep sleep that Slumber thou shall not play the Harlot
+2:01:52 you stop being a harlot you start to uh see a big difference in your life man
+2:02:00 and thou shall not be any man's wife nor will I be thy I ain't gonna be with you and you you ain't gonna belong to nobody
+2:02:08 else either you're going to sit solitary for many days for the children of Israel shall
+2:02:15 sit solitary many days without the king
+2:02:22 without your king queen Prince nothing man none of your
+2:02:30 Priestly pillars ephods Taffy
+2:02:37 sacrifices oh I don't care about your vain sacrifices afterwards
+2:02:45 when you finally ktc shall the children of Israel return manager and seek a why right
+2:02:54 you don't get to Hawaii by seeking David you get to David by seeking Hawaii this is the exact opposite of Christianity
+2:03:02 go to go through the sun to get to the father you don't know the father unless you know the son hell no that's blasphemy you got to know the father and
+2:03:11 mother directly AMA is who they call wisdom and that's a nester right and wisdom is to conquer a fortune my night
+2:03:20 right Proverbs 8 Proverbs eight she says power is mine I am
+2:03:27 understanding you want understanding you got to go through the father
+2:03:34 and he will give you Mama as a gift mama is a gift that ABBA gives you he
+2:03:43 doesn't just give you our mind and let Mama rock with you if those are your parents your father ain't gonna let Mama
+2:03:49 spoil you if you're out of code you can't be spoiled by mama I mean she she might try to hook you up but she can't really pop off if you ain't
+2:03:58 listening to the law of the house and probably she say that these are my laws you got to listen to my laws these
+2:04:07 are my ways everything I say is excellent everything I say is righteous Mama speak for herself man
+2:04:15 you got to seek the Creator first that's the order not the other way
+2:04:22 around like JC Christianity and these Christian like camps you gotta seek the Creator first
+2:04:31 directly you got a problem with us saying that you are a hijacking you in hijack City and you're in the mind about you Sign in
+2:04:38 if you think you're gonna go through any other way any other means to get to your Source your power your breath your
+2:04:46 security Your Existence to exist you got to go through a hijack you can't just breathe
+2:04:56 but Adam got that breath directly you can't just breathe wow
+2:05:04 you Brave my nugget you take that breath you're getting cold you seek Hawa directly
+2:05:12 then you start popping off and you press to John investigation because now you are looking for the game right because you've been a long time
+2:05:24 and then you realize oh this Con it's calm forever I'm supposed to seek David
+2:05:31 and the end of days after I ktc cause to see the Creator is to seek the
+2:05:39 code to keep the code to keep the Commandments is to meditate on not killing not stealing and not be no Harley
+2:05:48 no bringing each other down with this false witnessing man no setting each other up
+2:05:55 with this Harley tree with his covetous with his vanity with this adultery with
+2:06:02 his not honoring lack of Honor for your frame and your shaper this is what gets you here but you're gonna return one day my Naga
+
+## Chapter 29: Scholarly studies on Prester John (2:06:11)
+2:06:11 this is a Hosea right today this is uh
+2:06:18 Joshua Jose is another name for Joshua another way to say Joshua right so hey there's a
+2:06:27 reason why Josh was popping off on David there's a reason why even in the qumran tax there's a whole text in the uh you know
+2:06:36 qumran Scrolls or Dead Sea Dead Sea Scrolls called the Prophecies of Joshua where he's talking about David returning
+2:06:43 and here you got this Joshua this Jose here talking about David what being seeked
+2:06:51 sought after you are returning and encode with the Creator you seek David
+2:06:57 and you come trembling until why to JC no to owa to Muhammad no to the Creator
+2:07:07 the Creator man and his goodness which is what everything
+2:07:14 his land is good his frequency the animals
+2:07:22 the food the plants the garden is good
+2:07:29 you'll be humbled to come to Hawaii and enjoy that goodness in the end of days once you get back in cold
+2:07:38 unless you are no longer solitary without a kid once you return
+2:07:52 feels good to retire with you manager not against you
+2:07:59 I'm returning with you when I let's get a little more
+2:08:05 for this man let's go to as promised press the John Legend and
+2:08:13 his sources man he's looking at the intro right quick for a belly flop as we like to do
+2:08:23 compiled by Keegan Brewer man let's go
+2:08:39 start with some really interesting stuff man when you just take the time to read the fine praying of the intros you know the mystery or the stories of the
+2:08:48 mysterious Oriental leader press the child so you know we're talking farries a world of land teaming with Marvels it
+2:08:55 might come to the aid of Christians in the Levi held an intense grip on the medieval mind man this was a big deal King Sign in David
+2:09:03 is a big deal he's a big deal in the script in the Bible but he's a big deal on the Earth
+2:09:11 it has received much scholarly attention this is not just drop Nation this has been given much scholarly attention but
+2:09:21 never before have the sources been collected and coherently presented to readers this book now brings together fully representative set of sources from
+2:09:29 which we get our knowledge of the legend these texts spanning for the Crusades to the enlightenment or presented in the
+2:09:38 original languages in the English translation
+2:09:56 why is he holding that towel manager that's the time let's go
+
+## Chapter 30: William of Rubruck (2:10:06)
+2:10:06 Ethiopia pretiani red yeah press the job
+2:10:26 I mean this is a high level academius and again just digging on the intro of
+2:10:33 the four the aim of this book is to collate and
+2:10:43 present the major sources for the study of the legend of President John for the medieval texts these are supplied in both the original language usually Latin
+2:10:50 and English translation because they are less material to the usual discussions of President John the modern texts are
+2:10:59 presented only in English most of the translations here are my own two have been reprinted with permission from the copyright holders
+2:11:06 although much of the material presented here has been known in the field of prester John studies for sometime so we
+2:11:14 said what there's an entire field of presser John's studies we just started popping off on President
+2:11:21 John we had we didn't know that there was a president John field of study in high Academia we didn't know that manager we didn't come to the academic
+2:11:30 route being introduced to President John we didn't come through the mysterious uh secret route
+2:11:39 of the people with the secrets and said hey here's some Secrets but Naga we just started popping off we just started popping on
+2:11:47 and then we realized the whole world is looking for President John but no one's acting like they know about President John no one's acting like they heard
+2:11:54 about President but everybody's looking for president the Portuguese are looking for 500 years they're connecting with the Fountain of Youth we're connecting
+2:12:03 with the Tango clay lose Cities of Gold Israel
+2:12:09 Genghis Khan come on Sandman yeah so this is when we really started
+2:12:17 popping off you say yo there's a whole field of presser John studies primary aim has therefore been to make
+2:12:25 this material accessible and to supplement the standard pressure context with less known well material especially
+2:12:32 for the early modern areas so we can better understand the only depressed is Genesis and development but also its
+2:12:38 later evolutions and slow demise wow so in many ways his work is the
+2:12:47 result of Labor is done only by myself and one must always recognize when standing when one is standing on the shoulders of giants the main Rider to
+2:12:56 whom all those who study Pastor John must pay their dues as late 19th century German scholar Frederick
+2:13:05 c-a-r-n-c-k-e so to the hijack they gotta pay their dues to this German Sign in
+2:13:13 Frederick because they got all their studies you know coming out of this German scholar that's crazy right because we just
+2:13:22 started popping off although Sonic himself profited from his predecessors he is generally considered to be the
+2:13:28 founder of the academic study of Preston and we said again we didn't know this
+2:13:36 was an old academic study we didn't know this was a study in high Academia balls we didn't know this was a whole field of
+2:13:44 study we just started popping up so they don't mind us man we just popping off having a good time
+2:13:52 don't mind us man belly fly
+2:13:57 [Music]
+2:14:02 belly flopping man belly flopping I thought of this man okay okay I like this
+2:14:11 it's a good belly flop right here real good butterfly
+2:14:30 it was crazy because uh we got a piece of this last time we got a piece of this but I went a little fast
+2:14:37 and I wanted to slow it down and just see if we can grab anything else out of this particular letter
+2:14:46 I'm gonna take my time to read it for the distance the William of Rue Brook itinerary
+2:14:55 of all the Europeans traveling Travelers who visited the Mongol Court William rubric Who Sat by King Louie the Knight
+2:15:02 of France to Ava to Ava to Evan to evangelize it's about to say
+2:15:09 advantageous to evangelize the models and then 1250 so they trying to convert the Mongols like they trying to convert
+2:15:16 to Indians like the black people right same damn thing the most highly regarded Forest objectivity detailed descriptions
+2:15:25 and anthropological approach to describing the various Asian cultures he came into contact with is the first
+2:15:31 extent writer to openly doubt the famous president job but William did not argue that he never
+2:15:40 existed only that his reputation for power and riches was undeserved so even the hater
+2:15:47 couldn't say he didn't exist gotcha gotcha so jumping into it it says at that time
+2:15:55 when the frames captured Antioch in 1098 a certain man called held the monarchy in those Northern
+2:16:05 parts core c-o-i-r and his own name
+2:16:13 the name of his title which is the same as a diviner or priest indeed they call
+2:16:20 all diviners come for that reason the princes are called Khan because control of the people belongs to them through
+2:16:28 divination for that reason is red in the history of Antioch that the Turks and corcan to the
+2:16:35 king of Antioch for Aid against the Franks indeed all the Turks come from those parts the core was the Kara katai
+2:16:45 right like a tie like Cafe right
+
+## Chapter 31: Genghis Khan and Moab (2:16:53)
+2:16:53 Cara right let's go Kara katai katai is the same as black well car is the same
+2:17:00 as black a tie the name of the race or a pure land or the people of the pure land the black people of the pure land the
+2:17:08 melanated Noggins of the pure land the copper color cons of the amarokan kalelu's promised land India Superior
+2:17:16 okay therefore carcatized the same as black tie and they call them this to differentiate that from the other guitar
+2:17:24 right so we got a piece of this before it's just you know let's see if we missed something here
+2:17:29 [Music]
+2:17:31 so there's some other guitar okay I got the title or using the title these carcatai lived in certain mountains Sign in
+2:17:39 through which I passed and in a certain play between these mountains there are certain stories powerful Shepherds
+2:17:46 a lord of the people called Naaman which wasn't historian Nester ride wisdom Old King renowned for wisdom
+2:17:56 they say Christians stop it all right so when garlic Todd or karkod died the
+2:18:02 destroying race raised himself uh kingship and the historians called
+2:18:12 him King John and they used to say to say 10 times more about him than was the
+2:18:18 truth for in this way the historians will come from those parts made great rumors about nothing so he's just doubting the people
+2:18:27 for this reason they alleged that sartak was Christian and the same of mongooka mangi right
+2:18:36 who we got on that map as well the mangi the mangika
+2:18:47 monk or monkey the Jesus sees unchangeable
+2:18:56 Ka Khan oh man
+2:19:15 monkey see how they put the K key or mangi with a G
+2:19:21 of the KO Khan k-e-u-c-h-a-n or kayuk because they have greater respect for Christians than
+2:19:30 other people so he's saying that they was Christians because they respected Christians more than other people more than other people did because
+2:19:38 nobody really did all right so but in truth they are not Christians in this way the great rumor of King John spread
+2:19:45 body bag right they are not Christians okay okay and when I crossed through his
+2:19:52 fears no one knew anything about him except for a fewness stories and his Fields live qur Khan whose Court brother
+2:20:00 Andreas was attached to and I also crossed through that on my own return there was a certain brother to this
+2:20:09 child by the name of Unk also a powerful Shepherd and he lived beyond the mountains all those karakattai distant
+2:20:16 from his brother by a space of three weeks and he was Lord of a certain Little Village called the Corum and with
+2:20:23 the people under him were called crit c-r-i-t or carry it or merkit
+2:20:30 Market or carry it who were nestorians I but this Lord of
+2:20:38 theirs haven't abandoned the worship of JC followed how do you abandon JC and
+2:20:44 follow Idols when JC is an idol so by abandoning JC you are abandoning
+2:20:51 idolatry by default right keeping priest of Idols with him all whom call upon demons and suicides
+2:21:01 is this true or is it conjunction and are these demons dragons and we're going to talk some dragons right
+2:21:09 so beyond his pastors 9 or 15 days distant where the pastors of the Moises
+2:21:15 Mongoose who were very who were very poor men without leader without faith
+2:21:22 this is that part where Genghis Khan is popping out of morale and I said one
+2:21:28 letter rule Moab what does Genghis Khan got to do with
+2:21:36 mobile I mean Moab so he's very poor man without a literally well Faith with the exception
+2:21:45 of the soothsayers and dividers or the Magi upon whom everyone in those parts were lies and next to them a while were other poor people who were called
+2:21:53 tartars King John died without an heir and his brother Unk was made rich and he himself to be called Khan and his cattle
+2:22:02 and hers were sent to the boundaries of Moab and at that time live gang is a certain work of the mobile and he stole Sign in
+2:22:10 he stole what he could if the unconscious animals in such a measure that the Shepherds complained to their lord um then he brought together an army
+2:22:19 and rolled to the land of mobile complaining that planning of that Genghis and he gang his fled among the
+2:22:26 taughters and hit there then uh having taken plunder from the Moab and from the tartar's turn back
+
+## Chapter 32: Monks and the Golden Horde (2:22:34)
+2:22:34 so then Genghis addressed those Tardis and those moabs saying because we are without a Duke our neighbors overwhelm Us in the Tardis and moabs made him Duke
+2:22:43 and Captain then Gathering an Army in secret he made an attack against the orc
+2:22:48 and defeated him and he Unk fled to Cafe wow
+2:22:56 his daughter was captured there and Genghis gave her to one of his sons as a wife and this is when they popped off
+2:23:05 he'll matriarchy right because the mother of Kublai all these are Daughters of David
+2:23:15 kublai's mom is a thought it's a it's a daughter of Judah Judah Lanai cool blinding genghis's
+2:23:23 children a lot of them that the higher up ones are coming from the sea or from you know
+2:23:31 I'm saying the womb from the mother you know who is the daughter of King David see to David herself
+2:23:41 so the Hebrew line is right there but not just that the Judah line is right there and this is what they're hijacking and this is what Genghis was hijacking
+2:23:49 when he hijacked Ty grew the shishia the all-mag flow the kaleidos American flow
+2:23:55 depress the flow he took the daughters right he gave her to one of his sons as a wife
+2:24:04 and here they go right they went to war right
+2:24:12 let's look at the fine print three of genghis's grandson sartak Conga the golden horde briefly 1256 monkey great
+2:24:21 Khan 1251 got you great guy 12 46 sartak and monkey in particular were
+2:24:28 open-minded towards religious plurality so they were down with the hijack they were down with all religions right they
+2:24:37 were down with all powers but they just weren't bowing down to Christianity they were open to
+2:24:44 everything right so all right uncle is the Mongolian title Hong Kong
+2:24:51 or king or Emperor equivalent of the Chinese wall see how it all connects when Khan means priests in Hebrew and you're the immoral
+2:25:00 kind you're the American right don't they spell American c-a-n they don't call it Khan they call it can
+2:25:08 where they do that Alma where they do that ever my friend what they call it Ken my friend it's a kind my friend it's
+2:25:17 the one the leader in question name Todd grew right we just got that kind of the car it's okara
+2:25:25 mongolic tribe or Great One Tribe of the Nestor tribe of the Old King renowned for
+2:25:34 wisdom that was one of the first groups to be conquered and Incorporated by Genghis Khan
+2:25:41 so Genghis Khan first went at these shashia these Tango first one at these
+2:25:48 almecs first one at these Israelites these seeds of David David kinds he went
+2:25:54 at David first man first groups to be conquered by Genghis
+2:26:07 and we're just starting away to surfing away
+2:26:18 [Music] Sign in
+2:26:25 [Music]
+2:26:36 foreign
+2:26:39 [Music]
+
+## Chapter 33: Dragons as couriers (2:26:49)
+2:26:49 Dragon flow as they are getting word of what's in the land of Preston as we get into the
+2:26:56 mythological we read about flying horses let's go also there's towards the south in that region a certain place a virus
+2:27:05 at which the world ends which is called the cavern of dragons it is long and wide excessively difficult and most
+2:27:13 severe in severity and difficult with the deepness and depth that is most deep and most Cavalry and full of secret
+2:27:21 places indeed in this place they were infinite thousands of terrible dragons
+2:27:31 talking Antarctica both Tarzan which the residents of those surrounding provinces gar with the greatest diligence less any Wizards from
+2:27:40 India or elsewhere are able to steal one of those dragons for in fact the princes of the Indians are accustomed to have
+2:27:49 dragons at weddings and at other Banquets of theirs and without dragons they do not consider the banquet to be
+2:27:57 complete and just as cattle and mule herders are accustomed to humble and humanize the horses Young
+2:28:04 we took the flying horses huh to teach them tame them call them their own names to place brittle and saddle on them to
+2:28:13 ride them to ride them I said to ride them Nehemiah too to ride them
+2:28:21 anywhere they wish so too these men have custody and command of the dragons and
+2:28:28 the dragon commanders humble the same Dragons by their incantations to Magic
+2:28:35 [Music]
+2:28:38 humanized and teach them subdue them call them by their own names Place brittle and saddle on these dragons
+2:28:49 and ride them and ride them wherever and wherever they wish man they riding dragons in Atlanta President John this is how they're getting everywhere you're
+2:28:58 dead This Is How They visited all these kingdoms this is how everybody gets the memo everybody gets to know of what's happening in Atlanta press the
+2:29:07 child this is how the Preston knows what's happening everywhere every year these Dragon people release to our
+2:29:15 magnificence for tribute 100 men Dragon Masters and 100 dragons humanized in this way which are likely cows amongst
+2:29:24 these men or which are like cows amongst men so the dragons are like cows amongst these nagas and when these nagas play
+2:29:33 with them admirably by Leading them here and there by the head and tail the dragons are like dogs
+2:29:43 truly these men with their dragons are couriers when it pleases our clemency Desiring to know all the news
+2:29:51 all the news from every part we send them with those dragons flying through the air through every climate of the
+2:30:02 world including an article box
+2:30:13 dragons dragons everywhere and the land of the press
+2:30:23 oh then we uh yeah I thought we pulled up another book
+2:30:33 about so they said they had to protect their dragons why unless any Wizards from
+2:30:41 India and trying to hijack the true cops right and I said can we find any more evidence Sign in
+2:30:50 of the Dragons being hijacked by these Wizards in India or we're just talking about the Moors
+2:31:04 the Romani but you know they're hijacking the Roman they're hijacking everybody we're
+2:31:11 talking gypsies or we're talking Egypt see we're talking President John and this uh
+2:31:19 land of these gypsies right so
+2:31:28 let's get it let's get it let's get it
+2:31:40 thank you all right so page nine of the PDF go hey pull up all these links man let's get it
+2:31:48 get in the driving Library let's get it their expectations no doubt had some specific relationship with scripture
+2:31:57 example Matthew 2 1-12 and the Bible describes the arrival of wise men from the East uh oh
+2:32:04 back to the wise man and that story is right put it together there is an interesting paragraph written in the 13th century back in the
+
+## Chapter 34: Dragons and intellect (2:32:13)
+2:32:13 1200s right when President John Genghis Khan let's go by the English philosopher scholar Roger Bacon we just read part of
+2:32:21 that letter too about some exotic strangers in Western Europe called Ethiopians quote unquote
+2:32:29 now what is being called Ethiopia in Western Europe and Spain
+2:32:37 in in Italy no and what are they doing it says the reptile
+2:32:45 that the Ethiopians eat is the Dragon not any Ethiopians these specific
+2:32:53 hijacked in Western Europe so more and more I'm sorry I get a little upset when I
+2:33:01 hear about them eating our dragons man cause they don't they don't deserve to be called Ethiopians you know what I'm saying
+2:33:08 Ethiopians mean you got that fire you fire look these these hijacks ain't got that real flag they ain't got that real firing
+2:33:16 order they're eating the dragon to get that far hijack cars every kind ain't no real car
+2:33:25 the reptiled at these hijacked Moors and Spain
+2:33:32 or eating is the Dragon for it is well known that wise Ethiopians have come to
+2:33:38 Italy and Spain in France and England and those countries of the Christians
+2:33:45 where there are good flying dragons and that by occult Arts which they possessed they drive the dragons out of their
+2:33:54 caves and they have an art of preparing their flesh and they partake of it against
+2:34:01 accidents of old age and prolong their lives and make their intellect subtle Beyond
+2:34:09 estimation they get wiser right we got natural wisdom right we are who they're calling nesters right
+2:34:18 we got the wisdom we got our mind they got to get it by eating our dragons and this is from Opus Mages and 12 66.
+2:34:31 it is not necessary to speculate here that these so-called Ethiopians were in fact Egypt season what is Egypt Seas
+2:34:39 Egypts have to do with the Psalms 83 Confederacy where they are Confederate against you
+2:34:47 so your tribe of Israel is no longer a remembrance how did they get so smart
+2:34:55 how they get so intellectual so subtle Beyond estimation they are eating you
+2:35:04 melanin right yeah melon is worth how much
+2:35:12 what is it 40 million something crazy for a whole body a whole body Sign in
+2:35:20 you're walking around with millions of dollars of melanin on you man you don't need that chain
+2:35:28 they are getting intellectual by eating us
+2:35:36 because we are the track the fire the water The Ether we are the
+2:35:44 elements are we not we are you know the children of Amma Abba with that natural wisdom
+2:35:53 we are the head not to tell when we keep the cold when we listen to AMA Abba when we're in order
+2:36:02 when we're not they're eating our dragons and they're eating us and they're getting younger prolong their lives
+2:36:11 we had the Fountain of Youth now they have us ain't that some we at the water to make us you know
+2:36:19 young as long as we wanted to be they eat us to make them younger and smarter and all that right
+2:36:27 and that's something make this up man remember that um
+2:36:38 oh yeah that that second Baruch was the second Baruch 73.
+2:36:52 72 or 73 what was it 50.
+2:36:56 I'm gonna go 73 right now Let's Go Crazy Let's Go Crazy
+2:37:03 I said let's go crazy for the dismount
+2:37:11 yeah man we barely fly look at hey look at us man all this stuff to remember we still remember
+2:37:19 a few things man second Baruch 73 so we got impressive John Legend his sources out the press to John Letter
+2:37:27 itself that they are good dragons in the land of Preston that they fly that they got Dragon Masters they play with the dragons the dragons
+2:37:36 are like dogs when they play with them you know these are Dragon cars right then we got what we just got get up saying with this
+2:37:45 you know whole flow of uh you know how they say
+2:38:00 let's get it over here there we go
+2:38:09 all right with them eating the dragon so we got dragons that are being protected first we got dragons being protected
+2:38:18 and the land of the Pressed so two of these men who have custody and command of the Dragons the dragon
+2:38:26 commanders humble them right now they gotta they gotta guard these dragons from the wood
+2:38:34 indeed in this place there are infinite thousands of dragons which resides in those surrounding provinces
+2:38:41 which residents of those surrounding provinces guard with the greatest diligence less any Wizards from India or elsewhere
+2:38:49 able to steal one of those dragons right it what happens when they steal the dragons they eat these dragons
+
+## Chapter 35: The prophecy of peace (2:38:59)
+2:38:59 using their magic and they get younger and all that
+2:39:08 these Ethiopians and Western Europe
+2:39:14 mother sucking eye checks the Dragon
+2:39:21 is giving them more life cause the Dragon is the vessel where that ruach is
+2:39:28 contained according to Alchemy and the dragon means to see clearly and they begin to see clear and they have
+2:39:35 intellects subtle beyond all estimations suddenly
+2:39:41 [Music] Sign in
+2:39:42 we're being told in second Brook 73 that's everything's gonna work itself out when
+2:39:49 it comes to our dragons again they're eating them we tried to guard them but we can't guard the dragons if we don't guard the gold if we don't
+2:39:56 guard the code manager we lose everything but when we keep the code we gain everything
+2:40:03 a wise fullness right Psalm 24 who was fullness of everything
+2:40:10 is Hawaii and it's fullness on the Earth and it will happen after he has brought
+2:40:17 down everything which is in the world and has sat down in Eternal Shalom on
+2:40:25 the throne of the Kingdom and then Joy will be revealed and rest will appear
+2:40:34 and then health will descend and do and illness will vanish and fear and tribulation and lamentation will pass
+2:40:42 away from among men and joy will Encompass the Earth and nobody will again die untimely
+2:40:52 nor will any adversity take place suddenly unjust judgment and condemnations and contentions
+2:41:00 revenge is blood passion Zeal hey and all such things will go into condemnation since they will be up
+2:41:09 rooted for these are the things that have filled this Earth with evils and because of them
+2:41:17 life of men came and yet greater confusion what happened my Naga why are you so confused
+2:41:25 how the car gets so confused for these are the things that I felt the
+2:41:33 Earth with evils unjust judgment unjust judgment
+2:41:40 bearing false witness on a night condemnations contentions
+2:41:47 more and more war right revenge is blood Passions gang gang on gang violence right brother
+2:41:55 on brother right Zeal hate and all such things man these are the
+2:42:01 evils and because of them life of you my Naga is in Greater confusion
+2:42:09 verse 6 and the wild beast will come from the wood and serve a man
+2:42:16 and those dragons the ASP and the dragons I said the dragons will come out of their holes
+2:42:24 to subject themselves to a child they're not gonna be coming out being eaten no more like they were just
+2:42:31 talking about over here man oh yeah good fine dragons and by occult
+2:42:38 Arts they drive the dragons out of their caves out of their holes and prepare their flesh
+2:42:47 nah they ain't gonna come out the caves to be eaten no more these dragons will come out of their holes to subject or to submit themselves
+2:42:56 to the children of Israel what other children we talk about code keeping nagas
+2:43:04 and women would no longer have pay when they bear their children alive why right Aqua nor will they be tormented when
+2:43:13 they yield the fruits of their womb this is Paradise Aquas when the dragons subject themselves
+2:43:23 to a child hello
+2:43:31 [Music]
+2:43:34 praise our creator forever
+2:43:38 [Music]
+2:43:41 foreign Sign in
+2:43:43 [Music]
+2:43:54 you seeking the Creator you return
+2:43:57 [Music]
+2:43:58 you're on the President John investigation you seeking King David before this we didn't even know what it meant to seek
+2:44:06 the Creator that means your return
+2:44:13 that means you ktc we didn't know what it meant to search for David man until we realized David is
+2:44:21 depressed and the prester is that we now we can be humble
+2:44:29 and enjoy the goodness of Hawaii cause the end of days is the beginning
+2:44:35 the beginning of forever one Shepherd forever
+2:44:43 to the entire con Dynasty keep rocking it man and know that
+2:44:52 yeah it's mhoe for us
+2:44:56 [Music]
+2:44:58 the sky is the farmer man farmer man it's the work the handiwork of the world
+2:45:06 and the water man for making us so solid around here my Take the Wheel
+2:45:15 belong to the cars man for letting me know what this investigation means to you
+2:45:22 my bro dragon car I appreciate so much you know what I'm saying
+2:45:30 of what you've been able to express and what is meant to you
+2:45:39 up to cob fat what it do he said what it do wash fry it's a beautiful flow
+2:45:48 of the pure water Hosea 305. man we're just right there car we will see our car while I was learning about Hawaii and
+2:45:56 con David I found myself to it starts to pop like like popping my
+2:46:05 uh something like that like popcorn pop it like popcorn in my mouth I think it's been popping like popcorn okay hello
+2:46:15 hey shallow while I'm to the car man this is beautiful
+2:46:17 [Music]
+2:46:19 we gonna get our granddaddy water bag right yourself we're gonna get that granddaddy water back right car
+2:46:28 and we out of here baby to water to the cause forever man we're gonna we're gonna bump some tribe of music as we
+2:46:35 take this Victory lap because we earned it earned the vibration you came here for the vibration right not the
+2:46:43 information the vibration alive
+2:46:53 [Music]
+2:47:04 thank you
+2:47:07 [Music]
+2:47:15 [Music]
+
+## Chapter 36: Final thoughts (2:47:18)
+2:47:18 marks yes
+2:47:22 [Music]
+2:47:40 [Music] Sign in
+2:47:55 [Music]
+2:48:00 real thanks
+2:48:07 [Music]
+2:48:13 [Music]
+--- END OF TRANSCRIPT (PARTIAL — tail pending) ---
+2:48:30 [Applause]
+2:48:31 [Music]
+2:48:41 you told me again
+2:48:46 [Music]
+2:48:55 [Music]
+2:49:00 foreign
+2:49:21 [Music]
+2:49:31 [Music]
+2:49:34 impossible
+2:49:53 understand policy is hardest with them stains of
+2:50:05 drop Nation we just getting started hey love to call fat man hey
+2:50:13 the water I know call me Hano we on Preston 111 now
+2:50:19 uh we on 112 man and this is a drop that keeps on dropping and the water that
+2:50:28 keeps on flowing because the investigation around here boss the investigation
+2:50:37 continues The Waterford surfing away with me I'm surfing away with you the water for your energy for your patience
+2:50:45 for your support and I'm sad I mean just for your steady inspiration
+2:50:51 you know for every bit of you know you pushing and sharing the information and sharing the vibration and building up
+2:51:00 the Noggins around you that's what we're doing it for everything you're building man it's for a while everything we building this for a while and they've
+2:51:08 never seen none like this before but not has never been an investigation like this it's never been these nuggets popping
+2:51:16 off across the plane you know I'm saying talking about Allah and tribe enough never
+2:51:24 in no recent history since kale looks man so we back we hear the original
+2:51:30 nagas the America nagas stay up Suda choose up
+--- END OF TRANSCRIPT ---
