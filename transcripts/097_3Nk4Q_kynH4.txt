@@ -2,12 +2,1264 @@ n: 97
 title: Prester John #95 | "The Mad Arab" & Moorish Book of Dragon Spells, Simon NECRONICON | Arctic Treaty
 video_id: 3Nk4Q_kynH4
 url: https://www.youtube.com/watch?v=3Nk4Q_kynH4
-duration_seconds: 9090
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 9089 (2:31:29)
+published: 2022-06-16
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 5898
+likes_at_capture: 347
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-12-01 01:40-01:49 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 1111 (verified by count from the saved panel PDF + verified tail read: 1090 from PDF, 21 appended from tail)
+first_segment: 0:03
+last_segment: 2:31:25
+fetched_date: 2026-12-01
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/097_3Nk4Q_kynH4.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space. Tail (after the PDF cutoff at 2:28:34) from the live panel read in the same browser run (analysis/tails/097_tail.json), overlap-verified against the PDF.
+- This report's first-3/last are PLAIN blocks: the first segment is PDF-sourced (the panel print is the source) and was checked against the report's first-3 block; the last segment was verified against the report's tail block.
+- Report format for this batch: numbered chapter lists ("N. Title — time"), plain-line tail blocks, no separate overlap anchors; corroboration is from in-range tail segments where the PDF overlaps the tail (>=5 EXACT), and from the report tail block + first-3/last check where it does not.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button was ignored for this batch per the assignment, so no CC-button reading is established — the "Show transcript" panel is the source of truth.
+- Repairs (9): token-only strip 16:02; Variant-A split 27:50/27:52; token-only strip 40:28; chapter-mangled restore ch24 'Noble Drew Ali' (58:42) from 58:32 line; chapter-mangled restore ch58 'Dragon fire' (2:22:57) from 2:22:48 line; heading Sign-in strip ch3; heading Sign-in strip ch19; heading Sign-in strip ch22; heading Sign-in strip ch31.
+- 'Sign in' bleed: 31 segment(s) contain the trailing "Sign in" UI token (page-chrome bleed, same class as the 1755 counted across #001–#095); flagged, NOT bulk-stripped — cleanup pass is ledger item pj-signin-bleed.
+- TRUNC-tail-fuller: the printed PDF cut these lines short; the tail's fuller text replaces the truncated built text:
+  - 2:28:34: "leona abbott says i'm not playing i'm watching this show on slow-mo i'm watching this oh so my sister's watching this chopped and screwed you want that"
+- TAIL-REGION CHAPTER: ch60 'Final thoughts' starts at 2:31:10 (exact Chapters-tab time from the report), beyond the PDF cutoff at 2:28:34; the heading is inserted from the report before the first segment under it (2:31:17). The heading itself is NOT PDF-corroborated.
+- CHAPTERS: chapter times in the report are Chapters-tab-style times (auto-generated per the report); this file's times are first-segment-derived (0-30s after the report times, as elsewhere). Two chapter headings were restored from chapter-mangled lines (ch24/ch58); their times are the first segment after each heading. Four headings were cleaned of trailing 'Sign in' bleed (ch3/ch19/ch22/ch31).
+- DUPLICATE TITLE: 'Ancient ones' is both ch30 (1:17:23) and ch49 (2:00:29); both are in the file, compared by number.
+- DURATION: the stub said 9090s; the report player duration is 2:31:29 = 9089s, consistent with the last tail segment at 2:31:25. The report duration governs. Published Jun 16, 2022 (Premiered Jun 16, 2022).
+- TAIL: 9 in-range segments (2:27:29–2:28:34) corroborate the tail; 21 tail segments appended after the PDF cutoff at 2:28:34.
+
+## Chapter 1: Introduction to mapping (0:03)
+0:03 i know it might be hard to imagine yourself connected to all these other lands
+0:11 across the plain you are connected
+0:20 to all these lands across the planet david rumsey map
+0:31 you know gives us a lot of drop tara more land
+
+## Chapter 2: Atlantis and seaways (0:39)
+0:39 and they got their images on everything but don't get it twisted
+0:46 you know how they do you know how they do man
+0:55 yeah i don't know man levante huh
+1:03 hey so we're talking about australia's or antarctica man i know
+1:11 you used to cali you know detroit and wisconsin san diego arkansas
+1:21 canada and in the uk fighting all these wars more and more
+1:28 they're married they're mooring past the azores
+1:37 all this is atlantis the spots that's left
+
+## Chapter 3: Mapping the old world (1:51)
+1:51 i don't know i mean this is why we're doing a research but they were trying to lock up the
+1:58 seaways for a minute this mar del norte and i mean look they finally got out of here right they
+2:06 got out of here this was their great sea slit right through the pillars of
+2:13 hercules through the straits of gibraltar
+2:26 just as confident you can be that all these place names in spain
+2:32 aragon and castillo and all this is real why not right
+2:40 africa or barbaria yeah
+2:48 barbaria or morocco you know the barber the barber
+2:59 just as you can you know be as confident in your negri negra you know
+3:07 [Music]
+3:12 i mean where would nigeria be uh yeah man
+
+## Chapter 4: Antarctica and the wall (3:24)
+3:24 but you know all this is supposed to be real spill right so just as you are confident and all this real stillness
+3:32 you got to be confident in all this realness terra vista and this is a this is that land you see when you see
+3:39 those uh you know maps of the reflection of the moon and you know how it's reflecting
+3:47 all these extra lands you know this is terrorist this is all that extra land that the moon is reflecting oh we ran right into
+3:55 the grand prix hey would it do press the time going to talk about you man while they put you
+4:02 with one eye you know all them like because to the muslim
+4:09 in the quran they have a dijon you know there's this one-eyed monster they try to make but
+4:18 they're just trying to refer to the preston that they have to pay tribute to that's their deja that's king david man he's the anti
+4:27 their christ their anti their anointing is holding down all these lands across
+4:34 the plain where they got animals popping off and everything and this is supposed to be antarctica
+4:42 man so what y'all think when these presidents go and they have to be confirmed outside the walls
+4:51 i mean are these people that are holding down stretches of land outside the walls conquered
+5:00 colonizing they got different animals different species and they got gateways to get out
+5:09 but now we're just thinking about that ice wall right more australia
+
+## Chapter 5: Flat earth and navigation (5:18)
+5:18 [Music]
+5:20 gil shiato something like that but monaga australia means southerly right and then on the
+5:28 so-called flat earth orientation and anything that's going outward is going in the southerly direction anything that's going anywhere
+5:36 towards that northern you know magnetic pole where the center is the north the center is the north outside of that
+5:45 is the south going going outward is south you know what i'm saying going clockwise and counterclockwise
+5:53 would be east and west clockwise and counterclockwise and that's orientation uh you know i'm saying in the ether you
+6:02 know i'm saying on the maps uh up down left right right so you know when it says australia they're Sign in
+6:09 just talking about south man and glaciato they're talking about glaciers i don't know i don't know but you know
+6:17 i'm just saying man there's so much more land this don't fit on your ball right
+6:24 your ball consists of just these known lands that you think you know and you still don't know these lands you still don't know these
+6:32 waters we still get in the drive in real time man we still tuning in in real time
+6:40 so don't act like we know what we don't know we don't know we literally don't know but
+6:48 what it looked like for sure is that there are more worlds you know i mean
+6:55 and even beyond these worlds there are more worlds man you know meditate on this man
+7:02 i'm gonna do a nice little tour of this man to these beautiful flutes
+7:10 surfing away with you hey welcome to the 95th installment of the presta john investigation
+
+## Chapter 6: Prester John investigation (7:18)
+7:18 and we pushed it hard man and i'm gonna get caught up with a lot of things i got naga's ordering packs presta packs and
+7:25 and super bundles and you know reconstruction packs in my pack so i'm gonna make sure we get all these out this week and you know just get as much
+7:33 as done you know get get back to my noggins that's been giving you know back to the tribe and i appreciate y'all man the water for your patience all these
+7:41 emails i gotta catch up to i got y'all but i've been going hard because i gotta go you know all the way in man you know
+7:48 what i'm saying like we gotta hit this press the 100 you know what i'm saying i love the five eyes by so
+7:56 we on a man hey out to the tribe the water father supported hey how have you been giving us man so
+8:04 hey we surfing the wave in real time man we in battle time so imagine your ancestors man you know
+8:14 these extra lands this extra tar that they knew you know that we for some reason
+
+## Chapter 7: Dragon maps and gateways (8:21)
+8:21 have lost all memory of
+8:33 [Music]
+8:40 uh
+8:44 [Music]
+8:55 uh
+9:01 [Music]
+9:11 fuego
+9:13 [Music]
+10:02 so as far as all this stuff seems it's really close you know especially when you got dragons or if you got a boat
+10:10 you got your dragons popping like the press to do and you know that are you know really uh all over the place and you know some have talked about this
+10:19 being what they call tiamat or the great dragon you know like the or uh boreal or something like that you
+10:26 know the snake eating his tail this whole flow this whole outer spine or wall
+10:33 is a dragon something say man go on our ig man they talking about a dragon head they're finding right around like huge Sign in dragon
+10:42 head around this you know area i know i think it's uh around this
+10:49 area where antarctica or australia's is pretty much touching argentina or uh chile you know all that
+10:58 we're looking for the san diego river yeah i mean we're never taking our foot off of that uh that search
+11:07 um some say it's where asia meets antarctica so are they talking about this asia here you know this is a
+11:16 meeting spot you know we're talking about you know in asia around here but
+11:24 you know where does it meet antarctica we gotta go you know searching around it's really one area
+11:32 uh most of these maps that you can literally walk to antarctica you know what i'm saying
+11:40 um there's other areas you know like the tip of africa here south africa but
+11:48 you know was this heavily guarded you know we know they got their antarctic treaty to
+11:55 guard us or to you know to to keep us away but hawaii got his own system you know in
+12:02 place to go you know guard against sacred and secret areas you know i'm saying so they got all these so-called monsters
+12:10 and sea monsters and could they get past it you know i don't know apparently they got past a few places
+12:20 yeah i mean this is crazy right because now you got the ant
+
+## Chapter 8: The Antarctic Treaty (12:29)
+12:29 arctic uh treaty 1957.
+12:42 so these bronies came and they said man look here man boss hey ain't nothing to see here boss and
+12:50 we got to make sure that they don't see right so i know it looks like we're at war but let's all come together
+12:58 to guard what matters most the wall let's all come together to guard
+13:07 the wall i mean not to guard the wall for our behalf or on our behalf you know
+13:16 to guard the wall uh on their behalf you know they need to they have to seize the perimeter you know when the po-po they on the move and
+13:24 they're trying to clamp down on the area whatever they got to seize the perimeter set up a perimeter first thing they do is set up a
+13:32 perimeter i give you a perimeter antarctic treaty antarctic treaty was signed in washington
+13:40 on the 1st of december 1959 1959
+13:50 by the 12 countries whose scientists have been active in and around that artifact during the international
+13:58 geophysical war what geophysical war 1957 so they coming out of uh
+
+## Chapter 9: More worlds beyond (14:07)
+14:07 the ice age now you know they're like yo this stuff is going to be melting we're starting to see some things we haven't seen
+14:16 whoa there's more land i mean go get that admiral burr interview talking about finding another piece of land the size of america past the
+14:24 known pole points go get that if i'm a dog and any world be on a pole showing the naval expeditions in these 50s and
+14:33 60s and all that and before the 20s and 30s finding thousands thousands of miles
+14:41 more land that then you could fit in your ball they say well africa is the biggest africa
+14:48 that ain't bigger than what we've seen in this antarctic man you know what i'm saying is africa bigger than this terra vistaSign in
+14:56 man huh is africa bigger than uh all this terra
+15:04 vista is africa bigger than all this terra vista that the press is home now over
+15:11 here but not get they're just showing you a
+15:20 a snippet if they showed you everything it's going to keep going and keep going and keep going and keep going and keep
+15:27 going so with the presses holding down this is just a snippet it's just a representation you know what i'm saying with these
+15:35 other jabronis are out here you know hijacking you know what i'm saying it's just more worlds are these you know
+15:42 [Music]
+15:44 some of the custodians that you know love to dizzle fitty we were reading about these custodians you know i'm saying some flat drops so
+15:52 i'm not gonna get too flat drop heavy but i want to show you that it all correlates you know all this stuff comes together
+16:02 a lot of these names you know you never heard about like they're mystical names and of course i think they're iconic classic they're putting their
+16:10 images on all these people you know i'm saying this could be a brother like we you know come on now you know what i'm saying but
+16:18 they can't show they can't show a picture of a bunch of nagas you know what i'm saying they can't show you dominating like that
+16:26 they're going to give you the press to because they have to they have to they have to admit that this is a knock right they have to admit he's an ethiopian and all this
+16:35 stuff like that see ethiopia but which one
+16:38 [Music]
+16:42 man i wish i could speak with his latin sup man i don't know man
+16:51 somebody let me know if you can translate this man i want to know what that said and all this man like they saying a lot i know they saying a
+17:00 lot i know they saying a lot man they saying a whole lot over here man
+17:09 i think i see dragon somewhere but yeah you know so they can't they can't say all these are nagas
+17:20 but we know it's more and more wool so they're gonna give you they're gonna give you their images they're gonna give you a big loader
+17:28 there you know i mean we got to we got to decipher imagine them giving you a bunch of
+
+## Chapter 10: Melanated ancestors (17:37)
+17:37 melanated noggins outside here you that's going to blow the whole cap off for everything man because these was even not
+17:45 even these was not i don't know who this is man this is kind of a creeper out here man a little
+17:53 creeper but i don't know what's going on man some creepy people are on this map then you got the middle
+18:02 right the north pole even admiral bird said there's more land here all this is land and it ain't no cap on
+18:08 it either man this is not ice this is land where x marks the spot
+18:18 so i'm not gonna get too flat drive heavy but this is super heavy wait five eyes done told us this
+18:27 super heavy way yeah man so imagine
+18:35 your ancestors connecting to all these lands man don't get you know caught up in Sign in
+18:43 taking that you just from here okay no offense to
+18:51 our ah ma and this particular part of ahmad's body we love it
+18:56 but to tell all these noggins over here that they just come from here
+19:04 and can't come from here or here is absolutely asinine you should be ashamed of yourselves man
+19:12 you should think bigger of yourselves man that you're not just spiraling out of one spot on ahmad it says
+19:22 it's multiple creation stories the nagas over here say they come from over here but now you got to make
+19:29 these people over here somebody else so that they don't say they come from over here the so-called indian today ain't gonna say they from africa
+19:38 but you're the real ending in india superior but not right
+
+## Chapter 11: South American connections (19:44)
+19:44 i mean you're holding down any uh you're holding down the antioxidant
+20:03 you're holding this down man you holding it up this is america
+20:12 [Music]
+20:13 hey we just talk about america man you know we love our map drop david
+20:22 rumsey man this is a this is a banger you know what i'm saying and we got so much and you know we don't
+20:30 we don't take our time with enough of these maps man but you see how amazing it is i mean what's
+20:38 that's annie uh uh hold up my orientation south america north man okay and yeah right
+20:47 what's this what hawaii like what's going on over here man
+20:54 it's over here boss can say
+21:01 can you say i heard about this can't say monkey okay that's that that's annie uh huh so they be talking
+21:10 about annie on the map annie okay
+21:20 where's the sandman yeah so as you see man objects in the mirror
+21:29 might be closer than what they appear and you know we impressed her 95 man so you know we can definitely
+21:37 take our time and enjoy we got china khanna connected through the anion
+21:46 what's over here man y'all let me know man this is
+21:53 just more terror more why can't nagas come from over here man all right man so
+22:02 just imagine yourself connected fully connected fully connected we talk antarctica
+22:11 we're talking about the full connection the horizontal the southerly right the australians
+22:18 the phoenician right phoenicia so we just saw that perspective you know
+22:28 now we can zoom in on that perspective and say whoa
+22:31 [Music]
+22:33 and you know this is a different type of you know the the proportions are way different africa here is way smaller than what
+22:42 they're trying to give you show you a proportion you know or you know however much more land it is it
+22:49 makes this bus this stuff looks small you know i'm saying this stuff looks minute when you really start to pad out even more Sign in you know
+22:58 to tarazant so why couldn't our people be in antarctica you know i say all that to say
+
+## Chapter 12: Treaty of peace implications (23:07)
+23:07 the spell and the brainwash will keep having you push out the idea of your people being in at arc popping off
+23:16 and we trying to get you you know back in the flow you know back in the realization that you've been popping off and
+23:23 this is not by accident that it says holy land here that is connected to the vortex that's right here you know near this
+23:32 chile argentina south america connection because this is the spot the only spot that you can damn their walk to okay right so
+23:41 it makes sense that our people you know our prestas our our shebas and khalifas
+23:48 have connectivity from peru you know i mean where you can just take a river straight through you know all the way to the southerly
+23:57 direction it's the same boat you would take to get from here to here you can take from get to here to here man you're not going extra far to get to
+24:04 antarctica that's not extra far you know you're you're just cutting through south america right
+24:12 it's not extra far so our people being set up so the fact that it's all ice now we really got to focus on this magic man
+24:21 this spell we've been saying for a long time is this just a spell like a matrix do we got naga still
+24:28 popping off you know is it just you know i mean you know what's going on with this treaty that's defending
+24:36 you know uh against us you know what i'm saying this is defense for them this is defense on
+24:43 their behalf this treaty antarctic treaty signed in washington
+24:51 december 1st 1950 nine by 12 countries whose scientists have been active in and around antarctica during the
+24:59 international geophysical year 1957-58 it entered into force in 1961 and has
+25:07 been acceded to by many other nations the total number of parties to the treaty is now
+25:15 54. so it started with 12 main countries including you know this one you know or not even countries man you can't even
+25:23 give them country corporations you know how everyone call it um you know colonizing corporations custodian corporations
+25:32 landlords you know that you know you know what i'm talking about hijacked and it started with 12 now it's 54 and their alliance
+
+## Chapter 13: Historical wars as colonizing (25:41)
+25:41 we talk about treaties like treaties of fort wayne or treaty of peace and friendship the treaty of antarctic antarctic treaty goes right
+25:49 hand in hand with all this stuff because this is after they finally got a hold
+25:57 you know on the more and more war you know they they finally felt confident right
+26:05 because they've been a war 93 of the time right starting you know of course well before
+26:13 this but this is a a new checkpoint because we was already fighting before this you know what i'm saying so they're just picking it up here for this
+26:21 corporation so they can tally up for this corporation okay they put they plan their flag
+26:28 on all these nuggets see you see all these this is bodies this is not a mountain these are bodies these are bodies all right so
+26:38 by the time they get to the 50s man they didn't through the banana wars man the mexican philippines which we got Sign in
+26:46 are all our people all our nagas philippine philippines right so now they're expanding to these other islands
+26:55 you know they don't took down kamehameha hawaii all that the philippines they
+27:02 hijack and offer they get to that cold war situation right and during the cold war still philippine war so
+27:11 the cold war is still philippine war and that leads into the korea vietnam you see how this is happening world war ii where's this taking place
+27:19 for real for real this is still indian wars because they're just coming out of indian wars they're still fighting banana wars no major wars means that
+27:27 they're just working on some treaties world war ii is the same as the banana
+27:34 wars man which is the same as the indian wars mexican wars
+27:42 seminole creek chicago
+27:50 [Music]
+27:52 shooting star dragon same dragon wars is what they bomb in
+27:59 world war one world war two they still bombing dragons they dropping nukes they're bombing dragons nagasaki naga sake man they bombing
+28:09 dragons man vietnam look at all this now we see what it's really about this has to be about they have
+
+## Chapter 14: Cold War and Antarctica (28:17)
+28:17 what they switch up their enemies and say okay cool now we're gonna have these new enemies now these are have to be about the nagas and the fit in in
+28:25 vietnam man you know all these islands all these asians
+28:32 they're just colonizing then they say what let's go to the middle east let's go to the gulf let's go to iraq then they make up that you know weapons
+28:41 of mass yada yada nothing's ever proven to this day no one could question it it was the
+28:47 biggest whatever you know i mean so but they went in and destroyed what they had to destroy afghan
+28:56 they just talking jeremiah man they just talking air proper man that they're after you know that's the terror for
+29:04 them eric proper we got that man we surfing the wave it's preston 95 man
+29:10 congrats to the cons man so what we got 1950s now they're in vietnam
+29:19 okay when they are finally getting through these indigenous wars
+29:26 from mexico to the philippines so-called korea
+29:33 all this which is still philippines which is still nagas now they're like all right uh
+29:43 because since the 20s they already knew that more land was beyond the pole so they already you know admiral bird and then was already you
+29:51 know f i'm a dog he was already setting up shop doing all these tests showing the real orientation they do the
+29:59 treaty in 1959 or 1957.
+30:13 started with 12 countries right in the geophysical year 1957 antarctica
+30:22 shall be used for peaceful purposes you have to say whose peace what's your definition of peace
+
+## Chapter 15: Treaties of friendship (30:29)
+30:29 is peace to you doing whatever you want to do and we can't benefit and you gotta keep your foot on Sign in
+30:37 our neck that's your peace well that's funny because our shalawang means we're devouring your hijack frequency
+30:45 because we can't be in shalawah unless we subdue your hijack frequency you know what i'm saying
+30:53 we can't let a parasite run around rapid putting their images all over the place with their powers
+31:00 that's not peace so our peace ain't your peace your peace and our peace so their peace is the same peace
+31:09 uh peace and friendship treaties of peace and friendship but we're just talking about the antarctic treaty peaceful purposes
+31:17 is alluding to the treaty of peace friendship the same covenant
+31:24 freedom of scientific investigation right anything in the name of science
+31:31 we can invade any country in the name of science investigation means invasion so they want the freedom
+31:40 to invade antarctica together as a treaty and let me point out like my nag has
+31:48 been pointed now this treaty has never been broken halted nothing no matter how much war war
+31:57 cold war is going on they're not at war with each other they can't be they don't have the numbers to be
+32:05 when they're at war with you the whole damn time i'm just trying to tell you what if they
+32:14 had time to be at war with each other oh american revolutionary war british whites versus american whites
+32:22 huh they're too busy fighting you they can't fight each other and win
+32:29 they need you to fight each other so they can win they need the choctaw to fight the creek
+32:37 they need the chickasaw to fight the seminole this is what they need
+32:46 so when we bring all this information out it's not so that we can start a new season of hatred
+32:54 and more and more war we just have to see clearly that we're still in it we got invaded by the same energies they didn't switch
+33:03 up this vietnam energy is the same energy that rolled up against the comb say
+33:10 in 1812 that's the same vietnam energy but you should be a patriarch
+33:17 you should swear allegiance to your country put your right arm over your chest bone pledge allegiance to our flag
+33:25 did did the comb say pledge allegiance to your flag i'm sorry was he from africa
+33:34 or is this a sheikah you didn't have time to fight each other
+33:42 fool no american revolution
+33:44 [Music]
+33:45 you had taina treaty up against israel right here in israel
+33:53 and all the surrounding areas where o fur and all this gold is connected to cities of gold
+34:00 where lemaria still connects move atlantis uh
+34:09 world war ii still about you cold war was still about you huh
+34:19 no we're at war with china now nope still about you korea still about you covert war guatemala you know that's
+34:27 about you you know that's about you a guatemalan vietnam all this is just like chicago
+34:36 cold war proxy and have come on cia proxy war about you man all right so
+
+## Chapter 16: Scientific invasion (34:47)
+34:47 treaty never been broken treaty Sign in
+34:56 among the signatories well back to act two scientific invasion
+35:05 of antarctica cooperation towards that end so they cooperate they make one covenant
+35:12 right one consent shall continue forever right
+35:19 scientific observations and results from an article shall be exchanged and made freely available
+35:28 freely not freely to you my locker to each other to each other that's involved in the
+35:36 treaty more gold more land freely we have to tell each other about it
+35:44 we are all going to invade different areas because there's so many areas to invade
+35:53 when it comes to antarctica there's so much land you know
+36:04 whatever we find we'll let you know about it whoever we find we'll let you know well we let each
+36:12 other know more gold of course all ice
+36:20 hell nah are we under a spell well
+36:28 it's a combination most of all we're coming out of our own ice age
+36:36 in our rock we're coming out of a deep sleep a deep slumber to forget your connection to the whole
+36:43 to forget about your preston why they got to put them on the map son
+36:50 outside the wall sir yeah man you got to be under a ruach tardy ma
+37:00 but they made a treaty
+37:01 [Music]
+37:07 among the signatories of the treaty were seven countries argentina well you have to put argentina
+
+## Chapter 17: Treaty signatories (37:17)
+37:17 right argentina is right there popping off so they have to set up shop right there in argentina this is letting you
+37:25 know they had to set up shop with all these neighboring spots because they had to you know it was usable
+37:34 militarily it was usable you know what i'm saying just for them to function at to bring them all in right so
+37:41 argentina australia chile all right france was all up in it new zealand
+37:49 norway and the uk all right so these were the seven
+37:58 countries that were among i guess the first signatories with territorial claims
+38:06 sometimes overlapping wait a minute i think we have territory with something that's supposed to be just freely
+38:14 investigating for peaceful purposes only you only start talking territorial claims when you are doing more of a military
+38:23 invasion you know military territory claims free
+38:31 purpose investigation you're not trying to claim anything you just investigate if i go to the amazon
+38:39 forest you know i mean i'm not trying to claim the amazon forest i'm just looking around for new species why do i need a territory oh
+38:49 well we we're going to be only in this territory now they're working together boss they have to they can't be separate
+38:57 and survive not to hijack the parasite over there is the parasite over here and the same parasite
+39:04 that takum say is trying to tell push mataja yo we gotta come together for this
+39:13 you know if if tech really felt that push was pure evil if he felt the choctaw and the chickasaw Sign in
+39:23 and the muskage or whoever were pure evil why would he try to tribe up with you why would he try to bring you in
+39:30 so i don't believe that all they you know all in the heart bone had this evil ploy to take down the house
+39:38 of judah you know to take down the house of jacob now
+39:47 but there was inward covetous when it came to the power you know i'm saying when it came to
+39:54 the cons and the cons that were calling the shots felt like they had a better shot at
+40:03 preserving their families preserving their safety and getting back you know at the kum say
+40:11 and and then you know really entire house you know i'm saying that they felt you know may have had to drop on them you know what i'm saying so
+40:19 i don't know we don't know this is what we're investigating but territorial claims ain't about
+
+## Chapter 18: Land of fire (40:28)
+40:28 no peaceful purposes you know what i'm saying sometimes overlapping well here we go what did admiral bird say it might be
+40:35 it won't be peaceful for all he said when everybody wanted other countries do not recognize any claims
+40:43 the us and russia maintain a basis of claim quote-unquote all positions are explicitly protected in article 4 which preserves the status
+40:53 quo no acts or activities taking place while the present treaty is in force
+41:00 shall constitute a basis for asserting supporting or denying a claim to territorial sovereignty
+41:08 they don't sound like no peaceful purpose to have territorial sovereignty typically it comes with extinction genocide
+41:18 or just a whole lot of war going back to that joshua flow that's what it was all about for the creator
+41:25 he was marking out the lands carving out the lands for the tribes of israel whose land it is by birthright
+41:34 from the creator from the is our life the promised land is for abraham's descendants it's for
+41:42 isaac's descendants it's for jacob's descendants it's for the cold keepers
+41:54 no new claim well backing up they talking about sovereignty territorial sovereignty in
+42:02 antarctica or any rights of sovereignty and antarctica no new claim or enlargement
+42:09 of any existing existing claim to territorial sovereignty in an article shall be asserted while the present treaty is enforced
+42:17 to to promote the objectives and ensure the observance of the provisions of the treaty all areas of antarctica including
+42:25 all stations installations and equipment within those areas shall be open at all times to inspection
+42:34 yeah yeah we don't want you setting up no nukes uh france and norway yeah man well they gotta they gotta
+42:41 guard against something man because for some reason these nagas
+42:52 these copper nagis these copper indians the true americans the lost tribes of israel
+43:02 headed by preston john these nuggets get even more swarthy even
+43:07 more melanated the further you get out might sound crazy because you think it's
+43:15 just icy ice ice baby but maybe they got our mind bones going crazy
+43:23 maybe we're just talking about more tar socked they had to make a treaty to guard against you
+43:31 connecting to you us connected to us and i think this is all about not just their harmonics and spell and
+
+## Chapter 19: Prester John connection (43:40)
+43:40 thoughts and all that i don't think they're that powerful man i believe hawaii allowed them to pop off against us right so
+43:48 i don't give them um don't give them no uh extra credit you
+43:56 know what i'm saying it's us that takes us down you know if you come into a boxing match and you ain't been training
+44:03 you beat yourself man you know they didn't beat you you beat yourself they might feel like they flexing on you
+44:11 now they might really feel they beat you they might really feel they had to drop but
+44:19 nah man they were allowed to prosper for a time and i'm just saying man that time is over because now we see clear
+44:27 horizontal is right over here said now we see clear torizontas right
+44:36 over here boss so imagine your people flourishing in these beautiful lands
+44:43 beyond the poles imagine the copper color khan you know popping off and grand
+44:51 grand con you know fashion you know what i'm saying
+45:00 when we say who is president john we can't make this up we didn't know this existed before we searched for presta john
+45:07 we're talking flat dropping ice walls and we've run right into presta again we go we talk shambhalas ebola kalaelus
+45:16 we run back into president again you start talking indigenous you know what i'm saying tribes and and you know
+45:23 the evil rule that is already popping off in india superior and you run right back into preston john again
+45:31 you talk europe and you know i'm saying these you know letters from this kind of cause that's putting them all in check
+
+## Chapter 20: Historical map details (45:39)
+45:39 letting them know who is the rex net goose and you keep running back into preston john you talk to empire
+45:46 and genghis khan and wong kong and nakara katai and wong means king and john or john means uh you know
+45:55 wong means king kami's priests wanka and he'll be back with president john oh man so
+46:04 we keep going right back into we're talking frequency you're going to go right back into it you're talking david you know what i'm saying one shepherd
+46:13 manager you're talking seeking hawaii and david right back to press the job
+46:24 can't make this up what are they saying raises a man robert knox
+46:37 hmm i mean he's saying a lot man
+46:49 first he said that you're pretty unique around here you know that columbus and his followers most of whom
+46:57 were men of great ability though he alone had genius in that land these great men found nothing
+47:05 to resemble strictly the countries they had left no trees nor shrubs nor fish nor fowl
+47:12 nothing which lives resembled what they had previously seen i had better say nothing was identical with the
+47:19 productions of the old world so they got over here boss and they
+47:27 found nothing over here to resemble what they knew in their world
+47:42 or barbarian morocco
+47:51 you got snakes in the desert oh yeah we're talking morocco
+47:59 yeah they they knew this great sea
+48:07 they knew the mediterranean you know this was their great c outside of that they were trapped go get that series called Sign in insular worlds insular worlds
+48:17 insular insular worlds we did that i think in a 2017 so we went all the way in on
+48:26 this is what their perspective of the ocean really was outside of this is like a mystery the greater ocean right
+48:33 because atlantis was set up all these are the mountain peaks of what is under that water it was not navigable for them so by the
+48:42 time they come to this new world terror incognito green land and all that
+48:51 it's mighty green it's a whole nother world man and they found nothing over here to
+48:58 resemble what they knew but they may have known about the gateways and maybe that's what they were searching for
+49:09 whoever's set up out of here man must got this thought moving island vibe to it man yeah man
+49:19 more worlds beyond a pole we found nothing to resemble the countries
+
+## Chapter 21: Races of man (49:26)
+49:26 we left nothing over here resembles the countries they had left man not even the trees
+49:34 not even a fish not even birds nothing was identical with the old world
+49:42 they found you really in a new world they're not just calling it a new world it really is a new world for them
+49:49 man was there no doubt but he was not identical with any other race these nagas over here weren't identical
+49:59 with any other race that we found it's almost like they were separated for a time
+50:07 preserved for a time but maybe you know without that cold
+50:15 [Music]
+50:17 well we let in the parasite we let in the invasion we let in the hijacking they set it up now for ham and kush right
+50:27 now it's ham and cooks it's not kalei loose anymore it's not promised land to you
+50:37 not even the nagas was identical with any other race in your body or your mind mental
+50:44 qualities or bodily qualities he differed widely not just a little manager the people man
+50:53 was not identical with any other race mentally or physically they differed widely from all
+51:02 others this book is called the races of man if for some reason the more you go
+51:12 towards the polls
+51:23 at the extremities of this long and singular singularly shaped continent it seems to
+51:32 me that two other races which may have be maybe term polar or arctic exist to the north we
+51:40 are certain that the so-called eskimo differ essentially from the red indian
+51:48 and in the south is probable so they don't know they're just saying probably the dark colored population miserable
+51:58 dark colored people dark colored people dark-colored population
+52:05 wandering on the outskirts of the land of fire are not red indians but a race analogous
+52:14 to the australian and to the former inhabitants of van diemen's land or the devil's island right
+52:23 because they talking dragons polar or arctic races of men dark in color
+52:31 dark in color polar dark in color arctic dark in color you go out here man
+
+## Chapter 22: Cold War reinterpretation (52:39)
+52:39 you run into copper-colored nagas the more polar you get
+52:46 saw these cold whoa whoa whoa
+52:56 whoa hey we just surfing away
+53:04 what's this cold war really about man they ain't talking cold like
+53:11 i'm not talking to you cole they're talking cold man they're talking about the antarctic
+53:21 treaty
+53:22 [Music]
+53:24 what war was going on connected with antarctica we already know that ammo bird
+53:33 took 5 000 soldiers and planes and boats to try to invade something
+53:40 in the 1950s i believe 60s so we know that they've
+53:47 literally you know operation high jump whatever they're calling it you know they were going to war in antarctica they're not going to say
+53:55 that here maybe they'll just call it a cold war let's go
+54:09 thus in america the race is darkened as we approach the polls in america
+54:17 the race is darkened as we approach the polls poles not just one paul
+54:26 so what are they going north they get more swarthy nagas
+54:33 against science right oh yeah it's the uh sun or lack of sun that causes the albino
+54:42 uh lack of pigmentation man you are what you are no matter where you are
+54:50 i'm just talking conveyor but no matter if you're going covers you
+54:59 know south or north you know what i'm saying as you approach the polls you take your boat you say man forget
+55:06 this spot i'ma i'm gonna go this way i'm across all this water hell of water hella water right
+55:15 to get out this way i don't care which way you go boss you go run into more nagas
+55:22 more nagas more novice more nice more prestas
+
+## Chapter 23: Moroni and mormonism (55:32)
+55:32 because the race is darkened as we approach the poles
+55:40 it's pretty amazing this is why you got a holy land as you
+55:48 approach the poles and this is why this is your ancestors that you gotta have to factor back into your reality to your
+55:56 consciousness you're gonna have to remember who was president john presta john is you if you don't figure this by now
+56:04 we are a collective that is holding up this frequency to function we've been talking moroni
+56:13 why are we just talking moroni man i know man he like drive you tripping baby we're just talking moroni right
+56:25 book of mormon this uh character named moroni last try we started talking about the
+56:34 more connection with the moore man this angel moroni giving joseph smith two golden plates
+56:43 they said it was in what 1820 he's popping off he gets resurrected
+56:53 this moroni gets resurrected after his death and became an angel who directed joseph smith to the
+57:00 location of the buried gold the golden plates Sign in
+57:06 in 1820s 1820s while we're at war
+57:18 oh anti-piracy wars popping no no no major war boss whoa
+57:25 then you're right back in the street she come out with indian wars so oh still more ending more ending so we just took
+57:32 off the indian wars and call it pirate wars or is this all the same thing and during this time
+57:41 joseph smith is popping up he gets a visit from maroney
+57:49 we just talking to horizonte moroni
+58:00 what is moroni of felix i don't know if they'll have anything called moroni of phoenix in google but
+58:08 you know worth a try
+58:29 [Music]
+58:32 um so joseph hall is who they're crediting with
+
+## Chapter 24: Noble Drew Ali (58:42)
+58:42 talking about some of this moroni felix or maroney appeared
+58:57 oh boy
+59:11 something tells me we're about to go into another one yeah about to go to another
+59:19 naga you know uh warp speed adventure man
+59:27 something about this moroni in phoenix man just talking about american indians man so
+59:35 we didn't get too far from the conversation um
+59:46 i'm really belly flopping trying to see what they talk about contemporaries did not miss the
+59:56 correspondence fatuously dramatized by riley before his execution
+1:00:02 between riley smoking and his pride his aloofness whether or not riley smoked at the execution of his rival essex also
+1:00:12 the story sounded so plausible and epitomizing that at his
+1:00:18 own execution riley was forced publicly to deny it
+1:00:24 others quickly adopted the flourish a pipe could bring them
+1:00:31 in his mock travelogue mundus altar at edem 1605 joseph hall discovers rally
+1:00:40 and tobacco and moroni of felix or in hall's own gloss the land of braggarts
+1:00:49 or of conceited folly so he's making this whole idiom around this thing he's making his whole story
+1:00:57 around moroni but he's talking moroni and how does this
+1:01:05 uh you know joseph hall correlated with this joseph smith who's also popping off with moroni you got
+1:01:14 joseph hall popping off with moroni joseph smith popping off moroni land of braggarts and conceited folly so
+1:01:22 these people think they're uppity everyone in moroni and felix pretends to be
+1:01:28 noble birth oh so we got some nobility popping off
+1:01:36 around moronia is that what we saying
+1:01:47 you know i mean we got some nobility popping off around here man
+1:01:56 where the noggins get darker as we approach the poles the race is darkened as we approach the
+1:02:04 poles we get some nobility out here is that what we talking about Sign in
+1:02:14 huh and they over there in terre fuego
+1:02:22 moroni would be you know outside this area and they talking about nobility right
+1:02:29 you got people dressed up as nobles you know i mean so land of fire terri fuego
+
+## Chapter 25: Necronomicon and rituals (1:02:44)
+1:02:44 lagers get darker as we approach the poles
+1:02:53 noble birth through their claims like their substance buildings they got
+1:03:00 buildings see you don't know that they're you know just talking about antarctica though you know we got to put this together
+1:03:08 we're talking tarzan are exceedingly flimsy and whatever their external splendor promises on the
+1:03:17 interior they are sorted beyond measure lacking funds and while their nostrils
+1:03:24 exhale smoke high in the air their kitchens have passed completely out of use
+1:03:32 mandy over here popping off on this moroni man you know i can't tell where this you know
+1:03:40 this joker coming from with it but you know i'm just looking at moroni's man seeing him on the maps
+1:03:48 the mundus
+1:04:08 in moroni appear or moroni of felix i know not whether nor how long since nor in what cathedral
+1:04:16 church a fat pre-bin fell void the carcass scarce cold many suitors were up in an instant
+1:04:24 the first had rich friends a good person he was resolved to outbid any man before he would lose it
+1:04:32 the third was nobly born and he met he meant to get it by his great parents patrons and
+1:04:40 allies the force stood up upon his worth he had newly found out strange mysteries and chemistry
+1:04:48 man we just talking about moroni moroni appeared man this is crazy talk
+1:04:57 all right you got pia moroni and that seems to connect with this gateway that goes right through
+1:05:06 right so if you really want to get out of there you gotta go right through moroni
+1:05:14 and what does that moroni have to do with this moronia in the book of mormon the prophet
+1:05:24 this captain moroni
+1:05:33 captain maroney an important f5 military commander who lived during the first century bc
+1:05:40 that's interesting just like sylvanas bravo we're finding some contemporaneousness
+1:05:50 going on man we're just we're just asking who or who is pressed to child
+1:05:57 we're seeing these characters you know overlapping now man we overlapping the book of mormon with antarctica i don't know if every i don't know if
+1:06:06 anyone's ever uh compared the book of mormon with antarctica before but we surfing away for real we're talking shambhala we're talking to
+1:06:15 pure land see pure land if shambhala is a pure land and sibola is kalelus or promised land
+1:06:24 then the pure land is the promised land or this mythical place these mysteries they talk about
+1:06:32 hold up man we talking bravo
+1:06:45 first century right in 775 a.d nehemiah theodore reconquered
+1:06:55 the american empire of kalelus kalelus was ruled by sylvainus to texas solomon the builder the hereditary ruler of this Sign in
+1:07:03 former hebrew romani colony kalelus was founded in the 1st century bc
+1:07:19 okay captain maroney an important military
+1:07:28 commander of these nephi lived during the first century bc
+
+## Chapter 26: Captain Moroni (1:07:35)
+1:07:35 can't make this stuff up the artist's expression of moroni is not
+1:07:42 the actual depiction of moroni that's just their expression of what they want him to be they want him to look like
+1:07:49 we're talking nagas in the first century he is mentioned first mentioned in the book of alma
+1:07:56 as the chief captain over the nephites man we're talking prestors right
+1:08:04 in the first century kaleidos was founded in the first
+1:08:14 century i told you man this mormon flow is about to overlap with this kaleiloos flow
+1:08:20 and just hold on to your bubons was founded in the first century bc by the babylonian hexalark which means
+1:08:29 these are the hebrew israelite khans during babylonian captivity such as david saul slamming him
+1:08:43 it was founded in the first century bc
+1:08:51 by the exo-lark known as sylvainus oh god so so so vanessa texas gets his title from sylvanas olga
+1:09:00 who gets his title from another sylvanas whereas they say silvo connects with the silver mines the silver mines but it
+1:09:08 also connects with this salon or salah or shalom
+1:09:18 solomon exo-lords nazi amara ruler of sumer
+1:09:27 how you connect this with sue mary a great hebrew remini ruler
+1:09:35 reimani means pomegranate pomegranate is the pomegranate pomegranate
+1:09:43 that proves you're in the promised land with the pomegranate now we're back to talking joshua again
+
+## Chapter 27: Mormon timeline reset (1:09:52)
+1:09:52 get to kawado again rainbow dragon again israel because we're still talking to kawada
+1:10:00 his priest is israel the seventh because they went to the sylvanas toltec lands israel the third way
+1:10:08 around 1000 a.d but in the first century bc according to
+1:10:15 daniel lowe and forbidden histories excuse me for being yet been histories of america
+1:10:23 first century bc it's being set up by sylvanas bravo and we correlated the bravo
+1:10:30 possibly with another david flow because david you know after him comes this solomon you know i mean solomon the builder
+1:10:39 although he bravo was also technically under the title of sylvanus or solomon as well
+1:10:48 but he's popping off first right in the first century bc he's the founder
+1:10:56 kalelus was ruled by savannah's texas solomon the builder the hereditary ruler of this hebrew
+1:11:04 kingdom okay kalelus was founded in the first century bc
+1:11:12 by sylvanus ogum or sylvanus bravo that's how they're getting the barber title in barbarian
+1:11:23 i'm talking barber which means i'm talking swan swan knights
+1:11:29 ships of solomon swan boats in america in the 700s Sign in
+1:11:40 another seven hundred years before columbus in that man but in the first century kalelus is
+1:11:46 founded by sylvainus ogom or bravo
+1:11:52 how does it correlate with moroni captain marone he is living during the first century bc
+1:12:02 same area because this is america we're talking mormons we're talking america we're talking moroni
+1:12:11 captain moroni is presented as a righteous and skilled military commander among his accomplishments were his extensive
+1:12:20 preparations for battle and his fierce defense of the right of the nephites to govern themselves in worship as they saw
+1:12:28 fit captain maroney shares his name with the prophet moroni the former is indexed in
+1:12:34 the lds edition of the book of mormon so they add like they're two separate people because they're dealing with two
+
+## Chapter 28: Falsification of history (1:12:42)
+1:12:42 separate places in the timelines and they can't tell you that one it's happening really you know at another time right so
+1:12:49 by the time you get to their you know their angel moroni he's leading joseph smith
+1:12:57 in the 1800s this ain't no bc talk what did we just witness managing
+1:13:04 am i not in the back of the class what did you just see in real time
+1:13:11 you saw an 1800 year time shift didn't you
+1:13:18 you saw an 1800 year time shift and for manko
+1:13:24 gave us three time shifts
+1:13:33 333 years 1053 years
+1:13:41 and 1778 years
+1:14:05 arguing for shortened chronology they argue that an intentional falsification of
+1:14:13 of his story took place in the 1600s and 1800s
+1:14:20 this is during the shikamaka war right so while they are exterminating us
+1:14:28 they are resetting everything ice age is popping off chronology is being changed history his story's been
+1:14:35 changed the popular notion is that human
+1:14:45 civilization dawn maybe six to ten thousand years ago for manco's new chronology condenses this
+1:14:53 time to 1200 years ago by arguing the events of civilization were artificially
+
+## Chapter 29: Atlantis magic (1:15:00)
+1:15:00 placed further back in time by shifts of roughly 333 years
+1:15:07 1053 years and 1778 years
+1:15:15 the three shifts have also been listed by flamenco that's roughly 330 10 50 and
+1:15:20 1800 years by not
+1:15:30 so they can go from talking about first century kalelus first century bc
+1:15:41 silvanus organ to captain moroni first century bc
+1:15:51 then they can skip how many years eighteen hundred years and they can skip from captain maroney
+1:16:00 to uh you remember captain maroney shares a name with the prophet Sign in
+1:16:08 right right moroni
+1:16:13 [Music]
+1:16:15 is popping off with joseph smith leading him to the goal in 1820s 1800 years later
+1:16:23 but they had to make him some resurrected situation not to die they had to change the story because they couldn't say that
+1:16:30 all this is happening in the 1800s right because it's all happening
+1:16:39 and now they you know stretch beyond the barrier on a nugget in the 50s
+1:16:45 in the cold war and now in the cold war we're talking tarzan to holy land and we're talking
+1:16:53 moroni man moronian man
+1:16:57 [Music]
+1:16:59 my we talking moroni man all right is it play play and they get through the gateway you gotta pass
+1:17:08 moroni i can't make this stuff up we're
+1:17:16 comparing we're drawing a comparison between the book of mormon kalelu sylvanas bravo olga
+
+## Chapter 30: Ancient ones (1:17:23)
+1:17:23 first century kalelus with captain maroney with the land of moroni
+1:17:31 in antarctica let's talk necromancy
+1:17:42 because you know when you're talking worlds beyond the poles you're always talking necromancy remember that poem in the beginning of worlds beyond a pose
+1:17:55 necronomicon right necromancy and just right quick you know just something i belly flopped on the website man shout out dragon
+1:18:03 child the niagara feel flag is popping off yo all right so antarctica is also connected with this german map of the
+1:18:10 cave world right it's supposed to be some cave world route to shambhala this link probably don't even exist on the internet no more man we we pdf to
+1:18:19 put it on the website years ago seven countries rice ebola seven cities ago shambhala same thing
+1:18:28 going quickly antarctica all right this is a map of their cave world according to the germans and i'ma leave the lane for you so you can
+1:18:36 dig on it but they were connecting with asgard through antarctica and now you see this whole flow you know and apparently
+1:18:46 you know some even you know literally took this route and never came back you know but wrote back and said hey it's paradise over here
+1:18:55 it's all happening you know i mean you know however they did it man but you know they
+1:19:03 this map shows us the main continent of this hemisphere called liberia the main
+1:19:08 poem is also called volatile ocean in the center on the far left we can see
+1:19:16 the connection to other hemispheres man there the asgard is represented no one or one can cross over to the other
+1:19:25 continent namely the continent asgard just to the right of the asgard sea or the gall islands
+1:19:32 man so here
+
+## Chapter 31: Hollow earth and portals (1:19:39)
+1:19:39 it says the tibetan monks or the below is the city of shambhala all right
+1:19:46 they call it the city of the gods the tibetan monks may or still say that the city of shambhala really exists but
+1:19:55 not on the surface of our planet but inside so here is confirmed by the map that shambhala is a
+1:20:03 real city in the earth on the inside of the crust so here what they got liberia which
+1:20:11 would be what one of the asia's you know i mean africa or asia's or one of you know
+1:20:18 it's not libya it's liberia and then they set up this new spot over there called liberia about african americans leaving america you
+1:20:27 know all this stuff so this is a big continent called liberia okay so
+1:20:35 they got the ocean and then here's this shambhala situation
+1:20:42 they say it's within the earth shambhala it's all got to do with antarctica
+1:20:50 monogamy this is why they're making treaties this is why they mess yeah so you know i'm gonna do this for
+1:20:58 you but they they even show how to get there this ain't no play play
+1:21:06 this these are documents man descend from the point of descent with half right a star starboard slope of 10
+1:21:14 degrees with the bowl load angle of inclination 5 degrees distance 188 nautical miles present depth 500 meters
+1:21:23 due to the corridor running pressure of the ship's body is less important during maneuver this is not
+1:21:29 play play this is how they got there drive to a guard to full speed look straight ahead until the new light is
+1:21:37 settled what new light another another sun like what change of magnetic poles the movement of the
+
+## Chapter 32: U-209 message (1:21:44)
+1:21:44 compass needles and measurement instruments are negligible and we about to be right back on this flat drop it's supposed to be a letter
+1:21:52 that they got back from nagas that got across you know what i'm saying it's charles unger
+1:22:00 he says on trip the submarine 2009 or 209 has done the earth is
+1:22:08 hollow dr halstropher and hess were right the whole team is doing well
+1:22:15 [Music]
+1:22:17 but we can't return
+1:22:18 [Music]
+1:22:20 but we're not prisoners i'm sure this message will reach you it's the last link with the u209 this
+1:22:26 was their last message we'll meet again comrade i'm anxious for those who have spent their lives on the
+1:22:33 surface of the earth since the fury has gone god bless germany man all right man so
+1:22:41 yeah these cold wars have a lot more to do with terrorism or
+1:22:50 shambhala than you think man you know it's all necromancy you know worlds beyond the poles been dropping
+1:22:58 that drop man you know if i'm a dog needy you been up in the drive library man
+1:23:06 you've been surfing the wave hey hop to you 100 proofs earth not a globe you're going to be right back in the flat drive
+1:23:15 man you know we just uh
+1:23:16 [Music] Sign in
+1:23:18 enjoying the flow there we go there we go i'm just and these are all this amazing books that are up there for you hundreds of
+1:23:25 books up there for you my nagging and we got hundreds more to go this is that thousand dollar book that we getting all this press to drop out of
+1:23:33 and drop they got the framenco chronology dropping there as well just letting you know this ain't no play playing
+
+## Chapter 33: Magic frequency (1:23:42)
+1:23:42 what we coming out of or coming with has already been here for you we don't take no hundred percent from notebook
+1:23:50 you know we just are surfing the way you know putting our story together man you know what i'm saying
+1:24:00 and uh you know i'm proud of our team here at four through two drop nation man aquatic record keeper
+1:24:10 making sure we got that for the manco chronologies we got all these chronologies dealing with flamenco so
+1:24:19 the cobra i mean you know you can get into all types of journeys man just stay foundational that's why the cold gotta
+1:24:27 be in you forbidden histories of america
+1:24:35 lost tribes and promised lands though i speak but i get all the drive maybe go get right back into the book of calambala
+1:24:44 this is all the indigenous flow man secret destiny of america manly oh man you know we popping off
+1:24:52 right now i'm just talking world beyond a pole you know i'm just talking necromancy right there for you there's a great poem that f i'm a deal opens up
+1:25:00 with i think it's worth sharing as we get into this necromancy drop talk a little about the mad era man
+1:25:08 keep the water flowing and press the 95 because they're finding more land right the following pages contain the
+1:25:15 first and only description only description of the realistic universe of land water and ocean and vegetation where
+1:25:23 human and other forms of animal life abound this is not fiction not a work of fiction nor is it a technical analysis
+1:25:31 of anything it is simply recital of fact which transcends the most elaborate fiction ever
+1:25:39 conceived it is diametrically opposed to the assumptions of the mathematical
+1:25:46 conclusions of theorists and technicians throughout the ages it is truth
+
+## Chapter 34: More lands beyond poles (1:25:54)
+1:25:54 these pages describe the physical land routes from the earth to every land area of the universe about us which is all land
+1:26:02 not outer space more land such routes extend from beyond the north pole and south pole so-called ends of the earth
+1:26:11 as decreed by the theory because nagas get more swarthy as you approach the poles
+1:26:18 it will be here here be adequately shown that there are no no limits to the earth no northern limits
+1:26:26 no southern limits it would thereby be shown where movement straight not up but straight ahead from the pull
+1:26:33 points and on the same level as the earth permits of movement into celestial land areas the heavens you just got to
+1:26:42 go straight ahead
+1:26:44 [Music]
+1:26:46 permits of movement into celestial land appearing up or out
+1:26:52 of the earth more land an original treaties basic to this book was written and has been expounded at
+1:26:59 american universities 1927 and 1930 we're talking about the 20s and 30s kind
+1:27:07 since then the u.s naval research bureau and u.s navy's exploratory invading Sign in
+1:27:14 forces have conclusively confirmed the works principle features since december 12 1928 u.s navy
+1:27:24 polar expeditions invasions have determined the existence of indeterminable
+1:27:32 land extent beyond the pole points
+1:27:39 out of bounds of the assumed isolated globe
+1:27:55 only dreams are true the tangible and real the tangible and real
+
+## Chapter 35: Matrix and necromancy (1:28:02)
+1:28:02 on which our lives are based was yesterday's ideal a rosy picture trace by some quaint visionary
+1:28:10 impractical have cracked painting his fancies his maps man right
+1:28:19 painting his fancies airy just back it up
+1:28:33 only dreams are true the tangible and real on which our lives
+1:28:40 are based was yesterday's idea a rosy picture traced by some quaint visionary impractical
+1:28:50 half cracked painting his fancies airy and now it's a solid fact
+1:28:59 whatever we hold stable dependable insane was once a hopeful fable of castles
+1:29:06 building spain more and more war they're telling us in our facebook
+1:29:14 where's the fable coming from that we hold stable manager before the fact the fancy before the deed the dream
+1:29:23 that builds by necromancy the hard material scheme
+1:29:32 the matrix is built off the necromancy the spells and we're going to get into the moorish
+1:29:38 science spells right and not all of them subscribe to this necronic the chroma khan you know
+1:29:46 this simon the chroma kha mad air flow some just practice different you know principles of this and that so we're not bashing nobody but clearly
+1:29:56 it's a more and more war clearly it's a frequency war and clearly we got spells and
+1:30:03 like the quantum physics flow in the double slit experiment in order you know to change the
+1:30:10 behavior of a particle you must observe it so once you start observing the spell or observing the fact that you've been put to sleep observing the
+
+## Chapter 36: Rituals and banishings (1:30:18)
+1:30:18 fact that you're dreaming that maybe you can get out of the hard material scan
+1:30:28 your spinning bar your money your your currency
+1:30:35 because before the fact it was a fancy before the deed it was just a dream
+1:30:42 that builds by necromancy the hard material scheme so all your towers that shimmer your
+1:30:52 lamps that light the sky were once a tiny glimmer within some sears eye man
+1:31:02 who's the seer who's the magi who's doing the magic time makes our empires scatter
+1:31:11 but we shall build a new for only visions matter
+1:31:16 [Music]
+1:31:18 and only dreams are true what is burton braley dropping all man
+1:31:28 and what is this necromancy truly truly all about Sign in
+1:31:38 surf and wave necronomica so this is the complete necromancy book
+1:31:45 part one and i'm gonna go back but i'm just picking it up just belly flopping in the vanishings right so
+1:31:53 we're gonna talk about this but i'm just jumping in this man we're going belly i'm not reading no spells to y'all so don't even ask for that
+1:32:01 and i'm gonna try to skip over all of their deity names because i don't even want to conjure none you know i don't want to you know i
+1:32:08 mean i don't want to speak they freak we popping off so in the interim period between the translation and the
+1:32:17 publication of this work the editor along with the circle of initiates and other disciplines undertook to
+1:32:24 experiment with the rituals and forces outlined in the necronomicon in using the material alone or within
+
+## Chapter 37: Harry Potter connection (1:32:32)
+1:32:32 the western ceremonial structure such as the golden dawn system we can upon startling discoveries in
+1:32:41 both cases we came upon startling discoveries in both cases there are no effective banishings for
+1:32:49 the forces invoked in the necronomicon itself whoa so if you invoke something they don't know how to undo that
+1:32:58 so be careful what you doing and don't just be popping off you know nah this ain't for that you got to be responsible
+1:33:06 that's why we talking about it and preston 95. you've had 94 other parts to get your mind right man so don't go
+1:33:14 tripping i'm just showing you that this is a source not even these swords but a source of their power of their spell
+1:33:24 and this itself is not an original word there's you know this is real life harry potter stuff right last time we talked about the
+1:33:31 slytherin harry potter slytherins school you know and how the slytherin is connected with the more
+1:33:40 can't make this stuff up harry potter books man salazar slytherin
+1:33:46 it's a whole house on salazar when you talk castilia castillo spain
+1:33:54 castles building spain right castles building spain salazar we're talking more and more
+1:34:02 we're talking harry potter whatever we hold stable dependable
+1:34:11 insane was once a hope of hopeful fable of castles built in spain
+1:34:20 okay harry potter stuff man this is harry potter stuff man hi
+1:34:29 i know i know it's crazy it's crazy talk right no man this is what's happening
+
+## Chapter 38: Sumerian demons (1:34:38)
+1:34:38 the rituals incantations and formula of this book are of ancient origin compromising comprising some of the
+1:34:46 oldest written magical workings in the western occult history the deities and demons identified within
+1:34:55 have probably not been effectively summoning nearly 6 000 years so don't go playing
+1:35:02 these are ancient sumerian deities they have to summon against us just like they were trying to get balaam the curses
+1:35:11 their king balak was trying to curse us through their prophet belong and he ended up giving us baruch because the creator you
+1:35:19 know tuned up his frequency just like cyrus nebuchadnezzar you know what i'm saying
+1:35:26 all their pharaohs ended up raising us up because hawaii gives us favor hawa gives us favor
+1:35:41 they come across some startling stuff they said right startling stuff they realize that when you even focus
+1:35:49 something out of here Sign in
+1:36:01 how'd they say it startling discovery in both cases there
+1:36:08 are no effective banishings for the forces invoked in this spell book they they don't know
+
+## Chapter 39: Solar formula (1:36:15)
+1:36:15 how to banish whatever forces and sometimes these forces are just way too strong and they end up
+1:36:23 you know devouring the practitioner you know we're just skimming through this you know we just want to show you
+1:36:30 that this is what their power their their their sumerian babylonian energy is coming
+1:36:37 disconnecting with some of these have not been effectively summoned for nearly 6 000 years
+1:36:46 ordinary exorcisms and banishing formula have thus far proved extremely inadequate
+1:36:53 they can't they can't get these forces often once they invoke this by experience magicians can't even
+1:37:01 do it hence the following recommendations the religion of the ancient sumerian people seemed to have been lunar
+1:37:09 oriented a religion or religion magical structure of the night
+1:37:16 of darkness and a sense whoa we're getting deeper so they got a lot of lunar
+1:37:24 magic right a lot of lunar oriented magic
+1:37:29 [Music]
+1:37:32 i mean you know they they they popping off with the moon and talk about it like see i told you
+1:37:40 i know but uh so that's their magical structure of the night of darkness in a sense
+1:37:46 invocations using solar formula have proved thus far effective in
+1:37:53 successfully banishing necronomicon demons and intelligences so they're saying you can't try to banish
+1:38:00 him with no lunar formula you gotta use a soda formula now you can bring in the the sun god right now you can bring in
+1:38:08 uh jc right the son of god right they they need zeus for this right so
+1:38:17 they need apollo for this right so what do they do
+1:38:24 for instance is the kaddish kadesh prayer of the jewish faith contains some solar elements
+1:38:32 that have proved resilient to inimical gentile and the vibration of the lord's prayer
+
+## Chapter 40: Lord's prayer (1:38:40)
+1:38:40 for christians is also a workable method so first they went to the hebrew faith
+1:38:48 all right now obviously you know they got their sun god flow you know samaria is straight up you know yadda yadda
+1:38:56 but notice that you know they first say hey you know to effectively
+1:39:04 banish effective banishing for this lunar flow you might need to get you know into the
+1:39:13 hebrew flow now they got their judaism and of course they got the christianity and of course they got their son son entities you know and all this stuff
+1:39:21 but it seems to me if i'm looking at a code word that they kind of have to go to hawaii
+1:39:29 they kind of got to go to the creator and get back in these elements to prove any resilience against these frequencies they also go to the
+1:39:38 lord's prayer for christians is also a workable method it's workable because you know they're probably not saying it in english
+1:39:47 and you know they have to tweak whatever in order to you know get it get the job done because at the end of the day Sign in they're trying to
+1:39:55 exercise the demons the demons that they're calling on their demons
+1:40:04 and intelligences that is lord's prayer right
+1:40:14 our father which are in heaven hallowed be thy name right thy kingdom come thy will be done as it is in heaven give us this day our daily bread and forgive us
+1:40:21 our debts as we forget our debtors and lead us not into temptation but deliver us from evil for thine is the kingdom and the power and
+1:40:30 the glory forever if you forgive men that trespasses your heavenly father will also forgive
+1:40:37 you but if you forgive not man they're trespassing neither will your father forgive your trespasses
+1:40:45 so that's a workable method but they typically ought to go to the tonight you know something like this might work even
+1:40:53 better a psalm of david you know the hawaii is my shepherd i shall not want he makes me to lie down in green pastures he leads
+
+## Chapter 41: Positive invocation (1:41:02)
+1:41:02 me beside the still waters he restores my soul a while he guides me in straight paths for his
+1:41:11 namesake yay though i walk through the valley of the shadow of death get back get back back hot jack
+1:41:19 i will fear no evil this sounds like they got way more frequency than their lord's prayer
+1:41:26 in the face of darkness i will fear no evil for hawaii's with me
+1:41:33 thyroid and your staff they comfort me they prepare a table before me in the presence of my enemies that's what you
+1:41:41 tell him hi jax you have anointed my head with oil a while my cup runs over
+1:41:48 surely goodness and mercy shall follow me hawaii all the days of my life will walk
+1:41:55 and i shall dwell in the house of hawaii for ever i got way more frequency than
+1:42:03 the jc joint but it is a workable method we suggest the individual operators utilize
+1:42:11 in equivalent solar i.e positive light so when they're talking solar they're also talking positivity
+1:42:20 not darkness kind of sound like star wars right
+1:42:27 all right invocation from their own religion or the religion of their ad woe
+1:42:36 whoa so you got to go to the code of your ancestors that's the suggestion if you want to back back these demons of
+1:42:45 the night right that is being invoked and if this works for something you accidentally invoke or
+1:42:53 whatever you invoke will it work you know what i'm saying for that which they haven't already put on us you know i'm saying saying these type of high
+1:43:02 vibration psalms every day and stuff like that to back back these energies because it is a frequency war
+1:43:09 so we're getting the babies out the bath water we know it's a magical world out here so we can't run for magic we got our own
+1:43:17 energy frequency and vibration but we have to be in cold we can't misuse it we can't use it on each other
+1:43:24 we got to be with one consent we got to be tribed up with hawa we suggest that the individual operators
+1:43:33 the magi use an equivalent positive
+1:43:41 invocation from their own religion or the religion of their ancestors
+1:43:48 should no longer have a religion or should they have changed it in their lifetime Sign in
+
+## Chapter 42: Magical defenses (1:43:57)
+1:43:57 so a lot of practitioners or even when you when they talk about the uh simon the cromicon
+1:44:04 they say hey well make sure you have a religion you know make sure you have you know something because we you're going to need that to
+1:44:12 banish you know say you're going to need that christianity you're going to need that islam to do the right magic or
+1:44:20 counter magic because all this is magic on the surface you got the bible and christians going to church behind that you have the grimoire
+1:44:28 manager you got the charms you got the vibration and spells and the frequency war
+1:44:35 for best practical purposes in the beginning for those intent on actually using the
+1:44:43 rituals contained herein it is advisable to take his special care in the construction of the magical
+1:44:51 circle and of all magical defenses a preliminary period of purification is well in order before attempting anything in this
+1:44:59 grammar now they got grammar grammar school grimoire is magic
+1:45:08 grammar is magic charm school grammar school to get her children
+1:45:15 in grammar school aeiou persons of unstable mental condition oh listen up
+1:45:24 unstable mental conditions or unstable emotional conditions should not be allowed under any circumstances
+1:45:32 to observe one of these rituals in progress don't come here with all your emotions
+1:45:39 that would be criminal and perhaps suicidal one of our colleagues was fairly attacked by his dog directly following a
+
+## Chapter 43: Primordial forces (1:45:47)
+1:45:47 fairly simple and uncomplicated formula from this book this is definitely not a gilbert chemistry set this ain't no play
+1:45:57 play no play play this ain't no chemistry say the method of the neck cromicon concerns
+1:46:05 deep primeval forces that seem to pre-exist
+1:46:14 seems to pre-exist the normal archetypal
+1:46:20 images of the terror trumps and the golden dawn telesmatic figures these are forces that
+1:46:29 developed outside the judo judeo christian mainstream and were worshipped and summoned long
+1:46:37 before the creation of the kabbalah o as we know it today hence the ineffectiveness of the golden
+1:46:45 dawn banishing procedures against them they are not necessarily demonic or q clefatic
+1:46:53 i p h o t i c in the sense that these terms are commonly understood in the west they just simply represent power sources
+1:47:02 largely untapped and thus far ignored by 20th century mainstream consciousness whoa
+1:47:11 so these these these ishmaelites setting up shop with their mountain of
+1:47:19 harmonics are summoning the oldest
+1:47:25 primeval forces monaka against you this ice age wasn't for no reason man
+1:47:35 we know we got put to sleep in a ruach tardy mom but this technology probably existed in atlantis too
+1:47:44 if they're using old atlantean magic they're using old atlantean harmonics and what does this
+1:47:51 got to do with the moorish science temple let's talk about it
+1:48:05 oh they're not necessarily demons they just represent power sources on tap well did hawaii tell you to go after these Sign in
+
+## Chapter 44: Moorish american interest (1:48:13)
+1:48:13 untapped power sources man or is that a nice way to say hey man i want to call on another power
+1:48:22 you breaking the code from jump but you think these old untapped sources gonna save you from the creator
+1:48:28 from our source from these sources it might predate the creation of the kambala as
+1:48:36 you know it but not as it truly exists they build by necromancy
+1:48:46 they build by necromancy that builds by necromancy the hard material
+1:48:54 scheme we're just talking necromicon
+1:49:15 i mean you know the question is what has this got to do
+1:49:22 with their sciences over the past years some members of the moorish american community have taken a vested interest in the
+1:49:32 workings of the necromacron a grammar book right a spellbook right
+1:49:40 you know this lovecraft tv series and all that alex to crowley spells and it's woven together with the story
+1:49:49 about a man known as the mad eric man and we said who's this mad eric man and why you so mad
+1:49:59 so this same old by prophet who's gathering their tribes at the same time as the combs say is gathering our tribes
+1:50:08 is calling and evoking on the oldest
+1:50:16 i mean ancient some of the ancient power sources right
+1:50:23 and these ancient power sources is what they're using to freeze us out is what they're using to you know make sure we sleep a while to
+1:50:32 say we we sleep but they have to make sure we sleep and why they calling the mad era man that's interesting right
+
+## Chapter 45: Mad Arab story (1:50:44)
+1:50:44 but the moors have taken an interest and the next the necromancer and the necromancy why
+1:50:53 what is the morris got to do with necromancy what's it got to do with the bar for me or the maha man what does gabriel have to do with
+1:51:01 thoth and what has all this got to do with moroni more and more war man this may be the
+1:51:10 case particularly because simon the cromicon is a gremore spell
+1:51:17 of ancient mesopotamian magic was the more got to do with ancient
+1:51:25 magic and the moorish american legacy finds its origin in such traditions according to the holy quran in the moorish science
+1:51:35 temple of america or pembroke you know
+1:51:42 and pembroke probably connects to one of these you know pemberton towns you know just like uh harry potter you know what i'm saying like
+1:51:50 you know all these represent some harry potter type school you know whether you talk in the house of slytherin
+1:51:58 you know all that is about the more and more war man and they were you know fighting against each other with magic right
+1:52:08 the cromicon magic right
+1:52:10 [Music]
+1:52:15 so the moorish-american community has a vested interest in these spells and these charms of mesopotamian ancientSign in
+1:52:22 magic the moorish american legacy finds its origin in these traditions
+1:52:31 the moabite finds its origin in the traditions of necromancy
+1:52:41 throwing stones at mercurius right according to
+1:52:49 their books of the more science temple of america we read the key of civilization was and is in
+
+## Chapter 46: Moabites and mecca (1:52:56)
+1:52:56 the hands of asiatic nations the moorish who were ancient moabites and founders of the holy city of mecca
+1:53:06 yeah the thorndike bernhard dictionary makes a direct connection between moore and moab so this is why we bring in joshua and
+1:53:15 this is why we tell them why they mad when we talk a lot we can see the sodom and amora flow in that now
+1:53:24 connect that what's happening right here right
+1:53:34 yeah right here in america because this is america and they got all their
+1:53:42 elder gods and they got ancient gods and all this elder business ancient business
+1:53:48 connects to the same samaria flow for them it's all in the flow
+1:53:57 elder gods ancient ones what does this really mean man we we hear it all the time
+1:54:08 so these were sorcerer's handbooks and generally not men as textbooks or encyclopedias
+1:54:15 ceremonial magic in other words that sorcerer or magician is supposed to be in possession of the requisite knowledge
+1:54:22 and training with which to carry out a complex magical ritual we know when you talk presto you're talking
+1:54:30 magic you're talking fountains of you magical rings that make you go invisible they could walk on water with magical cloaks so you talk in the land of magic
+1:54:40 so it's not like oh magic bad sorcery yeah yeah it's like nah what magic are you using what power are you
+1:54:48 invoking on us on your own brothers to conquer this land to put us into deeper sleep
+1:54:56 to extend our sleep to extend the cold the cold war
+
+## Chapter 47: Sorcerer handbooks (1:55:04)
+1:55:04 to keep our conscience frozen something about the waking up of a naga
+1:55:13 correlates to the waking up event antarctica and these other lands the nagas across the plain we're all connected
+1:55:20 what's this requisite knowledge man huh the requisite knowledge that they just spoke of
+1:55:27 the sorcerer or magician must be in possession of this requisite knowledge and training in
+1:55:36 order to carry out these complex rituals right this requisite knowledge
+1:55:42 is more science man come on man
+1:55:49 more science temple here mecca mohammed x marks the spot crossing out the comb
+1:55:58 set crossing out tippecanoe at the battle of tippecanoe
+1:56:02 [Music]
+1:56:04 damming up the wabash river millions of acres in the treaties giving away to the hijack so they could migrate
+1:56:14 just migrate on over right during our wars
+1:56:21 you want to migrate during our war you want to migrate okay Sign in
+1:56:28 i mean my naga it's time to see clearly you want to migrate
+1:56:35 during our destruction you want to migrate during the war
+1:56:45 you wanna migrate okay
+1:56:54 so this migration
+1:57:02 is leading to these harmonics we're linking these harmonics there's more science
+1:57:10 uh migration you know i'm saying to this mad arab
+1:57:19 to their necromancy right their elder gods their ancient ones this is how they rock right so how could it otherwise
+1:57:26 how could it be otherwise when the text is narrated by the mad hair before we go further i must say for
+1:57:34 those not educated in the modern mechanics of moore's science the movement is divided into two
+1:57:41 sections okay listen up this is good as we begin to make a dispel you know we've covered a few things and we get
+1:57:49 deeper and deeper every time so the movement is divided into two sections of which simon necromicon may be the bridge
+
+## Chapter 48: Elder gods (1:57:57)
+1:57:57 first we have those that follow the admonition of noble drew ali and are registered members of the more science
+1:58:04 temple of america the elder gods so they're rocking directly with noble you know what i mean and with
+1:58:13 the more science typical of america they're considered connected to these elder gods keep that in mind
+1:58:21 they are law-abiding citizens because they're part of the treaties of the united states got it only seeking to expand on their
+1:58:29 knowledge and self of self and advance their community their community not israel right
+1:58:36 not the tribes of israel moab right the confederacy canaanites you know all that so
+1:58:44 they're only seeking to expand their knowledge and advance their community they're not
+1:58:51 seeking to advance us as a people they're just seeking to advance their community of
+1:59:00 moab and psalms 83 expanding their knowledge of what uh more worlds beyond a pole
+1:59:07 [Music]
+1:59:08 secondly we have mores so you have those in a more ish science temple and then you got moore's got it who are inspired by the works of charles
+1:59:17 mosley bay as he's probably known uh developed a masonic lineage so they're more into the mason flow
+1:59:26 uh that such organizations like clock dynasty and the great seal of the national moorish affairs and they're called the ancient ones so
+1:59:33 the more masonic flow masonic lineage the you know they would just call themselves moors
+1:59:41 anybody else might be more moorish you know or part of the science temple and that's how you distinguish between the
+1:59:48 elder gods by naga and the ancient ones khan because we we gotta distinguish between
+1:59:57 the elder gods and the ancient ones back in the comic con we're going back and forth basically there are two sets of gods in
+2:00:04 the menthols okay now we got deeper the elder guys all right uh more science temple following noble
+2:00:12 jewelry right the elder gods about whom not much is revealed say that they are a stellar race that occasionally comes to the Sign in
+2:00:20 rescue of man of which corresponds to the christian light and the ancient ones all right so the
+
+## Chapter 49: Ancient ones (2:00:29)
+2:00:29 ancient ones are the mores that are you know rocking more with the masonic flow about which much is told
+2:00:37 sometimes in great detail so this gives us a different viewpoint
+2:00:45 as they're giving us here with this the cromicon connection with the moorish masonic text the masonic flow
+2:00:53 here the masonic lineage is the ancient ones and the ones that are you know more following the admonitions of noble drew
+2:01:00 ali you know more science temple they are the elder gods okay
+2:01:10 the ancient ones which much is told sometimes in great detail and what what what corresponding with
+2:01:17 christian light are they talking about connecting with these elder guys all right these elder guys again
+2:01:25 and they're the more science temple okay all right
+2:01:33 okay and they have a disteller race corresponding with the christian light
+2:01:41 all right about which much is told we're talking the ancient ones now
+2:01:46 [Music]
+2:01:48 sometimes a great detail will correspond to darkness these latter are the evil gods
+2:01:56 whom wish nothing but ill for the race of man oh man getting deep
+2:02:08 turn my vibrations up man these later are the evil gods who wish nothing but ill for the race of man
+2:02:17 and who constantly strive to break into our world through a gate or door that leads from the out
+2:02:27 from the outside right moroni and him
+2:02:36 moroni and they trying to break through the gateway from the house my come on man
+2:02:44 come on man they lead through the gateways right
+2:02:52 constantly these ancient ones quote-unquote are trying to get through the gateways right
+
+## Chapter 50: Leviathan serpent (2:03:02)
+2:03:02 it seems to be some guardians on these gateways or something man but this is what their treaty is about hey
+2:03:10 look we gotta we gotta help each other with these gateways man we gotta help each other with these gateways let's make a treaty that's never gonna be
+2:03:18 broke darkness like game of thrones the whites w-i-g-h-t
+2:03:26 demons are trying to get through the wall to break into our world
+2:03:35 through a gator door from the outside from the outside in
+2:03:44 there are certain people among us who are devotees of the ancient ones who try to open the gate just like cern portals
+2:03:54 so that this evidently repulsive organization may once again rule the earth that's the custodian flow that we
+2:04:02 was getting with the flat drop they said 178 worlds out outside of our world
+2:04:09 all land chief among these is all right like i said i'm not saying these names so i'm just going to highlight them
+2:04:17 typify as a sea monster kind of like a leviathan flow dwelling in the gray deep a sort of primeval ocean
+2:04:26 and if this sea monster is an ancient ones and these are the type of dragons not demons but dragons that they're Sign in
+2:04:35 calling on from these are primordial dragons that they're trying to use against us
+2:04:42 that's pretty much what's happening their magic is calling on these sea monsters man and whatever other dragons
+2:04:50 you know i mean these elemental dragons
+2:04:59 to get these elemental powers to do stuff like i don't know uh
+
+## Chapter 51: Chinese dragon currents (2:05:06)
+2:05:06 create some type of ice age create some type of uh
+2:05:14 glaciation in america glaciers in america oh oh
+2:05:22 i think we see it clearly bosses get a little more there is also bang all right
+2:05:30 the blind idiot god of chaos yeah i almost said it all right they got partners the partners
+2:05:38 in chaos and there's another cat the goat with the thousand yeah oh because they buy for me
+2:05:47 they appear at various times throughout the stories of bang
+2:05:54 i met those in frightening forms which test the strength and resourcefulness of the protagonists and their attempts to put the hellish things back to whence
+2:06:03 they came there is an overriding sense of pride or primitive deer and cosmic terror in
+2:06:10 those pages as though man is dealing with something that threatens other than the physical his physical safety his
+2:06:19 very spiritual nature so there's an overriding sense of cosmic
+2:06:27 terror as though man is dealing with something that's threatening not just physically
+2:06:35 but spiritually the horror cosmology is extended by the frequent appearance of the book the crimicon according to
+2:06:44 lovecraft's tells a volume written in damascus in the 8th century a.d by a person called
+2:06:52 mad arab or abdul al-harad how's red and they're calling noble jewellery the
+2:07:00 mad arab over there so what's this got to do with this 8th century flow huh who's the mad era is it all it's noble drew
+2:07:09 you know some incarnation of this abdul you know what i mean it must run roughly 800 pages in length
+2:07:17 as there is a reference in one of the stories concerning some black cunei on the page
+2:07:24 in the 700s it may have been copied or it had been copied and reprinted in various languages
+2:07:32 the story goes among them latin greek and english such books have existed in fact and do
+
+## Chapter 52: Magic slaughter (2:07:41)
+2:07:41 exist idris sha idris like the idris like dalton there
+2:07:49 tells us of a search he conducted for a copy of the book of power will they learn in the book of power my
+2:07:56 naga what do they learn in the book of power my knight by the arab magician abdul kadar see the secret lore of magic
+2:08:04 by shaw shaw means chief for priests in their language of which only one copy was ever found the keys of solomon had a similar
+2:08:13 reputation as did the matches by beret until all of these works were eventually
+2:08:20 reprinted in the last 15 years or so the golden dawn a famous british and american occult lodge of hugo masonic
+2:08:29 right of the turn of the century was said to have possessed a manuscript called the veils of negative existence by another
+2:08:36 error when talking error proper no more these were the sorcerers handbooks and generally not meant as textbooks or Sign in
+2:08:44 encyclopedias of ceremonial magic in other words the sorcerer or magician is supposed to be in possession of the
+2:08:51 requisite knowledge here we go again and training with which to carry out complex magical
+2:09:00 rituals just as a cook is expected to be able to master the scrambling of eggs before he conjures in egg benedict the
+2:09:07 grimoires or black books were simply variations on a theme like cookbooks different records of what previously
+2:09:15 previous magicians had done the spirits they had contacted and the successes they had the magicians who now read
+2:09:22 these works are expected to be able to select the wheat from the shaft in much of the same fashion as an alchemist
+2:09:29 discerning the deliberate errors and a treatise on his subject wow
+2:09:38 so therefore it was and is insanity for the tarot t-y-r-o to pick up a work on ceremonial magic like
+2:09:47 the lesser kids solomon to practice conjurations it would also be folly to pick up crowley's magic and theory and
+2:09:54 practice with the same intention both books are definitely not for beginners a point which cannot be
+2:10:00 made too often unfortunately perhaps the dread necromacon falls into this category then it goes into crowley's
+
+## Chapter 53: DNA spiral (2:10:09)
+2:10:09 magic man you know recon alexander crowley and see what he'd do oh man it's almost flapjack time and my my droplets
+2:10:17 are popping off i'm trying to get a little more for y'all man um samaria right so next time we'll pick this up
+2:10:24 go right into the sumerian flow they got uh the worship of the ancient ones in history right these are the ones beyond
+2:10:32 the wall let them curse in that day and that curse the day
+2:10:39 who are skillful to rise leviathan so they trying to rouse leviathan but one of these spells they were just calling
+2:10:47 him kerr s h hook in his excellent middle eastern mythology tells us that the leviathan mentioned in job and
+2:10:56 elsewhere in the old testament is the hebrew name given to the serpent tmi we recon a little on that tmi that's
+2:11:04 mama that's big mama dragon right the big mama they call her the devil now they call leviathan the serpent devil
+2:11:11 everyone's a twisted devil to them but this is who the conjuring sea monsters like leviathan
+2:11:17 or tiamat the chaos dragon hi and this is who's closely identified
+2:11:24 with this name that they're conjuring up here or this absolute here this twisting dracon let's be popping
+2:11:33 off now we talking dragons it's all about the dragons man this is
+2:11:40 what we're seeing they've been eating our dragons hijacking our dragons in every way and they even hijacking them hijacking the magic and using it against
+2:11:48 us man this monster is well known to cult worship all over the world in china however there is an interesting twist
+2:11:56 far from being considered a completely hostile creature dedicated to the erasure of mankind from the page of
+2:12:02 existence the dragon who the dragon to see clearly etymology the dragon
+2:12:11 you see clearly the dragon is given a place of preeminence and does
+2:12:18 not hear of a chinese angel or saint striving to slay the dragon but rather to cultivate it
+2:12:27 the chinese system of geo mancy feng shui pronounced fung shua
+
+## Chapter 54: Necronomicon rituals (2:12:35)
+2:12:35 is the signs of understanding the dragon currents you ever heard of feng shui trying to get the flow the flow of energy
+2:12:42 the dragon lines the ley lines the dragon currents currency the only currency that truly exists Sign in
+2:12:52 which exists beneath the earth lay lines dragon lines vortexes taurus
+2:13:00 these are telerik energies that are distilled in such places as charlties or
+2:13:08 c-h-r-t-r-e-s cathedral in france glastonbury tour in england and the zagarats of
+2:13:15 in both european and chinese cultures the dragon or serpent is said to reside somewhere below the earth
+2:13:23 the devil right it is a powerful force a magical force which is identified with mastery over
+2:13:30 the created world and is also a power that can be summoned by the few and not the many
+2:13:37 however in china there did not seem to be a backlash of fear or resentment against this force and what's known in
+2:13:44 europe in palestine and the symbol of of might and kingship in china
+2:13:51 is still the dragon and we say free phineas because that was also the symbol the sign
+2:13:59 of the imaru khan for freedom but we lost our way
+2:14:06 we put that sign before hawaii imagine this dragon power you think
+2:14:14 you're so powerful oh why put you to sleep you don't even know who you are he says by the time you wake up and realize how powerful you are you're gonna say
+2:14:22 yeah you are hawaii you do exist you got the power to put us to sleep you are all powerful
+2:14:32 free phoenix man free the knocking free the dragon free the flow
+2:14:38 free flow
+2:14:49 in the west the conjuration cultivation or worship of this power what strenuously opposings
+2:14:56 was strenuously opposes with the advent of the solar monotheistic religions and those who
+2:15:05 clung to the old ways were effectively extinguished
+
+## Chapter 55: Masonic connections (2:15:12)
+2:15:12 the wholesale slaughter of those called witches right the salem jerusalem witch hunt
+2:15:19 they are hunting down us for our magic but they also contain magic but their magic ain't you know uh primal magic they have to
+2:15:28 tap in to something pride and primal you are the dragon so your your magic's different you don't gotta into
+2:15:39 they gotta tap in from the outside and i'm talking the ancient ones right so called but you don't get no more
+2:15:47 ancient than hawaii is frequency melchizedek frequency who is presta john
+2:15:55 who is the magi the wholesale slaughter of those witches during the inquisition
+2:16:02 is an example of this as well as the solomon twisted that is to say purposeless enlightenment
+2:16:10 celibacy that the church espoused for the orgone of
+2:16:17 hem reich is just as much leviathan as the kundalini of tantric adepts and the
+2:16:23 power raised raised by the witches it has always at least in the past 2000 years been associated with the occultism
+2:16:32 and essentially with rights of evil magic and the forbidden magic of the enemy and of satan
+2:16:40 and the twisting sacred spiral formed by the serpent of the caduceus and by the spinning of the
+2:16:48 galaxies dodge all ij it also is also the same leviathan as
+2:16:55 the spiral of the biologists code of life dna whoa for the dismount Sign in
+2:17:04 they tapping into our spiral our biology our dna is the dragon
+
+## Chapter 56: Mad Arab testimony (2:17:13)
+2:17:13 they call it a serpent but they just said it's a dragon it's still a dragon the dragon which is you the spiral the
+2:17:21 frequency the flow which is you the energy that is you we're talking levi which means we're talking priesthood
+2:17:28 because levi are the priests spiral is what they're tapping into while you
+2:17:37 sleep they tap it into your spine they're tapping into our spiral who
+2:17:46 whoever they're calling the mad air pain the mad air be showing them the way to
+2:17:52 tap in right tap in the old divide there in the old testament
+2:18:02 yeah they tapping in man the mad arab
+2:18:10 this person called the mad air is tapping in
+2:18:17 the tribes represented by the mad air the elder gods the ancient ones
+2:18:24 are tapping in and who's the mad heir oh yeah their prophet
+2:18:34 doing the necromancy in addition to the introduction the book
+2:18:44 uses a frame story called the testimony of the mad arab the testimony is in two parts forming a prologue and epilogue to
+2:18:52 the core necronomicon the author describes himself as a mad
+2:18:59 heir the prologue explains how the arab first came to discover the dark secret
+2:19:06 swole talking moab for the dismount that he is recording accidentally
+2:19:14 witnessing an arcane ritual performed by a cult that worships tmi or the dragon of life
+2:19:24 but they're tapping into it with the wrong intentions in which both demons
+2:19:34 in the epilogue the mad arab is haunted by premonitions of his gruesome death he recognizes that the of the
+2:19:43 necromancer are enraged and seek revenge upon him for revealing their existence to the world whoa
+2:19:51 that's why he's mad son tell them why they mess up the mad arab is mad cause they hunting him down now like whoa
+2:19:59 you over here blowing up our spot revealing our existence to the world the text is littered with non-sequiturs
+2:20:07 and arcane incantations presented as indignation or an indication of his unstable mental state
+2:20:16 and his desire to protect himself from perceived danger he is unstable to sign his word
+2:20:25 and thus remains nameless so apparently he wasn't able to finish it because he went crazy
+2:20:33 much of the book is a collection of magical rituals conjurations yeah i'm saying so we're gonna you know not dig on the incantations but you know
+
+## Chapter 57: Magical defense construction (2:20:42)
+2:20:42 dig more on it and all this other guys are represent they're still representing this murdoch flow right there's this
+2:20:50 leader of the elder gods right because they're the elder guys because he slew the dragon whoa
+2:20:59 whoa who's the queen of the ancient was clothed her body and two and created the
+2:21:08 heaven and earth and from two halves the elder gods are created mankind also created mankind kind of man
+2:21:20 july from the blood of another ancient one all right other ancient ones are imprisoned beneath the
+2:21:28 earth or heavens beyond the heavens with the exception of the term elder gods and ancient ones Sign in
+2:21:36 which are first populized by the fiction of lovecraft many of these stories are derived from authentic
+2:21:42 myths ancient ones and elder ones man and that's all they were talking about
+2:21:50 when they talk about you know this acromicron these elders man the ancient ones who
+2:21:58 remember man the elder ones are the more science temple and the ancient ones are the masonic
+2:22:06 lineage of the great seal of marsh affairs i think we're seeing clear
+2:22:15 yeah they made treaties man they made treaties my naga they made treaties
+2:22:23 they made treaties to protect their secrets not just to
+2:22:30 step out our head bone but to make sure that they get ultimate power as much as they could
+2:22:39 from their science of geometry they're more science
+2:22:48 the older guys the ancient guys all of them hijacking
+
+## Chapter 58: Dragon fire (2:22:57)
+2:22:57 the original octopus creation of hawaii
+2:23:06 frequency they're summoning dragons ones that were fallen
+2:23:14 not all dragons you know were able to rise some fell
+2:23:22 and this elder ancient situation connects with the babylonian situation connects with the mesopotamian
+2:23:30 situation and what they call mesopotamian monsters we just have to show that this frequency
+2:23:39 is real that they put on the headboard of the comb side this is why they couldn't try but
+2:23:48 this is why they were migrating son and this is why they mad so but we're just talking about the mad
+2:23:58 arrow not era proper nah
+2:24:07 [Music]
+2:24:10 well i think error about taking care of like caribbean you know like cara like the karakatai
+2:24:19 these hijacks hijack every title possible they make treaties antarctica treaties
+2:24:28 to back us back from the wall hijack city
+2:24:37 when we know that these nagas get more swarthy in america
+2:24:45 the race is darkened as we approach the poles man hey we surfing a wave and presta
+2:24:53 john installment number ninety five by nine hey get up in the drop shot keep surfing
+2:25:02 the wave what a help us build for nagaville don't stop we got twenty thousand arrays let's get all the way
+2:25:11 across and start getting our paint up and start getting more projects going this is the beginning but you come over here with a dub with twenty dollars
+2:25:19 every week every month my we gonna build extremely fast with 500 cold keepers so coach club hey hey hi five eyes what
+2:25:28 they do man get that reconstruction pack so you in the vibration because it's a frequency war and we need our vibration this
+2:25:36 this music is in 4-3-2 this tribe of music is in 4-3-2 we in the frequency of the spiral again
+2:25:43 they can't hijack us no more yourself the real nice spiral reconstruction pack hey my pack what what they do enjoy
+2:25:52 world you get your mom pack this is my music man hey get your press to pack man get all the drop everything's happening Sign in in
+2:26:01 here man cause we mhoe ktc dripping in that memphis
+2:26:09 most high over everything five eyes we out of here man we popping
+2:26:16 off and we taking off and you know you've been continuing man to keep the flow of comments coming in high
+2:26:23 coming in strong fuego hey have your set falls
+2:26:31 china hear the antarctic treaty the ant
+2:26:39 arctic treaty has never been broken he said i wonder if the rulers of the
+
+## Chapter 59: Closing comments (2:26:48)
+2:26:48 world keep going to antarctica to legitimate ties to legitimate legitimate time
+2:26:55 their status is rulers it makes sense to me don't all the president's got to go to antarctica man somebody over there acting like the press they're giving
+2:27:03 them legitimization as a ruler i'm all comes what it do hey
+2:27:10 can you say arc la tex arc la texas eternal love keep lighting
+2:27:20 the m-h-o-e ralph lawson what it do y'all got me to drop hey zeus and i only call on
+2:27:29 hawaii what a blessing hey i'm jb we all popping off man right so many questions the antarctic
+2:27:36 treaty definitely got everybody helping to keep it closed off can't agree on nothing else when it comes to world
+2:27:44 problems but they can all agree not just anybody should be able to visit antarctica great comment i'll he's han
+2:27:54 tv hope i'm saying that right alexani tv all right terence mckellen with a dude brother
+2:28:00 they call this mercedes mercy mercedes the black german invention which they stole from the indy hey
+2:28:09 we talked about that german map that antarctica flow that more sadie's that's crazy rory gibson more i stew on it sounds
+2:28:17 more like the bearing story told in reverse much like everything taught us backwards of what the creator decrees instead of
+2:28:25 going down we went up popping out of antarctica but remember antarctica surrounds us where's up
+2:28:34 leona abbott says i'm not playing i'm watching this show on slow-mo i'm watching this oh so my sister's watching this chopped and screwed you want that
+--- END OF TRANSCRIPT (PARTIAL — tail pending) ---
+2:28:42 chopping screw man go get that chop and screw it out the drop shot man then pax is chopped and screwed man um
+2:28:51 the reconstruction pack man and it's gonna have detox links it's gonna have uh the drop the shows from nine spiral
+2:28:59 and yourselves with the videos as well as the music and there's an entire part of the album that's chopped and screwed
+2:29:07 i mean the full album has been chopped and screwed as well so you got both versions available on the reconstruction pack and these are flash drives to
+2:29:15 preserve our information man like time capsules man you surfing away if you got the drop in the press the investigation
+2:29:23 click the link below and make sure you got it all man and get it all here we added a 94 okay
+2:29:30 cool for the children of israel shall dwell many days without a king or a prince without sacrifice or pillar without
+2:29:37 ephrath or household gods no idols afterwards the children of israel shall return seek hawai and thou we
+2:29:46 who was president john and they shall come trembling to hawaii to his goodness in the latter days and your comments keep us going ah leona
+2:29:55 abby y'all keep us going man my sister's watching this all these joints in slow motion man
+2:30:03 taking me right into shabbat where i can watch the next video preston94 i watch it i'm looking forward to it keep dropping the drop thank you most
+2:30:12 high b bliss hey now you gotta watch 94 now you gotta really catch up we outta here man hey
+2:30:19 wow bro got my mind wandering all day uh immediately downloaded an image of this map i'll look
+2:30:28 on my laptop because it's very blurry on my phone also switched to 432 hearst on appleton tv or appleton live and been
+2:30:37 able to make much better music i can hear the difference man my bro is producing it at 432 we want all our
+2:30:45 producers to switch your frequency up and tune up with a nugget hey how the truth will set you free
+2:30:52 your comments are setting us free yeah i mean hawaii is setting us free so now we can see clearly that we're not
+2:31:00 alone that made a treaty for a reason and we are melting the ice with dragon fire i'm talking fuego you
+2:31:09 know what i'm saying i'll praise hawaii to you for tuning in to the 95th installment of the presidential
+
+## Chapter 60: Final thoughts (2:31:10)
+2:31:17 investigation i'm about to make some flapjacks kick it with my droplets and you keep certain away and remember stay
+2:31:25 up suit up choose a law
+--- END OF TRANSCRIPT ---

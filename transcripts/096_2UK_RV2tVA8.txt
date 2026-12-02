@@ -2,12 +2,2157 @@ n: 96
 title: Prester John #94 | David's Covenant, The Rainbow Dragon, Quetzalcoatl is Joshua | Moroni of Moor-Man
 video_id: 2UK_RV2tVA8
 url: https://www.youtube.com/watch?v=2UK_RV2tVA8
-duration_seconds: 17030
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 17029 (4:43:49)
+published: 2022-06-15
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 9567
+likes_at_capture: 422
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-12-01 01:40-01:49 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 2038 (verified by count from the saved panel PDF + verified tail read: 2008 from PDF, 30 appended from tail)
+first_segment: 0:03
+last_segment: 4:43:38
+fetched_date: 2026-12-01
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/096_2UK_RV2tVA8.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space. Tail (after the PDF cutoff at 4:39:09) from the live panel read in the same browser run (analysis/tails/096_tail.json), overlap-verified against the PDF.
+- This report's first-3/last are PLAIN blocks: the first segment is PDF-sourced (the panel print is the source) and was checked against the report's first-3 block; the last segment was verified against the report's tail block.
+- Report format for this batch: numbered chapter lists ("N. Title — time"), plain-line tail blocks, no separate overlap anchors; corroboration is from in-range tail segments where the PDF overlaps the tail (>=5 EXACT), and from the report tail block + first-3/last check where it does not.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button was ignored for this batch per the assignment, so no CC-button reading is established — the "Show transcript" panel is the source of truth.
+- Repairs (15): chapter-mangled restore ch2 'Prester John investigation' (3:05) from 2:57 line; token-only strip 16:11; Variant-A split 20:03/20:12; Variant-A split 24:19/24:26; Variant-A split 28:14/28:22; token-only strip 1:09:32; Variant-A split 2:34:18/2:34:25; chapter-mangled restore ch31 'Gibeonites as servants' (2:56:46) from 2:56:38 line; Variant-A split 3:00:50/3:00:57; Variant-A split 3:23:28/3:23:35; Variant-A split 4:22:29/4:22:30; Variant-A split 4:37:22/4:37:31; heading Sign-in strip ch3; heading Sign-in strip ch9; heading Sign-in strip ch29.
+- 'Sign in' bleed: 59 segment(s) contain the trailing "Sign in" UI token (page-chrome bleed, same class as the 1755 counted across #001–#095); flagged, NOT bulk-stripped — cleanup pass is ledger item pj-signin-bleed.
+- Duplicate timestamps in the PDF build (the panel shows two entries at one second; kept as separate segments): 3:57:37.
+- CHAPTERS: chapter times in the report are Chapters-tab-style times (the report carries no source note for #96); this file's times are first-segment-derived (0-30s after the report times, as elsewhere). Two chapter headings were restored from chapter-mangled lines (ch2/ch31); their times are the first segment after each heading. Three headings were cleaned of trailing 'Sign in' bleed (ch3/ch9/ch29).
+- DURATION: the stub said 17030s; the report player duration is 4:43:49 = 17029s, consistent with the last tail segment at 4:43:38. The report duration governs.
+- GAP: the PDF print ends at 4:39:09 and the tail starts at 4:39:50 — a 41s gap with no captured segment, recorded as a genuine gap, not filled. Tail corroboration is the report tail block (30/30 vs the tail JSON) + first-3/last vs the report.
+- DUPLICATE TIMESTAMP: 3:57:37 has two segments ('any uh' / '[Music]'); kept as separate segments (panel shows two entries at one second).
+
+## Chapter 1: Map analysis and connections (0:03)
+0:03 more on i it's just the more on uh i'm just talking moroni
+0:12 and what y'all think this connection between the more and the more men
+0:20 has to do with all this you know we haven't really went that way you know i mean i don't know too many that have you know what
+0:28 i'm saying but somehow you know i mean i don't know man you know don't mind me
+0:35 i'm just looking at this uh david rumsey map you know no cap on antarctica's chest bone man
+0:45 thinking about mormons and mores you know i don't think that's been done before you know i mean so i like to be original
+0:53 shout out to the cons man welcome to the fourth in stomach
+1:00 we in number ninety four my [ __ ] i know you weren't expecting to be popping off like this i wasn't expecting to be popping off
+1:08 like this how could you expect to be popping off like this but we popping off like this we're just coming with an original
+1:17 thought and oregano flow don't mind us this drive nation we build it you know we looking at
+1:25 orientation the world they gave us spun us on a ball did not include the lands
+1:33 the surrounding lands of antarctica so this ice age that hit us according to what they want us to
+1:42 believe it turned all this to ice and the 1500 1600s and all that Sign in
+1:53 i'm just digging on it man don't they say that the nagas get more nagarish [ __ ] get more niggerish as they
+2:02 uh approach the polls that the races get darker as they approach the polls or something like that i mean what they say the racism man
+2:10 hey check out these gateways though check out the gateway saying oh outside the gate look at this man
+2:17 so they put this gateway right here underneath the africa that's where they're looking for the presta right and even if
+2:25 they ended up finding the presta in the promised land over here what they trying to tell you
+2:32 is that the presta also has to drop outside one of these ice walls you know maybe the press to set up
+2:40 outside this one because he said nah it's too hot over here wherever this jabroni is
+2:48 yeah it's too hot over here i don't want to set up set up outside of that ice you know what i'm saying it's too it's too hot
+2:57 you got thought to move an island you got all kinds of stuff over there mason man i'ma go to this this exit right here and i'm a set up
+
+## Chapter 2: Prester John investigation (3:05)
+3:05 shot man and my [ __ ] we talking about gran presta
+3:13 john and we will get back on our ko farah out to rock and the deja flow and how it
+3:21 appears you know in this investigation things are appearing that the same as the christian anti-christ is king david
+3:30 and they don't know that they have this inward hate for king david you know they love to focus on he wasn't a perfect man because of this
+3:38 such and such they had to make david imperfect because they had to to create their own perfect you know
+3:46 before there was a jc uh uh a messiah there was a machia so most of what that's coming from is
+3:54 coming out of this you know john flo presta john and they had to incorporate it in the new test to put some of this this this magic you
+4:03 know in their spell vibration we're going to talk some necromancy we're going to talk some mad arabs and some
+4:10 necronomicons or naka you know what i'm saying necromancy you know me but this is the magi
+4:19 i can't make this up why is presto over here outside the outside the gateway what's president doing behind the wall
+4:28 man preston what you doing yeah man
+4:36 i can't make this stuff up man preston john's outside the wall okay
+4:44 over there showing you how to get in and out like harry tuckman huh don't they call her moses
+4:53 what y'all think the more man's got to do with the moors
+5:03 and why do races get darker as they approach the poles there's some
+5:11 type of color ruddy nagas outside the poles you know what i'm saying i mean what they say man i'm just
+5:19 i'm just popping off man don't mind me what did robert knox say in the races of man
+5:28 talking about the land of fire the land of fire man terre fuego car
+5:37 we've been digging on these maps right it is
+5:45 probable that the miserable dark colored population
+5:54 wandering on the outskirts of the land of fire are not red indians but a race analogous
+
+## Chapter 3: Antarctica and the ice wall (6:03)
+6:03 to the australian so in their mind red is you know like pink or pale or
+6:11 something you know what i'm saying what we know is we're when they talk red they mean ruddy like brown like indian red look at the indian red crayon
+6:20 and look at your grandma and see that red complexion coming out you know what i'm saying in that copper you know deep copper you know mahogany
+6:29 tone you know what i'm saying that's the real red ruddy which is the same as the australian but remember when they talk australia
+6:38 you know what i mean here you know they they tripping man you know
+6:45 they tripping when they talk on straight then we have uh some antarctica maps up here
+6:53 digging on australia's what we got over here oh yeah there we go australia's
+7:02 so don't think about some little continent of australia australia is all of it man we're talking tarzan
+7:11 we're talking horizonte man talking holy land so when they connect australia connected
+7:18 with torizonta connect with antarctica pre-ice cat you know i'm saying before there was any cap
+7:27 on antarctica's chest ball we're just digging on this in real time and they
+7:34 they saying right robert knox is saying that these dark-colored people on the outskirts of
+7:44 the lane the land of fire terra fuego what do you see here
+7:50 terra de fuego outside of south america right india superior put it all together
+7:58 because these three india's i mean this is the main india man this is tarzan man you know what i'm saying
+8:05 preston had to hold this down which is probably why he's popping up on these maps like this you know what i'm saying is he's going crazy he's going crack
+8:14 right yeah i mean he's outside of antarctica
+8:23 right terry fuego is all this all that yeah i mean
+8:31 preston got to be over here right or he got to be anywhere but he he's being depicted he thought it was just
+8:40 play play but now they're showing you landmass and openings and things in between and things swimming around
+8:47 you still take his play play but now you think all this is man you don't think nothing of it because that's not on your ball right all this
+8:56 land all this land with stuff and people doing all these
+9:03 things a lot of strangeness a lot of weird things and you can even exit that to get
+9:12 out somewhere they cut it off though but you think this map is black play man
+9:19 we went out of one barry and you continue on out
+9:26 from barrier to berry all these are gateways
+9:33 and the races get darker as they approach the tear de fuego land of fire
+9:43 polar or arctic races of men darker in color swarthy peculiar what they're talking about the land of
+9:52 firemen like they talking terrific right there's a reason we're talking about this ice age man because it has
+10:00 everything to do with tarzan everything to do at tarzan
+10:07 any questions lots of questions right this is drop nation we have lots of questions Sign in
+10:15 like can you really get you know straight out of the barrier you know
+10:25 are they blocking it they put that antarctic treaty up in the 60s or whatever so that all these
+10:32 nations protect the ice wall like game of thrones you see tara's onto right here just chilling
+
+## Chapter 4: The holy land debate (10:41)
+10:41 and tarzan means holy land and you telling me it's play play
+10:48 holy land the region where most biblical events took place
+10:57 why is tarzan right in your face and why are they walking around
+11:05 the holy amount of harmonics changing the temperature with ancient technologies
+11:26 horizontal wow holy land wow holy
+11:34 land man where most biblical events took place man i'm just talking to horizontal
+11:43 now they got santa claus man come on man now you google terzante they take you to
+11:51 israel you know over there right in the middle east do you think his play play is always
+12:01 saying love to the prosecco
+12:05 [Music]
+12:07 who gave us this map man found this map for a naga man well mapped out it don't look like it's just a land of ice
+12:16 it was just icy things happening just don't look like that is all i'm saying don't look like that it's always sad
+12:25 terry de fuego is not just this piece right here chair de fuego is covering a whole lot more when you
+12:31 talk australia's you just talking australia's so they
+12:38 have tara de fuego fuego
+12:49 let me get back here man fuego right but it's all this fuego that leads to the gateways fuego and
+12:57 they want you to believe you're on the ball so that you don't connect to this other land so that you think you got to be spinning for the rest of your dog own life
+13:05 you will never be still you will never be still you'll never stop spending man you think hawaii our creator created
+13:13 us to put us on a ball and spin us at a thousand miles per hour or is there more land that you just walk
+13:22 to or take a boat to or you fly to like anywhere else but they're guarding it so they got us inside thinking oh you
+13:30 know there's a shortage of this shortage of that this is australia's which means a southerly direction
+13:38 they don't even that's not even the name of the land it's just letting you know that it's southerly antarctica
+13:46 southern so perhaps the name of the land you know
+13:54 has more to do with a holy land and a lot more connectivity
+14:04 i love surfing away with you my knock is good i know for sure my knox is surfing away with me
+14:14 and we know this so what's the connection between tarzan
+14:22 and north and south america you see how it almost seems to connect
+14:29 at a higher point you know i mean is that where the san benion is because you know we got an author saying that
+14:38 it's at the connection point between antarctica and asia we said where's asia i said where's asia
+14:46 where you think north america is is asia so where does antarctica connect to haiti Sign in
+14:55 or is this also asia south america you know what i mean you know i mean
+
+## Chapter 5: Mormonism and indigenous history (15:06)
+15:06 oh yeah we just talked to moroni tony morrow i told you i got this more
+15:14 thing on my mind connection with this more and more man flow
+15:23 uh moroni according to the book of mormon was the last nephite prophet
+15:38 historian and military commander who lived in the americas so we are talking the indigenous khan
+15:46 history right on time i purposely been kind of holding this connection back with this mormon thing because i already know
+15:54 like that's the final piece so i just wanted to get all these other pieces in line so i can pop off with maximum pop off this so look out for the series
+16:03 maybe we'll connect it um exclusively at 432 432drop.com but it's going to be called mormons
+16:11 uh digging deeper you know i mean we're going to go and start connecting all this uh book of mormon flow and you know all these characters and
+16:19 they're all happening at the same time as the kalelu's flow which is crazy right because we got history and kaleilas from the you know
+16:27 first century second century third century bc's and all that so i got a feeling when we started
+16:34 lining up this kaleilas flow man they're called roman hebrew roman jewish
+16:41 uh you know whatever man we're talking the hebrew khans the hebrews man
+16:48 when we start connecting that with this book of mormon man you know that's something that i know for sure
+16:56 very very little you know uh attempts have been made to bring those two worlds together this
+17:05 kalelus history sylvanas taught texas and all that bravo flow uh with this moroni flow you know what i'm saying
+17:13 or uh more on eye i love to the bro i see your duke of tears man
+17:20 i got respect for the bro he represents for who he is you know and i believe he tells you know what i'm saying the
+17:29 the clearest perspective he can for his tribe you know what i mean and i recognize that and you know i
+17:37 i believe the bro recognizes you know what i'm saying uh what we're building as well you know what i mean so hey we're gonna you know maybe get a
+17:45 snip of this because if you really want to connect the more and the more man this broke on connected like
+17:53 enough said you know what i'm saying so you know we might come back to that for the dismount man but you know i'm just
+18:00 bringing you all into it man bringing us on into america man because this is america man when we talk president john
+18:08 we're talking the india's the india superior right
+18:17 the asia major we're talking horizontally because just
+18:24 like we got tarzan there we could also research tarzan's all throughout north north america and south america i mean tarzan is all over the place so i
+18:33 think all this is tarzan promised land they're just picking out
+18:40 carving out their pieces of it there's a lot of theories around joseph smith you know some call him monoga some say
+18:48 he was a nag you know what i'm saying somehow this and this guy flipped it is this and that i mean i've heard that before i don't
+18:55 know i told you i held off on even really meditating on it until i was really ready for the connectivity and Sign in
+19:04 i didn't even expect to be talking about it right now so we must be getting there man you know what i'm saying but you know
+19:11 just know there's a character named moroni in the book of mormon later known as angel moroni who presented the golden place to joseph
+19:20 smith who translated the plates upon which the book of mormon was originally written according to the book of mormon
+19:27 moroni was the son of mormon all right so there's a guy named mormon right it's not just a religion it's a guy named
+19:34 mormont more ma all right and his son is moroni all right the
+19:42 prophet for whom the book of mormon is named all right
+19:48 so moroni shares a name with captain maroney a much earlier book of mormon figure
+19:55 of whom mormon wrote highly so maybe he's the same guy as captain moroni okay i mean that's a good place to start
+20:03 with mormons digging deeper he looks like a you know superhero you know what i'm saying okay and the book of mormon tells that moroni
+20:12 served under his father commander-in-chief of 23 groups of about 10 000 nephites each
+20:21 so moroni served as commander-in-chief of 23 groups
+20:28 of about 10 000 nephites each group that's two hundred and thirty thousand
+20:36 nadas because you know these net fights are in america they knock us man so we're talking the chief
+20:45 okay you know who battled against the lamin knights
+20:53 so i don't know who's who yet some of you are already ahead of me with this so you know we got to dig on it upon the net fights defeat
+21:02 at kumora which kind of sounds like the gumora flow you know what i'm saying with the sodom and gomorrah but let's go
+21:10 amor let's go moroni was forced to go into hiding and to wander from place to place
+21:18 to avoid being killed by the laminites moroni was later known the last known survivor
+21:26 of the nephite nation okay okay i mean all right you know yeah here we go we're going to look at
+21:33 these records man these jaredite writings also contain extensive commentary by moroni especially in ether four ether five ether hey either
+21:42 my knockouts they got books called ether we gotta dig on ether man cause we in the ether man moroni was the last
+21:48 prophet to write in the book of mormon the last one huh
+21:57 jc has shown you unto me so yeah you know it's it's the jc show but if you know if you know
+22:04 they consider quetzalcoatl as jc
+22:11 so their jc is kitsa kawada who is uh you know one of these israels you know i'm saying one of these toltecs you
+22:18 know i'm saying what the bro does break down is that their gods are people all right their gods are the
+22:27 what he would call the moors right so their gods are the most right and that's kind of where he's getting to
+22:35 you know but they don't know it you know the the layman in the mormon flow don't know that these
+22:42 angels and whatever these gods and these these high power people you know are actual people
+22:50 you know i'm saying indigenous kinds you know whether you call them more you call them moab or you call them
+22:57 judah or whatever you know all this you know you got to decipher between all this uh scepter for judah got the drop
+23:04 shout out to you you know he's connected some things man you know more northern african berber or are they Sign in
+23:12 the barber though you know barbara means swamps swung you know connects with the swan knights so i
+23:20 can't just be jacking titles around here man all right all right joseph smith introduced by the religious
+23:28 founder joseph smith all right in seneca county new york shout out to the seneca notice man from
+23:36 mormons to post-prophet and author of the book mormon okay explained by smith that's meaning more mind
+23:44 from english more egyptian mine or good
+23:52 good more okay all right man stop it man i feel like you're on this play play again but yeah he has a great drop in uh these
+24:01 are good videos um you know i assume i mean you know i haven't been able to really dig on it you know in in entirety yet but shout
+24:10 out to flo tech king shout out you know i'm saying the scriptures of judah he said joseph smith the hebrew is i'll see i said i told you some people were
+24:19 bringing that flow together so you know did they hijack joseph smith man you know or what happened we don't
+24:26 know we don't know man but it seems to be connection between the more and the more
+
+## Chapter 6: Shambhala and Prester John (24:34)
+24:34 man let's go man we'll get back to it you know i'm just
+24:42 you know spiraling up right now we definitely gotta get back in the shambhala flow shambhala and the presta
+24:50 john look joshua
+24:53 [Music]
+24:54 like it says in the book of the beginnings is being compared to kids of course here's our here's what we're saying
+25:01 right so this shambhala flow is the sibola flow is the kalades flow all together
+25:09 sheba is shambhala or the land of shabbat shambhala is literally the son of jocton the son of eber heber or cavare all on
+25:19 your maps but shambhala is under the name sibola or sevola
+25:28 caveira you know eber is is covered with a q subtle they make it confusing you
+25:34 don't know that's heber hebrew but the press that connects with the shambhala flow whether you're talking to
+25:42 india over there or the tibet over there you know all this right so just keep this stuff in mind we're gonna get back into it
+25:51 preston's everywhere if you can't tell you know what are you talking crusades and crusade texts he's in all these sources you know
+25:59 always referred to as king david but we also know it's a title right this is what we've gathered moshe is also a
+26:06 prester john a a priest and 40 years king of kush he's a king moses
+26:13 in the book of jasher he's a king for 40 years of kush but we also got kish and we also got cash who's asher
+26:20 and a lot of the nimrod flow is being stolen out the line ashore just like the
+26:28 you know um ofer or the the hevelli or the sheba flow that's coming out of kush is also
+26:35 coming out of choctawn but yucatan jacktime is being slept on but we know we're talking yucatan we know
+26:42 we're talking meshi mexico mashika moshe preston
+26:50 okay few legends have stirred the imaginations like shambhala and the kingdom oppressor john don't you know
+26:58 don't you know this is a noggin man it's a [ __ ] they talk about a super duper noggin right god he got
+27:07 his david flow tibetans believed shambali is a hidden kingdom where great spiritual masters ruled idyllic rooms Sign in
+27:16 and medieval europe to john was the title of a priest king who reigned over mr mysterious kingdom in the indies
+27:25 america right three indians or we're talking antarctica somewhere there were some though who who came to
+27:34 believe president was really the emperor of ethiopia again that's a generic term for dark skinned people wherever they are as
+27:40 an ethiopian burnt face they say was there any historical reality to these stories originally they were not
+27:48 considered fables at all and many historians have offered theories explaining these mystical kingdoms manager the search for president john
+27:56 [Music]
+27:57 is being equated to you know the the search for atlantis the search for shambhala the most
+28:05 mythical i mean you're talking dragons and and genghis khan all in one right it's the most exciting adventure you can
+28:14 ever be on but first you got a ktc so you can see clearly with a 360 dragon
+28:22 flood eye perspective that this is all you there's more more and more s'mores all this stuff
+28:29 is about subduing the magic it's about these magi it's magic going down
+28:36 atlanta said moo and all this this is magical dave took the magic away we were brought up without the magic we
+28:45 got cell phones we got their magic we forgot how to communicate
+28:52 without their technologies and frequencies 5gs jeez
+29:01 but i ain't talking jesus i'm talking joshua like it says in the book of the beginnings
+
+## Chapter 7: Toltec and Egyptian myths (29:21)
+29:21 for dropping this drop as shu and and are in egyptian mythology and moses and joshua conducted their
+29:30 people with the solar orb around the circle of signs overcoming the opposite powers
+29:37 postulated by the early man so in the toltec mythology hawa remember hues
+29:45 mock so we're talking about kiers this mock title is also in the pic dynasties mock
+29:52 is a title hue is hawa we're talking priest kings hawa matseen
+30:00 and kitsuku bring it back so they're comparing egyptian mythologies
+30:09 with the hebrew you know uh original you know i'm saying stories coming up in tonight now
+30:18 as shu and anhar in egyptian mythology and moses and joshua conduct their people
+30:26 overcoming the opposing powers postulated by the early men so and told tech right we're talking so
+30:34 faintest of taxes genealogy never connect this
+30:44 we're talking israel because you you talking tall tax you talk to attack there's a great book
+30:51 called the toltec way you're talking israel sylvanas took taxes shout out to the
+31:01 texas family battle up we in battle time so the toltec mythology
+31:09 hawaii maca hawaii and quetzalcoatl conducted their people through the pilgrimage and wanderings recorded in
+31:17 the picture writings a walmart like moses wrote the code you know who else wrote the code moses
+31:25 mama needed but we'll get back to the three moses and so did who uh anon ben david but we
+31:34 gonna get on that antion right quick right quick we're coming in high hawaii Sign in
+31:42 like moses wrote the code of laws for the nation he's a coal keeper
+31:49 and conducted the civil government he's the khan remember he passed his
+31:57 powers to joshua as he was going into suspending animation where his eyes were never dim nor his
+32:06 natural force abated removed lesson gets a quota get to kawato right
+32:16 you look up kids of kawada you're gonna get a rainbow dragon man so this is a rainbow dragon just like
+32:23 you know the book of genesis with the rainbow and hawaii says this is a covenant between me and the earth you see this bow in the sky you already
+32:32 know you know this covenant always exists you know what i'm saying so it's a koala is a rainbow dragon
+32:40 and i believe that that rainbow refers to the rainbow dragon in the sky which became the sign or the mark that
+32:49 the christians use which the mormons have a piece of the connection as they refer to get to collado
+32:57 as jesus christ right there's a connection there we've we've dug on before you know we're talking
+33:05 priest kings we're talking prestors prester john's priest king so
+33:13 joshua is both a priest and king gets a call to us both the priest and king
+33:21 you know when i say king i mean khan khan of the tribe not king in the european sense but the khan you know what i'm saying you got to get your mind
+33:30 out the mind of hijack man get your mind blown out the mind of a hijack so when kids of koala begin
+33:39 to give the laws instead of hawama right so just like moses and joshua
+33:48 is being passed this energy's the khan is being passed from hawamak to kitsa kawada
+33:56 from hawaii mazin to get to kawada the rainbow dragon who has the sun
+
+## Chapter 8: Quetzalcoatl and the dragon (34:07)
+34:07 yeah i'm just digging on it man you know sometimes you got a digger
+34:17 put in a jc and uh canceled
+34:47 some lds authors have seen christian parallels to get to kawhi all right because you know
+34:56 it is claimed that lds scholars believe quezo cuaddo was jc so
+35:03 just know that that claim exists same drop making some stuff up you know we know that
+35:11 moses you know has his dragon that he he creates you know this copper dragon to heal the people after they've getting
+35:19 cursed by these dragons and numbers 21 you know hawaii says make you a a cop or dragon which they translate as
+35:27 brazen serpent but ain't no brass it's copper and you look in the brown driver's
+35:34 bridge gonna bring you right there so it's copper not brass and it's not a serpent snake it's a dragon and this
+35:42 dragon whoever it bites or stings with that fire gets life not death life so moses has this
+35:50 copper dragon giving a naga life in numbers 21. i'm just breaking it down because this is what the back story is
+36:00 when they try to incorporate this stuff into christianity however queso quatto's association with
+36:09 the feathered serpent constitutes snake worship it constitutes the fact that he's a rainbow dragon
+36:17 a feather dragon like a kitsel bird you ever look at what a a kidzo bird looks like
+36:31 a quetzal we gotta dig on these cloud floors man Sign in
+36:42 go get that cloud for us drive we did a couple years back or something let me get some water man it's about to
+36:51 get good man
+37:01 here we go there we go costa rica cootie mayo
+37:13 so they got these ketzel birds i'm gonna go right there man i know they got some pictures up here around here
+37:20 these cuados oh maybe what happened to that
+37:31 they giving these type of pictures man where's a good picture of a cat's man come on man i came over here but at least we can see you know saying
+37:40 that these quetzals are in these cloud forests these are these are lofty dragons right
+37:47 these are lofty dragons the cuado means dragon they say serpents so you know let's see if we can get
+37:56 a better picture of these quick quads or these kids there we go i don't know why they took that down off the page like
+38:02 look at these beautiful rainbow birds look at these beautiful rainbow birds
+38:10 look at these beautiful birds and they up in the cloud fours they up in high heather man
+38:17 so the kitsu is named after this beautiful rainbow bird or rainbow dragon imagine
+38:25 the cuado imagine the dragon with this type of color flow you know i'm saying in the high cloud forest
+38:32 popping off yeah i mean so just just keep all this in the flow man i'm just again we're just popping off
+38:40 when they talk kitsu that's all they talking about that's all they're talking about cawado is a dragon we already know what's
+38:48 popping up moses got this copper dragon given another life some christians claim that this
+38:57 association is therefore inconsistent with the worship of jc okay well that's the alchemical serpent you know
+39:05 some lds authors have seen christian parallels two gets a cuado huh at least some of these parallels
+39:13 were probably imposed however by the secondary sources who also sought a christian connection to native myth
+39:20 quezo collato plays a minor if any role in the modern lds apologetics christians or critics should
+39:28 not however act as if the association association of a snake with christ is completely forward or
+39:36 straight so they're like look it plays a minor role you know this this cloud dragon does play a minor role
+39:45 but you know how they hide it i mean if they if they're saying kissel plays a minor role
+39:53 that means he plays a major role a major role in christianity
+40:01 because you're my your messiah it's not this jc jesus jesus that you get in
+40:09 christianity your mashiach is joshua or quetzalcoatl but you changed him to jesus oh joshua
+40:18 means jesus yeshua is is joshua you better choose your joshua
+40:25 get some kewado lettuce people to the promised land my dog you know what i'm saying jc never let
+40:32 you nowhere oh he he died for my sin the mark the sign is the rainbow dragon
+40:40 it is the town and it that is israel monaka that is the tribes of hashirah the tribes of hawaii
+40:49 we the tribes of hawaii dig on it man and our joshua
+40:56 might have been able to morph into a rainbow dragon i mean why not he was stopping the sun he was making the sun
+41:04 stand still did joshua make the sun stand stick
+
+## Chapter 9: Joshua's magical acts (41:15)
+41:15 script okay here we go josh make sun
+41:23 stay still are they going to take us to joshua 10.
+41:29 that's cool we go we go we're going to dig on joshua but just know that on on the day hawaii gave the ammo
+41:38 rights right we've been talking sodom and gomorrah or amor amor
+41:46 over to israel this is why they mad son this is why we've been beefing son they didn't appreciate how joshua was
+41:54 running through all their kings and you know helped out the president was mowing down all these sultans making them pay tribute man
+42:02 they have to hide our identity man but they can't hide joshua forever they can't hide kiss of cowada forever we are
+42:09 talking priest kings hey go dig on that uh prophecy of joshua
+42:18 and the qumran scrolls man and joshua prophesies that out the lord of david
+42:26 you know out of jesse's lord the sinless jesse will come this kind of cons he prophesied about
+42:35 david joshua prophesied about david but you forgot that joshua was a prophet
+42:42 awashawa yeshua you better choose your yeshua
+42:50 yeshua said oh yeah now i hit home if i say it like that if i say joshua you separated in your mind
+42:58 if i say yeshua you thinking jesus that's cool now you can see the phantoms and duplications of hijack city they made
+43:06 two joshuas they made you go after one that led you nowhere and the one that led you to the promised land you forgot
+43:12 and catch a kawada oh that's just some uh paganism man this is a praise con
+43:21 this is the rainbow drag the cancel the quad
+43:28 stand clear the the cancels here joshua said to hawaii
+43:36 joshua is speaking about the creator you know he ain't saying uh the creator sent me you know
+43:45 he's speaking to the creator right in the presence of israel not moab
+43:53 israel right and he says oh son stand still whoa over get
+44:02 look to stop the sun is one thing to make it stand still in a particular place is another thing
+44:10 to stop the sun from going at what the what nasa say what
+44:21 how fast is the sun moving and we gotta figure this [ __ ]
+44:28 okay gotcha the sun and solar system appear to be moving
+44:35 at 200 kilometers per second or an average speed of 448
+44:43 000 miles per hour gotcha
+44:51 cool let's go with nasa for a second as long as we can let's let's try to rock with nasa for a sec
+45:00 joshua says to hawaii in the presence of hasherah israel
+45:09 quote oh son stand still over
+45:16 gibeon oh moon over the valley of ajala
+45:23 moon go over there sun you go over there so the sun stood still and the moon
+45:32 stopped till the nation avenged itself on its
+45:42 enemies who's the enemies the amorites the moabites Sign in
+45:49 and on and on and on according to these wars i'm just being specific to this right because it seems to be
+45:59 where the hate is coming you know we're where the residue of hatred turns into a reservoir of hatred
+46:09 do you know what type of magi you gotta be to make the sun stand still when it's traveling at
+46:18 448 000 miles per hour according to nasa
+46:25 if the sun is traveling at 450 000 miles per hour joshua is stopping it
+46:33 the moon same thing stopping it you go over the valley of agilent
+46:40 you go over get it give me a until i have avenged my enemies man i need more light man
+46:48 i need more light so you go here you go here you know what type of magi can do something like this
+46:58 gotta be oppressed to flow you don't get no more magical and mythical than presta john
+47:05 but i'm not just talking about a physical thing i'm talking about a spirit i'm talking about a ruach that's passed from mo shea who's
+47:13 partying the waters to joshua who's now part of the waters stopping the waterfalls from falling telling the moon to go over
+47:22 over agilent and his son to stop over giving him man
+47:35 it's also a body bag uh to the flat drop community
+47:43 gonna get on our flat drop real heavy man we're gonna get depressed at 100 i'm pushing straight man i'm taking five eyes miles if i he said man just
+
+## Chapter 10: Flat earth perspective (47:51)
+47:51 you know put the hijack to sleep man go ahead and hit that press the 100 you know on their headphone and do it for the try man
+47:59 right now it's the hottest you know uh thing smoking man dragonfire man i'll pray so why so it's not just me it's the
+48:07 entire tribe drop and drop and that's what makes it the hottest terra fuego you know what i'm saying
+48:15 you know on the earth plane and i think all the knockers across the earth plane is feeling this somebody asked a question man what
+48:23 happened to all the nagas man in antarctica across the across the barrier
+48:30 i said man you know maybe they're us maybe we're them
+48:38 and we all are prophesied to return right flying on the wings of the way we
+48:47 talking the kids with dragon the rainbow drag yeah it's a body bag for the illusion
+48:57 cause if you're spinning on a ball how
+49:04 in the world can you make the sun stand still while you're spinning at a thousand
+49:12 miles per hour and you yourself according to nasa are traveling at 67 000 miles per hour
+49:20 on the ball of earth that doesn't include no parts of australia's or the real antarctica wall
+49:29 or no lands beyond it can't fit on your ball but he's stopping the sun from
+49:38 he's the sun is still now in the solar system if you made the sun stand still all of a sudden
+49:45 what would happen complete chaos right all those gravitational forces get intertwined
+49:52 joshua would literally be jamming up the entire solar system right
+49:59 but he didn't the sun was free just to stop over gibby Sign in
+50:07 without causing no gravitational field forces to fail in outer space it didn't affect you know nobody
+50:15 it's just that the sun that light might have been a little late arriving you know it might have been
+50:22 more darkness than usual in other places you know because they didn't have the sun traveling to it yet
+50:29 but once the sun travels to that area you have uh you know daytime or once the sun is spiraling
+50:38 in a you know uh you know navigating and you know circumnavigating your area you got summertime when the sun is going on a a
+50:47 different navigational you know it goes in it spirals in and spirals out you got summertime winter time when it's spiraling around you you got
+50:56 summer time but every day you know the sun at least at least around here you know because the sun deals with us a moroccan
+51:04 in europe they had days of darkness where the sun didn't even go over there so just like joshua was making the sun stand still
+51:13 right here in america hawaii can make the sun not go
+51:20 into europe and now you stay over here they in darkness they had to beg estabanico
+51:29 to bring out the sun man because he had some connection some indigenous flow that was able to
+51:36 connect to some magi magic man yeah there's a lot of prospects for
+51:43 their jc esteban is one saint stephen he's also dare jc in the sense you know but
+51:52 that's also a reflection of this joshua right here a little bit of moses a little bit of daniel you know
+51:59 a lot of john the baptist who is president john you know a lot of uh elijah you know the
+52:05 tisch bite or you know the wanderer we're gonna talk elijah love tonight spiral he's dropping some elijah drop go
+52:13 get that drop from the oc not spyro popping off all right so that's the body bag for the illusion
+52:20 you ain't spinning on a ball unless you're calling hawaii alive right that
+52:27 that this didn't happen right so if it did happen you ain't on the ball that's always saying
+52:34 but joshua did make the sun stand still and this is major magic they got jesus making the water
+52:42 walking on water turning water to wine he ain't doing no type of magic magic magic like this right he ain't making
+52:51 the moon stand still in the sun stand still where the sun stood still and the moon stopped joshua
+52:58 is special yeshua this yeshua is special these are elite level
+53:05 magi now who's this joshua man
+
+## Chapter 11: Quetzalcoatl and Jesus (53:13)
+53:13 the quetzal the rainbow
+53:20 dragon
+53:32 i always forget a spell gets a quad i can't download it man but now you know just for visuals sake
+53:40 you know so you see we say you know love to carry mayo all my eyes been dropping on this rainbow dragon
+53:49 you know this artwork and they call it quetzalcoatl because quetzalcoatl is the rainbow drag right
+53:57 because the quetzal is the rainbow
+54:00 [Music] Sign in
+54:04 rainbow bird rainbow drag gotcha it's a lot of depictions of quests of
+54:13 quetzalcoatl is is this also the rainbow in the sky in the book of genesis the covenant
+54:20 the mark who they now call jesus who's on the mark who's on the cross but the original mark the original cross
+54:28 had to do with the original mashiach that's hitting the mark this is a sign to the tribe this joshua flow
+54:38 and they spun it off into their latter-day saints and they know that they're they're yeshua
+54:46 they know that this is representative of this rainbow dragon that's what he said well you know it
+54:53 does have something to do with it but this the serpent ain't that bad don't don't trip
+55:00 remember moses made a serpent remember that and they try to make excuses because they don't want to admit
+55:08 that this cutso is everything this qual this dragon is everything when you talk joshua
+55:20 question plays a minor role but uh hey don't act like there ain't no association between the snake with
+55:27 christ well christ means anointed and snake they mean dragon so they mean an anointed always has a dragon
+55:37 right christ means anointed so our anointed our mashiachs always
+55:43 rock with a dragon man free phineas man so yes there's a correlation between the
+55:49 dragon and the hebrew mashiachs that's why moses number 21 pops off with
+55:56 his copper drag hi amazon queens preston john talking
+56:03 about flying dragons everywhere right yeah
+56:14 well the legend of kitakuado is of interest as a cooperative element in supporting the book of mormon really
+56:23 but it is by no means a critical element of anyone's believing that they always say it has something to do with it but
+56:31 it plays a minor role with any you know something small don't don't worry about it i mean
+56:41 yeah it's a cooperative element but by no means is it critical
+56:49 but it is an element it does play a role
+56:58 but it's minor it's minor boss ain't nothing to see
+57:05 here it's uh by no means critical
+57:13 to anyone's belief the association is intriguing to the lds as even the critics agree
+57:21 that certain elements of the legend are consistent with the book of mormon teaching that jc appeared in the new
+57:29 world so they they have to relate this to the new world because the entire book or
+57:37 india's superior because the entire book is taking you know popping off in india superior man the old world is india's period
+57:46 everything you got to flip for these people man fork tongue hike jack city jc appeared no
+57:53 joshua appeared the quetzal bird in costa rica appeared
+
+## Chapter 12: Joshua and the grail legend (58:07)
+58:07 and this high magi had the power to stop this ginormous
+58:14 super duper ginormous sun 96 million miles away
+58:20 traveling 448 000 miles per hour and say stop halt
+58:29 you stand over there moon you stand over there wow
+58:38 hijack city or are you talking Sign in
+58:45 a priest king that controls the elements you know i mean now we're talking
+58:55 rainbow dragon elemental dragons now we're talking platonic solid
+59:03 dragons now we're talking joshua's right yeshua's khan but not jesus the original
+59:12 yeshua that led you to the promised land yeah the o.g
+59:21 all praise a while
+59:41 car
+59:54 in the book of the beginnings gerald massa says what about joshua come on man
+1:00:02 it's preston94 we surfing the wave
+1:00:16 so quetzalcoatl in relation to hawama plays the part of joshua
+1:00:26 ping is joshua
+1:00:33 that's the role he plays hawamak is moshe in the indigenous
+1:00:41 story these are titles mashika mashiko
+1:00:48 meshe messiah hawa ma these are titles
+1:00:57 priest of hawaii priest king quetzalcoatl
+1:01:05 plays the part of joshua when quetzalcoatl began to give the laws instead of a wama he sent a crier to the
+1:01:13 top of the mount of outcry whose voice could be heard for 300 miles around joshua follows moses as the
+1:01:21 leader of israel and instructs the people to go up against jericho his mountain of outcry and to sell it with a shout that altipit had been heard at an
+1:01:29 equal distance as it was loud enough to make the walls fall flat
+1:01:37 the old red land hawa hawala was the name of the original home in the
+1:01:43 north from which the toltecs migrated they came from hawaii
+1:01:57 you don't got to put nothing before your breath can't you get that through your head bone you got to go directly with a
+1:02:05 direct breath breath and secure
+1:02:13 secure breath a revelation that is foundational
+1:02:20 hawaii a wall upon was the name of the original home in the north from which the tall text migrated
+1:02:28 their leader quetzalcoatl wore a road mark with towels crosses not jesus man
+1:02:37 quetzalcoatl the rainbow dragon
+1:02:43 the quetzal right the cancel right oh man
+1:02:50 castle all right this is what the mormons are connected but they say but
+1:02:58 it ain't critical don't trip and it ain't a critical element but yeah
+1:03:05 it's a cooperative element the legend of kitten cowaddle is of interest boss
+1:03:12 gets a cold is of interest to this jc character man because this is
+1:03:20 a phantom and a duplication the association is intriguing
+1:03:30 to the latter-day saints as even the critics agree that certain elements of the legend are consistent with the book
+1:03:39 of mormon now we're back to moroni and more man Sign in
+1:03:48 teaching that jc which is their zeus that's why they love them when you get to the hardest and realize
+1:03:56 that all this mormon hijacked on our land underneath all that is the more
+1:04:02 [Music]
+1:04:05 if they're popping off with the sciences and the magic and the spells of the more we're gonna get into the necromancy and necromacon
+1:04:13 simon necromaca in the mad arab let's go let's go we're going quick we out of here out of here man it's preston94
+
+## Chapter 13: Timeline investigation (1:04:23)
+1:04:23 jc has a very intriguing association with quetzalcoatl
+1:04:30 but now we know we're talking joshua not jesus the original yeshua before
+1:04:38 your new testament made reflections of everything because the old testament just happened
+1:04:45 all this david flow moshe flow all this is a.d history not bc history there's no time for your new jc
+1:04:54 once you put the thousand years back on the timeline body bag for the illusion we put them thousand years back josh was
+1:05:02 popping off in the 1200s 1100s and stuff at the latest 900
+1:05:09 to 1000 but you don't got no bc's man
+1:05:16 if joshua's popping off a thousand a d don't he pre-date jesus
+1:05:24 so jesus will be popping off when if joshua was in a thousand a.d my noggin when would george joshua be
+1:05:31 happening eighteen hundreds what what we now we
+1:05:40 had to comb said we don't we don't got no time for your jc you don't fit into the timeline man you can't push our history back eighteen
+1:05:48 hundred years a thousand years and 300 years and expect us not to you know put all this back together
+1:05:55 again humpty dumpty right and when we put it back there's no room for your history jc new test
+1:06:02 it ain't no room for it it's a sorcery you took our stuff we're getting the babies out the bad for
+1:06:11 but it's infested water cause the spell is to give us a new power so we can't be mhoe no more a new joshua
+1:06:19 when we already got a dracon popping off quetzalcoatl wore a long road mark will cry crosses
+1:06:27 the side the sign right the mark the sign the tile come on man he wore a robe
+1:06:36 filled with crosses
+1:06:50 i'm just saying man so if he's the son
+1:07:01 then we're talking to tao we're not talking christianity we're talking ancient hebrew right
+1:07:11 managing we're talking ancient hebrew then that sign
+1:07:19 is the tau the last letter of the hebrew you dig
+1:07:26 let's get it bigger the last letter of the hebrew is the
+1:07:38 cross it's a quota wore a robe filled with cross sticks
+1:07:48 like you know x marks a spy right mark
+1:07:57 sign signal monument tau which turned to tov
+1:08:07 which turned to the letter t so you got the letter t in english has no meaning it's a dead language Sign in
+1:08:14 why is your name timothy what's the t mean i don't know but in hebrew the t means the tile the cross sticks man this is the most
+1:08:23 indigenous symbol you're gonna find is two cross sticks just like the circle and all these are hebrew letters
+1:08:32 the ie you even got the rope the twisted that's the dragon man they turn it into
+1:08:40 dark wicked the twisted like leviathan the twisted serpent right he's just literally twisted he's just
+1:08:49 literally twisting he's not twisted with a bad attitude twisted but they took this off the uh alphabet a
+1:08:58 lot of alphabets don't even hebrew a left best don't even have the guy you don't need that guy right you got
+1:09:05 the gob now right choose your guy i mean you know so we're learning to break it down ourselves
+1:09:13 the floor plan to get to the ha ha ha ha it'll reveal revelation security breath
+1:09:23 the look so you got a secure breath man you don't need a yah in front because there ya ain't our yacht
+1:09:32 the creator's name ain't hand or work or throw or worship the creator's name ain't worship man that's something that you do when you
+1:09:40 want to go directly to get your revelation your breath so stop putting something in front of your your
+1:09:49 don't even come into the picture before you get your zan and your food if you ain't got the creator's name by the time you get your food the manager you ain't
+1:09:57 eating you ain't eating yet your yard comes after you eat then you
+1:10:05 get that working start throwing hijacks around and you know maybe continue to build
+1:10:14 your place of worship after you you know after you got your food you build your
+1:10:21 wall you build your fence now you know what's contained in it what's surrounding what what it's surrounding you building from the mud
+1:10:30 now you're putting that work in man can't you see how was bringing us together oh it's already written it's already
+
+## Chapter 14: Hebrew letters and symbols (1:10:37)
+1:10:37 encoded that's why keeping a cold is so important and then you keep going till you get to
+1:10:43 the towel and that's what it's saying the mark the sign to mark the sign
+1:10:54 well you know that sign their leader
+1:11:05 joshua gets a collato wore a robe marked with crosses that's not
+1:11:14 christianity right that is the tile that means that those two crossticks in ezekiel
+1:11:22 [Music]
+1:11:23 37 put put them two sticks together for judah for ephraim
+1:11:31 the northern southern tribes connecting is the mark that's the point of the entire story of your bible
+1:11:39 even your quran tells you that hawaii's not gonna forget about the tribe
+1:11:48 the cross stick is the point where it all comes together where the tribes are returned
+1:11:57 which starts with the strong power entering your house your family where you start gathering and driving up
+1:12:05 with the gum i left back gum and you walk through a door together driving
+1:12:12 an entrance a portal first mama to greet you not man mama
+1:12:19 as in proverbs 8 she says i'm there at the entrance crying out to y'all at the entrance of the gay that's mama Sign in
+1:12:27 incorrectly they put man because the breath is feminine
+1:12:35 and the exhale is masculine wow that's your security your added security
+1:12:42 now you hooked in now you got an anchor and with that you can eat you can get your nourishment on the seventh day on
+1:12:50 the seventh letter is your zom which is the zion zion can eat have a cut off day
+1:12:57 seventh letter seventh day i can't make this up then you start building your wall shout out to joy world
+1:13:06 who's surrounded you know who's gonna be surrounded by this blue purple red who's gonna be contained within it and who's gonna help
+1:13:14 us build from the mud put in that work that yod they try to use that to put in front of
+1:13:20 the creator's name as yahwah yad hey wave is an incorrect
+1:13:30 uh what they call it incorrect um assumption
+1:13:37 etymologies yahweh they say
+1:13:47 1869 hypothetical reconstruction of the tetragrammaton based on the assumption a lot of
+1:13:56 hypotheticals and a lot of assuming that the tetragrammaton yode or why right
+1:14:04 is the imperfective it ain't perfect of the hebrew verb
+1:14:11 hawa and yahweh backwards is ha
+1:14:20 and they're flipping it all and now they put a yawn front which only connects to an exclamation of defiance
+1:14:28 that the hawaii is the earlier for earlier form
+1:14:36 of what became heya in the bible right for the strong's accordionist h1961
+1:14:43 under lord they take you to the existence primitive hebrew verb hey yeah but the earlier form is so why now we
+1:14:52 know we've grown right we've grown so we're getting closer to the existing
+1:15:01 when you talk a while you're talking existing which is why eve's named kawa she's named after this existence after this life
+1:15:10 but hawaii is the breath it don't get no more primitive than the hebrew paleo picto after you walk through that door you get
+1:15:18 that breath that ha wa you get that zom because now you can eat and you can start building your wall
+1:15:26 until the tribes come together you got them cross sticks that towel that mark that sign man
+1:15:34 what sign man it's a kodo
+1:15:40 or a long robe marked with crosses the sign identifies him as the one neo
+1:15:49 the one who crosses against koato attain the land of promise the promised lambanak and in his golden rain and heir of wheat
+1:15:58 grew so large that one man could hardly carry joshua led his people into the land flown with milk and honey so
+1:16:06 the correlation between joshua and kids of colder was unreal they both lead their people to the promised land kids dakota got this roll
+1:16:15 filled with crosses and towels he's now given a cold after moshe or hawaii mock
+1:16:25 and this is what the mormons are validating more than one witness right that the legend of kitsuko is of interest
+1:16:33 as an element to support the book of mormon why would a rainbow dragon be
+1:16:40 so important why would the quetzal be so important
+1:16:48 and who is quetzalcoatl Sign in
+1:17:01 he has another name they call him what israel the third israel the fourth in the forbidden histories of america he's called
+1:17:08 israel the fourth or whatever so he's also named israel i or under the title of israel
+1:17:17 who else would be right joshua leader of israel
+1:17:26 let's talk about it let's talk about it we we out of here you know i just wanted to let you know that this ain't nobody's play play when we're talking
+
+## Chapter 15: Moroni and Mormon history (1:17:34)
+1:17:34 moroni and they're prophets and when they talk jc
+1:17:43 can't just throw jc jc out there on us right we know that jc has a strong correlation
+1:17:52 jc has a strong elemental correlation with the kitsu drag
+1:18:01 joshua yeshua let's go let's go we'll get back on this moroni
+1:18:10 cause you know it ain't no baloney it's all happening
+1:18:19 wow i mean this moroni ain't a baloney even on the last piece here it says in the
+1:18:27 latter day same belief moroni was resurrected oh phantoms
+1:18:34 duplication but look at the timeline man hey this is gone and once we connect this stuff it's going to blow the investigation wide open
+1:18:42 we all press the 94 but we're really just getting started my knowledge i really see how the wave works and how the water flows
+1:18:50 they waiting for our water to dry up man we in the oronaco flow man come on i'm saying we surfing the wave in the blue now and the red now i'm just
+1:18:59 talking mississippi i'm just talking moroni
+1:19:06 moroni was resurrected after his death and became an angel
+1:19:09 [Music]
+1:19:11 who directed joseph smith to the location of the berry golden plates in 1820s
+1:19:25 so a few years into the tecumseh war
+1:19:36 they want us to believe that this moroni popped off while the chicago
+1:19:45 are being exterminated and directs joseph smith to the location of the berry golden
+1:19:53 plates so he was like yeah yeah slaughter yeah
+1:20:00 yeah slaughter them let me help you get some drop joseph while the children of israel are being slaughtered
+1:20:10 i don't know man about this moroni man he's the son of mormon something like that hey man
+1:20:17 well we're going to talk moroni man it's getting crazy it's a lot of baloney when it comes to this moroni
+1:20:25 and like i said with this question flow forbidden histories of america page 70 of the pdf it goes right into it
+1:20:33 right after you got the nehemiah the adorous 775 the conquering or reconquering so it's
+1:20:41 going back and forth between these tribes which appear to be these davidic tribes these tribes that have
+1:20:48 a connection with the you know or a king david in the american empire
+1:20:55 called kalelus which again kalelus means promised land and we're just talking
+1:21:03 quetzalcoatl the promised land let's keep going so america is named after this a mary Sign in
+1:21:11 not a miracle vespucci but a mary a marie a mary
+1:21:20 because he conquered the american empire man right this is 8th century stuff
+1:21:27 they want to talk swans and barbers but they don't want to talk sylvanus told texas and the swan boats
+1:21:36 and the ships of solomon and again bravo sylvanas bravo they say
+1:21:44 popped it off and so vanessa texas is coming after him so that reminds me of a david solomon flow
+1:21:51 but again solomon is an ancient title so he's not the first solomon he's not the first david or dodi or dawi dawu you
+1:22:00 know i mean so this bravo is where they're getting the barber title so if you're not connected with solomon and the barber for real
+1:22:08 you over there uh cap man y'all full cadbury you know i mean
+1:22:15 ancestor of the swan knights talking to preston let's keep going
+1:22:23 so after all this flow's going down you got the legends of old gear today
+1:22:30 you know all this happening who are the dunan or mine and or maine or america all right
+1:22:39 israel the third went south to the toltec lands of mexico follow me his grandson makier america just add the
+1:22:48 a managi this is america's named after israel america is israel because it's named
+
+## Chapter 16: Covenant with David (1:22:56)
+1:22:56 after israel the third who is
+1:23:06 my care who is makes kawato of the total tax is israel
+1:23:14 miss kato is israel his america
+1:23:22 was the grandfather of tophuzzine who was israel the seventh so israel the third
+1:23:31 and his grandson makira amerik was the grandfather
+1:23:40 or america is the grandfather of israel the seventh called top of zen tapazine is the priest of joshua
+1:23:50 or gets a cowardly hmm think about it in terms of israel right so you got your priests you know i mean
+1:23:57 you got your whole the whole flow you know i mean like moses and air you know what i'm
+1:24:05 saying who left chilola for rhoda in about 1080 and that's what i told you i said if
+1:24:14 joshua right gets a koado the quetzal joshua
+1:24:23 plays the part gets a cowaddle in relation to hawaii plays the part of joshua joshua's
+1:24:30 leading his people to the promised land attain the land of promise right okay
+1:24:38 i'm just putting this you know i'm doing this with y'all so kitsukawato or joshua according to the book of the
+1:24:47 beginnings gerald massey and according to you know uh
+1:24:53 the lds supporting this correlation or these corroborative elements
+1:25:01 supporting book of mormon and the interest in quezo cuaddle
+1:25:09 which is their jc wallace e hunt jr lists the following elements here we go elemental dragons
+1:25:18 popping off all drawn from the non-lds sources kids of cuado was the creator of life
+1:25:25 well they're putting this god title on it but he's representing the creative life
+1:25:33 you know a mashiach flow gets a guadalatar virtue facts colada was the greatest lord of all i Sign in
+1:25:42 mean you know we're talking prophets man and you know i don't think one would claim
+1:25:49 that title but we're you know searching for you know all the pressers man so again that's their conjecture but he did make
+1:25:58 the sun stand still and the moon said stand still so he's a mighty president so
+1:26:05 kids are called out a long beard and features of a white man unless white just means pure
+1:26:13 you know features of a pure man i'll take that the mesoamericans believe quite dakota
+1:26:20 will return this is big because jc is supposed to return
+1:26:27 and here's ketzel with all these crosses on his road leading his people to the promised land and joshua's all supposed to return
+1:26:36 i don't think there's room for two joshua's y'all what do y'all think i think you all have to see what this rainbow
+1:26:44 covenant is all about a covenant that you know contains this robe
+1:26:52 filled with the covenant filled with the crosses
+1:27:01 a long road marked with crosses and the crosses are the tao and the pictopalio
+1:27:10 tau cross sticks he's bringing the tribes together that's the only way you can bring the tribes to the promised land is
+1:27:18 to bring them all together man moshe passes rua to joshua
+1:27:26 he's following hawaii not jehovah not yahweh not your tetragrammaton which is the
+1:27:34 imperfective which means not perfect why because they're adding a y
+1:27:45 of the hebrew verb hawa if it's hawah it shouldn't have no why
+1:27:52 earlier form of haiya ha
+1:28:04 [Music]
+1:28:05 the one who is the existing you put your yacht on it man you know what you do
+1:28:12 you know what you do man you are
+1:28:22 presenting an exclamation of defiance yahoo
+1:28:28 [Music]
+1:28:33 now again choose your yah because we got a lot of hebrew names we got it and
+1:28:41 not all y'all is referring to you know what they're bringing as the substitute of the creator's name right
+1:28:48 they're calling the creator yeah are you calling the creator you'd because that's the only why you're going
+1:28:56 to be getting in this picture paleo are you calling the creator worship well that's kind of
+1:29:03 you know non-specific that's kind of non-personal impersonal you're not an alchemical serpent coming out the
+1:29:10 impersonal nature bursting into consciousness you are a purely conscious kind that knows they gotta have their breath
+
+## Chapter 17: The true name of the Creator (1:29:18)
+1:29:18 and security a while before they eat before they get nourished
+1:29:26 so if you're going to call yah and you're just talking yad managa you are making a degree of
+1:29:34 separation between you and hawa you know a hebrew name with the yaw on
+1:29:43 it that's cool a lot of a lot of times it came at the end which might refer to the work might refer to the hand of the
+1:29:50 creator my refer to you know throwing these hijacks around you know might refer Sign in
+1:29:58 to worshiping the creator but in no way or form
+1:30:05 is it the name or the frequency or can circumvent your secure breath
+1:30:12 your revelation that is hooked in as a foundation that yod is not here to replace your
+1:30:20 wall
+1:30:21 [Music]
+1:30:22 but they replace the wall turn it into vive and they turn the vibe into your yachts that yah ain't this yah
+1:30:30 i love this yacht you know i'm saying uh you know i love this yacht so if i see a
+1:30:38 yacht and a hebrew name i'm not thinking about your explanation of defiance i'm thinking about the yard and the meaning of the yah
+1:30:46 which became you right but uh this year that you're using to replace the creator with
+1:30:54 this is only coming out of 1812 and i think we've been talking about a war of 1812.
+1:31:07 because america's been award 93 of the time right at the same time they're popping off with their exclamation of defiance in
+1:31:15 1812 is a tecumseh war of 1812.
+1:31:23 i'm just saying what a coincidence you're talking defiance and dismissal
+1:31:30 while you are committing genocide on israel and
+1:31:39 severing our people from our power not their yad not the
+1:31:45 yahweh not jehovah but our hawaii which is the earliest form you're going
+1:31:52 to get when these nagas is coming out of hawai'i well we got hawaii
+1:31:59 kihawa hawaii all over the place hawaii is our breath
+1:32:07 of security you gotta get that fifth and sixth letter before you get to seven fool
+1:32:15 cut off the hijacks go it's getting too good to
+1:32:25 maroney was resurrected like jc
+1:32:33 wow barbara means swan in hebrew
+1:32:49 and kitsakawado has a priest abusing who is israel the seventh so israel the seventh is the priest of
+1:32:56 joshua get the cuadro all right who left your lola for rhoda in about a thousand a d
+1:33:05 let's correlate this with the book of the beginnings the old red land
+1:33:17 [Music]
+1:33:21 was the name of the original home in the north from where the toltec migrated
+1:33:30 so here gerald massey is saying that they're you know migrating out of this red land called hawaii
+1:33:40 right the original home in the north forbidden histories of america daniel
+1:33:48 lowe is saying that quits of kuala lumpur for rhoda
+1:33:55 so is cholula the red last that this tall tech is migrating
+1:34:05 out of and again we're just talking so venus through texas
+1:34:15 so these toltecs are coming out the line of solomon the builder right here in the american empire of calais loose Sign in
+1:34:25 israel the third goes south to the toltec lands right my care america
+1:34:33 is mixed koato grandfather of israel the seven tabouzin who is the priest of
+1:34:40 joshua ketzel rainbow dragon who is just like gerald massey leaving
+1:34:47 the red lands of cholula migrating right connecting to rhoda which is where
+1:34:54 you're getting the red or the uh rodriguez you know what i'm saying you know uh rhode island you know i mean
+1:35:01 all this is red so this is a thousand a.d he rejoined the remnant of the rodents who
+1:35:09 he led east and back to europe so they connected with the cons and you know spain they're connected with the cons
+1:35:17 and ireland they connect with the khans throughout the vortexes of asia major and asia minor
+1:35:25 and some in what they call the latin jewish rodents which are just the hebrew you know rhoda of judah you know what
+1:35:33 i'm saying settled in the northwestern spain right we know it's a more and more war how do we know we're as trained warriors
+1:35:42 they were welcome in the fight to preserve the freedom of northwestern spain from
+1:35:49 the more from these confederate tribes i don't even want to use the word muslim because it just really means the people
+1:35:58 of the promise but those that are going under the banner confederate against israel right here in america you're
+1:36:05 going to have to make recompense you're going to have to you know come clean and come clear before hawaii not us before hawaii
+1:36:14 rodrigo el cid was tapazine's great grandson
+1:36:21 type of zine son was laying calvo is where you get your lancelot of camelot which is lancelin of calais luz
+1:36:30 rodrigo el cid and his father diego or jacob married into the davidic davidic so it's all about king david no
+1:36:39 matter where we're going xlr family now hold up we're just talking kids a quad
+1:36:49 they got a serious interest it's very intriguing yeah
+1:36:57 they want him to be a white man blind hair blue eye right we're just talking the dragon
+
+## Chapter 18: Mercies of the Creator (1:37:05)
+1:37:05 so if we're going to talk the dragon let's talk dragon
+1:37:16 start right here man love to the bro matt
+1:37:23 gomez man he dropped this script and i just want to start off with this and you know get some joshua flowing see what we connect
+1:37:31 as we now know we talking get to kodo and we now know that the mormons have been digging deep on kids of koat
+1:37:42 i was seeing of the mercies of hawaii forever psalms 89 let's go to all generations will i make known thy
+1:37:50 faithfulness with my mouth for i have said forever is mercy built in the very heavens
+1:37:57 thou dost establish thy faithfulness i have made a covenant with my chosen
+1:38:05 see we don't need your treaties you needed a treaty because you know you felt empty inside you had
+1:38:13 no treaty you had no coveted covenant with no strong power so you made a bunch of little covenants
+1:38:21 with little powers and little people but i have made a covenant with my chosen i have sworn into david my
+1:38:29 servant forever will i establish your seed
+1:38:37 and build up your throne to all generations man i think that includes us today i think we're included Sign in
+1:38:45 in all generations i know we are included in the sea that will be established
+1:38:53 and in the covenant that has been sworn into condawiy
+1:39:02 i know we're included in this because hawaii made a covenant with hawaii's chosen now where does this turn
+1:39:10 into jesus at where is there room for jc as the his new chosen but he must be a son of david but he can't be a son of
+1:39:18 david he's an immaculate conception right he don't have no
+1:39:24 daddy you can't have no daddy and have an inheritance through a lineage
+1:39:32 of a seed man you're not a part of the seed you're an immaculate conception you are god right
+1:39:41 god doesn't need to be the seed of david right so why are you trying to cap you know on on die week
+1:39:50 clout chase david all day trolling david amos 3 you only have a note of all the
+1:39:59 families of the earth israel man and this covenant hosea 3 about to get it again let's go because
+1:40:07 a wild man says i have sworn into david you can't circumvent this
+1:40:15 covenant this is why the khan david khan david investigation
+1:40:24 it's so amazing because we are just validating it revealing it's being revealed this
+1:40:32 covenant once you realize who you are as the chosen
+1:40:39 then you'll see clearly who david is david is who the seed is established
+1:40:48 through forever forever will i establish your seed
+1:40:56 forever will i establish your seed and build up your throne your kingdom
+1:41:04 gonna always be built to all generations that's my covenant with david that's my sworn oath
+1:41:12 to david and the seed of david i can't make this up it's psalms 89.
+1:41:22 so shall the heavens praise your works awa your faithfulness also in the assembly of the holy ones for who in the
+1:41:30 skies can be compared into hawa who among the sons of might can be likened unto hawa
+1:41:38 a power dreaded in the great council of the holy ones and feared of all them that are about him
+1:41:45 oh hawaii power of host who is a mighty one like unto you
+1:41:54 and your faithfulness is round about you you rule the proud swelling of the sea
+1:42:03 when the waves thereof arise you steal them thou did crush rahab as one that is
+1:42:11 slain thou did scatter your enemies with the arm of your strength thine are the heavens thine also the
+1:42:19 earth the world and the fullness thereof you have founded them
+1:42:27 we're talking that hook that wow that security you firm you fixed you immovable you
+1:42:33 ain't spinning on a ball
+1:42:50 forever i establish your seed i made a covenant
+1:42:59 with david how so why break it down in the medieval
+1:43:06 empire of the israelites remember kish father of saul father of
+1:43:15 jeremiah right jeremiah has a son in afghanistan
+1:43:22 afghanistan and afghanistan had in high position in the rule of king david
+1:43:30 and in the royal court during the rule of solomon so he was very close to david Sign in
+1:43:39 jeremiah he has to be
+
+## Chapter 19: Biblical prophecies (1:43:49)
+1:43:49 this is why jeremiah can pop off with hey it shall come to pass in that day
+1:43:56 what day when you are saved when the time of trouble is a wrap
+1:44:03 but we talking about this jacob's trouble but you're gonna be saved
+1:44:12 and it shall come to pass and that day says hawaii holds that i will break his yoke from off your neck
+1:44:21 and will burst your bands you free nagas now man free the nagi who gonna free the naga hawaii gonna
+1:44:28 free the naga house hawaii gonna free the niagara
+1:44:36 but they shall serve hawaii because you are in cold exodus 20 goddess in cold
+1:44:45 so we keeping a cold by default david r king
+1:44:53 will be raised up right because hawaii made a forever covenant with david
+1:45:01 this is jeremiah 30 a second witness we got hosea 3 and then we got ezekiel right on and on we go
+1:45:10 david their king whom i will raise up unto them why
+1:45:19 because he made a covenant with david any more validation when we talked to prester
+1:45:27 why are we talking presta on your forehead
+1:45:38 page 313 medieval empire the israelites by robert
+1:45:46 robert grisham all right this book brand new cost a thousand dollars so a loud why for the pedia
+1:45:55 let us return however to the holy blood the holy grail remember the presser is the grill david is the holy grail
+1:46:03 because he got the keys to the fountain of youth he got the keys to the magi flow of the paradise flow
+1:46:10 like joshua making the sun stand still the symbol of the grail right the sign
+1:46:18 is a symbol of authority joshua got a robe filled with
+1:46:25 signs right and of traditions which are inherited it
+1:46:32 is part and parcel of the legendary prester john holy grail president john king david let's go
+1:46:41 the legend of whom was spread wildly in the middle ages john was the master of a huge empire now we're talking tartary
+1:46:50 right this is their tartaria in america this is their nephite mormon kingdom all this is israel
+1:47:01 indigenous nagas because the holy grail is the same as
+1:47:08 president john to find the holy grail is to find oppressor what else do you need
+1:47:17 but you got to be in code you got to listen to the creator of all things so you can connect to that
+1:47:25 that power right john was a master of a huge empire three india's car antarctica
+1:47:34 australia's tara sanchez he was omnipotent and all-powerful i don't think you have room for jesus
+1:47:43 jc matthew 28 now he wants all power all power's been given to me
+1:47:50 no there's already a forever covenant with a forever priest king one shepherd according to ezekiel 37 and
+1:47:59 ezekiel 34 1 shepherd and an all-powerful khan of khan's rex net goose
+1:48:12 this is darwin we're talking about no son of david that ain't no son of david because he's an immaculate conception
+1:48:19 choose your joshua one is leading you to the promised land Sign in
+1:48:26 fighting the giants canaanites whoever moabites they all got to respect him he's marching in and you know plowing through
+1:48:35 all they you know hijack alliances like the combs say
+1:48:42 presta john is the all-powerful and czars were for him only subjects
+1:48:51 this includes their sultans man this is why they mad son
+1:48:58 tractatus paul carimas calls john the king of kings the rex ragnam
+1:49:06 about to talk antion regnum about talk of vera kivera eber ragnam that means kingdom he's the king of kings he
+1:49:14 combines in himself spiritual and secular authority oh i thought jc got all the authority
+1:49:22 all power's been given to me matthew 28 now go make disciples zeus is saying that's a reflection of authority
+1:49:30 that's a shade of authority that's not the authority because the authority comes from hawaii
+1:49:37 kawaii gotta make a covenant with you for this authority you can't prove your covenant with
+1:49:48 small magi tricks walking on water turning water to wine healing with some lesser powers
+1:49:56 you ain't making a sun stand still you didn't stop the moon you didn't stop the waterfalls from
+1:50:04 flowing you didn't part the jordan with that moe shaped flow we're going to talk that moe shape magic how we pass it to
+1:50:10 hawaii joshua but we're just talking prestors priests kings and the point is that
+1:50:19 this energy that's been passed from moses joshua and david this is the same frequency that's that melchizedek flow
+
+## Chapter 20: Kingdom of Prester John (1:50:28)
+1:50:28 that's the grail man that's that dragon
+1:50:37 that's that covenant that mark that sign the town
+1:50:44 he combines in himself spiritual and secular authority and
+1:50:51 he can say about himself preston john by god's grace lords of all lords who
+1:50:58 only are beneath heaven from the rising of the sun to paradise on earth
+1:51:06 well if the sun rises on the east and america's in the west when the sun must
+1:51:12 be setting in the west in paradise rising of the sun to paradise on earth i mean
+1:51:21 sun rises somewhere and goes to paradise i guess huh sets on paradise the land of prester china
+1:51:30 press the john hopes in sherlock in all the medieval sources president john controls and holds back
+1:51:38 the tribes of gog and make up now we're on the biblical float keeping the high jackson check
+1:51:46 keeping the giants in check and annie controls the seen in unseen worlds
+1:51:56 in the world you see in the worlds beyond a poles you don't see he impedes the penetration into the
+1:52:02 kingdom of the lions and giants which they call the military units
+1:52:11 the degraded cast of warriors who had renounced high principles and fell into the grip of arrogance violence and
+1:52:18 military corresponding to the giants and and titans so wow so when they talking giants and titans
+1:52:26 it could be cold war for some type of you know violent military assault you know what i'm saying
+1:52:34 imperial military like star wars man it's like going against giants that's how you feel today all their military in
+1:52:43 your streets martial law it feels like you're fighting a giant it feels like you're fighting the titan the Sign in
+1:52:51 giants according to the epic literature of those times were worshippers of the wolf oh
+1:53:03 and then they gonna get into their own old gear flow some sources maintain that the king xerxes alexander the great the roman
+1:53:10 emperors oh gear king of denmark and many others had to visit the kingdom of the
+1:53:18 president and there were accorded legitimization so in order to be legit they had to
+1:53:27 visit the presser to be legit alexander king xerxes these persians these sultans they had to pay tribute to be
+1:53:35 legitimatized as their status as a ruler to be a ruler you got to be legitimized
+1:53:44 by president john you had to go to the kingdom of the president you had to pay tribute to jerusalem
+1:53:54 john's kingdom is named after the empire of the great khan
+1:54:01 khan amara khan khan means priests let's go the great priests the great president
+1:54:09 in mysterious and miraculous stories that is the khan father that's where they got the godfather
+1:54:17 we're just talking godfather in slavic botticar
+1:54:21 [Music]
+1:54:22 and this bot corresponds with this house
+1:54:29 because we only talk in the house and the house is the bet or the bot
+1:54:38 is the family so the vatican is the bhatta khan which is really a reflection of the original family the
+1:54:46 original house of khans the vatican about the car it's coming from the bot the tent the floor plan this is where you do your
+1:54:55 strategic planning your imperial uh military plans but for us it was a
+1:55:02 family for us it was a house but yet you better got your war plan you better have your floor plan you better you know be in cold
+1:55:10 you better start to gather code up move through this door you got to get somewhere together
+1:55:17 you got to get your revelation from mama you got to get that security from daddy wow so we can all eat as a tribe and be
+1:55:26 nourished and cut about the hijack
+1:55:36 david my servant we are servants of hawaii they're talking vatican bot house of the
+1:55:46 khan or vatican who sits in the center of the world we're talking about john's kingdom the kingdom of president
+1:55:54 john this is the greatest investigation
+
+## Chapter 21: Davidic covenant analysis (1:56:02)
+1:56:02 on the entire earth plane because it makes you cold up man it makes you cold up with hawaii
+1:56:10 it makes you see clearly it makes you getting cold it makes you get your look your breath it makes you get your foundation your
+1:56:19 added security so you can be hooked in firm fixed and immovable
+1:56:28 we don't want to be moved no more man the chickamauga don't want to be moved no more man but they've been moving us
+1:56:38 they've been moving us back they keep moving us
+1:56:55 presta john's kingdom is named the empire of the great khan khan is also where they're getting the chin all right the chin or the chan jackie Sign in
+1:57:04 chan is jackie khan the chin is also khan the chin in china is also gone which is why china or china
+1:57:13 is also the khan is also moses is also who they call kapila and
+1:57:21 we're just talking lake kapala we're going to get back on the kapala capilla flow play kapala and forbidden histories of america you
+1:57:30 know we're going to talk about that seven cities ago we're going to talk about that but first we gotta get him
+1:57:37 cold
+1:57:49 press the john by hawaii's grace who only are beneath heaven from the
+1:57:56 rising of the sun to paradise the rex negoti king of kings let's go
+1:58:04 all powerful right but he's talking to preston
+1:58:11 i have made a covenant with my chosen i have sworn unto david my servant forever
+1:58:18 will i establish thy seed and build up your throne to all
+1:58:25 generations allow why so shall the heavens praise your wonders
+1:58:34 your faithfulness also in the assembly of the holy ones
+1:58:40 [Music]
+1:58:42 pick it up right here man verse 18 for thou art the glory of their strength
+1:58:49 and in your favor our horn is exalted for our hawaii is our shield not jc the
+1:58:57 creator is our shield he's the one that sends the dragons man
+1:59:03 and the holy one of israel is our king wow
+1:59:13 then thou spoke in a vision to thy godly ones who's the godly ones
+1:59:22 and said in the book of mormon this would be the moroni right i have laid help upon one that is mighty
+1:59:32 i have exalted one chosen out of the people
+1:59:37 i have found david my servant one
+1:59:45 chosen mighty one we're talking a vision
+1:59:54 i have found david my servant with my holy and my holy oil have i anointed him so
+2:00:02 the creator directly anointed the president which is why the president got the power which is why jck have it in matthew 28
+2:00:11 all power's been given to me what disciples you want to make what followers you want to make followers of zeus
+2:00:20 that's not all powerful that's not the king of kings that's not the president
+2:00:28 in the kingdom oppressor john batakan hausa khan
+2:00:37 khan is anointed directly david is anointed directly by hawaii
+2:00:45 with whom my hand shall be established my arm also shall be strengthened
+2:00:53 him shall strengthen him the enemy shall not exact from him nor the son of wickedness afflict him and i will beat
+2:01:02 the pieces his adversaries before him who is hawaii talking about like this other than david
+2:01:09 i will beat your enemies to pieces man don't you want to create it like this
+
+## Chapter 22: Biblical battles and alliances (2:01:16)
+2:01:16 rocking with you like this you got to get in cold and cold you got to get in order if you ain't in order you ain't in cold Sign in
+2:01:24 you went in cold you ain't in order you can't circumvent the order that hawaii's established and say i don't
+2:01:32 care about the children but i care about the creator how would you feel if someone didn't care about your children but they said they care about you
+2:01:41 no you say you don't respect my children you don't respect my house that's ordered
+2:01:51 i will i will appoint him firstborn who's the son
+2:02:01 he shall call unto me thou are my father
+2:02:10 come on man who's the son of god in a new test
+2:02:17 man my bro matt gomez got the drop we're talking david back
+2:02:29 i have found david my servant with my holy oil i have anointed him i'm gonna break his
+2:02:37 beat his enemies to pieces hey man my name shall his horn be exalted
+2:02:47 through my name my mercy shall be with him oh but david did this david did that my mercy shall
+2:02:56 be with him don't you get it this is my bond he shall call me dad father
+2:03:04 he shall call unto me thou art my father my rock the rock of my salvation i will appoint
+2:03:12 him my firstborn bond the highest the highest of the kings of the earth
+2:03:19 when you are the head and not the tale forever will i keep for him my mercy i don't care what you said he did
+2:03:29 forever i will keep for him my mercy which goes to the children the seed of the covenant
+2:03:38 and my covenant shall stand fast with him his seed
+2:03:46 also will i make to endure forever in his throne as the days of heaven
+2:03:53 if his children forsake my law and walk not in my ordinances if they profane my statues and keep not my commandments if
+2:04:01 they don't keep the code man if they don't keep the call then i will visit their transgression
+2:04:10 with the rod because those are my babies these are mine i gotta whip their ass
+2:04:18 and their iniquity was strokes but my mercy you know after they get that rod my
+2:04:25 mercy will i not break off from him even after you get that rod
+2:04:34 i will have mercy nor will i be false to my faithfulness my covenant my covenant who
+2:04:43 my covenant will i not profane or alter that which is going out of my lips once i have sworn by my holiness surely i
+2:04:52 would not be false unto david i would not be a false witness i am a wah i got a forever covenant i
+2:05:00 got a forever covenant i got mercy forever until the seat of david don't you get it don't you get it
+2:05:07 surely i would not be false unto david you can stand on this monogamy
+2:05:14 we could stand on this spiral face any adversary more christian jewish
+2:05:22 whatever because hawal would not be false unto david his seed shall endure
+2:05:30 forever and his throne as the sun before me it shall be established forever as the moon
+2:05:39 wait the same son that joshua made stand still the same moon that joshua may stand still
+2:05:46 and be steadfast has the witness in the sky so this is kind of like alluding to the joshua flow
+2:05:55 and who was a witness to it yeah in the privacy of joshua he prophesies Sign in
+2:06:04 about david coming in you know being everything hawaii said he gonna be
+2:06:18 where are your former mercies oh hawaii which thou did swear to david in the in your faithfulness
+2:06:26 remember a why the taunt of your servants how i do bear my bosom the talk
+2:06:33 of so many people where with your enemies have taunted a while they say where you at
+2:06:42 they say we over here believing in a sky daddy he ain't never gonna help us
+2:06:49 we're with they have taunted the footsteps of your anointed they say david ain't nothing
+2:06:56 he's a murderer he's this he's that blessed be hawaii forevermore
+2:07:06 hey man why would not be false
+2:07:13 unto david david is the firstborn bond
+2:07:19 david is the firstborn kawaii's our shield and the holy one of
+2:07:27 israel is our king i
+2:07:35 have made a covenant with my chosen i have sworn unto thy weak
+2:07:45 forever i will establish your seed and build up your throne my nagas don't even trip
+2:07:54 to all the generations to all the generations
+2:08:02 go so this is why they mad son this is why they made a confederacy against
+2:08:10 the children of israel because you have a real covenant you didn't need their covenant you didn't need their counsel they
+2:08:19 didn't include you in the council of fort wayne anyway when they've given up 30 million acres they didn't include us for a reason because we already have a
+2:08:26 council we already have a covenant but they wanted to come and cut us off from this covenant by doing that they
+2:08:36 had to introduce us to a new power and get us fully in hijack city so we're not calling on a while in the
+2:08:43 name of israel maybe no more in remembrance they have consulted together with one consent
+2:08:52 against you do they make a covenant against you my nugget all of a man
+
+## Chapter 23: Sodom and Gomorrah (2:08:59)
+2:08:59 all of them man after you stop being the harlot hosea 3
+2:09:08 after you stop being an adulteress after you stop playing the harley one day when you stop going after these
+2:09:14 moabite gods after you sit solitary many days without
+2:09:21 a car without a prince no more sacrifices or anything anytime
+2:09:28 good righteousness nothing no pillars no f5 no terrific no holy
+2:09:35 things no priesthood afterwards after you deal
+2:09:42 after you've done your solitary time after you wake up from your ruach tardima afterwards
+2:09:50 the remnant afterwards shall the children of israel return i'm talking the remnant
+2:10:00 and the seeds that they ignore as they make their moorishness
+2:10:09 will return man our returning have return
+2:10:16 [Music]
+2:10:18 and we now seek our creator directly we get that Sign in
+2:10:23 [Music]
+2:10:25 then we get our signs uh we get that water we get that fountain of youth man
+2:10:34 our khan so israel returns seeks the creator and david another witness just like jeremiah 30.
+2:10:45 just like psalms 89 because i have sworn unto david my
+2:10:53 servant i have made a covenant with my choice the covenant is with president
+2:11:00 priest king da we and the seed for ever
+2:11:09 to all the generations you return
+2:11:16 seek the creator by keeping the code at exodus 20 manage we start right there because with that
+2:11:25 foundation we can do anything you keep the most high over everything you can do anything
+2:11:34 hey hey five eyes that's our next shirt man most of everything you keep
+2:11:41 the most high over everything you can do anything hey joey
+2:11:48 we seek our creator and david so let's go because we
+2:11:56 are humbly trembling to hawa and to the goodness which is all the fruit all your inheritance
+2:12:05 in the end of days but you must seek the creator you must desire the code you
+2:12:12 must desire it you must desire to be a co-keeper man that's how you seek it that's how you
+2:12:20 meditate on the law you want their law or your law we want hawa
+2:12:30 and we want david because the covenant is with are we
+2:12:41 and this you know this confederate this this covenant that they got is a confederate covenant
+2:12:50 can't even talk about this stuff and it's against us this is what we are saying what happened because
+2:12:58 you whole family you israel
+2:13:05 you only have i know of all the families of the earth
+2:13:13 so that's why hawaii visited us with the ride right because two can't walk together unless
+2:13:19 they agree you gotta keep the call
+2:13:33 for my people for my heritage hawaii will judge these high jacks whom they have scattered among the
+2:13:41 nations and divided hawaii's land and now it's ham and kush hammond kush they have cast lots for
+2:13:49 our people sold a boy for a harlan a girl for a while
+2:13:57 proclaim you among the nations prepare war stir up the mighty man let all the men of war draw near let them come up
+2:14:05 beat your plowshares into swords and you're pruning hooks into spears let the weak say i am strong
+2:14:14 hurry up and come comb all you nations round about gather yourselves man it's time to go all the way up
+2:14:26 cause the mighty ones your mighty ones to come down your dragons to come down and let the nations be stirred like
+2:14:33 sodomy amor let all them come up because they all gon think they can run with us right to
+2:14:41 the valley of jehoshaphat where's that for there will i sit to judge all the nations round about
+2:14:49 wait our judgment is done your judgment is just beginning man
+2:15:00 for one day the hills shall flow with milk and the brooks of judah shall flow with
+2:15:07 water talking that fountain the mountains shall drop sweet one Sign in
+
+## Chapter 24: The only savior (2:15:14)
+2:15:14 this day will come egypt shall be a desolation but you just moving around with permission of the
+2:15:21 pharaoh but egypt will always be a desolation atlantis will always be a desolation
+2:15:29 you're running out of time you're running out of time moab you're running out of time edom you're running
+2:15:36 out of time eat arms shall be a desolate wilderness because they
+2:15:44 didn't step up before they broke when they should have stepped up for their bro they made treaties
+2:15:54 for the violence against the children of judah because they have sheddiness and blood in their land this is why
+2:16:01 idaho shall be desolate for their violence against the children of judah
+2:16:10 and for the innocent bloodshed in our land but judah shall be inhabited forever in
+2:16:18 jerusalem from generation to generation and i will hold as innocent their blood
+2:16:24 that i have not held as innocent and hawa dwells in zion
+2:16:37 exodus 20 goddess in cold you want it come and get it you gotta desire it we're coming in high with our cold
+2:16:44 keepers serious i ain't forgot you know all this is a flow you know what i mean and the code first
+2:16:52 has to be established before you even talk about conde you got to get all them powers out your way
+2:17:00 no other guys before me start right there because that's what it takes you know to
+2:17:11 understand the shepherd you can't go to the shepherd with a hijack
+2:17:19 hawaii says i will save my flock i and they shall be no more prey and i will judge between cattle and cattle and i would set up
+2:17:27 one shepherd over them one shepherd car not two three
+2:17:36 not four not a five one to god
+2:17:43 to the water and he shall feed there
+2:17:51 so no other powers
+2:18:01 will lead your desire to talk ziya
+2:18:10 you got to be talking that zone and this is where you got your frame and your shaper before you got your zone
+2:18:19 cause after you get your zia you get your food
+2:18:29 he shall feed them so you need your hawa to get your food and that food
+2:18:37 is being given to you by dawi so after this ha was on this represents
+2:18:46 david man with this weapon this axe on your forehead cutting off the hijack
+2:18:54 you got hawaii then you got dawi with that fool with that nourishment my nagger we see it clearly clearer and
+2:19:03 clearer dragon flutter let's go in hot man we gonna go quickly we popping off this will be the best
+2:19:11 dismount of all time enough presta john number 94 this one
+2:19:19 my servant david shall feed them
+2:19:31 feed her with that zanza and he shall be this shepherd and i why would be their power my
+2:19:40 servant david will be their khan their prince among them and i hawaii have spoken
+2:19:49 you want to argue with this you want to argue with khan dhawi you want to argue with the flow you want Sign in
+2:19:57 to argue with the rhythm you want another power you don't want to be in cold
+2:20:04 you want your moabite power you want thoth for i
+2:20:12 am hawaii the holy one of israel your savior
+2:20:22 your power is your savior david came because your savior sent him
+2:20:29 i have given egypt as a ransom ethiopia and said by for you now which sheba
+2:20:37 the kushiba or john sheep we're talking sibola go
+2:20:45 let's go man yeah well
+2:20:52 i only i your redeemer the holy one
+2:21:00 of hashirah i am awa your holy one the creator of israel
+2:21:07 your king the true khan the true rex in the goose
+2:21:20 yet you have you has not called upon me jacob you ain't called upon the creator you've
+2:21:28 been calling on jc and muhammad and whoever else neither has you worried yourself
+2:21:35 about me you ain't even tripping on me you ain't even worried about me that has not brought me
+2:21:42 the small cattle of your burnt offerings neither have you honored me with your sacrifices forget about the sacrifice
+2:21:50 because you know they can't save you no more i don't want to smell that i don't even want to smell it
+2:22:00 thou has burdened me with your sins neither has thou satisfied me with the fattiest sacrifices
+
+## Chapter 25: Balaam and Moab (2:22:09)
+2:22:09 i even i am he that blots out the transgression for my own sake and your sins i will not remember
+2:22:17 put me in remembrances all creators say let us plead together man this is a father pleading with his sons and
+2:22:25 daughters a mama pleading with her children put me in remembrance just remember the
+2:22:35 cold keep it cold declare that the hell may be justified
+2:22:43 your first father said and your ancestors have transgressed against me therefore i have profaned the princes of
+2:22:51 the sanctuary and i have given jacob the condemnation in israel to reveling
+2:23:00 and this is when the mad ones came and they took advantage of us because this is when we got put in that ruach darnay ma
+2:23:09 because we wouldn't listen i even i am hawaii beside me there is no
+2:23:20 savior what about jesus there is no savior outside the creator
+2:23:27 the creator sends a mashiach if you send somebody to help me
+2:23:38 you save me not them they were a tool you use but you the ones that got it done you did it
+2:23:44 if the creator sins david jeremiah or ezekiel they're not your savior
+2:23:53 they didn't send themselves man i have declared i have saved i have announced there is no strange god among
+2:24:01 you huh therefore you are my witnesses says hawaii and i am your power
+2:24:12 since the day was i am he and there is none that can deliver out of my hand i will work and who can
+2:24:21 reverse it there is no savior
+2:24:29 besides hawaii remember that exodus 20 god is in cold Sign in
+2:24:36 and with that your bonds are being broke because now you see clearly you put the hijack away
+2:24:45 you don't have to go through no sun to get to the father you go directly to hawa who is your only savior
+2:24:53 don't let them twist up your your uh you know your connection don't let them twist you up man
+2:25:02 but they shall serve hawaii their power and david their king whom i will raise up unto them
+2:25:11 [Music]
+2:25:13 let's go so
+2:25:20 why y'all think why y'all think uh
+2:25:28 you know we talked about the more and the more man but why did hawa give lot some baruch let's
+2:25:36 talk a lot and we're going to circle back or you know spiral back to the sodom and gomorrah flow as we
+2:25:43 start getting to the antion flow all right then we're going to bring it on home for the best dismount of all time let's get it
+2:25:51 so why did god bless luck so god spared lot from sodom i mean xry
+2:25:59 saulstop.blogspot get the links below yeah i'm just getting some babies out of this you know so he saved him because according to the scripture lot was a
+2:26:08 good man and genesis is clear with absolutely no shades of gray that lot slept with his daughters as well as
+2:26:16 offering them to be used for sex okay what so
+2:26:25 lot is not the seed of abraham so the baruch that is coming out of abraham's loins does
+2:26:33 not cover a lot however lot stays close to abraham and he gets
+2:26:39 land nearby he always stays nearby like moab is always near judah moab is always near israel right they
+2:26:47 can't get away they are a thorn in our side
+2:26:57 they're gonna have to choose up or they're gonna go on a long ride you know what i'm saying the story of lot has stuck with my
+2:27:05 friends his childhood so let's just let's get it so here's some answers to this baruch question of life
+2:27:13 so lot was abraham's nephew abraham wanted to keep peace between her household since the herdsmen were fighting he gave lot the choice of where
+2:27:21 to live rather than death deferred to his kind uncle lot lifted up his eyes and saw that the
+2:27:29 jordan river was well watered and everywhere like the garden of hawaii so a lot said look man imma get the best
+2:27:37 you know cause i'm like you know this energy was always this is where they come from
+2:27:45 we have to bring it back home man so this is what we're fighting against this oh let me get the best
+2:27:53 i see the jordan valley looking like the garden of eden let's go it looks like the land of egypt in the direction of zahor
+2:28:01 yeah lot was always digging on egypt man so lot chose for himself all the jordan valley and moved his tents as far as
+2:28:09 saddam
+2:28:10 [Music]
+2:28:13 we talking sodom and amor we just talking to more yummy
+2:28:26 all right last time we talked some amorism amorism
+2:28:35 amora from lexicon 614 or 617 amor amora
+2:28:44 [Music] Sign in
+2:28:46 is gamora by more amore
+2:28:54 is gamora okay so we're just talking to more am i right or just a more all right
+
+## Chapter 26: Joshua's conquests (2:29:03)
+2:29:03 let's go we're just talking to more so
+2:29:13 they move close to side these moors right from lot right
+2:29:21 if it were truly godly would have uh wouldn't lot have allowed abraham the greater pastors
+2:29:31 sometime later after changing abraham's name abram's name to abraham and promising him a son isaac
+2:29:38 through his wife sarah so they did they ain't down with that union they just want the union with katora or hagar
+2:29:48 you know ishmael that whole flow you know what i'm saying they don't care about isaac sarah so how can you be sarah's sons
+2:29:57 you're not sarah's sons you're not the son of abraham at all
+2:30:05 this is why they mad sir i mean we talk about joshua stopping the sun in its tracks while it's going 450 000
+2:30:13 miles per hour this is high magic stuff this is why they man we're going to talk joshua let's go but just understand we're going to
+2:30:22 you know juxtapose these stories so because of the great evil you're talking sodom
+2:30:30 let's back it up the lord told him and of his plan to destroy sodom and the surrounding region abraham okay
+2:30:38 because of its great evil where the amore is okay not wanting his nephew to die abraham
+2:30:46 pleaded on behalf of sodom so first body fat is that you're not abraham
+2:30:52 and yet abraham spared your life because you're his brother's child his brother's bond
+2:31:04 abraham pleaded on behalf a lot then later we get that joshua spares
+2:31:12 you know these these tribes later that y'all been spared time and time again by our our priests kings our prophets our
+2:31:20 con's been sparing life sparing abraham hawaii spared life because of abraham not because a lot
+2:31:28 but this is why they mad son asking the lord to spare the city if
+2:31:36 enough righteous lived there starting with 50 he finally has a while to relent
+2:31:46 if 10 righteous people could be found man you know that sound like address
+2:31:54 right so hey let's go when the angels arrived in saddam they met lot at the city's gates showing
+2:32:01 proper hospitality lot invited them to his home so we're talking angels or dragons in human form you know or you
+2:32:10 know hey not letting them camp in the town square he probably knew that the strangers would face
+2:32:19 that or what the strangers would face should they spend the night in the open as you know the men of the city came to rape the
+2:32:27 strangers all right lot seemingly appalled as much
+2:32:35 by their inhospitality as by their homosexuals offer his daughters instead come on man
+2:32:42 so now there's homosexual angels man but lot did offer his daughters he did offer his dog
+2:32:51 the angel struck the men blind in their attempt to storm lost door then warned lot to take
+2:32:59 any one of his family out quickly since the city's doing was at hand lot warned the two sodomite men
+2:33:06 who were about to marry his daughters but they thought lot was joking and stayed behind Sign in
+2:33:14 i mean this is their conjecture the story i've never heard it like this before all right so when lot left only his wife
+2:33:23 and his two daughters came with him when the lord's fire began to rain down lot's wife disobeyed the command to not look
+2:33:30 back and god transformed her transformed her to a pillar of saw connectors to this whole salt lake
+2:33:37 situation i great salt uh this this great sea of salt in utah
+2:33:45 that night only the three remained the girls were frantic thinking that there would be no one to care for them in the old age perhaps thinking that no one at all
+2:33:54 remain on earth plotted to get children for themselves on successive nights they got lots so drunk that he didn't know
+2:34:01 what he was doing okay got you got you lot then came in to have sex with him consecutive times
+2:34:09 they're blacking you out and you don't know that someone's having sex with you all right so that's their story of moab and they're sticking to it the names
+2:34:18 they gave their sons testified to their incest moab means my father and bin ami
+2:34:25 means son of my people as abraham stan so man you know in other words i had sex
+
+## Chapter 27: History of the Israelites (2:34:32)
+2:34:32 with my father right abraham's family increased through isaac and jacob
+2:34:40 into the nation of israel so his collateral family grew through lot and his daughters into the moabites
+2:34:50 and ammonites psalms 83 confederacy and all this we can really draw the conclusion that the
+2:34:57 lord blessed lot because of lot's godliness if anything he received the good land a spared life
+2:35:06 and the posterity of two nations in spite of himself if god took any humans faithfulness into account
+2:35:14 it has to be that of abraham the family of abraham grew into two other nations also god protected abraham's first son
+2:35:21 ishmael ishmael was protected lot was protected
+2:35:33 that's the only reason they got to rock but now they don't care about you no more they don't care about isaac they
+2:35:41 don't care about jake they don't care about hawaii who saved them
+2:35:48 who was born to sarah's servant hagar and his family became the ishmaelites
+2:35:55 and now they're migrating right uh we're talking about arab pretender or arab prophet
+2:36:03 later when isaac's blessing and the messiah the messianic line went to abraham's second born twin grandson jacob
+2:36:12 the lord provided a special blessing for firstborn esau he still got super duper baruch
+2:36:20 right so everyone's getting baroque but the covetous is everywhere
+2:36:27 the covenant is for that holy grail is running rampant god later showed how he turns our sin
+2:36:35 into divine purpose one of moab's descendants was a woman named ruth right after her israelite husband died she
+2:36:43 journeyed to israel to care for her mother-in-law naomi now this is a powerful hebrew priest queen
+2:36:51 in the region of bethlehem she met in mary naomi's kinsmen boaz their first son first son is obed
+2:36:59 obedience the father of jesse jesse's the father of david
+2:37:09 and remember jesse is a sinless man they say you know for sinless man
+2:37:18 jesse let's go
+2:37:28 cause we're gonna get back on daniel killiam also known as daniel was the Sign in
+2:37:36 second son of david king of israel but they don't talk about daniel being the son of
+2:37:44 david he was david's son with his third wife abigail widow of nabal the carmelite
+2:37:53 and is mentioned in first chronicles 3 1 2 samuel 3 3 unlike david's other three sons amnon
+2:38:02 absalon and adenoja who were important characters in 2nd samuel killiam is only named in the
+2:38:10 list of david's sons and no further mention is made of them no further mention
+2:38:18 though being the second son killian was not a contender for the throne of israel even after the death of the firstborn
+2:38:26 but he was still raised up under nebuchadnezzar
+2:38:30 [Music]
+2:38:32 he was still raised up daniel was still raised up because well
+2:38:41 nebuchadnezzar wanted the choice seeds of judah the brightest
+2:38:49 of judah and daniel literally kylian
+2:38:56 which can be translated perfection of the father he's the perfection of david he's the second son so he's not in the
+2:39:03 mix to be agile arc like that but he is raised in this babylonian captivity to be exilar
+2:39:12 daniel was raised all the way up by nebuchadnezzar but the tribe don't respect it because that's like the president of the united
+2:39:20 states raising a king of black people right even though he's righteously coming as a perfection of david
+
+## Chapter 28: Sinless men of Israel (2:39:28)
+2:39:28 they got the other sons of david that they're raising up and this is this inter inner family davidic war you know
+2:39:36 going on you know i mean so now there's four sinless men according to rabitic traditions
+2:39:44 four ancient israelites who died without saying the other being benjamin jesse
+2:39:52 and amron who's moses's dad so you got moses is that jesse you're shy
+2:40:02 also you know like this jesus character he's a sinless man son of jesse is king david
+2:40:11 sherlock man hijack city so now we see clearly that david is coming out of the loins of a sinless naga who
+2:40:20 died without saying he had no transgression no transgression
+2:40:29 but david has transgression but david's bond his son daniel is also included
+2:40:37 as one of the four who died without sin so daniel's son is sinless daniel
+2:40:45 excuse me david's son is sinless david's father is sinless but they had to make some smudge on david's record right
+2:40:54 even though hawaii's saying in you know psalms 89 man i got mercy on i got mercy on that
+2:41:01 week forever forever i will keep for him my mercy
+2:41:12 yeah we just talking about david whom hawaii with his holy oil have anointed
+2:41:21 established forever okay david
+2:41:33 so moabites like to try to go through ruth to get to the promised land like they like to go through our mothers you know
+2:41:40 to get their royal regal uh titles you know what i'm saying but we go through the loins we go through the seed because you
+2:41:49 can't hijack that you know i'm saying you can't you know just take
+2:41:56 the title of the sea you know but you can say oh well that's the mother of the house so you know she has you know title and Sign in
+2:42:04 through her i have title for the sea you gotta you know take us out right you gotta go to war against us unless we just flip flop on you but you
+2:42:13 didn't get a lot of that out the house of david did you you got real warriors you got real cons
+2:42:20 so ruth connects with nyomi
+2:42:28 you know i'm saying ruth and boaz pop off obed it's baruch from hawaii
+2:42:36 because boaz is the seed of judah right and this seed is passed and as obed and
+2:42:45 obed seed is pastor jesse and jesse seed sinless
+2:42:52 man righteous seed it's pastor dawi then comes daniel and soliman and all
+2:42:59 that right so then they want to bring in jc stop it man let's let's just stop right there so we're just getting a little bit of
+2:43:07 this backstory of sodom and gomorrh going quickly uh you know genesis 13. you got you know you can
+2:43:15 read up on it the children of lie went to abraham so lot
+2:43:24 also who went with abram had flocks hers and tents and the land was not able to bear them that they might dwell together
+2:43:31 for their substance was great so they could not dwell together and there was strife between the herdsmen so
+2:43:39 abraham wanted to cool off all this strife and said you go your way i go my way
+2:43:46 and lot lifted up his eyes and he saw the plains of the jordan now this all connects with the antion flow the arnon
+2:43:54 river the antion river let's go that it was well watered right so that's
+2:44:02 where he wanted to go and they moved his tent as far as sodom and now here comes sodom and gomorrah
+2:44:14 you know also dig on you know genesis 18 and the men rose up from dance and looked out towards sodom and abraham
+2:44:23 went with them to bring up to bring them on the way and hawaii said shall i hide from abraham that which i am doing
+2:44:31 seeing that abraham should surely become great in the mighty nations and all the nations of the earth shall be rook him
+2:44:38 he's not talking about lie this blessing is for the children of abraham
+2:44:46 hawaii said cry the cry of sodom and gomorrah is great amora is great
+2:44:53 verily their sin is exceedingly grievous i will go down see whether they have done altogether
+2:45:00 according to private which has come unto me and if not i will know
+2:45:08 and the men turned from dense and went towards sodom but abraham stood yet before hawaii abraham drew near and said well that
+2:45:16 indeed sweep away the righteous with the wicked so now he's pleading for life
+2:45:24 he says what if there's 20 righteous found there was it and he said oh let not hawaii's
+2:45:32 hawa be angry and i will speak yet but this once per adventure 10 shall be found and he said i will not
+2:45:41 destroy it if there's 10 for the 10 sake and hawa went his way as soon as he had left off speaking to abraham and abraham would
+2:45:50 turn to his place so i said if you got 10 righteous i'm not going to destroy and this is really why they had to keep us alive
+2:45:58 because if they really killed all of us this place would go down down down they had to keep at least 10 righteous
+2:46:07 10 10 per city man you know what i'm saying and the two angels came to sign him so two dragons
+2:46:14 came popping off and you know the rest man so go get it pillar assault is now popping off
+
+## Chapter 29: Covenant with Gibeonites (2:46:31)
+2:46:31 and abraham arose early in the morning and took bread in a bottle of water genesis 21 verse 14 and gave it to hagar
+2:46:39 putting it on her shoulder and the child and sent her away this is why they mad son
+2:46:48 because their seed was sent away we can't help that we can't change what hawaii's you know spiral is you know
+2:46:56 what i'm saying but there was a reason because ishmael's life where isaac's life was in danger according to some other sacred texts
+2:47:05 ishmael was trying to kill isaac you know what i'm saying he had to send him away according to these other attacks so they were getting the babies out the
+2:47:13 bathwater but hagar was still baruch i will make him a great nation and
+2:47:23 here comes ishmael you know what i'm saying or you know here comes you know all these so-called arabs but are we talking about
+2:47:30 air proper or pretend i said joshua got this flow you know
+2:47:40 from moses you know what i'm saying moses was 120 years old when he died his eyes was not damn
+2:47:48 it his natural force was not lessened or abated so he's in suspended animation
+2:47:55 in mount nebo you know he's popping off he's not dead his eye
+2:48:03 was not them even if he died his eye was not damp
+2:48:10 his natural force was never reduced
+2:48:20 and that forced like star wars that force what happened the children of israel
+2:48:28 wept for moses in the plains of moab 30 days and we know all these places are in utah
+2:48:37 gallia neptali efron we found all of them get that drive from 2016 and beyond that
+2:48:44 we've been showing you all these cities in utah and joshua
+2:48:51 awashiwa gets a koato the son of noon noon is the seed he's the son of the sea
+2:48:59 was full of the spirit of wisdom ahmad for moses had laid his hands upon him
+2:49:07 who gets a koala so just like you had a wild mock passing
+2:49:18 the torch to get to koala you got moses passing the torch literally the flame the force the
+2:49:25 natural force to joshua by the laying of hands
+2:49:33 see how they duplicated that in the new test here's the here's where the laying of hands is taking place with moses and joshua
+2:49:41 not jesus joshua yeshua right and the children of israel hearkening
+2:49:47 listen to who joshua because now he has the force of nature now he can stop the sun in its
+2:49:56 place i ain't talking about walking on water i'm talking about partying the jordan
+2:50:03 stopping the waterfalls in their place and the sun and the moon and many more battles
+2:50:11 with that type of force you have to realize he's mowing through all hijacks we're going to read about it
+2:50:18 and there has not arisen a prophet since in israel like unto moses whom hawaii knew face to face
+2:50:27 press to flow joshua has the force that natural force
+2:50:35 cause moses laid his hands upon him let's go
+2:50:50 i mean you know just getting into the book of joshua you see what happened you know i advise you to read up on it Sign in
+2:50:58 you know to get this specifics on it but you got this balaam you got this block this is pretty much moab trying to hire a hit man you know
+2:51:07 what i'm saying and it's like at first we're digging on is first we are heartbroken by this
+2:51:15 treaty against us these covenants you know um you know i say
+2:51:23 if all the nagas could have tried up of course we could be victorious but how can we drive up
+2:51:30 when you're not just working against us you are orchestrating the whole thing this is like having
+2:51:37 uh you know somebody betray you and they turn you into the po-po
+2:51:46 and you say damn man i thought you were solid you know how the street cold go you can't do this i thought you were solid
+2:51:55 and then you realized not only did they turn you in and make a deal against you a treaty against you
+
+## Chapter 30: Balaam's failed curse (2:52:05)
+2:52:05 but they planned the whole thing they were confederate against you they meditated on you would do meditation how
+2:52:14 to destroy you and separate you from your power this is how we're feeling about all these confederate tribes against us
+2:52:22 all of them amorites moabites sons of lie daughters are lie
+2:52:33 why you orchestrated this
+2:52:40 oh charles kento charles v you orchestrated this you didn't just sign treaties
+2:52:48 and betray your brothers and sisters you organized the whole thing and that cuts even deeper and that's why
+2:52:57 we're mourning but we know that we made hawaii tomorrow
+2:53:05 by not keeping our covenant so at the end of the day we were gonna fall anyway that's true but it's also
+2:53:11 true that if we would have tried up in 1812 you know
+2:53:20 but there is no if the people you're talking about are the actual people planning the invasion planning the
+2:53:28 massacre so the if don't even exist damn
+2:53:36 then blocked the son of zapporo king of moab arose and fought against israel the king of moab is fighting against israel
+2:53:44 and he sent and called balaam the son of beor to curse you so they caught a hit man belong
+2:53:52 all right but i would not hearken until belonged before even he blessed you damn
+2:54:00 imagine a hitman instead of shooting you they give you a hundred dollars you know what i'm saying
+2:54:08 this is what happened man they they hired balaam to curse us instead he gave us more blessing
+2:54:15 so i delivered you out of his head and you went over the jordan and came into jericho
+2:54:33 i mean this is the story going into egypt moses is coming the plagues of egypt
+2:54:48 this is joshua popping off gets a kodo saying i gathered all the tries of israel to shechem i called for the
+2:54:54 elders of israel for their heads for their judges for their officers and they presented themselves before a while
+2:55:02 and joshua said to all of the [ __ ] thus says hawaii the power of israel your forefathers
+2:55:10 your fathers dwelt of old time beyond the river even torah the father of abraham the father of the
+2:55:19 [ __ ]
+2:55:21 and they served other gods so lot is coming out this nahual
+2:55:28 i took your father abraham from beyond the river and led him throughout all the atlantic canaan multiplied his sea gaveSign in him isaac gave him
+2:55:37 gave him to isaac jacob and esau gave him to esau mount seared to possess it and jacob and his children went down
+2:55:44 into egypt i said moses and aaron i brought you out of egypt you came into the sea egyptians pursued after your
+2:55:53 fathers were chariots with horsemen unto the red sea and when they cried until why he put darkness between you
+2:56:00 and the atlanteans egyptians the more
+2:56:08 and brought the sea upon them this is why they bad and covered them in your eyes saw what i
+2:56:15 did in egypt and you dwelled in a wilderness many days and i brought you into the land of the amorites
+2:56:23 that dwell beyond the jordan and they fought with you and i gave them into your head and you possessed their land and i destroyed
+2:56:30 them before you then belocked the son of the poor king of moab man he hired a hit man to curse you
+2:56:38 against you but i wouldn't listen until belong therefore he blessed you i made him
+
+## Chapter 31: Gibeonites as servants (2:56:46)
+2:56:46 i made him give you love so i delivered you out of his hand man
+2:56:55 hawaii's our savior and the people answered and said far from it
+2:57:05 far be it from us that we should forsake a while to serve other gods they're making a covenant they're making an oath
+2:57:12 joshua said unto the people you cannot serve hawaii for he is a holy power he is a jealous power he will not forgive you transgression
+2:57:21 know your sins if you forsake hawaii and serve strange gods you gonna get rolled up on man don't do it if you ain't ready
+2:57:30 then he will turn and do you evil and consume you after that he have done you good
+2:57:37 [Music]
+2:57:40 and the people said to joshua we gonna serve the creator joshua said you are witnesses get the
+2:57:47 code to let them to the promised land right said look you the witness against yourselves that you have chosen
+2:57:55 you awa to serve him and they said we are witnesses man ping pong
+2:58:03 now therefore put away your strange idols your gods among you incline your heart to hawah see kawhi
+2:58:11 the power of israel and the people sending it hawaii gets a koala a why her power will we serve
+2:58:21 until his voice we will hearken so you know this is showing
+2:58:28 you know how it all popped off how it all connected you can get it in numbers 22 with blocks
+2:58:36 summoning balaam and you know what i'm saying hey yeah man the moabites are
+2:58:42 you know trying to get this curse off for i know that whoever you bless is blessed whoever you curse is cursed and
+2:58:50 the elders of moabitian left taking with them the fee for divination when they came to balaam they told him what block said
+2:58:59 spend the night there belong said to them and i will report back to you the answer away gives me so to mow about officials stay with them so they're
+2:59:08 trying to see if they gonna get him to curse us don't go with them you must not put a
+2:59:18 curse on these people because they are baruch this is why they mad son
+2:59:36 and when they came to camp of israel this is second kings chapter three the israelites rose up and smote the Sign in
+2:59:43 moabites this is why they mad sir so that they fled before them and they smote the land even moab
+2:59:50 mightily and they beat down the cities well i say i'll beat your adversaries to pieces and on every good piece of land they cast
+2:59:59 every man in stone and filled it and they stopped all the fountains of water and filled all the good trees
+3:00:09 until there was left only cur hotter set so we talked about the mighty trees man
+3:00:16 the mighty trees with the stones of the wall thereof so the slingers encompassed it and smotey
+3:00:25 and when the king of moab saw that the battle was too sore for him he took with him 700 men that drew sword to break through
+3:00:33 until the king of edom but they could not this is why they mad
+3:00:42 then he took the eldest son his eldest son that should have rained in his stead and offered him for a burnt offering
+3:00:50 upon the wall killed his own son king of moab killed his own son
+3:00:57 offered him as a human sacrifice upon the wall and there came great wrath
+3:01:05 upon israel and they departed from him and returned to their own land this is why they met
+3:01:19 and he verse 7 he went incentive jehoshaphat the king of judah saying the king of moab has rebelled against me
+3:01:26 will you go with me against mo after battle and he said i will go up i am as thou art my people as your
+3:01:34 people my horses your horses and he said which way shall we go up and he answered the way of the wilderness of
+3:01:42 eden so the king israel went and the king of judah and the king of edom and they made a circuit
+3:01:50 of seven days journey and there was no water for the holes nor the beast that followed them and the king of israel said a lot alas
+3:01:59 for a while has called these three great these three kings together to deliver them into the hands of moab
+3:02:07 sherlock so the jehoshaphat said is there not a prophet of allah that will that may inquire of the
+3:02:15 creator by him they have to get a prophet of the creator not a prophet of moab man we're going to talk about that mad arab
+3:02:23 though and one of the kings of israel's servants answered and said elisha the son of shabbat is here who poured water
+3:02:32 on the hands of elijah and jehoshaphat said the word of hawaii is with them so the
+3:02:39 king of israel jehoshaphat and the king of eden went down to him
+3:02:51 verse 21 now when all the moabites heard that the kings were come up to fight against them they gathered themselves together
+3:03:00 and all that were able to put on armor man they drived up like they should have did what the combs say except they're
+3:03:08 fighting their own people teaming up with these
+3:03:15 false witnesses you know i'm just taking you a little bit into the story
+
+## Chapter 32: Joshua's command (3:03:23)
+3:03:23 and why they mad i mean joshua made the sun in the moon stand still
+3:03:32 until he avenges his enemies that's a lot of power to fight
+3:03:40 all the kings fled joshua said roll great stones into the mouth of the cave and said men buy it to
+3:03:48 keep them but stay you not pursue after your enemies and smite behind most of them
+3:03:55 suffer them not to enter into the cities man that all the people return to the camp Sign in
+3:04:06 of joshua at makada in peace
+3:04:20 and joshua went on to on the entire hit list on that day smoted with the edge of the
+3:04:29 sword so he took makata utterly destroyed them and all the souls that were there he left none remaining
+3:04:38 joshua made the son stand still and went to work right and he did to the king as he and he did
+3:04:45 to the king of makata as he had done to the king of jericho he's just calling out you know calling our names
+3:04:54 israel wouldn't pass through libna fought against libna hawaii delivered him right
+3:05:02 put that sword on them left none remaining this is why they mad man pass through libna went to lakeish
+3:05:11 same thing on all the souls were smote em all
+3:05:19 all right he left him none remaining
+3:05:26 haram king of gaza he tried to help this is all their moorish confederacies
+3:05:35 they couldn't fade joshua they couldn't fade the rainbow tray joshua passed laquish all israel with
+3:05:43 him onto iglon they camped against it fought against it and they took it that day smolder with the edge of the sword all the souls that weren't been utterly
+3:05:51 destroyed that day joshua kept going
+3:06:00 he kept leaving none remaining even unto eagle eye went to the bear
+3:06:08 same thing he left none remaining as he had done in hebron so he did in the beer as he had done in
+3:06:16 libna joshua smote all the hijacks of the land leaving none remaining
+3:06:26 but utterly destroyed all that breed because you're talking about an amalgamation these weren't just oh our
+3:06:34 people nah these were mixed you know with all types of so-called angel seeds you know all kinds of
+3:06:43 you know uh other dna is going on here hawaii's cleansing the earth he's not taking out innocent people
+
+## Chapter 33: Conquests and Caleb (3:06:50)
+3:06:50 he's cleansing it of the abomination that's coming out of these houses
+3:06:58 all their magic joshua just keeps going
+3:07:09 ghost as i die he takes hazard and hawa commanded moses his servant so
+3:07:17 did moses command joshua and so did joshua he left nothing undone of all that o'ah commanded moshe
+3:07:25 he didn't leave nothing undone you already saw what he did at gibby
+3:07:33 making the sun stand still and then he made the moon stand still you know what i'm saying just to say okay cool i got some
+3:07:41 moonlight over there i got some sunlight over there i'll fight here you stay there we'll finish to work
+3:07:49 went to the giants to anak took off heads man did the same thing there was none of the anakin left in the
+3:07:57 land of the children of israel this is why they mad
+3:08:08 wow so then you know you got all these kings of the land who the children of israel smote and possess their land
+3:08:15 beyond the jordan towards the sun rising from the valley of arnaud uh we're back to hadia
+3:08:23 until mount hermon and all of arabah eastwood
+3:08:33 oh this is our land so they made a treaty to get it back because they felt it belongs to them Sign in
+3:08:42 even to the border of all king of basha moses the servant of hawaii the children
+3:08:51 of israel smote them and moses the servant of hawaii gave it for possession to reuben and gad
+3:08:58 and manasseh so we read about these high amazon queens and these kinds of kalei loose and how you know
+3:09:06 david roubani is over the tribes of uh rubati got him and money or manasseh would be getting back to that but look
+3:09:15 how they put them together in this particular place right so you know you have a con over there you
+3:09:21 got a con of judah over that condyle weeds over all that
+3:09:31 yeah the hittite got that work the ammo right got that word the cannon i got that work the parasite the heavy
+3:09:39 jabi's eye king of jericho ah everyone trying to hijack jerusalem hebron
+3:09:47 all the moors got that word from joshua and this is why they mad
+3:09:55 if finally joshua got older and he says this is the land that yet
+3:10:04 remains so you know he's letting the tribe know we still got some more uh land to get back
+3:10:13 so he's calling out all these names he's like yo we ain't done man we ain't done we gotta get these hijacks off our land
+3:10:22 they're false gods off our land from aurora anya
+3:10:29 that is on the edge of the valley of arnon are we talking the antioch kingdom and yeah
+3:10:37 i said anya i say any uh
+3:10:43 caveira keeber eber let's go i mean what's all happening here it's
+3:10:51 all happening here and now they're dividing the lands right
+3:11:01 joshua's dividing the lands man as an inheritance for israel forever
+3:11:10 you don't need no treaty with them to get it hebron
+3:11:18 shall he brought went to kayla i should like man i'm making the best this man of all time
+3:11:26 so hebron went to caleb all right because you know caleb said hey man you know
+3:11:34 why don't you give me this piece right here caleb gave a speech
+
+## Chapter 34: Gibeonites story recap (3:11:43)
+3:11:43 caleb said unto him and you know the thing that hawaii spoken to moses the man of hawaii
+3:11:50 concerning me concerning you and kadesh 40 years old was i when moses this the
+3:11:58 servant of hawaii sent me from kadesh barnea to spy out the land so caleb was 40
+3:12:05 years old when he went to get that pomegranate pomegranate to prove he's in the promised land
+3:12:13 granada 40 years old i was when moses the servant of hawaii sent me
+3:12:24 and i brought him back word as it was in my heart nevertheless my brethren that went up from me i mean joshua chapter 14
+3:12:32 verse 6 made the heart of this people milk but i wholly followed a why
+3:12:40 and moses swore on that day saying surely the land wherein my foot has tried and shall be an inheritance to you
+3:12:48 to your children forever because thou has holy followed hawa and now behold hawaii has kept me alive and he spoke
+3:12:57 these 45 years as he spoke these 45 years
+3:13:05 from the time that hawaii spoke this word into moshe while israel walked into the wilderness Sign in
+3:13:12 moses sent me as my strength was then even so my strength is now for war
+3:13:19 caleb ain't on a play play and to go out and come in now therefore give me this mountain where of hawaii spoken that day
+3:13:28 for you heard in that day how the giants the anti-king were there and cities grade and fortified it may be
+3:13:38 that hawa would be with me and i shall dry them out as hawaii spoke and joshua baruch
+3:13:46 gave him hebron he said hey man sounds good to me pop off
+3:13:53 and the land had rest from war because joshua brought that war on the mall
+3:14:03 not the great the moorish you know and the lot for the children of joseph
+3:14:10 went out from the jordan at jericho at the waters of jericho on the east going up from jericho through the hill
+3:14:19 country to wilderness to bethel
+3:14:31 whoa so says together with the cities that which were separated for the children of ephraim in the midst of the inheritance of the children of manasseh
+3:14:40 all the cities with their villages as they drove not out the canaanites that dwelt in khazar
+3:14:48 so they let again here we go letting the hijack rock and what's the hijack do
+3:14:55 try to blot us out from being a nation right and they drove not out the canaanites that dwelt in gaza but the canaanites
+3:15:04 dwelt in the midst of ephraim until this day and became servants
+3:15:12 to do task work this is why they mad sir because even though they were allowed to
+3:15:18 rock they were servile but now they're mighty canaanites
+3:15:25 flexing on the prester i think not if you want to serve in the kingdom of the house of hasherah
+3:15:32 you will serve or you know
+3:15:40 vanish into your own oblivion man but you come over here you're gonna serve
+3:15:51 that's the best we could do for you that's the best you could ask for
+3:16:03 it came to pass after three days after they had made a covenant with them they heard that they were the neighbors so some
+3:16:11 neighbors tried to cap that they weren't neighbors it came to pass when all the kings that
+3:16:19 were beyond the jordan in the hill country in the low landing on the shore of the great sea in front of lebanon the hittite the amorite the canaan knight
+3:16:26 the parasite the hit fight that jabby zut all the high j let's get it they gathered together to
+3:16:35 fight joshua all these hijacks in the great sea the great salt lake
+3:16:43 let's go they all gathered together to fight joshua and with israel
+3:16:51 with one accord one consent one treaty they teamed up
+3:17:01 but when the inhabitants of gibeon heard that joshua what joshua had done to jericho they said yo
+3:17:08 we got too many demos out here about what joshua gonna do they also did work willingly and went
+3:17:15 and made as if they had been ambassadors and they took old socks upon their donkeys and wine scans worn and rent
+3:17:24 so they changed up their garments long story short you get this drop and they uh acted like they weren't who they were
+3:17:32 and when joshua came home and they went to joshua and to the camp again and said to him and to the men of
+3:17:40 israel we are come from a far country so they acted like they weren't our neighbors they were we were already Sign in
+3:17:47 fighting and been hijacked from oh you dwell among us and how shall we make
+3:17:54 a covenant with you and they said to joshua we are your servants
+3:18:02 they came real humble but they lied they lied and when the men took off their
+3:18:10 provision and as not counsel at the mouth of hawaii and joshua made peace with them
+3:18:18 and made a covenant with them so hawaii protected lot for a time
+3:18:29 a while protected ishmael we let him rock we let the canaanites rock
+3:18:37 and then joshua makes a covenant with you hijacks because you tricked them but then it came to pass three days
+3:18:44 later that they heard that they were neighbors and the children of israel journeyed and
+3:18:52 came into the cities in the third day oh man
+3:19:00 we have sworn into them by the lord so now they made an oath and that was the trickery
+3:19:07 now therefore we may not touch them and this is why they are alive to this day
+3:19:14 canaanites moabites ammonites this is why you rocking to this day because you tricked joshua
+3:19:22 with all that magi flow all that magi power making the sun in the moon stand still
+3:19:31 you got the gods of atlantis the gods of the sun and the moon but joshua has elite magi power over them all
+3:19:42 he made the sun hearken to him but because of this
+3:19:49 false treaty this covenant that they swore into them by a why so
+3:19:57 they couldn't even touch him after that so they said let them live so they become viewers of wood and
+3:20:05 drawers of water until the congregation let them be our slaves
+3:20:12 and this is why they mad and after that blessing joshua cursed him he said now you're cursed and there
+3:20:20 shall never fail to be of you a slave here's of wood and jars of water for the
+3:20:28 house of hawaii this is why they mad man
+3:20:38 because it was certainly told your servants how hawaii your power commanded his servant moses
+3:20:45 to give you all the land to destroy all the inhabitants of the land therefore we were so afraid for our lives because of
+3:20:51 you they said and now behold we are in your hand
+3:21:00 they're pleaded for their lives so they slew them not and joshua made them
+3:21:09 slaves jars of water hewers of wood
+3:21:16 this is why they man this is a great script i just love to
+3:21:28 read you know joshua popping off you know what i'm saying bringing the congregation together take good heed themselves for yourselves and foreign to
+3:21:37 yourselves that you love hawaii else if you do in any wise go back and cleave until the
+3:21:44 remnant of these gods these nations even those that remain among you and make marriages with them
+
+## Chapter 35: Idol worship dangers (3:21:52)
+3:21:52 so black power black power black man black woman we don't know if you're a canaanite a moabite a jebusite an
+3:22:00 ammunite but i'm black look at my black love oh he's with a black woman that's a solid black
+3:22:09 all these marriages many times are with edom moab midian you know all these other Sign in
+3:22:17 nations you know i'm saying but you want to focus on whatever other nations and you don't understand the marriages that have already existed in
+3:22:25 the black community the remnant that are cleaving to us
+3:22:34 so you don't know who's who you got to go on frequency man because everyone look alike these days
+3:22:42 but the remnant still exists the seed of yahwah still exists how a cult still exists
+3:22:54 don't anger hawaii by serving and worshiping these other powers you shall perish quickly from off the good land and this is where we're at
+3:23:02 today they fighting in the city of palm trees
+3:23:12 what we got miami yeah asher
+3:23:21 they drove not out the inhabitants of alcohol
+3:23:28 the azurites dwelt among the canaanites they did not dry them out this is why
+3:23:35 we're being hijacked to this day the canaan knights yeah
+3:23:42 they became tributary to naphtali but they didn't drive them out amorites forced the children of dan into
+3:23:51 the hill country so they definitely didn't drive out the amorites and the border the amorites was from the
+3:23:58 ascent of agribeam from cell line upward manasseh didn't drive out the canyon ice they
+3:24:05 just put them to work yeah man
+3:24:17 we we were supposed to listen so that we were hijacked free no power before our power
+3:24:26 and keep this land clean by keeping the cold first of all
+3:24:43 deuteronomy 20 when thou go forth to battle against your enemies and see horses and chariots and the people more than you
+3:24:52 you shall not be afraid of my naga for a while your power is with you who brought you
+3:24:59 out the land of egypt and it shall be when you draw near and to battle
+3:25:07 the priesthood approaching speaking to his people and shall say here oh israel you draw
+3:25:14 near this damn to battle against your enemies let not your heart be faint fear not nor be alarmed
+3:25:22 neither be a frightener there for hawaiian power is he that goes with you that's the type of power we got
+3:25:30 fights with us fights with us against our enemies against our oppressors to fight for you
+3:25:39 against your enemies to save you monarch
+3:25:50 and they even say anybody feeling faint-hearted anybody fearful man just go home and return to your house
+3:25:58 bless your heart unless you call your brother's heart to milk like your heart man
+3:26:05 i don't want nobody else catching this uh fearful disease man so y'all just go home man they didn't force them to fight
+3:26:14 they said you don't want to you don't want this don't even show up don't even show up
+3:26:28 it shall be on that day deuteronomy 27 verse 1 moses commanded his people keep the cold
+3:26:37 it shall be on that day when you shall pass over to jordan into the land which your wise given you that you shall set it set thee up great
+3:26:46 stones and plaster them with plaster and you shall write upon them all the words of the cold
+3:26:53 that reminds me of that decalogue stone that lost luna stone right with the pictopaleo writing the ten commandments Sign in
+3:27:00 or the the nine code you got baruch
+3:27:11 and you got cursing you're making a graven image you are cursed you dishonoring your mama and your daddy
+3:27:19 you're cursed you're removing your neighbor's landmark covering their land promised land you
+3:27:28 are cursed you make the blind to go astray you are cursed you pervert justice you are cursed
+3:27:40 justice that's dude the stranger and the fatherless and the widow cursed be he that lies with his father's
+3:27:46 wife you out of cold you lie with your sister you definitely had a cold your mother-in-law
+3:27:55 out of cold curse be he that smites his neighbor in secret you secret murderers you are out of cold you are
+3:28:03 cursed curse be here that takes a bribe to slay an innocent noggin you are cursed you're a hit man you cursed
+3:28:12 curse be he that confirms not the words of this code to do them all the nagas shall say
+3:28:22 sodom and gomorrah lot wanted the jordan right he wanted that r-9 flow
+3:28:30 lot wanted that anti-air flow so you know what happened to a more that covetous
+3:28:37 nagas they coveted you know what happened to sodom you know
+3:28:46 what happened to amora right sodom and gomorrah
+3:28:58 and who is the moorish girl called the black madonna is this the son of joshua or sherlock the daughter
+3:29:07 of josh i mean who's his mama you know who who's maryam
+3:29:14 they call her the virgin mary but we have mary m in some quran you know documents
+3:29:23 hint at the connection of miriam being the mother of joshua like mary is the mother of jesus in the new testament phantoms
+3:29:31 and duplications fantasy duplication we're just talking ismar his ma
+3:29:41 oh and therefore she's the grandmother of john the baptist so whoa
+3:29:54 i was a sister of mary
+3:30:03 okay we're gonna have to dig deep on the black madonna i'm gonna leave it right there for you
+3:30:09 but the grandmother of uh john preston john is the black madonna
+3:30:18 is the daughter of joshua could it be could it be i mean wow
+
+## Chapter 36: Slytherin and Spain (3:30:26)
+3:30:26 we're talking holy land tara i love this daniel flow
+3:30:36 because you know daniel l kumisi comes out of this you know daniel l [ __ ] cool means to rise so daniel is rising
+3:30:45 god granted daniel mercy remember he's killian
+3:30:52 a perfect nugget one of four ancient israelites who died without saying daluyah
+3:31:02 abigail his mama pregnant through david her first husband nabal
+3:31:10 so some question whether abigail was pregnant through david or her first husband the ball so hawaii arranged that killihip or daniel would resemble david
+3:31:19 would resemble david he looked exactly like him so kilium can be translated perfection
+3:31:27 of the father in reference to that legend david's bond
+3:31:34 is daniel i mean Sign in
+3:31:43 [Music]
+3:31:45 you know nebuchadnezzar wanted the chief the chiefs of israel
+3:31:53 he should bring in certain of the children of israel of the sea royal and of the nobles
+3:32:08 this sounds like another reflection of the same story about the sephirah hakabala written by abraham
+3:32:18 bin dao son of david 1161 the king charles then king charles sent
+3:32:27 to the king of baghdad right sound like the nebuchadnezzar flow requesting that he dispatch one of his
+3:32:34 jews of the seed of royalty of the house of david but you wouldn't
+3:32:41 even know that they're talking danny that daniel is the son of david the second son of
+3:32:48 david king of israel huh
+3:32:58 so when he's trying to ascertain the children of israel and the sea the royal seed and the nobles youth
+3:33:08 youths and whom was no blemish but fair to look home
+3:33:14 he's talking about killiam in there later rabbinic traditions name him as one of four ancient israelites who died
+3:33:23 without sin this is a youth without blemish because he has no sin that's daniel and this is why he gets
+3:33:31 raised up by nebuchadnezzar and remember neville means nebo canezar defend
+3:33:40 my boundaries nebo defend my boundaries whose nebuchadnezzar we just talked about that
+3:33:47 is it the son of lilith is this gang is gone i mean did genghis capture killian daniel
+3:33:58 and of course he wanted the high priest the royal seed the nobles and this reminds us of this story as we head towards our dismount and connect a
+3:34:06 couple of things and we got a lot to talk about for president 95.
+3:34:10 obviously we still got to talk necromancy and the mad arab and we gotta go way deeper on the antion flow
+3:34:18 you know i mean but at least we're caught up and we know we've been talking about this arnon and antion flow this jordan
+3:34:26 and this boundary that's happening whether we're talking nebo or we're talking to jordan and moab and all this
+3:34:33 antioch kingdom so house of david royal sea
+3:34:44 children of israel royal seed and nose with no blemish
+3:34:55 died without sin daniel perfection of david
+3:35:03 killian okay
+3:35:10 we just i told you best dismount of all time let's go so who's this king charles
+3:35:19 sent to the king of baghdad requesting that he dispatched one of his
+3:35:26 seeds of judah royal house of david he hearken and sent him one from there
+3:35:32 a magnate a sage right a prophet named here we go
+3:35:40 mccare is american america let's go
+3:35:42 [Music]
+3:35:43 and charles settled him in orban in capital the capital city planted him there gave him a great possession there
+3:35:52 just like daniel had under nebuchadnezzar just like joseph had under the pharaoh of egypt
+3:36:01 even cyrus was giving baruch right a great possession there at the time he captured it from the ishmaelites Sign in
+3:36:10 arabs pretenders and he mccair took to wife a woman from among the magnates
+3:36:17 magnates of the town and the king made him a noble man and designed out of love for my care good
+3:36:25 statutes for the benefit of all the hebrews dwelling in the city same with daniel
+3:36:33 same with joseph as it is written and sealed in the latin charter
+3:36:40 and the seal of king the king therein bears his name carlos c-a-r-o-l-u-s
+3:36:48 and it is in their possession at the present time the prince my care became the chief right the khan
+3:36:56 he and his descendants were close with the king and his descendants the king charles mentioned here was charles martell
+3:37:05 not charlemagne as claimed by others but the fact is some are claiming that this is charlemagne not
+3:37:12 the king charles that we're thinking about but we're talking about charles as in charlemagne where you got a lot of davidic
+3:37:21 connection because even charlemagne called himself david and took the title as david and charlemagne simply means
+3:37:30 great king great khan these warrior davidic princes in the
+3:37:39 early medieval period were prized by jews christians and muslims as their leaders
+3:37:46 muslims prize these davidic princes the christians prize they're they're the
+3:37:54 son of david jesus now but ain't no cap on that we either you are a true descendant of that
+3:38:03 we are you ain't it would seem that these davidic princes were flexible with the outward form of
+
+## Chapter 37: Prester John's map location (3:38:10)
+3:38:10 their religion while maintaining their own mystical jewish traditions in secret because they're hebrew israelites man
+3:38:19 they keep the code wow okay you know just i just saw this up and i just saw this
+3:38:26 connection with this these royal seeds that are summoned by the you know of the house of david unto
+3:38:34 this king of baghdad just like daniel with no blemish like killian
+3:38:48 we're just talking raja haraja chola the second jadaron emperor of
+3:39:07 xlr david sauceland it's all happening
+3:39:16 that's this amount of all time we coming in high man let's get it
+3:39:25 the relationship between the new spanish discoveries and the terra nova and the asian continent was not yet fathom but all of marco polo's kingdoms were placed
+3:39:34 close at hand in the northwest ready to be absorbed by forthcoming expeditions developing the idea a little further
+3:39:41 after the discovery of the mainland north of the isthmus we find the maker of the ms map and the british museum has
+3:39:50 placed press to john and his idolatrous neighbors now we know exactly who these idolatrous neighbors are we've always had idolatrous neighbors
+3:39:58 around judah lot has always been near us man
+3:40:05 presto john according to the british museum is right here in north america
+3:40:12 not very far from mexico presta john mexico okay
+3:40:30 british museum 1530 didn't they say this is when all this you know catastrophic uh ice age and all this
+3:40:38 stuff is happening man so it's all happening and we got to keep you know revisiting and breaking the spell and
+3:40:46 sometimes being repetitious because repetition breaks the spell but there's no president john's on the Sign in
+3:40:54 map in the british museum not very far from mexico press this everywhere
+3:41:03 and next time you know i want to take my time with this document and just it's about 18 pages but i want to try to read it
+3:41:11 most of it you know i mean because i want to get back into zappongu which is japan
+3:41:18 all these are cities ago the great city of chin china
+3:41:24 yeah we're talking the khan they're putting it all together with california with peru
+3:41:33 and it's all around this ania there is however little doubt that the name antion which soon became common for
+3:41:41 the new straight which originally borrowed from polo and that this region in which it was intended to locate this nebulous passage
+3:41:50 was described in chapter five book three okay the author is speaking of the gulf
+3:41:57 of kinan k-i-e-n-a-n or tonkin t-o-n-k-i-n which he says extends to a distance of
+3:42:05 two months navigation along its northern shore where it bounds the southern part of the province of
+3:42:14 manji and from then dense to where it approaches the countries of anya talmud and other
+3:42:23 already mentioned god conquered so this is all north america
+3:42:32 monarch china yeah you see yeah you see it boss
+3:42:39 where's china where's the she the shishi so
+3:42:48 i've been flirting with annie yeah for a while because even in the rush map and we had a copy of this that has tibet up here as well
+3:42:57 right in india superior man you know just cashing receipts cartography receipts
+3:43:07 all day yeah we're gonna look for some of these in color because they really pop out
+3:43:15 when they have the full flow windsor bancroft
+3:43:26 it says we'll back it up it is in this 1561 of gastaldi's the name anya first
+
+## Chapter 38: Anion strait and maps (3:43:34)
+3:43:34 definitely occurs being applied to a province in the extreme northern part of the map windsor bancroft and other
+3:43:42 historians have traced the earliest use of the name anion to zateri's map 1566 and this may be so far
+3:43:51 be as far as its application to a strait is concerned but i think there can be little doubt that's all terry strait of
+3:43:59 antioch gustaldi's province of anya and also the province of antion and the marteza's map of 1561
+3:44:08 all signify the same day the anna of marco polo
+3:44:21 [Music]
+3:44:28 [Music]
+3:44:31 all this is north america my naga antion is a kingdom
+3:44:37 ruskelli matt 1598 or teleus 1570 and eon
+3:44:48 these are kingdoms popping off man kingdom of america right american empire
+3:44:56 kalelus israel the annie and marco polo this is
+3:45:04 the more certain since the province of kensei or kinsei with a qrk or part of zytune are
+3:45:13 featured on all three once placed upon the maps the straits of antioch became a very well known feature Sign in
+3:45:21 and for a while served only in their original capacity of dividing asia from the new world
+3:45:30 or you know a demarcation between these ages where cater differ from most of his contemporaries and
+3:45:38 place in the kingdom of antion upon the american side of the stray yeah antion is in america
+3:45:47 this doubtless being his interpretation of polo's text in which the countries of any anya are only quote
+3:45:56 approached like i said we're going to get into this man just you know we're seeing it with a dragonfly perspective ain't no cap on an
+3:46:05 archer's chest bone and yeah you know i'm saying we'll be right around here connecting
+3:46:12 you know hey look at that we barely flopped into any uh i never
+3:46:19 seen anyone over here straight up annie wow body bag
+3:46:27 how many body bags is this man artsareth is right here huh our surrender we're going to take a much closer look
+3:46:35 at this david rumsey flow but he had added he got annie all right terry incognito unknown world unknown
+3:46:43 land looking over here we got caveira cavera here just like these other cartographers got
+3:46:51 caveira here which is kirrer or heber or heber room this is eber
+3:46:59 this is ibrahim or tilius 1570 and ruskelli 1598 has
+3:47:07 saintan corvair with a q or with a k and antion
+3:47:14 kingdoms provinces anti-uh and this is the bearing straight
+3:47:22 i mean hey what's it got to do with the sandman yeah man we on the hunt i'm just belly flopped into that one
+3:47:30 you know we don't be playing with his auntie on flow man what do we do impress the 41 man what did we talk about with antion and preston 41
+3:47:41 and i'm gonna leave this link so you can check it out all these say antion right here but then when you click on each and every one of them and this can go on to page two or
+3:47:50 three they're going to switch it back to arnon in the text which makes us want to get the actual
+3:47:57 text so that they can't matrix this is the issue about reading these tags in the internet is that they can just put an algorithm and just change these
+3:48:06 titles up just like that and it affects every single text with r9 it's supposed to be anya all
+3:48:13 right so let's serve the web
+3:48:22 so when we talk arna or anya his first mention in numbers 21 which we just got
+3:48:30 that's the border between the moab between moab and the act and the in the ammo rights the valley of r9
+3:48:38 and the next verse undoubtedly indicates the numerous waters contributors to the mainstream
+3:48:46 it formed the southern border of the land assigned to ruby
+3:49:01 this is interesting where we see it like this because even though they try to put it in the other world this definitely looks
+3:49:09 like you know the west coast of north america right like cali and then you got astro rock right
+3:49:16 here where this kingdom of antion would connect to would be you know i mean it's almost like they couldn't hear but you guys see
+3:49:24 you could think this is the other world or this this is the old world here you know what i'm saying
+3:49:31 i mean riding a face bone and we gotta get on this mesh on the moabite stone but from the inscription of the metro theSign in
+3:49:39 mobile stone we got it that moab was established had established itself on the north of
+
+## Chapter 39: Ten tribes path (3:49:44)
+3:49:44 the r-9 right the north of the ania before the time of armory
+3:49:53 under omri and ahab she was confined to the south of the river a rebellion under mesha was put down by jerome son of ahab
+3:50:02 in second kings chapter 3 but according to mesha he regained for moab the lost lands
+3:50:11 and this agrees with isaiah 15 16.
+3:50:16 all right so this is being confirmed with the moabite stone with their own stuff man
+3:50:23 with their own things we're going to get on this next time the 10 lost tribes a world history by
+3:50:31 zevi bendor benite garcia was familiar with bose zartari's map and maldonado's description of the
+3:50:39 straits he referred both in his narrative perhaps he also was attracted by the
+3:50:47 comment comment on the rabbit ties that governed them when which may have struck him as a possible
+3:50:56 allusion to the river sambanyan's mythic behavior using ortillius's map which we just got
+3:51:03 which places azereth on the asian side of the straits he was able to come up with the plausible trajectory
+3:51:11 leading the ten tribes all the way to new spain or mexico back to preschool
+3:51:19 the path he promised also explains some of the american indian
+3:51:28 israelite rights and customs on their way from azerith to the kingdom of anya the ten
+3:51:36 tribes he asserts picked up some customs and rights observed in that kingdom and province careful to provide a complete
+3:51:43 picture of the past possible paths to america so they must have picked these israelite customs up
+3:51:51 you know i'm saying they must have picked these customs up or it's all the same thing thus we have at least three paths
+3:52:00 the ten tribes could have taken to america listen up here's their here's their you know theories of where
+3:52:08 you come from your path to america either your path was through atlantis atlantis uh
+3:52:17 the strait of annie uh or greenland now grayling is a whole nother mystery because it wasn't all frozen over like they trying to say it's
+3:52:26 green land right maybe it got frozen over when that article got frozen over but we got to investigate greenland
+3:52:34 but here's the three paths that the tribes of israel could have taken to america atlantis
+3:52:40 antion or greenland all right man hi man hey we gonna come back into all this man but
+3:52:48 we're just talking arnold and again they switched to our knives with hannionz and just try to look up something with any uh
+3:52:56 a and ion they're gonna switch to arnaud it's a crazy algorithm and we've been talking about it
+3:53:04 part of the legend northwest patches linking the atlantic and pacific oceans like the bering strait the name probably
+3:53:10 originated with anya a chinese province mentioned in 1559 edition of marco polo's book
+3:53:19 it appears on a map issued by italian cartographer guia cuomo castella castaldi about 1562.
+3:53:29 five years later belognia saw terry issued a map showing a narrow and crooked strait of any uh separating asia
+3:53:38 from america and this is why we you know talked about this map in the
+3:53:45 british museum yeah i'm saying you know you tell me if it's play play Sign in
+3:53:52 it's just popping up in the british museum in the year 15 30 man eh what do you say i place presta john not
+3:54:02 very far from these idolaters right
+3:54:11 near mexico and they're saying this age is being separated from this age because we know that both of these would be
+3:54:19 asian so there's a connection you know hey preston john we popping off man
+3:54:27 any uh that's crazy man right where it should be huh
+3:54:40 anya corvair guiber
+3:54:47 kivera
+3:55:01 kibara family name heber heber
+3:55:11 is heber kabar we're talking israel man a bar
+3:55:21 keyboard don't let them change it to a cue on you just because they want to keep quiver the ancient mexicans called them
+3:55:30 quetzalcoatl talking about their guatemala buddha which is salima
+3:55:39 come on corvair the parts of the usa the kingdom the cities of gold
+3:55:48 avalya from the mexican border up to including kansas and nebraska baba
+3:55:57 cavera means or mountains near sales arizona queber
+3:56:05 arizona monaco the great khabar israel is hyperbarian wow
+3:56:15 wow because the hyper is the kuiper the kuiper like cyber
+3:56:21 his kuiper is copper is keeper the same word play this is
+3:56:29 we're talking russia now man okay okay to the key pre i mean all this is
+3:56:35 cabaret you know i'm saying so kaepernom back to copper
+3:56:42 kapara kuba is kubera kibera is koopa monaga quebec is
+3:56:51 cooper it's kubera this is very serious man this is your kingdom cabarrus people
+3:57:03 afghan we've got that jeremiah flow we got that book kuiper kieber pass gran
+3:57:11 cavera is key bear so if they put a q it's still the ch or kh
+3:57:21 you know i mean we're just reminding you that we're just talking the hebrew rules god
+3:57:28 okay i just i just wanted to remember we're just talking rainbow dragons right away
+3:57:37 any uh
+3:57:37 [Music]
+3:57:39 even if they put the q cool there they still mean keeber eber hebrew
+3:57:44 and on anon bin david
+3:57:52 mythical strait why is it mythical why is it mythical boundary between north america and asia
+3:58:00 where's asia man keep digging on it my nuggets because antion is all over the place in these maps
+3:58:09 and so is corvair i can't make this up 1500's north america look like this
+3:58:17 with the kingdom of anya anya
+3:58:26 caveira 1602 typos orbis torreira map how many how many witnesses we need
+3:58:34 we're going to get back on some good uh chronology man you know anatoly Sign in
+3:58:41 but again when we talk antion we're talking anna son of david that did what
+3:58:50 man david wrote the cold like moshe
+3:58:56 770 and on wrote the definitive code set for hamas woe book of precepts
+3:59:06 david's writing nicole son of david anand is writing a code and
+3:59:13 we're just talking any uh we've been talking daniel and killian you got to research this daniel kumisi
+3:59:21 one of the most prominent early scholars of cara judaism or we're talking judah
+3:59:30 and when you recon this daniel he connects a lot with ana
+3:59:43 you can spell [ __ ] with a k or a q i mean one letter rule right cool means to rise
+3:59:50 to rise daniel alcorn is rising kumi's now you know he had an attitude towards
+3:59:58 a non-bend day and his violent opposition to the anonymites the first karyotes anon's followers and
+4:00:07 immediate successors are characteristics of this place carry ism but car just means black and turkey so
+4:00:15 you're talking about nagaville man and this was their issue on who's going to be xlr daniel's being risen up by
+4:00:24 nebuchadnezzar the baghdad khalif you know what i'm saying or genghis you know genghis khan
+4:00:32 kelly has been raised up by them anon hanan's being raised up by by the tribe you know what i'm saying so
+4:00:40 you got the ana knights and you got his opposition you know that you know some some code related issues that they were having opposition with
+4:00:48 but read up on this connection because we're going to get even deeper into this daniel and anand flow
+4:00:57 all this is what's happening in his story but we're talking about our story we're talking about caleb and four nagas that
+4:01:05 were without sin died without saying perfection of the father
+4:01:14 son of david comb again means to rise stand up to
+4:01:21 take a stand man you gotta take a stand i will establish comb
+4:01:29 is also to establish wow to be established is to be cool
+4:01:36 generally means to rise up or stand cold will you take a stand with me my [ __ ]
+
+## Chapter 40: Necronomicon and science (4:01:44)
+4:01:44 will you take a stand with your fellow brother your fellow sister will you take a stand
+4:01:53 cause it's time to take a stand now that we see clearly we know it's time to take us there
+4:02:03 we want hawaii to rise up against our enemies psalms 3.
+4:02:09 david you can find him in genie back to the car car is and a naim
+4:02:16 and they put him circus 715 how does that look for our kaleigh news timeline so vanessa texas solomon the
+4:02:23 builder you know bravo and all that flow you know what i'm saying benjamin
+4:02:31 and to doula you know it's breaking down you know more on this you know daniel l [ __ ] connection as well you know we'll get
+4:02:39 next time i'm just over here surfing away man but it's a lot going on with the house of david
+4:02:48 kings of judah you know all these travelers are telling their story what they say
+4:02:55 know but i just got it up so we can get to it you know either in 95 or 96 back in the benjamin of Sign in
+4:03:03 to doula and again or not you're just talking borders man you talking rivers
+4:03:11 streams and straights and why did they change all the r knots
+4:03:18 you know any azarnah yeah i mean initially they were just putting the ania amorites dwelt between the hair rob
+4:03:26 max river and the ania then you're gonna look it up it's gonna just say arna
+4:03:34 moabs dwell between the arnon what we call them slipping balls
+4:03:42 any uh let's go straight to hannah yeah man
+4:03:49 love to graham here.com preston john's kingdom right here india superior mexico
+4:03:56 and uh the antioch kingdom
+4:04:08 this jabock river eastern tributary of the jordan genesis 32 crossed by jacob and his family
+4:04:18 there were also fours on the jordan themselves itself crossed by various groups forwards of the wilderness
+4:04:27 the forward of the ania gotta
+4:04:34 got him balls antion and eastern river draining into the dead sea and if antion is over here
+4:04:42 then the dead sea is over here back to the sea drop and i'm saying back to the great salt lake
+4:04:50 you know i mean or the dead sea connecting with these uh you know river tributaries and then
+4:04:58 yeah presumably the euphrates oh okay
+4:05:08 you know and they got a little drop even in the dictionary people's dictionary you got r9 the stream running into the
+4:05:18 dead sea so what is this antion straight how to do a connection with the dead sea
+4:05:26 or this lake bonneville in utah which divided moab from the amorites
+4:05:35 50 miles long 90 feet wide and you got aurora
+4:05:42 city on the northern bank of anya so all this has to do with boundaries and flow i'll leave all these links for
+4:05:50 you man you also got an aurora dragon you know i'm saying aurora just sounds like you know
+4:06:00 aurora you know i mean so you know that's just for the wave surfer and me
+4:06:07 we didn't get uh to get cozy with this yet but i'll just leave you a little taste of what's to come and preston 95
+4:06:15 keep surfing the wave reasons why the simon necronomicon could be the force
+4:06:22 needed to unify marsh americas why why man
+4:06:29 because it's all about the mad air it's all about the mad air
+4:06:41 who's the mad arab you say well the mad air is the mad air you know
+4:06:53 the requisite knowledge spoken of is more science is the knowledge needed to do what
+4:07:02 your spells you needed the knowledge given in the sciences more sciences to even do the proper
+4:07:10 spells to cast the proper necromancy like i said it wasn't just the treaties
+4:07:18 something else is up with this cue and these harmonics that you are migrating around i'm just talking to ish
+4:07:26 man on the head bone and the comb say on the head bone of the sheikah magura you were casting spells on the children
+4:07:35 of israel so we could be no more in remembrance
+4:07:44 who's this mad arab man i must say for those not educated in the
+4:07:53 modern mechanics of more science the movement is divided into two sections of which the simon necronomicon Sign in
+4:08:01 necromaca may be the bridge between the moors sciences
+4:08:09 and uh the wizards you know i'm saying first we have those that follow the admonition of noble drew ali and are
+4:08:17 registered members of the motor science temple of america the elder gods oh you mean the moroni and the mormon
+4:08:26 they are law-abiding citizens they are full and involved in their treaties only seeking to expand on their
+4:08:34 knowledge of self and advance their community second we have moore's who are inspired by the works of charles mosley bay
+4:08:41 he is properly known developed a masonic uh lineage that such organizations like clock of dynasty and
+4:08:49 the great silhouettes are fierce ancient ones to the elder ones and ancient ones you know some are just more science
+4:08:57 temple registered members and others are full blown mores rocking with charles e bay now charles bay students claim that they
+
+## Chapter 41: Mad Arab story (4:09:06)
+4:09:06 are not under the jurisdiction by treaty of the united states society so you know they're manipulating this
+4:09:14 treaty a little differently we have also we also have a third part of the movement called the moorish orthodox
+4:09:22 church oh that kind of sounds like the moroccan catholics derived from the counter cultural hippie community
+4:09:31 okay okay back it up man
+4:09:40 noble drew ali is the mad error and over these past years the moorish
+4:09:49 american community have tasted taking a vested interest in the workings of the necron nomicon why
+4:09:57 because this is a gramor a gramore is a what a textbook of magic
+4:10:05 so this is a magic spell book necro necromicon oh man they sound the alarm man it's all
+4:10:14 happening i told y'all best dismount of all time this is their this is their magic spell
+4:10:21 book that most of them are interested in whatever faction right materials presented in the book are blended in ancient middle eastern
+4:10:30 elements of spells allusions to the writings of h.p lovecraft and aleister crowley woven
+4:10:37 together with the story about a man known as the mad era so nobel drawley's story is woven into
+4:10:46 this spellbook man come on man that lovecraft lovecraft tv show about
+4:10:56 all this magic and necromancy sumerian magic babylonian magic assyrian magic chaldean magic rituals
+4:11:04 satanism christianity wicked then they try to sprinkle in some hebrew mythologies
+4:11:13 the testimony of the mad air this book uses a frame story called the testimony of the mad air of the
+4:11:20 testimonies into parts forming a prologue and an epilogue to the core of necronomicon
+4:11:27 the author describes himself as the man heir
+4:11:35 prophet noah dwelling is the mad error and this is what he's setting up
+4:11:42 a magic spell school so you can put harmonics on these nagas
+4:11:48 and cause a mother sucking ice age bringing together of opposites
+4:11:55 coneyentio slaying the alchemical dragon that's what androgyny bafflement mahamed
+4:12:03 is all the way up to thoth androgyny is all the way up to mercury mercurius is all the way up to
+4:12:13 but we on [ __ ] we gonna rise up against our enemies man no diggity no doubt Sign in
+4:12:23 so this is what we'll you know come real focused into on president 95 halal
+4:12:36 more comes from the moabites so we talk more you're talking the sun's a lot you talking moab
+4:12:43 man you talking spell books man do these fools got a spell book on a naga ancient mesopotamian magic
+4:12:52 grimoire charm school and it seems like they put this together they say they're split but when you put them together
+4:13:00 you got the necronomicon spellbook of ancient mesopotamian magic you put that together with their you
+4:13:09 know more sciences and voila voila
+4:13:17 now they can be you know rulers right now they can have the drive now they can have the frequency
+4:13:32 these were the sorcerers handbooks and generally not mad as textbooks or encyclopedias of ceremonial
+4:13:41 magic in other words the sorcerer magician is supposed to be in possession of the requisite knowledge and training
+4:13:48 with which to carry out a complex magical ritual i told y'all this is the best dismount of all time
+4:13:56 these dudes got a magic book man and what's the requisite knowledge it is
+4:14:04 more science and what's over here uh the more science temple boss
+4:14:12 yeah yeah the more science typical at pembroke sounds like some hogwarts huh sounds
+4:14:21 like some hogwarts here huh so you know i got a copy of it man i'm not gonna go into all these spells but we'll
+4:14:29 breeze through this you know kind of connect what we can man you know this is you know stuff that we've we literally
+4:14:36 can't make it up man and i'll get out of here somewhere they
+4:14:43 said uh you know certain ways to counter certain spells and how they can even use certain things
+4:14:51 like the lord's prayer to counter some certain spells and all this stuff wherever possible the editor has taken
+4:14:59 every opportunity to find the original sumerian acadian acadia green dragon
+4:15:08 these will be given here also the reader will find english translations and sumerian charms as they
+4:15:15 are given in the necronomicon note all of the charms are available this way and sometimes we have had to make
+4:15:23 do with near misses man
+4:15:31 but yeah they mentioned something about the lord's prayer you know being able to um you know it's like one of these spells and stuff you know a way to
+4:15:39 counter some spell and you know of course you know yeah you got this
+4:15:54 uh our father hallelujah named i kingdom come that will be done as it is in heaven give us this day our daily bread
+4:16:01 forgive us not our debts as we forget our debtors and lead us not into temptation so that's their prayer reminds me of psalms 23 again phantom's
+4:16:09 duplications hawaii's my shepherd i would not want he make me to lie down in green pastures he leads me beside the
+4:16:17 still waters he restores my soul he guides me in straight paths for his name sake yeah though i walk through the valley of the shadow of death i will
+4:16:25 fear no evil for you are with me your rod and your staff that comfort me even when hawaii got to put that rod on
+4:16:34 us it's still comforting to know that he loves us and that we have mercy
+4:16:41 thou prepares a table before me in the presence of my enemies even in the presence of moab we got a
+4:16:48 table ishmael we got a table thou has anointed my head with oil my cup runs over this is david talking
+4:16:56 anointed khan by hawa directly surely goodness and mercy shall follow me all the days of my Sign in
+4:17:04 life and i shall dwell in the house of hawaii forever yeah forever kind
+4:17:13 forever kind yeah we got serpent colonists and we got
+4:17:22 dragons that are already here marco maro did some good work on that we got this
+4:17:29 book in the drive library you can start connecting these dragons and these serpents i said it reminds me
+4:17:36 of hogwarts because you got this house slithering and this is all drop on his spanish more slytherin
+4:17:44 recently i was researching the origin of salazar slytherin's background and name and where he might have come from and he
+
+## Chapter 42: Dragons on the landscape (4:17:51)
+4:17:51 existed as a real historical figure while re-reading the harry potter books i realized that salazar slytherin's name
+4:17:59 sounded somewhat arabic oh so he started connecting the salazar
+4:18:05 flow and the slytherin flow man salazar originally from spain
+4:18:13 right we're talking tomorrow more war i mean you get it you know just dig on it
+4:18:21 so you know who value tradition in the old ways as well supposedly purity of magical right we're
+4:18:29 talking necromancy above all else his name his certain name slytherin may be a modernized version of the
+4:18:36 middle english word slither like snake like serpent right like alchemical serpent unconscious bursting into
+4:18:45 consciousness all magician lesser magic which came from the earlier version of
+4:18:52 slitter to sly wow so it's a real person this is a more
+4:19:02 yeah slytherin came from finn finn ain't there a fan in uh like star wars some uh the rogue or something
+4:19:12 like that but the brothers the moore's name is finn one of the four main types of wetlands
+4:19:19 yeah okay but what is it more yeah man what is it man
+4:19:28 so you know this is a whole drop to dig on but you know it's going into this slithering arabic flow you know i'm
+4:19:36 saying it you know breaks down the colors of the flag and the house and you know all this connection with
+4:19:44 real houses of spanish moors slytherins harry potter
+4:19:53 monaco we just talking necronomicon man you know what i'm saying we're just talking their magic
+4:20:01 they're both of me this is their power and we tearing it down and we breaking it into pieces
+4:20:10 for the ox hey for the aquas of algiere
+4:20:18 hey we see clear hey hello to the cons we're going to get on kapil yeah lake kapala next time as well
+4:20:27 you know we got a good push this time i'm very proud of preston 94 and all the drive that we've been able to do together i'm proud of you for supporting
+4:20:36 joy world as we build our wall our wall of protection because after you get your
+4:20:44 hot water you go through your door you walk that strong power goes in your house you
+4:20:51 walk through the door you get your revelation your breath your design you start building your wall your tech
+4:20:59 and this is what we're doing click the link below support your world and keep the water flowing for the try try
+4:21:10 hey we're talking indian superior who or who is president
+4:21:19 and terror de fuego yeah we in fuego season now man Sign in
+4:21:26 the water for your comments by naga continue to surf the wave man and just know that we right here for you we're gonna keep building in real time for the
+4:21:35 tri drive just remember meant to come say was all in fighting all hijacks
+4:21:44 he instantly countermanded every order relying upon the centaurs of kentucky man they're talking about harrison who's fighting to
+4:21:52 come say had to rely on the centaurs of kentucky in my naga who was in kentucky
+4:22:00 do y'all remember who was in kentucky oh oh ben ishmael
+4:22:07 with the thousands coming in thousands are coming in with ishmael native american
+4:22:14 treacherous traitors signing treaties wouldn't tribal what the combs say the poor whites well you
+4:22:23 already know they created a colony in kentucky man
+4:22:29 [Music]
+4:22:30 they created a colony in kentucky and this is why harrison could rely
+4:22:37 on the centaurs of kentucky man keep leaving your great comments my nugget
+4:22:44 venus maze five eyes i keep let go man hey he told me to keep going so i'm gonna keep going for the vote the
+4:22:53 flow's real the driver don't stop and so we're gonna keep going man we gonna keep going khan juanamaru well in korea
+4:23:02 sounds like you left
+4:23:08 it is high or tall the l is also the h dude it can be hey why hey
+4:23:16 i'm with you man we surfing away i was led to your paycheck through the ruawak hakka dish and i'm
+4:23:24 sharing as i watch as i found as i was doing my research i appreciate it says i appreciate the great info you
+4:23:33 drive okay i appreciate you ah man we over here surfing the wave all praise our creator on 94 getting through all hijacks but
+4:23:43 will come with a dude keeping it ktc as best as we can do hey all praise awhile for drop nation
+4:23:50 honor my king gratitude sulu ahab ahu key
+4:24:02 for the constant pressure don't let up hey look out for prestige 95 all the way
+4:24:19 you keep dropping hey my tribe telling me to keep dropping man hey hob kendrick bay dragons on the wall
+4:24:28 and my grandmother told me we seminal man hey we never surrendered a loud wow you know i mean hey
+4:24:35 steady watercons you know get all the drive from presta john one all the way i gotta use this
+4:24:42 i gotta use this to get down now man all the way to 94 now man but we done did that work for our creator and we
+4:24:50 kept it consistent and steady throughout all these years over six years searching for the president man
+4:24:58 hey uh love to mud fossil i think he found kids a cold hey what you got ma what you got
+4:25:07 he was the serpent god of somewhere in south america i believe and i believe this is quetzalcoatl here on earth and i
+4:25:16 will show you precisely where he is and this is of course the head and the feathers coming up you see this right here you see the beard
+4:25:24 this is all that fluty stuff man oh man come on man hijack city let's get through this
+4:25:31 man i get it man but come on back yeah he's pointing all that fluty stuff he's saying man
+4:25:38 let's go the dragons they come right down from here and just like he shows it in the picture all right so where is questionSign in
+4:25:47 there there's his nose comes up around his head his body snakes all the way up the east coast there is
+4:25:56 these flails that come down from his chin near the the whiskers and he's spitting something out here
+4:26:04 into the gulf now he runs all the way up and it's a feathered serpent and here's the feathers up here these are not hills and valleys
+4:26:12 these are actually feathers from this pruned serpent you see that
+4:26:20 you've got google earth you come up and look at it now not only is there this one here it was quetzalcoatl if we go over here i
+4:26:27 believe this is typhoon who was also mentioned in the ancient text and also has
+
+## Chapter 43: Simon Necronomicon analysis (4:26:36)
+4:26:36 dragon beard exactly the same as the other here's the dragon's head right here this is his head all the way up here all the
+4:26:43 way down around there's his neck in his throat and here's the beard right here you see the beard coming off and that's where they emit all of the
+4:26:52 nasty stuff from that is the toxin that kills things and this dragon runs all the way across north
+4:26:59 africa i've shown it hundreds of times all the way across and attacking this fish
+4:27:06 again you have google work you come up and look at it he says you look for it man you you figure it out man but hey these dragons
+4:27:15 that he's showing is the size of you know what i'm saying incontinence man so you really want to wake these dragons up man the water for
+4:27:24 you you know continued support man for everything we're doing as we build as we tribe up in real time and battle time
+4:27:32 man and hey like i said man the bro is here man we appreciate you man uh i'ma let him connect there's more mormon
+4:27:39 flow for the dismount fair use uh you know what i'm saying copyright such and such yeah i'm saying 107 yeah okay go ahead bro hey
+4:27:49 for the trifecta dismount we out of here baby i told you best dismount of all time is it something to do with this more
+4:27:56 mormon flow we're coming in
+4:28:57 is
+4:29:09 he's in the crystal cave in utah and he sees a bunch of uh moore's with pheasants on many
+4:29:30 is
+4:29:40 [Music]
+4:29:44 so this is right but that's not the first thing it
+4:29:54 makes
+4:30:12 is
+4:30:41 they have not quantified this that they call them those folks the
+4:30:49 synonymous sites all these different tribes
+4:31:02 and that's who joshua is fighting tell us more
+4:31:22 all
+4:31:24 [Music]
+4:31:26 they're tied into jc man they're tied in too we break free from all Sign in
+4:31:35 hijacks hawaii only and if we got a profit it comes right
+4:31:43 out the lawns of daiwei
+4:32:11 so they gave him his signs man he didn't steal it they are behind all this mormon lds
+4:32:18 stuff bye he just said they in the crystal cave and mormons mores with pheasants right
+4:32:37 [Music]
+
+## Chapter 44: Conclusion and promises (4:32:57)
+4:32:57 what the bible says those who seek me shall find me those
+4:33:04 who seek me in a number will find enough so you can't be
+4:33:11 the bible because that's you gotta read it all bro
+4:33:21 cause there's pieces of us everywhere you gotta get the babies out the bathwater menage and that's what
+4:33:28 we've been doing but i got mad respect for my bro you know i think there's a lot of great jewels you know that he shares if you
+4:33:35 have the right perspective and you know he does it for his tribe he does it for the confederacy you know i'm saying it
+4:33:43 you know i just say that because they've been confederate against you and me
+4:33:50 these wars can't happen without the treaties against israel the so-called shikamagura from
+4:33:59 day one we're gonna pick it up on a you know over philippines flow you know i mean we'll definitely
+4:34:08 get back into daniel alcom and take our time even further with antion and connect with the r9 and you know talk more about
+4:34:16 these boundaries talk more about these rivers the concoct key the wabash you know talk avila the goal
+4:34:24 get back on our kamehameha hawaii flow talk al rasheed the arab propers
+4:34:32 popping off out of kish nakush kish father of soul
+4:34:40 through yura mahu through afghana
+4:34:43 [Music]
+4:34:45 yeah we're going to talk far out to rock and how they rock with the al rashid and how they rock with this dajjal
+4:34:53 connection with this anti-christ anti their anointed in the koran and in christianity david is the kind of the
+4:35:02 entire earth manager we're talking about the presta of prestas we talk about
+4:35:09 i mean you talking about the symbol of the grail the symbol of authority
+4:35:19 which is part and parcel with the legend of the president spread widely in the middle ages
+4:35:28 all-powerful huge empire omnipotent king of kings rex ragnam
+4:35:37 to the cavara to the cavalry caveira antion regna
+4:35:44 but he's the rex ragnam antion regnum cavar regnum is the rex wreck combines in himself spiritual and
+4:35:53 secular authority and he can say about himself president
+4:35:59 by hawaii's grace by hawaii's grace khan of khans
+4:36:06 who only are beneath heaven from the rising of the sun i'm only beneath the creator
+4:36:15 what are you talking about uh ethiopia over there or ethiopia over here india over here india over there or Sign in
+4:36:22 antarctica australia's over there asgard up there i and the khan
+4:36:28 from the rising of the sun to paradise in the west on earth
+4:36:37 hey this is the 94th installment of the presta john investigation
+4:36:45 we're going to crack back into lost tribes and promised lands as well connect you know even the ko farah altar rock is connecting with that as well and
+4:36:54 the fountain of youth we got to talk about it manager get back in the press the giant legend and his sources crew
+4:37:00 crusade text number 27. i really want to dig more on your comments because you left some amazing comments that's going
+4:37:07 to lead to amazing investigations you know in the future and of course the shambhala cibola flow
+4:37:15 oh man the shambhala sybala flow is all the way up man you know i mean
+4:37:22 like you know this is something that we just can't you know take our foot off the neck bone of this hijack man hey
+4:37:31 hold up man hold up man not now man get out of here man i'm talking about that shambhala flow
+4:37:39 oh yeah i may press the ja press the one or any
+4:37:47 one of the dozen and so-called surrounding names whose empire stretched beyond persian arabia across three
+4:38:02 with an eastern and christian flank opening up and the european christian monarchs hoped to trap and crush the muslims
+4:38:11 once and for all who oh who was president but we getting closer
+4:38:19 yeah we getting closer to seeing as clear as we need to see
+4:38:40 my noggins is putting in that work i mean this stone we talked about this
+4:38:52 holy grail that this is depressed thomas believes so he points out that in 1184
+4:39:00 wolfram von etchenbach for the dismount troubadour knight templar who summarized the holy grail legends
+4:39:09 in the romance tutorial romance means hero love to the templar
+--- END OF TRANSCRIPT (PARTIAL — tail pending) ---
+4:39:50 to the kingdom of the toro a priest king who bears a strong resemblance to the phantom emperor of asia who christians
+4:39:58 call president john the president john legend is everywhere where we talk shambhala we'll be talking sibo
+4:40:07 but we're talking sheba yeah i mean
+4:40:10 [Music]
+4:40:11 whoever's accounts crusades you know otto of freezing all these are bringing up the same naga
+4:40:20 khan whether we go into the script and talk diawee and the forever covenant with david
+4:40:28 press the jaw they call a phantom emperor but he's even in the romances and tutorial
+4:40:36 like shambhala the mythical kingdom of president john was a country full of marvels it was said to lie in the gobi desert and to
+4:40:44 possess the fountain of eternal youth from which all the inhabitants can drink thus banishing sickness in the old age
+4:40:53 only the purest souls can live in preston's land
+4:41:05 i'll praise hawaii for the preston i have found david my servant with my
+4:41:13 holy oil have i anointed him with whom my hand shall be established
+4:41:21 the water to the cons for remembering who you are
+4:41:28 for keeping the cold in exodus 20 no power before your power no vanity
+4:41:36 on our breath and security keeping our shabbat honoring our framing our shaper
+4:41:45 no murder no adultery no stealing no false witnessing no covetous but we're just talking these covetous nagas and when we come back with the cold keepers
+4:41:54 series we coming in hot with covetous on part four
+4:42:04 that's a why ain't playing which is why you see thundering and lightning popping off
+4:42:12 you know when this uh when this oath is being solidified
+4:42:22 been keeping the cold you've been rocking for the one shepherd that we
+4:42:29 not two not three but one you've been searching for hawaii
+4:42:37 you've been seeking since you've returned you've been seeking you've been desiring our creator again the ktc
+4:42:45 mhoe and now you got david and you dripping in that men's sauce and that fountain of youth
+4:42:55 you are established your covenant is established your rainbow covenant is established
+4:43:04 the quetzal was established dragon all praise hawaii and the water to you again
+4:43:13 for surfing the wave in the 94th installment of the president investigation we've been patiently waiting
+4:43:20 you already know what it is it's time to tribe up it's time to vibe up and stay on call
+4:43:29 as we rise up
+4:43:35 [Music]
+4:43:38 wow you
+--- END OF TRANSCRIPT ---
