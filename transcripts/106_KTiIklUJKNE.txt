@@ -2,12 +2,759 @@ n: 106
 title: Prester John #104 | My First Born, Forever is Mercy Built, I have made a Covenant, Sworn unto David
 video_id: KTiIklUJKNE
 url: https://www.youtube.com/watch?v=KTiIklUJKNE
-duration_seconds: 6081
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 6080 (1:41:20)
+published: 2023-02-03
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 4528
+likes_at_capture: 231
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-12-01 06:24-06:41 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 708 (verified by count from the saved panel PDF + verified tail read: 696 from PDF, 12 appended from tail)
+first_segment: 0:01
+last_segment: 1:41:18
+fetched_date: 2026-12-01
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/106_KTiIklUJKNE.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space. Tail (after the PDF cutoff at 1:39:37) from the live panel read in the same browser run (analysis/tails/106_tail.json), overlap-verified against the PDF.
+- This report's first-3/last are PLAIN blocks: the first segment is PDF-sourced (the panel print is the source) and was checked against the report's first-3 block; the last segment was verified against the report's tail block.
+- Report format for this batch: numbered chapter lists ("N. Title — time"), plain-line tail blocks, no separate overlap anchors; corroboration is from in-range tail segments where the PDF overlaps the tail (>=5 EXACT, or unanimous agreement where the overlap holds fewer than 5 segments -- thin-overlap rule), and from the report tail block + first-3/last check where it does not.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button was ignored for this batch per the assignment, so no CC-button reading is established — the "Show transcript" panel is the source of truth.
+- Repairs (3): Variant-G split 2:37/2:47; Variant-A split 1:31:40/1:31:46; heading Sign-in strip ch6.
+- 'Sign in' bleed: 19 segment(s) contain the trailing "Sign in" UI token (page-chrome bleed, same class as the 2187 counted across #001–#104); flagged, NOT bulk-stripped — cleanup pass is ledger item pj-signin-bleed.
+- CHAPTERS: chapter times in the report are Chapters-tab-style times (auto-generated per the report); this file's times are first-segment-derived (0-30s after the report times, as elsewhere). One heading was cleaned of trailing 'Sign in' bleed (ch6).
+- DURATION: the stub said 6081s; the report player duration is 1:41:20 = 6080s, consistent with the last tail segment at 1:41:18. The report duration governs.
+- TAIL: 18 in-range segments (1:36:59-1:39:37), all EXACT; 12 tail segments appended after the PDF cutoff at 1:39:37.
+
+## Chapter 1: Mysteries of the giant tree (0:01)
+0:01 I mean who could tell me what this is man is it a giant tree stump
+0:10 a giant foot I don't know man but this is the press the hour man
+0:19 let go
+0:20 [Music]
+0:22 not for real man I need your help man I don't know where this is located love to Negroes the Green Island I I type that in I couldn't find it
+0:31 is there a Negroes the Green Iron Man y'all let me know man where is this giant tree man um
+0:40 and what would they say it is you know what I'm saying like some I mean my father might say it's like an
+0:48 arm or a leg or something shout out mother fossil University I don't know man it's pretty cool though man it's a beautiful
+0:56 imma say it's a tree stuff it's a beautiful tree stuff man let's go all right all right um
+
+## Chapter 2: The quest for Prester John (1:04)
+1:04 we don't want to start man um foreign
+1:15 pops up all throughout the timelines man we used to be like we on your ass
+1:24 President John and then we said look man we we are uh humbly respectfully searching for the presidency that's when weSign in didn't
+1:33 know what we were looking at you know this is before you know we linked it in really to Hosea 3 and King David you know we heard The
+1:42 Whispers but we didn't know we we can honestly say go back and get it man you know this is 104. press the 104 man
+1:49 Lancome hey call me honey 104. let's go
+1:57 yeah you know we we got a non-bias investigation man we had a very non-biased beginning we didn't know you
+2:05 know what side of the war you know this um energy that was being referred to as
+2:13 President John we we didn't understand it man we had to really start uh you know really praying for that ruach of
+2:21 discernment you know to discern you know which pressures we're looking at in the timeline because the title of prester
+2:29 was stolen on so many occasions the title of David was stolen on so many occasions so you might find a press to
+2:37 John in the late 1200s if that might be Genghis Khan you might find a professor John and uh 1100s early like super early
+2:47 1200s uh 13th century that could be King David himself or a descendant of King
+2:54 David or whatnot you know I mean this press to John has a lot of immediate family including
+3:02 David right a David the six of salsa uh we you know been you know reconing
+3:09 this family tree lady hat right Solomon the first Hanan sometimes spelled with a
+3:16 CH Khanna and that's when we say whoa you gotta choose your cane
+3:22 not all kanans are you know seeds I have you know what I'm saying and not all presters
+3:29 our King David you know so you got to use your discernment you know which is this you know which is the original davidic Dynasty you know I'm saying um
+3:38 how does the timelines factor in the chronology the three major chronological time shifts love to Anatoly for the
+3:46 Manco you know the shift in time 300 years a thousand years 1800 years you know we could be looking at this in you
+3:54 know 1200 but it can be popping off from 1500 now you're over there in the manko kapox and the you know Tupac amaru flow
+4:03 you know all that right out to Hawaii but all that right you dig man so press it down is truly amazing the
+
+## Chapter 3: Order and spiritual conduct (4:12)
+4:12 search for President John I could see you know why we have to wait right you can't just go searching for the
+4:21 president no no no you got to come in order you can't come in that chaos can I have that envious in your heart bomb
+4:30 you can't have that false witnessing in your heart bro yeah you know a false witnessing nothing
+4:37 you know has a those intentions to you know make you out completely different than you
+4:46 actually are to ruin you know uh more you know try to
+4:54 you know really annihilate your entire existence your character your your frequency right that's what a false
+5:02 witness is you know wow anybody can make a mistake you know I'm saying anybody could uh you know
+5:10 think they know something or yada yada but you know the heart of a false witness is plotting and planning for your ass you ever had somebody plotting and
+5:19 planning on you you know rubbing your name and something that is absolutely counter to anything
+5:27 you about just to try to erase your dignity you know I'm saying this is what they do to King David man this is what they do to Sign in
+5:35 the Preston this is the envious the jealousy on the hardball cause only a jealous type of knot
+5:42 wakes up with that type of envy and plottingness sneaky snakeism you know what I'm saying
+5:50 they love to flip the script oh yeah they love to uh you know make David the bad guy
+5:57 they love to be the victim we got some real victimized nagas out there man you know it's been happening since Biblical times man
+6:06 we've been going at each other more and more black on black right but no more man cause you returned so
+6:16 the children of Israel retires and does what seeks the Creator back see there's a reason why you don't just
+6:24 pop off and start seeking David even if you're reading the scriptures and you hear about King David a little bit or different things
+6:32 it's not going to sink and settle in you know I'm saying um as to the greatness as the basic you know uh writings like
+6:41 this that gave you the blueprint but you're not even gonna see it clearly if you're out of code if you're not in order if you got that envious on your heart
+6:50 pump man you know if you got that cover that's on your hard bone should I say man so
+6:58 you know it's uh it's a recipe to Mama's cooking you know what I'm saying it's a recipe you know
+7:05 uh these are real specific ingredients you can't fake it you can't front on it it's natural by law
+7:12 not everyone's gonna have in my Naga so you know those that don't around you they're going hey
+7:21 you might be teleporting and they ain't gonna say Dad he can't afford to buy a car but they
+7:29 looking at you teleport but you don't got no car that's all they gonna see is the how come he ain't got
+7:36 no car it's not gonna just teleported in front of you and you asking about where's the car
+7:43 now I mean I love to the aqua Tasha she just dropped that post man we posted it hell heck of funny man you know just got
+7:51 another thinking like some people gonna see what they want to see you know covet is not gonna only see what they want to see they're not going to see you teleport they could be
+8:00 watching you teleport right they could be watching this pop off win 104. press the job we popping on we got the drums blazing
+8:08 it's all happening and to them you know they're just going to say oh okay well uh y'all don't know
+8:17 you know gotta uh your fringes on man they gonna look at something else to try to find a way
+8:26 to act like you're lacking something you know what I'm saying but we out of here baby we out of here you know what I'm
+8:34 saying David is King forever
+
+## Chapter 4: The enduring Davidic throne (8:42)
+8:42 David is Came Forever David is the anointed lift it up personally by what Covenant is made
+8:50 without we this is why we're searching but you can't just seek David
+8:58 but I'll first keeping the call again you might mess up you might
+9:05 falter at times man it's not about being some perfect person right but when the code is in you you always gonna
+9:14 spiral up you know I'm saying you always gonna make that better choice next time you know a true David a true Davida
+9:22 because it's a balance of male and female energies because David is not just male masculine energy now man David
+9:31 got that that water David got Mama man mama loves that way mama loves Darwin Sign in
+9:39 right so David got a balance of energies you know what I'm saying you know it's uh
+9:48 if you're a true David lady Dragon if you're true that we you know not male
+9:54 dragon Naga male dragon you're always gonna choose up you know I'm saying that you can make a mistake after mistake but
+10:03 eventually you're always going to find that way to choose up man that's what being a David is about not that you ain't gonna slip you know I'm saying not
+10:11 that you ain't gonna fall but you're gonna get your butt up and you're gonna try again and try again and try again and that's what David's do that's what
+10:18 The Vedas do and that's what drop Nation do so they have to you and we at 104.
+10:24 call me I know
+10:27 [Music]
+10:32 let's search for oppressed all right all right I mean the Press is popping up everywhere it's all we really
+
+## Chapter 5: Covenant of mercy (10:41)
+10:41 trying to say and again Covenant is with that way very important
+10:49 to understand this the Covenant is without we
+11:04 I'm talking about if I was just say man who's the firstborn son
+11:13 it was the firstborn son of God right that's how the Christians talk first born first born
+11:22 Son of God Son of God who got the Covenant I was saying of the mercies of Hawaii
+11:30 forever to all generations will I make known your faithfulness with my mouth for I have said forever is Mercy built
+11:40 in the heavens thou does establish your faithfulness
+11:47 I have made a covenant with my chosen I have sworn into David my servant forever
+11:56 will I establish your seed and build up your throne to all generations
+12:06 wow who got the cover and how many generations is all generations
+12:15 as it ran out has it ran out I mean especially if that we used
+12:25 still popping off and 11.95 1200s and his son is David sorceland
+12:36 God the six he's you know rocking probably the one
+12:44 that uh Genghis Khan wrote up on right here you know if I was a guessing man which David
+12:53 went head up with Genghis or at least which one supposedly was murdered by a Genghis oh actually they say he was
+13:00 killed by Friendly Fire there's a lot of different stories they said the name is God and then they say he hid amongst the
+13:07 NATO Naamans uh all kinds of stories but I would say it would probably be this one right here
+13:15 son of the president is also dating right your seed what
+13:28 forever will I establish your seed masculine energy feminine energy
+13:47 can never prosper the seed can never fall be framed
+13:55 that seed needs to be framed and shaped but the seed is built up
+14:05 to all generations God
+14:14 he shall call unto me whoa Becca verse 21. Sign in
+14:28 excuse me verse 20.
+14:30 then thou spoke is envisioned to your Godly ones and say I have laid help upon
+14:38 one that is mighty we're talking about Christ JC is this the New Testament red letter
+14:45 words is this the red words I have laid help upon one that is mighty
+14:52 I've exalted one chosen out of the people how many are chosen not the people
+15:02 because there's a lot of confusion today some still praying to Jesus some waiting on Muhammad
+15:13 something called Jesus yeah Howard shy so they can make a very Hebrew sounding today
+15:21 Yeshua is that what your Prophet said did they call him out by name
+15:30 does this say a righteous breath David and if we're talking about a righteous Branch they were talking about the flock
+15:41 to try because a Shepherd Needs A Flock and
+15:47 who's the one Shepherd Ezekiel 37 30 and 30 Ezekiel 34 and Ezekiel chapter 37 both
+15:55 mentioned David by name when it comes to the one Shepherd now we're talking about the juanchos
+16:05 out of the whole people the whole congregation one car out the whole
+16:13 congregation one priest we're talking priests talking Preston
+16:21 prete like the French say pretty pretty and pretty I have found David my servant
+16:29 with my holy oil who's a who's holy oil
+16:40 hey after the Bro yourself to real man done so much great work digging on this until cap but not what other um
+16:50 King has been anointed directly with hawa's holy oil
+16:58 from Hawaii biowa you see Israel wanted a king
+17:06 who used to have Hawaii's our only King right we wanted to be like the other nations we we pray for a king so we can
+17:14 be you know look like we was all you know fine and dainty like these other nations they got a king we need a king
+17:22 that's how we was acting jealous Covetous so Hawaii gave us a king you know what that King was
+17:30 so King Saul you know Jeremiah's grandpops you know what I'm saying or you know Afghanistan
+17:40 pups Afghan one of those man you know Afghan Jeremiah all this is coming out of Saul
+17:48 tribal Benjamin so and Saul ruled like a king oppressed like a king taxed like a king
+17:58 and to the people said whoa you know we don't want to be ruled by a king and then who the Hawa gave us do we
+18:06 not because uh you know we needed to
+18:13 be rude like you know like servants by a king we got that we
+18:19 because that we is a servant of Hawaii he is the one chosen of the people
+18:28 Anointed with hawas or David didn't rule like a king David ruled like a cop
+18:36 so the course correction was really from King dakan to to the priesthood
+18:44 to the priest king we wanted to be ruled like these other nations that's why we got a king to
+18:51 begin with the chorus correction which was probably hawas you know plan because Hawaii knows Ohana knows that
+19:00 the children get jealous we think we're missing out
+19:07 we want to be like these other nations such as you want to be like them I'm gonna give you a car and this car Sign in
+19:16 I have exalted one chosen
+19:24 out of the people I have found David my servant
+19:30 with my holy oil have I anointed him withhold my hand shall be established
+19:41 my arm also shall strengthen him the enemy shall not exact for him nor the sons of wickedness afflict him and I
+19:50 will be to Pieces his adversaries before him the Sawa talk like this about JC in the new test this whole wise say I will
+19:58 be to Pieces the adversaries of Jesus hell no hell no he don't
+20:06 stop trip Jesus comes out talking about I'm the Son of God because I said so
+20:14 Matthew 28 all power has been given to me does David say all power's been given to
+20:21 me and yet he's Anointed with hawas oil personally and yet his hand is
+20:28 established and yet he's the one chosen out the people and he still don't talk like no hijacked
+20:36 all power's been given to me all power Powers is for my mom Proverbs
+20:42 chapter eight mama says power is mine understanding is mine by me King's reign
+20:52 ain't no King gonna rain for long without mama you must be thoughtless you ain't got no wisdom you ain't got no wise counsel you can't Reign you can't
+21:01 be fortified and uh JC don't talk like this
+21:13 I mean uh there ain't no words from the Creator in the New Testament vouching for JC saying
+21:22 I will be to peace is his adversaries JC don't have one War under his belt there's not one documented War where JC
+21:31 was on the front line talking about make your enemies your footstool
+21:39 what do you mean JC never went to war or never lifted a single sword never parted the waters all he did was
+21:47 walk on the wall turn water to wine that's called lesser Maja what did
+21:53 Joshua do make the sun stand still and part the waters so the tribe could cross on dry land I will beat the pieces as
+22:02 adversaries and smite them that hate them you want to hate on David why because he's David
+22:11 you want to hate on the seeds of David why because we the seasoned David because we Judah because we Israel
+22:20 oh yeah a wild was Smite then that hate that we
+22:29 might beat the pieces but my faithfulness and my Mercy shall be with it
+22:36 why does David need faithfulness and mercy why do you need faithfulness and mercy from
+22:45 the Creator because you're gonna do wrong right certain things ain't gonna be exactly
+22:52 right that you do car you're gonna need forgiveness you're gonna need a credit that's faithful to you
+23:01 thick and thin as long as you humble as long as you humble yourselves the Creator got Mercy
+23:08 you come to the Creator with no humility you got no mercy you come to David without humility you
+23:16 damn sure got no mercy you might get beat to pieces you better come humble because of David without no humility you
+23:24 ain't gonna get no mercy shall I that's what I meant to say you come to David without no humility you ain't gonna get no mercy you know what I'm saying you
+23:33 gotta humble yourselves man order off of chaos man so thank you
+
+## Chapter 6: The appointed firstborn (23:40)
+23:40 I will set his head on the sea his right hand on the rivers
+23:47 he shall call unto me thou are my father my God my power
+23:54 and the rock of my salvation I also will appoint him first born
+24:03 you got to be appointed by Hawa to be first born foreign
+24:11 who's the firstborn sir go hey if you said Israel
+24:19 I'ma go ahead and give it to you you know what I'm saying because we do read that as well if you said f right
+24:26 I'ma go ahead and give it to you we read that as well but you know we also really right on your Facebook Psalms 89
+24:34 . we is appointed first born see it's interesting
+24:43 Ephraim as a tribe was called firstborn and Israel as a tribe it's called firstborn
+24:50 in the scriptures but as a person that we individually is called firstborn and
+24:59 appointed as first book and the Covenant of peace is with David he is the highest of the kings of the Earth
+25:10 yeah forever will I keep my Mercy for him my Mercy because he might mess up he might he might fall short
+25:18 but I always got Davis back no matter what that's what the Creator that's what her wife feels
+25:27 it's a love song it's an ancient love song what's got to do with you and my
+25:32 Covenant show Stand Fast with David
+25:40 who's the Covenant with quick go don't use cognitive dissonance manager
+25:48 don't don't Zoom don't zoom off now don't go into a zooming it might be an elephant in the room
+25:57 who's the first boy who's the highest of the kings of the Earth
+26:04 who's the Covenant with die we
+26:11 who is press the job who is priest king priest king means you are anointed
+26:21 appointed first born Anointed with that Holy oil right
+26:29 to get that Covenant that stands fast stands fast you know what it means with
+26:37 a covenant stands fast that means Hawaii reacts fast to whatever you need man
+26:45 his seed also will I make to endure forever and it's thrown as the days in
+26:52 heaven so what makes you think what What doctrine came and skipped over Psalms 89 and got you thinking that David is just
+27:02 a thing of the past so they can make room for who drum roll a new firstborn ride
+27:11 who's the firstborn son highest of the kings of the Earth
+27:18 and it makes sense that the appointed first-born son who is the highest of the kings of the Earth forever
+27:26 [Music]
+27:27 Hawaii has Mercy for and we see the same thing spoken of in Ezekiel 37 speaking of David as the one
+27:35 Shepherd we don't need 20 scriptures saying the same thing we got at least four or five probably more talking
+27:42 directly about David that's still left in the Torah or excuse me so
+27:50 how much has been taken out the Tanakh about David there's a whole uh prophecy of Joshua in the
+27:58 uh qumran Scrolls or something like that the qumrah flow you know all those Dead Sea Scrolls and it's a whole prophecySign of in
+28:05 Joshua prophesying of thou we returning and taking the throne Joshua's
+28:12 prophesied about King David not you know I'm saying some type of uh
+28:19 you know quick life or nothing like that we're talking about a forever King a covenant that is forever
+28:26 a seed that is forever his seed also will I make to endure
+28:34 forever so if you don't have a forever David then
+28:42 you don't have a forever seed you can't be forever if you don't accept that David it's
+28:50 Covenant and David's Mercy you know the the mercy Hawaii has for David and the seed is forever that Hawaii
+28:58 you think it's gonna go back on his word without we how I say I ain't I ain't never gonna go back on my way
+29:08 I ain't never gonna go back on my word man this is the anointica but my Mercy
+29:16 but my Mercy will I not break off from him nor will I
+29:23 be false to my faithfulness I ain't never gonna go back on my word I won't be no false
+29:32 witness man my Covenant will I not profane nor alter
+29:39 that which is gone out of my lips once have I sworn my Holiness sworn by
+29:48 my Holiness surely I will not be falsened today I could be
+29:55 a false witness unto the Covenant in the forever seed
+30:05 of my servant David his seed shall endure forever as long as there's a son as his throne as the sun before me so
+30:14 the sun is still up what makes you think the Throne of David ain't still up it shall be established for her forever
+30:22 as the Moon how many Forevers do we need the Moon is still up last time that I checked
+30:30 so the Throne of thy way is still up and the mercy for David is still left and the seed that is established is still
+30:38 forever forever ever
+30:46 surely I would not be foster today now this is just one out of many Psalms you know I'm saying and I
+30:55 want to get another one man just to for the brand new wave Surfers man really show you um
+31:03 a graphic detail a graphic example of a wise
+31:11 action-packed response to the cry to the call of that we
+31:18 this don't happen for an ojc Jesus in the New Testament man you don't have all them red letters and
+31:25 you don't have no whole part where a wall comes down and speaks on behalf of his son JC now you got JC
+31:33 on the cross saying oh Father why have you forsaken me
+31:41 David don't talk like that why would David be forsaken surely I would not be false into David
+31:51 can't be forsaken he's tied in with the Creator man he cries and the dragon comes a dragon
+32:01 uh not just any dragon uh Hawaii in the form of a drag yeah I said the Creator in the form of a dragon
+32:09 comes to David's aids with fire out of his mouth and smoke out of his nostril
+32:17 flying on the wings of the way sound like a dragon to me is all I'm saying
+32:33 I have sworn into David my servant forever I will establish your seed
+32:46 song chapter 18.
+32:54 he saw him of David David is directly calling on Hawaii a wise my rock first Sign in
+33:00 three my Fortress my deliverer my power my rock and him I take refuge Man look
+33:11 you ever been down you know going through some hard times one of the reasons why we can't be
+33:19 shaking and our foundations are solid as a tribe individually because we've
+33:26 been through some hard times that many would not be able to walk one step in our shoes
+33:35 don't get it twisted yeah don't let the you know what I'm saying a smooth frequency fool you you
+33:44 dealing with high-powered Noggins that can be the best and be the worst if they gotta be
+33:51 for the Creator we could be the worst on that hijack we've been trained up in this don't think this is by accident that we popping off we've been through
+34:00 some hard times boss or you want to make our time harder are you hard you harder than our times
+34:09 you harder than the times I had to go through you harder than that nah
+34:17 don't let this YouTube situation fool we all here edified you know getting together Gathering you know I'm saying
+34:25 we're doing everything we can with their Technologies to not be corrupted by it as well
+34:34 that's why we got our own secluded out code and four three two drop.com man how that holla at the COS man in the Trap
+34:42 chatter we know Hawaii is our Rock our Fortress our delivered because we went through some hard times
+
+## Chapter 7: Divine intervention (34:51)
+34:51 we've taken Refuge Hawaiians are shield our Horn of salvation
+34:58 you know dragons have horns and they can be sent on Hawaii's behalf to save you
+35:06 out of any situation right my Hightower
+35:13 praised I cried it's a while yeah dragons can be sent to save or
+35:21 destroy we got one savior a wife and that savior can send any messages or any army to
+35:30 save you that Hawaii choose that's right how I can send locusts on pharaoh
+35:38 can send plagues can send dragons right or excuse me uh snakes on fire I mean uh you know fiery
+35:47 serpents they call them fiery serpents snakes on fire nah fire breathing
+35:53 dragons and Hawaii might just hear you you know himself and papa or Mama might
+36:01 just hear you herself and pop up you know hey praise I cry so why I am saved for my
+36:09 enemies the cause of death come past me and the floods of belliel assailed me
+36:16 the chords of she all surrounding me y'all ever felt like that you ever been through this David is David because he been through
+36:25 it man snares of death he'd been through
+36:32 confronted by the worst walking through the valley of the shadow of death you ever been there man
+36:41 see real ones could recognize real ones they don't get it twisted they they know the fakers and the
+36:50 fronters you know what it is somebody acting extra hard nah they ain't the one they ain't been
+36:58 through it they acting too much put that quiet night in the room over there minding his business her business
+37:06 focused yeah that's probably a real knock right today they've probably been through something that just made them humble and they just falling back and
+37:14 you know ready to pop off if they have to you know what I'm saying like it's a different pedigree it's a different frequency they Sign in ain't the loudest in the
+37:21 world in my distress I called Upon A why cried into my power
+37:28 out of his Temple he heard my voice
+37:34 and My Cry came before him unto his ears
+37:42 we're talking about Hawaii I called him to ohah
+37:51 he heard my voice with his ears
+37:58 so check uh a wild guy ears check got it then the Earth did shake and Quake the
+38:05 foundations also of the mountains did tremble they were shaking because he was Roth smoke arose up in his nostrils
+38:14 [Music]
+38:16 and fire out of his mouth did devour so all right so check we got ears
+38:24 nostrils
+38:25 [Music]
+38:27 mouth oh I got ears nostrils and mouth
+38:35 at least in the form he's being described as taking in this time he got ears a
+38:43 nostrils and a mouth coals flame forth from him he bowed the heavens and came down
+38:51 thick Darkness under his feet whoa he got feet and he rode upon the Cherub and did fly
+39:01 you know interesting translation you know he got nostrils with fire and smoke and mouth of Fire
+39:10 Flames coming out of his mouth right flames
+39:18 ears nose mouth feet
+39:27 he swooped down upon the wings oh the land
+39:35 open to interpretation but Mr wind have wings or does a Wagga wings I mean we're talking about
+39:44 fire out of his mouth and smoke out of his nose right so he made Darkness his hiding place
+39:51 I don't know man sounds like a like a volcano some type of Dragon Lair man you know
+39:57 darkness of waters thick clouds of the sky at the brightness before him there
+40:05 passed through his thick clouds hellstone coals of fire a while also thundered in the heavens you hear them
+40:12 Founders in the heavens man and the most high gave forth his voice
+40:19 hailstones and coals of Fire he sent out his arrows and Scattered them
+40:27 he shot forth lightning confident and the channels of water pay
+40:35 the foundations of the world were laid bare and your rebrook rebuke oh Hawaii at the blast of the breath
+40:44 of your nostril
+40:55 this is David being responded to and how did he get responded by Hawaii's
+41:02 Eyes Ears Nose feet wings of the Wind
+41:10 blast of the breath of his nostril so I mean read on you're gonna see that uh
+
+## Chapter 8: Reclaiming the honor of David (41:22)
+41:22 you know David's uh adversaries truly had issues Sign in
+41:31 verse 20 he brought me forth also into a large place he delivered me because he
+41:37 delighted in me this is David we just read Psalm 89.
+41:42 first born you know appointed
+41:48 holy oil which means he's anointed and he was delivered
+41:59 not by Jesus but by the Creator before they came to our land and taught
+42:06 us to believe in some other power Son of God we already have a firstborn son
+42:14 we already have you know a forever come
+42:22 who was personally anointed and appointed highest of all the kings of the Earth forever the seed continues
+42:30 Forever The Covenant continues but was not a false witness on David he's there
+42:36 forever merciful for David and the sea he's the deliverer of David personally
+42:44 that's the relationship the cons have with a y it's in our covenant you deny thy way
+42:51 you try to make it something else then you're denying the entire Covenant of Charlotte that comes with David
+42:59 forever the mercy that goes with David forever rocks with you you give all that up for JC who's never
+43:07 fought for you never been in no war told you giving to Caesars what is Caesars and turn the other cheek
+43:20 but Naga we got to come out of her they something that already existed
+43:26 Phantoms and duplications
+43:39 I have pursued my enemies and overtaking them they say no turn the
+43:49 other chick Naga neither did I turn back till they were consumed
+43:57 this ain't no turn the other jig knowledge super knock
+44:05 nah man David went in you don't play play
+44:12 or the name of that we on the name of Hawaii comes in Dragon form
+44:20 and with that Dragon form all of David's enemies are consumed and they are
+44:28 a foot a footstool you know David can rest his feet on his enemies now you know what I'm saying
+44:36 Psalms 110 you know they try to squeeze JC and then Psalms 110.
+44:45 I mean just think about this David is telling you I pursue my enemies and overtaking him neither did I turn back
+44:52 to they were consumed I have smitten them through I killed all them hijacks
+45:00 so that they are not able to rise yeah I slayed them all David is a killer but he's not a
+45:08 murderer because then on the battlefield you know rocking with Hawaiian tribe
+45:17 you're gonna put in work but you don't murder your brother you don't murder your sister that's your
+45:24 code that's your tribal code David's submitting them through David
+45:32 you know slayed them all so that they were not able to rise they are falling under my feet
+45:39 for you have girded me with strength unto battle are you ready my night you got that
+45:48 strength you have subdued under me those that rose up against me thou has also made my
+45:55 enemies turn their backs up to me and I did cut off them that hate me
+46:01 ain't this like a beautiful song that's why we had so much fun clowning Sign in
+46:10 these Christians clown of these Christian lights Israelites that are still Christian that
+46:18 like to go to Psalms 8 Psalms 1 10. to prove yeah right and they try to squeeze your outside
+46:26 here and then we got then we hit him with the targon and the tar gum just laid it out so beautifully that we're just talking David
+46:34 but in this shortened version shortened version of in the uh in these translations KJV this is the tadakh 1917
+46:43 but it's way shorter than the targon flow Hawaii said unto my Lord sit in my right
+46:52 hand until I make your enemies thy footstool you just read out a while makes Davis enemies his footstool this
+47:00 is a Psalm of David why would this be about JC the Christians and the Christian lights
+47:07 like to make this about Jesus or Yahoo to validate JC in the Old Testament this
+47:14 is what this is the blaspheme they do this is the false witnessing they do on the name of David that is a false
+47:22 witness they don't do this by mistake
+47:31 they do this to erase that we with their version of a son of David JC
+47:38 who is an Immaculate Conception of God and an Immaculate Conception is an Immaculate Conception do you feel me he
+47:48 don't have no Daddy you can't be a seed of David you can't be a son of David if you're in Immaculate Conception make it
+47:56 make sense and this can't be about JC a Psalm of David when we know how a wild rocks with David
+48:04 praise King melchizel deck a wise said unto my Lord
+48:11 sit down yo at my right hand so who's my Lord
+48:24 the Targa makes it very clear or why I said into my servant David
+48:31 sit down into the reign of Saul be ended so that you may Reign so no two
+48:38 Kings reign at the same time all this is written out in the targon translation sit down at my right hand until I make
+48:47 your enemies your footstool is all we get here so this is their way of saying oh look look it says the Lord said unto my Lord
+48:55 that means God says unto Jesus to sit at my right hand you see Jesus is at the
+49:02 right hand G JC's at the right hand this is their Doctrine foreign
+49:12 this is their Doctrine to make JC at the right who's at the right hand
+49:22 he knows that the right hand Big Mama Proverbs chapter 8 gonna let you know
+49:31 she's the first of his works of all so there is nothing else next to Hawaii before mama is there JC comes and
+49:39 replaces your mama at the right hand but who's the son who's the firstborn who's the firstborn of Mama and Daddy
+49:49 I mean you know you could say Adam and Eve and all this stuff but we're talking about where the Covenant
+49:57 and the seed is established shout out to you know uh Uncle Adam and
+50:04 Auntie e you know all that was to get to a point where a seed can be established a Priestly seen
+50:13 a priest card flow David ain't just no King he's a priest king a con
+50:23 sit at my right hand while I make your enemies your footstool
+50:30 so in this flow he's telling David hey man sit here you know Big Mama's right here but we
+50:37 we understand hey fall back until I make your enemies my enemies I footstool
+50:46 I need you to witness this come come fall back with me and Big Mama for a minute so you can witness me put that Sign in
+50:53 work in the rod of your strength oh wow will send out of Zion
+
+## Chapter 9: Priest-king legacy (51:05)
+51:05 so David is the rod roll that in the midst of your enemies I know you're surrounded by hijacks
+51:14 but you take your seat on the throne and you be the head and not the tail make no deals
+51:21 make no treaties with these hijacks your people offer themselves willingly in the day of your Warfare in adornment
+51:30 of Holiness from the womb of the Dawn dying is the Dew of your youth but why I
+51:37 have sworn and will not repent you are a priest forever see see
+51:46 so if you substitute JC at the time you're thinking all this is about Jesus a Christian reads this in church there's
+51:53 thinking Jason ain't that some we just read psalms 8 9 the covenants
+52:00 with David first born all that seed forever then we go to Psalms 18 right and we see how Hawaii responds to David
+52:09 in his time of need he makes his enemies his footstool literally in Dragon form with smoke out
+52:16 of his nostrils and fire out of his mouth then in Psalms 110
+52:23 is clearly being spoken about thou we this is a Psalm of David
+52:30 a wise set into my Lord David why says unto thou we
+52:39 sit at my right hand until I make your enemies your footstool
+52:48 David is singing a song about himself about exactly what happened in Psalms 18. and the Creator told me if this was
+52:56 David's big he would say the Creator told me fall back while I put that work in on these hijacks that's how we were
+53:03 saying in 2023 fall back my nugget well I put in this work on these hijacks
+53:12 so they can't Rise Again they're gonna be your footstool under your feet Deuteronomy 28 you either had not the
+53:20 tail huh
+53:29 verse 4. a wild has sworn and will not repent
+53:37 didn't he just say this in Psalms 89 ain't gonna be no false witness once I say with my lips
+53:46 ain't that about David too once I said it with my lips I'm rocking with David forever my mercies with David
+53:53 forever that means I got I got Eternal forgiveness for David as long as he needs I'll be patient
+54:02 because I know he's gonna choose up and I know the same is true for the seed of David which is human
+54:12 I'm talking to you and you know ain't about proving ourselves in those genealogies man it's like
+54:21 regardless of who's who you got to do it for the tribe you got to do it for a doubt we priest king because you are a
+54:30 priest forever here we go with that forever talk again one Shepherd forever
+54:41 highest King on the Earth it's a lot of forever talk
+54:50 after the manner of Melky zedek
+54:58 we're not bringing priest king in here for no reason I'm
+55:05 not melky's King melon milk zedek priestessado zadak
+55:13 [Music]
+55:14 milky King some say Malek male key male Chi
+55:24 amen that's priest king man so after the manner of melchizo deck who's the same priest king that wrote up on Abraham Sign in
+55:32 taught him about that circumcision now Abraham's popping off a priesthood see Melchizedek is a frequency and David
+55:41 comes in the same manner of Melchizedek what does that mean anybody ask these questions
+55:53 what does it mean for David to be a priest forever
+55:59 and to come in a matter of melchiza day and is it a coincidence that a priests
+56:07 is a deck or you know I'd like to priesthood of zadac
+56:17 um and it's a Preston right so a priest means Preston is that deck priest
+56:26 and this is the same frequency popping in and out the store even you know thinking about that Elijah flow
+56:37 he disappears in a whirlwind of Fire but Malachi says that he's coming back
+56:48 right he's coming back Elijah comes back Elijah's L Hawaii
+56:59 disappears in a whirlwind of fire sends that fire down burns up a bunch of jabronis you know I'm saying tells these
+57:07 people to be hijacked free drop their items and disappear who's Elijah the Tish bite Tish bite is a demon there I
+57:15 mean with a demon demon names are titles that describe an area you live but it don't describe your tribe
+57:22 I'm in California so they'll call me a Californian right but a Californian other than the
+57:29 original tribe of Naga California see California California tribe of knives you know
+57:36 um as a state you know what I'm saying that state doesn't necessarily just describe the exact tribe I'm from uh you
+57:44 know you could be a Texan and you could be white black Filipino or Asian you could be anything to be a Texan right so
+57:51 that's called a demon and I'm saying a Tish bite is a demon and they say Elijah the tissue that doesn't really describe
+57:59 what tribe he's from right so he disappeared so to me there's a lot of these
+58:07 melchizo deck priests that come you know I'm saying and David is in the manner of that
+58:14 right you got Moses and Aaron Aaron is carrying the priesthood right that way
+58:21 out the tribe of Judah is carrying this particular priest priesthood Covenant
+58:28 very interesting so David is a prick but if you don't know this is David man if you're a
+58:37 Christian or a Christian light or you just confused and you read this and you think this is JC you're not putting this Honor on David
+58:45 someone is stealing the honor we just read how David get down how a
+58:51 wall gets down and goes in for David makes his enemies his footstool but you
+58:58 think this is JC you think this is Jesus all right show me that scripture that chapter where Hawaii
+59:07 is going in protecting and saving JC oh no
+59:14 JC's on the cross talking about oh Father why have you forsaken me
+59:24 oh Immaculate Conception you must not be a seeded that way yeah
+59:33 Immaculate Conception you must be hijacked that's a why
+59:41 rocks with the priests the firstborn forever melchiza day
+59:50 priest king is Preston John let's go
+
+## Chapter 10: Mapping the unknown lands (1:00:04)
+1:00:04 oh who is Preston negro okay Sign in
+1:00:14 like red or ready to open something like that he said the granny Ethiopian Abyssinian
+1:00:25 they say prep John pret Johnny but John
+1:00:33 pretty sounds like that French talk man etymologies
+1:00:41 it just means praise some um I believe it's in President John Legend
+1:00:48 the sources in the small writing it says
+1:00:55 black or swarthy so keep that in mind so in a sense you could have a black swarthy priest all covered into that
+1:01:04 pretty or prester tile it's all within the title that he's a swarthy Naga and a priest
+1:01:13 and an elder right Elder John eldercon Unk right
+1:01:22 let's go oh boy we having fun man Ahmad gave us
+1:01:32 some beautiful ingredients to cook with man and our mom makes a fine meal every time
+1:01:41 hey Preston just chilling don't don't mind where he's kicking it at you know he's outside the wall
+1:01:57 presta's outside the wall of the known lands you think you know on
+1:02:04 your ball but there's just so much more land
+1:02:12 one of the most glorious Pips when shout out to davidramsey.com oh man this map is beautiful ah can't
+1:02:22 get enough of it can't get enough you know what this kind of reminds me of that Genghis Khan evasion right here right because
+1:02:30 tangu right North and South America the 10 good would be on the
+1:02:39 so-called East side of America for far Northeast right
+1:02:52 definitely need to get more to them 10 gold people but we're talking about that Western Shear who are the Army right so
+1:03:02 just keep it all flown keep all this flow remember tanning tan tanin means dragon
+1:03:11 uh in the Hebrew you know I mean the tan will be a jackal keep that in mind
+1:03:21 India's Superior Tango Northeast God
+1:03:30 soul in this as a muzzle equitation AE so-called Flat Earth projection that
+1:03:37 shows no cap on an article's chest bone nothing but land tropical animals some type of
+1:03:47 peacock ostrich Eagle thing popping off you know
+1:03:54 but a lot of Tara going on here remember the tarzantha map shows you how the
+1:04:00 gateways you can get right through back to more worlds beyond the poles
+1:04:09 you see the Gateway you see the window in theory my life I'm not saying take
+1:04:17 your boat and go crazy I don't know who's guarding what I don't want to put no one an unnecessary harm but
+1:04:26 if you're an exploring type of night and then just know that you know there's Gateway is all over the place
+1:04:35 you just gotta choose your gateway you got to choose your Vortex about this world to other worlds now
+1:04:43 for whatever reason they got pressed over here Gateway back you know this could mean something could
+1:04:51 mean nothing I don't know but professor's kicking it right back press is kicking
+1:05:08 swords of the east by Harold lamb
+1:05:20 oh okay okay I got on this page for a reason I want to keep this here Sign in
+1:05:28 I like this page right here man yeah for some reason uh
+1:05:37 this you know reprinted copy you know here doesn't have page
+1:05:45 numbers so you try to make a little a little crazy if we're not I can't say go to this page but I do got
+1:05:53 this page uh I do want to get it here but if you get the last drop you know you see it talking about tag go just go get the last drop and press the job with
+1:06:02 the world gang is kind of tank all right go get the job man do the work we do the work so that you can fall back and do the work on your own time
+1:06:11 if I do a four hour video it's not so that you sit there for four hours per se some some monologues do that AIP
+1:06:20 but if you do 30 minutes five minutes you know you you belly flop it's gonna be beneficial to you man and you know this this never gets old you know we can
+1:06:29 uh I like dropping the clips that's the you know only way that we've decided to monetize our Channel after
+1:06:37 all these years when I guess we make our Dismount man we definitely want to do everything we can to put ourselves in a position to build quicker build faster
+1:06:47 um you know raise whatever you know what I'm saying um funds for materials and you know land and all the stuff so we're
+1:06:54 gonna do our best to drop clips and monetize the clips you know so aha for your patience clicking through the hijack on the clips man but we like to
+1:07:03 drop the clips because they're Timeless the Timeless man the subject matter we've been talking about since 2015-16 is timeless man so you know just
+1:07:13 look out for much more drop clips and it's our way to just to keep everything fresh man stay fresh and build in real time at the same time it's a way for you
+1:07:22 to support us as well man clicking on them little hijack ads to get to the drop man so you click that thing it
+1:07:29 helps us grow the channel and grow um you know just whatever resources we need to get it popping man so they have
+1:07:37 two so I'm gonna get back to this but remember you know the Tango flow Genghis Khan and Preston
+1:07:45 they matter contain Google right according to the swords of these
+1:08:00 oh yeah yeah we got some good drop got some great drop today how my night is feeling man before I
+1:08:07 really start going in that was just the intro man don't trip that was just an intro
+1:08:14 how y'all really I know my life is going through you know good times and bad times you know I mean ups and dabs it's
+1:08:21 a wave man it's a marathon resting power neighborhood Nipsey man it's a Marathon Man so don't be too too up and they'll
+1:08:30 be too down man just get through it we all got to get through it man and no one can you know walk your walk run your run
+1:08:40 and fight your fight you gotta get through you know what I'm saying um we got each other for sure for sure we need each other for shows for sure but you
+1:08:48 know there's a time for you to dig deep you know don't skip over your dig deep time and say My Ain't Got Me my
+1:08:56 nuggets ain't got me like dig deep man you gotta get through it no matter if if only you got you if you gotta get you
+1:09:04 you get you and I just gonna respect you for getting you and holding up you know I'm saying you're you know uh
+1:09:13 your struggles and overcoming your adversity in the darkest and then crazies at times you know you got the Creator man we're just reading how the
+1:09:22 Creator rocks with David please believe the Creator ahobs you to say man you in cold it's all about the cold the credit
+1:09:29 didn't give all that Ahab to David without the code the Creator get that aeon because the code was in his heart bomb Sign in
+1:09:38 so it's in your heart bone the Creator got the same AI for you please believe it so you could change things you got the power you don't need a bunch of
+1:09:47 people you got the power man a lot why so just looking at this man let's go we're gonna go quick now y'all ready
+1:09:54 that was the intro let's go Tango bang will be North America and how did
+
+## Chapter 11: Genghis Khan and expansion (1:10:01)
+1:10:01 how the Gang has come roll up on Tango you know it's dope I even think there's a Tango on this map too
+1:10:09 okay I think I saw before when I rock with me rock with me
+1:10:18 y'all probably gonna see it before I do because you know it's typically how these things work
+1:10:25 I know we got an Antion over yeah okay they got harsh arrest right here
+1:10:34 straight of Antioch non Ben David plagues Anya right here
+1:10:42 cover which is key there which is Eber kieber Keever is Heber love to
+1:10:52 uh what's uh was a grandpa Hancock that broke that down a few different researchers that were breaking down
+1:10:59 again the Cube's being interchanged but with the K's and this key vary with the Q is also key Vera with the k h e e v e
+1:11:09 r a or a k h uh e e b kibera kieber or
+1:11:17 Eber or Heber Eber so you know we got an ancestor Eber that's why they call us
+1:11:23 the Eber rule Miss E bear or E barrier before they got their eye Berry over
+1:11:29 there is e Berry or cave area or cover right
+1:11:36 this is literally Hebrew or Eber or he better right so
+1:11:44 keep this all in play this is all Hebrew talk popping up
+1:11:53 so regardless wherever they got the damn ghoul
+1:12:08 I gotta find it again some trip unless I'm tripping y'all let me know if y'all see Tango
+1:12:17 around here but you know it would be on the northeast side so dead gang is how did how did gang is
+1:12:24 come up in tangible during this War I almost got to get it
+1:12:33 so sorry give your refresh I gotta count the pages though so I know I don't get long I just barely flapped
+1:12:41 it's like oh they're talking cat days let's go let's see one two
+1:12:53 three so
+1:13:01 not too far yeah okay that wasn't too far that wasn't too bad
+1:13:08 all right so yeah yeah so we're talking about this uh battle between President John and getting his cup right
+1:13:17 again swords of the east by Harold land all right I do not understand why my people have taken up the store how did the messages from Three Rivers perish
+1:13:26 why did chamuka take his stand beside Preston John Megan pondered a while right so she's wondering what's popping
+1:13:34 she wants to know you know what side of this to build the war between gang is impressed both
+1:13:42 of them are so-called black people they're both related according to most uh history historicities most stories in
+1:13:52 most books you know they'll have Genghis Khan as like the Foster or yeah like a foster son
+1:13:59 stepson of Genghis they'll have him as a nephew in times and the romance is like parcival and Sign in
+1:14:06 tutorial and Wolfram etching box joints you know I'm saying um it's likely that prester and genghis's
+1:14:14 father were like you know bound like Blood Brothers you know they weren't actually Blood Brothers but they fought
+1:14:22 next to each other like Blood Brothers you know what I'm saying so Genghis was kind of like the little homie you know I'm saying
+1:14:29 Preston was kind of sworn to protect him in a sense and did so you know but Genghis wanted more
+1:14:37 he wanted to be the president he wanted to be the he wanted to marry into the Davids Preston said no you can't have my
+1:14:45 daughter man I gave you enough gangas went to war and that's the pop-off of the moral more
+1:14:56 they raised up gangas to be their car he wanted to be the kind of the world so what happens since you came nearly
+1:15:05 due south to the well the Mongols must be as near to tango as we
+1:15:15 let's go back remember the failure that I've always had he had sent gang is sent to Preston to return
+1:15:23 or have failed to return the failure of the envelopes right to return and decided Genghis Khan at war with the cards
+1:15:32 cards was unaffordable and the master of The Horde were ordered
+1:15:38 once his mind was made up had moved at once towards tag gold so all this is happening around this
+1:15:45 Tango right we got last time that these Tabs go thank you
+1:15:52 for very special people and they too were annihilated
+1:15:59 by Genghis Khan in the Mongol Empire 12 27.
+1:16:07 which would make it about 25 years after Genghis Khan first went to war
+1:16:13 wrote up on pressed the Johnny Tangled
+1:16:38 Tango were violent and had big swarthy men
+1:16:46 swarthy means what I heard the most fifth wave dark-skinned people right so these were dark colored cons the people
+1:16:54 the Tango people I saw were tall but swarthy what so you got
+1:17:05 these swarthy nagas up in Canada Canada or
+1:17:13 India Superior right because that's where they found us right
+1:17:24 you got this Tango situation
+1:17:35 Genghis is moving towards Tango following the northern edge of the sandy desert where his horses would find
+1:17:41 grazing I'm just trying to we want to see how it played out right we're trying to get the story right we're trying to
+1:17:48 really visualize the greatest War we never really heard of I mean this world war was a true World
+1:17:57 War you're talking about dragon's fly man you're talking about magic and Magi
+1:18:05 talking about war like you never can imagine it but they say that Greek Fire so-called
+1:18:13 Greek fire that you know press the John had his horses on fire running him through Genghis Khan's people like it
+1:18:21 was crazy cray cray so it popped off in Tango
+1:18:31 two three four five six
+1:18:40 uh seven
+1:18:54 ah okay okay I might get this whole chapter chapter seven and again jamooka looked like Jamaica right so
+1:19:02 it's a lot of you know mystery around the name of Jamaica but jamoku was the one that took prester's side right Sign in
+1:19:11 okay
+1:19:24 yeah okay I'm gonna get the whole chat we're gonna do it's a fun rating man we're gonna fall back and just I just
+1:19:33 want to let your minds go I know you're going through a lot I want you to escape to the world of depressed you know I'm saying that is in the future in the past
+1:19:42 right so and the present because we're talking about it right now so
+1:19:50 what part of Tango and how
+1:19:57 what route the gang is tape to roll up on press the job if this was his introductory
+1:20:06 route this is the Tango ragna or Kingdom so I'm just following this demarcation
+1:20:15 line here swords that he say that Gang has marched through the sandy desert and all that I
+1:20:22 mean I ain't gonna front if I'm looking at it like this in 1548
+1:20:30 gastaldi man the only marching I could think of
+1:20:38 would have to be through cleaning man and that's what we said what's Greenland man it's the sandy sea up in Grayling
+1:20:47 man it's the same man yawn up in Greeley now this the Mercator Projection so take this same flow
+1:20:54 locate Tango all this now let's go to the David Ramsey
+1:21:05 slightly different projection North and South America okay
+1:21:20 all right I'll check Greenland greenlandia same thing as the other map would be right here
+1:21:30 but just look at the difference come on man what's up with Greenland man look how close Greenland is to
+1:21:39 this Arctic so-called Arctic which also has no ice
+1:21:49 I mean what's right here boss where x marks a spot what's right here bro
+1:21:56 Paradise man I don't know man but uh it's very close to
+1:22:04 you know all the surrounding areas man um you know you got these tributaries
+1:22:14 coming right from this water you know and again these waters are going east and west counterclockwise and clockwise
+1:22:24 as you go further man you know goes either it changes from clockwise to counterclockwise counterclockwise clockwise you know as
+1:22:33 you go out same thing so keep all that flowing so Genghis said he you know made
+1:22:40 for the saying that gang was you know made this marched through sandy desert and all this stuff
+1:22:47 same thing yeah I mean this is Greenland so basically if you're in Greenland man you got the password if you're in
+1:22:55 Greenland you got the Gateway right through this Joy right to what to what you so close
+1:23:04 green Landy what was it say right here same thing
+1:23:13 green Landy man right so this same and 50 in 1548 it all
+1:23:20 connected right into Florida the gang is cut here's just a theory here's a theory
+1:23:28 the gang is Khan marches ass into Florida cut cut right up and you know again this
+1:23:38 monko monkey is also monkey is also my key or my cold possibly Michael
+1:23:45 like what's on that Inky kingsless flow right so that got us you know asking about
+1:23:54 these particular you know uh Incas you know what I'm saying that they span off of the Genghis Khan flow after this Sign in
+1:24:01 invasion because the monkey god or the manko says the G's and C's are interchangeable
+1:24:12 well black Germany you know because the
+1:24:21 Germans are swarthy foreign
+1:24:47 male and female brother and sister at the top this is Marco or mangi
+1:24:56 and his sister Hawa hawako a Wako so you got my uncle and
+1:25:04 Mama hawako they have to my Aquas holding it up now
+1:25:12 this month goal since the G's and C's are interchangeable according to the ancient
+1:25:20 paleo Hebrew the god became the see
+1:25:29 very clever because we don't need to see if we have a k cuff right you don't need a c
+1:25:38 's and G's remember that are we going quick
+1:25:47 season G's so Mom go is mango like mango like mango oh
+1:25:57 foreign
+1:26:02 [Music]
+1:26:07 and that's the grandson we got it last time of Genghis Khan
+1:26:16 so could this be like a grandson and daughter of Genghis
+1:26:26 and is that why Charles was able to slide in there so smooth if it was smooth you know
+1:26:35 we read about pizario going to war with atahuapa and all this stuff but
+1:26:42 did he just take over a line that he was already a part of did he feel that he was entitled to it because of who King Charles is
+1:26:51 huh it's Charlie Boy himself related to Genghis Khan
+1:27:03 that's the 64 million dollar question as my dad would say hey man that's a 64 million dollar question and that's the
+1:27:12 64 million dollar question the old Charlie Boy are you related to Genghis Khan
+1:27:21 Charles is that why you felt entitled
+1:27:27 to the throne of the Inca specifically I mean you could have did this to any tribe right
+1:27:37 I know you want that gold so if my goal is monkey monkey
+1:27:47 is my uncle then this route of gang is cutting through Greenland
+1:27:55 sliding into La Florida setting up shop for his grandson and then right in the
+1:28:05 middle of India Superior right next to cat's day right we're gonna talk about these cathayans
+1:28:12 uh yeah I'm gonna talk to things because in the swords of the East you know this cathayans were rocking
+1:28:20 with the Preston right and they got him at the same place they're like the British museum will have you know what I mean
+1:28:32 Crest the job something like that
+1:28:48 hey man stop the play play
+1:29:37 foreign
+1:30:06 yeah so the bearing straight is what they call it today with this anteater man
+1:30:13 you know some jabroni named Barry so now they call it the bearing strain Sign in
+1:30:21 yeah you know I'm looking for that British museum man you know we we didn't see it a million times matter of fact man it's just like in my
+1:30:28 ether pack either back what up man I gotta get it
+1:30:40 I Let Go all right I have to get in my ether pack man made the packet there we go there we go
+1:30:48 hey I thought my nuggets got the eating packs and press the packs man all right man just to eat the pack two
+1:30:56 let's click on map drop you know you know they got the drop
+1:31:10 a lot of maps man bang man I love to eat the packs because
+1:31:20 we get to keep the information on these flash drives even when they try to take it off the internet man we can still go and get requests hey uh all praise
+1:31:29 someone for the inspiration
+1:31:40 oh yeah so this map is in the British museum
+1:31:46 showing the connection between Marco Polo's Asia and the new land but we know where Asia is but you know
+1:31:56 we have Asian major Asia Minor that would be Asian Minor this will be Asian major are you on the east of the West go
+1:32:04 of course they got you on the East they had to come to the Far East to find you but you see
+1:32:13 it's a little blurry when I zoom in but India Superior right what do you see right here
+1:32:21 pressed her job foreign
+1:32:35 came and set up a shop in the middle of India's Superior right next to Preston John right
+1:32:44 let's keep all this play all this place Maggie set up right next to President John according to the British museum
+1:32:53 this is in the British museum who was President John he got his own spot in America man but
+1:33:02 it's not it's not called North America right you see America down here with South America here you just see in this Superior press
+1:33:11 the child so where's Asia boss Genghis Khan games
+1:33:19 right into India's Superior you know started scrapping up in Cancun
+1:33:29 setup shop next to Cafe next to prester John okay
+1:33:45 oh who or who was president and we searching man we searching man we
+1:33:56 searching for the priest king oh yeah and did he just cut through Green Man
+1:34:04 and to set it up next to Cathay with the cathayans going to war
+1:34:12 against the she she who are the oh man can you imagine that
+1:34:20 Genghis Khan going to war against the all Mack might not have kind of war that was who are you know tied in with these same
+1:34:28 Cafe hints of Cafe and of course Preston John
+1:34:41 press the job oh now holding up India Superior cause he's a superior nugget
+1:34:48 he's the head and not the tail right Psalms 110 and the manner of melchizedeka
+1:34:57 let's go thank you
+1:35:07 yeah now they got Presto over here chilling
+1:35:14 outside the wall I pressed it I Preston they got you chilling outside the wall pressure Sign in
+1:35:31 okay they got you outside the wall President John see you man we see you Preston
+1:35:40 that's good good little shot right there man just show these two great artistic depictions
+1:35:49 next to each other it's yeah
+1:36:06 we got it we got it let's go
+1:36:17 and there's so much to see on this map I'ma leave it for you man and just have fun seeing what you can find
+1:36:23 again no cap on an Arctica man just you know beautiful and tropical
+1:36:29 interesting animals very interesting some type of dragon-ish things happening
+1:36:37 all over the place flying stuff right foreign
+1:36:50 right here so it connects in 1548 it's not too far away here either
+1:36:59 this would appear to be a route if he's marching through Sandy deserts and whatnot hop skip and a jump bag
+1:37:08 and he's setting up shop right interesting all right that's that's one
+1:37:18 way I haven't seen no one uh layout no uh Footprints of Genghis into America
+1:37:27 um I mean we were at uh some stuff in the 1500s you know with the marble Invasion into Mexico different things like that
+1:37:36 gang is specifically Tango oh boy let's go all right quick man interesting animal
+1:37:44 right here though again that little uh oh
+1:37:53 Antarctica peacockish thing with his tail
+1:37:59 we dropped this uh you know IG man love to ig man y'all just be catching so much man everyone
+1:38:08 like to share the drop and I like to share your drive um you know there's some drag and drop man
+1:38:16 and as you see these type of mysterious creatures popping back up just think about all of these
+1:38:25 depictions of these mysterious creatures outside the wall or you know right there on the wall
+1:38:34 dragons on the wall like this one look at this come on man
+1:38:41 look at this man what's going on right so
+1:38:48 all kind of mysteriousness happening people and creatures
+1:38:55 look at this man crazy time crazy talk we think it's play play
+1:39:04 stuff like this let you know this ain't no play play Man
+1:39:28 Shout Out Billy hope 9-1-1 on IG it's more than one of these uh beautiful
+1:39:37 you know creatures here um I've heard everything people said peacocks uh pheasants hey you look at
+--- END OF TRANSCRIPT (PARTIAL — tail pending) ---
+1:39:46 this stuff it looks nothing like this and there's more than one someone said it's a uh
+1:39:55 some type of uh rooster I don't know I heard it all man
+1:40:03 but they're definitely high up in the mouths and uh
+1:40:10 whoever is in Spanish or something there saying something that someone translated to I found it I found it I found it we
+1:40:19 found them we found them or something like that what's going on
+1:40:26 Beautiful Creatures right hey can y'all tell me what this is a new job man
+1:40:34 I know uh it's way out there I know it's way out there
+1:40:44 let go man just think about it let's keep going
+1:40:51 okay before I get back into um swords of the ace you know I want to
+1:40:59 rate that whole little part right there with the jamuka flow before we do that that's what I'm bringing a couple things
+1:41:07 to your attention
+1:41:18 real quick man
+--- END OF TRANSCRIPT ---
