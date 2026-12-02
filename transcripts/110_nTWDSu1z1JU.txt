@@ -2,12 +2,1487 @@ n: 110
 title: Prester John #108 | Selika and Nelusko, Indian Queen and King Captured by Vasco da Gama, Paris Opera
 video_id: nTWDSu1z1JU
 url: https://www.youtube.com/watch?v=nTWDSu1z1JU
-duration_seconds: 11938
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 11937 (3:18:57)
+published: 2023-02-08
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 7922
+likes_at_capture: 498
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-12-02 ~03:12 PST (PDF save time)
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 1419 (verified by count from the saved panel PDF + verified tail read: 1402 from PDF, 17 appended from tail)
+first_segment: 0:00
+last_segment: 3:18:53
+fetched_date: 2026-12-01
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/110_nTWDSu1z1JU.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space. Tail (after the PDF cutoff at 3:16:33) from the live panel read in the same browser run (analysis/tails/110_tail.json), overlap-verified against the PDF.
+- This report's first-3/last are PLAIN blocks: the first segment is PDF-sourced (the panel print is the source) and was checked against the report's first-3 block; the last segment was verified against the report's tail block.
+- Report format for this batch: numbered chapter lists ("N. TIME Title", time first), plain-line tail blocks, no separate overlap anchors; corroboration is from in-range tail segments where the PDF overlaps the tail (>=5 EXACT, or unanimous agreement where the overlap holds fewer than 5 segments -- thin-overlap rule), and from the report tail block + first-3/last check where it does not.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button was ignored for this batch per the assignment, so no CC-button reading is established — the "Show transcript" panel is the source of truth.
+- Repairs (3): Variant-G split 2:41/2:49; Variant-A split 3:10:44/3:10:52; heading Sign-in strip ch16.
+- 'Sign in' bleed: 41 segment(s) contain the trailing "Sign in" UI token (page-chrome bleed, same class as the 2187 counted across #001–#104); flagged, NOT bulk-stripped — cleanup pass is ledger item pj-signin-bleed.
+- CHAPTERS: chapter times in the report are the first-segment times (build times equal report times exactly for all 19 chapters); this file's times are first-segment-derived and match the report exactly. One heading was cleaned of trailing 'Sign in' bleed (ch16).
+- DURATION: the stub said 11938s; the report player duration is 3:18:57 = 11937s, consistent with the last tail segment at 3:18:53. The report duration governs.
+- TAIL: 13 in-range segments (3:14:52-3:16:33), all EXACT; 17 tail segments appended after the PDF cutoff at 3:16:33 (incl. the duplicate 3:18:26 pair 'Superior' / '[Music]', kept as separate segments).
+- REPAIRS: Variant-G split 2:41/2:49 ('tsA textA Skip textB tsBnavigation'); Variant-A split 3:10:44/3:10:52 ('tsA textA Skip textB navigation tsB', empty trail -- SPLIT_A matches before the token-only strip, which would otherwise have left a stray '3:10:52' at the end of the 3:10:44 segment).
+
+## Chapter 1: Introduction to the opera (0:00)
+0:00 [Music]
+0:01 who is this queen fiction
+0:08 the work of art who is this king who is this car masculine energy and feminine energy
+0:17 right that's what we talk about have y'all ever heard of salika silica
+0:28 hey after the copper colored cars dropping this great drive you know whoever you are that dropped this in the
+0:36 drop drop chatting man y'all better be in that drop chat at 432 to drop.com wait we're gonna get this uh
+0:44 part of History here I believe they say this is you know it's a part of some type of uh
+0:51 Opera some type of Opera some type of theater Celica and new Luca
+0:58 [Music]
+0:59 um the loose skull they call this kind of
+1:06 okay okay pair of bust and white marble the heads
+1:13 of a painted or patinated bronze signed dated situated Pagani
+1:23 lujui Luigi Feast fissy at 1871 in Milan Milano
+1:30 combining White marblewoods patinated bronze the bus represents nalusco and Celica
+1:39 protagonist of let Africa Sign in
+1:43 [Music]
+1:45 and Opera by the German composer Giacomo my air bear 1791.
+1:53 he passed in 1864. and French writer Eugene scribe very popular in decades following its
+2:00 performance in Perry in Paris 1865. yeah we're getting real classical over here
+2:08 and welcome to the 108th installment of the press to John investigation
+2:17 we're getting it right you know uh you know pretty much acapella man what's up
+2:25 greater indigenous flutes playing in four three two Hertz um yeah
+2:32 hey out to my cons you know I'm saying surfing wave and press the 106 and seven All That was supposed to really be 106 because I
+2:41 you know popped off like a four hour drop but you know you know how they be you know jamming us up man the recording software
+2:49 recorded the YouTube volume at like full volume so if you got it a lot of loud
+2:56 background music and you still got through it I appreciate you um you know now we know because they be trying to Jam us up you know it wasn't
+3:05 432 man hopefully it was still audible enough for you to get the job we're gonna cover some of those main points again and you know just connect it as we go
+3:14 along in our investigation man we got you know so much to get to so much you know I can't wait to drop so you know
+3:22 you're in the right place at the right time man it's all happening a lot of managers is just popping off you ain't late to the party right on top we need
+3:31 your energy or my new wave surface you got ideas you got you know saying just great Insight perspective and we meet
+3:38 all y'all we need all of it so the White die let's get it man you know we in the flow and get around the fireplace
+3:47 let's learn something new about let uh Celica in the loose go all right this is some
+3:55 patterns some classical Parish drop 1865. now the Opera is an account of the capture of nalusco
+4:05 and Celica sovereigns so they're king and queen
+4:12 they say of an imaginary far off left
+4:20 by the Portuguese explorer so they're captured by the Portuguese
+4:26 explorer Vasco Diga come on man come on man what you talk what are y'all
+
+## Chapter 2: Vasco da Gama's capture (4:34)
+4:34 writing in your operas right it's supposed to be an Opera in Paris
+4:43 and Opera in Paris in 1865 is writing about two sovereigns a king and queen
+4:50 that's captured by Vasco de Gama who's a known Conquistador right this is a known
+4:57 American Conquistador right or you know Portuguese Conquistador and America right and they gonna call
+5:05 America what an imaginary far off land yeah this depressed
+5:13 investigation because we are talking about kings and queens after all
+5:25 whoa I mean look at the feathers on this car right foreign
+5:50 make sure I got make sure I got me some feminine energy in here man Sign in
+6:00 you did look at these cars am I tripping
+6:08 am I tripping is this imaginary to you is this imaginary to you my life
+6:17 is this just an opera performance in Paris look at the feathers on the
+6:26 beautiful aqua look at the feathers on the Arcana aqua
+6:34 and they find them in an imaginary far off place
+6:51 okay and we about to uh slice and dice through High Jackson City just get the vibration man we got the music
+7:00 right this time my bad my night surf the wave with me cause it's about to be good press the button away
+7:08 a lot of water
+7:30 [Music]
+7:41 okay so you telling me they was captured by
+7:52 the Portuguese and an imaginary far-off land
+8:11 an imaginary far of land man imaginary far offline okay accept it
+8:21 I'm sure I was reading that right so put this in Google you know you're gonna get a lot of these dramatic pictures right
+
+## Chapter 3: India Superior connection (8:30)
+8:30 of this drama of this king and queen being captured you're gonna get different depictions of
+8:37 selika and nalusco look what they turn the copper color
+8:46 card into now look at this man
+8:51 [Music]
+8:53 oh this is a Vasco they got my capture in the princess this is crazy
+9:05 they're an imaginary far offline look at the gamma capturing the cons and an imaginary
+9:13 imaginary far offline man all the history of dropness man I
+9:21 never heard of silica and nalusco man so that's why trap nation's so real
+9:28 and they got them looking like kind of Indians in India type of thing you know what I'm saying letting you know they're
+9:36 in a far-off India and then India say it with me
+9:43 Andy is superior boss foreign
+9:54 India Superior boss so that's why they gotta you know make them look like they're in some form of India
+10:05 and they're really looking like this copper colored cars
+10:17 [Music]
+10:25 I mean this they got a soundtrack to it it's one of those Classics that's been redone and redone
+10:33 they got the Naga Queen singing along in the last African but they're singing about a far
+10:40 away look at this they got the Naga clay
+10:52 she ain't in Africa though she's in a far away land my she's dressed like an sort of an India
+11:00 flow right and he might be Vasco to go
+11:06 but she this queen is in a far away let's check this link up
+11:15 I mean this is really interesting stuff man I've been saving this one man you know saving this drive Sign in
+11:25 oh wow you know for the right time for the right vibrations this queen look like Auntie Auntie Jackie you know
+11:34 Auntie uh Auntie Judy I got an auntie Judy you know you might have an auntie uh Jocelyn you know whatever it is you
+11:43 know looks like Auntie man right Auntie such and such
+11:54 it's a four hour 15 minute Opera say no chunk my
+
+## Chapter 4: Analysis of the opera plot (12:00)
+12:00 mayor be mayor Bear's last opera and it was premiered a year after his death that is also probably for that
+12:09 reason the most modern sounding it was operas although he started writing it as early as 1838.
+12:18 it is also very interesting composite exam examination of multiple theories theories so he's talking about
+12:26 far in the he's talking about far away lands Negroes on Far Away lands let's go
+12:35 far away theories multiple theories from his earlier operas such as intolerance and religious extremism
+12:43 this is Extreme all right it also uniquely grapples with sexism racism with the Euro Colonial framework that
+12:52 they talk about vodka the gamma to talk about colonists you're talking about colonists you got to be talking about the Indians right
+13:00 America hmm note that the work is oververtently
+13:09 feminist I've got a lot of feminine energy let's go I think I can say without controversy that the
+13:17 female characters in this Opera are stronger than the males uh oh uh oh boss I have changed the linked
+13:25 recording to the 2013 complete production of Oscar de Gama I feel that one can really grasp the dissonant
+13:33 orchestration combinations better and this recording than any other all right so he's he's popping up all right
+13:41 says the plot Lisbon India and the ocean in between Circa 1497 and as is in love
+13:49 with Vasca da Gama but her father wants her to marry Don Pedro when Vasco is
+13:55 imprisoned by the Inquisition she has no choice but to give in
+14:02 meanwhile selika an Indian or African huh
+14:16 how can you be Indian or Africa you leave African or you Indian are you
+14:23 from India's which India you from which ended you from how can it be this confusing
+14:31 unless you talking about you know the same looking people
+14:39 where they're confused that's why they gotta say parentheses or have they're confused but they want to cause confusion they don't want to show a
+14:48 differentiation of copper colored tribes and so you Indian
+14:55 or you're African that's crazy because in India Superior today in
+15:01 Florida today in Mexico today all throughout the Americas today
+15:09 they're calling you African-American boss is you Indian Superior
+15:21 is he from India Superior are you from Africa okay
+15:32 let's go so just digging on us and we're gonna get into Vasca the gamma so you know we
+15:40 ain't tripping when it comes to this America connection we making I just wanna
+15:50 look a little more into this Opera right quick take my time with this plot Sign in
+15:59 so they're saying that Vasco de Gama supposed to be in love with somebody named I knees or NS i n e z
+16:09 but her father so she must be an indigenous Queen right and
+16:15 Vasco de Gama wants her they say she wants him too but her father wants her to marry Don Pedro all right so it seems like her
+16:24 father is just trying to you know get in good with the hygiene you know when Vasco was in prison by the Inquisition
+16:32 she has no choice but to give in meanwhile selika and Indian or African Queen
+16:37 who rescued and returned Vasco to Portugal so she rescued
+16:46 and returned remember they talk about the strong female you know I mean so she rescued and returned by school to
+16:53 Portugal all right has fallen in love with him to the
+
+## Chapter 5: Defining India and geography (17:00)
+17:00 consternation of her Warrior nalusco so it's a love triangle everybody loves Oscar the gum everybody
+17:08 want vodka you see how the hijack writes history oh here comes the Conquistador everybody wants some all the women want the
+17:18 conquistador they're gonna bring them in they're gonna redo this movie in Hollywood
+17:25 they're gonna have Leonardo DiCaprio starring as Vasco de Gama
+17:32 say oh everybody was but everybody wants to live man so everybody fell in love with him
+17:41 and it pissed off her Warrior nelusco so the brother's pissed off and that his queen wants to you know go
+17:50 uh you know highlight Leo the camera all right So eventually they end up on a ship
+17:57 going to wherever seleka rules so she's rolling all right and our in our Shipwrecked with the
+18:06 Portuguese characters all experience in an uncomfortable change and who is in control in the end
+18:14 Vasco ends up with the widowed Inez and Celica
+18:20 and Luke and elusco died via a poisonous tree I'm gonna talk about this tree business man we're gonna
+18:29 get back on that golden fruit that Golden Apple but what are they saying in the end vascal ends up with the widowed
+18:37 Inez Inez okay
+18:41 [Music]
+18:43 and salika and the loose Godiva a poisonous tree man they got some links I mean we might
+18:49 got to sit through a four-hour opera on President John 200 man it's all happening man we got a far away
+18:58 land we got a warrior Queen seems like they're really talking about our Amazon coins you know what I'm saying
+19:05 and uh I don't know how to betraying the feminine energy and Via versus masculine
+19:13 energy but all these women seem to want the hijack man so I don't know what kind of feminine energy they portray you know
+19:20 not all feminine energy is good feminine energy but they just might just be portraying it in a hijacked way you know
+19:27 okay okay okay foreign but they are in an imaginary far offline and you got this Vasco the gamma
+19:36 situation just just the body back to hijack you know Africa okay this is off of Opera
+19:46 scribe.com let me get back over here right quick
+20:01 system 101 Sign in
+20:17 it's a very interesting piece right here if anything is letting you know
+20:24 what they were seeing in these far away lands
+20:32 while they acting like we tripping
+20:49 foreign
+21:02 actually this is good let's get it from here so it says all right that's the grand opera right
+21:09 in the Iberian exotic French grand opera let's go uh Giacomo Mia Myer beers valedictory
+21:18 valedictory the African was the first given post-humously at the operator Paris on 28th April 1865
+21:28 and it's Opera the Portuguese explorer Vasco The Gamers and it's loved by salika and an enslave Indian Queen
+21:36 before they said African or Indian right she's from India okay
+21:44 and you say which one okay because this is only
+21:54 Asia boss and as we start talking a little bit of Taurus Santa you know
+22:01 touching back in you know to the Holy Land can we talk impressive we gotta be talking Holy Land man so
+
+## Chapter 6: Prester John investigation (22:09)
+22:09 just remember you're an Asia so they call India we're also calling India
+22:17 Superior Superior because this is where they're finding this sovereignty
+22:29 and look how they're portrayed
+22:33 [Music]
+22:40 they call it look how they're portraying it right so okay
+22:46 [Music]
+22:49 so vascular garments loved by salika and enslaved
+22:57 or hijacked Indian indigenous Queen all right
+23:05 and the LA and the African title or the African of the title whom he buys
+23:18 okay there we go who he buys at a slave market somewhere on the Southeast coast
+23:24 of Africa and takes back to the Portuguese Court whoa whoa whoa
+23:32 are they mixing up their stories because didn't they just tell us something a little different than that
+23:40 we heard something a little different than that we heard that
+23:48 the Opera is an account of the capture of the loose going to leak as sovereign right
+23:55 these are kings and queens so queen and king so they're not just some slave
+24:03 all right and they weren't just uh found off the coast of Africa
+24:10 these are sovereigns of an imaginary far-off flag you see how they do that
+24:19 don't say nothing about fighting them in Africa they are king and queen I'm in a far off land okay and we know
+24:28 they're talking India so now we're talking about India is superior we're talking about the furthest India like we've read and
+24:37 lost tribe and promised land around sand
+24:46 let's get it up right quick I just want to talk about the farthest and amen man far this ending
+24:56 let's go to page uh it's been a while it's been a while Sign in
+25:03 40 something 40 something okay we kind of we kind of ended a good belly flop right here
+25:11 because I like to get that uh small print
+25:22 let's get it bigger let's get it bigger but let's get it bigger
+25:30 all right let's back it up let's go to page 43 lost try some
+25:38 Promised Land get it in the drop Library and I might put a link up for y'all man so you can get right in there
+25:47 but I want y'all to go there you know and keep in mind we're going to talk a little Sandman young River as we get back on a David rubani drop but there is
+25:55 a river called the sand menu uh clearly an ancestor of the river of stones and the press to John letter so I'm just
+26:03 combining this Opera Paris flow with sovereigns and the far away land
+26:10 far away India because they say she's an Indian Queen they say that right
+26:17 so again the fine print on page 43 it says
+26:24 this confused geography has ancient and audible roots the first verse of the Book of Esther
+26:31 describes the realm of the Persian king azer azerus whose Palace was at Susan as
+26:39 extending from India even into Ethiopia so this is very important when they say she's an Indian Queen or the founder in
+26:47 India or Africa all that is vague because we're just talking Ethiopia right but let's go
+26:56 from India even into Ethiopia in Greek and Roman authors there is a similar vagueness about the
+27:04 vast region taken in by the terms like quote India and quote Ethiopia the latter even in its narrowest sense
+27:13 comprising a much larger area than present-day Ethiopia much larger area than present-day Ethiopia and beginning
+27:21 just south of the first cataract of it now and about its relationship with the better known Persia and the apocryphal
+27:29 acts of Saint Thomas the Apostle moves easily between Persia and India because it's the sad place
+27:37 starting roughly with the 5th Century apocryphal writer suit up Dies who describes the exploits of the Apostle
+27:44 Thomas Bartholomew and Matthew and each of the three Indians how many three Indians which one is the superior one
+27:54 where's Indian Superior this later concept became a standard one of the Middle Ages one of the three
+28:02 India's faced Ethiopia quote-unquote according to the pseudo abdai is the second faced Persia and the third
+28:10 occupied the ends of the Earth far away land imaginary far off land
+28:20 so how else can you connect an imaginary far-off land with India they just told you imaginary fall off
+28:27 land and they said she's an Indian of these sovereigns are being you know found in India then they
+28:36 flip the store to their slaves being found off the coast of Africa right
+28:43 unless Africa they just talking Ethiopia and Ethiopia is India Superior boss because you're still
+28:51 talking America the far-off land three Indians right one face
+28:59 so-called Ethiopia today or Africa today the other face Persia
+29:06 and the other occupies the third or the third occupies the ends of the Earth between the ocean and The Realm of
+29:15 Darkness so we got a whole other end here that occupies
+29:22 the ends of the Earth far off land right imaginary fog they have to make it imaginary because you're talking about
+29:30 the ends of the Earth to who who would be the ends of the Earth Sign in
+29:38 probably the people in and disappear where they say uh Columbus just discovered right
+29:45 Columbus just discovered something right they found you in Far Away India and the
+29:52 map is flipped upside down because you're in the East and not the West don't they tell us this too Ronald
+29:59 Sabbath got to drop the third became especially fruitful for
+30:07 the geographical imagination the region of Untold Islands
+
+## Chapter 7: Timelines and historical shifts (30:12)
+30:12 in which the plural plural term India's etymologically one and the same as
+30:20 indeeds West Indies right came to rest for once and for all there
+30:27 are also or less mysterious more violent definitions of the quote three Indies among medieval geographers but for most
+30:36 Europeans for most Europeans even learned ones the term covered a vast and distant
+30:44 region of dark-skinned people so the term India is covered a vast and
+30:52 distant region of dark skin people
+31:09 [Music]
+31:11 sovereigns in an imaginary far off land a vast distant region
+31:19 of dark-skinned people why else you think they're doing the
+31:28 Opera about it in Paris why do you think they're popping off in Paris because this is some regular African
+31:36 story or is this an imaginary far-off land a region
+31:44 a vast region of dark-skinned peoples culminating in a
+31:51 countless array of islands West Indies right in One Direction and in Ethiopia
+31:58 Ethiopia the biblical Kush and the other
+32:02 [Music]
+32:07 so there was a similar vagueness when they spoke about the term Ethiopia
+32:14 because Ethiopia did not mean that small little region in Africa today it covered a larger area
+32:23 and really you just saying who or who was President John
+32:39 let me pull up my Preston I press the flow one more time
+32:45 [Music]
+32:57 Ethiopia or we're talking abyssinia which is the native name the old name
+33:04 for Ethiopia is abyssinia abyssinios who stay equate to a mixed multitude
+33:12 like Moshe was bragging and The Exodus flow right makes
+33:19 multitude absinia crested child and look at the Copper color car and
+33:27 just pay very close attention to how he's depicted just look deep into his copperness right
+33:36 and then look at this
+33:43 let's get it side by side
+33:49 [Music]
+34:00 all right you know what I'm saying it's it's like the exact Sign in
+34:07 exact tone of confidence that they are depicting from this far off knocker here
+34:13 imaginary far off land Preston Johnson and these you know melanated Queens
+34:23 condyle we you know yeah literally looking calm down
+34:32 still got that drop up okay there we go
+34:39 you thought it was play play look at the shoes look at the Shoe ain't playing with you
+34:48 King David ain't playing with you so you telling me this is King David
+34:58 hold up hold up this is King Day
+35:02 [Music]
+35:04 look at the shoes this is Preston John
+35:08 [Music]
+35:12 all right this is King David this is present job
+35:22 and this is who they find it
+35:30 [Music]
+35:32 these are the cons the sovereigns remember
+35:42 so this is an imaginary story about an this imaginary story told in Paris and an opera about a
+35:50 king and queen with feathers in their hair found in an imaginary far-off land
+36:00 but she's an Indian but the Indians but they're Indians
+36:07 and they're being tracked down by Vasco de Gama
+36:15 now I do want to look at these timelines again because it's got me thinking about the timelines but
+36:22 it's the 1500 stuff really happening in the 1800s I think we're ready for that conversation it's the 1200 stuff really happening in
+36:31 the 1500s or managa is the 1800s history did that get pushed back a thousand
+36:39 years to the 800s you know five hundreds and you know all that I mean 200 BC's BCS
+36:49 how far back this gallinger batavia's pushed back Real History real things
+36:57 the real story with the Invader rewrite history and push history back
+37:06 333 years how about a thousand fifty four years how about 1778 years with a push history back 1800
+
+## Chapter 8: The shipwreck and betrayal (37:15)
+37:15 years on your head bone and even more so this is what they find in a far away
+37:26 Imaginary Land a kingdom a sovereign king and queen okay
+37:35 and this is President John who they searching for
+37:49 they searching for this King for 500 years they're doing the Opera about finding this King right here
+37:57 and we still are talking about King David
+38:07 I said they searching for President John 500 years
+38:16 it only makes sense they stopped searching once they find you and if they find you and make an entire
+38:24 Opera about finding your ass did they find you and turn you into an opera Sign in
+38:32 [Music]
+38:39 [Music]
+38:41 did they turn us into a fairy tale all right man
+38:51 [Music]
+38:56 it's crazy it's crazy talk happening around here now they say
+39:06 a set of me kings and queens or in this Opera the Portuguese explorer Vasco de Gama is loved by salika
+39:13 an enslaved Indian Queen India Superior
+39:21 and the African of the title who he buys at a slave market
+39:28 so she's a queen bought at a slave market somewhere at the Southeast coast of Africa and takes back to the
+39:36 Portuguese court so she's an enslaved Indian Queen but she's over there around Africa he finds her in the slave
+39:45 mark on his return to Lisbon having lost his captain Bartholomew Diaz and a storm of the cape at the cable good hope he
+39:54 pleads for finance for a new Voyage of exploration this time led by himself on the basis of what he has seen so far
+40:02 so they're looking for a new world right looking for the goal right to go for his pays and his less than Pious attitude he
+40:10 is thrown into the Inquisition Jail at the behest of the influential clergy present at the court selika then saves
+40:18 his life in jail when her companion slave nalusco threatens to kill him while he sleeps
+40:27 they caught in the loose go a companion slave
+40:36 just crazy tough he's just a companion slave
+40:44 he's not a king he's not a priest game he's just a slave now
+40:51 this is how they write history man he threatens to kill
+41:00 I guess uh they got my wife sleeps however Vasco and his turn loves and is Love by Donna Ines a lady
+41:10 of the Portuguese Corps whose father opposes their marriage because he considers the gamma to be a mere Adventurer of no family
+41:19 and as promptly secures vasco's released from jail by Green to marry the powerful and hot-headed nobleman Don Petro whom
+41:27 her father has elected for in response before he knows of her betrothal to Don petro and to show Inez that she should
+41:35 have no jealousy of his attachment to salika Fasco give salika and the loose come to her Pedro then funds a voyage of
+41:44 his own to the Indies while Inez and several of her ladies on board and salika and lusco also included Fasco
+41:53 follows their expedition and another ship to warn them of the dangers awaiting them as they round the
+42:02 Cape as they near what is revealed as salika's Kingdom most probably the island of Madagascar okay
+42:10 the lusco is somehow complicit and uh oh no okay remember she's an Indian Queen
+42:18 all right they they don't know they're saying probably in the island of Madagascar or we could talk about uh
+42:26 Cuba how about Cuba you know what I'm saying how about Puerto Rico how about Hawaii foreign
+42:32 [Music]
+42:34 they don't know right the new school is somehow complicit in a raid where celica's people take over the ship
+42:44 just before this Vasco boards Pedro's craft but it's created by outright hostility on Pedro's Park Sign in
+42:52 to the extent that he orders vasco's execution and instruction then lost in the subsequent front cause
+42:59 f-r-a-c-a-s fracas in which Don petro and all the other men apart from Vasco are put to death talika
+43:08 is taken back to the cape to her kingdom and quickly proclaimed Queen when a disoriented Vasco then appears at our
+43:15 court she immediately informs all and and Sundry that he is her husband this
+43:25 in order to avoid his execution under laws to crank death to 84 and are found in her territory
+43:33 unbeknownst Inez and her ladies all struggle short as well and our dually sent us to death after being discovered
+43:41 near salika's Court though all her ladies are killed by inhaling the poisonous fragrance of the
+
+## Chapter 9: Poisonous trees and symbolism (43:49)
+43:49 Montana tree my canio tree I never survives to confront salika in a
+43:58 climatic duet so here's the love triangle in the course of this encounter silica
+44:06 magnanimously recognizes that vasco's love for her
+44:13 oh man he was getting crazy the loves go crazy all right let's not get too crazy
+44:20 in love over here this ain't Beyonce all right this is not and Beyonce all
+44:28 right this is saluku or silica and they're found in a far away land
+44:36 okay okay all right capture of the loose going to leak
+44:44 sovereigns and a far away far away land like
+44:53 India's three India's even the Learned Europeans
+45:00 even the smart guys knew this had to do
+45:07 with the distant far away region of copper color cars
+45:14 [Music]
+45:26 oh man I love this book so much man it's just uh really riding your baseball again I want to get on this Samba young flow but
+45:36 yeah you know everybody knew President John
+45:39 [Music]
+45:41 is a knock there was no question about it you know this did not go with the sapphire his
+45:49 bed is made of sapphire everything is popping off with the car we talked about the Catalan map that's
+45:58 what we uh saw the uh you know golden golden apple drop with the prester you know over there the
+46:06 Mansa Musa holding everybody's holding this golden fruit we talked about the Apple eating briefly you know I mean you know we're just touching on it
+46:15 this says at a place this is chapter three I believe press the John or the noble Ethiopian right so this is how we started the
+46:23 series at a place south of Egypt on the Cadillac map a saracen king is described as being always at war with the
+46:31 Christians of Nubia who are under the rule of the emperor Ethiopia of the land of prester John
+46:45 together laughs say it with me any uh
+46:54 the mythical imaginary
+47:04 the mythical imaginary anyhow
+47:13 by Godfrey Sykes when the Great Venetian traveler Marco Sign in
+
+## Chapter 10: Mapping the Promised Land (47:25)
+47:25 Polo returned from his Eastern wanderings in 1295 he brought back for the use of geographers and future Travelers a fond of information
+47:33 concerning Eastern Asia which was to serve as the main source of such knowledge for the next 500 years it was
+47:42 thus inevitable that as the wave of Spanish exploration Vasco de Gama slept across the newly discovered
+47:50 American continent more than two centuries later men should instinctively turn to his Pages for information
+47:58 concerning the Mystic land of Cafe Where's Cafe
+48:05 which is now conceived had been so nearly reached by these new Travelers
+48:21 where's Captain or this is supposed to be North America right Florida right
+48:30 Cathay Cattail foreign
+48:40 talking pure land we're talking Promised Land where's China the China right
+48:48 Cafe not just in the gastaldi 1548 map of the world nah man
+48:55 not just here does it say Cafe does North America even exist we're just
+49:03 talking to Asia here we go balls Cat Day all right this is Mexico batteries or
+49:11 Paradise love to the family Florida Cathay Cathay so
+49:19 you know do we have Cafe everywhere else we got China connected to South America
+49:29 I mean China is what Marco Polo call Kathy we got another math a la carte navagari by tommaso
+49:38 and again North America or India Superior connects directly to
+49:45 South America right Cusco India Superior Maggie and I want to talk about
+49:52 again among Chu manku Khan remember that's the grandson of Genghis Khan right
+50:00 okay go get the drop cause this whole machuca has a lot to do with the Han Dynasty possibly
+50:09 let's put it together remember and the presidential investigation we would like to put these histories as they seem to
+50:18 overlap the Mongol history with the Genghis Khan and all the the car guitar and the cafes
+50:27 and all that right I like to put that next to the indigenous American history because clearly does North America even exist
+50:36 are we just talking India Superior so that overlaps with the Russian Russian flow because that overlaps with the Asia
+50:44 flow and the roofs are you the rules is the truth
+50:52 and Roose Clancy all Andreas monacus that's you
+50:59 that's us that's Jerusalem this is these are all the titles your Royal titles right so you are the rules
+51:08 Russia's named after you one family man Tango right that's what game is called to war with President John in 1202.
+51:18 and India Superior and here's Cathay again cateo so we got Cathay here
+51:26 China here Cafe here and orientus finds 15 31.
+51:33 in 1548 Cathay next to India's Superior
+51:40 back to Adia back to India
+51:52 [Music]
+51:58 the mythical Straits of any Marco Polo's kingdoms were placed close Sign in
+52:07 and in north north in the Northwest ready to be absorbed by forthcoming expeditions it's getting bigger that's the biggest
+
+## Chapter 11: Prester John's authority (52:15)
+52:15 we got all right developing the idea a little further after the discovery of the Mainland north of the Isthmus we
+52:23 find that the maker of the map illustrate Illustrated and outline has placed
+52:32 Pastor John and his idolatrous neighbors not very far from Mexico
+52:43 yeah press the job was surrounded by the hijack
+52:49 remember he had to keep Gog and Magog and check right what is saying the medieval history of the Israelites
+53:03 foreign
+53:49 foreign there we go
+53:57 to President John had to keep Golf and Magog and all his idolatrous neighbors
+54:04 and check you know David has Psalms written about
+54:12 how he's encompassed by his enemies
+54:28 let's get the drop there we go
+54:34 [Music]
+54:46 page 313 medievable Empire the Israelites the symbol of the Grail is the symbol of authority and the traditions
+54:55 which are inherited is a part and parcel of the legendary press the charm the legend of whom was spread widely in the
+55:02 Middle Ages John was a master of huge Empire he was omnipotent and all powerful
+55:10 King and czars were for him only subject so his title was above a king title he's a priest king he's oppressed
+55:19 public cares polymer caramus caused President John King of Kings Rex
+55:27 Ragnar he combined to himself spiritual and secular Authority and he can say about himself press the child by
+55:36 Hawaii's Grace Lord of all Lords who are only beneath Heaven from the rising of the son to
+55:43 Paradise Pottery pottery on earth right and all the medieval
+55:50 sources press to John controls and holds back the tribes of God and may God and
+55:58 controls the scene in Unseen World so in order to hold back these tribes you know they must be near
+56:06 the kingdom will press a job just like the kingdom of Judah was right
+56:12 by Moab right okay okay
+56:32 so in the mythical Straits of any uh what they say
+56:41 foreign so this map maker has placed prester
+56:54 John and his idolatrous neighbors right all gay Magog he controls the scene and
+57:01 Unseen World holds back to hijack he's surrounded by these hygiene
+57:09 and they're not very far from Mexico bae when I'm blowing this map up many times
+57:17 for you before but right here in the middle you see Preston John it's as big as they gonna give us here
+57:26 but you see it in the middle press the job India Superior Mexico
+57:34 connected to South America this is the map in the British museum
+57:41 1530s so we're staying in in the 1530s with all these Maps 1530s 1540s you know what I'm saying Sign in
+57:51 with India Superior in Mexico right and Cafe
+57:59 Pastor John and disappeared
+58:21 foreign
+58:49 come back come up
+58:52 [Music]
+58:56 so
+59:16 it's okay there's a couple other foreign
+59:35 so by the time we you know see how they're making a mockery making this mythology right in
+59:42 our face you know making this into an opera in Paris in parais
+59:57 they're in Paris making an opera about put her eyes
+1:00:05 Mr fan said this is Paradise translation of paradise
+1:00:13 like Florida like Cathay
+1:00:23 ah man I mean you know Cathay seems to really be playing
+1:00:30 Cafe seems to really play in this investigation
+1:00:45 I'll be looking on to okay perfectly that was just an intro let's go all right so back to Lost tribes and
+1:00:54 promised lands by Ronald Sanders we're talking Annie man Preston is surrounded by
+1:01:02 enemies David in the Book of Psalms and all that is surrounded by enemies man
+1:01:09 just follow along let's go we out of here
+1:01:24 so again the saracene king is described as bacon always at War with the Christians of newbie
+1:01:33 or Road under or under the rule of the Emperor of Ethiopia or abyssini
+1:01:44 of the land of prester John we said Antioch because clearly
+1:01:54 and the mythical Straits of value the land oppressed to John according to the British museum
+1:02:03 in the year 15 30 but not you just talking about
+1:02:10 [Music]
+1:02:16 India Superior same thing one more time man one more time
+1:02:38 let's get it bigger one more time so why would this map maker in the British museum 15 30.
+1:02:46 put Preston John right in the heart of America and the Heart of Cafe
+1:02:55 and the Heart of India's period I mean why would it be
+1:03:02 how could this happen man
+1:03:28 foreign how could this be that they put press the job
+1:03:35 and then the bearing straight or the straight and Antion or the mythical straight to addion will be right here getting us out of the mythical Strait of
+1:03:43 Antioch you know saying PDF documents so the Genghis Khan cross over the Antioch
+
+## Chapter 12: Chronology and royal titles (1:03:53)
+1:03:53 flow to the kingdom of the press to or did they meet up like it says in swords of the East right here in Tango or tandu Sign in
+1:04:03 and you know he crossed through Greenland or something like that that way professor John is over here tripping
+1:04:17 the Gang has gone across entertainment man he think I'm playing Greenland did
+1:04:25 1548 you could just walk on by ain't that something it's all happening
+1:04:42 so him being you know this saracen
+1:04:48 at war with the creations of nobody and the Christians are under the rulership of President John and the land
+1:04:55 press time but Ethiopia is below the southernmost Edge
+1:05:03 of the man and we learn nothing more than this
+1:05:11 the narrators of John and bethancourt's Canarian Expedition speak of going to Africa to obtain news of President John
+1:05:19 so you know they're not looking for no white man in Africa right and press Henry's chronicler Gomez ends
+1:05:27 dezuzara rights of the explorations along
+1:05:32 [Music]
+1:05:33 the African Coast that the prince quote not only desire to have knowledge of that land but also of the Indies
+1:05:42 if you wanted knowledge of India Superior and of the land of press to John if he could indeed the search for
+1:05:50 President John for the name which is Presbyterian highness and Latin preter John and French is simply a variant of
+1:05:58 this was considered by Gerard to be one of the main reasons for Prince Harry's whole Enterprise
+1:06:08 to basically the whole reason for the pop-offness of them searching searching and searching is to find the president
+1:06:18 they're looking in Africa they're looking at Ethiopia they're looking in Asia they're looking everywhere boss until what
+1:06:28 16 45 opal what's happening in America in 1645 I'll
+1:06:37 wait was there conquering conquistadors and
+1:06:45 Vasca de gamas and stuff popping off in the New World the far away world
+1:06:54 what are they finding in the far away world
+1:07:01 probably in this imaginary far off land
+1:07:10 we're not going to finding sovereign
+1:07:15 [Music]
+1:07:24 this is what they're finding in the new were yeah
+1:07:32 sovereigns and the imaginary far off land Portuguese right that's crazy
+1:07:38 because this dot this Monument is a Portuguese Monument in South Africa right and then they say
+1:07:47 they found them at on slave ships off of South Africa off the coast of South Africa
+1:07:54 this Monument is off the coast of South Africa by the Portuguese looking for President
+1:08:03 John sand copper colored car
+1:08:10 same copper color car like they showed us right in our Facebook
+1:08:20 let's go let's go
+1:08:29 suppress the job the search will press the job was considered by Gerard to be one of the main reasons for Prince Harry's Prince Henry's whole Enterprise
+1:08:38 the legend of this Prince this car they say Christian thoughts that because why are they trying to subjugate Sign in
+1:08:47 why are they trying to indoctrinate why are they trying to convert
+1:08:56 press to John and all of the nagas in nagaville if they are already Christians
+1:09:05 but he's living on the other flank of the Muslim world to so they also needed help to fight uh
+1:09:13 you know and this you know so-called battle that they're supposed to be having as Christians and Muslims right but I think they're all
+1:09:20 working together man to find the Hebrew priest king the subjugate to get the Promised Land
+1:09:28 this is the Treaty of peace and friendship in real time Christians and Muslims right
+1:09:38 Treaty of peace and friendship Bang so they're looking for this car
+1:09:48 he excited Europe for nearly 300 years who's excited for 300 years about one person
+1:09:56 and what one person do you search for for 500 years boss
+1:10:03 this one person has these people in Europe excited for hundreds of years we got a Portuguese Monument where they're
+1:10:10 searching for hundreds of years 500 years for president foreign
+1:10:17 Monument is off the coast of South Africa and this is where they're saying
+1:10:24 they're finding these sovereigns and a far away far away landlies
+1:10:32 this this these Indian servers in India's Superior now become slaves and
+1:10:38 an opera in Paris but they're just fair
+1:10:45 and an imaginary far off Land by the Portuguese and we got a Portuguese Monument
+1:10:54 in South Africa searching for Prince of John 500 years and they're excited
+1:11:03 in Europe for nearly 300 years but Henry the Navigator is healed to
+1:11:11 find him may seem surprising in the light of the Dismal history of race relations that was to to ensue
+1:11:20 as a result as well excuse me for by this time most educated Europeans most learned
+1:11:29 ones right most learned Europeans most Europeans with actual education
+1:11:35 consider Pastor John to be black most
+1:11:43 educated Europeans knew President John is a negro
+1:11:50 they know this this wasn't about race this was about royalty
+1:11:59 but I know I know Israel I know I know I should rather I know
+1:12:08 I remember you've gone a long time
+1:12:16 without a king you've got a long time without a kind
+1:12:33 I mean how long has it been classroom
+1:12:45 Tara oh we popping off the challenge yeah yeah yeah the Tarzana
+1:12:55 it's all happening
+1:13:05 [Music]
+1:13:11 get it come on
+1:13:20 stop playing and they shall come forth a shoot out of the stopping Jess we talking David
+1:13:29 who's the son of Jesse the sinless man Jazzy Sign in
+1:13:40 and a twig shall grow forth out of his roots in the spirit of Hawaii shall rest upon him
+1:13:46 the spirit of wisdom and understanding now I'm just
+1:13:53 it's called Virginia tell you about AI man AI got a mind of his own these days man
+
+## Chapter 13: The search for the Messiah (1:14:04)
+1:14:04 uh there's a fear going crazy and there shall come forth
+1:14:11 shoot out of the stock of Jesse a twig shall grow forth out of his roots in the spirit of Hawaii shall rest upon him
+1:14:20 that ruach of wisdom and understanding the ruach of counsel and might
+1:14:27 the ruach of knowledge and of the fear or the respect
+1:14:36 of the creator and his Delight shall be in the fear or the obedience
+1:14:45 these translators translate everything to fear but your creator don't want you to be scared you're Creator wants you to obey
+1:14:53 to listen your parents want you to listen not be shaking in their presence but to be obedient
+1:15:01 um I mean yeah you're gonna come trembling when you realize that power
+1:15:09 that we serve is real but overall more than you being afraid
+1:15:17 you need to be humble and obedient and respectful to the code to the frequency
+1:15:25 that is Hawaii our breath our security
+1:15:40 how many days Israel how many days a long time
+1:15:48 so many days we didn't lost track it's been a long time
+1:16:03 for the children of Israel shall sit solitary many days without a king so all this press to talk is just
+1:16:11 foreign to you you think you deserve presidents and vice presidents you think you deserve captivity by now you just think you are
+1:16:20 a natural born slave you think you deserve to be in solitary forever did the creator say you're going to sit in
+1:16:27 solitary forever forever boss did the creator say there ain't no remnant
+1:16:35 you've been washed out washed up you've been mixed with the white man so
+1:16:42 much you don't exist no more Ezra is that what the creatives say or did they just find a Naga just
+1:16:49 invaded Naga and they had a time to change us into no new race of people they did not intercept every Naga seed
+1:16:58 in slavery say no you almost got pregnant but nope nope
+1:17:05 you almost got pregnant but nope that Naga can't have a Naga C
+1:17:13 that man can't have a baby with that woman how many knowledge we're still having babies man all throughout the 1800s and
+1:17:22 1900s and 2000 so no you didn't get all mixed out and mixed up there is a remnant
+1:17:30 and even in your mixing this you are a mixed multitude and we keep the code
+1:17:40 so the remnant continues the seed continues how many days many days
+1:17:46 Israel has been solitary many days without a king without a prince
+1:17:55 no car No sacrifice no Priestly things and this is when you shall return and
+1:18:04 this is when you start to seek the Creator and when you ktc you start to seek that way Sign in
+1:18:11 and you come tremble unto the career and that goodness is the Salvation in
+1:18:18 the end of days yeah
+1:18:29 all right so we're gonna have some good times do some great belly flops and just enjoy putting the story together in real
+1:18:37 time okay I'm gonna start talking some timeline we're gonna get into some chronology
+1:18:45 we're gonna talk some Taurus onto we're going to talk some Daniel kumisi we're gonna get back into Daniel rubini
+1:18:53 matter of fact we we got so much to talk about let's have some fun
+1:19:00 I mean real good time and again on this Vasco situation
+1:19:11 you know but now the story is instead of hijacking the queen
+1:19:18 she is in love with him
+1:19:45 all right so here's more about the Opera version of Vasco
+1:19:52 selika slave wow not a queen slay
+1:19:59 the luzco slay I mean this is their depiction of our
+1:20:06 story what's this voice go about
+1:20:15 what's this Bosco they got can somebody tell me what this Vasco the gamma character is all about
+1:20:28 well there's some territory attributed to Old Vons Golden Gun goal
+1:20:35 often shortened to Vasco City in the state of Goa on the western coast of India it is named after the Portuguese
+1:20:44 explorer Vasco de Gama hmm on the western coast of India
+1:20:54 crazy talk right Name That device with a gamma who held
+1:21:01 the title governor of Portuguese India okay
+1:21:11 this this serves as the headquarters of murmagawa gawa murmur Goa sub District it was founded in 15.
+1:21:22 43.
+1:21:25 and I say these 15 30s you know 1540s all these maps in the 1530s and 40s with India's Superior Cafe on
+1:21:34 we're talking about Andy's Superior when they're talking India they're talking Vasco to gamma and we're still talking 1540s and 30s letting you know that when
+1:21:43 they talk India they're just talking about and disappeared
+1:21:50 huh same damn time this is what the world is looking like in terms of you know
+1:21:59 North America don't exist same as the orientus
+1:22:09 what year 1531 North America don't exist it's all Asia so what
+1:22:17 did Columbus roll up on what did Vasco de Gama roll up on when they found you
+1:22:25 and when they stopped looking in 1630 you know what they were looking at because they were looking for them
+1:22:33 earlier than that right 11 45 to 16 45.
+1:22:38 Vasca de Gama he's supposed to be kidnapping the queen
+1:22:46 an India Superior
+1:22:58 rolling up in the land of the Preston first European to reach India by
+1:23:07 C look at the ear balls right Sign in
+1:23:16 he died in 1524 and I could this it's right there in the mix when he's searching they're searching the
+1:23:24 Portuguese it's a Portuguese Monument
+1:23:33 orientus finds 1531 this is what the world is looking like to Vasco whereas Asia
+1:23:42 where's North America I see Florida balls oh God
+1:23:50 [Music]
+
+## Chapter 14: Genealogy and historical patterns (1:23:55)
+1:23:55 so yeah you I mean if you don't see clearly by now
+1:24:02 it's India Asia situation lost tribes and Promised Land told you this is a vague a vague term
+1:24:12 third India we're talking about a region of dark-skinned people vast regions
+1:24:22 I'm talking about the farthest India and he's known as the first European to reach India
+1:24:30 by sea going around the Cape of Good Hope and
+1:24:40 all this so did he capture another queen and king
+1:24:49 I mean I think that's very possible
+1:24:57 and they made it into a mother-sucking Opera say he went to an imaginary place boss
+1:25:07 an imaginary far off land an imaginary mysterious
+1:25:16 mythical cities of God oh say it with me balls
+1:25:24 anyone Who's Talking Angela
+1:25:32 right let's go to another map
+1:25:46 Abraham ortelius 1602.
+1:25:56 man I wish I could buy this they said it's sold out or something so scrolling right over here just look
+1:26:04 close oh wait oh we got a bigger beautiful beautiful
+1:26:12 all right let's go let's go notice on the bottom they got Australia this is gonna be very important because I'm gonna compare this
+1:26:19 with tarzonte and Antarctica because Australia's originally was Antarctica it
+1:26:27 just means to land below right now they make it a little continent over there but Australia's is the land below right
+1:26:35 or Antarctica which is surrounding us and you know technically it's below everywhere or up everywhere
+1:26:43 and Antioch all right it's up here so this mythical straight in Antioch is a real deal it's on the maps until they
+1:26:50 took it off the maps Annie on ragno corvera ragna which we got last time is kieber or Eber or Heber
+1:26:59 or Hebrew or Eber right so and Mary which we got last time is
+1:27:07 connected with the uh makir Amari and these are Khan's already here in America but they
+1:27:15 want to say oh America Vespucci so that you don't connect it to my care I marry Ted Rose Nehemiah kaleidos Savannah
+1:27:24 Texas uh Solomon Bravo David oh God manage the
+1:27:32 swan night we're talking kaveri man we're talking Antioch that want you to connect Noah now been David and they don't want you
+1:27:41 to connect no Lady Hannah and Hernan or a Kanan her son Sign in
+1:27:48 and they're finding this king and queen Vasco the gamut India Superior bringing them back to Portugal showing
+1:27:56 them off but he's just a they're just slaves now okay
+1:28:07 anion is another mythical Kingdom noted in the Northwest reflecting more of the studies told by The Conquistadors of
+1:28:16 gold and Wealthy Empires foreign
+1:28:26 [Music]
+1:28:38 South America's corrected shape of surprisingly accurate a fascinating view of the world as it was unfolding in the
+1:28:47 17th century Amari
+1:28:56 cons Ider Khan Marquis
+1:29:07 nah they don't you know the Moors from Morocco they're just gonna say uh uh uh
+1:29:16 and Morocco right I'm a rock and Moroccan they're not going to
+1:29:25 connect it with Ahmad Reed Solomon the Builder
+1:29:32 all that's going on in clay loose corvera
+1:29:39 North American West or India Superior City described to Coronado so you got
+1:29:49 the gamma Coronado got all these hijacks looking for the the gold because this was described as having
+1:29:55 gold with lordly rulers you know that means rulers that were like God to these people
+1:30:04 to these people and they were venerated because of their power but these
+1:30:12 were keeping the code and then you had some out of code lordly
+1:30:19 rulers you know what I'm saying now you got the ancient you know War more and more right so
+1:30:27 so happening with these cities ago so the more and more war is all about the land man
+1:30:36 and the vortex is like what's happening with Tara's OCTA or Antarctica so
+1:30:45 let me keep all this in mind as we serve the way
+1:30:52 all right so that leads me into this Tarzan to drive a little bit
+1:31:00 very interesting just to start it off
+1:31:16 well you know I'm a letter 20 Drop pop off a little on this tarzanti
+1:31:24 man hey hop yourself to real man the car is not spiral uh my dizzle
+1:31:32 but everybody that was on a Tarzan to drop reconstruction pack and helped all my Noggins man who you know supported
+1:31:40 the flow and continued to support the flow uh you know this is just our way of keeping the vibration
+1:31:49 connected with the information so that it lasts longer man we got to make it last
+1:31:56 I'm belly flopping over here I'm gonna go back to that map with the Australia's flow we're going to talk some tarzanti
+1:32:04 talk some Daniel camisi let's just have a good time man we we earned it we deserve it
+1:32:11 a Lego you see how they cut off the top so how
+1:32:19 would you even know you're in south or you know that this would be South America this little tip right here you gotta have a perspective right
+1:32:32 here so that
+1:32:42 information saying gateways Terry something Pierre moronia moronia Sign in
+1:32:52 we're gonna dig on this moronia situation because we got a day back on the moronia from
+1:32:59 the flow because now you're connecting with the Mormon flow oh oh
+1:33:05 yes oh man I'm glad I barely fly back so he said see South America and on that other map we just show right
+1:33:14 this would be all Australians this is kind of my point and how they're hiding so much of his job is that
+1:33:25 I mean they got to make up their minds these cartographers man
+1:33:35 they gotta make it their minds but like you got on the map packs all the Australia flow
+1:33:41 how there was all this land that they called Australia now they call it Antarctica now they make it like a
+1:33:50 little bit of a little bit of land down here but it's all this land man it's so much land that it was
+1:33:58 at least covering from the furthest farthest regions
+1:34:05 as far as in length all of the Americas it what land covers
+1:34:13 the entire world right in terms of length here and then we got of course in the Flat Earth maps that
+1:34:21 Antarctica surrounds you right so but you see it they're kind of giving you a half truth like we got to be surrounded by this land look how much land if this
+1:34:31 is what America looks like in South America and all that why do you think this is distorted you think
+1:34:38 Australia's Antarctica is distorted but what's the validation here is the validation love to set cool
+1:34:46 let's get it so all that land is actually mapped out and it's not a distortion
+1:34:53 we're talking Holy Land we're talking Tarzan that's what has this got to do with them more
+1:35:01 but it's a Moroni you gotta do it man all right let's go we're gonna get back on this
+1:35:09 we just surfing away from Target or phenicia Phoenician
+1:35:16 and then that lane call him a D5 for Nisha Naga professor John
+1:35:23 let's put it together you know I'm seeing a lot of this
+1:35:31 all over again like the first time left to the Templar we're getting it like it's the first time we're about to
+1:35:39 get some chronology like it's the first time but you know I got these links up for a reason
+1:35:47 well yeah okay we got the cover body gun okay here we go
+1:35:55 the Hindu Kendra shout out to hvk.org so when they're talking about copper
+1:36:03 which is where they're getting covera on the map is where they're getting copper all right I know I know
+1:36:11 it's also what that they're getting the kyber or Keever the Afghan flow which we
+1:36:18 got Afghan is the son of who come on man recap recap rock with me man
+1:36:25 Rock With Me Afghan is the son of who
+1:36:35 medieval Empire to Israelites what they say page 312
+1:36:43 of the actual book 323 the PDF let's go get errands of this version maintain a King Saul had a son Jeremiah
+1:36:52 who also had a son named Afghan Afghan Jeremiah died approximately at the same time as his father
+1:37:00 afghanist secured a high position in the rule of King David so David or Preston held afghana damn
+1:37:09 man held him up gave him a high position held him way up okay had him on cool we're gonna talk about comb the meaning cool Sign in
+1:37:16 Daniel cool me see right let's go let's go Afghan was Secure he is the grandson of
+1:37:25 Saul son of Jeremiah and he ruled or he was in a high position in the rule of King David and
+1:37:34 remained at the court during the rule of Solomon keep all this in mind because that whole Afghan family
+1:37:41 which are benjamites then go through this Muslim you know uh flip because
+1:37:48 Kish the father of sahu he over there you know appealing to the prophet Muhammad been in the knee kesh's name is
+1:37:57 then changed to Arab or Arab or Arab arashi now when you dig on this Rashid
+1:38:05 family you're digging on benjamites that are hidden within the Arab or the Arab proper because there's a difference but
+1:38:13 now we're just talking Choctaw Sona Eber and Eber is Heber manager
+1:38:25 see how we got back there from the Afghan through the doctor back to the Abram
+1:38:32 and the ever is covered the fabled cities of gold man
+1:38:40 and we're talking about a deified Phoenician Naga King philosopher and philosopher named cubera
+1:38:50 or kubera which is probably where they get in Cuba from Cuba cubera learn how to smell
+1:38:58 copper gold and other metals these activities took place in the Kingdom named after him copper
+1:39:07 or Cubana or kivera with a KH
+1:39:15 talking about the kyber pass man foreign they want to put you in southeast
+1:39:23 Afghanistan Northeast Pakistan but where what's what's Afghan all about
+1:39:36 afghana is the son of Jeremiah's son of Saul the Benjamin
+1:39:43 he's rocking with King David he's rocking with Preston they're not over there in the Middle East they're over
+1:39:50 here in India Superior or age
+1:39:57 and this DFI Phoenician okay has a lot to do with this Phoenician
+1:40:06 probably connected with the tars OCTA flow hmm
+1:40:15 okay okay
+1:40:23 [Music]
+1:40:31 let's go oh she was living in
+1:40:39 on-game practice against the open gullible let's get it back to know that you got the little phenicia
+1:40:47 right here
+1:40:53 [Music]
+
+## Chapter 15: Territorial legends and myths (1:40:57)
+1:40:57 phenicia same gateways Terry something
+1:41:01 [Music]
+1:41:03 so all this would be Australia's you see how they got gateways but you didn't see no gateways on the uh
+1:41:12 other Australia's flow right so look how much detail how mapped out this Antarctica is and
+1:41:20 Tara Santa t-e-r-r-a-s-a-n-c-t-a they turn into
+1:41:29 like Santa now like Santa Barbara Santa Cruz Santa means holy likes they try to
+1:41:38 make Santa Claus right let's go Sign in
+1:41:45 what is tar is octave man again Tara
+1:41:52 soccer meaning
+1:42:02 Holy Land we just talking Holy Land huh
+1:42:09 proper noun Tarzana Holy Land the region where most biblical events took place
+1:42:18 hmm this is getting good right cause love to set cool
+1:42:26 we have it on the map right here right beneath
+1:42:35 South America you know that same David Rumsey man
+1:42:43 just to compare it to a different map objection before I let 20 20 try to pop off a little more
+1:42:50 just right click on the David Rumsey map you'll be talking about a DFI Phoenician
+1:43:02 Naga they deified this car they deified all our
+1:43:09 you know important people that's when not only we went off but that's when they went off even more
+1:43:18 turn everybody into gods and mythologies mystical fabled
+1:43:28 to that same area right under South America this will be your uh as a muzzle aqueducting AE Flat Earth map projection
+1:43:36 unlike the Mercator that's spread out so-called east and west here you got east and west but it's clockwise and counterclockwise like we
+1:43:45 got in the flat drop orientation flow let it clear up a little bit
+1:43:59 there we go so and again very interesting
+1:44:07 we got North America South America now they would have horizontal probably popping off because there's
+1:44:15 over there there's a little Gateway right and so over here you see these gateways
+1:44:27 and instead of it just being Australia's at the bottom of the map Australia's is surrounding your bumps
+1:44:34 there's Australia's everywhere boss because South is everywhere outside the ring or at least compared to the northern
+1:44:43 Center North is Center South is out the outer ring East and West is counterclockwise
+1:44:50 and clockwise let's go and you know
+1:45:01 so this is tar tartar Target
+1:45:09 and what's happening over here folks a lot of things man a lot of stuff
+1:45:16 so you know all I'm saying is there's a lot of land I don't see no ice tar Fuego yeah come on man
+1:45:25 Antarctica is Fuego hot come on gateways right gateways going through it
+1:45:34 look how much land he got these monarchs outside they put Preston way over here because you know
+1:45:43 that's what they're looking for Preston Grand press the child Ethiopia
+1:45:51 Preston John okay and in North America they got
+1:46:01 foreign Heber River this Hebrew River has a lot
+1:46:13 to do you know I mean with this uh you know rivers of Eden Euphrates and
+1:46:21 all this look look like it's a tigress down here man see all these Rivers connect
+1:46:31 what would that be you know around utah-ish four corners you know I'm saying Arizona
+1:46:39 come on man come on we in America we're in America Sign in
+1:46:46 and it says cover with a Q right so
+1:46:57 quivera with a Q fabled converter right with a Q
+1:47:05 sometimes spelled with a k Bobo conveyor the Egyptian Capri
+1:47:15 we're just talking India Man Indian Superior this is where they gave the term copper or cyber or kyber and all that I I
+1:47:24 Felicia King right let's go so just wanted to show you that
+1:47:31 they got cover on the map with this cavera River also you know running through this whole
+1:47:40 region and Kingdom and Tarzana with the gateways
+1:47:48 and all this land Tara Fuego you got Fuego here
+1:47:56 all this is hot that's why it's all red all this is hot come on man this is supposed to be an
+1:48:03 article man what is this what is that come on man it's supposed to be Tarzan
+1:48:10 man holy hijacking the Holy Land
+1:48:18 yeah hijacking the Preston
+1:48:28 [Music]
+1:48:33 same gateways Terra something Pia moronia maronia
+1:48:41 you wanna dig on this moronia situation because what has this got to do with them more but it's a Moroni you gotta do it
+1:48:49 man um all right let's go we're gonna get back on this we deserve from the waving Target or
+1:48:57 phenicia Nisha
+1:49:01 [Music]
+1:49:06 it gets Mighty Interesting Man Gateway
+1:49:10 [Music]
+1:49:12 Antarctica oh man
+1:49:22 Where Do We Begin let's get it over here
+1:49:31 [Music]
+1:49:46 let's get something uh clarity on this map maker
+1:49:53 [Music]
+1:49:56 are getting it out of a book called nowhere in the Middle Ages nowhere in the Middle Ages by Karma lock Creek
+1:50:04 both strands of the cocaine tradition it almost looks like cocaine
+1:50:13 as moral Fable against dangers of sloth and voluptuous living in non-game practice against the hopelessly
+1:50:21 gullible become United in Bishop Joseph Hall's 1605 satire right so
+1:50:30 so here's the uh trickery are they going to try to make this nothing but a game
+1:50:37 make this mythologicals
+1:50:43 around 1603 all detail look at the detail but you got America you got Peru
+1:50:51 everything else is just right but all is dropped it's just plainly satire hi Jackson and even if it
+1:50:59 is they're definitely getting it from some type of uh you know reality you know what I'm saying all
+1:51:06 right Jackson from there thin air you know I'm saying they're Sign in
+1:51:14 getting it from some drops so let's see how they gonna try to spend this satire 1605 Mondays altered and yeah I mean you
+1:51:22 see all that you see all that Australia's remember man Australia's is Antarctica it just means a southerly
+1:51:30 land okay a world different and the same located Tierra Australia's previously
+1:51:37 unknown which lady into English 1609 under the Sioux Dunham pseudonym
+1:51:46 mercurius britannicus Mercury's gonna keep popping up with all right
+1:51:55 they're gonna say that's like uh some type of pseudo name for him he goes under the name Mercury my nut
+1:52:03 Joseph Hall okay remember thought to move an island man let's go to let's go Paul recounts
+1:52:12 of Voyage to end Artica and the discovery of a new world
+1:52:19 it's time so first they turned there's not a king and queen
+1:52:28 salika and nalusco you know into mythology now they're going to turn tari
+1:52:34 Zhang to Holy Land into mythology but this this Hall is Joseph Hall
+1:52:41 says he went to Antarctica and discovered a new world to again
+1:52:49 you know that Tarzan to drive 2020 yeah let's go man we got a lot of drop this is kind of funny because it really
+1:52:57 connects in a real funny way man they have to malagas on IG yeah they restricted us on IG saying we got too
+1:53:06 many uh fact Checkers too much fact checking is calling uh it's a is is
+1:53:13 saying that what we're kicking is not facts right so the fact Checkers are saying that we're
+1:53:21 not kicking facts the experts are saying we're not kicking uh truth right
+1:53:29 who are their fact Checkers who are the experts I don't know they definitely ain't surfing away because this is all the this is always
+1:53:36 showing you oh no fact Checkers fact Checkers y'all
+1:53:43 fact Checkers we're talking about NASA documents and Flat non-rotating Earth
+1:53:49 fat attackers balls fact checking technical memorandum flatten on rotating Earth NASA
+1:53:57 publication on the derivation and definition of a linear aircraft model flat on retaining Earth and Flat non-rotainian Earth NASA contractor Flat non-rotainian Earth and Flat Earth
+1:54:06 assumptions NASA Ames Research centered on rotating Flat Earth Army research laboratory Flat Earth Army research laboratory propagation of
+1:54:14 electromagnetic fields over Flat Earth Army research laboratory a flat Earth approximation provides the best estimate NASA technical paper stationary
+1:54:22 atmosphere over a flat not rotating Earth NASA technical memory non-rotating Earth MIT Department of Aeronautics and astronautics flat earth flat Earth
+1:54:31 NASA memo Flat non-rotating Earth NASA contractor report assumption based on the Earth is flat and non-rotating NASA
+1:54:38 technical memo Flat non-routine Earth it's an asset document assumes a flat non-rotating Earth Georgia Institute of Technology on behalf of NASA the model
+1:54:47 used is a flat non-rotating Earth yeah and they fact checked this and then they give us a uh now we have a
+1:54:55 restricted account we can't do all these things on Instagram all right man so daily man you know we're gonna surf the
+1:55:02 way let's go man we out of here boss this is pretty funny
+1:55:09 China makes Polar Plunge in Brazen land Sign in
+1:55:15 grab as it eyes expansion to Antarctica now what happened to this antarct treaty
+1:55:24 and look out for the next flat drop 101 we're gonna have to go back and discuss Leah a little more in detail is Antarctic tree
+1:55:31 trying to trip it man China is tripping oh it's all going down now
+1:55:39 telling you know it's all going down now France America England you can all kiss
+1:55:47 your Antarctic treaty goodbye
+1:55:49 [Music]
+1:55:50 are moving in I'm telling you so basically China wants to claim more territory in Antarctica there's
+1:56:00 obviously something there they're not telling us about a China they're not playing no games with this one they're saying enough's enough look
+1:56:08 I've got Russia on my side so anybody who wants to come get it telling y'all let's go yo it's getting spicy people
+1:56:15 spicy trust me the truth will be revealed oh so what does China want
+1:56:22 and tarzante or Australia's all right let's go let's go
+1:56:31 that was just an intro and I'll mess with y'all let's go Daniel Al Macy
+1:56:39 cool right remember cool means to rise we Rising We rise spell with a Q
+1:56:47 or spell with a k a very cool generally means to rise up or stand
+1:56:55 okay okay they say qualm all right I say Quan
+1:57:03 but we're talking about come like come here come come rise get up come come come
+1:57:15 so that cool means to stand to make a stand to get up from a prostrate position a
+1:57:23 kneeling position a sitting position Malaga get up it may indicate a start of a
+1:57:31 journey you ready to walk through that door like the Hebrew
+1:57:40 all right walk through that door got the strong power you Gathering you walk and you come you
+1:57:48 start a journey give your testimony you paid attention yeah you know
+1:57:57 okay spelled with a Q
+1:58:09 or spell what a k Daniel Ben Moses Al khumisi so we talked
+1:58:19 Preston we got to hit all these all the press to flow we gotta go on the timelines we bout to talk timeline and uh we're having a good we're having
+1:58:28 a great time we're on our way you know it's always so much more I want to get in I'm gonna try to keep these around the two hour mark man cause
+1:58:37 it's easy to hit the four hour mark and then they try to jam us up something something always happens when we hit the four hour marks so try to keep this
+1:58:46 around two three hour you know two hours you know I mean but let's go so
+1:58:53 remember Daniel is a sinless man and you know it could be something it could be nothing but there is a Daniel
+1:59:02 who was a sinless man right also called Kelly
+1:59:10 also known as Daniel is he on I think so because he's
+1:59:16 the son of David king of Israel sauna with him in Abigail
+1:59:22 his name resent his name reflects uh Sign in
+1:59:29 that Daniel akilia would resemble David his name Killian
+1:59:35 translated Perfection of the father so he's like a perfection you know at least
+1:59:43 of David and apparently in the ruach because you know Daniel under Nebuchadnezzar was given the highest the
+1:59:50 highest position you can go he's been raised up right he's on cool
+1:59:58 so you know he has a lot of perfection of his father it had to be like that especially with the looks because they
+2:00:06 didn't know there was some confusion if you know he was from uh David or Abigail's first husband who
+2:00:15 Hawa struck down we got that last time so this daddy was a sinless man one of
+2:00:24 four ancient Israelites would die without sin others being Benjamin Jessie
+2:00:30 right who's David's dad and amram who's Moses is dead
+2:00:37 and amram reminds me of rambam who's supposed to be the father of Moses Mama Anita is but now again we're talking chronology
+2:00:46 and will the real Moshe please stand up comb so whether we say Daniel cool me see
+2:00:54 what a q or Daniel cool may see what a
+2:01:02 k it's all relative one of the most prominent early Scholars Kari and
+2:01:10 Judaism where we're talking Kara katai let's go he flourished at the end of the ninth or at the
+2:01:17 beginning of the 10th Century native damagon capital of kumis So Daniel comb is in cool mix all right
+2:01:27 former State and Ty barista present-day Iran okay purse so we're talking Persian Persian
+2:01:35 captivity in Babylon and all that it's all relative right it's all relative as it's shown by his two certain names
+2:01:44 the latter of which is found only kyrgyzani and we Rick on the kirkusanis it's gonna take you to like a Jacob
+2:01:52 kirkasani I really call it dog Mattis carrier execute Exige who flourished in the
+2:02:01 first half of the 10th Century his Origins are unknown his patronym Isaac is an addition of a
+2:02:09 later copies and may reflect no more than the genealogy of the biblical Patriarchs while his surname has been
+2:02:17 taken come on man they try to hide Jacob's connection with Isaac
+2:02:27 foreign I'm just putting it out there
+2:02:38 why would they connect this Daniel with Jacob kirkazani
+2:02:47 and while they go through all this disclaim we're talking about uh it's just an addition of a copy it's
+2:02:54 like don't don't worry about his connection with Isaac didn't Isaac have Jacob and Esau now they're talking about biblical
+2:03:03 Patriarchs and genealogy while his surname has been taken as
+2:03:08 referring to either ancient currency Eastern Syria Kirk they don't know
+2:03:16 nothing man they talking Baghdad they talking Babylon
+2:03:24 we're talking today we're talking Dave if we talk today the material for which he drew not only
+2:03:33 from his works of his predecessors as David marijuan mukamas will be mentions but
+2:03:41 also from his personal experiences in the Learned circles he moved the enumeration of the sex
+2:03:49 is given in chronological order beginning with the Samaritans and concluding with the sect founded by
+
+## Chapter 16: The Ananites and history (2:03:56)
+2:03:56 Daniel L cool declares the rabbinites to be a Jewish
+2:04:03 sect founded by jeroboam although it did not make its appearance until the time of the second temple in
+2:04:11 opposition to them is a doc a disciple of antagonists of so-called and founder
+2:04:17 of his own sect the seduces reveal part of the truth on religious
+2:04:24 subjects while Anon Ben David disclosed the hole however this inspired
+2:04:31 kyrgyzania's admiration for Anon he often disagrees with him in his explanation of the preset so again
+2:04:40 a nam and David wrote the code wrote his precepts Daniel L wrote the code wrote his precepts Moses mama need is
+2:04:49 wrote the code his presets all right Daniel our Theory my you know this is what
+2:04:56 we've been surfing all our theory is that Daniel son of David is also the brother of
+2:05:05 Kanan or Hana or Anna or Ania who they're putting you know clearly on
+2:05:14 the maps next to President John and you know is this jacob Jacob you
+2:05:26 know what I'm saying I mean we're going to talk tie lines to see how this can be possible because they're talking genealogy and
+2:05:33 biblical Patriarchs I think we can too his attitude to a Nomine David and his violent opposition to the ananites the
+2:05:41 the first couriers remember Cara Qatar Preston John is the
+2:05:49 ruler of the car tie in the car could tie in the Mongol history is a little bit differentiated because the Mongols were
+2:05:58 pretty much Genghis Khan's you know horde you know then you got the caracarkatai and your
+2:06:05 yellow Dashi and you know you got this prester this one Kong press to John that's
+2:06:13 ruling over the car at the time and they turn it into the car yet it's the car rides car means black and turkic so
+2:06:22 we're talking melanated nagas and the first chorus are these ananites they say Okay anon's followers and immediate
+2:06:30 successors are characteristics of his place in charism at first he esteemed a non-highly calling him rosh Hamas Khalid
+2:06:39 chief of the scholars and we got this before then he got mad at him called him chief of the fools so these appear to be
+2:06:48 a family beefing about the coke you know they were disagreeing about certain
+2:06:55 you know levels or you know instructions within the Coke and they had their
+2:07:03 different versions specific versions every con at the right is all or you know had to write their
+2:07:12 interpretation right let's skip down here this is interesting when it talks about these angels it says uh
+2:07:22 his concept for Angels it says yeah Daniel himself and his commentary to Leviticus indulges in Long Reflections on theodicy
+2:07:31 on the suffering of the pious his conception of the Angels also his most extraordinary
+2:07:38 he says that wherever maliking angels are mentioned in the Bible the designation does not refer to living
+2:07:47 speaking beings who act as Messengers but to forces of nature
+2:07:55 ooh talking dragons he said no we ain't talking about no men and women with wings we're talking about
+2:08:02 forces fire water right the elements right
+2:08:09 them dragons huh fog man which is also confirmed in the book of
+2:08:17 jubilees you know in their Genesis accounts you know breaks down uh angels of angels of the wind angels Sign in
+2:08:24 of the frost angels of this angels of that so we're talking about forces of nature by means of which God performs his works
+2:08:33 compare mama need is that's another Moshe okay who wrote his own code okay all right right
+2:08:42 I'm just I'm just uh spiraling back into this
+2:08:49 Daniel flow Daniel favorite rigorous interpretation of the Torah so he's a code keeping nuggets
+2:08:56 the following decisions of his have been preserved and is forbidden to do any work whatever on the Shabbat even to
+2:09:04 clean the ends without it or to have any work on a Shabbat with the by a non-ju whether gratuitously or for wages or any
+2:09:13 other compensation so this was all about code keeping whatever his beef with a nine was
+2:09:20 seems like you know there's a connection with this unknown in this kind of
+2:09:29 see Daniel as a son of David will be the brother half brother whatever of salima
+2:09:38 and where this pops up in genealogies on Genie
+2:09:45 his uh you know right here
+2:10:00 with this Roger Roger jadaron press the job flow husband of Hannah father of Hana
+2:10:08 is this Hana Anna same way they would add a
+2:10:16 c-h-a-n or Kanan and all that stuff like that I mean I mean
+2:10:24 we found different for you know variations of it
+2:10:31 so this Roger hiraja chola is the father of Hanan and the husband of Lady Hannah
+2:10:42 and this press to John Roger Roger Chola Janet around press the child
+2:10:48 is also called David rubani
+2:10:54 [Music]
+2:10:57 which you know after that last 107 108 even with the uh music on cue on cool
+2:11:05 you still got to drop that you know look it's the same David Husband of Hannah father of Hana
+2:11:14 now they give you the daughters so you can look it to this High Amazon queen flow princess Dara robotic got
+2:11:22 Imani princess limbo these are high Amazon warrior queens Daughters of
+2:11:30 Preston John Daughters of Dave
+2:11:40 so this hanon could be the same as this Anon then we were hearing about
+2:11:48 which would make of course him the brother of Daniel who's David's Second Son with
+2:11:54 Abigail right and the brother of Solomon and a lot of that drop man go get that high Amazon queen drop they took a lot
+2:12:03 of those links down man so get that drive is so important because they go really into this history of this cholas
+2:12:12 and panians and the high Amazon Queens in Antarctica they were holding down
+2:12:19 Antarctica and all this stuff man like they went in and then they took those links down
+2:12:25 oh boy but you know we preserved it in the press to drop on the press the packs
+2:12:32 let's get it and on or Anna
+2:12:40 also sometimes with the Kana
+2:12:55 see what they say
+2:13:06 sometimes you just gotta roll the dice in genie.com you want to talk genealogy balls Sign in
+2:13:17 here we go here we go okay we about to talk timelines right
+2:13:24 now because now they just threw us back in 200. didn't I just say it didn't form ankles say that ain't
+2:13:32 they taking a lot of history from the 1600s 1700s 1800s 1500s and putting it back in time sometimes a thousand
+2:13:41 years sometimes eighteen hundred years so they can throw you in 1200 they can throw you in 200 and it could still be the same history from the 1500s or the
+2:13:49 1800s so now you have a perfect example of how this Hanan
+2:13:57 they use it they either put a c on it and make it Kana like Kanan right
+2:14:04 but this ain't that candy cause you talking about seeds of David and he's even the father of Abraham High
+2:14:14 David so these are all still Hebrews and axolars
+2:14:20 these are still eggs a large
+2:14:31 or they'll take the Hana the H off and they'll make it anani
+2:14:38 and I just said is it an alarm in David and are we just talking about
+2:14:45 anyhow
+2:14:55 we're just talking about annia covaris Heber Eber
+2:15:09 Amari that's everything to do with Clay loose
+2:15:16 I'm marry a modern
+2:15:31 my care Amari 775 A.D
+2:15:39 we're talking about the Roman lands and kalalus we're talking about delima
+2:15:49 I mean the pomegranate in Hebrew reminders pomegranate they
+2:15:57 turned it to Roman because the pomegranate represents the holy land tarzantha that Joshua and
+2:16:04 Caleb had to get the pomegranates to prove they're in the Holy Land the red line is the reminding is the
+2:16:12 Indians of India Superior the Naga the Redmond Holy Land pomegranate they
+2:16:19 turned to Roma because they wanted the promised land god
+2:16:27 clay loose it's the land of the promised land we're talking about the American Emperor collectors and this is why
+2:16:36 they're hiding the fact that it is India Superior
+2:16:43 and this is why they got it as a battery cause Ahmadi is who
+2:16:53 one more time lose
+2:16:57 [Music]
+2:16:58 and Maurice who kaleo's record speaker theodorus as a leader of many peoples who leave his
+2:17:06 ramani lands for kaleilas shalocking 775 A.D
+2:17:15 Jewish leader talking about Israelite leader this these are davidic Kings
+2:17:24 cons Warrior davidic princes he and his
+2:17:31 brothers go by the name of Amar Ben amor Theodore Roose we're gonna get on those
+2:17:40 ruse's Russia ruse Russia roofs Nehemiah right we're talking Hebrews I
+2:17:49 marry so his father is and he is Amari Sign in
+2:17:57 and Amari is right here in your Facebook right but they wanted to be a marigold
+2:18:06 some white man and discover something come on man this is Amari these are Hebrews Amari
+2:18:14 and what's annia what is any uh
+2:18:25 who was killing foreign
+2:18:54 body bag for the illusion so if we have Hanan who's the son of President John or King
+2:19:03 David and then we found another Anon or a 90 way back even further back were they
+2:19:11 gonna put in Babylon Iraq right and
+2:19:20 he's the son of or you have the uh adna and all these are
+2:19:27 these sons of John right son of John yahana
+2:19:36 and Johanna is still enough so even Anon is still John
+2:19:44 who or who was President John brother of second extra-lark of Judah
+2:19:51 not home come on man this is Israelite history they talking
+2:19:59 Babylon we talking Babylon go
+2:20:08 so a non could be Hana or Canaan right or
+2:20:15 choose your cannonballs talking Israelites this David he has enough
+2:20:23 right he got his own or not right same David same Preston
+2:20:31 or Anna and he says king or says king of tahama
+2:20:39 now this one slid by me last time but I caught it as I was watching on the replay
+
+## Chapter 17: Chronology of captivity (2:20:48)
+2:20:48 back to the David rubini oh boy it's getting good to us for the
+2:20:57 dead smile let's get it oh yeah I'll pick it up right there on
+2:21:09 page hey just let me go back to page five right quick again this is uh
+2:21:16 David rubini and early Islam and Ethiopia click the link below by AJ
+2:21:24 page five what's this before
+2:21:31 page three okay okay so on those a little noisy last time but you know we got right here the
+2:21:40 Forerunner the Western Arab a rabbi Peninsula lies the second most important
+2:21:46 religious Center in Islam Medina the oldest mosque is situated there according to traditional Prophet
+2:21:55 Muhammad migrated after having run into trouble
+2:22:02 with the authorities in Mecca okay which is believed to be the birthplace
+2:22:10 of Islam it is also the primary place to which Muslim travel for the pilgrimage
+2:22:17 cop and all that all right so 100 miles north of Medina lies to Oasis Club on or
+2:22:24 key matter right kabar come on come on Stay With Me
+2:22:30 kabar is kyber yes come on we're talking Arabic
+2:22:40 Peninsula right a rabbi air proper let's go kabar is Eber
+2:22:48 is covered it's evil it's cabal okay Sign in
+2:22:59 kabar Center of Judaism yeah that's that's Eber right
+2:23:06 since Antiquity that's Eber oldest side is a light force of date
+2:23:12 palms that is dotted with the Romans of fortresses coming down with us all right so David rabini claimed itself
+2:23:21 in the biblical tribe of Reuben or is he a son of David Warrior a davidic Khan
+2:23:31 who is over the tribes of Reuben Gaddy and manasse
+2:23:39 Mani Gotti money robotic that we
+2:23:46 and what's this tahama Tahoma we're gonna talk to Hama right quick
+2:23:53 because even Hannah his Queen
+2:24:01 Preston John's wife is the queen of Tehama okay
+2:24:11 keep that in mind as well as Brotherhood with the davidic
+2:24:21 King Solomon which is slo-mo they called him salima of kabar or Eber
+2:24:29 or cavera cities ago so if his brothers were David yeah
+2:24:40 right is this David rubini and this is an interesting thing
+2:24:49 is this David rubini with his son
+2:24:55 also be a David rubini it's got me thinking like I mean we're we're real close
+2:25:04 pinpointing this genealogy and perhaps
+2:25:11 David rubini or Dodie or dodecahedron
+2:25:20 uh you know his son is also David rubini and possibly when we're reading about robini
+2:25:28 we're reading about the son of Preston which in this other Genie timeline
+2:25:37 would be David saucer this is just a thought David soslin would be
+2:25:47 the brother of Hanan or Anna Ben David Roger hiraja Chola emperor of solely
+2:25:56 pressed a child has his son Dave and to me this is the David A lot of
+2:26:04 times in question or being brought up going to war with Genghis Khan I don't think he really went went to war with the Press I think he went to war
+2:26:12 with the son of President who also is going under the David title because many of his sons are going under
+2:26:20 the same David title and we're talking about Babylon and Georgia again but this Babylon is in 1302 before they had us
+2:26:28 and won something for the year 200 which is back to the thousand dollar or a Thousand-Year time shifts
+2:26:37 three major chronological townships right so I'm gonna get that 300 years a thousand years 1800 years again
+2:26:45 and just to tie this together quickly David's Own Story calls the town had more right
+2:26:53 it's locking again Habor is one more time a boy
+2:27:00 Eber or Heber a boy
+2:27:10 okay abor is Hebrew
+2:27:21 uh they might even look at it like Harbor or Habor h-a-b-u-r-h-a-b-o-r
+2:27:31 or h-a-b-o-u-r Iver Habor city they're connecting it
+2:27:38 with a river on Catholic Catholic kissy Catholic catholicity you know what I'm saying.com Sign in
+2:27:47 encyclopedia a river mesotamia Mesopotamia Asiatic turkey where's Asian right important Eastern affluent of the
+2:27:57 Euphrates it still Bears the name aboard so all that drop on the Euphrates flow
+2:28:06 all that drop on the Euphrates flow you know I remember this the this the
+2:28:17 math they wanted to use when talking about you know their profit you know would you Ali right so
+2:28:25 the river Euphrates is cutting right up almost bordering South America and North America
+2:28:34 or you know at that time when it was all together but possibly you know this would be the Mississippi or
+2:28:42 something like this this looks like that old ancient you know uh lake or you know
+2:28:51 small ocean connection whatever they want to call it you know that was right there now the Great Salt Lake Utah but
+2:28:58 there was an Ancient Ancient link there right so this seems like right about right and the Euphrates just cutting
+2:29:05 right up which I believe is cutting through the kavar or keyboard or Eber or kavera flow
+2:29:15 back to the David rumsy man because on the David Ramsey map where
+2:29:25 kavera is right you got this river which you know
+2:29:33 if you turn this map around you know right around this area here
+2:29:41 I mean in terms of north south Rivers long north south Rivers you know what
+2:29:49 I'm saying this one is connected with the cover Province or the Kingdom of Eber or Habor
+2:29:58 right which is supposed to be connected with
+2:30:05 this Euphrates flow still Bears the name Habor and rises in
+2:30:11 Mount Messias some 50 miles from lasagna something like that
+2:30:18 all right I'll leave this for you can dig more aboard even here sometimes they put the C in front
+2:30:27 just like Hanan and Kanan see how they just throw C's in front of H's and K's and q's so you might see a CH you might
+2:30:36 see a k you might see a q the Habor is called the river gazelle
+2:30:47 C's and G's K's and G's C's and K's all the same all right so
+2:30:54 aboard okay a boar rather than kabar or Eber
+2:31:04 Oasis of khabar fell to the muhammadins in the 7th century and we're talking about
+2:31:11 you know 7th Century 700s kalelu Savannah Texas all right before that
+2:31:18 event the Jewish Army had been LED against the followers of Muhammad
+2:31:24 by two leaders Solomon and Hana the Nazi and the logs
+2:31:34 so Solomon Solomon and Hanan are fighting against the followers of Muhammad right
+2:31:42 Solomon and Hana are both the brothers of Exelon David VI
+2:31:49 solid mine and Hannah sons of Pastor John
+2:31:56 the sons of Preston are fighting against the followers of Muhammad that's why you can't Islam us today uh monocus
+2:32:05 it's a different frequency you try to make us follow and bow down to this Prophet Muhammad
+2:32:12 we are only bowing down to Hawaii and we are searching for King David who's our one Shepherd
+2:32:20 and Preston John's son's been at war against this hijack the Jewish Army plays such an importance
+2:32:28 on earlier followers of Islam it's rather extraordinary so let's skip Sign in
+2:32:34 ahead to page five yeah this is the part that kind of slipped in here on me last time
+2:32:44 we're gonna talk a little kabar the habar the word habar is a Biblical word
+2:32:51 that does not point to kabar but to the kabor river okay well it's all the same thing when
+2:32:59 we from and they connected it to the Euphrates again now here in the paragraph before it says
+2:33:06 in the 12th century Jews called kabar
+2:33:14 so were they called cabarca they're called Eber the Jews are called kabar because they
+2:33:22 are the Jews are called cabal because kabar
+2:33:31 in Arabic the bar is Arabic for the Hebrew Hebrew or Hebrews
+2:33:40 the Jews are called kabar because it is the Hebrew Hebrew why not
+2:33:47 so we are seeing this cryptic breakdown this cryptic this cryptic is the
+2:33:55 cyber which is the kyber which is the copper so they're getting cryptic they're getting cyber they're
+2:34:05 getting Cipher ciphera they're getting cavaria and keep pre all from the Hebrew
+2:34:15 Hebrew God for the this man
+2:34:22 let's talk some chronology and man for the man for the for the quadruple body bag
+2:34:30 not only are these Jews called Hebrews or Eber at their government government in Tama
+2:34:39 and were ruled by Hana and is not Anon
+2:34:47 the eggs a lark of what the brother of David
+2:34:55 axillar David Anan is the king of drum roll please
+2:35:06 except here they spell that Tama
+2:35:11 [Music]
+2:35:12 so yeah they spell it t-a-y-m-a-tama which is tahama mama
+2:35:20 it is to hammer ain't that something see that slipped
+2:35:28 right by me last time man slipped right by me last time so you telling me to Rabbi Hanan the
+2:35:37 Nazi Anan nanasi Hanan or anani
+2:35:45 is the king of Tahoma is the governor
+2:35:54 had their government in Tama and Tama is
+2:36:01 Tama the same to Hama where the lady Hammer Hannah where lady Hamlin's rocking up
+2:36:12 over here she's lady hammer or is it Lady Hannah of Babylon
+2:36:19 over here she's Lady Hannah clean of Tehama
+2:36:29 and her daughters you know all this is they all are carrying this to harm a title
+2:36:39 here they just say Babylon here is Tehama so it's all the same thing
+2:36:46 it's all the same thing mother of Solomon the first this time they say salima is also the king of
+2:36:55 Thomas Thomas right t-e-l-m-a-s and over here they spell the T
+2:37:03 a y m a Tama Talma Tama Tama so now to
+2:37:10 me that's the confirmation you know to make this certified connection that this David rubini situation is Sign in
+2:37:19 David rubini you know what I'm saying uh
+2:37:30 either the father or son you know a lot of times we deal with presses and David's you know you gotta really make that distinction Father and
+2:37:39 Son but at least you're right there and you're just talking about David rubini or rebound right
+2:37:46 Tahoma right Ain't That Dope so
+2:37:53 in the account about David robini by contemporary Jewish chronicleer is typical typically ignored
+2:38:02 it notes that rubini was from a distant country in India that's crazy like a far away land
+2:38:11 India Superior he was introduced as a Hebrew and brother of the king of Jews right
+2:38:18 because he would be you know as far as if he's the son of Preston if this is
+2:38:25 uh David rubini the second type of thing you know he's the brother of who Solomon he's the brother of who Hana
+2:38:34 so either they're calling him brother Solomon or Hana the latter would be The Heir Apparent to the promised land
+2:38:43 promised land or nothing Indians used to be a nickname for the
+2:38:50 disowned tribes of Abraham along the Red Sea so who would uh make it
+2:38:57 make this type of my career this type of dish ownership vibration
+2:39:05 oh we're talking ishmaelites we're talking Arabs or air proper
+2:39:12 air uh ishmaelites and Keturah khabar was part of the area of the
+2:39:19 Indians of disowned so who's going to diss um the seeds of Abraham try to
+2:39:26 Abraham when it comes to the promised land who's going to disown you anybody that wants the promised land is going to disown
+2:39:34 anybody that wants to promise land part of the area of the
+2:39:42 Indian sky during the reformer Martin Luther's time a book referred to the Emperor of
+2:39:50 Ethiopia as President John of the Indies a book referred to the Emperor of
+2:39:58 Ethiopia as President John of the Indy
+2:40:07 Emperor of Ethiopia
+2:40:09 [Music]
+2:40:11 or you're just talking about the you know Preston
+2:40:22 I'm just talking about President John no problem no problem
+2:40:30 we got you emperor of the Andes oppressor John right
+2:40:50 let's get it
+2:40:55 [Music]
+2:41:00 emperor of the Ethiopians and parado dead Los abyssinians this is the old name for Ethiopia
+2:41:09 emperor of the Ethiopians Prestige okay
+2:41:18 press the John of the Indies which one man
+2:41:29 which in the foreign
+2:41:43 [Music] Sign in
+2:41:54 yeah they looking for the Messiah thank you
+2:42:04 [Music]
+2:42:08 however rubini claimed himself to be a son of King or salima his elder brother
+2:42:17 Joseph sat on the throne in the wilderness of abort and rules over 30 myriads over the tribes of God and
+2:42:27 Reuben and the half tribe of Manasseh Gotti through body money Bang
+2:42:35 so they weren't just wearing the title because they are Reuben they weren't a title because they are ruling
+2:42:43 sitting on the throne over the tribes of GAD Reuben and Manassas
+2:42:52 Joseph's first born and another interesting hit is that this data rubini being the son of Solomon so
+2:43:01 you could also go like this watch watch me Solomon is a title
+2:43:08 this President John Roger here Roger is also a solely mind so to be a son of Solomon
+2:43:17 which salima right it's not just the okay well his son is Solomon so how could he be
+2:43:24 David's father would also be a solid Man Too so here he doesn't show you who the father
+2:43:32 of David is it just stops right there at Sonic Mod see man so you need you know multiple Witnesses here too it
+2:43:41 doesn't tell you who the father inside of this David is but we had another hard hit that went even further back and you
+2:43:49 found more Solomons and more Davies so this Presta is still a son of solely son
+2:43:57 of a salimon that came before him and it was another day before that I mean this is very rich history when we
+2:44:06 go back how does it compare biblically quite quite well but it opens up a lot
+2:44:13 more you know possibilities you know to put the story together to put the story together
+2:44:22 the message that forbidding leaders would have understood was that they were facing uh you could a you communical mix of
+2:44:31 biblical languages Reuben Joseph David come
+2:44:37 they want the Messiah reinstating the Sanhedrin was a precondition for a messiah to be
+2:44:46 accepted and for launching the conquest of the problem they they want the Promised Land
+2:44:54 they want to hijack the Messiah they want to hijacked you my knockout
+2:45:03 Caesar the president rubani had over 300 000 Warriors ready to throw the ottoman Turks out of Jerusalem who's the Turks
+2:45:12 it's the Moors right it's Moab in them right it's Psalms 83 Confederacy so we've been at War and this is where
+2:45:20 it matches up with Biblical timeline real well we'll get back in this let's go back for the Dismount we're
+2:45:27 gonna be covered some real Solid Ground here
+2:45:34 real solid crab oh love to the uh my aqua she said tahama
+2:45:42 ain't there to Hama uh California see I put it in tahama Utah
+2:45:48 came up are you talking California bro yeah so
+2:45:55 there is Tehama California's popping off and you know all that is Utah all that
+2:46:03 is June you know what I'm saying okay
+2:46:15 and we got some more documents and we can weave and thread our investigation through another time as well
+2:46:26 this is from the endell Bible dictionary by Philip Wesley Comfort just digging on a little bit of the ab or flow I bore Sign in
+2:46:35 keeber Eber flow
+2:46:37 [Music]
+2:46:39 around Hebrew word meaning Aram of the two
+2:46:48 rivers which reminds me of their round bomb right back to the rambam Moses Mama
+2:46:55 Nita's flow okay or the Amron flow Moses's father
+2:47:02 it refers to the area bounded by the upper Euphrates and the hubar or kivvera
+2:47:08 rivers or Heber Rivers it is sometimes translated Mesopotamia
+2:47:16 are we talking about soamerican the major city of that area was Iran where Tara and Abraham stopped and where Torah
+2:47:24 died a servant of Abraham turned to the same region to seek a wife for Abraham's son Isaac okay
+2:47:33 Isaac son Jacob also returned to Haron to see goodbye and you got a rhyme of Damascus one of
+2:47:41 the several City kingdoms in the land of amram they say Syria
+2:47:50 this kingdom was principle said it was Damascus was conquered by King David and King David
+2:47:57 putting in that word you got a rhyme uh zoba all right Syrian
+2:48:05 territory ruled in David's time my king had a desire whom David defeated
+2:48:13 you got King David putting in that word man so interesting it's a ball Rivers real Biblical and up all
+2:48:22 [Music]
+2:48:25 is cabal khabar is Eber
+2:48:31 is kieber copper cyber Cipher
+2:48:37 foreign we'll get back from the Cities of Gold
+2:48:46 one thou wow but you see me popping off so for the dead smile let's you know get it like
+2:48:53 it's the first time in this chronologies remember I told it Flamenco popular Notions that human civilization Dawn
+2:49:02 maybe six to ten thousand years ago flamenco's new chronology condenses this down to 1200 years ago by arguing the
+2:49:11 effects of civilization were artificially placed further Back In Time by shifts of roughly 333 years
+2:49:20 1053 years 1778 years the three shifts have been listed by for Manco that's roughly 330
+2:49:28 150 1500 these shifts are Illustrated here for manco's Global chronological diagram gcd
+
+## Chapter 18: True chronology and anomalies (2:49:37)
+2:49:37 biggest play play do you think it's play play so this is why you're fighting anani A9 and 200 A.D
+2:49:45 a nine over there and 12 hundreds and all that and then 1800s you're gonna find another hit you know Moses over
+2:49:54 here in the BC's Moses the black over here in 300s Moses mama need is popping up and whatever that is eight nine
+2:50:02 hundred one you know one thousand you know whatever that is you know it's just Moses Moses everywhere right to come say
+2:50:09 he's he's denying the tribes he's on his Moses flow too man so it's all happening man let's let's get it
+2:50:17 is chronologies are oh man oh man
+2:50:25 it's right quick right quick gotta get a piece of this back just right click this Indian history flow and really the
+2:50:32 golden fruit uh you know flow the golden tree remember we were talking about the Catalan map Sign in
+2:50:40 a couple drops of gold Apple eating so just cover this quick piece right here
+2:50:47 you know what kind of golden fruit is being held up on this Catalan Atlas 1375.
+2:50:55 you got all these cons holding up this golden fruit right and it's just Technologies according to that um
+2:51:03 Assassin's Creed movie you know they this this wasn't just something you eat this was technology had to do a free
+2:51:11 will and Consciousness and time travel and all that and Musa and Moses is the same name let's just put
+2:51:20 this aside for a minute this king is the richest and noblest rule in All Region right so most of Moses
+2:51:30 this is from
+2:51:31 [Music]
+2:51:35 the sacred text.com okay okay let's just get a piece of it here right
+2:51:42 quick oh yeah
+2:51:50 I wish I stop where should I stop my goodness oh my God
+2:52:00 okay okay I'm just gonna jump in right here
+2:52:12 let's read a little bit and get some chronology for the Dismount press the one away Allah
+2:52:20 get my water
+2:52:33 foreign
+2:52:37 [Music]
+2:52:44 let's go quickly oh yeah the tree of the golden fruit
+2:52:55 right the golden fruit
+2:53:05 of Hesperides grows on Mount Atlas the sky sustaining mountain in the country Beyond The North Wind where it is
+2:53:13 guarded by the Dragon
+2:53:15 [Music]
+2:53:16 later so the golden fruit is guarded by the Dragon some confusion seems to have been
+2:53:25 occasion as the position of Mount Atlas probably where Atlantis is you know
+2:53:35 since Atlas plural is Atlantis which was later understood to be in the
+2:53:42 West Bay the complication came about positively and consequence of the generally received opinion at the land of the
+2:53:50 depart it was westward with the sun set or paradise and yet on the world mountain and other accounts the mountain
+2:53:59 Paradise is northeast or even East but we know we're in the actual Far East a consequence probably of the westward
+2:54:07 migration of the peoples after the polar significance have been forgotten and the Tau move for instance the sun is said to
+2:54:15 be red in the East because of the Roses of Eden and to Glow at evening but Eve because of the fires of hell
+2:54:24 like Atlas the Indian Mount meru bore a tree paragida which perfumes the whole world with its
+2:54:32 blossoms in India is called jabu duipak the land of Myrtle Blooms from this tree which glows or grows at its Center its
+2:54:42 Earthly position was hidden among the Himalayas mountains of Heaven in Nevada it is the Heavenly Soma tree dropping nectar
+2:54:51 for the gods and the investor of the Persians the details are Amplified but the scene the world mountain of paradise
+2:54:58 and the tree are the same Obama Obama Obama Sign in
+2:55:08 Golden Flower that grows on the heights hawama that restores us that drives
+2:55:15 death afar there's also a companion tree and two birds were Roost on their branches these mythical Birds the two
+2:55:23 Eagles of the sky admiru and kamru are invoked as helpful Powers they Nestle on
+2:55:30 the tree of life and the heavens on the highest peak grows to Obama from the sea of heavenly Waters
+2:55:39 remember the hawama got the golden flowers right right from the sea of heavenly Waters
+2:55:46 grows the other tree Heavenly water that men sucks that primary water
+2:55:53 yourself take the wind in the classroom yourself to real for real
+2:56:00 which Bears all seeds when Ambrose sits on this tree the seeds fall down and kamu carries them away and they are
+2:56:07 rained down on the earth with showers so all Earthly trees as well as all the waters come to us from Central
+2:56:17 heaven where all life originated the more modern Persian summer of fear
+2:56:24 Ducey is the counterpart of the bird of the Tree of Life
+2:56:35 so the more we dig on this tree the more you know I'm saying maybe we
+2:56:43 could start digging on the fruit and the fruit is more than meets the eye the Japanese
+2:56:50 law there's a vast metal pine tree which grows in the north at the world center
+2:56:57 because the north is the center our Saxon forefathers told of emerald I am i r m i
+2:57:07 n s u l and ermin so the column of the sky the pole quote unquote and the
+2:57:14 double significance the golden apple tree right that's what we talking about the golden apple tree appears frequent
+2:57:22 and folk stories usually in connection with a visit to the other world
+2:57:29 whoa so this apple tree with the golden apples
+2:57:37 somehow connects to other worlds in the Bohemian story and the men's Tree
+2:57:47 Grows past the clouds right oh
+2:58:02 skipping down here he goes through a little door and a Golden Meadow there is a golden City with splendors un adorable
+2:58:10 to human eyes golden cities of gold right golden creatures leaped in the pasture and the fruit of the tree was
+2:58:18 all gold Hans believe he was in heaven and he stopped there others said he came down again to Earth and related this story
+2:58:27 Monday Tuesday and the rest occupied the planetaries fears the wall is the farmer
+2:58:36 man what does it mean
+2:58:44 the fruit of the tree was all gold the fruit of the tree was all go we're
+2:58:53 gonna get more on the uh vast Riches of gold talk a little more about cavera
+2:59:02 on the maps and the search for the cities of God oh
+2:59:11 yeah cover is all about the mythological mythical Cities of Gold the fabled
+2:59:18 the fabled areas that they were searching for snatching up the cars you know what I'm
+2:59:25 saying they thought they could just walk around here and start snatching up nagas
+2:59:33 and then turn them into operas the far away lands
+2:59:41 the imaginary Faraway lands and far-off knocks the cyvers the Kings the Queens Sign in
+2:59:51 you know she's an Indian Queen Indian king
+2:59:58 and we're just talking and disappear we're just talking India superior but
+3:00:05 not Killian Daniel son of David
+3:00:12 one of four ancient perfect mothers who died without sin and they got you all over the timelines
+3:00:21 Daniel Cole Daniel Combs on comb they got him all over the timeline
+3:00:30 but this is the brother of Solomon and the brother of Hana or Anya
+3:00:37 anonymity look at the timelines boss let's let's see how they dropped you in the 700s
+3:00:45 let's see how they dropped you in the 1200s let's see how they drive two and the two Rogers let's see how they dropped you all over the place
+3:00:54 right we're just talking about Daniel Ben Moses alcoon whoa
+3:01:03 here's Moses David has Daniel as a son and Moses has Daniel
+3:01:13 as a son come on man same con right same car
+3:01:22 let's go let's go man Anatoly for the Manco
+3:01:32 for the death smile I thought of this man
+3:01:42 let's pick it up right here we out of here boss we out of here babe press the one away
+3:01:50 always on time because the hijacking ain't never late yeah
+3:01:57 say it with me man for the mango how did they
+3:02:04 drop you off in history isn't a mystery
+3:02:14 girl I'll read as he goes let's go
+3:02:22 um this map contains tens of thousands of
+3:02:30 names several thousands of days information about a disturbance the main books of the original sources
+3:02:38 foreign
+3:03:01 [Music]
+3:03:28 foreign
+3:03:37 [Music]
+3:03:58 here we go
+3:04:10 history of the world at certain points then every era's detail was displayed on the top axis so he's using astrology
+3:04:17 he's breaking it down separating rather Phantoms and duplications and areas which had similarities were moved to be
+3:04:26 simultaneous on the same time scale to show how much overlap there is in the traditional chronology of the historical
+3:04:33 events of the Manco a sign each time interval a letter for example the era of the second Roman
+3:04:40 emperor empire was marked with the letter k the same letter was used to Mark its duplicates for medical and discovered
+3:04:49 other historical periods as well as the duplicates were identified by other letters for example C and P were also
+3:04:57 marked on the map so structure emerges that shows both the
+3:05:04 time axis and repetitions of historical events this map was named Global chronological map
+3:05:13 okay that is it shows what should be the true chronology of historic events it became Sign in
+3:05:23 apparent that in a traditional chronology there are three major timeshifts by approximately 300 years 1
+3:05:30 000 years and 1 800 years and lots of real historical events of the Middle Ages were copied on paper by medieval
+3:05:39 Chronicles and sent into the past how could this happen if the chronicles of the Middle Ages made unintentional
+3:05:47 mistakes yeah right foreign yeah right take the four ancient
+3:05:54 Chronicles they are all described the same events that occur for example in Europe in the 1400s by the authors of
+3:06:02 these Chronicles were living not only in different countries but even at different times they spoke and wrote in different languages and used a
+3:06:11 different calendar not surprisingly entailing of the same King City in battle of Monaco that's the
+3:06:19 important part you're going to see the same Anonymous David in the 1200s and they're going to throw them and call
+3:06:25 them anani in the 200s say Moses in the 5800s whatever 1200s whatever
+3:06:32 they're going to put them at they're gonna see another one in the BCS man 1800 years apart 1800 years apart you're
+3:06:40 gonna see a David popping up in 1200s and another David in the BC's and the 700 BCS or whatever 1800 years apart
+3:06:48 you're not connected with David because you think it's so long ago because they put them back 1800 years
+3:06:57 they did everything they could so you never connect with the president so you don't search for Hawaii ktc and seek
+3:07:04 David your Khan one Shepherd forever same key
+3:07:10 same battle with totally different names therefore when chroniclers in 15 to 1600s read these records They decided
+3:07:18 that they were talking about four very different eras and instead of putting these accounts simultaneously on the time axis they arranged him in sequence
+3:07:27 that is one after another and they dropped your ass off one place and they took the same King same story
+3:07:36 they threw it back in time and he dropped it off again and they dropped it off again and now
+3:07:44 you're in the BC's man one more time they took the story that they're really getting in 1500s and they drop it off
+3:07:54 and the 1100 so 1200 by not again and they keep dropping it back off in history they changed the names they
+3:08:02 changed the places they say it's in the Middle East they say it's in Africa they say it's an Ethiopia they say it's in
+3:08:09 India they say it's in China but it's the same King same story just a different place name and they
+3:08:18 switched the name of the title of the king and this is the game they play and we're putting it back together again and
+3:08:26 taking our time back from the BCS back to around the 1200s 1300s
+
+## Chapter 19: Historical duplication analysis (3:08:34)
+3:08:34 maybe even 1600s only with the help of mathematical statistics can we have a truly objective
+3:08:42 analysis of old text without them unfortunately it is impossible to construct a chronology therefore to us the current chronology was never truly
+3:08:51 established it was based on various objective methods hijack methods as long as the chronology did not use the
+3:08:58 methods of mathematics statistics and astronomy the field of History will be very subjective and have a very shaky
+3:09:05 Foundation Anatoly is in Russia and letting you know
+3:09:12 put back the real story he's using math
+3:09:20 he's using you know all these pinpoints of phantoms and pinpoints and duplications
+3:09:29 remember that job to parallel timelines in history Templar Urban read remember this drop Sign in
+3:09:37 let's get it from here cause we're about to get into some
+3:09:48 interesting stuff and I just want those that have not caught anything to catch two minutes of this let's go
+3:09:57 I'm at the Timeline so we're saying what happened and so-called Dark Ages what happens on Middle Ages what happened
+3:10:04 there are these pressure Giants popping up 300 years apart what happened when we say that this Babylonian Syrian captivity could have easily gone down in
+3:10:12 the 1200s at the book the book annual could easily been written in the 12th century what happened
+3:10:20 not just us going crazy God so these folks in Russia went through with the astronomy matching stuff up and
+3:10:27 they realized that these people literally started layering historical events Kings all on top of
+3:10:35 each other or dropping them off in the past 300 years apart 1 000 years pushing it back 1800 years
+3:10:44 pushing it back because it's the same king with a different name in a different place same day a couple of minutes because these people
+3:10:52 are researching this chronology Federal
+3:11:03 thanks guys what tomato does given a pair of duplicates what fermaker does who says well can we establish astronomically
+3:11:12 which one is valid so take for example uh thucydides Peloponnesian Wars there are three eclipses mentioned in the
+3:11:21 philippinesian wars they approve their described with great fullness is a lunar eclipse in anywhere solar eclipse and a
+3:11:28 number another amount of totality was and the whole deal of companies from these
+3:11:35 descriptions to be creators of modern chronology namely scoundaries try to uh astronomically solve the problem of
+3:11:44 those eclipses were not able to do it without leaving out some of the data provided by facilities who by the way says he was a personal witness events so
+3:11:52 the domain though is that it was making all three suppositions about this are the exact astronomical solutions for this Triad of eclipses and they turn it
+3:12:00 off and it turns out to be one in the 11th Century A.D and won the 12th century 18.
+3:12:07 no tornadoes quite regularly astronomical arguments to try to determine which is the principle of one
+3:12:15 and his conclusion and however crazy they sound is extraordinarily well argued is that the only legitimate history is the modern history from about
+3:12:24 300 odd and most of that by the way is from 900. so the only legitimate history
+3:12:31 according to this methodology and go get the true chronology series because we're going we went deep into that for hours
+3:12:38 into for the mango had a totally I after the 900s
+3:12:45 after the 900 after the 300s mostly after the 900 is when the legitimate history so when you
+3:12:53 talk about most of your legitimate with your calling history that's been taught to you
+3:13:00 happened after the 900s are we crazy to say hmm let's have an hypothesis here
+3:13:07 that all this just happened and just to disconnect us they pushed it back to the BCS and pushed it back to times that
+3:13:14 seemed so long ago and enjoy Israelite behind would not connect to the fact that your Israelite kingdom was just
+3:13:22 taken down recently down there in the last 200 years hmm
+3:13:32 Birdman handbra these people ain't just doing this for you they're trying to like really there's never been
+3:13:41 there's never been a true chronology that's actually been laid out there that everyone's been Sign in
+3:13:48 doing it for their own purpose whoever's been providing you with your time and your laws been doing it for their own benefit facts and once in a while you
+3:13:56 have independent cats come along and say look we need to stack this stuff up correctly of course it's The Minority Report
+3:14:05 report you have to you know surf the wave and say what your eyes man what jive's
+3:14:13 inside cause you're gonna know the truth is going to hit you inside okay don't think about it just feel it hear this
+3:14:20 again just feel the vibration just feel the bridge
+3:14:28 and this is the 108th installment the Preston investigation still surfing
+3:14:36 away when The Ether packs eat their bags
+3:14:44 digging on this map drop man they say China we say China
+3:14:52 [Music]
+3:15:01 they say China you say Cathy
+3:15:08 this is the great Khan of China may I see Florida
+3:15:18 I see Florida balls I see much gold but kind of got an article with no ice
+3:15:26 no no cap on Antarctica's chest bomb oh just Savages and devil so you know
+3:15:34 what that means more knockers and more dragons and they got a fire dragon up here
+3:15:43 in America right China Cafe
+3:15:49 here is batalomy's India full of gold riches and spices
+3:15:56 here's the island of capangu which song called Japan on this side of Florida
+3:16:06 wouldn't that be Cuba boss it's a pringle something like that
+3:16:14 or this becube will be either way they don't have it on the maps no more the real Japan the real Japan and again we're back in the year 1500.
+3:16:26 because this map of America this is a map of America and the way to China as
+3:16:33 men believed it to be which an old pilot showed to King Henry
+--- END OF TRANSCRIPT (PARTIAL — tail pending) ---
+3:16:41 man we got on Harry the Navigator out Pastor John it's the only reason for the Enterprise of him searching for anything
+3:16:48 he's looking for the Press he's looking for the Khan of China the Khan of Cafe see you in India and
+3:16:58 boss you in Florida India and China at the same damn time Florida India and China
+3:17:07 in the year 1500 Florida India and China bars
+3:17:19 I think you over there just chilling and Cafe searching for the Cubs
+3:17:26 we found these cons in India Superior they find they found this king and queen
+3:17:33 in India Superior they just want to call an imaginary far off land
+3:17:42 but they are conquered by Vasco they come and Vasco the gamers are known to be a
+3:17:51 Caucasian dog looking for Indy
+3:18:08 Oh Henry the Navigator gamma has everything to do with Henry to navigate and hearing the Navigator is searching
+3:18:17 for president in India
+3:18:26 Superior
+3:18:26 [Music]
+3:18:28 a half a surf and wave impressive John 108 one plus eight that means we back in the nine and either with the nine you're gonna
+3:18:36 spiral up or spiral down and choose up or not because every choice is a spiral
+3:18:45 the water my cars stay up suda chooser
+3:18:53 a loud one
+--- END OF TRANSCRIPT ---
