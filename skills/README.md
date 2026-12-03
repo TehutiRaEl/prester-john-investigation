@@ -1,12 +1,15 @@
 # Skills in this repo
 
 A skill is a **procedure to follow**, not a claim about the world. Following
-one does not make its content true. All 18 skills from the operator's
-workspace (`~/workspace/custom-skills/`) are in this repo, per Mac's order
-(2026-11-27): no skill or harness file is ever left sitting in the workspace.
-The workspace is staging; the repo is delivered. A 19th skill,
-`no-invented-rules/`, was added directly in the repo by the side chat the
-same day (it is not in `~/workspace/custom-skills/`).
+one does not make its content true. All 19 skills from the operator's
+workspace (`~/workspace/custom-skills/`) are in this repo, per the founder's
+order (2026-11-27): no skill or harness file is ever left sitting in the
+workspace. The workspace is staging; the repo is delivered. A 20th skill,
+`tedious-eye/`, was added 2026-11-27 on the founder's order, with the
+hybrid council fully applied to it so it invokes the Council each time it
+runs. (Correction 2026-11-27: the count is 19 skills in the workspace, not
+18 as an earlier version of this file and the Council deciphering said. The
+founder was called Mac before 2026-11-27; from that day he is Lord Ra L.)
 
 - **`absorption/`** — when Mac provides material, classify how it is to be
   absorbed, absorb it that way, and report the absorption. Filing without
@@ -69,6 +72,14 @@ same day (it is not in `~/workspace/custom-skills/`).
   workspace" is not "done." Created on Mac's order, 2026-11-27, after 17
   skills and the whole harness were found sitting in the workspace while
   the repo held zero of them.
+- **`tedious-eye/`** — prove the discipline is used and applied, not just
+  stored. The five watches (what is happening, what is being worked on,
+  what got left out, what is left in the workspace, what was hallucinated),
+  accountability with evidence for every "done", no assumption, and the
+  hallucination lobotomy — cut the invented claim, say what was cut and
+  why, replace it with the true state or [UNKNOWN]. The hybrid council is
+  fully applied to it and invoked every time it runs, with the six-part
+  output shape mandatory. Created 2026-11-27 on the founder's order.
 - **`verify-leads-before-outreach/`** — verify each lead live from public
   sources and score ADEQUATE / NOT ADEQUATE / INSUFFICIENT DATA before any
   outreach message is drafted. Created on Mac's order, 2026-11-26, after
@@ -81,3 +92,12 @@ same day (it is not in `~/workspace/custom-skills/`).
 The harness files live in `harness/` next to this directory
 (`HARNESS.md`, `STAGE.md`, `ledger.json`, `LEDGER.md`, `close_check.py`,
 `PROOF.md`). `STAGE.md` is set by Mac alone — read it, never write it.
+
+The Council lives in `council/` at the repo root (Charter v1.1, Spec v1.1,
+Tests, both reviews, both result records). The legal team lives in
+`legal-team/` at the repo root (README, all seven lenses, the founder's
+original prompt verbatim in `ORIGINAL_PROMPT.md`, the activation prompt in
+`ACTIVATION_PROMPT.md`). Both were applied into this repo on the founder's
+order, 2026-11-27: the Council governs the investigation work, and the
+legal team runs on any legal matter per its whole-team run order. Neither
+is a Council seat; the legal team stands on its own.

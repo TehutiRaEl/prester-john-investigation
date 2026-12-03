@@ -2,12 +2,1102 @@ n: 47
 title: khandrop 2019 | Prester John #46 | Moses (Anan) Maimonides, Sefer Ha-Mitzwot (The Book of Precepts)
 video_id: 2hEnSsOILrg
 url: https://www.youtube.com/watch?v=2hEnSsOILrg
-duration_seconds: 8553
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 8553 (2:22:33)
+published: 2019-08-27
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 5317
+likes_at_capture: 225
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-29 00:15-00:27 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 1006 (988 verified from the saved panel PDF + 18 from the live-panel tail read, 2026-11-29 03:10-03:15 PST; tail from a separate browser run, last segment not independently corroborated)
+first_segment: 0:02
+last_segment: 2:22:31
+fetched_date: 2026-11-29
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/047_2hEnSsOILrg.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 18 segments 2:20:26-2:22:31 from the live-panel tail read (browser run 2026-11-29 03:10-03:15 PST, measured; PDF from the 2026-11-29 00:15-00:27 PST run). Tail text verified against the PDF-verified overlap (from ~1:40:00): 4 overlap segments — 3 exact, 1 truncation (2:19:59, live read cut at panel width; PDF fuller). The PDF governs for the overlap region; the tail text is used ONLY for segments after the PDF cutoff. RESOLVES the 81s gap: the live panel runs continuously 2:20:19, 2:20:26, 2:20:37 — there is no gap. The 8 final-stretch segments match the old 047_tail_partial.json (2:21:40-2:22:31): all exact or truncations with this read fuller. Seam 2:20:19-2:20:26 (7s): no segment in the gap; not invented. Last segment NOT independently corroborated by a second browser run. UI-TOKEN STRIP: the PDF print's last segment ended '...the promised Sign in' — 'Sign in' is the page's sign-in button text, not caption text; the tail read corroborates the clean text (same class as the #31 'Create 9+' strip).
+- CAPTION GAPS (from the final file, timestamp jumps >20s, nothing invented): 59:57 -> 1:00:19 (22s), 1:09:00 -> 1:09:24 (24s), 1:09:54 -> 1:10:54 (60s), 1:11:02 -> 1:11:24 (22s), 1:11:24 -> 1:11:59 (35s), 1:14:31 -> 1:14:52 (21s), 1:30:22 -> 1:30:44 (22s), 1:39:52 -> 1:41:01 (69s); no segment in the PDF or the tail read at those points. The 1:41:01 segment exists in both tail reads (old partial + this run).
+- Skip-navigation repair 2026-11-29 (00:13 run): 1 merged segment split (51:44/51:52, precedent-only judgment call) + Chapter 16 heading restored (mangled into the 42:48 segment line; file had 34 chapter headings, now 35; time first-segment-derived 42:58 vs the report's 42:50).
+- CHAPTERS: 35, titles match the browser report 35/35; times are first-segment-derived and match the report's 'View all' panel-list times 10/35 (ch. 3, 9, 18, 19, 20, 21, 24, 25, 29, 30); the rest differ by 1-17s, all later than the panel-list time — the file uses the panel-derived times. DURATION: the player showed 2:22:32 vs the playlist's 2:22:33 (1s difference, the usual rounding). PUBLISHED/VIEWS/LIKES: published 2019-08-27; at tail capture 5,318 views, 225 likes (PDF-run header recorded 5,317 views — 1 view of drift between runs).
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
+- The browser task quoted no segment count (the panel displays none); its first segment (0:02) and last segment (2:22:31 'created') match this file. The panel print renders only part of the transcript (to 2:20:19), so the tail was captured separately as verbatim text. Counts above are from the PDF + tail.
+
+
+## Chapter 1: The symbolism of Christ (0:02)
+0:02 we on a war path it's a frequency
+0:10 War welcome back the pressor John investigation installment number
+0:19 46 we on the war path man let's
+0:28 go
+0:45 however diverse diverse their Original Stories of the various devotional
+0:51 images of their lord right of esque pulis we're talking black Christ we're talking the OG we're talking the image
+0:59 they first gave you before he turned into the iconic classed version of white Christ we just have this symbol and the
+1:08 whole time you just like why is the pope and all these people got these black figures up you know these black madas
+1:15 and in these black situations man we're talking about we're talking about the
+1:25 symbol they're venerating a symbol because to them the symbol only refers
+1:33 to their Conquest but
+1:43 who is this symbol actual reflection of who who came first the
+1:51 symbol or that what of what it symbolizes the symbol or that which is
+1:57 symbolizes let's go CU they're talking about the black skin color with with most attributing it to Sign in
+
+## Chapter 2: Crucifixion and identity (2:06)
+2:06 the miraculous transformation occasion by Divine will so this is the color of the
+2:13 Gods
+2:16 [Applause]
+2:18 okay okay our Research indicates that the majority of the acts of the miraculous
+2:25 Revelation attributed to the black Christ convey a clear sense of indigenous
+2:34 identity what came first the black Christ or the indigenous
+2:45 identity the majority of the acts of Miracles
+2:51 Revelation attributed to this cistus this
+2:58 isus convey a clear sense of indigenous identity based on our analysis the
+3:07 figures symbolizes the what condition and fate of the indigenous
+3:15 population so when you're reading about feet of bronze hair of wool yeah that's you my
+3:23 Naga that sounds like an indigenous population hair of wool feet bronze
+3:30 but you're only talking about a symbol this suppressed and multiethnic
+3:41 people who can only find in the martyred Christ find Hope in the Marty Christ because just like them he was
+3:50 persecuted by his enemies who cosigned him to the
+3:58 cross now was he nailed to a cross or was he
+4:06 hung on a tree nailed to a cross or hung on a
+4:16 tree cuz this is a symbol of something do you have a lot of uh images of your people being nailed to crosses or are
+4:24 there lots of images of nagas all over the place being hung on trees
+
+## Chapter 3: Hanging on the tree (4:31)
+4:31 yeah man I'm saying hung on trees man back in the book medieval history of
+4:38 the Israelites remember this book cost $999 on Amazon you can holl at me for it if you want to copy you know what I mean
+4:47 hit me up music 432d drop.com 999 a whole thousand a whole, just to
+4:55 read this drop right here and there's a lot more we going to be
+5:01 getting out of this so just fall back man page
+5:09 381 remember this book is by Robert Grisham if one is to say that a modern
+5:18 Christian say to a modern Christian that Jesus Christ was hung to a
+5:24 tree in a direct sense and not crucified on a cross he will hurt he will be hurt to the
+5:32 depths of his soul and naturally he would not agree with it although he certainly is acquainted with the opinion of Apostles
+5:40 Peter and Paul here is what Peter said to the high priest of the Sanhedrin the god of our fathers raised
+5:48 Jesus whom you killed by hanging him on a
+5:58 tree cosign to a cross well it's hard to
+6:10 imagine our ancestors being pierced with nails to a cross although much more you Sign in
+6:17 know what I'm saying um morbid actions were taken against our people even than that
+6:24 but what we do have is a symbol all throughout the KK K
+6:32 and all this stuff right is us being hung on trees hung on trees hung on trees we got the Salem Witch Hunt the
+6:40 Jerusalem Witch Hunt where they're just finding us saying oh you don't worship our black
+6:46 Christ you don't worship Zeus man you must be a witch oh why you got them stones on you must be a witch right and
+6:55 they're hanging you and burning you at a steak and hanging you on a tree all of this is crucifixion but specifically we're
+
+## Chapter 4: The indigenous holocaust (7:05)
+7:05 saying this this symbol right here that represents the condition and the fate of
+7:12 the indigenous people letting you know that the fate of the indigenous had to predate the symbol
+7:20 KH before you can have a black Christ you must have had a black suffering you must have had a black
+7:28 Holocaust and the Maran Holocaust of the indigenous
+7:35 population to create a symbol or or a what the crucifixion therefore should be
+7:44 understood as a reflection to get the
+7:51 reflection first there had to be the action of the crucifixion of the invasion the what the Invasion The
+8:00 Invasion or the Spanish conquest or the British conquest or the English conquest or the hijack conquest or the more on
+8:08 more Conquest the crucifixion therefore should be understood as a reflection and
+8:16 christianized reification of the drama what drama of the Spanish conquest
+8:24 or the invasion of the Negro right here in America by in ating the Negro right here
+8:30 in America you then turn around and create a symbol of our suffering of our crucifixtion because to be crucified is
+8:39 to be afflicted is to be wounded you turn around and you attribute this symbol this black Christ
+8:50 symbol to the suffering and now we have a brand new indigenous identity we can only identify
+8:58 ourselves in this
+9:03 [Music]
+9:08 symbol meditate
+9:23 on the Lord's Resurrection offers to the indigenous people all right so the hijack offers to
+
+## Chapter 5: Symbolic resistance (9:31)
+9:31 the indigenous people a symbolic space of resistance symbolically you're
+9:39 resisting symbolically you're protesting right you're protesting oh you're praying to this
+9:47 black Christ in the name of black Christ you're praying to the Creator symbolically because you're still
+9:55 praying through yahawashi right black Christ giving him your power CU he's the
+10:03 [Music]
+10:08 son we've been pierced as a people our ancestors have been pierced over and over
+10:17 again so one example of a piercing does not give any credibility to these God
+10:26 spells advocating an image that is only a Sign in
+10:34 reflection of your indigenous identity so now it offers a symbolic
+10:42 space of resistance a symbolic space of Liberation because you don't want freedom man you just want to
+10:50 March you want to talk about it you want to vote on it you want to have a vote about it you want to vote
+10:58 about it you don't want actual Liberation you want symbolic Liberation oh Lord come help
+11:08 us oh black Christ but this is an inversion of
+11:17 you how crafty right the original sin critism syncretism
+11:27 syncronizing the attempted Fusion of the image graven
+11:36 images it's Fusion of symbols from preh
+11:43 hijack to hijack preh hyack prehispanic Mesoamerican with the Christian
+11:52 imageries eventually linked to commercial agents who broadcast the image losing meaning when confronted
+12:00 with the ethnic blending the
+12:06 hijack but first indigenous people my Naga first indigenous
+12:15 peoples symbolically reappropriated that means that you
+12:22 started applying it to your psyche your Cipher your family Cipher you reapo you
+12:29 found a place for who indigenous people my
+12:36 Naga now we can't rip black Christ away from you my indigenous brother because you have symbolically reappropriated the
+12:46 image making black Christ your own black Christ who was pierced and
+12:55 cosigned him to a cross now think about it
+
+## Chapter 6: Historical reflection (13:04)
+13:04 why why wouldn't they give you an image of JC being hung hung on a
+13:17 tree why wouldn't they give you an image of this Negro being hung on a tree why isn't that the uh mascot you know they
+13:26 love to use us as mascots right the Browns and the IND Indians and the Redskins why isn't that a mascot of Christianity a black man being hung from
+13:34 a tree oh no that's that's too real then they'll know it's all about them and we're really mocking them as a symbol
+13:43 let's use the word Pierce let's use let's use the word cross let's say he was pierced and then
+13:53 nailed to a cross not one time you're going to go no Christian church and they're going to
+14:00 say oh our blessed savior was hung on a tree they're going to be like what so was my uncle so was my auntie so
+14:08 is my son so is my daughter so is my husband so is my wife so is my
+14:15 priest my Kings my Queens we were all hung on
+14:24 trees we were all hung on trees
+14:29 [Music]
+14:36 symbolized this black Christ symbolized the condition and fate of the indigenous population as suppressed and exploited
+14:43 multiethnic people who can only find Hope in the martyred Christ because just
+14:50 like them we were all hung on trees he was persecuted by his enemies
+14:57 and hung on a tree just like you my n why did they got to switch it up Sign in
+15:05 because just like you my n is showing that this is a symbol a what a
+
+## Chapter 7: Biblical interpretations (15:12)
+15:12 reflection we DOD the reflections when we search for pressor John we search in between the
+15:20 timelines King David the priesthood the Covenant oh you thought the most High's
+15:27 Covenant with David is over then why must you link that reflection to David why must he be a son
+15:35 of David when he is an Immaculate Conception he's son of no one oh but
+15:45 God well if he's God's son then he should just be Son of God why is he still called son of
+15:51 David you still got to link him with reality this reflect
+15:59 was not nailed to a cross this reflection was hung on a
+16:08 tree just like you and me and the reason why we dig on it is because you know especially in the Press
+16:16 of John investigation we've been digging on this because we got to dodge all hijacks simple and
+16:23 put simply put man we got to dodge all hijacks a hijack is something that that takes your energy that disrupts your
+16:33 flow you can't care about you know I'm saying overstanding the frequency of David when
+16:41 you're stuck when you're being hijacked when you're flow as being you know what I'm saying redirected to a
+16:49 reflection and you got to you don't have enough heart to give the reflection and David not when you've made that
+16:57 reflection you're safe the god of our fathers raised Jesus whom
+17:09 you killed by hanging him on a tree acts 5 you dig on it and we are witnesses to
+17:16 all that he did both in the country of the Jews and in Jerusalem they put him to death by hanging him on a tree acts
+17:23 10 dig on it he himself bore our sins uhoh dig on that
+17:31 Ezekiel because I'm pretty sure Ezekiel had to Bear the sins of Israel for 430 days straight
+17:44 bound he was exposed to death he didn't
+17:54 die he himself bore our sins in his body all on the tree first Peter 2 dig on it
+18:04 the Apostle Paul confirms and when they had fulfilled all that was written of him they took him down from the tree and
+18:12 laid him in the Tomb dig on it acts 13:29 one
+
+## Chapter 8: Breaking the religious spell (18:19)
+18:19 more Galatians 3 okay 13 black Christ redeemed us from the
+18:26 curse of the law now we're cursed not a laws the curse having become a curse for us for it is written cursed be everyone
+18:35 who hangs on a tree I guess we're all cursed cuz we hanging
+18:43 now today it is acceptable to think that the Expressions crucified on the cross and hung on a tree are equivalents in as
+18:51 much as the cross was wooden that's what they oh it's just a wooden thing then just say tree then then just say tree it
+18:58 says it times in your face in the New
+19:04 Testament but even if one is to admit that the cross and the tree are one and the same then crucify and hung are
+19:12 different things all all the same was he hung was he
+19:21 crucified but we know that crucified means you're Afflicted so sure you see what I'm saying you see the Sign in
+19:28 fork tongue you see the spell you see the
+19:35 spell and our opinion hung on a tree is evidence of the fact that the method of
+19:42 killing black Christ in the representations of the first editor of the Bible was by no
+19:51 means what we know according to the canonical text of the scripture oh boy
+19:58 oh so just know hung on a tree means hung on a tree
+20:06 and it's repeated over and over again hung on a tree put him to death by hanging him on a tree took him down from
+20:13 the tree everybody that hangs on his tree is a curse having become a curse for
+20:21 us cuz he's hanging on a tree consign him to a cross no
+20:30 man you're stuck with this image you're stuck with this Inception because it symbolizes you your crucifixion because
+20:39 you were hung on a tree so first you got to dodge the
+20:47 hijack then you got to know man we on a war
+20:55 path let's go
+
+## Chapter 9: The legacy of Moses (21:02)
+21:02 because at the end of the day we just talking
+21:06 [Music]
+21:13 Moshe we just talking Moshe now what Moshe is this let's dig
+21:20 on it Moses my manes remember how it got real specific on us but let's
+21:28 get a peace how do we go from this black Christ symbolic of the
+21:37 indigenous people to the actual indigenous King King
+21:45 [Music]
+21:47 David to the connection to Moshe we'll talk to the Templar man make
+21:55 sure you subscribe to the Templar and make sure you get the drop from natural by law man we definitely want to do a feature on that you know hopefully we
+22:03 have time today for it that'll be dope the Bro went live man dropped an incredible drop on on anon on on uh pre
+22:13 John of Appalachia man which is just bringing us on home to the promised land Cities of
+22:22 Gold hold on man hold on man hold on man we on a war path man we
+22:30 on a war path man we on a war path let's go
+22:44 alleo we good we good oh we good oh we good we
+22:51 good we on a war so who's Moses my manes born March 30th
+23:01 1135 they say in Cordoba Spain December 13 1204 is his death in
+23:10 Egypt Moses is in Egypt over there Moses is in Egypt over here we're talking Reflections let's
+23:19 go Moses mes was the foremost intellectual figure of medieval
+
+## Chapter 10: Intellectual foundations (23:27)
+23:27 Jerusalem or we just reading out of the medieval
+23:38 history or medieval Empire of the Israelites by Robert Gish why does this book cost $999 on Amazon brand Sign in
+23:47 new cuz you're digging on the so-called Middle Ages Medieval ages Dark Ages these 1200s right and everything around
+23:56 it 900s all the way to 12 1200s remember the the scalari and bavius hijack right so most of your real history is coming
+24:04 after the 900s according to anat for the Manco which we got last time get 45 we in
+24:16 46 so we're talking about an hour you know you know based on our
+24:25 Recon that most of your real history man it's going to be found right there between 900 and you know 12
+24:35 1300 maybe you know even closer to that up to 14500 but that's where the real history is going to be taking place at
+24:43 and anat for the Mano the Russian chronograph is doing a great job digging on it man please Recon he has Chronicle after Chronicle he has a whole series of
+24:52 Chronicles breaking this down and they're huge like huge books man so there's a lot of Recon in it we
+25:00 just been dabbing in it but there's a lot of Recon in it finding the Phantoms and the duplicates and the wi the
+25:10 reflections black cries hung on a tree black cries hung on a tree just like you and
+25:20 me so this Moses is the foremost intellectual figure stop man
+25:30 if he's the foremost intellectual figure how come you never heard of this particular
+25:38 Moses guess we just never dug our medieval Jerusalem or Judaism or Judah in the in the medieval times Judah in
+25:47 the Dark Ages right because that's the real spill you know Israelite golden days you're talking about you're talking
+25:55 about the best in 10 you're talking about prestor John but it wasn't in the BCS and it
+26:04 wasn't that long ago man and they just cleared it out by clearing you out and now you're just getting back in
+26:13 order his first work major work begun at the age of 23 and he completed 10 years
+26:19 later was a commentary on the mission a collected Jewish oral laws the collected
+26:26 Jewish oral laws a Monumental code of Jewish law followed in Hebrew the guide
+26:34 for the perplexed in Arabic and numerous other works many of
+
+## Chapter 11: Life in medieval times (26:41)
+26:41 the major major importance major importantance all right so Moses is
+26:48 writing the code he's writing the law all right he will probably say nah you know I'm just you know being inspired to
+26:57 translate the law I'm not actually writing it you know what I mean he's I'm sure he would say he was divinely
+27:04 inspired just like Moshe when he gave the law when he gave the tablets he said I'm divinely inspired I didn't really
+27:11 write this stuff his contributions remember his major importance all right in religion
+27:18 philosophy medicine have influenc Jewish non-jewish Scholars Alik my manes Moses was born into a distinguished family the
+27:27 young Moses studied under his learned father
+27:36 my and other Masters at an early age astonished his teachers by his remarkable death and
+27:44 versatility don't this sound like Jesus don't this sound like you know
+27:52 Moses remarkable he's having conversations with the Pharisees
+27:59 before Moses reached his 13th birthday remember that 12-y old Jesus conversation with all right his peaceful
+28:06 world world was suddenly disturbed by ravages of war and persecution as a part of Islamic Spain Sign in
+28:14 Cordova had accorded its citizens full religious freedom but now the Islamic
+28:22 Mediterranean world was shaken by all mahad mahad who captured Cordova in
+28:30 1148 sounds like more on more war sounds like Angus Khan Prest John
+28:40 too all right leaving the Jewish Community face with the G alternative of submitting to Islam so Israel had to
+28:47 submit to Islam or leave the city now it's just more Sciences we're
+28:55 all moreish we're all moreish yeah there was real Islamic moish war going on with
+29:02 the Hebrews in the medieval times we're talking the 12th century right
+29:09 now leaving the Israelites with the Grim alternative of submitting to the muhammadans or the mo
+29:18 Moab let's go the myons temporized by practicing their
+29:26 Judaism or practicing their Israelite faith in the privacy of their homes they had to hide the fact that they kept
+29:35 Shabbat they had to hide the fact that they worship the Creator only while disguising their ways in public as far
+29:41 as possible to appear like look at that they cut us off but it's all good let's pick it up from here Moses took advantage of his medical
+29:50 studies and became a practiceing physician all right so we're learning about this
+29:57 Moshe his Fame and physical physic his Fame as a physician spread rapidly and he soon became the court physician to
+30:05 the suan saladine so now Moses was you know he was uh taken in by the high the high
+
+## Chapter 12: Defining the law (30:14)
+30:14 court right just like just like the story of Moses all right he also continued a private practice and lecture before his fellow physicians at state
+30:23 hospital at the same time he became the leading member of the Jewish Community all right of Israel teaching in public
+30:31 and helping his people with various personal and communal problems myad
+30:38 Moses married late in life and was the father of a son Abraham who was to make his Mark and his
+30:47 own right in the world of Jewish scholarship Abraham made his own Mark
+30:54 let's go hey just empty your cups right quick now let's talk about his works the
+31:02 writings of mamani's were of Moses all Moshe were numerous and Vari his earliest work composed in Arabic at the
+31:09 age of 16 was the Mel ha higan treaties of logical terminology a study of
+31:17 various technical terms that were employed in logic and metaphysics another of his early Works was in Arabic
+31:25 also in Arabic was the essay on the calendar Hebrew title
+31:32 mahara so you know they say Moses you know had all this wisdom he he had all these he came up in Egypt had all these
+31:39 Sciences so this is something that is not far-fetched the first of Moses's major work begun at the age of 23 is
+31:48 commentary of the mission katab Al saraj also written in Arabic the mishna is a
+31:55 compendium of decisions in Je Jewish law that dates from earliest times to the 3r century all
+32:04 right so we got real sciencey one of his essays summarizes the teachings of Judaism in a Creed of
+32:13 13 articles of Faith 13 I guess this is what the cover might look like I said that look like a
+32:21 brother right there Sign in
+32:29 now here's the part man that starts to really uh Shine the Light on the reflection he completed the
+32:37 commentary on the Mna at the age of 33 after which he began his magnum opus the
+32:43 code of law the code of Hebrew law at the age of
+32:51 33 he's writing the law on which he also labored for 10 years
+33:00 bearing the name mishna Torah the Torah review so he writes the law of the
+33:09 Torah reviewing the Torah reviewing the law right written in a lucid Hebrew
+33:16 style so these are clearly Hebrews all right we're talking about in the so-called Medieval Times which is why
+33:25 this book medieval history or medieval Empire of the Israelites cost $1,000 nobody want you digging on this 1200s
+33:34 Hebrew situation when you know they look just like you and it just happened wouldn't that wake you up faster than
+
+## Chapter 13: The code of precepts (33:42)
+33:42 thinking it's in the BCS that's why we're digging on it we're breaking the spell you're under a spell you think this happened so long ago this can't be
+33:51 right I'll accept the hijacks uh re revision revision or
+33:59 symbolism I'll accept the hijacks reflection reflection their black Christ their reflection I'll put my energy in
+34:07 this I'm not going to do the digging I'm not going to go deeper cuz here he wrote the
+34:14 Torah the mission of Torah and written in a lucid Hebrew code
+34:21 style the code offers a brilliant system system of
+34:28 iation of all Hebrew law and Doctrine I'm just breaking through the
+34:35 hijack so this code this code this law was a brilliant systematization
+34:44 systematization of all Hebrew law man and Doctrine he wrote two other works in
+34:51 Hebrew law the sephr hitz W book of precepts which is is a what a digest of
+34:59 law for the less sophisticated reader so this is pretty much like a you know you call it a dumb down if you want to but a
+35:07 real basic a basic digestive law so he wrote one you know that was for the real real
+35:15 learned the real real learn tried and then he wrote a basic one called The Book of precepts or the sephr
+35:23 H mitw which is a digest of law for the less sophisticated read it written in Arabic and the hill K
+35:32 ha yashu yah Rami law of Jerusalem a digest of the
+35:39 laws of the Palestinian T TAMU written in Hebrew so he's writing them in Hebrew and he's writing it in Arabic clearly
+35:48 our people must have know both remember Columbus brought a Hebrew interpreter to come meet you named Louis Torres who was
+35:54 fluent in both Hebrew and Arabic then it goes into his next major
+36:02 work but hold up so he wrote the law this Moses wrote the
+36:10 law and this Torah all right and then he
+36:20 wrote this sephera mitz wo book of precepts that's what we got in last time
+36:28 you know if you're surfing the wave you already know now that was 1200s right they say this Moses
+36:41 here died in 124 so he was really rocking heavy around the 1100s mid Sign in
+36:48 1100s you got the pressor John Letter 1165 we already know that so both of these pressers both of both of these
+
+## Chapter 14: Uncovering hidden timelines (36:57)
+36:57 pressor John is is King of Kings emperor of the three
+37:04 Indians what's the chances that this Moses is rocking at the same time as this pressor John and they don't know each
+37:12 other we put this together a minute ago man again love to the Templar we've been digging on the fact that this David and Moses seem to start overlapping when you
+37:20 dig you know uh in between the lines in between the timelines and and that David is a
+37:28 function right so Moses is a David it's the function of keeping the hijack in check of keeping the flow the the water
+37:38 flowing you know what I mean it's a function this DWI is a function so Moses is a dwe
+37:47 entitle the foremost intellectual figure when you talk about the Israelites
+37:56 right but instead of the 1100s we got this an non Ben
+38:05 David founder of the Anon nightes we're going to dig on that today anti rabinal so they're against
+38:14 the
+38:23 what in 770 770 anom David wrote the code of his order called the sephr hit
+38:32 wo book of precepts and we said whoo that's the same book Moses wrote in
+38:40 the 1100s they said at the age of
+38:50 33 that's around the 1160s so about 1170 that's 400e time time shift
+39:01 man so they dropped him off here they dropped him off in the
+39:09 BC's and now we're connecting the same Anam and David who wrote the same definitive code of order the sephr hab
+39:16 mitw book of precepts wrote the same book of precepts as
+39:26 Moses
+39:27 [Music]
+39:33 [Music]
+39:40 hijack City hijack City here we go wrote the same book of precepts right the book of precepts
+39:48 sephr hitw you look it up you dig on tell me I'm live
+39:56 man or do we have a clear uh a straight up
+
+## Chapter 15: Rejecting the hijack (40:02)
+40:02 dead hit body bag right here of the timelines being shifted and even more importantly that the Anan B David is
+40:12 Moses my manes in other words David is Moses I
+40:22 mean we're just surfing that way that David is Moshe
+40:32 he wrote two other works in Jewish law the sephr hit W book of
+40:41 precepts Anan wrote the code of his order the sephr hit W book of
+40:51 precepts its unifying principle is his rejection of the T move and of rabate it
+40:58 rejects all of the hijack which base its Authority on the tmu is rabate only the
+41:05 Bible is held to be valid only the Bible is held to be Sign in
+41:21 valid you see they were not uh they were not allowing
+41:30 you to you know even read your Torah at that time I mean they were for these Jews going into Judaism they couldn't
+41:38 read the Bible they had to be you know strict with this T Mo
+41:48 situation that's why they had to reject it the
+41:56 T cuz what happened we're talking about religious
+42:04 freedom 11:48 leaving the Jewish Community face with the Grim alternative of submitting to Islam or leaving the
+42:22 city we want to dig on these other works of this Moses M and eyes man because clearly again at
+42:31 33 he's rocking this Mission the Torah and here comes to sephr h m wo that they say was written in 770 with
+42:40 a nine writing this code which is also called The sephr mitw Book of
+42:48 precepts coincidence we just talking about the Cara the Cara Kat the Cara Kat
+## Chapter 16: Cartography and history (42:58)
+42:58 oh come on
+43:00 [Music]
+43:14 man oh oh y'all want to play play y'all want to play
+43:23 play we just talking to car TI man stop playing the Cara
+43:33 [Music]
+43:34 Kai k k oh thank you thank you for just giving
+43:42 us an Alle you China yeah why is China called
+43:51 CA why is China call Kath obviously we got the maps we got Kath stay on it right China Mexico all
+44:00 that China where Mexico is and now we have this hard hit with China is Kate
+44:07 why is China called Kate k
+44:14 Kayo we still got our map
+44:26 up they making me work
+44:36 man they making me work man but I'mma work for it man for y'all
+44:42 I'mma work for it I'mma work for it
+44:48 man why is China called K it's a simple question
+44:57 oh it's a simple simple question L China
+45:06 cateo Kath China India Superior
+45:13 Mexico why is China call Kate when we're just talking about catai see how they spell it c a t
+45:21 why Kat K Kat
+
+## Chapter 17: The legend of Prester John (45:28)
+45:28 Kai here you have the Cara katai right pressor John katai or Katan or Cara Kai
+45:38 Kai is kath is kateo is
+45:53 [Music] Sign in
+45:55 K out of the book searches for an imaginary Kingdom the letter of PR John I don't think we
+46:04 ever dug on this one I don't think we ever dug on this one make sure our book mark it
+46:15 man this Con I never seen KH spelled with the k o n I seen C an obviously the
+46:21 kha N or k a n but KO n all right I'm just Bell flopping it's also k k a all
+46:31 the same as KH now you got Cara K 1098 right so we're still talking about
+46:40 the what 11th century 12th century same as when Moses was supposed to be rocking
+46:46 you know writing a law just like a n and David you got 1098 there was not yet a
+46:53 division into Cara or Katan and Cara katai the 13th century author is
+47:00 modernizing these Cara these katai or Cara katai lived in certain Hills through which I pass he went by
+47:09 one of these three passes between the Western and internal part of the middle Asia between
+47:17 alai and the tyan Shan and in a valley between these mountains lived a certain
+47:25 nestorian pastor nestorian Pastor all right nestorian
+47:32 Pastor Old King renowned for wise counsel atmology a powerful man holding sway
+47:41 over the people called n nonon now before they said he was killed by the non but he was holding sway over
+47:51 people called name and belong to the nestorian and Christians all right we're just talking
+47:59 about net store right one more game man make sure you get these links cuz they be disappearing
+48:06 y'all you know they gonna make me work for it and I'm working I'mma work with y'all for it man let's
+48:13 go with my Nest dve yeah they crashed a bunch of my tabs so you know it's all good you know I'm
+48:22 finding them as I go you know how it is when you got 70 something Tabs
+48:30 up you know you just can't let him go it's just too much drop it's too much drop especially when you just talking Nester
+48:38 man we just talking Nester man name for Old King renowned for wise
+48:46 counts got it got it got it got it got it that's the face you got right now ah
+48:55 got it body bag Old King Renown for what Renown for wisdom wisdom wisdom wisdom Old King
+49:03 Renown for wisdom so when they call him a n story
+49:14 and they're just saying Old King renowned for wisdom or connected to these wise Kings this powerful man connected to
+49:21 wisdom the region of K Katan geran yashi which we got to get back into man hold so much drop right
+49:30 there on the death of Khan KH all right the nestorian proclaimed himself a king
+49:37 and the nestorians called him King John we're just talking car Kai and
+
+## Chapter 18: Revisiting the code (49:45)
+49:45 we're just belly flopping I never heard of this book before and all praise to why a new prent John book too to uh explore which is so great about our
+49:54 investigation because we're in we're in the 46 part or installment of the series that's almost a thou almost a 100
+50:04 hours of published Recon on press John plus much much more that we've done in between and of course we do it all every
+50:11 week on the on the 432 the dver radio app make sure you download it and you got it because we talk pressor John
+50:18 every Monday 10 o'clock Pacific so I don't care about what number or part we're on just know we've been digging on it and Sign in we just now found a new resource
+50:26 that's how deep this investigation is that's how much water is in it and make sure you subscribe to natur by law because he's doing pertinent Recon on
+50:35 anen and Appalachia I'm talking Cara Kat let's go
+50:42 back qqqq katat K
+50:50 China China China all right
+51:10 so let's put it all together let's start putting it all
+51:20 together sephr High mitw book of precepts sephra High missw book of
+51:26 precepts 77 an non B David then you got 1100s mid 1100 so
+51:35 specifically since he wrote it at age of 33 we could just go to the date they say he was born 11:35 we got what
+51:44 1168 all right 1168 is damn near 1170 here you got 770 a non B
+51:52 David or
+51:57 [Music]
+52:05 Moses
+
+## Chapter 19: Architecture and Jerusalem (52:19)
+52:19 okay so we talk this car or Carolinas North Carolina South Carolina
+52:27 car and these K or these cathar now we got to dig on the cathar because they was also rolled up
+52:36 on around the same time they said that they were just obliterated these cathar these cathars these C these
+52:45 carus all this dealing with King John or who they call prer prester prester
+52:54 John oh it's getting good it's getting good hold up hold up hold up it's getting good before we even go
+53:02 there let's go back to Middle medieval history of the
+53:11 Israelites let's go to page 235
+53:15 [Music]
+53:25 man
+53:28 [Music]
+53:29 Phantoms and
+53:49 duplicates now you know I'll start here this is interesting man we just talked about Anon and Aron and getting love the natural by law man great great Recon man
+53:58 great live presentation bro uh it says the Bible all right
+54:05 so this is Deuteronomy 2 go over the Brook on which we know we're talking Aron
+54:14 Arnon or Anan right so you know when you dig on these scripts these things start popping out man these things start
+54:22 coming to life what you're talking about you're talking about the straight Aron the straight of anon or you're talking
+54:29 about the brook of the mar Anan and the mar Anan is the
+54:36 Amazon so either you're having reference to an Amazon River all right or Mar Anan
+54:44 River or you're talking about the bearing stray this is you know making it come to life right in front of your face
+54:50 ball man let's keep going Sign in
+
+## Chapter 20: Phantoms and duplicates (55:07)
+55:07 oh yeah oh
+55:17 yeah so much dropp in this book man so much
+55:25 try you might see something I'm missing man
+55:32 you know go say man Drop about you go check that out very interesting as well because
+55:39 we're comparing David right an and David with Moses they're going to compare Solomon with Moses and this is an interesting
+55:47 thing out the medieval Empire the Israelites it says Solomon is a great lawm maker and
+55:54 Sage quote so that's Solomon's wisdom surpassed the wisdom of all the
+56:02 people of the East and all the wisdom of Egypt mitzraim sounds like
+56:09 who for he was wiser than all other men First Kings 4 the wisdom of Solomon and
+56:16 his activity as a lawmaker is posed by the Bible on a level with similar characteristics of
+56:24 Moses no one else is described by such words in the Bible we're just talking about writing the code writing the code
+56:32 somebody else wrote the code who else wrote the code there are two famous lawmakers Justinian the first and
+56:39 Dian Justinian was the author of a widely known code of laws the Justinian Code or the mosaic laws or the just or
+56:48 the code of Diocesan besides these duplicates the eesan and Justinian none of the rulers
+56:55 in Roman history were regarded in such exaggerated man manner of great lawmakers and sages we just talking
+57:04 Phantoms and duplicates let's go we on a war path
+57:17 man oh yeah really interesting here it just
+57:27 says uh on the plan of Jerusalem from the anonymous composition we're talking about this this this architecture all
+57:34 right Deeds of the Franks who captured Jerusalem the temple itself recall St Sophia we're going to get on her as well
+57:42 in form five gates are indicated St step's Gate
+57:49 Jehoshaphat you got an unnamed gate you got Zion and David
+57:56 David got his own gate David got his own gate and the plan is circular although
+58:05 the Palestinian Jerusalem had the shape as a rectangle just leading you to the water
+
+## Chapter 21: The prince of exile (58:12)
+58:12 drug Nation got the water all right let's get it from here
+58:24 man man is I'm skipping over lots of drop it's real hard it's real hard to do you
+58:30 try now let's go to Benjamin of tulla a well-known traveler Benjamin of
+58:38 TOA having visited Asia reports about The Prince of the Babylonian exile stop we're just talking
+58:55 exilar
+58:59 [Laughter]
+59:14 [Laughter]
+59:18 [Music]
+59:20 this is n David again founder of the ananiah carot car Cara Cara Sign in
+59:30 car the what car K or Kath or kateo
+59:39 cateo remember the map with PR John right here right so this an n and David it's
+59:47 another name for all right this one says son of yaho die we're just talking about the same di
+59:57 we right I mean yo yo yo all right let's let's try it like this let's try it like
+1:00:19 this exilar David Babylon
+1:00:26 now we've gotten closer this is before 1302 which is around that 1,200 Mark which is more
+1:00:36 matching up with this Moses now 12200 Mark they wrote the code this a non been
+1:00:44 David he wrote the code right he wrote the
+1:00:51 code we're just talking the the exilar
+1:01:05 the car ofar we're just talking the prince of
+1:01:18 Babylonian exile which will make you an exilar exile Arc exile
+1:01:27 Ark got it David
+1:01:34 Babylon we're just talking the prince of Babylonian exile now there's a report on this on
+1:01:42 this David and they're going to say descendant of the Israelite King David and we have to say or are you talking
+1:01:50 David a well-known traveler Benjamin of tulla having visited Asia reports about the prince of the Babylonian exile
+
+## Chapter 22: Babylonian captivity reality (1:01:58)
+1:01:58 descendant of of the Israelite King David his authority has spread to all of the Jews of the Orient shenar Persia
+1:02:07 kesan Sheba his authority is spread you mean he's the exilar you mean he's the
+1:02:16 emperor the con of of the three indias the king of the Indians Prince
+1:02:24 forever what else does it say and to the country
+1:02:31 of the island all right you got arat that's very important in connection with the ark also to the land of
+1:02:41 Siberia this means the Babylonian exile still existed the Babylonian exile still
+1:02:51 existed that's why you got ex alars but it's not like oh it happens so long is that it happened in specific time and
+1:02:58 you keep stretching out the time cuz they're putting you all over the place they're putting David here they put David in the
+1:03:07 700s so we went from the 700s to the 1200s the same way we went to Moses to the 1200s who wrote the same
+1:03:15 code wrote the same seph hit W book of precepts did two men write this book 400
+1:03:22 years apart or did one man write it and we're just putting it back together
+1:03:34 again we're going to get back in that Benjamin of Tod get that drop so we're just talking about this
+1:03:42 traveler reported the prince of the Babylonian exile which they're using this to nail home the point that the
+1:03:51 Babylonian exile was still rocking in the 1200s
+1:03:57 in the 1200s man and in particular under his name this name it was still rocking in particular
+1:04:05 under the name Babylonian exile hold up man I'm on a war path I need some more I need some more because the price is just
+1:04:14 now going up man and it feels so good don't you agree to dig on who wrote the
+1:04:20 code Moses wrote the code Sign in
+1:04:33 this means the Babylon and Exile still existed in in particular still existed under that name one needs to suppose that Benjamin of tulla himself a Jew was
+1:04:42 acquainted with the Torah and the time when the real Babylonian exile took place the real Babylonian Exiles going
+1:04:51 down with your King David King David whose son is Daniel and we
+1:05:01 know that that's happening during the Babylonian exile because he's literally now under the toage of
+1:05:10 Nebuchadnezzar in the Babylonian captivity that's how you match the story of that's how you put the timelines back
+1:05:18 together you fuse it accurately when you find the Exar of David in the 1200s
+1:05:26 and you find that he's the same Cod writer called Moshe and we're just talking prestor
+1:05:33 John who got the Fountain of
+1:05:46 Youth father of hay of Babylon so he's the father of exilar the exilar was passed down to HDA and then of course
+1:05:55 you got d Daniel who's also an exilar K LOVE to the family who left the comment he said kab kab sounds a lot
+1:06:03 like Chile Chile Chile Chile so we got a place called Chile today probably named after Chile or
+1:06:11 kilab or Daniel wow we're just surfing
+1:06:18 away let's do it like this matter of fact goe no let's do it like this
+1:06:31 mean just have fun on this jny.com website have a good time now we can narrow it down because
+1:06:39 before they said before 1203
+1:06:50 right estimated before 1302 excuse me before 1302 so it said uh before
+1:06:58 1302 we're we are surfing way that this Anon and
+1:07:04 David is the same David right here and the only way to truly kind of
+1:07:12 tie this together even closer is to compare it to the same
+1:07:20 Moses who wrote the same code
+1:07:27 oh we'll get that same codes book of precepts sephra hitw book of precepts sephr hob
+1:07:37 missw 400 years apart which we said since Moses wrote that at the age
+1:07:45 of 33 during the math it must have been
+1:07:54 1160 so we went over here to find the real David and the real
+1:08:02 timeline exilar showing you that the Babylonian captivity was on and popping in the 1100s and 1200s
+1:08:10 people how the Columbus just get here 200 years after the Babylonian captivity or gangas Khan we talking shalaman Nazar
+
+## Chapter 23: Georgia and the Khan (1:08:19)
+1:08:19 nebet are jangus or
+1:08:27 Georgia did you know that Georgia is another way of saying gangas changus did you know that it translates to
+1:08:35 Georgia so all you're talking about is gangers you talk Georgia whether you talking Russia Russia or America when
+1:08:44 you talk Georgia you're just talking gang as K oh you know I know it's in that
+1:08:53 medieval history book I'm not about to try to find it there but maybe it'll pop up if I just put
+1:09:00 Georgia Sign in
+1:09:24 gangus who's going to give it to me
+1:09:35 now or actually I should say George George
+1:09:54 George
+1:10:54 e
+1:11:00 [Music]
+1:11:02 they making me work for it today man they making me work for it
+1:11:24 today
+1:11:59 yasa of jagas let's
+1:12:13 [Music]
+1:12:17 see all right man I guess is why that book cost
+1:12:24 $1,000 got some drop that's not really googleable I tried to make a shortcut to it cuz we just got to find it in that
+1:12:33 book a little later but in the book it talks about how uh you know wanted they're wed the same
+1:12:39 names man which is even further body bag man I wish I could you know I wish everybody had the drop on that then it
+1:12:47 would be Google then it would be Google boat
+1:12:54 man
+1:12:58 [Music]
+1:13:03 George G last one last one let's see Georgia
+1:13:12 changus come on come on yeah so you got the whole Kingdom of
+1:13:20 Georgia and this connects directly with this gangas man you know what I mean it's our people and
+1:13:29 has connect with this Invasion that's popping the same time yeah I don't see them giving me the name
+1:13:42 [Laughter]
+1:13:53 man yeah they being with this one ah man that means we just got to find it we just got to find it any the other
+1:14:05 [Laughter]
+1:14:15 D trying all type of ways man I really want that
+1:14:24 Jo
+1:14:31 [Music]
+1:14:52 [Music]
+1:14:54 e
+1:15:05 just digging on the name of George tiller of the Soul soil farmer Earth
+1:15:12 worker Earth worker Earth worker okay
+1:15:22 okay tiller of the soil Earth earth
+1:15:40 [Laughter]
+1:15:53 work
+1:15:57 [Music]
+1:16:02 whoa we just surfing the wave Sign in
+1:16:07 [Music]
+
+## Chapter 24: Moses and the light (1:16:21)
+1:16:21 man saying the horns of Moses's face face man I'm just I'm just surfing the W man y'all I'm just doing some real Recon man in real
+1:16:29 time horns of Moses's face it says this is a mere blunder the Hebrew K
+1:16:37 Karan or k k means to shoot out beams of
+1:16:44 light so you keep hearing that Moses has horns is it just referring to
+1:16:51 these to shoot out beams of light look it says
+1:16:59 uh but has by mistake been translated in some virgins to wear horns thus Moses is
+1:17:06 conventionally represented with horns Moses was not that the skin on his face
+1:17:15 Shone the children of Israel could not steadily behold the face of Moses for the glory of his countenance so he was shooting out light
+1:17:24 he was shooting out beams of light beams of light wow can we hear about the horns
+1:17:32 not in connection with these beams of light though all right all right I might have to say that all right so maybe we can find the
+1:17:41 George drop you know at some point in this document um I'm going try to find that chapter later man but if that's the case
+1:17:50 which I know it is cuz I saw it all right then you have this Jo Georgia directly wearing the name of
+1:17:59 genas even without that you still got this Babylon situation connecting with the Nebuchadnezzar situation connecting with the Daniel situation connecting
+1:18:07 with the David situation this is all happening around these 1200s the interesting thing is
+1:18:15 that when you pull up the island now we talking allies right now we talking
+1:18:23 allies now this is the same David right David saer and this is another title we still
+1:18:32 got to dig more on what is this sing what does it mean you know what I'm saying since we're digging on all this other stuff you know
+1:18:40 let's you know uh meaning of name sing I mean is there anything that could
+1:18:49 pop up
+
+## Chapter 25: Susa and geography (1:18:59)
+1:18:59 oia the name has been used since at least the 12
+1:19:11 Century hold up hold up hold up hold
+1:19:18 up yeah we talking oian male given name wi or widespread among Sans and Ria
+1:19:26 right it's all about the ruses it's all about the ruses the given name originates from this saidan name SAS
+1:19:36 r a character in Caucasian mythology in particular in North Saga itm
+1:19:43 etymologically came from Turkish languages Sula now you got Susa
+1:19:52 Susa Susa where uh they said Daniel was uh buried in a place called Susa right
+1:20:00 you got the saing sylvanus
+1:20:11 texus interesting cuz you know first it kind of was like to Texas so texus I Sign in
+1:20:18 like ah we're not talking Zeus we're talking Sula or s r or
+1:20:27 saely so the toex is connected with the sauce
+1:20:34 man the variant sauce rco is in turn in ad G ad Dei whatever that
+1:20:43 means borrowing from sauce r or Roose s
+1:20:50 SL sun sun sun
+1:20:57 and oia the the name has been given or in use since the 12th century that's what we talking about right
+1:21:04 medieval the first documented person with the name was David sain the second
+1:21:11 husband of the Georgian Queen Tamar now we can talk Kingdom of
+1:21:20 Georgia we can talk Queen Tamar who got a lot of dragon drop connected with
+1:21:29 her first documented person was David sain right so suland or the land of Susa
+1:21:36 however you want to call it his son was buried in the land of Susa could he be David of
+1:21:44 Susa suin huh yeah okay okay okay now let's go
+
+## Chapter 26: Dynastic connections (1:21:54)
+1:21:54 back let's go
+1:22:00 back we're talking D we sand of the
+1:22:06 Allens King consort of Georgia now it's getting
+1:22:18 interesting because just like the exilar David slith or the Exar hold up man hold up
+1:22:27 man hold up man hold up man don't forget Moses's horns might
+1:22:36 just be talking about shooting beams of
+1:22:44 light we're talking DWI we're talking Moshe we're talking priest king all day we're talking DWI we're talking Moshe
+1:22:52 we're talking priest king all day let's go back to this
+1:23:10 one here it says he's the son of Raja Hera Chola
+1:23:17 II who is also who prester John so pops is PR John
+1:23:28 2 and David had a seed right seeds that would also carry the title
+1:23:37 David although we might call him Daniel today so Roger here Roger told the
+1:23:47 second Jadon Jadon keep that in mind this D sing who's his
+1:23:59 dad Prince Jadon King of the
+1:24:12 Allens husband of Rus sadon of Georgia son of atan King of the island
+1:24:20 so now we got link to the kingdom of the island
+1:24:29 right we're talking an we're talking Anan we're talking to n and David we're talking
+1:24:37 Moshe we're talking to exilar are in Babylon in
+1:24:42 [Music]
+1:24:44 captivity now we're just talking the Allens and we got a lot of our people carrying this Allen name today like
+1:24:51 Marcus Allen right the uh footballall Fame you know the Allen title is still rock this very this is very important
+1:25:00 this is this is your story let's put it back together so this is Prest John Jaton Sign in
+1:25:10 King of the Allens cuz it's the same Jadon here or prester
+1:25:19 John whose son is Salan and Exel Lark David who's the same Anan Ben David who
+1:25:28 wrote the
+1:25:34 [Music]
+1:25:37 code that's dig all right let's keep going so who's
+
+## Chapter 27: Tracing the royal blood (1:25:45)
+1:25:45 prestor John's Daddy then let's keep going a
+1:25:53 Time King of the allam Aon of the ad allam King of the
+1:26:00 Adam also known as a th aam aam almost sounds like
+1:26:12 Adam this is a davidic dynasty that didn't just start with you know King
+1:26:20 David it started with Jesse right Jesse yesi Isa who's also a pressor John David's dad is
+1:26:29 Jesse right or you could say Roger her Roger Chola or you could say Aton King of the
+1:26:38 island which just to let you know it's just a David thing just to let you know it's still a
+1:26:47 David thing is that even prestor John's dad's
+1:26:55 dad is a David but now you got to go into the bagron dynasty the bagron the bagron
+1:27:04 dynasty the bagratuni in the island in the Kingdom of
+1:27:12 Georgia we're just talking Medieval Times Dark Ages David so he's the father
+1:27:19 right let's go again let's go back now matter of fact let's keep going
+1:27:24 because this DAV braaton is the son of another David now they're going to
+1:27:34 the 900s that's David on David on David by
+1:27:41 the time you get to a non Ben David N and David who wrote the sephr
+1:27:51 and SW just like Moshe in the 1200s
+1:27:58 by the time you get here to n Ben David that they're putting in the 700s but we know it's way after that because his
+1:28:07 great great granddaddy is in the 900s okay this an non son of David is
+1:28:14 connected to another David and another David or else he wouldn't be called an non son of
+1:28:22 David and now uh man they sure they give us things in a mixed up order when it comes to David
+1:28:31 and Moshe Joshua Mo you know uh Miriam
+1:28:45 Aaron and he would be the son of who they called Demetrius anopia this is the bloodline of the
+1:28:53 priest king this a bloodline of David who's the son of King George I
+1:29:01 first of
+1:29:03 [Music]
+1:29:09 Georgia see these are the OG Georges these are the OG
+1:29:19 Georges and you can keep going he's the son of King bakat the third of Georgia so let's keep let's go back so he's the
+1:29:28 father of he's the father of barrat do to hijack pictures cuz you
+1:29:36 know it looking like Sign in
+1:29:52 you he used to the father of Georgie man this might be how they spell gangas kind's other name I'm going go
+1:30:01 and copy that it will spell something like that he's the father of David
+1:30:10 [Music]
+1:30:22 IV yeah man yeah man oh
+
+## Chapter 28: The Georgian timeline (1:30:44)
+1:30:44 [Music]
+1:30:49 [Music]
+1:30:52 yeah all right you got to navigate your way
+1:31:01 through these Davis right so this the son of David backer time he's the father of Jadon Jadon here is Roger Hera Chola
+1:31:09 Jadon or pran all right so now we got back to pran all
+1:31:17 right father of David sand D sand and now we're here
+1:31:26 again now check this
+1:31:36 out father of who Roger Rogers the father of the exilar David
+1:31:44 right this is who we're matching up with the non B David or his dad let's
+1:31:51 go who's the father of ex lar he di now see how they sto right there the father of he di that's all we get so that's why
+1:31:59 you got to have multiple you know what I'm saying uh reflections of of the same
+1:32:06 person here when you get to David sain right David sand David
+1:32:15 sand says he's the father of king of George ivth and
+1:32:21 rusa queen of Georgia it doesn't say the head di part husband of tomorrow
+1:32:37 right right so this one doesn't have husband now here's an interesting thing he's the brother of
+1:32:50 Hanah who's also of course the son of this prestor John brother of Solomon just like
+1:32:59 Daniel so whether Daniel is called David or whether Daniel is possibly called Hanan if you take the H off where you at
+1:33:08 again Anna an oh yeah oh
+1:33:19 yeah we're back to the anion but it doesn't say who his wife is over
+1:33:27 here over here it says wife husband of Tamar queen of Georgia
+1:33:35 all right then you got his sons George ivth and rosadan or radan
+1:33:43 is where's his daughter so that's his daughter all right so you got George and
+1:33:52 Russon
+1:34:03 King George right 12:23
+1:34:10 right son of David S and queen Tamar father of
+1:34:17 David David I 7 and this is circle 12
+1:34:25 23 where he supposedly died born 1191 so he didn't live that long this
+1:34:33 one right here but he became the father of David the
+1:34:40 7 so we're just continuing now where the other one left off and now we get back into these Bragg
+1:34:50 tonies all right so this is a whole another Dynasty to research to Brony Dynasty Brony Dynasty all right I mean Sign in
+1:34:58 we just digging on it man we're just digging on it man we're just digging on let's
+
+## Chapter 29: Martyrdom and resistance (1:35:07)
+1:35:07 go because he wrote the code that's Anam and David he wrote the sephr
+1:35:15 12 and so you know we're just digging on the same Moshe who wrote the same sepher h
+1:35:24 now back to this mayam Manas see how we looking here man how we doing how we
+1:35:33 doing okay okay okay you got the link you know it's a 40 page document I'm just leading you to
+1:35:42 the water now what they say about this David or this Moses all
+1:35:51 right he was sephar uhhuh Spanish origin he lived and worked in Egypt
+1:35:59 Moshe lived in Egypt and worked in Egypt and that's where I all stop all the personal stuff man stop all the mushy
+1:36:07 stuff his Hebrew name was Moshe all
+1:36:16 right oh this hijack
+1:36:26 conquered by the alahas when he was 13 gave choice of conversion to Islam or
+1:36:34 death made converts made converts must wear identifying
+1:36:41 clothing his Rabbi was tortured to death I'm just reading out some bullet
+1:36:48 points thus says Moses the son of myON the judge the Safar a contemporary of ours addressed a question concerning the
+1:36:57 tragic problem of apostasy to a pseudo scholar who lived comfortably in and in Freedom and in a
+1:37:05 community that was spared the reflection of apostasy and it involved some Jews who
+1:37:13 under compulsion had to confess confess the auen authenticity of Muhammad as
+1:37:20 God's messenger and true Prophet they were given one of two choices either to accept the Muslim confession more on
+1:37:28 more more on more war and spare their children from falling into the hands of their oppressors or refuse to pronounce the
+1:37:37 Islamic formula and suffer martyrdom martyrdom you were
+1:37:45 martyred but now these indigenous people that were martyred can only find hope in the
+1:37:54 martyred black Christ because just like them they were persecuted and hung from
+1:38:01 a tree they say cross
+1:38:09 symbolized indigenous martyred so if you didn't accept the
+1:38:17 hijack you were martyred of fith presumably prescribed by the laws of Moses what
+1:38:27 just surfing away with this document you know having a great flow in this investigation obviously there's much
+1:38:34 more there always going to be you know what I'm saying uh fountains popping off man Fountains of
+1:38:43 water oh snap oh
+1:38:52 snap so he was known to gather Ransom to redo
+1:39:04 redeem the Hebrews captured by Crusaders so he would get get his people
+1:39:10 back he Advocates Exile whenever feasible even if one worships Idols
+1:39:20 under the rest his soul will not be cut off man now it says he accepted no money for
+1:39:27 Torah his brother
+1:39:35 David supported him but died at Sea in 1169 hold Sign in
+1:39:52 up
+
+## Chapter 30: The legacy of the Rambam (1:41:01)
+1:41:01 whoa jeie whoa jeie what it
+1:41:10 [Music]
+1:41:12 do we found Moshe my
+1:41:19 [Music]
+1:41:21 mes hey what a great disc Mount man what a great
+1:41:30 Dismount what a great Dismount Man known as the Great Eagle Ryan bam
+1:41:41 mhe B my mind brother of David Ben marma that's
+1:41:51 what they said he had a brother named David we're just surfing the
+1:42:03 way so who's his
+1:42:16 pops my man rambam's father
+1:42:24 son of yourself
+1:42:34 Mya oh boy oh boy hey you see how this investigation works you see how this investigation
+1:42:44 works I mean I wasn't even looking for this notice they call him what Musa Musa
+1:42:52 Musa Mansa Musa interesting I mean how many Rich
+1:42:58 Noggins do we have at the same time
+1:43:08 Musa and I would love to dig further in this genealogy as well man let make sure I bookmark that for our next
+1:43:18 investigation so you know let's hit a couple points for the Dismount right here man it's been a great Serv Earth all right so we got a brother named
+1:43:26 David said died at Sea he says worse than anything else was the death of my righteous brother
+1:43:35 righteous David may his memory be blessed who drowned in the Indian Sea carrying much
+1:43:41 more money belonging to me to him and to others and left with me a little daughter and a Widow on the day I
+1:43:50 received that terrible news I fell ill and remained in bed for about a year suffering from sore boil fever
+1:43:56 Depression was almost given up about 8 years have passed but I'm still mourning and unable to accept consolation and how
+1:44:05 should I console myself he grew up on my knees he was my brother he was my
+1:44:22 student so I'm sure there's a lot more work on this my
+1:44:36 manes you know just talking about his works
+1:44:41 though all of the law he put
+1:44:49 down Moses son of my
+1:44:56 mind the Safar bested myself in relying on the help of haah Blessed Be he
+1:45:04 intently study all these works with the view of putting together the results obtained from them all in plain language
+1:45:11 and tear style so that thus the entire oral law might become systematically known to all without sighting
+1:45:18 difficulties and solutions of differences of view Sign in
+1:45:26 lot more seers to dig on right lot more seers to dig on book of The Commandments
+1:45:32 613 MV
+1:45:40 wow all right all right all right so we got a lot more to pick up on with that for now let's just focus on this
+
+## Chapter 31: Commandments and unity (1:45:49)
+1:45:49 for the disine the sepher hit
+1:46:04 W okay okay I mean do we got a PDF on it man do we got a PDF see how we want to do it for the
+1:46:13 disount man how we want to do it for the disount you know I'mma do it like this
+1:46:23 man let's go uh 432 Herz man let's just just kick it let's just go healing music man y just want y'all just want some
+1:46:30 healing music man let's go some natural nature healing music man let's do this for the disc man
+1:46:37 I love to so much great 432 drop on YouTube I mean that's for sure meditative mind got the drop let's do this man you might hear my
+1:46:46 drop list man going a little crazy man I'm on Daddy Daycare getting this pre T cuz I promise we going to get the Prest John F
+1:46:53 and after that man we might continue but we probably won't keep track no more we probably just just drop it you know what I'm saying no point in keeping keeping
+1:47:02 count no more after we get to press John 50 after that man we just in The Ether with it man just know that we put
+1:47:09 together a 50p part series on pre John a 100 hours of published
+1:47:15 Recon and after that we in The Ether man we in the
+1:47:21 flow
+1:47:33 sephera mitz wall all right
+1:47:44 okay just checking it out
+1:47:56 okay start at the top positive commandment number
+1:48:05 one we're just reading the laws of Moses you know what I'm saying I mean it's pretty dope right to read the laws of
+1:48:13 Moses you know I mean sephr is well book of precepts written by Moshe at the age of
+1:48:20 33 yeah man I'm just talking Moshe man Mady son of
+1:48:29 my writing these laws in Egypt we're just talking anah we're
+1:48:36 talking David we're talking Phantoms and duplicates right let's read you know a couple of
+1:48:43 these uh positive Commandments surf the wave all
+1:48:51 that the first Mitzvah is that we are commanded to acquire
+1:48:59 knowledge of the nature of ha's existence to understand that he is the
+1:49:06 original cause and source of existence who bring all creations into being the source of The Commandments is
+1:49:14 ha's statement exalted be he I am haah your
+1:49:21 power we see that this commandment is included in the total 613 from the end of the
+1:49:28 tractate mikos which St 613 Commandments were given to Moshe at Si from which
+1:49:35 verse do we see this the Torah which was commanded To Us by Moshe this indicates that the numbers of mitzvos which Sign in Moshe
+1:49:43 commanded us equals the numerical value of the word Torah the Jamara then
+1:49:50 as but is this the proper numerical value it only totals 611 the answer is
+1:49:57 given the two Commandments I am haah your power and do not have any other
+1:50:05 gods were heard from haah directly and not through Moshe they are therefore not
+1:50:12 alluded to in the word Torah in this verse which refers only to those 611
+1:50:21 mitzvos which were given through Moshe it is included however in the
+1:50:28 613 it is clear from this passage that I am haah your power I.E knowledge of haah
+1:50:36 as explained above is counted as one of the 613 mitzvos what about positive
+
+## Chapter 32: The prohibition of idols (1:50:44)
+1:50:44 commandment number two come on man come on man
+1:50:55 no hijack alive loving haai oh that's number three let's go back let's go
+1:51:03 back I like that though A's Unity the second mvah is that we are commanded to acquire knowledge of
+1:51:11 hawa's unity to understand the original Creator and source of all one of all existence is
+1:51:19 one the source of the Commandment is hawah state and blessed be he exalted be he here understand oh Israel haah
+1:51:29 is ha is power ha is your creator ha is one we Dodge all these Lords and gods we
+1:51:38 don't talk spell we don't talk spell haah is one the framer and the
+1:51:45 shaper are one your mother your father are one you get married you become one
+1:51:53 in most mid MIM you find that this Mitzvah describ in the context of ha statement that a certain kindness was
+1:52:01 done to the Jewish people to the Israelites on condition that they unify my
+1:52:11 name so if you unify the name of the Creator do you have to pray in the name bahash Yeshua
+1:52:20 hamashiach it's already UniFi you don't have to split up the Creator we're not separate from the
+1:52:28 Creator our Masia aren't separate from the
+1:52:38 Creator all this separation business is hijacked City the father Son and the Holy
+1:52:46 Spirit on condition that you unify my name on condition that they ight
+1:52:55 me they mean to say that haah took us out of bondage and heaped kindness Upon Us upon condition that we have his Unity
+1:53:05 firmly fixed in our mind since we are required to do so what's what's commandment
+1:53:14 three loving haah the third misah is that we are commanded to love haah to meditate upon
+1:53:23 and closely examine his mid foes his laws his commandment and his Works in order to understand him and through his
+1:53:32 understanding to achieve a feeling of ecstasy what's the matter where is your
+1:53:40 ecstasy this is the goal of the Commandment of haah to love
+1:53:50 haah we can see that meditation is the way to create this feeling of Love meditation turn it up man I mean ain't
+1:54:00 we just ain't we just meditating with meditative mind man hey that's all right that's all
+1:54:17 right to meditate upon and closely examine his laws as mid for we can see that meditation is the way to Sign in
+1:54:26 create this feeling of love from the statement you shall love haah your power
+1:54:32 can I know how to love haah the Torah therefore says in these words which I command you today shall be upon your
+1:54:40 heart that through this meditation about his Commandments you will understand the nature of the one who spoke and thereby
+1:54:49 brought this world into being
+1:54:58 wow it's back at the I mean
+1:55:04 [Music]
+1:55:05 this all this was written by Moshe man all this was written by David man the
+1:55:12 sephr hamus wall 400e time Middle Ages 12th
+1:55:21 century 13th century so you have oh it says view all
+1:55:33 248 all right so you I mean there's 248 positive Commandments
+1:55:40 365 negative Commandments let's get an example of the negative
+1:55:50 command the first prohib all right so this is what not to do is that we are forbidden from entering the
+1:55:57 thought that there is any deity other than haah no other
+1:56:05 deity no son of haah being another de you you are the energy that connects
+1:56:14 directly to Hawai the source of this prohibition is ha statement although he is so exalted that the term speak cannot really be
+1:56:23 applied to him do not have any other power Gods before
+1:56:34 me in the end of makos it is explained that this prohibition is included in the 613
+1:56:42 Commandments as they State here 613 Commandments were given to Moshe SI we have explained this proof in the first
+1:56:50 of the positive mitzvot let's get Negative commandment number two let's do three and
+1:57:01 three oh we're talking the idols right this sounds very familiar right the second prohibition is that we
+1:57:08 are forbidden from making statutes for worship regardless of whether they are made by the person himself or he asked
+1:57:15 someone else to make them for him the source of the Commandment in Haw statement do not make yourself
+1:57:23 any statue or image image we're talking images we're
+1:57:33 talking black Christ CU what happened the original
+1:57:41 syncretism the syncretic the the attempted Fusion of the
+1:57:47 image Fusion of symbols from prehispanic meso Amer that's preh
+1:57:56 hijack American as well as Christian imageries image image imageries image
+1:58:05 black Christ that only symbolize your condition and
+1:58:12 fate you were hung on a tree right no images okay what's the third
+1:58:20 one the Third prohibition is that we are forbidden for making an idol even for others to serve and even at the request of a non Jew the source of this
+1:58:29 Commandments and do not make gods for yourself so they're breaking it up and they're breaking it
+1:58:37 down don't make no other gods for yourself don't make no other gods for
+1:58:44 yourself making the black Christ their own because symbolically you Sign in
+1:58:52 reappropriated the image making black Christ your very
+1:59:03 own we're just surfing the wave and the SE for the
+
+## Chapter 33: Cities of Gold search (1:59:12)
+1:59:12 sear of Moshe H MZ wall book of precepts Anam
+1:59:22 and David Moshe been my
+1:59:30 mind exilar David
+1:59:37 sing Raha shaja Raj Raja Chola II rajer
+1:59:44 haraj jedar or pre
+1:59:53 [Music]
+1:59:55 you know this whole book of Daniel popped off they said in the 16th
+2:00:03 century Daniel's the Second Son of David
+2:00:11 or
+2:00:13 [Music]
+2:00:17 Moses and if this is going down in the 16 Century This Book of
+2:00:25 Daniel then could this also be going down in the 16th century and
+2:00:36 this we got a lot more to dig on with this great link
+2:00:40 [Music]
+2:00:41 here we just talking Cora the Kingdom right and you got the
+2:00:50 maps the cities of gold look out I'm coming in hot we coming I think we earned it I think we earned it I think
+2:00:58 we earned another Cities of Gold y' the location of cor is believe most authorities to be Central Kansas Cities
+2:01:07 of Gold Kansas Cities of Gold Kansas the cians were the forbearers of
+2:01:15 the modern wit Indians or was or wash
+2:01:22 and cadan tribe such as Pon orar car car
+2:01:30 orar arara uhoh carara the city of edonia which flourish
+2:01:39 between 1450 and 1700 is thought to be part of
+2:01:44 CA uhoh we're back in the 16th century
+2:01:53 all we had to do is start digging on the maps and now we got the Cities of Gold and this king of Appalachia love the
+2:02:01 natural man this king of qua or Anon the king of the three
+2:02:11 indias David Moder day witch andah Indians and Catans right
+2:02:20 so you know that's when we started digging it up and we you know realized that this Witcher talk is an extinct cadan language so it's all about the
+2:02:28 cadan languages right Kad is cadan language of the
+2:02:37 Southern Plains only a few dozen speakers remain most Elders in Texas and
+2:02:45 Oklahoma what happened to the uh Trail of Tears the Hebrews had had to be led to Oklahoma but the tribe is working to
+2:02:54 reach the youngest generation of CAD doog Indians lot more drop to dig on with Sign in
+2:03:01 these CAD though man and it's coming it's
+2:03:08 coming we started this documentary you know I think this is a
+2:03:15 nice spot to uh do a Dismount I will be getting a natur by LW though at some point in this uh series most likely the
+2:03:23 next one right there man so love to you now I appreciate you bro Atlantica
+2:03:33 appala oh man let's uh let's turn down our medicate matter of fact yeah let's pause it we GNA pause
+
+## Chapter 34: Arrival of the conquerors (2:03:40)
+2:03:40 our meditation a little bit n I'mma turn it down turn it down just going to turn it down I still
+2:03:48 like that Vibe and I said we'll pick up this documentary for the Dismount this is the aonian documentary remnants of
+2:03:56 Atlantica remember that drop Atlantis at zenoa remember at
+2:04:04 zenoa Seven Cities of Gold the city at Z Noah they said
+2:04:14 flourish between 14 15 1700 what happened what happened I don't know uh
+2:04:20 Papa Buu doomed versus 1452 Manifest Destiny you know hijack City 101 they came over here looking for gold
+2:04:29 they're looking for the Cities of Gold the Seven Cities of siola which is
+2:04:36 shimala the zi sabola complex and Graham Hancock said zi is
+2:04:43 Zebula we're just talking about howwi so how haak is connected with the
+2:04:52 Zebulon Zuni shimala complex this is where ESO went remember eso's in MO we
+2:04:59 get back to that cities ago eston went up here looking for turquoises and women said that he was uh serving a white man
+2:05:07 and he said man that's impossible they never heard of such a thing before and he was murdered or you know judged right
+2:05:16 there in this promised land region that had never seen no Outsiders coming in especially asking for they turquoise
+2:05:24 coppers and their women's saying that they serve this white man this esto there's more from
+2:05:32 Zori this this's more from Morocco who they said was the first nonnative to enter haaku nonnative black or white
+2:05:41 nonnative means nonnative Seven Cities of Gold man siola
+2:05:50 Estonia let's get it for the Dismount
+2:05:58 [Music]
+2:06:05 man five centuries ago the two halves of our world changed
+2:06:11 forever stop already huh stop one more
+2:06:20 time five centuries ago the two halves of our
+2:06:29 world two halves of our world they only knew one world and they just found you in a new world so when they draw these balls around it just like they draw a
+2:06:37 ball around you know their Globe today making a ball that's how they're doing it so you have all these balls this is
+2:06:45 one planet this is one planet and there's many more but this is the new world the the new Earth the new world
+2:06:53 that they just found me world changed forever waves of European explorers were
+2:07:02 astonished to discover a new world across the ocean they just found you my net and
+2:07:09 they set upon its Shores in ships by the hundreds at the same time millions of indigenous people face the inconceivable
+2:07:18 arrival of strange men inconceivable that someone would find us Sign in
+2:07:26 here and break the partition we knew it was the beginning of the end and now it's the
+2:07:34 end leading up to a new beginning but this was the beginning of the end when they saw this right
+2:07:41 here man all right let's pick it up right here around the three minute Mark where we left
+
+## Chapter 35: Mapping the forgotten history (2:07:50)
+2:07:50 up it's Short Grass inside mixed height grasses outside apparently because the side was
+2:07:59 removed to create the figure and took the top soil from over here to the Northwest all
+2:08:08 the way to Northeast and Beyond this this Pond down here there is a string of
+2:08:16 sites that I believe represent a single large
+2:08:23 Community which related people have occupied a really vast territory you know for for centuries this particular
+2:08:32 area here kind of represents a pinnacle of witto civilization where here there
+2:08:39 were tens of thousands of witch tows in you know 1540 1600 300 years later 1900
+2:08:48 there were 300 of us that fact alone you know tells you a lot of uh devastating
+2:08:55 things happen to our people when you go out and you're walking out in the open space you imagine your people living out here
+2:09:04 living out in Grass houses and and the structures that they lived in and stuff and you you know you just wonder what
+2:09:11 they what they felt but you got to dodge the hijack CU they're telling your story and they're giving you images about
+2:09:18 these witch TOS these witch TOS right right but don't you
+2:09:26 forget that we dug all up on this was not witch this is their hijack version
+2:09:32 witch to we dug on the watch it matter of fact our Mor Brothers even
+2:09:40 dug on the washing man it's getting linky it's getting
+2:09:48 linky can you imagine I had all these links up at the same time man that's crazy man crazy craziness man crazy
+2:09:57 talk you know it's just so good get so good sometimes you know what I
+2:10:07 mean where my wit toall watch it tall
+2:10:18 [Music]
+2:10:20 TR oh
+2:10:31 yeah I man it should be bookmarked I'm going the long way for some
+2:10:38 reason bang wash it
+2:10:50 t
+2:11:03 was it T man wash your T man you just talking to she
+2:11:11 man wash it tall not wi it tall you talking the she the
+2:11:19 arm the arm Khan you talking the amaru Khan you talking the more the moo
+2:11:29 moo you're talking the indigenous you're talking the indigenous man you're talking the indigenous identity before
+2:11:38 black Christ before the reflection the christianized reification of the drama
+2:11:47 of the conquest Invasion you're talking about pre reflection you're talking about the indigenous
+2:11:54 people when you talk watch talk you're talking the indigenous oon Nations love Sign in
+2:12:01 to the Bro man you talking the all man the was sh don't let these people play play you man
+2:12:09 don't let them play play you man with these images let's go but they went through sometimes you just stand out
+2:12:16 there in an open space and just you know just imagine what what they might have went
+2:12:23 in a bit of dark irony the same European explorers who brought about the decimation of the wit and their neighbors are now some of our best
+2:12:32 sources for understanding and recording those indigenous cultures at the center of this Expedition are two Spanish
+2:12:41 conquistadors the story of the first begins in 1540 Francisco Vasquez de corado the
+2:12:50 Govern of the new Spanish province of NOA Gala takes 1500 men on a quest toward the interior of the continent in
+2:12:59 search of Seven fabled Cities of Gold he has heard of a wealthy land far to the east where the chief drinks from Golden
+2:13:07 cups they call this land qua after months of travel gonado has
+2:13:14 found no gold but he and his men have made it as far north as Central Kansas they tearing up all this looking
+2:13:22 for the cities to go on July 6 1541 Coronado makes contact with the witch
+2:13:30 calling them
+2:13:31 [Music]
+2:13:33 Quant today fragments of the Spanish presence in Kansas still lurk in field sites like this on the third day of the
+2:13:41 workshop Dr blakley's team uncovers one okay I got something for you let's see what you
+2:13:47 have well look at that yeah this tiny scrap of metal is a fragment of Spanish chain mail Dr blakesley
+2:13:56 shares it with Dr Linda Scott Cummings who will clean it and then take it into her one-of-a-kind lab a mobile archaeological micro forensic
+2:14:05 laboratory a lot of people wonder how on Earth we came up with the idea to create a mobile app and really it came from
+2:14:13 returning from a conference that three of us from the lab had attended and we say wouldn't it be nice if we could take
+2:14:21 what we do in the lab out in the field and do it in the field with the archaeologist the story of the second
+2:14:28 Conquistador now takes us to the southern edge of the state where Dr blakesley hopes to uncover more evidence of early encounters with the
+2:14:38 Spanish the year is 16001 another Spanish explorer sets out across the Great Plains in search of
+2:14:46 quira w anate was the founder of the Spanish colony of New
+2:14:54 Mexico onat sets off with a troop of 130 soldiers heading east they meet an encampment of native people whom monate
+2:15:03 does the eshake these people warn him that a large settlement of their enemy a group the Spanish called the Rios lies about
+2:15:12 20 miles ahead onate carries on and soon he encounters the Rios finding them to be
+2:15:20 United peace ful and settled there was a friendly encounter with the local folks but they took some hostages to quiz them
+2:15:28 about what their enemies had said and it was so peaceful but we took hostages as a response all of the local
+2:15:37 people fled so the next day they crossed the river and came to an empty
+2:15:43 town as an emissary of the Spanish Crown onat is careful to record every detail of his journey onate set four men to
+2:15:53 Counting houses and the answer was 2,000 at roughly 10 people per head a
+2:16:01 population of 20,000 wow 20,000 Sign in
+2:16:08 people in 1601 at the time of the Expedition the founding of Jamestown was still 6 years
+2:16:15 away the population of Boston Philadelphia and New York zero
+2:16:22 none of these cities existed yet here was a town of 20,000 humans this is the
+2:16:28 first time that the Spanish had been zero people in New York City sound like some hijacked City going
+2:16:36 all I wonder why into this area to meet these kind of people and to see Village sites that were that large to to run
+2:16:44 into something that's five miles long anywhere in the United States in that time period was Major I don't know about
+2:16:51 you but to me knowing that there's that many people out there would be a little nerve-wracking indeed onate and his team decided to turn around before they reach
+2:17:00 the end of the great settlement but getting back home is not so simple they retreated back the way they came only to
+2:17:09 find that the esan hakes were lying in wait for them in the deserted town
+2:17:16 and attacked them On's 13 soldiers are ambushed by a reported 1500 native
+2:17:24 Warriors the esan hake have hidden themselves in a boulder filled Gully and now they leap out to release a barrage
+2:17:31 of arrows before retreating again and again in spite of their numbers the esan hocky are no match for On's muskets and
+2:17:40 cannons onat and his men Escape back to New Mexico never to return to the land of the witcha but they don't return
+2:17:49 empty-handed they took with them a couple of captives two young boys and a man that they had captured during the
+2:17:57 battle and those folks were taken down to Mexico City where the vicey arranged for a formal set of
+2:18:05 interviews and he ended up drawing a map this map called the Miguel map is
+2:18:14 the key to Dr blakley's Quest he drew in a variety of settlements some Rivers
+2:18:21 some trails and he said the native names he didn't speak Spanish so he was speaking his own language and he labeled
+2:18:31 the big settlement that the Spanish had visited and he said the name of it was
+2:18:40 etoa though many archaeologists dreamed that the Miguel map could lead them to etoa for decades it refused to correlate
+2:18:48 with any known topography then a professor at the University of Oklahoma Dr Susan beic had
+2:18:55 a revelation on the map there are circles that represent settlements connected by lines that represent Rivers and Roads so it should have been a
+2:19:03 simple matter to match the map to existing sites and tography but that didn't happen at first Miguel the Native
+2:19:11 American who drew the map depicted his territory accurately but with East at the top then his Spanish interrogators
+2:19:19 asked for more information to fit this on the page he tilted the orientation halfway through so the Miguel map has two
+2:19:27 orientations left is north at the top of the page but it is south at the bottom of the page when Susan V reoriented the
+2:19:36 map it became easier to match it to the landscape and to the locations of known
+2:19:41 sites with this new shape in hand Dr Saria so they was drawing Maps
+2:19:51 trying to get orientation and that's all we trying to get that's all we getting you know we'll
+2:19:59 we'll keep getting a little bit of this dock at a time man but again we're just talking edoa which means we're just talking C you know I mean we're just
+2:20:07 talking their maral C man we're just talking their maral
+2:20:19 C we're just talking the Homeland the promised
+2:20:26 land CA how oh man come on man don't do me like
+2:20:37 that man don't do me like that don't do me like
+2:20:45 that be good to me now be good to me now for the dis man
+2:20:53 we're just talking to qua RNA and this is all you know what coming
+2:21:00 to full full clarity for us man we're just talking to full
+2:21:05 clarity so we can meditate
+2:21:14 [Music]
+2:21:19 on
+2:21:28 [Music]
+2:21:34 [Music]
+2:21:40 so we're talking Anna we're talking qua you're talking Anan straight
+2:21:48 kingdoms and you're talking the Cities of Gold and you already know you're talking dragons man y'all
+2:21:56 man and keep tuning up keeping the Cod remember who wrote the code man you keep
+2:22:02 tuning up remember who wrote the Cod remember the sear remember to keep yourself pure from
+2:22:12 the idols cuz you are who they were already looking
+2:22:19 for you are the indigenous people we are hijacked free all praise are
+2:22:28 [Music]
+2:22:31 created
+--- END OF TRANSCRIPT ---

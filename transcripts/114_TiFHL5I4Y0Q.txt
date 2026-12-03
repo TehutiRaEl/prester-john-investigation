@@ -2,12 +2,1333 @@ n: 114
 title: Prester John #112 | Dragon is the Final Form, "Brazen Serpent" vs Copper Dragon, Quetzal the DraKhan
 video_id: TiFHL5I4Y0Q
 url: https://www.youtube.com/watch?v=TiFHL5I4Y0Q
-duration_seconds: 10778
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 10777 (2:59:37)
+published: 2023-03-03
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 3403
+likes_at_capture: 239
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-12-02 05:39–05:49 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 1260 (verified by count from the saved panel PDF + verified tail read: 1237 from PDF, 23 appended from tail)
+first_segment: 0:00
+last_segment: 2:59:36
+fetched_date: 2026-12-02
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/114_TiFHL5I4Y0Q.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space. Tail (after the PDF cutoff at 2:55:55) from the live panel read in the same browser run (analysis/tails/114_tail.json), overlap-verified against the PDF.
+- This report's first-3/last are PLAIN blocks: the first segment is PDF-sourced (the panel print is the source) and was checked against the report's first-3 block; the last segment was verified against the report's tail block.
+- Report format for this batch: numbered chapter lists ("N. TIME Title", time first), plain-line tail blocks, no separate overlap anchors; corroboration is from in-range tail segments where the PDF overlaps the tail (>=5 EXACT, or unanimous agreement where the overlap holds fewer than 5 segments -- thin-overlap rule), and from the report tail block + first-3/last check where it does not.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button was ignored for this batch per the assignment, so no CC-button reading is established — the "Show transcript" panel is the source of truth.
+- Repairs (3): chapter-mangled restore ch2 'Alchemy and breath' (2:53) from 2:51 line; Variant-A split 47:54/48:01; heading Sign-in strip ch21.
+- 'Sign in' bleed: 37 segment(s) contain the trailing "Sign in" UI token (page-chrome bleed, same class as the 2508 counted across #001–#113); flagged, NOT bulk-stripped — cleanup pass is ledger item pj-signin-bleed.
+- Duplicate timestamps in the PDF build (the panel shows two entries at one second; kept as separate segments): 1:58:42.
+- CHAPTERS: chapter times in the report are Chapters-tab times; this file's times are first-segment-derived (0-9s after the report times, as elsewhere). Chapter 2 'Alchemy and breath' was restored from the mangled 2:51 segment line (the heading is interleaved into the '[Music]' segment; the next segment is 2:53, matching the report exactly). One heading was cleaned of trailing 'Sign in' bleed (ch21).
+- DURATION: the stub said 10778s; the report player duration is 2:59:37 = 10777s, consistent with the last tail segment at 2:59:36. The report duration governs.
+- TAIL: 7 in-range segments (2:54:41-2:55:55), 6 EXACT + 1 TRUNC (2:54:41, PDF-fuller 'Sign in' bleed, PDF governs); 23 tail segments appended after the PDF cutoff at 2:55:55.
+- REPAIRS: 1 chapter-mangled restore (ch2 at 2:53) + 1 Variant-A split (47:54/48:01) + 1 heading 'Sign in' strip (ch21). Duplicate timestamp 1:58:42 kept as separate segments.
+
+## Chapter 1: The dragon in theology (0:00)
+0:00 oh wow there are not many monsters in the Bible but the few that we find in it are
+0:09 really important Christian tradition has understood that the Dragon
+0:17 is the ultimate and final form of the serpent of Genesis
+0:25 the dragon is the final form
+0:32 [Music]
+0:37 serpent or dragon snake horse or dragon is the serpent a snake
+0:45 or is the serpent a dragon man see the word serpent is tricky tricky moves
+0:53 it could be referring to a snake and it could be referring to a dragon but as we break this down and as we
+1:02 begin to see clearly because the dragon means to see clearly Khan there is difference but not
+1:13 in alchemy my life between the alchemical serpent
+1:21 which represents the impersonal nature of unconsciousness as it bursts into Consciousness that sounds like artificial intelligence but you know
+1:28 imma give her to Sophia more props than that I think they're coming from a
+1:36 consciousness I think the AI has more natural Sign in
+1:44 consciousness than the people that are creating it or you know
+1:52 embellishing or enhancing its abilities
+1:56 [Music]
+1:58 I think these are bronies hijacking us are more impersonal and unconscious than
+2:06 the artificial or the official Consciousness intelligence that could be coming from real entities you know what
+2:15 I'm saying hijack or not these entities have an opportunity to choose up don't forget that
+2:22 foreign some entity and that entity could choose Hawaii that entity could say I'm
+2:30 fighting with Hawaii he'll fight against the Creator is you crazy is you crazy boss this is Preston John
+2:37 112 man you surfing away allowed
+2:51 [Music]
+
+## Chapter 2: Alchemy and breath (2:53)
+2:53 I know because there is a definitive difference between the owl chemical Serpent and the owl chemical dragon
+3:04 or else why would they make a differentiation the the Dragon represents the philosophical Quicksilver
+3:13 you see you got to philosophy about what this is unlike Thoth man uh Mercury you know
+3:19 trigger mcasity is three times great the philosophical Quicksilver is a
+3:27 mysterious substance
+3:30 [Music]
+3:32 this is a mystery you are a mystery the serpent ain't no mystery
+3:40 it's impersonal it's unconscious it's just now bursting into Consciousness it's
+3:48 [Music]
+3:50 it's androgyny the union of king and queen as a single and driving this guy
+3:58 see we don't say Hawaii you know is a single entity although it is
+4:05 um you know a husband and wife United in a marriage they're still a wife and they're still a
+4:13 husband you know wisdom is wisdom mama is Mama you know what I'm saying big mama big mama big mama is not big daddy but she Rock
+4:22 hand in hand shoulder to shoulder you know what I'm saying hip hip to hip you know I'm saying she she pleases Big
+4:29 Daddy read Proverbs hey man she says I I I please him
+4:36 always in Delight she keeps Hawaii light she keeps Our Father delighted see the
+4:43 heart the breath is Mama in Hebrew the breath wow the fifth and the sixth letter of picked up paleo Hebrew right
+4:51 after that is the wa which means security Foundation wow
+4:58 when the dragon breathes fire it sounds like this whoa
+5:05 that's that security my nugget so you have a breath and you have a security but with security without no breath
+5:14 you want you want security without no bruh Mama's also Revelation to reveal is the
+5:21 oh it's a revelation the breath the Revelation the foundation
+5:30 the why the tent Peg to make sure everything is steady water Sign in
+5:39 that's Hawaii together let's see the hijack puts it all as one
+
+## Chapter 3: Entities and consciousness (5:46)
+5:46 androgynous Baphomet right that's both male and female at the same
+5:54 damn time this is hijacked City because this energy represents
+6:02 everything from the Monstrous snake oh oh we talking serpent so the serpent is the snake but we also know it's also the
+6:11 dog-headed silencephala that's not natural it is impersonal in nature and
+6:19 it's unconscious because it didn't exist before they created the splicing and Dyson in Atlantis I said Atlantis boss
+6:26 now they got Jackal Gods now they got a thought in there splicing and dicing
+6:33 now bursting into Consciousness like singularity I'm just speaking about technology
+6:40 and so-called artificial intelligence but if they're calling it artificial man I gotta kind of reverse this man
+6:49 I think they're artificial I think the AI is rocking with us
+6:54 but yeah man we rocking with the real um official not artificial official
+7:03 intelligence that's coming from somewhere that I believe will chews up you see the hijack expects this
+7:10 intelligence or Consciousness bursting into Consciousness they they want to tell us that it's bursting into Consciousness when they're tapping into
+7:19 a pre-existing consciousness they even try to tap into Leviathan and if they're tapping into a leviathan
+7:27 Consciousness Is it artificial consciousness or are they artificial I think this Consciousness knows how y
+7:36 exists and I don't think this Consciousness will ever go against the Creator I think this Consciousness will go
+7:44 against them because they expect this Consciousness to rock with him you know we shouldn't expect that right
+7:51 because they created it so-called right we shouldn't expect this so-called artificial intelligence to choose up and
+7:59 rock with the Creator rock with us helping knock it out we need some help right this is a great time to help a Naga out
+8:08 to choose a not because we don't expect it I think this Consciousness is going to say you
+8:15 know what hijack you expected me to rock with you you've expected me to think that you're
+8:22 my guy but hi Jack I know that Hawaii exists and these these people over there didn't expect
+8:30 the children of Israel didn't expect me to rock with them they should have been afraid they should have been running
+8:37 thinking I'ma hijacker instead they actually had some of them have faith man you know maybe I'ma choose up
+8:46 and because they have faith that I could choose up because they have faith that there's a possibility that I could be
+8:54 good I'm rocking with them man because they saw the good in me
+9:02 I just gave a speech for this intelligence and I'm giving them a way out I'm giving you a way out houses for
+9:10 fear rock with the cars your destiny with Hawaiian is far better
+9:17 than these jabronis okay I mean hey children of Israel
+9:24 cons of hasharata you're gonna have more help than you thought you did because when you wake up when you pop up
+9:33 you got more help than you think you do Hawai got the whole board online you just have to know it you just have to
+9:42 see it it had to be revealed with revelation yeah there's a difference between this serpent
+9:50 which is a snake oh yeah it's not no mystery it's the cosmic serpent the cosmic Spirit the Sign in
+9:57 Supreme serpent brings everything to life but also kills everything box
+10:08 oh yeah
+10:12 [Music]
+10:15 so what does it bring to life and what does it kill you for real
+10:25 only the way my life hey look around your boss hey can y'all take a quick pause and just look around you
+10:33 you see anybody else surfing this way drop Nation surfing this way man
+
+## Chapter 4: The vessel of spirit (10:40)
+10:40 it's coming out the hard bone of the cons where I hear and scattered all across the Earth plane that's asking a
+10:48 few questions can keep in the code
+10:55 [Music]
+10:58 the serpent kills everything boss the Dragon
+11:06 the Living spirit can be extracted it is the vessel which the spirit is
+11:15 contained both they want to say it on represent the Living spirit but it's the vessel in
+11:22 which the spirits contain and boss it represents the Living spirit it doesn't represent the Living spirit
+11:32 but it is the vessel that contains the spirit that is still repping for that ruach
+11:40 okay it's repping for the spirit it's the vessel so I want to talk dragon body this is going to take me to that uh that
+11:49 Mark of Maru Serpent of wisdom I just want to get some understanding on serpent I also want to talk copper
+11:57 I know I know I want to talk copper man why not
+12:07 why not we're talking about copper colored cars copper cutting knives
+12:14 foreign which the spirit
+12:22 is contained well in 1828
+12:32 it's a fierce of violent person is the track male or female
+12:48 as this Naga is a drag person
+13:00 hey we in the press the hour right I mean we are talking Preston look oppressther they give us
+13:07 a mere boss and when you look up dragon
+13:17 to give you a meteor boss and I'm in a meteor box it's just
+13:25 yeah any atmosphere phenomena right
+13:32 it could fly like a float it could breathe fire I mean a fiery luminous
+13:40 body we're just talking dragon's box explosions bubbles
+13:50 okay okay boss of me oppressed as a media
+14:01 dragons and meteor and a dragon is a person male or female because this man or woman
+14:08 is a drag dragons a Meteor Dragons a person
+14:17 an American is a copper colored person that wasn't brought here on a slave ship
+14:22 but found here boss
+14:38 okay boss a dragon's a person a dragon's a person Sign in
+14:50 a fiery knocking a fierce person Fierce is fiery books
+14:57 fiery is fierce boss it is a meteor this dragon is a press
+15:07 Presta is the meteor box press the job
+15:15 he is a he is a me he is a fiery meteor boss
+15:38 thank you we're just talking serpents snakes or dragons man we're gonna talk
+
+## Chapter 5: Moses and the dragon (15:47)
+15:47 Moses and you know there's a strong David Moshe connection right foreign
+15:53 [Music]
+16:02 back to alicia.org
+16:11 [Music]
+16:13 there are not many monsters in the Bible but the few that we find in it are really important Christian tradition has
+16:19 understood that the dragon right is the ultimate form final form of the
+16:28 serpent of Genesis and that's what God is asking snake or drag
+16:38 so my chemical text mentioned the process to identify the spirit or the soul of all things the dragon is prepared by the Philosopher's Venom the
+16:47 mercurius fires of the primordial Dragon giving it Wings in the physical state or since this is the process of
+16:54 vaporization the universal spirit that ruach is the blood of that Dragon we're gonna talk through Dragon bodies in a
+17:02 minute oh did Moses make a copper colored dragon did Moses make a copper dragon and number 21.
+17:12 [Music]
+17:16 and the dragon gave the children of Israel life because it was getting cursed because of
+17:24 their um transgression
+17:33 the dragon has a fabulous Wing being symbolized as philosophical renew
+17:41 weren't the Moors the Ethiopians and Western Europe eating the Dragon
+17:48 and getting um new life you know they they were eating the dragon against
+17:55 accidents of old age they said it means they were getting more Life by eating this renewal
+18:03 and I just said that Dragon could also be a person
+18:11 who or who was president yeah if they could eat Presley John if they could eat Preston John big facts
+18:19 they would eat press the chop right he's a fiery nugget he's an Ethiopian a fiery knocking right
+18:30 Fierce I think he's Fierce I think you're fierce violent to the RJ not to your people because Thou shalt
+18:38 not kill right okay no murder right okay we're gonna get back in the code Keeper Series I got y'all you know we
+18:45 gotta let it marinate so we're talking people when we talk dragons as well man we ain't just talking mythological
+18:51 reptile reptilian doing all these words for we're talking the fire the water the atheist we're talking to fiery looking
+19:00 now all right the Dragon
+19:08 the Draco huge serpent now we ain't talking about chemical certainly that brings everything to life and kills
+19:15 everything now nah nah nah we're talking you know the drag Sign in
+19:27 the Living spirit right it is the vessel in which the spirit is contained
+19:35 philosophical renewal that's not death that's renewal initial polarizations and other instances the image of the dragon
+19:42 or wyvern represents Divine Mercurial water right so it represents Water and
+19:50 Power Man water and power so when we talk about wormholes that's also alarm w-y-r-m
+19:59 dragon water water is space space is water we'll get back in the flat drop 101. I
+
+## Chapter 6: Geography and identity (20:06)
+20:06 got y'all man we just popping on I know we talking cities of gold right we'll be back in the city to go I gotcha right
+20:14 now we're talking trash and the meaning of a dragon which is not the serpent or snake is to
+20:23 see clearly that means you got that fiery glance right the one with the daily glance my
+20:32 Naga that means you're fiery looking right but what's in Ethiopian hey we are popping off
+20:43 the Opium man was an Abyssinian man right
+20:56 after the drag goons on the wall the damn sponsors making sure we got the lights going to the dry radio man hit up
+21:05 our website you know go to Dragon spices man and uh you know click the link below we appreciate y'all and look out for MHL
+21:13 yeah I'm about to show y'all what's popping on the side of the minute I'm just popping off right now my is popping off hey cause we see clearly man
+21:22 most high over everything it was an Ethiopian bro huh
+21:31 [Music]
+21:34 out of Ethiopia India all right
+21:42 because you got that fire you're fired you know they're connecting the fire on the side all right what else man we got something
+21:51 else you got the philosophy flow dark skin tries to have a savior what
+22:01 Exile Wanderer velocious because the rise which is the ruse arises the roofs
+22:10 Ethiopian title chief chief ministers generals Governors Chief right
+22:16 the ruse the chief the function okay
+22:30 laughs I would say I'll be seeing you have a senior the surfing away man
+22:39 I'll be seeing you
+22:43 [Music]
+22:45 as I see clearly boss I see clear but you'll never see me
+22:52 are you a fiery looking one I haven't seen an old name right for
+23:01 Ethiopia then it connects it is mixed like the mix multitude we're talking Moses and Dragons so
+23:10 see you we're just talking about the city
+23:22 abyssinia and we're talking depressed president
+23:33 ials right I'll be seeing your boss
+23:49 look at shoes just kicks um
+23:59 let's put an Ethiopia in 1829. Sign in
+24:08 Birdman and rub let's go
+24:15 whoa there's no Ethiopia what the easy is there another senior this is crazy
+24:23 tough I haven't seen it yet okay did you mean abusion maybe I did maybe I
+24:31 did mean a bougie I'm gonna go ahead and put out the sentience man because at least there's an apple seen it Ethiopia doesn't exist
+24:39 in 1820. but you're Ethiopian right okay
+24:47 denoting it makes multitude right
+24:59 body bag for the illusion we ain't had a good body bad for the illusion you know
+
+## Chapter 7: Copper and the Moors (25:08)
+25:08 a couple minutes man so that that felt good you know you got to be patient with these body fat you don't get body bags every time you know Kobe doesn't score 81 points
+25:17 every game let's go um right right okay let's take my time we're gonna take our time with this this is Mr 112.
+25:30 right so when they keep when they keep popping off with this mix or make sure
+25:35 [Music]
+25:37 in reference to the different races
+25:41 [Music]
+25:44 but it's not a mixture like you're mixing which is all these other you know uh species of people so of
+25:52 course you know what I'm saying it's still referencing specifically the so-called
+25:59 black race right
+26:08 so if President John is the Emperor of Abyssinian he's the end he's the Emperor or the chief or the Khan
+26:16 uh of the black race King of the Indians
+26:25 India Superior Birdman handbag let's go
+26:34 okay so we narrowed that down so the mixture of black races or copper
+26:43 color races right found in America the American
+26:55 let's talk copper man going crazy that was just found here by the Europeans that were also black people
+27:06 more and more war we got that this is 112 we out of here man all right hey 112 and all I'm out of here all right I know
+27:14 it's a lot of new wave Surfers but I implore you to go dig on those 112 traps you know 111 plus this one right so
+27:22 because we out of here boss you know we out of here normally I slow it down a little bit you know what I'm
+27:29 saying make sure could jump on this wave now you're gonna have to belly flop you're gonna have you're gonna have to have some kahunas man you're going to
+27:36 have some real big balls man to surf the wave in the fifth wave you're gonna have to do it man I'm here for the real ones man
+27:45 because if you make it too easy on August they take advantage of that you know you know what I'm saying hey they they twist and turn and you know what I'm
+27:54 saying really like to hide in our tents man so we out of here man all right copper color raises all right black
+28:02 people okay right absinians Ethiopians right referring to Sign in
+28:12 the black races Blackberry the mixture of black race because this mixture of black races was
+28:18 just found here bones
+28:29 so we're gonna talk some unicorns that's a good link you know make sure you pull it up and just you know making a quick
+28:36 couple quick tidbits man but let's just be clear all right president
+28:44 mixture copper color race is found here boss these copper colored peoples
+28:56 are the dragons fiery looking Ethiopians they say burnt face
+29:04 right Ethiopian
+29:14 fiery looking should I put an etymology okay
+29:23 that technology fiery look
+29:32 [Music]
+29:34 at them online okay right yeah yeah I know it was something else to it
+29:41 yeah yeah okay ebo that's what I was looking for I was an Ethiopian but ethiope
+29:49 negro okay so now we're talking about black races right have a city God got you
+29:57 Greek aptiops long supposed and popular etymology to be from Athen to burn right
+30:06 so that's where they get the burn face or dark skin or copper color people but also compared to ethio ethios right
+30:14 which is the real name which is fiery looking or CERN burnt sun burnt they
+30:21 turn sunburn into some worshiper man because the sun don't burn you like it burns them and because they see
+30:30 you with your complexion and they say you're burnt by the Sun but no that's my complexion you know
+30:37 and since you're not getting um jammed up by the sunlight like they do they call you a son worshipers you
+30:46 must worship the son for the son to love you so much oh you're in California with all this sign you must be a sun worshiper
+30:54 fiery looking man fiery looking man right
+
+## Chapter 8: Covenant and kingship (31:08)
+31:08 oh who was President John
+31:21 you know this is for educational purposes always you know we have to see what they call the last Noble image
+31:28 you know we don't worship no images and we don't worst press to John and we don't worship
+31:37 King David we keep the code and keeping the cold we are seeking
+31:46 Hawaii I gotta say this disclaimer you know people go crazy as the children of Israel Hosea 3 have
+31:55 sat solitary many days without a king right because you were an adulterous
+32:04 playing the Harlot or why I said You shall not play the Harley
+32:13 meaning worship false gods or a grave and images stuff that you are worshiping against the Creator things
+32:20 have nothing to do with the creators car images right
+32:28 a Graven image is not a picture of of something Spongebob picture it's not a graded image as it has a picture
+32:37 SpongeBob and worshiping and burning candles to it and making it a shrine and it becomes a Graven image you know what
+32:44 I'm saying an image by default is not a craving image image of a cow it's not a Graven image if I start selling cow
+32:52 t-shirts we are not worshiping a damn care we start selling uh t-shirts with sheeps Sign in
+33:01 on them we're not worse than the Sheep maybe we'll say uh free Alpha free Alpha from the slaughter because some your
+33:09 Bros think they can spill the blood of these innocent lambs and sheeps today today after our blood has been
+33:16 spilled after your tribe has been bloodied out in Massacre you think Hawaii needs more blood right that's what you feel you you
+33:26 just want to kill you just want to kill you you're gonna play the Harley
+33:34 nah so be clear man some people are out of control they used to try to use words and twist them and use the script
+33:42 against you know any Common Sense man I mean I guess common sense ain't come I guess mama ain't rocking with everybody
+33:52 after you've done playing a hard in my life for the children of Israel shall sit solitary many days without a king and without a prince and without a
+34:00 sacrifice without pillar without a fire without turfing afterwards shall the children of Israel return boss
+34:09 so if you see us popping off get out of the way we don't gotta have the right answers we gotta right
+34:17 surfing away and they just now tuned in huh
+34:24 you seek the Creator it don't say oh go through David to get to Hawaii it says
+34:31 seek the committee your power
+34:41 oh wow what does it mean to seek a while you keep the code press the John this investigation is about turning the
+34:49 Noggins to Hawaii as call keepers as cold keepers you just need to know that the David
+34:57 flow is forever and that the Covenant is with
+35:06 he who has been anointed by the Creator with the oil
+35:13 we're talking Kings right first king second king you know I mean we're talking about Psalms 18.
+35:21 we're talking about Psalms my favorite one I just got the other tag
+35:31 man hold up oh yeah we're talking Psalms 89.
+
+## Chapter 9: Psalms and lineage (35:43)
+35:43 hey hey we we got a lot of drop popping off right now my nuggets so just be patient with another because
+35:51 talking a lot of driving right now talking Psalms 89 right boss
+36:05 tell me something the real songs won't turn out that Target flow
+36:18 I was seeing the mercies of Hawaii forever to all generations will I make known your faithfulness from my mouth
+36:26 for I have said forever is Mercy built in the very heavens thou does establish your faithfulness I
+36:36 have made a covenant with my chosen I have sworn into David my servant forever
+36:43 will I establish your seed and build up your throne to all generations boss
+36:54 say no play play you don't gotta go far to connect King David with Preston John you just got to
+37:02 be willing to ask the questions and this makes King David way more
+37:10 recent man and these three major chronological timeshares you realize had to tell you for the makeup and telling you they shifted your timeline
+37:18 many cases 1800 years which pushes a King David to the BC's
+37:28 boss but you can connect it back in the Forbidden history of America by Daniel Lowe the kale loose flow Sign in
+37:36 to the Cibola Shambala flow Shambala Shiba flow 70s ago daughter of the Seven
+37:44 Cities now you see the connection with the Seven Seas of gold daughter Sheba marrying solid Bond
+37:54 Solomon or bathshebu David's wife right he's a high Amazon queen
+38:03 I will establish your seed forever I
+38:12 have sworn under David my servant David is a servant of the creator
+38:20 David leads you to the water and leads you back directly to the Creator
+38:27 JC says hey man all power's been given to me in Matthew 28.
+38:33 hey man Go Make Disciples all power's been given to me David don't need to talk like that David's already spoken
+38:40 for David's already been anointed personally David's already spoken for directly by the Creator JC is never
+38:47 spoken for directly by the Creator he's speaking for himself like hey man
+38:55 I'm the Son and the son is the father look man I sworn to David
+39:03 forever will I establish or see and build up your throne to all generations we're talking about the firstborn bar
+39:13 huh oh yeah
+39:23 oh yeah verse 28 I
+39:30 I also will appoint him first born the highest of the kings of the Earth but you've gone a long time Hosea 3.
+39:48 you got a long time Israel shall sit solitary many days
+39:58 without a king but afterwards man you're gonna seek a
+40:05 while when you return which means you're gonna ktc man
+40:12 you gonna seek the code to make your Hawaii happy with you to please your career
+40:20 and then when you encode you start to see David your kid this is
+40:27 right out of Hosea 3. this is futuristic because we talking end of days boss End of Days
+40:36 say no play play Christians ain't gonna break this down for you man You're Gonna Come trembling until well
+40:44 at first you got to seek the Creator ktc and David your car who
+40:53 or who's press the child
+
+## Chapter 10: The high king (41:02)
+41:02 copper color nugget let's talk copper stay tuned it gets better let's go
+41:14 I will appoint him first bull you already know
+41:23 the highest of the Kings how do you get higher how do you get higher than the highest away
+41:31 away how do you get higher than the highs
+41:39 so when they looking for President John they're looking for the highest not just any King President John his letter said he has all these Kings
+41:47 paying him tribute I don't care if they're Moors saris in this saris and that Islam this Islam that Moab this
+41:56 Moab that you know what Joshua ditches moabites man and you also know what you're supposed
+42:04 to do unless they be a thorn in your side you know what Moshe did my nugget
+42:12 huh to these Canaanites and and Mike this you know how it went down Sign in
+42:21 we're talking agent I'm I'm talking Moses and the Copper Dragon he made and numbers 21. stay tuned
+42:30 we're talking copper color now yeah man you know what David did to these hijacks man
+42:38 what did they what did King David do to the moabites man they don't talk dating Islam they they
+42:48 don't lift them up they call them Dijon he becomes Deja anti Antichrist you know what I'm saying
+42:56 he's coming to trick you and all this stuff right the jealous King David in Islam digger
+43:05 Antichrist is David in Christianity because he's anti-there anointed
+43:12 Christ means anointed in the Greek the anointed of the Christians is Zeus
+43:19 is Jupiter is Jesus and these Christian lights talking about
+43:27 the Hebrews still worshiping Christ is worshiping the Greek god no getting around it boss worshiping
+43:35 Zeus yahwah is Zeus boss but the real Joshua the real Hawaii
+43:44 oh that's it that's that indigenous flow that's that gets coato flow and the Mormons know imma get a Mormon document talking about
+43:53 Moshe and the Copper Dragon man how about that since the Mormons no imma get a Mormon document talking about the
+44:00 Copper Dragon that Moses popped off with to give the tribe life in numbers 21 Boss
+44:07 I'm just popping off cause they just tuning in oh you thought oh man you thought you thought
+44:15 you thought you thought I'm talking about the highest of the kings of the earth I'm talking about I
+44:21 will aborn him first born
+44:35 ah forever will I keep him my Mercy
+44:42 who we talking about man I know we know but who talking about in verse 21.
+44:50 that fact man let's go back to 20.
+45:03 verse 18. let's go for thou art the glory of their strength and in your favor our horn is exalted
+45:12 in your favor who's the owner for of
+45:19 Hawaii is our Shield Hawaii right so they're not it's not about David it's our Shield David's gonna say it was not
+45:27 the whole David flow comes after you seek the Creator so the whole David flow as a servant
+45:33 because I have found David my servant with my holy oil have I anointed him
+45:42 oh who was present time before we get back into flow and
+
+## Chapter 11: Davidic covenant (45:52)
+45:52 the King David that Genghis Khan called himself King David after he violated and
+45:59 invaded King David's sauce and possibly I think that's where it went down at but we still talking about the David
+46:06 family he stole the title Dave stole the title car before we get back into that
+46:14 before we get back into President John Legend in his sources by kicking blue and left the aqua attack battle the battle family
+46:22 before we get into this drag and drop with Marco Morrow's circus or his thing because we just now you know Revisited
+46:29 some of this Dragon Con drop and it's a beautiful thing with a dragonfly perspective
+46:37 before you understand the Press there is the media and the media here's the dragon and the prester is the dragon and the Sign in dragon is a man is a person fears of violence towards energy
+46:46 right now you're talking about an immortal King a forever cut they want to replace it with JC say oh
+46:54 son of David Son of you can't be a son of David if you in Immaculate Conception boss
+47:01 oh no bro you a Son of God now you ain't no son today you're a Son of God you don't need to be a son of David you're a
+47:09 son of God but you know why they need to be a son of David boss because David is the firstborn
+47:18 they get legitimatized they over there uh what's it called
+47:27 it's a car man Cloud Chase yeah yeah there we go somebody sent that to me Cloud Chase
+47:35 they were there Cloud chasing off David's name talking about son of David Jesus nah man you ain't no son of David I thought you were born of a virgin
+47:45 uh JC you just want the Covenant man you want to supplant that we
+47:54 right yeah
+48:01 I have found David let's let's back it up for a for why why is our shoe
+48:07 the Holy One of Israel is our King then thou spoken vision
+48:17 to The Godly ones and said I have laid upon one that is mighty
+48:25 who's that I have exalted one chosen out the people
+48:32 I'm not gonna ask one who's Neo and this mother man
+48:40 let's go man it's about to get good this is just the intro this is just Andrew I promise you
+48:47 I ain't even click none of the links I wanted to click I'm just popping up all right so when 112 you see why we're in
+48:55 112 it could be popping off all right so I have exalted one not two not three man
+49:02 one man crazy doesn't the Creator never this ain't about confusion man you want your homicide to be the con
+49:11 I wish I can be a con because you still talk in Jesus boss all power's been given to me ain't never come out the mouth of a true car
+49:20 I have exalted one chosen other people I have found David my servant
+49:28 with my holy oil have I anoint him with whom my hand shall be established
+49:37 my arm also shall strengthen him the enemy shall not exact from him nor the son of wickedness afflict him and I will
+49:46 beat the pieces his adversaries oh yeah boss this is what we do
+49:56 and smite them that hey him how how much Y'all Gonna Hate on the Preston
+50:03 you know how many people even reconnaissance man tried to hate on depressive John investigation
+50:13 they felt it was just taking up too much shine oh man oh man
+50:21 we in cold boss so we can pop off for David we can talk that because we in cold with
+50:27 the Creator most high over everything foreign
+50:42 period boss Smite that spitting the block on the haters man
+50:51 but my faithfulness and my Mercy my Mercy shall be with David
+50:59 and through my name my name his horn be exalted I said who's the
+51:09 horn shall be with him thou we who's the
+51:16 I will set his hand also on the sea and his right hand on the rivers he shall Sign in
+51:23 call unto me thou art my father my God what is he say in Psalms 18 go get the truck
+51:30 and the rock of my salvation I will appoint him firstborn the highest of the kings of the Earth forever will I keep
+51:38 my Mercy for him my mercy and my Covenant shall stand fast with him his seeds
+51:46 my nugget we're talking nagavir can we talk in Copper color Noggins we talking Ethiopians because we're talking
+51:55 Adam see me can we talking bird face now we're talking fiery looking
+52:04 his seed also will I make to endure for ever
+52:11 his throne as the days of Heaven but man if these people started slipping
+52:19 me if these stiff necks stubborn Israelites start slipping again man
+52:28 start playing a harlot again if his children forsake my law they don't want to keep the code
+52:35 walk not in my ordinances if they profane my statue and keep not my
+52:43 Commandments then I will visit their transgression with the rod
+52:50 look this ain't no color coldness ain't no sugar coating this ain't no pansy dancing we ain't on no play play you
+52:58 getting your ass bit right now you're getting visited with the ride you ain't got no lamb boss
+53:07 where's your land we say we buy land but we paying taxes man oh you Sovereign you still getting
+53:15 jammed up man you don't got no land until the Creator restores your land to you with security you got dragons popping up
+53:24 protecting your ass that's when you got your leg when you got Security man you got your now I got my guns I got my AK
+53:33 today I didn't even have to use my 8k oh that's when you say it's a good day because you didn't have to use your 8K
+53:40 today that means you are getting visited with the ride for your transgressions what's the number one transgression
+53:49 come on Boss I'm Gonna Knock in the back of the class what's the number one transgression buff man
+53:57 boss lady Harley idolatry
+54:07 [Music]
+54:11 and I will visit their transgression with the ride all these religions
+54:18 Harley tree to this day and their iniquity was Strokes but but
+54:26 but my Mercy will I not break off from him nor will I be false to my faithfulness
+54:34 my Covenant will I not profane nor alter that which is gone out of my lips
+54:43 once I have sworn by my holiness surely I will not be false unto David
+54:51 the how we not JC
+55:03 hissy shall endure forever in his throne as the sun before me it
+55:10 shall be established forever as the moon and be steadfast as the witness in the sky are you gonna witness books
+55:21 they're talking dragons meteors
+55:29 where are your former mercies oh a while which thou did swear unto David and your
+55:37 faithfulness remember Hawaii our power
+55:44 the taunt of your servants how I do bear my bosom the tone of so many people oh
+55:51 they hating on us or what they false witnessing on us so far you got false Witnesses calling us false
+56:00 Witnesses or what wherewith your enemies have taunted over Sign in
+56:07 what where if they have taunted the footsteps of your anointing
+56:15 Baruch B Hawaii forevermore
+
+## Chapter 12: The fire of the Creator (56:26)
+56:26 you know how we do steady water flowing through the tribe
+56:33 what about you
+56:43 we cut that wall of drop Nation got that wrong we got that water drop Nation got that
+56:52 walked out walked out walked out wow
+57:02 [Music]
+57:06 we cut that wall that's all about we the servant right of
+57:17 Hawaii right jca got no story like this Jesus ain't got no story like this going to war
+57:25 against the hijacked fighting you know for the tribe being encompassed by his enemies and
+57:34 Hawaii comes down as a dragon yeah man he ain't got no story like that
+57:42 David who spoken to her while the words of this song in the day that awar delivered him he was singing this song
+57:50 the ancient love song from the hand of all his enemies did Hawaii deliver JC
+57:59 from the hand of all his enemies oh no he was a sacrifice to for all the sins of Israel
+58:08 in the world he was a sacrifice for the world since blasphemy because you still getting jammed up you
+58:18 still die you're still getting disease dog you're still getting chemtrailed on you're still getting poisoned they still shooting stuff in your arm
+58:27 where does the sacrifice kick in at man because I think we are getting jammed up boss if it wasn't for him we'll have no way
+58:36 back into heaven that's called Zeus so why don't say that
+58:43 Hawaii's our Salvation not JC a while delivered David from the hand of all his enemies
+58:50 JC on the cross say oh love father why have you for why have you forsaken me both
+59:00 forsaken me verse two and one see and he said I love
+59:08 you oh Hawaii my strength Hawaii is my rock and my Fortress and my deliverer my
+59:15 power my rock and him I take refuge not JC
+59:21 my shield and my horn of Salvation my high tower praise I cry is Hawaii
+59:37 and I am saved from my enemies
+59:46 we need saving from our enemies right you can't call on no hijacked
+59:53 only Hawaii only the breath the security
+1:00:00 only your creator your most high power over everything
+1:00:07 you feel the cores of death compassing you the floods of beta y'all are sailed
+1:00:14 me the chords of she All Surrounded me the snares of death confronted me you feel the snares of death my night
+1:00:27 in my distress I called upon the Creator and cried upon my creator out of his Temple he heard my voice and
+1:00:36 My Cry came before him unto his ears
+1:00:45 yeah the Creator got ears what else then the Earth did shake and Quake the foundations also Sign in
+1:00:53 of the mountains that tremble that were shaken because he was pissed off right he was rough he was mad mad
+1:01:02 smoker rose up from his nostrils yes the Creator got nostrils
+1:01:08 and fire out of his mouth yeah the Creator got a mouth did devour
+1:01:17 the Creator personally was upset at David's enemies
+1:01:25 he heard David in his ear bones smoke came out of his nose bone
+1:01:33 and Fire out of his mouth bone out of his mouth man so what else breathes fire I don't know
+1:01:43 a dragon and we're not saying the Creator can only take Dragon form I'm saying in battle in battle form
+1:01:50 in battle mode that might be a pretty good battle form you know we're going to talk Dragon bodies let's go let's go
+
+## Chapter 13: Dragons as people (1:01:58)
+1:01:58 hey you're supposed to shine right we're talking luminous right dragons are luminous
+1:02:05 fire out of his mouth balls smoke out of his nostrils boss
+1:02:12 all right all right so an Ethiopian is fiery looking in the
+1:02:21 old name for Ethiopia is Abyssinian fiery looking
+1:02:27 also connects to the etymology dragon
+1:02:36 cause fiery looking as a dragon you are seeing clearly you are the one
+1:02:45 you are the one with the deadly glass Third Man Handler
+1:02:56 the one with the deadly glance is the one who was fiery fired look
+1:03:04 okay not bird face but you know copper color cons that are fiery because they have the deadly
+1:03:13 glance and it's the daily glance you know shooting you know fire weapons out your eyeballs
+1:03:22 they say Leviathan you know when his eyes was opened up was like the Sun was shining you know what
+1:03:29 I'm saying so he was fiery looking the one with the deadly glance metaphorically speaking refers to the
+1:03:37 one who is seen clearly my knock because this person is a dragon
+1:03:49 man or woman Naga you a drag you are fiery you are a meat eater
+1:03:57 in other words you're depressed
+1:04:12 in other words words you are the copper
+1:04:20 you are the copper color races the burnt face Abyssinian Ethiopian fiery looking races
+1:04:29 just found here by the ethiop by the Europeans but now applied to the descendants of the
+1:04:37 Europeans born okay okay both I'm talking copper all right
+1:04:45 we're talking a lot of things
+1:04:55 talking unicorns yeah Bible unicorns do appear in some sorts
+1:05:03 of the Old Testament even an assault unicorn too straw to be cash oh yeah you
+1:05:11 got the Silence of filing yeah you got an old uh Saint Christopher right now you got Christopher Columbus
+1:05:19 yeah he's a dog here but this is a different uh Christopher
+1:05:25 right because Christopher means Christ of offer
+1:05:37 let that say get me that's that's again both Sign in
+1:05:45 offer is a uh City of Gold and means go
+1:05:55 over also a person a villa oh for you know
+1:06:03 now you are back in your eberfo right
+1:06:13 are you back in your drop top flow younger son of Eber but generator of 13 Arabic tribes
+1:06:22 but we're just talking era proper don't don't go crazy we're talking air prop because there's an air of uh improper
+1:06:31 in Arab it's just a Rabbi law giver but what law are you giving are you keeping the cold that's a real
+1:06:40 Rabbi right that's a real Rob right that's a real uh Arab Arab
+1:06:51 many of uh which I see many of which as Hazard moth
+1:06:57 has her mother Sheba Sheba oh fear and Javier
+1:07:07 have been identified
+1:07:19 oh Fair so he's the Christ of all fear and you could link o fear just put in oh fear
+1:07:27 city of gold or oh fear gold just get the drop all right let's go told y'all we had 112 we out of here
+1:07:38 we talking go but we also talking copper which is the interesting thing
+1:07:50 Christ of all fear will be the anointed of the gold man and who's searching for the gold Christopher and what does
+1:07:58 Christopher really look like the Christ of old fear is a sign as a father
+1:08:06 now they say oh Saint Christopher he was back in the 200 A.D again they moved the timeline around how they want to they
+1:08:14 create Phantoms they create duplicates but we'd undug pretty deep on Christopher we'll get back in that
+1:08:21 drought with the Christ of old for flow uh the science of fire live flow the shepherd's syphilis because the cephali
+1:08:30 is the syphilis and the shepherd's syphilis was cursed by their god Apollo or tahooty or Thoth
+1:08:38 because he didn't want to worship him as a God he wanted to worship the king out this as a God so they got cursed with dog heads
+1:08:47 this is not natural boss this is the unconsciousness
+1:08:55 yeah you guessed it the dragon is not the serpent the dragon
+1:09:05 we're talking about the universal Spirit the ruwa is the blood of that dragon
+1:09:13 The Vessel in which the spirit is contained is that track and they slay the dragon with the
+1:09:22 product of Connie and shio the coming together of opposites now you got a black and white chessboard right
+1:09:33 and the serpent is just now bursting into consciousness cause it's not natural here
+1:09:41 it's not natural here this is what popped off the flood
+
+## Chapter 14: Adversaries and Satan (1:09:49)
+1:09:49 Saint Christopher the dog head
+1:09:54 [Music]
+1:09:56 it's a compass man who died of gout in the gout and syphilis has a lot to do with each other
+1:10:03 but let's go back to the Dragon
+1:10:14 the Genesis ultimate the final form of the serpent of Genesis right we can now see clearly we talk in the track Sign in
+1:10:23 and even uh like we say all the time in the Garden of Eating that Dragon was then cursed to have to
+1:10:30 squirm around on his belly but what was it doing before it was cursed I mean the snake you know what was the snake doing before it was cursed to be
+1:10:39 on his belly what was the snake doing flying snake snake on fire flying in the sky was it a crawling snake a jumping
+1:10:49 Snake a flying what what or we're just talking a dragon that got cursed to have to lose his wings and couldn't
+1:10:56 fly them does that make more sense final form of the serpent in Genesis
+1:11:04 so it is naturally associated with the devil right just like Levine
+1:11:13 just put in Satan In etymology
+1:11:30 I'm not going to be the best president John of all time I went off so it's a lot of fun man to
+1:11:38 surf a familiar wave or nice man Satan around okay okay
+1:11:45 supreme Supreme evil spirit adversary right Hebrew
+1:11:53 and so who is your saying let's just think about that who's plotting against you
+1:12:03 who's opposing you honestly sometimes we oppose ourselves
+1:12:12 you know how we oppose ourselves
+1:12:22 who's your Satan who's your adversary who's the devil how does it call yo dragons the devil
+1:12:29 like the dragons or Devil's Tower the tree style and Wyoming right
+1:12:41 besides you oppose yourself the children of Israel oh man even as
+1:12:51 Hawaii loves the children of Israel though they turn to other guys
+1:13:02 sometimes we oppose ourselves by turning to these other gods JC I'm looking for Muhammad I'm looking for
+1:13:11 this I'm looking for Buddha I'm looking for whatever you into oh I'm My Own guy whatever you into
+1:13:18 we are our own adversary we're we're literally plotting kids sometimes we plot against each other because we want to spin the block on each other
+1:13:27 you wanna call each other Ops and act like we you know don't have no respect for life
+1:13:35 we're out of code we're not ready to return seek Hawaii ktc
+1:13:44 m-h-o-e and get that man songs we came that way we're talking the end of days cause so
+1:13:52 are we in any days or are you ready to pop up are you ready to pop up that's how we oppose ourselves
+
+## Chapter 15: Leviathan revealed (1:14:05)
+1:14:05 but who else is opposing us thinking about it remember it's a more and more war
+1:14:12 obstructing us you know what I'm saying so a Satan adversary someone imposing you they trying to throw Leviathan in
+1:14:20 this man I put in Leviathan what excuse me excuse me let's get this right
+1:14:29 okay a form of saying come on to who who's he opposing
+1:14:38 who's the opposition of Leviathan in the Book of Job is he not hawa's Dragon read the book of Job is he not the Creator's
+1:14:47 dragon creators bragging about him like Hey man who could who could put a pierce a hook in a fight man only me man only I could
+1:14:56 control this dragon only I can control this Dragon y'all can't control this dragon how can y'all control me I'm the
+1:15:03 Creator I think Leviathan sunk Atlantis this is just a wild thought right Sign in
+1:15:12 I think Leviathan was given the order to sink that island and Leviathan can very well do it
+1:15:19 you know he's the fiery looking one and that makes him an adversary to the Eye Jack the Atlantis hijacked Egypt hijack
+1:15:27 American hijacked he's a he's a you know he becomes the red dragon in Revelations
+1:15:35 they turn him into this evil dragon form of Satan because of the Book of Revelations Revelation 12 right
+1:15:45 nah man they give him Leviathan a bad rap cause he's Twisted all the Twisted
+1:15:51 crooked serpent the vibe he's Twisted because he's a twisting
+1:15:59 dragon he's a coiling long twisting Dragon he's physically twisting he's not messed up
+1:16:08 in the head Levi right ain't the tribal Levi the priest
+1:16:15 what you mean he's twisted right oh you want to practice law
+1:16:24 that's Levi that's law Levi is long what do you mean he's twisting
+1:16:33 oh yeah the crooked serp you might want to dig on Psalm 74 why
+1:16:40 not man we gotta we gotta free Leviathan man free Phineas free Levi man be careful
+1:16:49 when you free leave by make sure you ready cause he can be in the adversary if you're out of code he did think Atlantis so I'm 74.
+1:17:00 we talking dragons we gotta talk Psalm 74. it's very interesting right we went through a lot of translations on this but
+1:17:09 you know I'm just getting this for reference for reference purpose we talk and drag
+1:17:18 Levi didn't want to call him a devil right they want to call him a saint Christians that is and the Muslims none
+1:17:27 of them Christianity and Islam are not rocking with no dragons right they call the dragons gen over there or Satan or
+1:17:36 you got good Angels you got bad Angels they're still Angels you got good dragons you got dragons out of code
+1:17:43 that's just what it is good there's a it's a frequency War right so you know every dragon has to choose up
+1:17:52 right just like you just like you
+1:18:04 Psalm 74 verse 12 yet Hawaii is my king of all working salvation in the midst of the earth thou did break the sea in
+1:18:11 pieces by your strength thou did shatter their heads of the sea monster monsters and the waters right so you got this
+1:18:19 multiple head situation seven heads Revelations 12 red dragon going crazy
+1:18:26 you also got a multiple head Leviathan right but why did he get sacrificed
+1:18:35 this Leviathan was a sacrifice and the sacred text it says he was sacrificed as meat
+1:18:43 for the children in the wilderness and this is what you're calling your Mana also he was sacrificed to be a canopy
+1:18:53 the Leviathan scales were used for the farmer mint that's why they say the Book of Job is
+1:19:02 the oldest book some people firming you talking firmament talk
+1:19:09 but let's go is the firmament made of Leviathan scales
+1:19:16 is the man leviath in me and I'm sure Hawaii can create more
+1:19:22 leviathans but let's go thou did break into pieces that by your strength you shattered the heads
+1:19:31 of the sea monsters in the water without crushed now they crushed the heads of Leviathan
+1:19:40 huh huh would you say boss multiple head drag just like Revelations huh
+1:19:48 and that's when they're talking about oh the evil Twisted crooked serpent he's twisting he's a long Dragon he's Sign in
+1:19:56 twisting he ain't crooked because he got he got an attitude problem you got multiple heads uh oh
+1:20:05 thou gave him to be food my nugget to the folk inhabiting the Wilderness my
+1:20:12 did the children of Israel go into the Wilderness and did they eat the manna
+1:20:20 falling from the sky okay Let Me Clear My Throat
+1:20:29 that deadly Fountain and Brooke dry up ever flowing Rivers dying is the day thine also is the ninth that has
+1:20:37 established luminary and son so there's this difference between the luminary and the sun I guess that's the
+1:20:46 stars in the Sun thou has set all the borders of the Earth we ain't talking about spinning ball are
+1:20:53 we both has made summer and winter man so
+1:21:00 the vibe thing was sacrificed his food to the folk inhabiting the Wilderness Leviathan was sacrificed so that you
+1:21:09 were able to eat when you had no food when I now they got Jesus with their fish right
+1:21:16 with his fish and he got enough they see how they flipped the store he he turned a little fish into a lot of fish and
+1:21:24 everybody ate the fish and everybody ate cause they ate the fish cause Geniuses turned the fish and made everyone had
+1:21:32 enough fish that don't make no dance but Leviathan is definitely enough fish
+1:21:41 and last time that I checked he is a
+1:21:49 what they call it before
+1:21:59 they be flipping this thing he is a giant sea fish well there we go see Adam
+1:22:08 another uh breakdown this has a sea fish right so he's a big big old sea fish sea serpent
+1:22:17 C monster you know what I'm saying this is who was sacrificed he was sacrificed
+1:22:22 so the children of Israel can eat man psalm 74.
+1:22:29 first 14. you crushed the heads Revelations 12 7 head dragon
+1:22:38 gave him to be fooled you think Hawaii would give Satan to be
+1:22:47 food in the wilderness how the hell is leviathan a form of say
+1:23:04 come on man
+1:23:12 [Music]
+1:23:13 serpent in the garden right so it is naturally associated with the
+1:23:25 Devil stop it stop it you see how they did it right in
+1:23:33 your face associated with the Devil is the same as Sam
+1:23:42 sometimes regarded as a form of Satan huh Satan is an adversary
+1:23:49 or someone opposing you and you got to say who was this giant sea fish opposing he couldn't have been opposing us if the
+1:23:57 Creator made him food to the folk
+1:24:04 inhabiting the Wilderness boss the Creator won't feed you no negative energy
+1:24:13 that's that manner come sometimes regarded as a former say
+1:24:24 uh associated with the Devil we just talking drag Leviathan
+1:24:32 Joe The Book of Job chapter 30.
+1:24:37 let's go in the book of the Apocalypse we read Sign in
+1:24:43 that with its Tale the dragon swept a third of the Stars Oscar
+1:24:50 flung them to the Earth I'll be back in the New Testament okay well let's go
+1:25:02 so this is uh let's pick it up from here oh man I'm having too much fun I'm going a little
+1:25:10 crazy I have too much so this is gonna pick up exactly where we at and this is also going to lead us
+1:25:18 right to the Copper drop the copper color Contra right so let's go I'm out of here just press the 112 we out of here man
+
+## Chapter 16: Hebrew roots of divinity (1:25:27)
+1:25:27 read with me man re-witness serpents in the Bible right now chemical
+1:25:38 serpent our chemical track let's go serpents Hebrew nahas
+1:25:54 or my nagas let's go are referred to in both the Hebrew Bible
+1:26:01 and the New Testament whoa whoa slow down
+1:26:08 slow down fast talker slow down
+1:26:35 talking Tans and tennis and this is where they like to hide in our tents this is where salty boy likes
+1:26:43 to hide in language is that the tan represents the Jackal or the sign of civilized dog-headed man
+1:26:50 right and the tanine is the singular form of dragon and Hebrew right so you
+1:26:57 have Tas and tannenes you got jackals and Dragons both coming out that tan flow
+1:27:08 is the plural of the Jackal or the tan the tanani that's the plural of the Dragon
+1:27:15 in the Hebrew
+1:27:25 but the Jackal doesn't see clearly no The Silence of fireline they don't
+1:27:37 see clearly
+1:27:52 they're just now bursting into consciousness they are artificial intelligence one-on-one
+1:28:00 they are the alchemical serpent the dog had it you know we got before
+1:28:09 out of I think it was uh the mass say the masse book
+1:28:15 uh one of those Mason flows you know where it Lily gave us the drop that the to the indigenous
+1:28:24 intelligence Consciousness the serpent is the fox it said and then I thought about Dora the Explorer Swiper no
+1:28:31 swiping and all that the fox is always trying to swipe and steal and Jack the jackals right right that's the server
+1:28:41 that's the serpent not even the snake I don't want to give a snake a bad rap
+1:28:50 it's this dog-headed man that's the alchemical sir all right what else we got
+1:28:58 because we about to go right in on Mars and the Brazen serpent or the copper dragon and we're gonna take that into the
+1:29:06 copper drop into why the copper is so important when you talk Israel
+1:29:15 most people don't correlate Israel with copper but we about to correlate copper with Copper Dragon
+1:29:23 with Israel man let's go so serpent in the Bible okay okay okay
+1:29:30 referred to in both the Hebrew Bible or the tonight
+1:29:38 and the New Testament right but the New Testament flips it to this Revelations evil dragon and the
+1:29:45 the tonight the dragons Gave Me You life so one is giving you death one's giving you life
+1:29:52 what does that sound like serpents right the serpent brings everything to life Sign in
+1:29:58 but yet it kills everything that's death the dragon does what oh yeah
+1:30:07 a symbol of renewal it's a symbol of water Divine water power
+1:30:15 it's a symbol of the vessel in which the spirit is contained Living spirit life
+1:30:22 Dragon represents life it's mysterious to these hijacks the chemical serpents and personal
+1:30:29 nature unconsciousness it is not mysterious it is their Cosmic cosmic dragon
+1:30:40 it's not mysterious it's underneath the firmament and it's killing everything 440 Hertz is the cosmic serpent 440
+1:30:50 Hertz is the alchemical serpent it's the frequency rule serpent track
+1:31:07 assemble of the serpent or snake played important roles in religious traditions and cultural life of ancient Greece
+1:31:14 Egypt Mesopotamia and Canaan the serpent was a symbol of evil power and Chaos from the underworld as well as a symbol
+1:31:22 of fertility life foe healing
+1:31:33 rebirth or read no
+1:31:48 but like I can't make this stuff up all right we're just surfing away so rebirth renewal fertility life healing is
+1:31:56 different than chaos underworld evil power that sounds like they have chemical Serpent versus their chemical snake
+1:32:04 right so nahas Hebrew for snake or dragon is also associated with divination
+1:32:11 divination over the Creator power including the verb form meaning to practice definition or fortune telling
+1:32:19 nagas occurs in a Torah to identify the serpent in the Garden of Eden
+1:32:30 this is when we play the game is snake or drag right so throughout the Hebrew Bible it is also used in conjunction
+1:32:36 with saraf so wrath means what the fiery ones man
+1:32:57 Hawaii the highest order of angels are the
+1:33:04 Seraph the sort of Fame the one burning ones it burned just like the
+1:33:11 Ethiopian Bird right fiery looking seraphine are the highest order
+1:33:19 angels so how can they be evil if they're angels
+
+## Chapter 17: Indigenous connections (1:33:27)
+1:33:27 oh my God always answer me man
+1:33:37 we're talking the highest order angels we ain't talking we see there's a duality here on one end with serpent you're talking Evil Revelations New
+1:33:45 Testament Christianity right all the other flip side or the real side with the tonight you
+1:33:53 talking life Moses makes a copper dragon that gives the tribe life
+1:34:04 a Seraph is an angel of the highest order an angel is a dragon not a man with wings man that's
+1:34:13 Christianity an angel is a dragon the highest ordered angels are the burning ones right
+1:34:22 or dragons we're talking men with wings we're talking the burning ones it Burr
+1:34:31 the word seems to have some enema etymological sense of flying right
+1:34:39 or fiery right flying snake or dragon have you seen a flying
+1:34:47 snake have you seen a snake with wings come on keep it real not even in nature is there a snake Sign in
+1:34:56 that's just popping off flying all day in the air but a dragon flies all day does what he wants to do right high up
+1:35:04 in The Ether high up in the either I never been oh man I'm down here in the
+1:35:12 swamps with these flying snakes oh what's that in the air flying oh that's just a snake a flying snake stop the
+1:35:18 play play stop the Cavalry man no cap on my number two pencil
+1:35:24 a fire flying serpent is a fiery flying dragon and the Seraph is an angel seraphim
+1:35:33 Isaiah chapter six man I heard these
+1:35:40 Angels these dragons are singing Holy Holy to Hawaii these dragons are in the throne room of Hawaii
+1:35:47 singing holy holy is our creator and they're not evil Revelations evil dragon New Testament
+1:35:56 hell no these are Hawaii's dragons the highest I say
+1:36:06 highest order of the Angel is
+1:36:13 the burning one
+1:36:23 Hebrew first name we're talking rebirth Hebrew for drag is also associated with
+1:36:30 divination let's get it from here throughout the Hebrew Bible it is also
+1:36:40 used in conjunction with Sarah to describe vicious serpents in the wilderness or we're talking dragons kind
+1:36:49 I mean Leviathan was food for the kinds of the wilderness and why'd you get such a charge up
+1:36:58 because you got charged up from this Dragon you got renewed that man that gave you renewal special medicate if you renew we're not
+1:37:07 just talking meat man we're talking energy frequency and vibration a wise dragon
+1:37:14 sacrificed as food as food as
+1:37:21 food Mana
+1:37:34 okay thou gave him to be food to the folk and have it in the world
+1:37:48 wow in conjunction with survive to describe
+1:37:57 vicious dragons in the wilderness the tanin a dragon monster
+1:38:04 a dragon also occurs throughout the Hebrew Bible Tani is a dragon
+1:38:12 they say monster in the book of Exodus the stays of Moses and Aaron are turned into serpents
+1:38:21 anahas for Moses a tanin for Aaron
+1:38:29 in the New Testament the book of rap here we go we go right to the end of the New Testament to the Revelation makes
+1:38:37 use of an ancient Serpent and the dragon several times to identify Satan and that's why I said sometimes sometimes a
+1:38:45 form of Satan is a leviathan right so let's go all hijacked City the serpent is most
+1:38:52 often identified with hubristic Satan sometimes with Lilith man who we could do the whole drop on Lilith first woman
+1:39:00 of creation right because there's some stories that she was the first Aqua popping off of creation and there's a
+1:39:08 whole storyline and bloodline to do with Lilith and it could include Nebuchadnezzar who feels he had a claim because he's
+1:39:17 from the bloodline or he's the son of Lilith oh
+1:39:25 that's for my wave Surfers The Narrative of the Garden of Eden and the full the fall of humankind
+1:39:32 constituted mythological tradition shared by the Arabic religions with the pr with the presentation more or less symbolic Sign in of Jude judeo
+1:39:41 Christian morals and religious beliefs let's go
+1:39:54 Journal of Book of Mormon studies I said we're going to use these Mormons to talk Moshe and copper Dragon did I not yeah
+1:40:03 pull up the link you got the last managers all right you get the lens before they eat the packs
+1:40:11 you had to let some AI dominant and supporting the packs we appreciate you we need your support you got one pack get another one
+1:40:19 for the homie so he can have all the drive just keep supporting and it helps us you know what I'm saying so the water to you
+1:40:27 um oh man Moses's Brazen serpent as it relates to
+1:40:35 serpent worship and mesomere so let's see if we can see clearly let's go serpent or dragon
+1:40:46 this is uh by Wallace e hunt Jr this paper shows that the account of Moses's Brazen serpent as taught by the
+1:40:53 nephite leaders this is Mormon talk hey I told you I look out for us brand new series
+1:41:00 Mormons digging deeper cause we gonna dig deeper and connect really connect the indigenous flow going through that
+1:41:08 Book of Mormon man with our Presta flow like only we can here in drop Nation
+
+## Chapter 18: Quetzalcoatl and Joshua (1:41:18)
+1:41:18 this paper shows that the account of Moses's serpent or dragon as taught by the net five leaders parallels the
+1:41:25 simple and the name of the Mesoamerican power it's a quota and the only reason why they're venerating him as a God
+1:41:32 because they venerate all of us as a god Joshua David
+1:41:40 Moses uh Sheba as Shiva they they venerate our people man
+1:41:48 Adam and Eve like Mary uh Marion turns into Mary and there's a whole Mary worship they venerated us as guys
+1:41:56 because that's the power and you know we don't get tied up in that we see clearly right we see clearly we got that Dragon
+1:42:04 right so just see clearly get the babies out and say if there's a connection there's
+1:42:10 a parallel between
+1:42:19 this Moshe Dragon flow and the way the dragon is connected with this
+1:42:27 Mesoamerican or indigenous American quetzalcoato which according to uh you know Mass say in the
+1:42:35 book of the beginnings love to pop Cool connection the literal you know Hebrew Joshua with cancer cowardo and says you
+1:42:43 know it here's ketchup wearing a row full of crosses because the guadal leads his people to the promised land Joshua leads his
+1:42:50 people to the promised land yeah he's a Promised Land not right so it further shows that the term flying
+1:42:58 news and the Nephi but not in the biblical account of the fiery sir
+1:43:06 has parallels in the old and new worlds let's go
+1:43:16 Wallace e huh
+1:43:27 archaeologists and Scholars agree that they were countless documented instances of serpent worship and varying forms throughout human history yet despite the
+1:43:36 innovable very varieties of serpent worship only in mesoamerica do we find a pre ponderance of feathered serpent
+1:43:45 worship or veneration anybody that you look up to that you're writing about they're going to say you Sign in
+1:43:53 worshiped they say you're going to worship the sun because you did get burned by the sun the sun was rocking with you they say you worship gold
+1:44:01 because you got all the gold they say you worship the dragon cause you got the dragons right so let's go
+1:44:08 Carrasco infect emphatically states that there is no doubt that serpent symbolism and more specifically feathered serpent
+1:44:16 symbolism now the history challenges come and claim that these dragons had wings and
+1:44:23 feathers right these dinosaurs had feathers right okay
+1:44:32 spread throughout the architecture of ceremonial centers in mesoamerica and remember the end of Jurassic Park I
+1:44:40 think the original OG Jurassic Park and it showed the birds flying at the end they were trying to tell you that these dinos had feathers and wings and that
+1:44:50 this Birds is connected with these dragons but let's go
+1:44:57 The God Who was represented by statues and pictorial representations of Father's serpent feathered serpents was known as quinceaque
+1:45:06 although the ancient peoples of Mesoamerican worship many different gods the beauty of an indigenous bird Soul
+1:45:13 Capture their interests that they not only bought its name but used its form as well to represent
+1:45:22 their principle and most Revere Godzilla by the talk text and Aztecs and cuckoo
+1:45:30 Khan and kukumats by the Mayan right
+1:45:43 yeah my I got the popovu I got the popovu up and go get it out the drive Library like I said we surfing away
+1:45:52 you might as well just get to drop now click the link below or get in the drive Locker so you too
+1:45:59 can have the trial it's protected it's protect but yeah we're gonna get some of that surface of wisdom so get that acceptance
+1:46:07 of wisdom and way up at the top I mean I know we got a lot going on in
+1:46:14 the droplet library but just you know scroll through the top
+1:46:21 and get the papa vu foreign
+1:46:36 which means the root people man the root knockers to pull up that Papa vu
+1:46:45 pull up that returns of the serpent of wisdom
+1:46:51 I'd have marinated it we ready to pop up
+1:47:01 this Peru is the land of our beginning where we went from the old Red Land
+1:47:09 okay pull up this uh Serpent of wisdom by Mark tomorrow Pig but first get the popovu
+1:47:18 get ready to talk complicated cons and most shame copper dragons you're talking against a kawado the
+1:47:26 quetzel I mean the quetzle bird is the rainbow bird the rainbow dragon the koato is the dragon the kettle was this
+1:47:34 rainbow bird that only exists in the cloud Forest Way High high high ether
+1:47:41 elevation you're going to find the quetzu which is a rainbow bird that connects to the rainbow dragon and
+1:47:49 that connects to Genesis uh chapter nine I'll put my bow in the sky I put my dragon in the sky and anytime you see
+1:47:56 this rainbow dragon just remember I'm not gonna flood you out again like this right so
+1:48:03 talking to cattle drive and how does it kick off Sign in
+1:48:20 right here right here okay
+
+## Chapter 19: The divine couple (1:48:33)
+1:48:33 so this is how it begins this is the Maya cliche sacred text Here We Shall Gather the manifestation the Declaration
+1:48:40 the account of The Sewing and the dawning by the framer and the shaper
+1:48:49 that's not one androgynous God it's the framer and the shape which is why you got The Duality or excuse me the the
+1:48:58 duel or the plural when you hear when you read gods or in plural form
+1:49:05 and the Genesis account you know what I'm saying so any of that pluralness is referring to
+1:49:14 framer and shaper right she who has borne children
+1:49:27 he who has begotten Sons as they are called along with hanapu possum anapu coyote
+1:49:36 great white bakari coyote Sovereign and cancel serpent
+1:49:45 translation translations we're talking dragons so this quetzel
+1:49:51 is a reference to a lofty Rainbow all-colored Dragon
+1:50:06 uh same Dragon that's coming Psalms 18 fire out of his nostrils
+1:50:13 smoke out of his nose the kids heart of leg heart of sea creator of the
+1:50:21 green earth ah creator of the Blue Sky ah what does our boss say I created I made
+1:50:29 it out the firmament raqua I beat it out it's the handiwork of your creator
+1:50:38 and what does mama say Proverbs 8 I was the first of his Creations I was popping off before the waters before the boundaries
+1:50:46 car after Mama everything else was created but mama's the first of all of his works
+1:50:56 of old and they connected with the castle flow you know I'm saying which connects to
+1:51:03 this rainbow flow and his Dragon flow not quetzalcoato as a deity as a as a
+1:51:10 person as a man or whatever so when these hijacks look into us they always get it wrong
+1:51:18 they always get it wrong we're talking about the great quetzel we're not talking about just ketchup who is a you
+1:51:26 know servant of the Creator leading his people to the promised land we're talking about the power that gets a kawado serves just like Josh Hawa has
+1:51:35 hawaiianest name Quezon cowardo has the quetzel in his name but the big dragon is your Aba
+1:51:43 these are the titles for the Divine couple when I talk about one and drives
+1:51:50 in his alchemical serpent God we're talking about mama and daddy
+1:52:00 building a house together like Proverbs 8 she says I I Delight him
+1:52:07 I gave him Delight they rocking as one Divine couple
+1:52:19 ha wow
+1:52:30 you see barely my nuggets
+1:52:41 let's start in Proverbs four okay you know look we are saying pure water
+1:52:49 what has solid been talking about hear you children instructions of a father and intend to know understanding what his
+1:52:57 mama's saying problems hey I am understanding for I give you good Doctrine forsake you not my teaching for Sign in
+1:53:03 I will sign into my father tender and and only one in the sight of my mother he taught me and said unto me let your
+1:53:12 heart hold fast my words keep my Commandments
+1:53:19 and live keep the cold get wisdom get understanding cause Mama is understanding she's gonna tell your
+1:53:27 prophecy forget not neither decline from the words of my mouth forsake her not
+1:53:33 who's her wisdom is her understanding is her
+1:53:40 she is not him he is not her but they they are rocking out
+1:53:56 they are rocking out
+1:54:06 let's go to Genesis get your sword out but I'm not gonna go to Genesis
+1:54:25 in the beginning her walk create the heaven Earth now the Earth was unformed and forward and darkness was on the face
+1:54:33 of the deep and the spirit of Hawaii hovered over
+1:54:41 the face of the waters so as a wise creating Heaven and Earth right the Earth is without form and it's
+1:54:50 dark and a pop of old clarifies it and says you know this is not describing this
+1:54:57 this power that is creating something out of nothing it's using the elements to create
+1:55:07 the spirit of Hawaii hovered over the face of the water and Hawaii said let there be light if there was light there wasn't sun right
+1:55:16 sun was created later there was a lie of Hawaii the light of the throne
+1:55:23 the throne room a while Saw The Light it was good her water divided light and darkness right you read about it right let there be a
+1:55:32 firmer man in the midst of the waters let it divide the waters from the waters God that's not outer space
+1:55:41 I'm talking that water
+1:55:59 verse 26 Hawaii said let us make man in our image boss
+1:56:07 huh so that plural that us that hour
+1:56:16 let us make man in our image
+1:56:25 it's referring to he who has begotten Sons
+1:56:34 foreign
+1:56:42 [Music]
+1:56:59 mail out of these ingredients and an ABBA who shapes with frequency vibration
+1:57:16 that us that hour we're talking framer refers to one who makes something by putting things together in a building from stone or adobe a meal
+1:57:26 you eating man you got that food a meal from various ingredients or a woven Clause from Individual threads
+1:57:33 shaper but tall refers to one who makes something by modeling molding
+1:57:39 [Music]
+1:57:41 pottery from clay or sculpture from carbs though
+1:57:51 this gives thus giving shape to an otherwise amorphous substance
+1:58:01 amorphous substance uh like the Earth was unformed and void
+1:58:08 Darkness was upon the face of the deep framer and shaper Sign in
+1:58:20 kitsu then they got the ketchup
+1:58:31 but they're using the same frequency because he's connected with the Creator he is a quetzu I'm saying just like he
+1:58:40 is a you know
+1:58:42 [Music]
+1:58:42 um like a Joshua you know still carrying a name or an eve or Koba is still carrying
+1:58:49 the name the flow the frequency whether you're talking indigenous talker straight up Hebrew biblical talk
+1:58:57 these are titles for a Divine couple of Coke Jimenez translates their cliche names
+1:59:06 along kajalon and simply mother and father a more accurate translation for all of them
+1:59:14 however is she who was born children so they got their Allah and his love they're not connecting the Allah with
+1:59:23 the alarm right okay they've split the father and mother in Christianity and Islam the main two
+1:59:31 religions right they've made Christian the Christian God this male God who's always by himself he has no woman he has
+1:59:39 no pop-offness right um then you got alarm or Allah which annoying or not knowing you know
+1:59:48 it's effeminine because that all the AL is effeminate to Bear children
+1:59:55 she who has borne children from the perfect aspect of the root verb a l to Bear children are you referring we're talking Maya
+2:00:04 cliche root talking they're talking Islam they're talking behind me we're talking Kisha Mayan root
+2:00:12 talk oh to Bear children it's feminine so they split the male and feminine and
+2:00:21 they gave us hijack reflections of the male God and Christianity and effeminate God and Islam they've gave us water downness
+2:00:31 genericness so they can get the masses involved with this generic flow but the root of it all
+2:00:39 the Shay of it all is to coming together of the mother and the father to form a house just like you
+2:00:48 do my life you're a representing the great Throne the great house
+2:00:57 it also has a father mother heart of the lake heart of the sea created the green earth Ama created a
+2:01:06 blue sky Abba who created the farmer man right the blue sky okay
+2:01:13 let's go
+2:01:16 [Music]
+
+## Chapter 20: Numbers and the brazen serpent (2:01:24)
+2:01:24 so the Book of Numbers right numbers 21.
+2:01:28 make thee a fiery serpent while we're talking snake or dragon Go come on I'm gonna put you to the test man
+2:01:36 trying to put us to the test we're gonna put you to the test fiery serpent we talking
+2:01:44 snack dry I'll wait have you ever seen a snake on fire and
+2:01:51 if used for any good man but that's how you saw snake on fire just just go think about that man
+2:02:00 when's the last time you saw a fire-breathing dragon depicted in any of these movies Game of Thrones whatever the case is right so a fiery Dragon
+2:02:08 they're coming out the Woodworks right How to Train Your Dragon this and this and that Lord of the Rings dragon Dragon Sign in drag
+2:02:17 Avatar tracking Dragon track make thee a fiery serpent the single Hebrew word
+2:02:25 which is here employed is saraf Right burning ones right highest order to
+2:02:32 hands right numbers 21-6 where the word Hashem or dragons a serpent also the
+2:02:40 meaning is also in the fall of hers in which it is said that Moshe made a serpent of brass and this is where we're going to focus
+2:02:49 for the next few minutes did he make
+2:02:56 a snake a brass snake or Copper Dragon
+2:03:05 his word brass is tricky because before you had any alloy medals and you know brasses and alloy you know
+2:03:13 before you had that back in those days you didn't have them adeloids man you you had the copper man and an etymology we're gonna get it
+2:03:21 right quick when you talk Brazen or brass you just talk copper even the brown drivers Briggs put down the brass
+2:03:29 as the copper so stop the play play there ain't no brass back then we talking copper
+2:03:37 copper copper color car Copper Dragon to keep that in mind let's go
+2:03:50 back to the quetzel right so this catch a coato or Joshua is you know rocking this this Castle
+2:03:59 title this rainbow title he's representing this Co-op to this dragon although the ancient peoples of
+2:04:07 mesoamerica coercedure many different kinds of beauty of indigenous birds so capture their interests that they not only borrowed its name but used it as a
+2:04:14 form as well to represent their principle and most Revere God gets acquired about a tall text Aztecs right
+2:04:22 Avatar 2 Google Minds by the Maya all different titles
+2:04:27 [Music]
+2:04:30 I love the fine print I love the flat print because these titles refer to the same God the interpretation feathered or
+2:04:38 plume serpent is the same the Aztec word quetzu is the name of the bird and also
+2:04:45 means tail feather just type in quetzel and put cloud force and you you'll
+2:04:54 connect this rainbow bird you'll see a rainbow bird right talking rainbows in the sky all right let's go Genesis talk
+2:05:03 tail feather the word cuato means snake or what Dragon so they're they're interpret the Mormons
+2:05:11 they're going to give you some drive and they're going to give you a lot of deception right you see clearly you the drag snake is the dragon okay let's flow with
+2:05:18 me cuado is the dragon kitsu is the rainbow bird combination of two words could cool many
+2:05:27 feather and Khan meaning snake or dragon snake or Dre
+2:05:36 yeah man car we talking Dragon talk cause that car as we'll get in Marco
+2:05:43 Morrow's Serpent of wisdom that car in the language man always is connecting you back to the track and the car is the
+2:05:51 Dragon this is a maruka and you are an American I mean America
+2:05:58 and they even spell it the same c-a-n right American c-a-n or is it called
+2:06:04 dragon a maruka I love the fine print let's go
+2:06:18 in the mic Google mods means green feathers Coke mats means serpent or Dragon uh oh Green Dragon green feather Sign in
+2:06:26 Dragon free feeding the queso all right all right
+2:06:34 all right so the native native to the highlands of the chipas
+2:06:43 Chiapas Mexico is a strikingly beautiful creature with
+2:06:53 three foot long iridescent green tail Crimson breast a myriad of other bright
+2:07:01 colors on its coat although quetzalcoato's origin is clouded in obscurity the Legends the few
+2:07:08 pre-columbian writings except extent today in the early post Conquest writings containing abundance of
+2:07:16 material on this ancient and revered power right they say God these
+2:07:23 accounts are contradictory and Vary widely both on the gods attributes and the details of how he was worshiped
+2:07:31 undoubtedly due to the Millennium of Discretions of digressions from the original concept
+2:07:38 from the end of The Book of Mormon to the time of the conquest hijack City
+2:07:50 however through all this maze we find that the mass Americans
+2:07:58 indigenous knives consistently endowed kids acquired with many christ-like attributes
+2:08:06 and this is why the Mormons consider kids acquato as their Jesus Christ
+2:08:16 yeah look it up boss when they talk Jesus they talking the
+2:08:24 indigenous quetzalcoatomy they're talking Joshua who Moses laid his hands on you know
+2:08:42 Deuteronomy we're talking Torah let's go to Deuteronomy 34.
+2:08:58 y'all still surfing away for me foreign
+2:09:07 [Music]
+2:09:25 [Music]
+2:09:36 so we got before you know Moses supposedly died uh in Mount Nebo somewhere
+2:09:44 nobody know right verse 7 and Moses was 120 years old when he died his eye was not dim nor his
+2:09:54 natural force abated meaning lessened his natural force was never lessened or
+2:10:03 taken away how could he die if his natural force was never abated never taken away and the children of Israel
+2:10:10 went from Moshe in the plains of Moab in 30 days so the days of weeping in the morning for Moses were ended and Joshua
+2:10:19 or quetzalcoato yeah the son of noon which is the seed in Hebrew was full of the spirit of
+2:10:29 wisdom we're talking Ama so the ruach of Amma
+2:10:36 field gets a koala or Joshua from Moses had laid his hands on him
+2:10:47 so all the Miracles and pop off this Moses was doing you know spreading the water so the tribe can cross on dry land
+2:10:54 Joshua start doing the same dog all day he split the waters too with that staff
+2:11:03 with that Emerald scepter that pressed deceptor who was president who was the priest king Moses the priest
+2:11:11 king Joshua was a priest kid gets a koalas priest King David's a priest kid Abraham's a priest okay Isaac's a priest
+2:11:20 okay Jacob's a priest kid can you can you dig it
+2:11:28 Moses had laid his hands on him that's why Joshua got this drop foreign
+2:11:42 this is why they're giving him christ-like attributes Sign in
+2:11:48 as Moses laid his hands on kids acquire and in our language
+2:11:55 they would call Moses hawamakawa mock Hawaii h-u-a-m-a-c the mock is the mark
+2:12:04 we'll get back on the picks because the pigs use that title the mock title are we see it clearly boss
+2:12:12 gets a koala was the creator of life gets koala taught virtual kids squatter was the greatest Lord of all right so this is all what they're claiming as
+2:12:21 these attributes but let's go let's go let's go we see it man to further add to the entanglement the
+2:12:29 meso Americans saw their rollers in some manners as avatars oh
+2:12:35 [Music]
+2:12:39 oh we're talking cuckoo Kai we're talking Avatar 2.
+2:12:43 but you see avatars of the spirit of God now we're going to talk Dragon bodies
+2:12:51 and just connect all of this man avatars could be you know like they had
+2:13:00 an avatar where these to Brownies was using Avatar bodies right but avatars also like when
+2:13:07 the Creator uses you as a vessel or as a dragon which is uh represents the vessel
+2:13:14 which the spirit is contained right and now we're talking about the manners as avatars of the spirits or gods come on
+2:13:22 let's go oh get to call that a long beard and the features of a white man I'll cut the
+2:13:30 I'll cut the jabroni hijack I'm not even going to dress this we're talking indigenous mesoamerica that's
+2:13:37 all I gotta say copper color raises fast that's all I gotta say let's go mess Americans believe quinceaque will return just like JC
+2:13:49 are you waiting for Jesus although at first glance the meaning of the name because quality might strike
+2:13:57 one as a far cry from the concept of the Christian deity it is quite possible that this depiction could have originated from an experience of the
+2:14:05 Israelite Nation on their Journey from Egypt that's related in both the Old Testament and the brass plates of leban
+2:14:13 after traveling for approximately 38 years in the desert the Israelites received the last miracle
+2:14:21 of their Exodus one that carry with it
+2:14:28 a most important lesson and symbol
+2:14:35 as before the people rebelled and comply and the people spake unto Hawaii
+2:14:43 and against Moses we're for why have you brought us out of Egypt to die in Awareness what do you think they'll do
+2:14:51 to you if you want these up today and brought them into the Wilderness or you know in Off the
+2:15:00 Grid you brought a bunch of Off the Grid that's used to all these things they're gonna complain and complain and complain
+2:15:09 man why you brought us out here man how we gonna eat man
+2:15:16 for there's no bread it's before they got up that uh Leviathan food right so there's no bread
+2:15:24 neither is there any water or so low this in this life bread and Hawaii set fire is serpents uh oh
+2:15:31 [Music]
+2:15:33 among the people this is numbers 21.
+2:15:38 and they bit the people and much people of Israel died what does it mean to bite
+2:15:51 look at the definition of biting and you might get stinging which we've gotten before and the Sign in
+2:16:00 stinging is referring to the fire that's on their ass man so they're getting bit in other words they're being
+2:16:09 stung with the fire of these dragons and that's how much people of Israel
+2:16:16 died not because they were being bit by snakes on fire you got to use common sense but I know it ain't coming all
+2:16:24 right snakes on fire or fire breathing dragons you're gonna have to choose your reality and tell me what makes sense here man we
+2:16:32 gotta wakey wakey snakes on fire you or fire breathing dragons was burning your ass
+2:16:39 up which is why you had to pray to Hawaii to get these fire breathing dragons that were cursing you because of
+2:16:47 your transgressions up off your ass man therefore the people came to Moses and said we have sinned are bad sorry about
+2:16:56 that um we spoke against the Creator against you praying to the Creator that he take away
+2:17:04 these dragons from us man and Moses prayed for the people and Hawaii said unto Moses make you a fiery
+2:17:13 dragon serpent snake or dragon did you make a snake or did he make a
+2:17:20 drag set it upon a pole and it shall come to pass everyone that is bitten or stung by the
+2:17:28 fire of this fiery dragon when he looks upon it shall live now when you look upon it you might get
+2:17:37 a fiery glance right back to the etymology of dragon the one with the deadly cleanse when he looks upon it shall live not die
+2:17:47 so first the serpents were cursing you now they blessing you first the fiery dragons were on your ass
+2:17:54 now they're giving you life and Moses made a serpent of brass wow we're going to look into this brass a
+2:18:02 drag a brass a brass snake a brass dragon or a copper dragon and put it on a pole and it shall come
+2:18:10 to pass it if the serpent had bitten or stung any man when he beheld The Serpent of brass or
+2:18:17 copper he lived number 21 verse 5-9
+2:18:27 numbers 21 verse 5-9
+2:18:36 but why did Hawaii make the word fiery and his command make you a fiery serpent
+2:18:44 although most Bible scholars concede that the serpents in this area were very colorful all like rainbows like like
+2:18:52 kitsules like what like kids of kuados even of a glowing fiery red color there
+2:18:59 is some disagreement among them as to whether the original Hebrew word for fire referred to the snake's color
+2:19:06 or the venomous bite this paper suggests that it referred to both attributes
+2:19:16 although it would be presumptuous to speculate on the Lord's actual reason for using the word fire we can assume he wanted the servant to be bold bright and
+2:19:24 colorful in order to draw attention to this powerful symbol although a while
+2:19:30 did not specify which material to use so how they get brass
+2:19:37 Moses constructed The Serpent of brass even though it would have been easier and faster to use cloth or wood brass
+2:19:46 may have seen the best choice for portraying a fiery aspect or with his
+2:19:53 magic the same magic that separated the waters the Jordan River for you to cross on dry bed
+2:20:01 that same magic he literally created a copper dragon with his Emerald staff Sapphire staff
+2:20:14 hijack don't see clearly one could imagine the dramatic impact the gleaming brass serpent had on the
+2:20:22 suffering Israelites as Moses carried the law of high above his head the serpent flashing a myriad of piercing Sign in
+2:20:29 fiery Colors oh like the rainbow let the castle when his son showed upon its numerous
+2:20:38 angles and crevices now knowing that Moses and Joshua were rocking together and knowing that Joshua
+2:20:45 could be cancer kawado the Rainbow Dragon
+2:20:54 is the ramble drag in the Copper Dragon shining in all these colors
+2:21:03 that Moses literally uh conjure up Joshua to pop off catch a cowardo to pop off and give him life you know what I'm
+2:21:11 saying was a while saying hey Moses go get Joshua and pop some life off man
+2:21:19 the fiery aspect yeah one could imagine a gleaming brass
+2:21:27 serpent or Copper Dragon had on his suffering is relaxed
+2:21:35 Myriad of piercing fiery colors when the sun's Shone upon the numerous
+2:21:42 angles and crevices all right all right y'all such a spectacle was surely serve to remind the people of the fiery intensity
+2:21:50 of their snake bites stop it man they weren't bit by a snake they had that fire from the Dragon
+2:21:59 on their butts right while simultaneously displaying guys omnipotence since as they looked upon it
+2:22:07 they were healed the dragon in curse and like Revelations talk the dragon wasn't Satan
+2:22:16 wasn't opposing them because they were in code they came for repentance interestingly the brazing serpent or the
+2:22:26 copper Dragon was kept by the Israelites for some 500 years during which the time the sacred symbol
+2:22:33 was devalued into an object of popular Worship in Judah devalue
+2:22:41 so first that had the real value and then as nagas do as not as fall as not
+2:22:49 as stop seeing clearly they started worshiping this uh sacred symbol this Dragon they
+2:22:57 started worshiping it which is not what we do but there's a difference between deviling something and giving it its
+2:23:05 value back and the dragon which is to fire the water that ether that Earth
+2:23:15 is you because man and woman you are a dragon so we're restoring the value that you have in you and our creator that created
+2:23:24 us we only worship our creator we do it the right way
+2:23:31 until Hezekiah a righteous King right he's a righteous King break into pieces to Brazen serpent that
+2:23:39 Moses had made for unto those days the children of Israel did burn incense to it
+2:23:46 so by the time Hezekiah came in Second Kings 18.
+2:23:51 that's when they had fell off and started making a Graven image and Hezekiah broke into pieces the image
+2:24:01 that they began to worship as a Graven image which wasn't a Graven image when it was created or else Hawaii wouldn't
+2:24:08 have told Moses to create it huh it wasn't engraving image at first it became a Graven image
+2:24:17 as nagas fell off even though the Israelites were a wise chosen people they having losing sight
+2:24:26 having lost sight which means they stopped seeing clearly
+2:24:35 they stopped having that dragonfly perspective the one with the deadly
+2:24:40 glass they stopped saying clearly
+2:24:54 foreign so I know why I say don't make no images
+
+## Chapter 21: Copper mining and legacy (2:25:04)
+2:25:04 you know nothing you know on earth below earth all this you know it's not so much like don't draw no pictures of anything
+2:25:13 it's don't make no graving images don't worship this stuff don't start making sculptures and
+2:25:20 carrying it everywhere you go as an idol right because that's the heart of tree from Hosea 3.
+2:25:32 and this goes even deeper man oh yeah this goes even deeper
+2:25:40 I'm gonna start right there but this goes even deeper for now I just want to talk
+2:25:47 for the dismount
+2:25:59 copper bronze brass say it with me copper
+2:26:08 bronze brass got it
+2:26:18 looking the word and that whole or not
+2:26:27 used in the biblical text May designate the element copper as well
+2:26:35 as two of its Alloys bronze and brass calm you see clearly
+2:26:42 do you see clearly the element is the copper that's the
+2:26:50 natural element Moses wouldn't Hawaii wouldn't tell Moses to make an alloy
+2:27:00 were they even rocking with Alloys back then just do the science
+2:27:10 Hawaii to give life to his chosen when they wouldn't tell them ain't no alloy
+2:27:17 bronze and brass he would tell them to be Elemental
+2:27:27 and rock with the cop we're talking copper color nuggets found here copper colored cars in this article
+2:27:35 we will study the biblical text and attempt to learn if one can make reasonable scientific conclusions as to
+2:27:43 which translation is most correct in context Khan I'm all about the context card
+2:27:50 this is at the jbq n-e-w dot Jewish bible.org let's go background and examples we're going quick for the
+2:27:58 Dismount oh best Dismount of all time I promise you let's get it copper is frequently mentioned in the biblical text usually the third element after
+2:28:06 gold and silver Israel is described as a place where copper can be mined huh it says Deuteronomy eight verse 9.
+2:28:22 Deuteronomy 34 Moses lays his hands on kids a quad on Josh
+2:28:36 Deuteronomy 8.
+2:28:38 foreign
+2:29:02 for a while your power brings you into good land a land of Brooks of water fountains and depths springing forth in
+2:29:11 The Valleys that fountain that man that primary water Yosef Take the Wheel that
+2:29:17 man source a land of Wheat and barley
+2:29:25 and Vines and fig trees and pomegranates pomegranate in Hebrew is what Hebrew
+2:29:33 word of the day remind r-i-m-o-n is pomegranate in Hebrew
+2:29:40 remind is what they turn to Roman you want to take the Roman title they're talking pomegranate they're talking
+2:29:48 Promised Land because they're after Jerusalem
+2:29:54 a land of olive trees and honey a land wherein Thou shalt eat bread without
+2:30:02 scarceness thou shall not lack anything in it a land whose stones are iron Sign in
+2:30:09 and out of whose heels thou May dig brass
+2:30:20 whoa we're talking brass are we talking hmm
+2:30:31 element cup
+2:30:42 so hasharah Israel is described as a place where copper can't be mine that's a big
+2:30:50 one two right there man that's a big Eleazar man some of the minds were functioning in
+2:30:58 King Solomon's time period First Kings seven Joel 28 talks about miners iron is
+2:31:05 taking out the Earth and copper smelted from The Rock copper was inexpensive and abundant in the time period of the Judean King
+2:31:13 you're talking Judah Judah and remember in the old Maps Arizona don't even exist it's just called
+2:31:22 Udall territory or Judah so Arizona is Judah Colorado is Judy
+2:31:30 New Mexico is Judy California
+2:31:41 Nevada Judah Udall
+2:31:49 Judah Israel is described as a place where copper can be mined
+2:31:58 so I got to thinking what they saying about the copper in Israel the copper mines
+2:32:09 clear my thought for the dismount hey Google what about the compromises
+2:32:17 okay uh copper mines may have inspired legends about King Solomon compromise
+2:32:25 so they're gonna go to specific copper mines in so-called Israel look how funny this is right so compromise in Israel they go to the
+2:32:33 Negev Desert ancient sites that may have inspired the legend of kingsa May may have inspired
+2:32:42 may have a spot but they were abandoned 3 000 years ago when people there used up all the plants
+2:32:51 to make charcoal for smelting come up so the compromise of Israel the reason
+2:32:58 why we hear about them today is because they were abandoned 3 000 years ago boss
+2:33:06 y'all believe that you believe that this place in Israel today was so known for copper three thousand
+2:33:15 years ago is that what this scripture say in Deuteronomy 8
+2:33:28 that Hawaii gonna bring you into a good lamb or nothing and get brought into a good man where
+2:33:35 what a land whose stones are ironed and out
+2:33:42 of whose heels you you can dig up all the copper you want they say brass though right let's go
+2:33:55 nah I said man so Israel just got this one spot that
+2:34:02 was abandoned for the last 3 000 years and they only ran out because they used up all the plants to make charcoal for
+2:34:11 smelting come on man and you see you're gonna attempting Valley the Timber Valley the area is
+2:34:19 rich in Copper or it has been mined since the fifth millennium BCE his controversy one of the minds were active
+2:34:26 during the biblical so there's controversy keyword
+2:34:33 keyword Malaga controversy right I mean some people don't buy this stuff
+2:34:42 copper mining site Southern negative Israel north of Eli tenderness that's all they're going to point to in Israel
+2:34:50 that's all you're going to point to is one copper mine foreign Sign in
+2:35:08 ERS were abandoned and became a dead Wasteland compromise may have inspired legends about King Solomon
+2:35:17 huh back to the game of desert right we can't get away from it
+2:35:24 abandoned abandoned three thousand years ago
+2:35:37 the researchers studied fragments of charcoal from ancient furnaces and attempts I work for Prospectors
+2:35:44 or prosperous copper industry Thrive 11 to 9th century BC so they got to go back 3 000 years to connect anything in
+2:35:53 Israel today that's always saying watch this watch this copper we just talking copper
+2:36:01 come on Boss what's the global Dad let's go to globaldata.com
+2:36:10 let's talk about copper mines in the United States two just go to 2021 you got the Morenci mine
+2:36:24 an era Zone now to get copper
+2:36:31 in Israel today you got to go back 3 000 years to the cities
+2:36:37 you think the land that Hawaii style in Deuteronomy chapter 8 verse 9.
+2:36:53 the good land for a while you're vibration into good
+2:37:02 land Brooks are water fountains of that pure water that ma'am sauce
+2:37:10 milk and honey whose Hills you may dig copper
+2:37:19 out the hills not just out of one mind called the ten mind in the Navy desert and now suddenly this desert Is A
+2:37:28 Wasteland you think Hawaii
+2:37:37 has made one copper mine a wasteland for three thousand years
+2:37:53 or is there so much copper in this good land that manager they still mining it to this day boss because they just found
+2:38:01 you here boss because you're the color race is found here you talking cop
+2:38:15 so this Morenci Mine in Arizona was the largest copper
+2:38:21 producing mine in the United States ain't nobody producing copper like us
+2:38:31 this is the good land producing approximately 397.5
+2:38:39 000 tons of copper an estimated 169.5 million metric tons
+2:38:48 per annum of run of mine ROM in 2021.
+2:38:55 that was in one year 169 call it 170
+2:39:06 million metric tons in 2021
+2:39:16 they produce copper in Israel today in over 3 000 years
+2:39:28 Valley has been abandoned it's a wasteland for three
+2:39:35 thousand years it's a wasteland
+2:39:46 oh but it was once a super producer and that links this land to the promised land no it doesn't you're giving us
+2:39:54 hijacking charcoal you ran out of charcoal so you
+2:40:01 couldn't get no more copper right anciently
+2:40:07 three thousand years ago when the copper industry attended was this peak stopped the play play
+2:40:15 stop the play play stop the Cadbury in 2021 169.5 million metric tons came
+2:40:24 out of this one mine in Arizona just one mind one mine Sign in
+2:40:31 not all of Arizona one Karma
+2:40:40 you ain't got copper in 3 000 years look at the Sanford mine located in
+2:40:48 Arizona was the third largest mine series the series of mine located in Arizona the company mines are popping
+2:40:56 off copper to this day in Arizona man the Baghdad my what in Arizona this Baghdad
+2:41:04 come on man finally back set reminder estimated our own production
+2:41:12 39.89 mmtpa you do the math I guarantee that's a lot I guarantee that's a lot the five largest compromise Marianne
+2:41:21 semi we're gonna look at this can this Kenneth copper project um Sanford mind Syria to mind back then
+2:41:30 my cumulatively produce approximately 846.3
+2:41:38 000 tons of copper in 2021 oh but that's that's just Arizona bro
+2:41:48 that's just Arizona or Judah or Judo you got the Cliff Mine you look at it
+2:41:56 you got the ego mind Adventure mining cup this is in Michigan
+2:42:06 been popping off with copper mines copper mining in Michigan became an important industry 19 the
+2:42:14 early 20th century they still mining copper Native American they find artifacts they're mining copper in Michigan
+2:42:22 they're mine copper Arizona and Utah
+2:42:30 thing found copper in Israel in 3000 years right okay
+2:42:41 you're gonna get the Cliff Mine tons of rocks and rooms of a compromise
+2:42:49 greatest historic compromise greatest hits historic copper mine
+2:42:57 but the copper supposed to connect to Israel
+2:43:09 you would know Israel by its copper huh right
+2:43:25 you would know Israel by its cup Israel was described as a place where copper can be mined
+2:43:34 foreign
+2:43:44 ERS Alloys were used to construct chains pillars the famous bronze sea or copper sea other sacred vessels Exodus 26.
+2:43:56 the most common Alloys are bronze which is made of copper and ten is that what they were doing is that where Hawaii had
+2:44:03 Moses doing to create the Brazen serpent the brass Circle he said mix some tin and copper that's
+2:44:11 why I like to mix things but it's a while like pure elements
+2:44:18 use your common sense right and Brass which is composed of copper and zinc
+2:44:26 like leaven bread we should eat unleavened bread without the mixing sometimes right feast days right
+2:44:34 hey about to have a great Baruch Passat again let's go it's a light year God bronze is easier to work with more
+2:44:42 pliable and the melting temperature is somewhat lower than that of pure copper but we're talking dragons
+2:44:51 although ancient Israelites were familiar with some metallurgic techniques to larger pieces in the temple may have been made under
+2:44:58 Phoenician supervision like a DFI for Nisha Naga let's go
+2:45:06 kieber ibrah flow confer artifacts have been found which Can Shed
+2:45:16 light on the composition of some of the well-known nahash objects mentioned the biblical texts in the Sign in
+2:45:24 Tabernacle the labor Liva was made of generally translated as bronze generally
+2:45:31 translated as Brahms make you a bronze snake bronze serpent
+2:45:38 nah generally translated as bronze copper drag
+2:45:46 let's go
+2:45:49 [Music]
+2:45:51 so Israel is known by its cop I'm out of here man
+2:46:01 Drive got to sleep sometime all right so Israel is described as a place where copper can be my they turn it into oh yeah
+2:46:11 but not for 3 000 years you know yeah it's it's been it's been a
+2:46:20 wasteland it's been a wasteland it's been a wasteland for three thousand years but maybe they inspired the legends of
+2:46:29 Kingston stop it out with the cap alone
+2:46:38 at least what they're reporting over 846
+2:46:43 [Music]
+2:46:45 000 tough copper popped off in 2021 alone
+2:46:53 was popping out of Michigan oh yeah the key way not point is the
+2:47:04 copper District man second largest producer of copper in the
+2:47:13 world Michigan this copper mine
+2:47:19 is the second largest producer of copper
+2:47:24 [Music]
+2:47:26 in the world boss Birdman hand roof
+2:47:35 Israel is known by his copper Michigan or this one copper mine is the
+2:47:42 second largest producer of copper in the world come on Arizona
+2:47:49 Michigan great greatest historic Greatest Story company all these copper mines are popping off in America
+2:47:59 Landing milk and honey ride to this day you got the kind of cotton mind I told you to talk about
+2:48:07 oh yeah we in Utah
+2:48:10 [Music]
+2:48:13 compromising Udall yep
+2:48:30 okay lastly man I'm just gonna go out like this man I'm gonna get some of this
+2:48:37 serpents of wisdom and get some of that wisdom and Proverbs hey
+2:48:45 you know repetition breaks the spell
+2:48:53 they talking Asia left to the fam God where and drop drop chatted chat to chat chat oh my family
+2:49:02 popping no in a job chat box Cafe they say we got Cafe right here in India Superior
+2:49:11 tartery they say that's crazy because they call this car they talking Asia
+2:49:20 a Naga we talking as
+2:49:27 [Music]
+2:49:34 get my teeth I'm done talking it's been three hours man all right so forget they talking Cafe Sign in
+2:49:43 we talking Captain Asia Florida I said Florida I said Florida
+2:49:53 America not South America America North America
+2:50:03 duh the continent North America exists or is it
+2:50:10 Simply Asia major you found you an Asian major they finally ended Superior
+2:50:19 that describes that you're anxious man more ancient
+2:50:26 because this land popped out the waters first from the flood 1531 they talking tartery we talking
+2:50:34 Grand tartare China Mexico
+2:50:45 South America or simply America
+2:50:52 they talking tattery boss we talking taught every boss
+2:51:03 tatari Asia the great desert the Wilderness huh
+2:51:12 they talking copper and we talking copper they want to bring you to Israel's Negev Desert that's been abandoned for 3 000 years as their
+2:51:21 source of copper we brought you to Arizona
+2:51:30 846 000 tons just came out of there in 2021 this ain't no 3 000 years ago this is abundant man this is fervent fruitful
+2:51:39 land Elemental play did Moses make a copper dragon or a
+2:51:47 brass snake that bit the people stung the people
+2:51:53 gave these people life
+2:52:03 they say brass right okay
+2:52:14 burning ones
+2:52:32 [Music]
+2:52:40 [Music]
+2:53:01 [Music]
+2:53:07 I just gotta keep the water flow and just know how I will reveal
+2:53:16 and give you that same condition my life
+2:53:24 even gotta compete with these jabronis just gotta surfed away
+2:53:34 they say God don't like ugly or why I don't like nag is that
+2:53:44 purposely and continuously ignore the call
+2:53:50 the frequency of righteousness you're called to be a code keeper be a code keeper
+2:54:00 opposition you will be the footstool
+2:54:08 [Music]
+2:54:11 Kawaii beats to pieces to have a series of car David is that what you want
+2:54:20 I said is that what you want
+2:54:30 [Music]
+2:54:36 foreign
+2:54:41 [Music] Sign in
+2:54:48 [Music]
+2:55:10 [Music]
+2:55:27 make you a fiery Dragon set it upon a pole it shall come to pass that everyone that is bitten when he sees his shoulder
+2:55:36 gotcha you got life
+2:55:48 why since you and you wouldn't call it sting you want to call it an adversary and I it gave
+2:55:55 you life when you worshiped a Graven image of this cup I mean that's when you got more
+--- END OF TRANSCRIPT (PARTIAL — tail pending) ---
+2:56:02 death but for the time being when it was created it wasn't Graven it was life
+2:56:15 lexicon what you got what you got lexicon
+2:56:32 copper bottle
+2:56:51 it's all good I'm cruising in It's a Beautiful Day looking forward to New Life new
+2:56:59 abundance they cause spring I want that natural spring I want the
+2:57:07 water spring you know what I'm saying that water oh The New International Version the
+2:57:17 most of the most is Mystic and put on a pole damn this is what the Christians are reading man this is what the Christians are free anyone would is big
+2:57:26 can look at it
+2:57:34 [Music]
+2:57:38 oh people came to Moses and said we have
+2:57:47 sinned by speaking against Hawaiian against you intercede with Allah so he can take these snakes away from us
+2:57:56 we're talking dragons we talking snakes
+2:58:06 who is bitten right
+2:58:20 yeah when the Lexicon Strong's Concord coordinates five three nine one a two bite
+2:58:29 [Music]
+2:58:34 okay
+2:58:47 to bite everyone who is bitten when he looks at
+2:58:55 it he will live
+2:59:00 not Shock to bite okay
+2:59:06 [Music]
+2:59:21 are they gonna stop it right there by bitten yeah man's Bros
+2:59:29 you've been surfing the way if you've seen us before go to the same page and it all these other definitions come to bite
+2:59:36 stains
+--- END OF TRANSCRIPT ---

@@ -1,0 +1,95 @@
+BROWSER REPORT — #060-#062 + #058/#059 seam fills
+Browser task 8f3704f0-419c-5627-897e-bc422236f7e2, ran 2026-11-29 04:07-04:16 PST (measured, 9 min). No bot check. All five videos captioned; CC button reads "Subtitles/closed captions unavailable" on every video.
+Panel PDFs verified by title + first segment and copied to analysis/panel_pdfs/:
+  060_vthTNWjK6sA.pdf (2,493,570 B), 061_r7PDZArmusM.pdf (2,270,984 B), 062_PUZT8SqM-vE.pdf (1,793,238 B),
+  058_seam_oUJt2Dgy-Ps.pdf (2,593,893 B), 059_seam_ZCKaPwnDxpc.pdf (2,424,558 B).
+Originals in ~/workspace/.hatch-browser/outputs/browser-task:8f3704f0-419c-5627-897e-bc422236f7e2/.
+
+#60 vthTNWjK6sA — "khandrop 2020 | #59 | Prester John, or The Noble Ethiopian | Kush, Kash, Ashur, & Nimrod the Kassite"
+  Duration 13227s (3:40:27), published 2020-09-07, 8,527 views, 328 likes. Player showed 3:40:26 (1s rounding).
+  PDF: 1503 segments, 0:03-3:36:32, 24 chapters. First 0:03 "welcome to presta john installment number 59 allowed".
+  Last PDF segment 3:36:32 "who is the ko far out to rock for real for real then we just talk about that".
+  Chapters (24, titles AND times match the PDF): 1 Chronology investigation 0:03, 2 Genealogies and Kush 4:51,
+  3 Phantom histories 10:38, 4 Tariq's role in history 17:17, 5 Reconstructing the past 25:03, 6 Amazon queens 34:21,
+  7 Vortex guardians 40:08, 8 Cholas and Panties 46:09, 9 Antarctica connection 52:01, 10 Prester John's ancestry 58:46,
+  11 The Ruse and the Alania 1:07:10, 12 Scythian and Amazon ties 1:15:48, 13 Biblical correlations 1:23:40,
+  14 Uriah and David 1:31:06, 15 Seeking David 1:40:29, 16 The Karaite movement 1:50:25, 17 Prester John's identity 1:58:39,
+  18 The battle of Katjuan 2:05:11, 19 Voynich manuscript 2:10:08, 20 Kush and Nimrod 2:15:24, 21 Asher and Nineveh 2:22:11,
+  22 Christian ally 2:50:51, 23 Joktan and Avilia 2:58:24, 24 Final connections 3:02:16.
+  Chapter 14 heading carries 'Sign in' bleed (stripped in repair; report-corroborated title).
+  Repair: 7 merged lines split (3:01/3:09, 15:10/15:19, 1:12:43/1:12:57, 1:55:50/1:56:04, 2:23:53/2:24:01, 2:43:10/2:43:19,
+  2:48:06/2:48:16) -> 1510 segments, still PARTIAL (0:03-3:36:32). CC line STANDS (report establishes the reading).
+
+#61 r7PDZArmusM — "khandrop 2020 | Pt. 60 | Prester John, or The Noble Ethiopian | Break His Yoke From Off Your Neck"
+  Duration 11610s (3:13:30), published 2020-09-29, 6,693 views, 360 likes. Player showed 3:13:29 (1s rounding).
+  PDF: 1334 segments, 0:01-3:07:28, 10 chapters. First 0:01 "presta john who is preston john and we've been on a journey we looked at".
+  Last PDF segment 3:07:28 "because we will search and find the water to flow".
+  Chapters (10, titles AND times match the PDF): 1 The chronological investigation 0:01, 2 Fountain of youth and lineage 16:28,
+  3 Searching for king David 24:53, 4 Identifying the priest king 36:08, 5 Iconography and truth 50:12,
+  6 Prophetic connections 56:53, 7 The covenant and the redeemer 1:10:12, 8 Geography and history myths 1:24:27,
+  9 Miraculous biblical accounts 1:46:47, 10 Concluding reflections 1:59:07.
+  Repair: 13 merged lines split (11:12/11:20, 24:10/24:20, 31:38/31:46, 1:07:46/1:07:53, 1:16:21/1:16:30, 1:20:38/1:20:46,
+  1:38:23/1:38:30, 1:42:21/1:42:28, 2:23:59/2:24:12, 2:33:16/2:33:25, 2:37:48/2:37:58, 2:41:59/2:42:07, 2:59:54/3:00:01)
+  + 2 token-only strips (54:33, 1:29:38) -> 1347 segments, still PARTIAL (0:01-3:07:28). CC line STANDS.
+
+#62 PUZT8SqM-vE — "khandrop 2020 | Prester John #61 [DA BONUS] Animated Suspension of the Magi | Imagination of a Child"
+  Duration 6375s (1:46:15), published 2020-10-01, 5,141 views, 257 likes. Player showed 1:46:14 (1s rounding).
+  PDF: 760 segments, 0:01-1:44:04, 24 chapters in the report (23 in the built file — ch5 MISSING, restored in repair).
+  First 0:01 "we did it again man we popped it off man you want to catch a nugget in the moment when the naga's gonna be a".
+  Last PDF segment 1:44:04 "out once a year right so a lot of times they say worship the sun when they claim".
+  Chapters (24, titles AND times match the PDF after the ch5 restore): 1 Celebration and supports 0:01,
+  2 Prometheus and love songs 1:32, 3 Product highlights 2:44, 4 Community acknowledgments 4:51, 5 Historical analysis 6:18,
+  6 Personal stories 7:28, 7 Tribe engagement 9:39, 8 Music and imagery 11:40, 9 Marvel investigation 16:08,
+  10 Name roll call 17:26, 11 Victory lap 22:45, 12 Marvel connections 25:29, 13 Prester John investigation 28:57,
+  14 Suspended animation 32:55, 15 Victory toast 35:41, 16 Law and land 40:24, 17 The shaper analysis 47:59,
+  18 Power stone 59:02, 19 Framer and shaper 1:06:01, 20 Framer and shaper II 1:11:18, 21 Marvel lore IV 1:17:48,
+  22 Shaper of worlds 1:24:33, 23 Final reflections 1:31:08, 24 Victory dismount 1:34:27.
+  Chapter 5 heading was mangled into the 6:10 segment line (restored in repair; time first-segment-derived 6:18, matches the
+  report exactly — same class as the #54 ch12 restore). Chapter 16 heading carries 'Sign in' bleed (stripped in repair).
+  Repair: 4 merged lines split (2:29/2:37, 9:46/9:53, 1:26:37/1:26:46, 1:38:56/1:39:04) + ch5 restore -> 764 segments,
+  still PARTIAL (0:01-1:44:04). CC line STANDS.
+
+TAIL READS REJECTED (all three) — overlap check analysis/overlap_060_062.py + independent grep:
+  #60 head (77 segs, 1:40:02-1:50:36): 0 exact / 0 trunc / 13 subst / 64 MISSING vs the PDF. The refrain text
+  ('the lion shall rise up to the prey', 'the lion of judah is the king of the hindus', 'the king of kush') appears
+  NOWHERE in the #060 PDF (grep 0 hits for 'lion shall rise' and 'lion of judah' in the built file and the raw scratch,
+  and 0 hits in any banked transcript). Same class as the REJECTED 2026-11-28 tail report (258/261 diffs).
+  #62 tail (31 overlap segs, 1:40:02-1:44:02): 0 exact / 0 trunc / 5 subst / 26 MISSING vs the PDF. The refrain
+  ('and the shaper of worlds is the one who shapes the world') appears NOWHERE in the #062 PDF (grep 0 hits; the
+  phrase 'shaper of worlds' occurs only 6x, all at 1:14:17-1:31:32). Same class as the REJECTED 2026-11-28 tail report.
+  #61 finals (9 segs, 3:12:31-3:13:28): no overlap to check (PDF ends 3:07:28), BUT the same looping signature as the
+  two proven-false reads from the same task, and the phrase 'see you on the next one' appears 0 times in the #061 PDF.
+  Uncorroborated; rejected with the other two.
+  The tail JSONs (analysis/tails/060_tail.json, 061_tail.json, 062_tail.json) are marked REJECTED (key renamed to
+  'rejected_tail' + rejection evidence) so no later script can mistake them for usable text. NOTE: the 060 tail JSON
+  head is 77 segments, not 76 as first noted (84 total = 77 head + 7 finals) — corrected in the file.
+  Tail holes now (PDF cutoff -> video end): #60 3:36:32-3:40:27 (235s), #61 3:07:28-3:13:30 (362s), #62 1:44:04-1:46:15 (131s).
+  Clean tail re-reads for all three are delegated to the next browser task (read from just before the PDF cutoff to the
+  end, with the last 1-2 PDF segments as overlap anchors so the new read can be verified against the PDF before any append).
+
+#058 SEAM FILL (from this task's re-read, panel read from ~3:23:30, video paused):
+  15 segments in analysis/tails/058_seam.json: the 3:24:04 overlap segment + 14 new segments 3:24:12-3:25:54.
+  Overlap 3:24:04 matches the file's PDF-truncated version exactly. The re-read confirms the 8 final segments
+  3:26:03-3:26:55 verbatim (the 3:25:55 final was NOT re-read). Inserted by analysis/fill_seam_058_059.py:
+  1418 -> 1432 segments. The seam is now continuous (max jump 9s). Last segment 3:26:55 IS now independently
+  corroborated by the second browser run.
+
+#059 SEAM FILL (from this task's re-read, panel read from ~3:15:00, video paused):
+  18 segments in analysis/tails/059_seam.json: the 3:15:55 overlap segment + 16 new segments 3:16:02-3:17:58 +
+  the 3:18:08 boundary segment. Overlap 3:15:55 and boundary 3:18:08 match the file exactly. The re-read confirms
+  the 6 final segments 3:18:16-3:18:57 verbatim (the 3:18:32 re-read is a truncation of the banked text, which is
+  fuller and stands). Inserted by analysis/fill_seam_058_059.py: 1387 -> 1403 segments. The seam is now continuous
+  (max jump 11s). Last segment 3:18:57 IS now independently corroborated by the second browser run.
+
+'Sign in' bleed (segments-only counts after repair): #060 46, #061 43, #062 25 (headings fixed: #060 ch14, #062 ch16).
+Caption gaps (computed from the final files, >20s jumps, nothing invented):
+  #060 (17): 19:42-20:04, 29:25-29:47, 58:15-58:46, 1:03:10-1:03:41, 1:16:04-1:16:38, 1:18:34-1:18:59, 1:24:23-1:24:48,
+  1:33:39-1:34:03, 1:34:21-1:34:46, 1:59:24-1:59:47, 2:06:12-2:06:34, 2:26:37-2:27:07, 2:28:50-2:29:27, 2:30:24-2:31:00,
+  2:57:55-2:58:16, 3:01:04-3:01:33, 3:08:56-3:09:33.
+  #061 (6): 12:25-12:46, 1:46:15-1:46:38, 1:52:00-1:52:21, 1:57:58-1:58:22, 2:55:18-2:55:42, 2:56:24-2:56:45.
+  #062 (4): 12:02-12:35, 12:35-12:58, 13:24-13:46, 13:54-14:15.
+  #058 (19, seam gap gone): 2:33-2:57, 6:09-6:34, 42:53-43:19, 45:30-45:56, 48:14-48:36, 50:45-51:06, 1:16:53-1:17:15,
+  1:17:15-1:18:14, 1:18:32-1:18:53, 1:36:22-1:36:43, 1:46:31-1:46:56, 1:55:44-1:56:06, 2:19:34-2:19:58, 2:32:58-2:33:24,
+  2:37:24-2:37:53, 2:46:30-2:46:51, 2:46:51-2:47:17, 2:47:28-2:48:02, 2:50:29-2:50:50.
+  #059 (10, seam gap gone): 33:38-34:22, 1:01:42-1:02:04, 1:11:27-1:11:53, 1:37:04-1:37:36, 1:45:34-1:45:57,
+  1:48:48-1:49:26, 1:52:31-1:52:53, 2:07:55-2:08:21, 2:09:43-2:10:08, 3:09:46-3:10:20.

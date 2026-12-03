@@ -2,12 +2,778 @@ n: 41
 title: khandrop 2019 | King Of The Indians, Alberic Chronica 1232 | Prester John #40
 video_id: 2NdNs_5fZwU
 url: https://www.youtube.com/watch?v=2NdNs_5fZwU
-duration_seconds: 5641
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 5641 (1:34:01)
+published: not reported
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: not reported
+likes_at_capture: not reported
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-27 12:17-12:36 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 701 (689 verified from the saved panel PDF + 12 from the live-panel tail read, 2026-11-27 12:17-12:36 PST; single browser run, last segment not independently corroborated)
+first_segment: 0:00
+last_segment: 1:33:56
+fetched_date: 2026-11-27
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/041_2NdNs_5fZwU.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 12 segments 1:32:23-1:33:56 from the live-panel tail read (same browser run as the PDF, 2026-11-27 12:17-12:36 PST). Tail text verified against the PDF-verified overlap (from 1:25:56, the final chapter): 40/48 exact matches. The 8 diffs: 7 are the live read truncating long segments — the PDF print, with wrapped lines joined, is fuller (1:30:11, 1:30:37, 1:31:32, 1:31:47, 1:31:56, 1:32:04, 1:32:14); 1 is the print rendering '[ __ ]' where the live panel shows '[__]' (1:30:52). The PDF governs for the overlap region; the tail text is used ONLY for segments after the PDF cutoff. Seam 1:32:14-1:32:23 (9s): one segment may exist in the gap; not invented. Last segment NOT independently corroborated by a second browser run.
+- CAPTION GAPS: none over 20s in the PDF or the tail read.
+- Skip-navigation repair 2026-11-27: 2 panel lines cleaned — 2 merged segments split (9:20/9:29, 29:25/29:34). Split direction per line: text after 'Skip' goes to the following bare timestamp (same-layout precedent #012 1:45:32). 9:20/9:29: the 9:29 segment has NO text in the print (raw shows the bare '9:29navigation' line then 'Skip' alone) — marked '[segment text not captured in panel print]' (same class as #006-#010); A is 46 words over 9s (~307 wpm) while the whole line is ~153 wpm, so the split rests on the bare-timestamp precedent only — recorded as a judgment call. 29:25/29:34 is rate-neutral (whole ~128 wpm; A ~107, B ~154 wpm) — precedent only, judgment call. The 9:29 split is NOT tail-corroborated (tail starts 1:25:56).
+- CHAPTERS: 25, titles AND times match the browser report 25/25 (first-segment-derived). DURATION: the player showed 1:34:00 vs the playlist's 1:34:01 (1s difference, the usual rounding). PUBLISHED/VIEWS/LIKES: not reported by the browser task, recorded as 'not reported' in the header — not looked up elsewhere. CC BUTTON NOTE CORRECTED: the builder's boilerplate said the player CC button read 'Subtitles/closed captions unavailable' on this video; the browser report for this run establishes no such reading for this video. The claim is removed. The CC button is NOT a reliable caption check in general; the transcript panel is the source of truth.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button is NOT a reliable caption check; the transcript panel is the source of truth.
+- The browser task quoted no segment count (the panel displays none); its first segment (0:00) and last segment (1:33:56) match this file. Where the panel's list view truncated a long segment, the browser verified the full text by reading the individual transcript element, so the tail is the panel's complete segment text. The panel print renders only part of the transcript (to 1:32:14), so the tail was captured separately as verbatim text. Counts above are from the PDF + tail.
+
+
+## Chapter 1: Introduction (0:00)
+0:00 we live and live and we live and we don't live man I'm not his life that
+0:07 works me I know it's weird man I know it's weird man but this is a special occasion man I mean this is Prestage on
+0:14 number phony man we're doing it live man I'm gonna do a lot for press the jaw drop nation way to do Shia die when do
+0:22 come on over here get cozy man y'all hear Joe out here man over here kicking him and we over here chillin we gonna be
+0:30 over in the ether in a minute man I just wanted to give y'all some love man what a dude man I am flying squirrel would it do me I know it's weird man he's like
+0:38 what's going on man con job is live man you mean you know how I like to do this man sometimes I
+
+## Chapter 2: Community engagement (0:45)
+0:45 sometimes I you know look man most of the time I like to get you to that much man I like to fall back off YouTube man
+0:52 I like to give you two from all this life stuff and I like to be in our secluded out code man but I want to kick off Prestidge on 40
+1:00 man I want to kick it off with the realest man trying to get kick it off with a home team man on the home team out there man shout out y'all be doing
+1:08 excellent work man I don't get an opportunity man to give everybody enough love man I mean to be at Prestidge on 40 men spend a lot of
+1:16 love going into this man peace and power man to all y'all man copper-colored everybody dude - gobbles man how you say
+1:23 sort of truth what it do man comedian Chuck real with the do man we're over here man I have original killed me we in the building million house man we live
+1:32 man I told y'all man look I made a couple promises man in the third way man what I said we're gonna keep the water
+1:39 flow - I said we do it for the cactus man we do it for the prisoners three men I say you know we're gonna do it live
+1:46 we're gonna do it live a little more a anyhow to the ruins every single day that's been kickin it man it's not easy
+1:53 to be on a solid investigation you know I'm saying it's not easy to you know continue to fight through all these
+2:01 hijacks man so you driving over here kickin it with a dude David corn what it do it Duke man y'all get over here really encouraging us you know I'm
+2:10 saying hang yourselves on a date you know I mean it's been like a day we incur that we all need we need here and uh I
+2:17 mean you need in your life you know I'm saying so hopefully we able to encourage you could you damn sure be encouraging us you know I mean throw all my personal
+2:25 bouts on my personal fights man I've been feeling drop nation you know means it's you know saying keep it going man keep the water flowing man yeah I mean
+2:33 of course they're gonna make it hard for you Costigan you know do everything that came in to you know getting get in between the flow you know when you think
+
+## Chapter 3: Overcoming obstacles (2:42)
+2:42 about all these dams always gonna give a howl to the homie a team an ad told me a long time ago would it do big might be
+2:48 my premier man or the real I mean all y'all realness man you know me I know that in real time man you know I'm saying we can keep back man you know I'm
+2:56 saying have a brewski to something they just keep back and have some tea how about that man will kick back and have some tea you know me all y'all man wait
+3:03 do you know what it do man half our library comes from you know man what it do who know bloody man we need you in
+3:12 the heat that man we need you in the ether man feels good man feels good the Real Talk man we all need the encouragement everybody you know saying
+3:20 overcoming and I'm proud of y'all man for you know saying all the overcoming y'all don't you know whether it's in the health of the family and all that stuff
+3:29 man so don't ever let no one you know I mean hate on our flow our journey our investigation and everything that's
+3:36 exciting for us to witness you know name we're all witnesses we've been digging no no matter what you can dig in on Lisa good digging no matter what you are
+3:44 investigating at least you'll investigate you know I mean so be doing it live for Prestidge on number forty
+3:51 fallback when I got the flutes place when I said I'm here my I'm here man
+3:58 what it do feels good man I I get cozy y'all get cozy with me I will be getting back in his book today
+4:06 [Music]
+4:10 aqua tie got the drop we tell you man
+4:14 [Music]
+4:19 yeah I mean we in battle time an imbalance time get some of this
+4:28 what does somebody get today man I mean this is press a job for you man we doing it live it's a celebration this is celebration oh boy you're having a great day
+4:36 sorry to scare your life did y'all probably say is there a problem drop something going down it's an emergency
+4:43 nah man fall back it's not an emergency thank you
+
+## Chapter 4: Upcoming schedule (4:50)
+4:50 little thirsty got excited gotta stress some going on man your Hydra I'm fine everything's good
+4:57 it's Prestage on 40 I just want to be like man I just want to be like each other kickin it gonna be a little bit TV
+5:04 up a minute I'm saying we got contract coming up at 6:00 oh I'm gonna be swift man gonna be Swift
+5:10 dude do ya got that copyright I'll be forgetting we live you know I'm not really used to that people may being
+5:18 able to call on my copy Rick how you
+5:26 know I'm drinking out a copy that's all good luck we're doing it live doing it live I'm gonna get on some things man
+5:34 I'm gonna talk about some stuff we're gonna talk about some stuff man I get in
+5:40 this book called a setback the Sebastian prophets and something I stumbled on by
+5:47 Matt goldich and he got something to do with the Sam
+5:52 Banyana whatever reason this river man I
+5:59 mean if this river got the flow you know I mean and the flow got the rhythm and whatever is going on in whatever the
+6:09 government black ops and you know all this stuff and all these chemtrails and all this poison we got to find the pure
+
+## Chapter 5: Water symbolism (6:16)
+6:16 water you know I mean we got a we got to equalize the situation we got a we got to dig on the pure water and there's no
+6:24 more pure water I can think of than the Sandman y'all River we're gonna dig some more on the now River than the whole river yeah I mean
+6:32 love to uh hi Carla hi mark I'm breathing on breathing on you that high breathing all you that uh you know up
+6:41 saying that revelation you know meaning that Finn you know it's a feel good yeah it's a beautiful thing I can't say what
+6:49 it do uh je Jayden slave something light hope I got that right with a do James day and I'm gonna do how calm and peace
+6:58 of our car we chillin man what it do man tiny no I have a reason man man you feeling that who know all
+7:06 those villainy man is good so yeah when we get in this drought I will talk specifically a little Alba
+7:13 reef man you see the title man I read you know talk a little Albury you know I
+7:20 like to talk about these things because it it kind of gives us another layer you
+7:27 know I mean to exist in talk Ethan you know I mean that's why I like to do it live that's why we do alive you know
+7:34 I'm saying yeah at TDR i4q to the drug which we bout to be live tonight for turf turns you know all the independent artists producers come kicking with us
+7:42 man we're just gonna be dropping and talking about links and books while their joint independent music man all tuned to the frequency of the whattaya
+7:50 man the flow spiral you're Coakley man you remember man you remember Oakland so we get into some highbury
+7:59 we're gonna talk of those Sam bang yeah but I want to start with this link right here doing man you're out there man
+8:07 who's out there man we're out there all right oh we got Zeke and building we got Chris Hammond building Brandon read the real isn't very cool
+
+## Chapter 6: Navigating digital tools (8:16)
+8:16 so our money this is what I'm doing it for y'all here man let's go man it's good I just give you money so I dropped
+8:24 these links in a drop chatter all right I don't know how to drop them lime stuff you know my trying to be the swift like that man on YouTube man but look man in
+8:32 the drop chatter fo three to the truck I click on drop check now you gotta do is press one two three four get your button the hookman
+8:41 and get these Drive legs so if you want the links you can go and get the links in the drop check so let go
+8:49 I'm starting the Chronicles of Malabar you know again hey high tide battle a top to chef Kenny my hey off to my wife
+8:56 man but why fast is the first that uh impt us to this man then we've been digging on it you know hearing it we're always gonna come home to it
+9:03 it's Prestidge on them Foley and we're doing it live we're gonna do live for 50 I'm gonna try to be live you know maybe once a week once every other week
+9:12 I mean we'll do it over here like this I like it like that you know him I do you know you know I mean I do for you you know I get it I
+9:20 get it I get it's all I gotta say that give me some start here in the Chronicles in Malabar just fall back enjoy the flutes get signing it's drop nation tuna it's a big part of your journey it's being able to tune up don't
+9:29 [segment text not captured in panel print]
+9:38 come here for the information coming for the tuna because you being here is turning me up and I mean you dropping it on announces tune all this is a tuna you
+9:46 know I mean is layers to this man is lovers to this man so get your tune up on man let's go I a Hebrew book of Ben
+9:56 Sariah all right so let's talk Vince around we are discussed this before we
+
+## Chapter 7: Legend of Prester John (10:03)
+10:03 don't have to get back to it the he book of Vince finally in 1519 in
+10:12 Constantinople and its appendix into the Pope and Rowan although his story has several versions his main demons once
+10:21 upon a time in a very remote remote land it was a king who was not only a great king but a Christian priest as well I
+10:29 mean he got the Dodger hijacks let's go the name of that King was pressed a John and he ruled over 72 countries his land
+10:38 was rich and silver and gold and many wonderful creatures lived a high let's
+10:47 go that King wrote letters to several Pope's in Rome telling them that he was
+10:56 a faithful Christian and was acquainted with all kinds of unknown beast you already know we're talking about such as
+11:04 men with [ __ ] on their foreheads and three is women who fought while mounted on horses men that lived 200 years
+11:12 unicorns dragons you already know this legend like many others can be interpreted though not without
+11:19 difficulty indeed early scholars who investigated the subject Prue that this legend has historical nucleus
+11:28 so again we got a foundational legends dig on and it is possible to distinguish between fiction and history however to
+11:35 make the whole story clear will not be easy where we know that that's why we've been investigating could we know an easy
+11:43 to dig on press the jaw again this is press the town of a phone we're doing it live just think about how many hours
+11:50 you've dedicated we've dedicated yeah I mean to press the job to be at 40 I mean that's over over a hundred hours
+11:59 hundreds of hours of combined Riza alright so says the whole story to make the whole story clear would not be easy
+12:07 and this paper aims to advance only partly the discussion of historical legend the story of Prester John is
+12:15 known today from almost 100 manuscripts written in several languages including Hebrew so we know we digging on
+12:23 foundational roots when we talk priest-king talk breeze came man what I'm talking to you let's go including
+12:31 Hebrew which are scattered throughout the libraries of Europe since there is no possibility or room to deal with all
+12:38 the details of the story and all his versions what to do Joseph Johnson Joe Moore Marcus noise set no sets let me go
+12:48 man David Corey would it do him first car would it do y'all ready man ago man President John Foley it feels good to be
+12:56 like man it feels good to be liable Chuck man I might get the life but I might get the shaking around here man with all the family oh you know it feels
+13:04 good Co so this legend like many others can be interpretating though not without difficulty indeed early scholars to
+13:12 investigate the subject prove that this legend has historical nucleus historical legend reality and it is possible to distinguish between the fictional and
+13:21 the history however to make the whole story clear will not be easy in this paper aims to advance only partly the discussion of historical legend the
+13:30 story of Prestidge on is known today from home most 100 manuscripts written in several a board it was accepted in Europe that Presta John King and pre
+13:38 was a rule over territories in the east in the east let's go though the area of this rain was not precisely defined it's
+13:46 not an easy task to separate fiction in history in this legend and therefore these subjects only will be discussed
+13:54 here the geographical location of pressing job the relationship between his left romance of Alexander that plays
+14:02 Alexander and the origin of the circulation of his evil in Europe
+
+## Chapter 8: Geographical confusion (14:09)
+14:09 they go so wierd Prestage on reside in D or Ethiopia so we've been digging on you
+14:17 know just getting out the titles you know I'm saying knowing where India is where Ethiopia is that these are not
+14:24 places you know I mean but these are just uh these these these vague terms you know just describing places that you
+14:31 live so you live over here that's one India you living over there that's one Ethiopia so we know all that we know all that
+14:39 this presses on phone let's go so press
+14:46 to John let's take a right here connecting press the job with India is
+14:53 inevitable from the Hebrew text on the one hand while data from the legend will support the Indian origin on the other
+15:01 first of all India he's mentioned several times these letters second Calicut calico which was one of the most
+15:10 important port cities in Malabar in southern India the place where Vasco da Gama Vasco de Gama and was sent is mentioning
+15:19 one of the letters third these facts would I definitely suffice for further evidence appears in the form of statement
+15:28 here's the statement and in the large India is buried the body of Saint Thomas the Apostle now you know that we talk
+15:37 st. Thomas it's all linked in to SoCo Christianity the sudden tells me like it's probably telling you that this same
+15:45 tolerance is a lot more intuitive yeah I mean there's a lot more to it oh man we got we got ah quite on a billion were you already know
+15:52 you already know we got aqua time in the building man I'll get out of hock what time and I mean I will be reading this
+16:00 if I quite I didn't drop it on this man when you do let go so yeah man where's was so this st. Thomas you know
+16:08 I mean that's I think we got to do a whole series on this same time so you know I'm saying he's come up too much and the Prestidge on investigation not
+16:17 to give love you know I mean and you know really seek out what this st.
+16:22 Thomas really is what this foundational legend that he comes to let's go hence
+16:30 after studying all the features independently and then putting together it is inevitable to reach the unquestionable conclusion that Prestage
+16:39 are hailed from India all right perfect thing say well which one it you know you already know that is the letters of
+16:47 Prestage on tell a story about India not Ethiopia where we knows the same place and it's unfortunate that legendary
+16:56 medieval opinions have survived and still and be found in modern scholarship it would not be out of place here to
+17:04 suppress that the confusion between India and Ethiopia is ain't this is ancient this is ancient drug I mean this
+17:14 is ancient come true you know I mean you got a cult do this stuff instantly it's been an
+17:21 ancient confusion we we're inheriting we are inheriting ancient computer and they
+17:30 just really pontificate on that man we are in a certain Bank you know I mean don't think that this is some dude
+17:38 investigation just like when we dig about and I'm saying the flat plane or the earth plane versus the globe ancient
+
+## Chapter 9: Black priests of India (17:45)
+17:45 Confucian action confuse all right so that's why we laugh like people get all emotional and crazy about us investigating his life this is an
+17:53 ancient investigation I mean if you this emotional about us I mean imagine how much you would have been anxiously confused you know I'm saying now says
+18:03 apparently the confusion persisted as we saw the fact that both in India and Ethiopia Eastern Christians lived in their own
+18:12 Kingdom surrounded by pain and this is not enough to confuse any medieval man whose geographical knowledge was limited
+18:19 anyhow this is another fact they asked in confusion the letters oppressor John telling about black priests
+18:27 I mean I can't make this stuff but I can't make it up man I go get the link
+18:34 pull it up got a couple more drops response flow through this man we don't flow through it like the wall there's
+18:43 another fact that asks the confusion that letters oppress the job tell about black priest all right
+18:49 you're not saying like ain't talking about these Jesuits man all right it's
+18:55 on my black fries copper color not that's what the letters of Prester John talk about for example about the Jews we
+19:05 have heard all time for black priests who have come in our coming daily any layman might associate these black
+19:13 priests with Africa any layman might
+19:20 associate these black priests with Africa without knowing that a major part of the population in southern India is
+19:30 black time out there so many duties I
+19:43 would say pause it but you can't pick so read take your time to read read it man
+19:52 plaintiff play play all right but I say
+19:59 this ain't no play play man so I don't know why he gonna press the job cuz then
+20:09 you get to dig on the black priests man didn't get the dig on a black priests why did all press the job because you're talking about you you talking about two
+20:17 priests are you talking about your kingdom well priest-king press the job because you're connecting black Prestidge on to black
+20:24 king david to you to your black head alright so it all connects to you you got look man we all press the John's ass
+20:33 yeah we've been on press the John's head but we bout to get on Genghis Khan's neck crack we bout to get on Genghis
+20:41 Khan's neck bald man because it's only right to start circulating I'm saying up artist investigation around st. Thomas
+20:49 and then start circulating parties and face investigation around game discs are like really digging in on Genghis Khan then we got to take it back to the
+
+## Chapter 10: Timeline investigation (20:58)
+20:58 Cholas and the Pandey you know I'm angry I get back into the sauce lens the kingdom of Georgia we got to definitely get into the pics and a
+21:05 ruse and the backward tick dynasty definitely get born to the Besson team Empire because they say that in 1453 not
+21:15 only that the betting team Empire fall but so did the Sandman Yana River stopped flowing so you got the Sandman
+21:25 yawn River and to take down of the Byzantine Empire one year after the
+21:32 papal bull doomed versus in 1452 and if you ain't looking at that if you ignore deeds you know I'm saying clear out
+21:40 these connections and you know what are we talking so you know this all comes
+21:47 back into you know the whole hog waka 1500s which definitely connect all the
+21:54 way into the - Cole say you know 1800 but you got a they can all be one thing as far as we know the eighteen hundred's
+22:01 like how can't be holy san as far as we know the 1800s or the twelve long as we know when we talk about tartarean the
+22:10 buck plus you gotta you gotta you gotta matter of fact matter of fact when you talking about time shits in that time
+22:18 period was between twelve and eighteen hundred with six hundred years something like that my brother just hit me on a deer mail on
+22:28 the IG I'm using my phone I can't pull it up but you just hit me Laura's brother no boots up tonight and
+22:36 my brother noble Sutton he said look man I appreciate all the work the door and definitely our you know breaking down these timelines just know that the
+22:45 reason why the Moores you know signed a date with 14 and I forgot the dating game he's like because you got to take
+22:52 2019 and you got to you got to subtract 580 and we might add up on you know some
+23:02 of this but I'm coming I'm just using this as an example to tell you how fickle you know I mean these timelines
+23:08 really are so you gotta take 2019 and
+23:13 they signed the date with 2019 - 580 you know me oh and we're Barnes said Duke tears
+23:23 broke down hey man shoutout to a city Duke attends man I always shows love very positive flow record man so you're saying
+23:31 [Music]
+23:32 look man I'm about building up yeah I mean we could talk about different season to talk about the past and all this but you know means long waits on
+23:40 the hijackers currently all right cool we could talk you know I mean but you definitely got to be clear you guys will
+23:48 not be clearing this investigation so that 580 is amazing man I love - whoo no man 2020 vision 2020 net go we gotta see
+23:56 clear gotta see clear all right ago Oh talk of timelines man
+24:06 you know 1800s 1200 you are already pushing these stuff back 600 years
+24:12 anyway oh I don't know man I'm not a genius about this you know I mean I'm just digging on Richie
+24:19 [Music]
+24:21 I'm just digging on it which I'm digging on it right now alive man look at me man I'm digging on look at my face man
+24:30 1812 hundreds too cold say you got hwacha
+24:38 or in the 1200 you got pressed a job priest king priest king they're saying that five hundred and eighty years have
+24:46 been added we're digging off for the Manko saying that there's three different time ships three hundred years I think another
+24:53 one's like eleven honey or ten thousand eighty or something like that another one seventeen hundred you're close to
+25:00 1800 so we're digging on multiple times yes man so to them since time was a D
+25:08 then they take that time out and you know you do the math fourteen whatever is the year now you combine that with
+25:17 some great dry fire earth and read if you ain't got the stripe it'll dry going to the search box click on earth agree
+
+## Chapter 11: Wealth and separation (25:27)
+25:27 it meant I battle say 1812 hundred today man what's the difference but hey what's the difference you know how much can be done in the course of a couple hundred
+25:36 years you know say and we're bars Moctezuma that plays when you put all these people together
+25:44 Mansa Musa Montezuma hot water the Koontz a dragon canoe press the John and
+25:54 they were reading right here out of the chronicle of Malabar about the black crease
+26:03 and then you connect that with the indigenous copper-colored Naga and then
+26:09 you factor than 500 80 years you know things start to kind of culminate enough to at least you know break through parts
+26:17 of these illusion you know I mean don't don't come to me to break you out of the complete illusion you know we're all figuring this out you know you gotta go
+26:26 within you to start you know swirling and stuff around and this is what you're doing so I ain't telling you nothing that you're not already doing and that's
+26:34 why I'm proud of all y'all because whether you got YouTube channels IG Facebook you're getting the word out whether you ain't really on social media
+26:43 like that but you just kind of you know chiming in whether you falling back right now just kicking it man you got your family you're like look man this
+26:51 guy's talking crazy but let's go check him out you're alive and we do memory live man it's Prestage on number 40 all
+26:59 right so you know I'm saying the price is calling up your being saying the price is going up what does that mean what does it mean what a price
+27:07 go up man it means that there's even more separation that they can't recompense you they can't pay you back
+27:15 they bankrupt well you we're raising the price to make sure they can't pay us back stop asking for anything man don't
+27:24 ask for none for these people man yeah I mean anything take back what's yours so we drop the whole a B is dry if
+27:31 if that helps you take back with yours or separating said you know what you can't use my my my vessel this way then
+27:40 cool that gives you more separation if anything but don't do nothing to you know sign on the dotted line and be more connected with this particular system
+
+## Chapter 12: Black Jews of Malabar (27:49)
+27:49 this ship is falling man this this should be saying you want to be able to separate as much as possible you know I'm saying so we over here we separating
+27:57 and they needs to be hijacked free man and then easier to dodge on hijacked more easy to dodge a old hijack man left
+28:04 you all for supporting I got a whole big bid
+28:13 if all the new drip-drop man so I hop to the rivers man for showing I love man you know I'm saying spreading frequency
+28:21 man across the plane and yeah all right so cool are we doing out there oh man we got calm fresh in the building man
+28:28 you're calm frenched it's going live right now man see we like I got control I got the controls
+28:36 man we bought the head over and check out calm freshest show all right at four three two two dry he's in he's in the
+28:44 drop shadow over here but he's gonna be in a real and a real secluded alcove man right now right now coming in hot man so
+28:51 keep on flowing we're gonna flow this on now talk about a couple more links and we gonna go fall back we caught fresh man let's go all right
+29:01 so you know this is just an interesting thing man talking about these black priests it says again for example about
+29:11 the Jews we have heard all the time from the black priests who have come in are coming Davey any layman might associate
+29:19 these black priests with Africa yeah as funny man cuz any layman might associate
+29:25 you would I forget I mean doesn't that kind of giveaway at a telltale like any
+29:34 blame Toshi been with the top ten in Africa don't associate you with the cotton in Africa man
+29:41 you know I mean so it says without knowing that the major part of the population in southern India is black
+29:50 since Christians live there it would not be unreasonable to assume that black priests lived there as well it should be
+29:59 kept in mind that the Jewish community in Kashi CEO CH I am on the coast of
+30:06 Malabar was divided into white and black Jews here are a few reasons why Presta
+30:14 John was searched for in Africa though as it claimed as is claimed above a careful reading of
+30:22 the text reveals that the search should have been made in India not after since they didn't find it there was the next
+30:30 place to look and uh you know more rational you know mine stay obviously you gotta come up and off everyone's
+
+## Chapter 13: The fountain of youth (30:39)
+30:39 looking for the black priests so not only do we get from Prestidge on the
+30:45 lost tribes of Israel by Rudolf Sanders literally telling you that this was a
+30:52 you know so-called black copper color man and not only do we get it right here
+30:59 that's the only picture in this book so this this version of Preston China and
+31:10 then they tell you on the front cover that you're talking about a night just
+31:17 like what I say man it's the furthest Indians would it do purple set man wanna do my peoples match I know y'all support
+31:24 man I know I see y'all man you know I mean I definitely read your comments and I dig on it y'all keep this going you know I mean cut know how how
+31:33 rare it is how important it is to dig on the quality of the recall that we digging oh yeah me and it's a group you
+31:41 know I'm saying tribal laughing you know I mean you've seen this really kind of tribe up right before your eyes man and I mean so you're doing it with us we're
+31:49 doing it live come on man come on I'm come I'm about to get into this out brief about to get into this alba wreak
+32:00 so before I get into the Albury when he'd understand man they came looking
+32:07 for you black people they weren't taking you as as as slaves looking for you they
+32:14 were looking for you and they were bringing other melih native people or you're talking about other mela native people that you were already at war with
+32:22 that we're looking for you you did cuz when you going back five hundred eighty years are you going back seven
+32:30 hundred years just like the bro saying shout to the parousia dukkha tears literally told us man you know that there was already a [ __ ] More war going
+32:38 on here 700 years that put you to the 700 so then we can line up all the talk
+32:47 so vainest old Texas 700 strife we can line that up yeah I mean with which is the time shift and all that's going on
+32:54 and 700 could also be the 1200 like you can all like no but now you got a Solomon that's rockin in the 700 and you got a
+33:02 Presta job yes in the 1200 and the one thing that brings it all together it's the file of you cuz any like how
+33:12 can King David be rockin in let's say 1200 and Solomon in America Solomon the
+33:21 malleability be rockin in 775 or whatever it says in the forbidden history of America but in the press of John letter partially what we were
+33:30 getting right now what what we've been you know digging our he says me and my whole try me and my whole squad have
+33:38 taken six baths in the final of you six baths each time returned back to 32 you ain't gotta believe it this could be
+33:46 unbelievable but I'm telling you you're unbelievable man you be you been unbelievable that's why they keep having
+33:55 their label you some type of fairy tale some type of mythology you've been unbelievable man my people my family so
+34:04 you know don't get lost any unbelievable cuz the unbelievable is all about you yeah I'm staying so it says however the
+
+## Chapter 14: Mongol connection (34:11)
+34:11 middle epic he's I know oppressors I live in it all the adventurers went looking for him in the 13th century Marco Polo identified Prestidge on with
+34:20 the con of the carry so we talked about the carry at the car you car yeah it's a tribe in Mongolia which was then the
+34:30 nestorian christian so now we got the differentiation between a real high hi jack christian and what they're calling
+34:39 in a story christian Candide even said another time they recall it Christians even though they weren't Christians because they were nice to Christian
+34:46 and because they were nice to Christians the Christians call them Christians so that they can form allies against the Moors or Saracen or what anyone call it
+34:55 they needed you know that they were getting a swift array you all right so some of this you already know it's fresh time for tea I'm bringing together some people are
+35:03 suffering away for the very first time a hop to the real ones brother huh brother Hawk said I can't wait to read it when I
+35:11 have time yeah man get that drop in the drop chatter man want to focus you do the dog but it's alright man we're digging on it you know it's no rush to
+35:20 this stuff it's no rest of the stuffs it's lightweight in a steady way at the same time you know he talking about Hosea 3 and 5 man searching for you
+35:29 created and Dave which day that's what we searching for let's go
+35:35 so Marco Polo identified Prestidge on with the con of the carry a tribe in
+35:42 Mongolia which was then Nestorian I with old king renowned for withers the renowned for wise counsel others
+35:51 continue searching for him in China where is China we talked about that oh and uh and you know whole Atlantic
+36:02 Monthly volume 104 remember to start
+36:09 right here you can see that you can't pause that maybe you can see with a dude
+36:17 tour I see you bro let go dude Brandon
+36:22 really much love man let's go a high cuz
+36:31 you can see click maybe that's an Atlantic Muffy drop I can't I can't read it enough every time because more to
+36:39 life talking about Cuba he said Columbus
+36:48 at the same time Columbus is equally anxious to reach the mainland of China
+36:55 so first you like oh he's lost over there he's trying to reach China and then you start to see what's going on
+37:02 and China's over here man India's over here he knows exactly what's going on don't believe that hi he's going to
+
+## Chapter 15: Columbus and China (37:09)
+37:09 India's superior and China is very close to it apparently let's go two days after
+37:18 the discovery he feels he must go on to try and find cut pongo we've been
+37:26 digging on that because that is Japan so he's looking for China and Japan here it's called cap angle here Japan is
+37:36 called cap on go is called the Chiapas of Chiappa knees in South America he believes it from the science the Indians
+37:44 made to be this very land at the same time he's equally anxious to reach the mainland of China he is determined to deliver the letters of the Catholic
+37:53 Kings to the grande con Chi Chi let's go and we know this is a black King and we
+38:02 just did we just dug on a black priest so call now so hopeless in anachronism with the said grande con he gathers from
+38:11 the natives a Cuban monarch so we're talking Cuba this is out the Atlantic
+38:19 Monthly vol 104 the cuban monarch was now at war the
+38:26 Khans great ships he understood came to Cuba so now we're connecting the Prester John grande con with Cuba let's go
+38:34 ten days journey from the Chinese mainland and I said well since when
+38:42 since when has Cuba only been you know ten days journey on the boat from from
+38:50 China I mean last time I checked you two months to get from this part of the world that part world Cuba and China you
+38:58 know so now you start to realize when they're talking about Cuba when we talk about China you know you're talking about a distance some something
+39:06 like a Mexico you know go from Mexico to Cuba a Chinese mainland the cotton of the West Indies we'll be sure of a good
+39:15 market in his cities His Majesty was perhaps in the grand city of Cathay in his certainty rights while still off the
+39:23 Cuban Coast that I am in front of Zito and God Beyonce and Amoy Harbor and I'm Kyle and
+39:32 again in the Kariba or can Eva which is described to him as the mainland behind Hispaniola in our language the north
+39:41 coast of South America so again now we're saying specifically in South America
+39:48 ten days journey to China on those boats you know I'm saying that's when you
+39:56 start to kind of connect it bring it all together so last part I'm again out of this Chronicle of Malabar and then we're
+40:04 gonna go to this the baton profits to dismount right here and press the John the legend and its sources man what it
+40:11 do man you're out there man good everybody really really not let's go man's keep really really man I know how
+40:18 you feeling how you really man hey uh Ralph Worley purple set what'd he do that's the truth a man we dig you know
+40:26 you know we don't know don't know about truth this and truth death a week we damn sure are digging on it man dragon
+
+## Chapter 16: Hebrew kingdoms (40:33)
+40:33 canoes go me chef counties in the building let go man go man it's all we need so we need man but the mother doe this phone
+40:42 yeah okay so y'all just feed me man with the uh you know good energy man a good vibration you know I mean that that's we
+40:51 just trying to keep the spiral bone all right man let's rock man so we're talking about the sabaton profits and
+41:00 it's a book by Matt goldich I'm jumping right in it says too many formerly unknown
+41:07 people's discovered by Europeans in that Age of Exploration had another implication for Christians and Jews as
+41:14 well religious legends told of powerful Christian and Jewish kingdoms hitting by God and distant lands that would
+41:22 reappear so when you hear about something reappearing you know I mean
+41:29 just just know that they they say they discovered you you know I mean they say they they just discovered you or
+41:37 rediscovered you yeah I mean cuz you're real caring you probably been rediscovered you know I mean let's go
+41:45 religious legends told of powerful legend of these Hebrew kingdoms let's go hitting by Allah in distant lands that
+41:54 would reappear in the apocalyptic age to fight the Wars of the Messiah the
+42:05 Christian realm of Prester John II said oh I thought it wasn't a story let's go
+42:11 the red Jews the red Jews God may God
+42:16 and the lost ten tribes of the Hebrews
+42:21 so let me read again religious legends
+42:28 told of powerful says Christian and Jewish kingdoms hitting by God and distant lands that would reappear in the
+42:36 apocalyptic age to fight the Wars of the Messiah the realm of Prestidge on the red Jews ooh no man love Donald an
+42:45 incredible draft man make sure y'all subscribe to getting to the root of it all breaking down the red copper that red is
+42:54 copper I mean it's a beautiful drop so we know and I know when they talk red they're specifically talking about you
+43:01 know I'm saying Indian red you know they're talking about copper they're talking but they're not you're talking about you and I'm saying and the Ten
+43:10 Lost Tribes of the Hebrews are also directly associated with Prestidge on a high purpose said she said cap on gold
+43:18 the real name of China is that how it's spelled yeah they spelled it up in the Atlantic
+43:24 journey Journal Pangu they spelled it CI
+43:33 PA NGO some people spell it zi earlier they
+43:40 spelled his zi p a NGO so either you can change the C to toward Z alright
+43:46 but yeah so each of these have specific
+43:55 role in the messianic imagination of the Hebrews and it wasn't natural it was natural that the civilizations
+44:01 discovered in Africa Asia and America they put America last but you ain't last my luggage you first cuz all about you
+44:10 it's all about you man it's all about you man looking for you the whole time I'm just trying to break down leaders trying to
+44:18 see clearly together that this whole thing this whole business has always been about you you know I mean this whole thing's been but from the moment
+44:26 the Crusades popped off they're searching for King David which means what that they're searching for you you know I'm saying it's searching for you
+44:34 and when they found you Lee told you from somewhere else and they tried to hide your history and do all this stuff and now it just kind of rings
+44:43 you know so clear man you know when we get into the stones edition you get into
+44:54 the stones edition man dig on tacos a Chapter three
+
+## Chapter 17: Biblical prophecies (45:02)
+45:02 hi Shawn Hashem said to me go again love a woman who was beloved of her companion
+45:10 yet an adulteress so automatically the most highs comparing his children with an adulteress I'm saying someone who
+45:19 loves another you know energy someone who's breaking an oath like Huaraz love
+45:27 for the children of Israel yet they turned to the gods of others and cherished goblets of grace
+45:35 so I acquired her for myself sick since she Maho you know I'm a junior and she's
+45:42 gonna be holy you know we're going crazy I'm gonna go ahead and buy this hope so I had his whole all to myself since since you want to be a because I
+45:51 didn't give you a nice fair life you know I made a fair woman out of you I treated you right I made I made an
+45:59 honest woman out of you Israel you know I'm a I'm just translate I made an honest woman out of you man you know I
+46:06 mean flies gross a pimp I mean as is what it is is what it is since you gonna
+46:12 be oh I'm gonna treat you like cuz that's what you want to do let's read it again tell me I'm trippin go again love
+46:22 a woman who was beloved of her companion yet in adulteries like Hawaiian of
+46:29 Israel yet they turned to the gods and others and Sheree's goblets of grapes all right so you're gonna be a ho but now this what i'ma do it so imma do
+46:37 so I acquired her for myself i'ma buy denim since you gonna put your whole heritage and put a price on your egg
+46:46 since you want to put a price on yo Hey i'ma acquire you so they can't acquire
+46:53 you cuz if they acquire you you're gonna be lost forever you're gonna be a hole
+47:00 forever you'll be lost in the sauce man all right so I acquired her for myself
+47:06 for 15 pieces of silver and a comer a homer of barley another set of barley
+47:14 and I think it's just hold up hold up wait for me
+47:20 do not act harlot and do not marry another man
+47:29 all right so straighten straighten up I'm gonna give you some time I'm gonna give you a grace period you know Asians
+47:37 call it grace you know saying we always rebelled the Christians call it grace men you
+47:44 know it's a grace God's grace no oh why is giving you time not to be a hope so
+47:53 why is trying to put you aside so you don't get pimped out forever I mean yeah you getting pimped out you know right
+48:02 now by the high jet you know I mean but at least Hawaii bought you back you know I'm saying at least a wash bought you
+48:10 back you just don't know it you ain't acting like a you should do like a lot of us is still acting like a
+48:17 ho you know I'm saying but at least we ain't gotta be oh we gotta be up all we gotta do is listen put our put put our
+48:26 power first you know I'm saying keep our [ __ ] but yeah I mean feel good man keep our days honor our Creator our father
+48:36 mother above our Hawaa put it all together stop being a ho you know me we can do
+48:44 that he's giving us days to do it what do you say fall back for some time wait for me for many days do not act like a
+48:53 ho I mean do not act like a harlot and do not marry another man and so will I be faithful to you all you got to do is
+49:00 stop tricking stop drinking and I and I love you back I'll take you back now do you see what this whole uh let me ask my
+
+## Chapter 18: The messianic age (49:11)
+49:11 breakdown it up it man you know I may ask my break you want my breakdown that's my break all right but no I mean that's uh that kind of a shade of though
+49:20 Jesus and uh Mary Magdalene yeah where you got married Madeleine Sheila ho you know she orbiters she's cheats
+49:28 she's supposed to be painting like a you know I mean oh she's out there doing it but Jesus love that ho he loved it so much he stopped the whole from getting
+49:36 stoned that's the whole story cause she she's acting like a harlot she's about to get stoned but then Jesus takes it
+49:43 back she's good now she's pure now right that's you know I mean so these are all
+49:49 stories put into one passage to have you know be in three dimensions instead of
+49:57 five dimension you know I'm saying so let's let's read it out man he'll say it three or five Hey my job is great
+50:04 drive me crazy man you mean what you mean we'd be in a hole I didn't say it man I was reading it's a way for me for
+50:13 many days do not act like a harlot and you're not marry another man and so will
+50:19 I be faithful to you for many days for many days I'll be faithful to you for
+50:27 verse 4 for many days the children of Israel will sit with no King so since you played the harlot
+50:36 you gotta have no key no car many days without a king no officer no sacrifice
+50:42 no pillar no effort no no Tara for afterward verse 5 afterward the children of Israel will return you're gonna stop
+50:51 being a harlot man welcome back who returned seek a while you're created and
+50:57 David their King and David and David why it was not just here
+51:06 no we're checking this out an executory seven if it will be Prince forever Shepherd one set for all this stuff so
+51:13 we did we did we did on David because we have to because we return we seek our
+51:20 creator and David why could you talk a lot to black praise man this lets you know who they were looking
+51:29 for and we look in the mirror you know just knowing that they were looking for you you know same hey you already know the minute what
+51:38 they do queen copper an inch and we do MA hey hi this is windy so dig on it you
+51:46 know we over here just you know surf in a particular way looking at it from different sides emptying a cup coming back stronger but we know that we search
+51:55 for Hawaii we search for a while we search for a lot in all our actions we search for creative we search for David afterwards the children of Israel will
+52:04 return seek out their Creator and David and they will tremble for Allah doesn't
+52:11 say fear you know means that you got reverence then you guys that it makes you tremble man tremble or his goodness
+
+## Chapter 19: Antichrist legions (52:19)
+52:19 and the end of days so we're just talking the end of day it's the end of days and you know I ain't gonna say
+52:28 nothing for you this is the end you know me of a time how long do you expect this particular Empire or
+52:37 whatever gonna call it to root you know I mean so this is the end of that there's a beginning coming some people
+52:45 are already otherwise not split looking rip and treating you a little nicer other folks ain't gonna get it too this
+52:52 too late look read what it says and there's some bagian prophets so we got
+53:00 these red jewels we got the Ten Lost Tribes of Hebrews and the realm of Prester John Preston
+53:09 John was this legendary king who was believed to control vast multitudes of
+53:18 Christians or Hebrews and just said they had the Ten Lost Tribes wanna keep trying to make you Christians man it's
+53:25 great and untold wealth somewhere in the Uncharted lands of India so where are
+53:33 the Uncharted lands enough of any America is the uncharted land of is of India although the earliest stories
+53:42 about President John did not explicitly discuss his role in the second coming amen whoa
+53:49 [Music]
+53:50 okay let me get it big don't pause it
+54:00 but just read me all right although the
+54:20 earlier stories about Presta John did not explicitly discuss his role in the second coming
+54:28 so who's who's Jesus you searched for a
+54:37 while and priest king dawa because you
+54:46 have a lineage and you have a company and you have to show honor to your family imagine a family
+54:52 you got your hierarchy you know me you got you you got the kind of columns
+54:59 right you got the creator silver may not his loved ones and a major part of the reason you're still here is because
+55:07 there's a covenant with David you know I'm saying Davis covenant is forever now you can downplay that if you want to
+55:17 you can downplay this Shabbat if you want to but you can't you know played out with the create you know I'm saying
+55:25 [Music]
+55:26 searching for David is not outside of you you know I'm saying this is your pineal gland and it's a pinecone man -
+55:32 oh no man this is who you want for you to redeem you for you to be in a frequency that creates another reality
+55:40 man we talk for three - this is not in this matrix this is outside the main keys man this is nine above the
+55:48 fundament man is above damn you so you're seeking a reality outside the Barry
+55:55 the creator is telling you hey there's not gonna be no bear pretty soon it's all one thing it's all wrong flown pretty soon there's no
+56:04 farmer myth there's no separation so all we're doing religion free definitely
+56:12 hijack free you know I'm saying mythology free all we're doing is waking up within ourselves and we're all in a
+56:20 certain investigation within ourselves and you might be witnessing it outside of yourself through books or through the
+56:28 internet or through this YouTube live situation and I mean but this is all going on in man you know I'm saying you
+56:36 are purifying you searching for your priest-king is searching for your own priesthood yeah I'm saying and what
+56:45 makes it come you know really to a full spiral or full reality is when you factor in the sad man you're on river is
+56:54 when you factor in this fountain of youth and these things that are far from mythology when you start factoring all this stuff in you say dad
+
+## Chapter 20: Crusade chronicles (57:02)
+57:02 you know there is another reality that is existing that we're not tapping into so that's all we're doing is saying what's there you know I mean detesting
+57:11 sucked more that didn't do to a silhou being you and that's what you need to do let's go so again although the earlier
+57:23 stories about Preston John did not explicitly discuss his role in the second coming a famous letter attributed to him that appear in the mid 12th
+57:30 century at a critical time in the history of the Crusades does carry messianic connotations what David cares a lot of messianic connotations I would
+57:40 say David carries a lot of Messianic connotations if you're seeking a while and David in the end of days
+57:49 and everything to do with the set income got everything to do with messianic connotations you're talking about the
+57:56 machine I'm a 12th century Mac I mean yeah you know I'm saying you talking
+58:05 about the 12th century man or you talking about seventeen eighteen hundred's man you
+58:13 tell me in it Prestidge on expresses his wish to visit the Holy Land with the
+58:22 huge army and chastised the enemies of Christianity can I was thinking about
+58:29 this is an interesting thing with Genghis Khan comes about to get in the gangs Khan you know has a dismount used to bring you know presage on 40 man all
+58:38 the way together you know I mean I'm doing my best to kind of cover a couple of things you know throughout the way but bring it all together because like I
+58:47 said this third wave is not about new information don't don't come over here
+58:55 for just looking for that but how to apply the information that we've been digging on for years is with third ways buck because the prisoners and the
+59:03 captives it's just now getting it you know saying and maybe you just started with me personally handing these people you know whatever I could find
+59:10 information from the law library you know they had in the British is like a pity is that information on Prestidge are and I will make photocopies and aids
+59:18 and I'll pass it around you know me saying they hold on it is it's amazing what that can do for a bro that you know
+59:25 prisoners don't get nothing but you know shitty magazines once in a while to pass out magazines or letters from home or
+59:33 something they don't get no Prestidge on british you cycle it's like a pity Britannica drop you know I mean or all
+59:41 this other stuff so that enabled them you know to really kind of you know being another energy while they had to do that sit down you know I mean you
+59:48 know I mean I really got to witness the power of the search in this investigation without the internet without anybody hearing about nothing on
+59:56 YouTube you think this is where it's at no I mean is happening on you foundational level you know I mean
+1:00:05 where the the the the right ones you know I'm saying the right ones and starting to get this and don't take a bunch of them you know take a hundred
+1:00:13 thousand people to dig on Crescent John it just takes a few it'll take a hundred thousand people to start digging on what
+1:00:20 the Seraphim are or angels or you know they call these is the element of fire of water of ether of land that we call
+1:00:28 track on track on track on you know I mean you don't take a bunch of people to start remembering you know these
+1:00:35 beautiful you know very close man you know that were attacked at the same time you are attacked they got dragonslayers
+1:00:44 they got Naga Slayers what's the difference you got put in captivity Phoenix is in captivity we do it for
+1:00:51 Feeney's man you know I'm saying what's the difference between what happened to your actual guardians and what happened
+1:00:58 to you it seems like everyone had to take that out you know I mean so these are the things we started lining up as
+1:01:05 we go for again any precedent john expresses his wish to visit the holy land with the huge army and chastised
+1:01:14 the enemies of the christianity so we say is this genghis khan by now and that's what we don't look out for is
+1:01:22 that when we keep hearing that president jeong's supposed to be helping these christians we also know that Genghis Khan and his people especially with the Tartars come they did a lot of
+1:01:30 conversion even more than Hebrews do you mean so but still not enough of them converted to where I don't really call
+1:01:37 you Genghis Khan's people Christians but enough of them got down with Christian day nothing got down now it says a
+1:01:47 message with clear apocalyptic intent the red Jews were a mythological horde
+1:01:56 of fanatic Christian hating Hebrews come
+1:02:04 on man I can't make this up man I can't make it up man
+
+## Chapter 21: Genghis Khan's role (1:02:18)
+1:02:18 so let's go the red juice or a mythical
+1:02:25 hole of fanatic let's cut all that extra fancy colorful language out red Jews are
+1:02:33 Christian hating Ygritte all right start from the top red Jews are Hebrews they hate
+1:02:43 Christians all right so you can read it as read Jews were
+1:02:52 Christian hating Hebrews what to do Mario wouldn't do Mario Davis tired miss thorn went to do what it do let's go
+1:03:00 we're talking already yeah which I'm already let's go hey red Jews they see how I'm just gonna I got a I got a
+1:03:08 translate this bastard tongue we're speaking so either you must say red Jews
+1:03:15 were mythical or a fanatic Christian hating Hebrews or are you gonna say red Jews are Hebrews they hate Christmas you
+1:03:25 know me and I think any Hebrews that were invaded by anybody claiming Zeus
+1:03:32 would hate you know have have I mean hawai loves Jacob and hated Esau quarter
+1:03:40 Malka right so all right I get that it's all I'm saying is like you Christian hating Eagles okay yeah it describes
+1:03:48 every nugget they got in vain I described in German literature over many centuries according to the stories it
+1:03:56 would constitute the bloody legions of the Antichrist and time which Christ
+1:04:03 that's the next question and the wars preceding the second coming god we make our the violet nations which will be the
+1:04:12 enemies of the forces of good in a cataclysmic final war alright Ezekiel 3839 the Lost Tribes
+1:04:20 were those Jews of the Northern Kingdom whoo-hoo exile in the 8th century BC ok
+1:04:29 guys to hijack and we're not found by their brother one of the southern tribes when they were in turn exiled in the 6th
+1:04:37 century to the same general region right in ancient times their presence was reported in various terrestrial
+1:04:45 locations as well as behind the mythical sabbatical River we're talking about the sandbank young River and how we're
+1:04:53 getting somewhere now we're talking to River let's go let's keep talking this river The Sandman yawn which flowed with rocks
+1:05:00 rather than with water so I had no water but flow with rocks and these things existed these rock rivers this one was
+1:05:08 special and some other drop that I thought I dropped on us you know I had to do with these underground rivers and
+1:05:15 I gotta find some more drop any but it definitely might connected something of
+1:05:22 an interesting day if we can connect the Sandman yard to the underground rivers
+1:05:28 you know I'm saying that might kind of blow up and a piece of the investigation so left the time battle so I said it
+1:05:37 flow with rocks running water and was supposed to prevent the discovery of the tribes until messianic days their return
+1:05:46 is an integral part of the Jewish messianic expectations beautiful all
+1:05:53 right it says credible reports that the
+1:06:05 legendary Nations or the Hebrews have been discovered abounding they were turning up in Africa India America and the Far East
+1:06:13 contact was actually made between Europeans and both Jews and Christians in Abyssinia which one this was not only
+1:06:23 scientific proof that biblical prophecies have been validated but also a powerful indication that the Messianic
+1:06:29 age was near or not what reason could God have and bringing together the known world with these remote kingdoms if not
+1:06:38 to join forces for the apocalyptic denounce me oh well you know saying you better find out the reason man you about
+1:06:46 to find out while we popping up and what the plan is so let's get it from here man this is the outbreak or our barrack
+1:06:54 date release Fontaine's chronica all right I quite tired I only did drop this
+1:07:04 book off to the drop lines buried in real time but she also made a PDF of every page of this particular document
+1:07:13 man I lost lost my bookmark man now I'll never find my place man I meant so uh time battle dropped in on us
+1:07:22 so uh you can go forget to drop go to four three two two drop calm just gonna search about the search box is really
+1:07:31 cool man all right you ain't surfing wag man I mean we just get started so I need
+1:07:37 to know you think you Witten son oh man I've been surfing away oh the food design what the tribe is putting
+1:07:45 together man so get the drive remember we're searching for the priest King man and remember the priest king look uh
+1:07:54 something like you man man where's the priest king with trees King when priests
+1:08:01 can't look like human go let go see he's
+1:08:09 holding the towel bus across that's a tower
+1:08:13 you don't know your towels let's go I'll
+1:08:21 bury so let's read a piece of this we're gonna read a little bit it's our barrack for the dismount you're gonna read some
+1:08:30 of this uh carp beanie let's go go
+1:08:44 so let's get some of this al barracks I'm gonna scar feed my we have time
+1:08:52 we'll get a little bit more of this assignment of san quintin it really is
+1:09:04 beautiful man because all these you know our sources letters dates yeah I mean
+1:09:12 you got a dig flip the script
+1:09:27 here we go back about at the block I got
+1:09:37 to get to how do you hijack free I don't want to do the moderators mess so y'all gotta teach me how to do the moderator cuz you know I get hijacked free very
+1:09:46 fast I'm sort of a habitual hijack free you know me so just let me know we did some hijacks in your mam's clone
+1:09:54 this I black bum bum I'm a bum declare Jack man I may be cool alright cool cool
+1:10:02 cool we good yeah good make sure we hijack free I just go this go yeah man
+
+## Chapter 22: Mongol and Pope letters (1:10:12)
+1:10:12 I'm a moderators popping though don't even trip sorry gotta be hijack free if we stay ready we ain't got to get ready let go
+1:10:21 so we get some car pay me I'll get some out bear let's get it for dis my so this is dated between 12:32 and 1241
+1:10:32 this is Albert's Chronicle pen progressively from 12:30 to 2:00 1241
+1:10:39 discusses various aspects of the press a John Legend providing a counsel to press a John letter Alexander the Third's letter to Fifth
+1:10:46 Crusade and giving it particular further details of the conquest of the Mongols in Russia and Eastern Europe our barrack
+1:10:55 was the first Christian author who acknowledged the Mongols might be neither Christians nor Saracen so this
+1:11:03 is very important let's go we were to do Joel Khaleesi let go go so again our
+1:11:13 barrack was one of the first Christian authors who acknowledged the Mongols might be neither Christians nor Saracen
+1:11:22 all right very important part at the end of this excerpt al Barrett changed his mind Associated Press to John with the
+1:11:30 Mongols and put forth the idea that the Mongols killed Prester John so now he's
+1:11:37 just simply thought in gangs car the Mongols killed press the John and took over East Amir that became increasingly
+1:11:45 popular as an explanation for why the belligerent Mongols were initially thought to be benevolent Christian
+1:11:52 Kingdom mmm initially thought to be a benevolent Christian king so initially
+1:12:01 they said oh there must be these peaceful Hebrews and then Genghis Khan's taking over this oh yeah you know I mean
+1:12:07 what's going on now this letter is dated 12:30 or Presta John and Genghis Khan
+1:12:14 they said popped off in 1202 all right straight up straight up who know let go
+1:12:22 so at this time it says Presta john king of the indians sent his letters full of astonishing things to diverse kings of
+1:12:31 Christendom but especially to Manuel the emperor of Constantinople now I got a
+1:12:39 that Manuel might be you know man I love this Manuel has anything to do with
+1:12:46 Emmanuel but for some reason he sent to directly to manual or Emmanuel alright
+1:12:53 who at that time is the Emperor of Constantinople remember Constantinople is originally you know Kazari which is
+1:13:01 originally muzaka which is originally most sock you dig so now you're dealing
+1:13:07 with most sock most like most son Moses so this area is the best team I this
+1:13:15 area here the best team is what was taking down one year after the papal bull 1453 and again they also say that
+1:13:26 uh you know I'm saying these this uh the seven Yana River stopped flowing in the
+1:13:33 same year 1453 so so much happening around the same time the palace gates
+1:13:40 time and press to John King of the Hindi and sent his letters full of astonishing things to diverse kingdoms of Christendom but especially to Manny well
+1:13:47 the Emperor of Casa de novo and to federate the Emperor the Romans out which letters this was written press to
+1:13:54 John King of Kings Lord of lords of the earth by the power and virtue of God -
+1:14:02 Emmanuel Oh Oh power and virtue Lord Christ Jesus no they they they Christianize the stuff
+1:14:10 but see specifically this letter is sent to Emmanuel not just Manuel II man under
+1:14:18 anything to do with the manual you know that would be born and all this stuff off the the sign around this manual or
+1:14:28 they'll call his name Emmanuel I don't know but King David John sent a letter directly to the man you f
+1:14:37 let's go hi man skating for the dismount
+1:14:46 what'd he do young cherokee peasy hey I have a David the magic Negro with it dude man dude
+1:14:54 man all right ago so Emmanuel gets this dry now it says Prestage on King of
+1:15:01 Kings - Emmanuel governor to the Romans health and so on excelling every King of the whole earth
+1:15:08 in virtue and power 72 Kings are tribute to us because there are many there are
+1:15:16 many Christians and so on which continues up to we also have another pallet which was made through the
+1:15:23 revelation given to my father who was called quasi Diaz or something like that
+1:15:31 all right and 1170 all right so in 1170 certain letters of Pope Alexander were found which he sent to
+1:15:40 press to John mentioned above who was also carefully constructed on the faith and customs of the Holy Roman Church by
+1:15:50 certain Bishop Philip ordained by the same Pope this Phillip has sent across to the Roman Pope by the same Presta
+
+## Chapter 23: Inheritance disputes (1:15:58)
+1:15:58 John after the capture of Damietta Damietta a certain prophecy written in
+1:16:06 child Ian's letters was also found in the temple of the Saracens which Lord Pella Pelagius Cardinal Bishop of albano
+1:16:15 and lake inle jecht negate to those parks made to be translated into Latin and sent to Rome
+1:16:24 to the Lord Pope which a certain master James appointed legend to Ireland by the
+1:16:31 Lord Pope carried from Rome - Claire Fox Claire false unlike that continuing to Ireland many things were present in this
+1:16:40 astronomical prophecy about the things which came to pass in the promised land about nur Dean and Saladin about the
+1:16:50 capture of Jerusalem in 1187 the capture of Jerusalem in 1187 so this is all
+1:16:59 Prestage Ontario children and the two kings philip ii of france and richard the first the Lionheart of England who
+1:17:08 both retook accurate and 1191 and I definitely want to start digging on this connection between richard the lionheart
+1:17:16 with the scottish pigs and specifically with press the job because I've come across this multiple times how they had
+1:17:24 some type of not really alliance or how pressed the chalice won't be coming to his a or you know it seems to be also a family connection just like with
+1:17:33 Emmanuelle with this richard the lionheart that's going on in the scotland at this time you know you know about the scots and you know a princess
+1:17:41 oh she says indeed a prophecy of this sort although it speaks the truth and
+1:17:49 certain things still deceives and many things it is also written in that prophecy that a certain king would come from the eastern region who will be
+1:17:57 called david by name and that another king so this is coming out of 1220 so
+1:18:03 we're talking about messianic times and david returning today they were talking
+1:18:10 about david returning then you know i'm saying let's go is it repeating itself let's go so a prophecy it says that a
+1:18:20 certain king would come from the eastern region who will be called david by name and that another came with come from the western region who will destroy the land
+1:18:28 of the Saracens up to jerusalem and the end of month of july of war should be made between the Saracens and the
+1:18:35 christians near Cairo in Egypt in the year 12 21 then the highest pontiff
+1:18:41 honor Honorius honor is the third wrote to all the Archbishop's of France that
+1:18:50 Cardinal a lobbyist had written from the overseas region that King David who was
+1:18:56 called Prestidge on a god-fearing man having passed persian into his powerful land and having subdued
+1:19:04 purge insulting on the field of battle invading and occupying his land for 24
+1:19:10 days possesses a great many fortified cities and councilors in castles so if
+1:19:19 you gotta press the John fighting against the Sultan alright that means that we weren't fighting for the Sultan alright so you got these Hebrews
+1:19:27 fighting against you no I mean these other tribes that were under the Sultan so these are different tribes and it really paints that more and more picture
+1:19:35 even clearer you know more of this means great alright it is great you're great man so which grade are we talking about
+1:19:42 alright so one great it's fighting that's another great which one is too real great you know I mean what's fun is really happening
+1:19:49 if pressed John King David is fighting against the Sultan and the Sultan according to this doc and I'm documents is talking about
+1:19:56 Prestage on having 72 Kings paying tribute he's called the Emperor of the Abyssinians yeah I mean this is
+1:20:05 important dig and that's why you know saying not too many can really dig on it you know truthfully man because they
+1:20:11 want to keep hiding or discrediting your priest King man even though Hosea is telling you that you will be searching
+1:20:19 for David I have a lot of people only support your David service because then it just busted wide open and they can't just say you black we black you born we
+1:20:28 more leaders we daddy like whoa so who was fighting against the Sultan who was fighting with the Sultan of Florida something and it's not the cause
+1:20:36 separation is to see clearly unless you know what happened how you gonna know what's coming you know I'm saying so as
+1:20:43 long as we can clearly identify historically speaking all right is is there credence to this that's why we can
+1:20:50 dig on no will do Riley who makes it clear he said man Joshua we call him Joshua with a Robin he's robbing our
+1:20:57 lands all right cool so you got a perspective you know I mean that Joshua this is Hebrew is is robbing you
+1:21:06 yeah I mean then the Hebrews have a perspective that they're regaining their territories some people have a perspective that the Mayan or the Aztec
+1:21:15 the Aztecs are fighting other indigenous people you know many other people have the Aztecs I perspective that they're
+1:21:23 regaining lands that are their family lands that got the hijacks on them you know that's not you know I'm saying
+1:21:30 valuing the most high or valuing the commandments or the lands anyway you know I mean so now you got these two different perspectives and that's what
+1:21:37 you got to keep really isolating and really saying man putting apart said I meant if if these are two distinct
+
+## Chapter 24: Tartar barbarians (1:21:45)
+1:21:45 perspectives if noble jewelley is calling Joshua Joshua the Robin and he's robbing us because we want all these
+1:21:53 lands for the Moabites and Hammond cush and everything else and the Hebrews or the mines what Aztecs are saying it they're reclaiming you know I'm saying
+1:22:01 because this is what the Creator has allotted to their heritage as a heritage as an inheritance you know I'm saying
+1:22:08 then either you got an inheritance on you don't so anyone trying to take an inheritance from you and say go to Africa or taking
+1:22:15 hearing from you and say this is all Morocco but I really you know I mean okay could it seem to be a big difference
+1:22:24 between Atlantis and move and the Atlantean energy is rocking with the Egyptian energy the Egyptian energy is
+1:22:32 rocking with the Egypt seeds in the Egypt seas are rocking with the Ethiopians in Western Europe that are
+1:22:39 the more that are Imola by so you're not coming from an end Lantern energy you're coming from move you're coming from a
+1:22:48 different energy you come from a dragon frequency you're coming from the Pacific these are two different you know viewpoints you know that have always
+1:22:56 been kind of a clear-cut thing so now it's like we all got kind of you know mushed up into one thing we got much dug
+1:23:03 into your black your African your this your that you know I'm saying and that's the issue you know I mean it's a you're
+1:23:11 not causing a division by identifying you you know I mean by investigating you sometimes you need to have a secluded or
+1:23:19 separation you know I mean so that you can see clearly now when you see clearly didn't even go and say all right cool we could try up and do whatever but don't
+1:23:28 come in between our investigation to discover us or discover our try and say alright well
+1:23:36 now now we're all just this world is this and don't don't separate you guys come on man cuz we want we need your power we need
+1:23:43 you sucked in to us we needed you to be in this science temple day we need you to you know be down with the Sultan so
+1:23:52 that we can all click up you know man we we hi Geoffrey man we only rock with the trade man yes that's just how we rock you know mate so let's finish this out
+1:24:01 man put a dismount get over to the drop come fresh just laid it out we got big brother nature about to lay it out man
+1:24:09 let's go so this is what I'm gonna do
+1:24:22 and we'll pick it up master Phaedra it's a great trap uh-uh uh-uh I figured oh right yeah pick
+1:24:28 it up right indeed at that time there arose the Tartars a certain barbarian
+1:24:35 people under the power of Prester John Tukey Kangas caught on your mind when
+1:24:43 Presta John was in battle against the Mary's and Persians he called them to
+1:24:50 his aid he placed them in force and you got the Tartars coming down now this is
+1:24:58 genghis khan's folks and in the same you know source here says the genghis khan people came from morale morale and made
+1:25:05 mo hey al we're connecting that possibly with my wife what's dead what's the difference between motile and my where
+1:25:13 we still are investigate but it says indeed at that time there were roasted Tartars a certain barbarian people under
+1:25:21 the power Prestidge on when Prestage on was in battle against the Medes and Persians he called him to his aid and placed him in force of fortifications
+1:25:29 they seeing that they were strike him they killed him in occupied his leg so some another take on this Genghis
+1:25:39 Khan fester child war it's saying they killed press to China and Aki by his land for the most part setting a
+1:25:47 kingdom of there that's Kangaskhan we read that so now genghis khan as king over these Tartars getting rid of Prester John
+
+## Chapter 25: Conclusion (1:25:56)
+1:25:56 remember he wanted to marry into his David family his daughters Preston John was offended he said man I'll burn my daughters before I give him
+1:26:04 to you matter of fact if you do anything else treasonous I'm uh you know take your head off
+1:26:10 Danny so he said he killed him occupied his land for the most part setting a king above him and again he said
+1:26:19 occupied his land for the most part so aang like Genghis Khan Marin's but for the most part the occupier alive his leg
+1:26:27 killed him occupied his land setting a king above him all drove as though he was pressed to China so they set a king
+1:26:36 above the Tartars as if he was press teacher now after 1202 you gotta getting
+1:26:43 his card calling himself David ya Ganga's Kyle calling himself press two John and again it's very interesting when you dig on this before
+1:26:52 you put it into mythology you like to put Ganga's come to mythology and when you put Genghis Khan into mythology you're gonna have to put back to car
+1:27:00 into mythology and God you kakan into mythology and and monkey monkey car
+1:27:08 you gotta put all the concert to mythology cuz they can't they can't find the tomb of Genghis Khan but they know Ganga's Khan is rockin
+1:27:16 because they got too much you know I'm saying too much drop on that a big school but it do what it do I mean so
+1:27:24 you hit man you know it's like that's it's all love you know me but we gotta be able to isolate these particular you know I'm
+1:27:32 saying you know portions here and kind of no search them out put them back in with the with the gumbo makes it all you know with with with the vegan gumbo you
+1:27:41 know put all the vegan gumbo you know vegan gumbo don't taste as good as no you know baby if you know how to do it
+1:27:49 right I think chef can t know how to do a good vegan combo but if you had the old food thing you trying to go vegan income just give up the gumbo
+1:27:57 it's not gonna happen it's like trying to eat pizza you know after you you know I'm saying you just want to get some things up man
+1:28:05 I was giddy getting off-track talking about gumbo what'd he do what he do
+1:28:12 all right so President John is now his last taken over by Genghis Khan they
+1:28:21 said a king above then as though he was president John and from that time all they did many evils in the land such
+1:28:29 that this year they killed 42 bishops and greater Armenia therefore there was enrollment at this people of the tardis
+1:28:36 wish to come to cool mania and Hungary but to find out whether or not this was true for brother for brothers preachers
+1:28:45 were sent to Hungary who travelled for a hundred days to old Hungary when they returned the announced that the Tartars had already occupied all Hungary and
+1:28:54 placed it at their submission and is
+1:29:00 John Carr peeny he's drowned right here look man you got the whole PDF called
+1:29:07 four three two - JA going to start by put in the press - John Legend's sources
+1:29:15 by keegan Brule you gonna get the whole joint love the Aqua battle man we're just talking about having the drive man
+1:29:24 since the rise of the Mongols in 1247 in the 13th century radically altered the European worldview with Asia becoming a
+1:29:32 place of geopolitical importance in potential danger for this European leaders sent a number of travelers to
+1:29:39 exchange messages with the monocle cons to perform reconnaissance recon a sense they were recalling you the earliest of
+1:29:48 these was John de Plano car peeny in Italian sent by Pope Innocent the 4th
+1:29:53 and 1245 a plop elderly man of 65 John endure the grueling journey to Mongolia
+1:30:02 carrying the Pope's letter demanding at them my uncle Great Khan guy young guy you cog convert to Christianity
+1:30:11 only to be rebuffed and sent back to Europe carrying an equally arrogant letter demanding that the Pope bow to
+1:30:20 the Mongols so they tried to convert guy
+1:30:28 Yuka he said nah man mr. Pope mr. Pope Innocent are they they call you Pope
+1:30:37 Innocent a man you're gonna have to get down or lay down you got to convert to the to the Mongol flow you know I mean
+1:30:44 that's how the Mongols getting down so what anybody tell you that these are Christians there's a Christian Kingdom and Christie Christie Christie not even
+1:30:52 the Mongols not even God you Kahn was down with that [ __ ] so how you think they got the King day yeah I'm saying it was always war
+1:31:01 you know I mean with Genghis Kyle or you know some of his lineages although they did more with these Christian they still weren't getting down with that they
+1:31:09 still knew better you know I'm saying but they they were trying to form alliances so you had different flows that were a part of that it said
+1:31:18 demanding that the Mongol John endure the grueling journey to Mongolia carrying the Pope's letter demanding at
+1:31:25 the Mongol Great Khan convert to Christianity only to be rebuffed and sent back to Europe carrying equally arrogant letter demanding that the Pope
+1:31:32 bow down to mongrel will upon return to Europe John seems to have faced skepticism from his audiences who
+1:31:39 disbelieve many of the claims he made about the east this caused him to revise the text to improve his credibility
+1:31:47 presented below is the text second redaction which added some details to the account of Prester John I think
+1:31:56 that's a great place man to pick up on press the John number 41 man I told you gonna get your 50 man I told you we don't get the 50
+1:32:04 man hey man shall I wanted to try man yo scepter real what'd he do man with a dude we bout to be anything man we got
+1:32:14 brother nature show man I gotta put it up bruh I got you brother you know I know you sent it in so we're gonna get ready for
+1:32:23 popping off in about five minutes at TDR man excuse my lateness to the ether I'm out to get over here
+1:32:32 shuttle chef Candyman she's about to be over the air man kicking that real rap I see care of mayo and
+1:32:40 mayo and even if you think you subscribe to somebody Reese obscure cuz a lot of times they like the unsubscribe people and if you
+1:32:49 don't have notifications on stuff like that if you're gonna start going live a little more a little more often man
+1:32:56 child man I'm with Sean man hey man big my premiere what he do man though
+1:33:03 Taylor would he do purple would he do we just flowing man we surfing the wave a hop to you man look at you man
+1:33:11 ether man all right we have four three two the drop we live get the app we live about to be live at
+1:33:19 turf thirds and I'm gonna keep it going man I might just keep the press tower going for turf thirds
+1:33:27 fourth man with a doozy before you know just being a part of this great team and put this together for
+1:33:35 the water flow and keep the power you know I'm saying increasing increase your power man by being high
+1:33:43 that home team stea sudha choose la la
+1:33:56 peace in power we still are
+--- END OF TRANSCRIPT ---

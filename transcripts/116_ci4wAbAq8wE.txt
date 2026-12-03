@@ -2,12 +2,1260 @@ n: 116
 title: Prester John #114 | Dragon Breath and Qur'an-icals of Lady Anna (Hannah) Mother of Moses and David
 video_id: ci4wAbAq8wE
 url: https://www.youtube.com/watch?v=ci4wAbAq8wE
-duration_seconds: 9629
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 9628 (2:40:28)
+published: 2023-03-07
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 4214
+likes_at_capture: 236
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-12-02 05:39–05:49 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 1173 (verified by count from the saved panel PDF + verified tail read: 1160 from PDF, 13 appended from tail)
+first_segment: 0:01
+last_segment: 2:40:18
+fetched_date: 2026-12-02
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/116_ci4wAbAq8wE.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space. Tail (after the PDF cutoff at 2:38:38) from the live panel read in the same browser run (analysis/tails/116_tail.json), overlap-verified against the PDF.
+- This report's first-3/last are PLAIN blocks: the first segment is PDF-sourced (the panel print is the source) and was checked against the report's first-3 block; the last segment was verified against the report's tail block.
+- Report format for this batch: numbered chapter lists ("N. TIME Title", time first), plain-line tail blocks, no separate overlap anchors; corroboration is from in-range tail segments where the PDF overlaps the tail (>=5 EXACT, or unanimous agreement where the overlap holds fewer than 5 segments -- thin-overlap rule), and from the report tail block + first-3/last check where it does not.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button was ignored for this batch per the assignment, so no CC-button reading is established — the "Show transcript" panel is the source of truth.
+- Repairs (4): chapter-mangled restore ch6 'Moses and David parallels' (15:36) from 15:25 line; Variant-A split 19:21/19:29; chapter-mangled restore ch13 'Miriam and the Virgin Mary' (50:24) from 50:15 line; Variant-A split 2:17:54/2:18:03.
+- 'Sign in' bleed: 35 segment(s) contain the trailing "Sign in" UI token (page-chrome bleed, same class as the 2508 counted across #001–#113); flagged, NOT bulk-stripped — cleanup pass is ledger item pj-signin-bleed.
+- TAIL-REGION CHAPTER: ch28 'Concluding thoughts' starts at 2:39:28 (exact Chapters-tab time from the report), beyond the PDF cutoff at 2:38:38; the heading is inserted from the report before the first segment under it (2:39:36). The heading itself is NOT PDF-corroborated.
+- CHAPTERS: the description contains no chapter list, so this file's 28 chapters come from the transcript panel's chapter headings, with each chapter's start time taken as the first transcript segment under its heading -- the report's times ARE first-segment times, and this file's times match the report exactly (28/28). Chapters 6 and 13 were restored from mangled segment lines (ch6 at 15:36, ch13 at 50:24). Chapter 28 'Concluding thoughts' (2:39:28) is a tail-region chapter from the report -- the heading is NOT in the PDF print, which ends at 2:38:38; it is inserted before the first segment strictly after 2:39:28 (2:39:36), so the 2:39:28 segment sits immediately before the heading. That is a known one-segment boundary artifact of the tail-chapter insertion rule, flagged, not smoothed over.
+- DURATION: the stub said 9629s; the report player duration is 2:40:28 = 9628s, consistent with the last tail segment at 2:40:18 ([Music]). The report duration governs. This video was Premiered Mar 7, 2023; published is recorded as the premiere date.
+- TAIL: 17 in-range segments (2:36:32-2:38:38), all 17 EXACT; 13 tail segments appended after the PDF cutoff at 2:38:38.
+- REPAIRS: 2 chapter-mangled restores (ch6 at 15:36, ch13 at 50:24) + 1 tail-region chapter (ch28 at 2:39:28) + 2 Variant-A splits (19:21/19:29, 2:17:54/2:18:03). The 19:21 split is a mid-phrase judgment call (we have had to endure / hasharallah had to endure) -- the G/A precedent + timestamp rule + regular spacing (19:21 -> 19:29 -> 19:37) govern; flagged, not smoothed over.
+
+## Chapter 1: Exploring Genghis Khan's origins (0:01)
+0:01 we're just here to add some fundamental questions by now this is all about the Advanced Wave
+0:10 surface man sometimes we need to stretch out a little bit sometimes now I just need to you know
+0:17 give a little yawn I think I'm in a yawning mode man I'm gonna stretch my bones we're gonna make some stretches
+0:26 that are really fundamental at this point but it might be seen as a stretch if you knew the surfing away but then my
+0:33 wave suffers man this one's for you we gonna add some of those questions that stretch our mind bones that
+0:41 stretch out the possibilities and uh Hey what if you know what if I'm saying
+0:48 in this investigation we have to dare to ask the right questions and these are the questions that people will be afraid
+0:55 to even talk about questions like uh
+1:00 [Music]
+1:02 his Genghis Khan
+1:03 [Music]
+1:05 who here is depicted as a black man right
+1:07 [Music]
+1:12 in 1883 by the painter via Smyrna okay
+1:20 go get it at four three two the drive Genghis Khan is depicted as a black man Sign in
+1:28 and they got one of the roosters being stabbed to death because he doesn't want to bow down to the shrine of gangs of course this ain't the real
+1:36 ruse they did I kind of class at the man Mikael
+
+## Chapter 2: Charles V and historical figures (1:44)
+1:44 and all Genghis all right so one of the questions is yeah one of the questions man as we stretch
+1:53 out a little bit his Gang has come okay
+2:02 it's just it's gang is concave is K
+2:13 Charles the fifth I know I told y'all get ready to stretch
+2:22 but the real history WWE man Holy Roman Emperor Charles V Ride
+2:28 1500 to 1558 so we'll be exploring you know these type of questions like only
+2:35 we can you know and the vibration right here impressive John and stomach number 114. I mean that's one of the uh super
+2:43 duper wave certain questions of the day I mean why not you think this is play play man just just look at his face look
+2:51 deep in his face of all Holy Roman Emperor trials to Faith and look at this guy
+2:59 look at this guy that made him look real similar in this
+3:06 movie same exact complexion man very similar
+3:13 thing no type very similar look at these guys man
+3:23 all right now this is bringing us back into the Marvel flow which we'll touch y'all a little bit today but
+
+## Chapter 3: Time travel and Marvel connections (3:31)
+3:31 is it a stretch some might think so to talk Quantum to talk time travel
+3:40 all these uh seats of survival and the evil eye time travel mechanisms talked
+3:48 about in Marvel we're gonna talk some of this all seeing highness we're gonna talk a little shintamani Stone
+3:57 in Shambhala or sibo La Cibo La Cibo Leu
+4:05 all right so that's one question is Kang or Ka
+4:16 depicted as a black man you see is he time traveling
+4:25 is this also Charles V
+4:28 [Music]
+4:33 1200s 1500s
+4:36 [Music]
+4:39 and it's the Marvel depicting Charles V as k or a car who's sitting in this seat of
+4:48 survival a time travel and jamming people up in the timelines in other words this Genghis Khan over there jacking
+4:56 people up in the timelines is Concan it's concave
+5:05 is Kane Charles V Holy Roman Emperor
+5:15 [Music]
+5:16 emperor of Rome you know what Genghis Khan time travel you know let's say
+5:23 you know 300 years in the future or past become the emperor of Rome Holy Roman Sign in
+5:31 Emperor hijacked the Inca do all that man pop off first subsequent European
+5:40 Inca ruler
+5:46 things that make you go hmm deep thought right okay deep thought
+5:54 right homie Kang be over there decked out you got a master fit on a masterful uh
+6:03 technological outfit right thank you
+
+## Chapter 4: Biblical confederacy and invasion (6:11)
+6:11 right
+6:13 [Music]
+6:15 as this is a painting by via Smirnoff in 1883 of a black man gang's cup
+6:23 the black gangs come he's not you know any depiction that they'll normally give us on Google right
+6:31 very slim brother Psalms 83 Confederacy
+6:41 [Music]
+6:43 God these brothers look just like they
+6:51 people were just like David
+7:00 they have said come let us cut them off from being a niche
+7:12 that the name of Israel may be no more and Remembrance for they have consulted together with one consent
+7:24 they are Confederate against you
+7:32 this this is taking effect in damn near every timeline on the timeline right
+7:39 Biblical timeline their Confederate against happening in the 1500s
+7:50 Charles Canto hijacking the indigenous markets here it's happening in the 1200s with Genghis Khan
+8:02 his time traveling all through the timelines taking on different personas identity
+8:11 Genghis Khan is hijacking President John the 1200 and they all look like
+8:19 you coincidence
+8:28 no I think not but not I think not
+8:31 [Music]
+8:32 because they have taken crafty Council against your people who other tribes that look like us right
+8:40 verse 5 they have consulted together with one consent they are Confederate against you the Tabernacles of Edom the
+8:47 ishmaelites of Moab the hagarines yeah
+8:56 all look just like us eat them look like us Ishmael looked like us Moab and hacker Rings Cabello
+9:05 Iman amalek yeah the Philistines look like us too
+9:11 the children of lot look like us so today they fool us and drink us with
+9:19 this black power scenario as if the SE so-called blacks have ever come together and had some type of black Unity when
+9:27 they're fighting each other the whole damn time so you have
+9:38 the Confederate blacks who scream black Unity black pride Black Power
+9:47 to put you into a black hole so you're not thinking tribal because if you were thinking tribal you would say who was invading Sign in
+9:55 us and how do we get recompense against
+10:03 they black asses before they use the so-called white man
+10:12 as a straw man it seems like these particular so-called mores are still in power because I don't
+10:20 see the war that they went out of power when did they go out of Powerball
+
+## Chapter 5: American Indian conflicts (10:25)
+10:25 [Music]
+10:31 [Music]
+10:33 America's been in war 93 we're going to say 103 percent
+10:41 and during the Chicago Wars these first 20 years of shikamagra wars
+10:46 [Music]
+10:49 this is not all none foreign
+11:03 [Music]
+11:11 for they have consulted together with World consent they are Confederate against you
+11:27 [Music]
+11:30 hmm
+11:33 [Music]
+11:43 Confederate against another even as racing as
+11:51 the 18th century into the 19th century where you have the Golden State War was fighting in the shikamaga wars led
+12:00 by a dragon canoe right got the Barbary which are the swan nights because Babar means Swan with the talk
+12:08 Swan nights kalelu Savannah Texas war of 1812. bang the last great turning point of the
+12:17 Hebrew as the curbside was rallying the Hebrew tribes and not all of the evil rules not
+12:25 all of our people wanted to fight against the tyranny of the
+12:32 treaties of this invasion of songs 83.
+12:40 it's what happened it appears that this to come say flow was our last great
+12:47 documented stand and we were still fighting each other
+12:51 [Music]
+12:55 they were fighting against the Choctaw in them right at that time
+13:02 who else everybody outside these you know making these treaties you know I'm saying oh
+13:11 doing everything to solidify their personal
+13:18 security but not securing the whole pie right to come say wants to secure the whole pie the whole tribe
+13:26 these tribal leaders you know out of fear you know out of what they were considering wisdom you know hey
+13:35 I can't fight this Invasion let me make a deal right
+13:42 and after that the wars continue all these wars Seminole Creek
+13:50 Texas city and my knock at the car in kahawa invading Mexico that's still us man
+14:00 all these are not the wars the Philippine you already know these are dark-skinned copper cutting knives Sign in
+14:07 Hawaii all that flow was within that Philippine
+14:14 floor until you get to World War II and the Cold War Korean War and all that right
+14:22 was supposedly that's about International this internet all the wars up into clearly 1940s and 50.
+14:34 we're all Naga war and in many cases not go on not good because they were using these nagas
+14:41 that already had a gripe with the children of Israel right here at home the Promised Land
+14:48 those that were covenants of the promised land they were fighting against the home team man
+14:58 fighting against the cause against Dragon canoe against the Chicago against the Seminole against the creek
+15:06 Shawnee Pawnee God the swans
+15:16 that's just some recent history man of the last great staff
+15:25 talking Hebrew rules we'll get back to right so let's go the other fundamental question
+
+## Chapter 6: Moses and David parallels (15:36)
+15:36 we like to ask for the Advanced Wave suffers is uh
+15:48 is Moses David it's David Moses is
+15:56 did the Christian flow did they separate David from his
+16:04 uh Immortal priesthood uh you know Supernatural everything you're gonna get out of you
+16:12 know the Press their investigation the dragons and this and that that's why we got to go back in numbers 21 talk
+16:20 about this Copper Dragon flow is David Moses I mean let's think about the similarities uh
+16:30 both of them come from a sinless father Amron and Jesse right both of them fighting giants you know I'm saying both of them are both King
+16:39 and Priests David's anointed one Shepherd
+16:48 interesting combination we're gonna get back in the Dead Sea Scrolls uh qumran tax prophecy of Joshua who's prophesying
+16:59 about King David return and you see the connection there when you just you know pontificate you know it
+17:07 seems like the Press investigation is a perfect blend of combination between
+17:14 the David character and all of it's like you know and all of it's
+17:19 [Music]
+17:20 um possibilities you know what I'm saying when we start seeing clearly and the Moses flow you know I'm saying uh the
+17:27 shepherd type of flow you know what I'm saying and then we keep reading about how David is the one Shepherd forever so there's a
+17:35 Shepherd connection they're both from sinless man they're both fighting giants it's worth looking at the parallels between Moshe and Joshua
+17:43 and an extra biblical type of sense you know outside of what they give us in the canonized versions what's this connection especially with
+17:52 the book of jashir we'll get that quickly you know we get we're gonna get a lot of things quickly just to
+17:59 tie in as much as we can but you know the book of jasher talks about Moses being the king of kush for 40 years so we'll definitely connect that
+18:08 so those are two big big questions you know um of course we got from that thorough good book a long time ago they gotSign in two two major
+18:17 fundamental questions they want to know in the Academia world in the scholarship
+18:23 World their two greatest questions man is what happened laughs to the Lost tribes of Israel where'd you
+18:31 go right where are you now and where did the American Indians originate from and so
+18:40 those are the two biggest questions in Academia Real Talk where did The Lost tribes of Israel go and from where did
+18:48 Uniteds come from in America and you put up you put all that together and you say oh they're the same people and they're the people that we have
+18:58 um been massacring putting into captivity genocide
+19:05 to this day so you put all that together yeah these are the same Noggins the Lost tribes of Israel are the immoral kinds
+19:13 all the copper colors so-called negro found in America in India Superior and there will be payback for what you've
+19:21 done to the children of Israel we've had to we've had to endure
+19:29 hasharallah had to endure Jacob's trouble we're still going through it with the hijack that recompense you
+19:37 can't pay that back man you can't pay back what you've done to the court say you can't pay back
+19:44 these treaties these treacherous not the treaties on the head bone of Tecumseh all the Death that occurred because you
+19:52 didn't want to side with the real one you want to decide what to hijack
+20:02 you know how much Bloodshed is on your hands
+20:06 [Music]
+
+## Chapter 7: The evil eye and technology (20:10)
+20:10 a loud one you know another great question and other than Moses David connection
+20:17 this came this uh came flow
+20:24 connected with this Charles flow connected with this kind of
+20:37 and of course the fact that Canyon seem to be having their beef
+20:44 and the story of Marvin who oppressed to John
+20:51 it is a Marvel character right yeah we know what he looked like see how they tried to hijack
+20:58 hey he he's gaining this evil eye Ryan it's evil eye we clicked on this before it is
+21:05 technology and it gives him the ability to see clearly and that's what we get went back
+21:13 to dragging etymology to see clear right and his eye connects to this stone
+21:21 called the demanding Stone can't the money Stone whoa do a Dismount off for sure
+21:30 the evil eyes made of an unknown metal sounds like the Alchemy flow right the dragon is of an unknown substance it's
+21:38 mysterious it is capable of manipulating matter at the manipulator molecular level firing concussive force blast disintegrating
+21:47 matter nullifying other energy
+21:55 so it notifies other energy source and creating or destroying force fields
+22:05 so whatever spell they putting on it or not whatever 5G yada yada
+22:12 this so-called evil eye so clearly it's not evil to us it's evil to the hijack the same way that hijack would call the
+22:20 dragon relate our dragons to the devil right demons and this they'll call us Savages Sign in
+22:27 it's the same thing with this technology now this evil eyes is dimensional
+22:36 time travel abilities and Kang was trying to get this evil eye
+22:44 right
+22:49 [Music]
+22:52 I said it burst into pieces it exploded and they will be pushed through the
+22:59 Earth until the they match sunlight again so it's a battle to put this back together
+23:08 this technology that has time travel ability
+23:14 [Music]
+23:19 come on
+23:24 [Music]
+23:31 Kang have any connection with this technology and is this how they got
+23:40 the evil ah or is this how we started popping off his time travel truck
+23:47 [Music]
+23:55 thank you things that make you go
+24:05 and what does this evil eye have to do with the symptomatic stuff all right
+24:24 [Music]
+24:29 let's go let's go
+24:31 [Music]
+24:49 here we go they try y'all they try man they've been trying for you
+24:55 you got patient knockers over here man we'll let the legs load up it's all good all right jack
+25:03 I'm gonna throw our flow off man so they're calling it The Evil Eye the center has some type of time travel
+25:12 connection we're calling it the one with the deadly glands because In etymology the deadly
+25:20 glance is the track we're keeping the dragons in play because you know it seems to be all about
+25:27 the fire the water the eighth all about the Earth this technology they said was split into
+25:35 six parts buried throughout you know the Earth
+25:40 [Music]
+25:42 they can't have some of this Tech man this is what we explore
+25:47 [Music]
+25:55 [Music]
+25:57 reload
+
+## Chapter 8: David and his priesthood (26:01)
+26:01 [Music]
+26:19 to see clearly to see I have seen the one with the Debbie Glass Guy
+26:30 [Music]
+26:38 okay okay okay another great question Sign in
+26:47 is regarding this uh Miriam flow or mother's name they say it is Anna last time said okay
+26:57 is that Lady Hannah right we've been talking about Lady Hannah mother or wife
+27:05 professor John and they have a son Kevin exilark you know I'm saying
+27:12 and you know these are these are the cons you know I'm saying that at this time are going head up with
+27:20 Genghis Khan and Kane and all that so the infamous cons you know this King David
+27:27 is is almost as you know Infamous so popular as his father did you know
+27:34 Preston John he is also a president Okay so
+
+## Chapter 9: Mary in the Quran and Bible (27:56)
+27:56 all right so other than David Moses connection other than became
+28:02 [Music]
+28:04 Charles V of connection time travel evil eye and Marvel flow I'm not entertained we're talking
+28:13 President John let's look at it from a lady dragging on a wall perspective again
+28:20 let's Recon Hannah let's see where it takes is aqua we touched on this go get the drop and press to John 1 13.
+28:31 Miriam of Quran right and they start talking new tests because of the reflections the factors and who is
+28:38 picking out the Phantom the Quran is picking up the fence the Quran is saying hey yeah this is Mary
+28:46 they say they still say mother of Issa right they don't say Jesus they say is the Christians
+28:54 interpret that as this Jesus thing right and then but the Quran this ain't no
+29:00 [Music]
+29:01 crucifixion Jesus hero Jesus nah they got their own hero my eye Mr Hero
+29:09 but they do say that this Miriam is the mother of this Jesus or Easter
+29:15 but she's also the sister of Aaron or Heron and the daughter of Anna and Imran
+29:27 the daughter of Adam right and they're saying yeah that that has more to do with the non-canonical
+29:35 parallels meaning the parts that we're taking now the Bible the apocryphal stuff you know the secret stuff
+29:44 that connects more with the real or at least the version of Miriam in the Quran instead of the Mary Jesus situation in
+29:53 Christianity you gotta marry him and Issa or Joshua now who's going to take it a step
+30:01 further and say oh Joshua like Moses's Joshua
+30:09 yeah that new test straight up hijacked a lot of new written history right they rewrote the story parallels
+30:17 Phantoms duplications
+30:24 [Music]
+30:26 of so many great duplications reading uh take it in all all the way home that Caesar's Messiah flow we always
+30:34 appreciate you brother you're set for that and come on man I mean these are more parallels man right so the non-canonical
+30:42 pair lives to this Miriam flow it's clearly making it very clear that Mary is
+30:51 the sister of Moses right the sister of Aaron the daughter of amram or Imran right
+30:58 right here it says
+31:00 [Music] Sign in
+31:02 in Miriam's birth and the Quran Miriam is described most likely symbiotically as the daughter of Imran a common ancestor for the prophets and
+31:11 the quranic story Miriam's Barren Mother Anna is longing for an end to her
+31:19 reproach among women when the time comes for the child to be born her mother surprised that she is a
+31:27 girl nonetheless fulfills her promise and dedicates her to the temple exactly so
+31:36 similar to a Jesus Mary New Testament except this Mary is Marianne
+31:46 Moses assistant man see the creatures aren't going to connect oh that's Moses's sister who has
+31:54 Jesus because that that takes away all of their new found history all right that takes away all of their secreting this
+32:01 sense and credit paganism that they're bringing in idol worship they're bringing in wasn't no one Worship in this case this
+32:10 was a prophet and they still are hiding something under the rug and the Quran flow because they had to make room for
+32:18 Muhammad to be the hero but there's a quiet veneration for this Miriam and it's a quiet honoring of this
+32:26 Issa but what if we're just talking Joshua right but we yawn and we're making a big stretch right
+32:34 but wave service no so you know as we served a wave and 114
+32:40 we're going to connect some of this uh Mary and Mary really dig on the Anna Hannah
+32:48 and keep our David Moshe comparisons in mind and keep our cane controls the fear
+32:55 comparisons of mine like only weekend as we surf the wave and drop Nation
+33:03 [Music]
+
+## Chapter 10: Lady Hannah's lineage (33:07)
+33:07 thank you
+33:08 [Music]
+33:11 so who's Anna let's have some fun who's that Miriam's mother is Anna right
+33:23 now remember there is a lady Hannah
+33:25 [Music]
+33:35 remember there is a booty head
+33:44 [Music]
+33:50 it's agilar David the six sauce Babylon in Georgia oh he'll be coming home with the Georgia
+33:57 history judge on my mind
+34:06 son of Roger and Roger Chola II
+34:15 press the job
+34:19 [Music]
+34:25 and President John it's the husband now
+34:30 [Music]
+34:31 lady in God
+34:47 [Music]
+34:54 lady hand wife of the president is a mother the mother of David that's a lot Sign in
+35:04 okay salsa now here it just lists her also as a mother of Hanan or Kana Jewish king of
+35:14 Tehama Solomon Solomon Jewish king of talmos
+35:25 there is a Tahoma California shout out to the aqua who will drop that so these are all Kings right David the sixth Saul
+35:33 Smith Babylon gotcha so she's the mother of all these Kings right also
+35:41 sons of the pastor now what about her daughters right just keep all this in mind because they won't
+35:48 give it to you in one swipe you gotta search for it in different ways right so that's Lady Hannah Babylon wife for
+35:56 President John this is Lady Hannah
+36:03 queen of Tehama right he wondered how Hanan can be king of tahama
+36:13 his mama is Queen of the house which is why her son Hernan is King of the Hub let's go
+36:27 right instead of saying um wife of Preston John it says David the
+36:36 first see all these titles man this day with the first king of real body got Imani
+36:43 it's like saying king of Judah and Judah is has the scepter or is in
+36:50 rulership over these other tribes of Israel as well by order right so the king of Judah would also be the king
+36:58 of Ruben God and manasse now this time right Hannah
+37:08 isn't just listed with having the sons Hanan and David and Solomon Anna now is showing she's having
+37:16 daughters right mother of Princess Dara over body God Imani hand on the second so just hand on again
+37:26 and Princess limbo everybody got anybody so keep all this in mind we're talking Hannah
+37:35 is this the same Anna all right we're we're yawning we're making a stretch man it's a victory left
+37:45 is this the same Anna that is the mother of Miriam Moses
+37:53 and Aaron is that a stretch okay okay let's look for more Eureka let's let's
+38:02 get some more evidence right this is an investigation we need evidence we need evidence man
+
+## Chapter 11: Comparing Anna and Jochebed (38:14)
+38:14 I guess the thing about it is if based on the Quran the quranic story
+38:20 Marion's buried Mother Anna who's Barren she has marry him now is that her only child is
+38:29 that just her first child that makes Miriam the oldest okay
+38:37 Moses's big sister right okay
+38:46 let's look for some um you know name meanings and stuff right so
+38:56 yeah okay check it out Anna feminine name gave it from Latin form of
+39:03 the Greek avva which is what uh wa or Hawaii
+39:12 [Music]
+39:14 huh okay reminds me of an eve type of flow right
+39:26 Eve uh who's also KOA or Hawa or Ava would also probably be called an
+39:34 but I I ain't stretching that far yeah it's Anna Eve man it's Moses's mother
+39:41 Eve all right man I'm not going there yet but I am talking Anna all right
+39:48 Anna is the Hebrew name for the Hebrew name is Hannah right Sign in
+40:00 [Music]
+40:02 and I told you how to be putting them C's and K's in front of the H's so sometimes you got Kanan or Conan or Hanan
+40:12 Hana right I said choose your caning cause there's more than one cane it right so when they
+40:19 say these are Canaanites sometimes it's a trick because they're not talking about that and Medicaid and they're
+40:26 talking about Hanan or Anya sons of Hannah Anna
+40:38 lady head Anna right mother of salima
+40:45 Hanan and David King David hex a large VI
+40:55 we got it before excuse me I'm just popping off all right so
+41:03 Hannah all right it's sometimes spelled with it C in front of it or CH or a k or
+41:11 Q all that is possible in the magical uh world of language so K's and q's are
+41:21 interchangeable c c h is sometimes I take it all off and it's just kind of just like the Anna flow this Hana
+41:29 is the son of Lady heaven
+41:35 [Music]
+41:37 and even in the alternative flow Hannah also has a son Hannah
+41:48 put it together all right who is the son of David the first
+41:54 [Music]
+41:56 and since this David is married to Hannah right and since this man this this hand is married to this David here
+42:04 now he's being called now he's being called president I can't make this stuff
+42:13 this is Genie talking genealogies okay okay 11.95 remember the Genghis Khan came to war against him in 1202.
+42:31 or are we just talking about okay huh driving the timelines keep it in mind
+42:40 keep it in your mind Bo o we're just talking about old charlesy boy
+42:44 [Music]
+42:46 Charles Canton Holy Roman Emperor Charles
+42:52 [Music]
+42:56 and foreign
+43:01 [Music]
+43:07 [Music]
+43:11 Anna is Hannah and the meaning is favor Grace
+43:18 beautiful
+43:20 [Music]
+43:27 so the aqua that President John is married to Lady Hannah of Babylon
+43:36 because you're in Babylonian captivity these are acts alive
+43:44 her name means beautiful right thank you
+43:52 her name is beautiful Miriam's mother
+44:02 moshe's mother Aaron's mother Anna is Hannah Sign in
+44:09 whose name means beautiful right okay now here's the
+
+## Chapter 12: Divine elements in names (44:16)
+44:16 64 million dollar question
+44:27 in the Bible Moses's mother her name is how do you say jackpot
+44:39 j-o-c-h-e-b-e-b-e-d which they say in Hebrew is like a while
+44:47 yav or something in the yard or the youth means what to
+44:54 worship right what does that joke bed mean
+45:20 drop bad all right from jwa.org job bed wife of Amron mother of Moshe
+45:27 Aaron Miriam right so in Islam they got Moses's or Marion you know all their mother
+45:35 is Hannah or Anna in the Bible it's chocolate right chocolate now these are titles
+45:44 what is her name name is it Hannah or is it job fair right
+45:51 interesting questions um who has it right
+45:59 the Bible or the Quran right or are they just giving titles
+46:06 meanings of who this Aqua is because she definitely is being honored in the Quran
+46:18 is Anna Anna synonymous with joke Bear right so
+46:25 mentioned only by name only in Exodus 6 verse 20.
+46:32 and numbers 26 59.
+46:40 both genealogical listings junk bed whose name Hebrew and Hebrews
+46:48 yah of Kevin I mean the v's of W's right
+46:59 and then later they say apparently means y'all apparently right they don't know they don't know
+47:07 all right so that's the tetragramming flow now they want to say uh this Divine
+47:14 element of yah and all they're doing is getting the U and the youth which means worship right and
+47:25 the name meaning it says Glory so
+47:34 it's a yeah because of oh that's the name of the Creator it's yeah or is it symbolizing glory and worship
+47:41 which is what the youth or Yad is and picked up paleo Hebrews worship worship of what
+47:48 oh wow wow the worship of a while
+47:59 is Glory notable as the first person in the Bible to have the name with a Divine element
+48:06 guy a shortened form of your hey wow hey
+48:18 so you got the Quran version of it then you got the Bible version of it right
+48:25 Tanakh versus John bad wife of Amron mother of Moses Aaron Miriam mentioned my name only Exodus
+48:34 6 20 numbers 20 6 59 and a genealogical list
+48:40 [Music]
+48:44 Amron took into his house household as wife his father sister jump
+48:52 back interesting and she bore him Aaron and Moses and the span of Amber's life
+49:00 was 137 years okay keeping it close to home Sign in
+49:09 Joke Man it's mentioned in Exodus 6 and numbers
+49:17 26 the name of Aaron's wife with jog bed daughter of Levi who was born to Levi in
+49:27 Egypt she bore to amram Aaron Moses and their system okay so who's right who's right
+49:34 [Music]
+49:35 Kawaii is Glory right that's means the glory a wise Glory
+49:43 Anna means beautiful Grace favor right panda so you see this glory and his grace and
+49:53 this faith in this beautiful those are the titles of the names Hana and the yav
+50:00 okay or Joke Man so just taking it
+50:08 a step further these are the meanings of their names right the favorite the grace the beauty
+50:15 and with the jog bed the glory the glory all right I'll check it out it says Anna
+
+## Chapter 13: Miriam and the Virgin Mary (50:24)
+50:24 is in wide using countries across the world variants and Anna Maria French version English-speaking countries
+50:32 and Anne which is originally the English spelling Saint Anne is traditionally the name of the mother
+50:38 of the Virgin Mary whoa whoa whoa whoa right
+50:47 [Music]
+50:49 because we got here I mean it's the biggest mystery
+50:57 one of the biggest mysteries of all time man so owane Miriam's mother
+51:06 was Baron named Anna in the Quran okay this is what the story is going down
+51:14 Mariam sister of Aaron and Moses was buried she
+51:21 has the Issa right and he's being kind of uh downplayed in the Quran from that point off
+51:30 Hannah right now they have a
+51:39 Phantom parallel duplication in the New Testament with someone you probably never heard of
+51:47 named Saint Anne all right so and is the saint who's supposed to be
+51:55 the mother of the Virgin Mary parallels did you know that the Virgin Mary's
+52:03 mother is Anne and Miriam in the Quran mother is also aired
+52:13 except the Miriam in the Quran is the sister of Moses the daughter of amram
+52:22 the perfect man Who Bore Moses come on you got to make it make sense
+52:29 the Quran was very specific is very specific that this is Moses sister right Aaron's sister
+52:37 whose mothers and then the New Testament guy the Virgin Mary now with Jesus not Joshua Jesus
+52:46 right and her mother is also and another commoner saying hey
+52:58 foreign according to Christian apocryphal right
+53:07 because now you got to get into the non-canonicals right as this link was just telling us s-t-m-a-r-o-n.org
+53:23 likewise there have been some attempts to compare the quranic references to Mary to some of the non canonical writings
+53:33 that would be the apostle apocalypse right to the writings rejected
+53:42 by the Christian church that's the only way you're going to see clearly is if you look at the writings Sign in
+53:49 that were rejected by the early Christian church and the writings that are rejected by the early Christian Church seeing me matching up with this
+53:58 Miriam understanding in the Quran that the sister of Moses the sister of Aaron
+54:05 is the Mary who has Joshua and if that's the case then Joshua is
+54:14 the nephew of Moshe which explains why Moses lays his hands on him in Deuteronomy 34 passes his his uh you
+54:24 know great energy and Joshua starts popping off Pardon The Waters from the waters stopping the sun stopping the
+54:32 moon in his tracks makes the sun stand still pauses the waterfalls like he goes crazy
+54:40 defeats Giants he goes crazy right
+54:48 so let's go so let's get back to and for a minute bro
+54:55 Saint Anne is the mother of the Virgin Mary
+55:03 [Music]
+55:07 and here's this Barren mother Verge Virgin Mary Barry mother right who has married
+55:15 Miriam not Mary and Jesus
+55:32 and the Surah Maryam the karate chapter which describes the events of Miriam's conception birth service in the temple as what is the
+55:41 birth of Esau right not Jesus right this is just another title for this pure child you know I'm saying
+55:50 which is a Joshua which is why so she's kids of koala's Mama right
+55:57 she's the rainbow dragon's Mama right these are lady dragons on the wall Mary Miss
+56:04 called the sister of Aaron that can't be a mistake but then they try to say oh we're just saying that
+56:12 that she was a relative in the genealogies of Aaron she's the sister of the Iron Man she's the
+56:19 daughter of Imran this seeming impossibility was employed by the early Christians and their
+56:28 apologetics as proof that the prophet Muhammad was confused between Miriam
+56:38 sister Moses and Aaron whose father was amra The Chronic imra and the mayor of the New Testament was Muhammad confused
+56:47 or or do they have us uh have we caught them red-handed man
+
+## Chapter 14: Mary's mother in traditions (56:53)
+56:53 did they have us in the Crux man Ace of the son of Mary
+57:07 shading him with his prophetic lineage yeah let's talk about Moses let's talk David
+57:16 but right now we're still talking Anna Anna
+57:26 which means Grace favor she has favor Hannah has favor beautiful
+57:35 so now you know there's a saint and all right reconless man this was just researching who's supposed to be the mother
+57:44 of the Virgin man come on man and there's multiple Mary's right
+57:53 there's like three Mary's some break down this you know uh
+58:03 there's three married situation that this Anna uh is the mother of three different marriage like she got married three
+58:10 times and she had three different marries or are they stretching it
+58:18 and can we use those three Mary's and bring them into one mayor you know what I'm saying I'll start the process today Sign in
+58:25 but this is something that got to continue to impress the 115 for sure because we got some things to talk about
+58:32 all right don't discount Samuel by the way don't discount Sam
+58:41 story is similar to that of Samuel whose mother Hannah right another Anna right who's Samuel he's the one that put
+58:50 David on right he's the one that Hawaii used to anoint David right
+58:57 okay talking first and second Samuel first and second Kings go get it so the story is similar to that of
+59:05 Samuel whose mother Hannah had also been childless another parallel
+59:14 what's up with Samuel the Immaculate Conception was eventually made Dogma
+59:22 by the Catholic Church so it's Immaculate Conception of childless barren birth
+59:31 was present with the Merriam situation Miriam and Hannah Anna Hannah
+59:37 as well as Samuel the prophet following an increased Devotion to Ann
+59:46 in the 12th century why because it's all happening in the 1100s man this Devotion to Ann in the 12th century
+59:56 would be symbolic with I don't know lady Hammer Hannah Babylon this is 12th century
+1:00:07 are they tying all this together the wife of Preston John is Hannah
+1:00:14 and they're saying she's being honored or venerated in the 12th century well yeah she's the wife of Pastor John
+1:00:23 at least you're not tying in the David Moshe connection which are both titles as well
+1:00:32 Lady Hannah clean enough to Humble manager 12th century
+1:00:40 Anna Anna
+1:00:50 mother of the Virgin Mary Mother of Mary Mother of Samuel
+1:00:58 who's supposed to be childless as well and Barren right then they get the Immaculate Conception make it Dogma the Catholic Church
+1:01:07 following an increased Devotion to Anna in the 12th century dedications to Hanover and an Eastern Christianity
+1:01:16 occur as early as 6th Century in Eastern Orthodox tradition and in Joakim are
+1:01:24 ascribed the title ancestors of gods whoa
+1:01:32 okay ancestors of God right
+1:01:38 and why because she's the Virgin Mary's mom or we're just talking about the mother of Moses who the Bible would call
+1:01:47 drunk bad and we gotta see you know what's what's is there a connection with junk bed in
+1:01:55 the Bible mother of Moses and Hannah mother of Moses Aaron and married in the
+1:02:02 Quran Kaka I mean this is uh my blaster
+1:02:09 is the connection with job bad and Hannah
+1:02:17 now that we see uh all this connectivity they're making you know mother ancestor God which has
+1:02:25 nothing to do with JC everything to do with Moses everything to do with Mary
+1:02:38 Islam recognizes a highly spiritual Woman as a
+1:02:48 mother of Mary she is not named in the Quran where she is referred to as the wife of imra
+1:02:57 got that she's named as Anna or Hannah right the Quran describes her remaining childless until old age one day Hannah saw a bird Sign in
+1:03:06 feeding his young while sitting in the shade of the tree which occurred or which awaken her desire to have children of her own she prayed for a child and
+1:03:14 eventually conceived her husband Imran died before the child was born expecting the child to be male and about to
+1:03:22 dedicate him to isolation in the service in the second temple however Hannah bore a daughter instead
+1:03:29 and named her Mary right with the Samuel flow uh Samuel was born and he was dedicated
+1:03:38 to the temple right wow so you guys all right okay okay
+1:03:47 her words upon the delivering Mary reflecting her status as a great Mystic so her words upon
+1:03:56 delivering Mary reflect her status as a great Mystic laughs
+1:04:03 what does that mean huh realize are we just talking about a Marvel realizing that while she had wanted a
+1:04:10 son his daughter was God's gift to her then when she brought forth she said my Lord
+1:04:17 truly I brought her forth a female and God is greater in knowledge of what she brought forth
+1:04:25 and the male is not like the female so her Lord received her with the very best acceptance and her bringing forth caused
+
+## Chapter 15: The three Marys in the Gospels (1:04:34)
+1:04:34 the very best to develop in her
+1:04:42 okay so
+1:04:50 we got these three Mary's man
+1:04:58 [Music]
+1:05:10 you know it says ancient belief attested to by sermon of John of Damascus was an anne-married once all right so that's
+1:05:18 the ancient belief she married one in the late Middle Ages Legend had held that Anna was married three times so ancient believes that she was married
+1:05:27 once then in the late Middle Ages Here Comes his new story saying oh not she was married three times
+1:05:35 to really attack her character attack her her chasteness right you know what I'm saying uh you know they have to
+1:05:43 probably try to throw some SMUD on Mary right so here's their Theory
+1:05:49 as of the late Middle Ages which would be 1300 to 1500 A.D so this
+1:05:57 is after the 112th Century things change towards the three thirteen hundreds to 1500s and my bad I mean who's the Holy
+1:06:06 Roman Emperor in the 1500s
+1:06:10 [Music]
+1:06:11 oh Holy Roman Emperor Charles the fifth 1550-58 so
+1:06:19 people that look just like us were changing we're throwing smut on our ancestors our coins right
+1:06:28 to try to make things real difficult for us to trace back to reality
+1:06:36 thank you so the new story became uh she was
+1:06:48 married three times first to drop Ching jockey then to cloak bus
+1:06:54 and finally to a man named Solomons we're talking about Hannah and solimus
+1:07:05 and here we talking about Hannah and solely mass or here just called the Emperor of
+1:07:17 Hannah we're gonna connect this Hannah and this joke bag right so Sign in
+1:07:26 we just so breezing through these three men so you have
+1:07:34 so the story is that she got instead of Mary one she married three three different uh individuals joke
+1:07:48 uh then to clopa clopas then to solely right
+1:07:56 and my theories you put them all together you probably they're all probably the same people man so the theory is that in each marriage they
+1:08:05 produce one daughter and all these daughters were named Mary
+1:08:12 now I'm not a I'm not a Gambling Man but what's the odds man what what's the statistics what's the odds that
+1:08:20 this this highly revered Lady Hannah mother of
+1:08:28 Miriam Moses in there had two other previous husbands
+1:08:36 and each of those from her being Barren right
+1:08:42 she produces one daughter in each of those three marriages and each time they name the daughter Mary
+1:08:50 I would I'm not a Gambling Man or a better man tell me the odds that she would have one child with you
+1:08:58 with each of them have a daughter and all of them name is Mary so now you got this
+1:09:06 Mariam or Mary Mother of Jesus or Issa or Miriam right
+1:09:13 now we're in you know Christianity world so it's all about JC right so Mary Mother of JC
+1:09:19 Mary of Clovis and Mary Salome and Salome is what
+1:09:25 Solomon right Shalom right okay hey the sister of Saint Anne was so B mother
+1:09:34 of Elizabeth so I'm going quick man this is crazy so you got the three manners
+1:09:47 you got Salome man in the New Testament she your follower JC apparently appears briefly in the canonical gospels in the
+1:09:55 apocryphal right non-colonical she's named by Mark as president of the crucifixion one of the mirror Mirth
+1:10:05 Bears right and this mirth that Mary could has a connection by itself
+1:10:12 mirth Joy right Mary uh Marion
+1:10:19 the women who found Jesus empty tomb so it's all about JC and worship and JC yada yada yada you know we're gonna get
+1:10:28 deeper on it but you know against Salome shalom are these all the same Aries you got
+1:10:38 Mary of clopas according to the Gospel of John Mayor of
+1:10:48 Clovis okay one of the women president so all of them happened all the Mary's were present at the crucifixion of JC
+1:10:58 y'all buying that married mother JC Mary of Shalom America
+1:11:05 all three Mary's were present and the crucifixion what's the odds of this man
+1:11:13 ah man so you see we got a lot more to look into this Presto 114 and we're barely getting started how we doing on
+1:11:22 time cause we about to go in in bone and just this is probably some of the most fun I've had digging on this
+1:11:30 man so I ain't gonna make this like a three hour drop but you know I'm gonna try to keep these around the two hour mark going forward I know that's a lot
+1:11:38 of information in one setting for you for my knob because then I got my my my real ones that like them three four hour
+1:11:45 drops you know what I'm saying so once in a while my life is but I'll I'll do my best all right because we got plenty to talkSign in about
+1:11:55 so that's just a little intro on the three matters right marry him or in the New Testament uh the Virgin Mary right
+1:12:03 then you've got the mayor of Clovis and Shalom and Mary and all three of them are present at the crucifixion now
+
+## Chapter 16: Jochebed and Hannah parallels (1:12:13)
+1:12:13 thinking back to this joke bad situation joke bad right mother of Moses and the
+1:12:22 Bible
+1:12:41 great link from Marquette dot e d u and before we just you know move on from
+1:12:51 some of this Miriam flow let's just see if we can find a hard hit that can connect the biblical joke bed
+1:13:00 mother of Mary to the Quran Hannah Anna mother of Mary you know what I mean
+1:13:10 see we got here
+1:13:17 [Music]
+1:13:29 [Music]
+1:13:38 okay okay okay okay okay I'm just surfing away with my knives see what we got
+1:13:51 so they going in a little bit on some parallel flow I like it
+1:14:12 foreign
+1:14:33 come on man yeah y'all caught this yeah I'm just belly flapping but did you catch this yeah
+1:14:41 I'm just gonna jump right in so it says what up Samuel all right page 150 this is called the new Moses a
+1:14:50 mathian typology research what a typology is Joseph them broke it down many times in the eight
+1:14:56 there four three two to drop.com either Squad typologies you know it's literally
+1:15:05 duplications you know what I'm saying areas that they are trying to replicate real solid factual history but into
+1:15:14 another package you know into a reflection into a phantom right so let's just pick it up we're talking
+1:15:21 typologies we just talked about Samuel right okay let's pick it up right there
+1:15:32 what if Samuel his mother Hannah was barren because the Lord had closed her womb first Samuel
+1:15:39 chapter 1 verse 5. and only in response to prayer was she opened
+1:15:46 so this Hannah just like Miriam Anna Hannah just like junk bed
+1:15:54 moreover quote that also joke bad
+1:16:02 and Hannah were felt to be parallel cases is proved by the fact
+1:16:10 that Hannah too like Japan is said to have been 130 years of age when she conceived
+1:16:19 Samuel and Samuel's Birth has clearly been a
+1:16:25 model for the miraculous birth of Mary in the proto-van Gilliam Jacoby
+1:16:36 y'all got that I mean that's just a little snippet but
+1:16:43 it sure is saying a lot that the Samuel flow might play more than we think but even if we're just talking Miriam
+1:16:52 and Hannah that flow you talking about a Barren mother
+1:17:00 and Samuel's birth clearly has been a model for this miraculous birth of Marion herself
+1:17:07 because Hannah had Mario right and then you have Hannah Sign in
+1:17:14 having Samuel has some type of miraculous conception situation then you got some new
+1:17:23 testament Mary and Jesus situation all that without even talking about you know uh
+1:17:30 uh Egyptian you know Mythos you know I'm saying Horrors and all that virgin birth horror situation right so whether we
+1:17:39 talking the Zeus flow laughs I mean whether we talking about you know just strictly in the script there's parallels
+1:17:47 to this Immaculate Conception starting really at the Samuel flow I mean really going to the Moshe
+1:17:56 flow you know saying the hand of flow you know what I'm saying when the Miriam flow I mean and they too are seeing a parallel with
+1:18:04 this Hannah character and job bag character and that's very interesting because we are asking the same question
+1:18:11 what is this job bad flow oh
+1:18:19 have to do it hand to end right
+1:18:29 if she's the mother of Marion that means that she is also titled
+1:18:35 Hannah or Glory God
+1:18:45 or shallot Grace favor Beauty Jumpman comes out to Glory
+1:18:54 and this is a glorious connection with this drop band Hannah having been 130 years of age when she
+1:19:04 conceived so jump bad popped off marry him at that age
+1:19:14 and she was dedicated to the temple and Hannah pops off Samuel at that age and he's dedicated
+1:19:23 to the temp right okay
+1:19:33 things that make you go hmm it's my home he's thinking about the
+1:19:42 same damn thing laughs Kang is thinking about the same damn thing but we're just talking Charlie Boy
+1:19:51 you're just talking Charles boy God we're just talking Charles you boy
+1:19:57 things that make you go hmm it's junk bad
+1:20:05 Or Glory the same as Hannah Anna or Grace favor beautiful
+1:20:12 I mean is it beautiful to praise the glory of the most high
+1:20:19 power is that is it beautiful is it
+1:20:25 graceful you know to have the glory of the most high it's the glory of the most high Grace unto you beauty unto you
+
+## Chapter 17: Symbols of the dragon (1:20:34)
+1:20:34 same aqua Baron 130 years pops off
+1:20:41 Anna revered revered in Islam hmm
+1:20:51 is Moses David hmm yeah it's King Kong
+1:20:58 man got a lot of what he's taking a nice young a nice wake up stretched up to the com veteran uh we're just taking a wake
+1:21:07 up stretch he's taking the wake-up stretch left a veteran High as king is looking for the
+1:21:15 evil eye evil eye
+1:21:24 made of an unknown metal not chemical dragon
+1:21:40 with serious substance substance of Unknown Origin so the evil eyes made him an unknown
+1:21:49 metal dragon is substance mysterious substance Sign in
+1:21:57 of Unknown Origin unknown metal Unknown Origin The Vessel
+1:22:04 the vessel in which the ruach is contact back to the dragon bodies right
+1:22:12 serpents of wisdom flow gotcha
+1:22:18 [Music]
+1:22:37 after the Crusades John traveled the world pressed the job traveled the world until he was five he found the island of
+1:22:44 Avalon where he gained this technology time travel to see clearly
+1:22:53 because if you have the evil eye then you are the one with the deadly glass
+1:23:15 oh do you see clearly
+1:23:31 seeing clearly is considered the evil eye today
+1:23:40 the evil eye can do Technologies and got me thinking
+1:23:50 about the sentimoni stone as a piece of technology that was helping Naga See Clearly for a long time
+1:23:58 since there's stories about it in the Hindu stories about it connected with somebody
+1:24:09 the All-Seeing Eye right I can't make it up
+1:24:19 the all-season Providence had already been assembled the founding fathers incorporated into the great city right so how you got that
+1:24:28 you know Egyptian pyramid eye thing but they already connecting that before that
+1:24:39 to What's called the symptomatic Stone they say it was brought to Earth by syrians Syrian missionaries or people from
+1:24:49 serious constellation before it was just assembled
+1:24:57 it's a stone it's technology man
+1:25:03 [Music]
+1:25:14 who may have possessed this rare Stone Love Skeptics of the very existence of the same mind and we cannot dispute the fact that references can be found in
+1:25:23 ancient literature we also have to wonder what our myths and legends emanating from so many other nations and
+1:25:31 tribes about this highly prized Gen Y has something to do with time travel ball a common suggestion is the
+1:25:38 symptomatic was again for the series star systems millions of years ago okay okay Collective Galactic Federal race
+1:25:46 Galactic Super Wave when a planet orbiting series a exploded then they say this evil eye exploded into six
+1:25:55 different parts some of these fragments reach Earth after traveling through space
+1:26:02 because these songs are so rare it is sad that only a few people have possessed it King Solomon Alexander the
+1:26:11 Great Oddball but could the money found and east of the Lord be a part of the
+1:26:18 Philosopher's Stone and my Naga
+1:26:25 the Philosopher's Stone had everything to do with the alchemical
+1:26:36 drag
+1:26:37 [Music]
+1:26:50 that's something to do with this philosophical Quicksilver
+1:26:58 the Dragon is prepared by the film philosopher's Venom right Sign in
+1:27:07 [Music]
+1:27:09 we're talking about Renault we're talking about power we're talking about water this philosophers venom has everything
+1:27:17 to do with the Philosopher's Stone renewal right power so the symptomatic Stone
+1:27:26 is a symbol of the Philosopher's Stone or the Philosopher's Venom back to the power back to the renewal right
+
+## Chapter 18: Stone of power lore (1:27:37)
+1:27:37 foreign
+1:28:18 but these are different Flags That was supposed to represent the systematic Stone
+1:28:30 Banner of peace some say he received it from the League
+1:28:41 of Nations after it failed to establish a peaceful New World Order why it was given to him has also been questioned although there
+1:28:50 is no denying that they get a powerful political Ally talking about Nicholas Roark in 1931 is
+1:29:00 the same time they were uh ge Kincaid's cracking in the Grand Canyon finding artifacts in the grand cane in the 30s
+1:29:08 right okay they talking about it in the Czech
+1:29:17 Republic the symptomatized thought to consist of moldavite a glass created with a large
+1:29:25 meteor uh oh what's a media it's a press
+1:29:32 it's a dragon let's go the Emerald Tablet which contain you know chemical instructions for transmutation
+1:29:40 associated with the creation of the Philosopher's Stone it's thought to be made of molded by anybody got to some of that motivate
+1:29:48 drop man go highlight CJ Battle Man natural you guys saw that motivated man go ahead of natural by log.net man
+1:30:03 The Vedic Legends got this whole Drive they got this Naga King connection with the center Molly Stone
+1:30:16 wish fulfilling Jam so they say oh man not only does it do time travel this evil eye right
+1:30:24 it's all saying I put it Grant's wishes to
+1:30:34 drill first appeared as one of the Seven Treasures owned by a king who was benevolent remember they said King Solomon had to drive so if King Solomon
+1:30:41 had to drive King David had to have the draft the Presta had to drop man that
+1:30:48 here's the stories as a water purified Crystal oh you could drop it in that water get that pure water that man sauce
+1:30:55 which could be placed in murky Waters by traveling mucks so they got that piece of water
+1:31:03 amazing right we're just talking Santa Monica long saw by treasure hunters get out of
+1:31:11 the imagination of man throughout the ages as Tales of his wish fulfilling Jewel had spread around the world
+1:31:17 so just says press the was huge Crusades just popped off because it is pressed it so
+1:31:25 so is the lore around the treasures of Preston around the treasures you know in
+1:31:32 India Superior the dragon flow the Philosopher's Stone
+1:31:39 the philosophers Vanna we're talking Alchemy
+1:31:48 talking the drag okay bring it back bring it back
+
+## Chapter 19: Serpents and healing breath (1:31:55)
+1:31:55 so you remember 21 right still talking dragons Sign in
+1:32:04 we talked about the fiery and biting go get the drive how bite is a stain and it's the breath that is a The Sting
+1:32:13 another fire from the Moses uh makes a copper Dragon not a
+1:32:20 brass snake that breathes on you and that stinging of the fire stinging out of the breath
+1:32:30 purified or not it gave you life right numbers 21 right gave you life did the snake bite you and you got life
+1:32:39 or did the breath give you life and can we connect that breath to even the Mythos of dragons you
+1:32:48 know um the healing property of dragons are there any Mythos that connect dragon breath with healing properties
+1:32:56 right so you know back to Moses Brazen serpent as it relates to serpent worship they say
+1:33:04 it mesoamerica but we're just talking about the energy the frequency although it would be presumptuous to speculate on the Lord's actual reason
+1:33:12 for using the word fiery or fiery is saraf we got that last time saraf is fire
+1:33:21 so instead of just saying make a Brazen uh serpent put it on a pole like the Christians reading a new international
+1:33:28 version it says to make a fiery right make a fiery is to make a Seraph
+1:33:37 a burning to make a fiery
+1:33:52 doesn't they make a snake make
+1:33:59 here's a lexicon again then the Lord said to Moses make a fiery
+1:34:06 and the fiery is a seraf my nugget and of course you know the Seraph is
+1:34:13 singing Holy Holy in Isaiah 6 you know in the throne room of the Creator holy holy is Hawaii
+1:34:22 they put serpent in parentheses it is a fire it is a Seraph from Surah the
+1:34:29 highest order of angels right is it Sarah
+1:34:38 [Music]
+1:34:43 make a fiery make a fire make a surround make a burning one
+1:34:53 and whoever gets the stinging the biting the stinging gets healed whoever gets this healing
+1:35:02 breath is healing flame don't kill you it gives you life these angels
+1:35:10 so make you an angel make you a Seraph make you a fiery
+1:35:20 highest order of Angel Fire and whoever it breathes on you get life God
+1:35:33 because when they say whoever it bites and you go to Strong's coordinates 5391
+1:35:44 not five three nine one a five three nine one we try to trick us
+1:36:03 A Primitive route to strike with the sting got it to strike with a sting huh
+1:36:17 a stinging like a flaming fiery burning one
+1:36:28 so what's up with these so what's up with this breath that stings you and gives you life you know
+1:36:34 let's go back into the dragon lore you know now that we can see the biblical uh relevance you know to the healing
+1:36:44 breath with this Moses Brazen serpent flow
+1:36:54 wherever it bites got life whoever the fiery stung whoever was stung by the fire
+1:37:01 God live so they say it's presumptuous to speculate on the actual reason for using fiery
+1:37:09 maybe because whoever got that breath got life Sign in
+1:37:17 that ruach is also fire Adam got that fiery you got that rule he got life right he ain't got a lot we can
+1:37:26 assume he wanted the serpent to be bold bright colorful in order to draw attention to this powerful symbol although the Lord did not specify what
+1:37:35 material to use Moses constructed The Serpent of brass he said make a fiery
+1:37:47 even though it would have been easier and faster to use cloth or wood brass may have been seen the best choice
+1:37:55 for portraying a fiery aspect one could imagine the dramatic impact the gleaming brass dragging
+1:38:04 Copper Dragon had on suffering Israelites as Moses carried a law of high above his head the serpent flashing
+1:38:13 a myriad of piercing fiery colors when the sun Shone above its numerous angles and crevices and as we get into these
+1:38:21 metallic dragons for the Dismount talk Copper Dragon brass dragon and bronze dragon because if you're going to look in the copper dragons you might as well look
+1:38:29 into the bronze and the brass because that's how it's being translated right brass bronze so they might put the attributes under the brass or the bronze
+1:38:37 or the copper that pertain to the dragon breath that heals not kills heals you right
+1:38:46 so this fire breath gave him life let's look at these metallic dragons and you know some of these healing attributes of this
+1:38:54 dragon breath one can imagine the dramatic impact the gleaming Copper Dragon had on these Israelites
+1:39:03 okay as the sun was as the Sun was shining from numerous angles such a spectacle was surely served to remind
+1:39:11 the people of the fiery intensity of their snake bites or we're talking the dragon fire
+1:39:18 but not to kill but to heal right gotcha as they looked upon it they were healed
+1:39:29 not kill interestingly the Brazen serpent or Cobra Dragon was kept by Israelites for
+1:39:37 some 500 years during which time the sacred symbol was devalued now cover dragon can also be the green
+1:39:46 dragon because it's sad that the Copper Dragon has these green tints to it it could also be the rainbow dragon because of all the colors popping off as the sun
+1:39:54 is hitting it so keep that in mind we could be talking still rainbow dragon kid to qualiflow we still could be talking Green Dragon free Phineas you
+1:40:03 know what I'm saying and you know is the green dragon the Copper Dragon let's go
+1:40:10 so the Israelites knew that the dragons had value right these are the guardian angels man
+1:40:19 um they just started to venerate these uh you know as they started making these
+1:40:28 Idols of these snakes or serpents or dragons as they fell out of their real Consciousness that's when they went off
+1:40:37 that's when Hezekiah had to break in pieces the braids and serpent right
+1:40:44 not the actual Dragon Moses made but what's being reflected what's being uh
+1:40:52 you know kind of you know what they call it just replicating you know I'm saying from the
+1:41:00 real thing these are replicates that's being worshiped 100 years later or whatnot
+1:41:09 because for 500 years it was a sacred symbol it's not a Graven image until it starts being worse
+1:41:18 in place of the creator because that's all they're holding on to is these miracles you know they'll look at the staff of
+1:41:25 Moses and say we're going to worship the staff of Moses because it did these Miracles and they'll forget who
+1:41:33 gave the energy to the staff you know I'm saying what energy what's the original Power right so that's when it Sign in
+1:41:42 becomes grave and when they get away from the AMA abaafa the original Power
+1:41:51 even though the Israelites were chosen people they had lost sight of its meaning and spiritual symbolism had
+1:41:58 degenerated into Worship in the serpent as dragon's breath man from Bellingham
+1:42:06 news.com okay just belly flopping man you know is
+1:42:15 there any connection with this dragon breath man okay
+1:42:24 let's get it bigger the dragon is a powerful symbol that represents life force and great potency
+1:42:34 right this is why it was a great symbol for Israel because it represents life force
+1:42:41 great potency you don't worship it as a symbol you worship the actual life force that is
+1:42:50 our creator that is being you know I'm saying you know all these things you know
+1:43:00 carry the essence of our framer and our shaper if it comes through a man if it comes
+1:43:07 through a dragon you don't venerate the man or the Dragon you give all praise to the Creator that
+1:43:15 has materialized that man that woman that that draca you know I'm saying we're talking about life
+1:43:22 life a while so the dragon represents how why it represents life force
+1:43:30 this is why Psalms 18 who was saving David with smoke out of his nostrils fire out of his mouth it's the life
+1:43:37 force that is saving thy we he prays to Hawaii directly
+1:43:45 to tap into the life force that materializes as a drag this is the nut is is the time to step
+1:43:53 into your power dragons also guard treasure right right the treasure that you're guarding that your dragon guards may be
+1:44:02 your precious higher self like a guardian angel right in ancient times it was thought that
+1:44:09 hidden in the cave guarded by a dragon lay a horde of gold and Jews the symbolism commonly represents the spiritual wisdom buried in the
+1:44:18 unconscious the winged dragon is a powerful symbol of transcendence and can mean Ascent into spiritual and mystical
+1:44:26 Heights the dragon's breath
+1:44:29 [Music]
+1:44:30 we're talking numbers 21 right make you this Dragon whoever it breathes
+1:44:37 on with that fiery gets life so the dragon's breath is like the fire
+1:44:45 of purification I'm just putting together a story
+1:44:57 of why it would make sense that Moses creates this dragon that Hawaii says hey papa pop off and take care of the people
+1:45:06 since they don't want to be cursed no more whoever it bites or stings will get life
+1:45:14 it doesn't make sense for a snake to bite you when you look at it and give you life but we are talking about the
+1:45:21 philosophers Venom right if you see clearly we're talking about
+1:45:28 chemical dragon that philosophers Venom
+1:45:35 is what they would call the snake bite that gives you life right because it represents
+1:45:44 vessel which the spirit is contained Living spirit life
+1:45:52 it represents renewal the Venom represents renewal
+1:46:00 and the Venom represents renewal then the breath represents what renewable the fire Sign in
+1:46:09 purification think of the dragon as a powerful Ally
+1:46:19 Ally that can help you to build up a contain your power use the dragon as a spirit God right Guardian Dragon right
+1:46:28 and its breath will strengthen your key your key manager is your energy your inner key
+1:46:36 so it's not so much the dragon is something outside of you like the Kundalini it's the fire it's rising the
+1:46:43 dragon Rises as you choose up you keep the cold it's the best way for a tribe to get that dragon fire because the tribe is in
+1:46:51 Coal we can share the same breath we can be United in the same fire we
+1:46:57 could be purified in the same fire right so numbers 21 whoever got that fire of
+1:47:07 purification God life all right so I'll keep checking time I
+
+## Chapter 20: Metallic dragons in lore (1:47:15)
+1:47:15 really I don't want to hit uh too too far over the flower all right so um as promised man I guess promised but
+1:47:24 as we you know think about this breath and I love these presses because now I'm so excited about President because it's so
+1:47:31 much I didn't get to in these first two hours but we talking about the dragon breath now when you think about the the bronze the
+1:47:39 Brazen serpent you know think about the bronze dragon all right all right now we're talking metallic dragons man so
+1:47:49 how you got the brothers dragon which is a part of the race of what they call metallic dragons right back in the
+1:47:56 Mythos but hey there's a lot of dropping these metallic dragons love to the Templar all right Tim parno
+1:48:05 foreign Dungeons and Dragons where they got the
+1:48:14 platonic solid dice that's our own shape like put on excise right
+1:48:24 so interesting thing about the bomb dragon or what they'll call the Braves or brass snake in the New Testament or
+1:48:31 or the new international version of numbers 21.
+1:48:37 um the bronze dragon right metallic dragon curious and inquisitive they possess a straw sense of justice
+1:48:47 [Music]
+1:48:53 Draco garoos bronze so possesses a strong sense of justice
+1:49:07 and did not tolerate any form of Cruelty so by the time you get a number 21 and you got this Dragon that's supposed to be
+1:49:15 there for Justice right to judge um whoever
+1:49:22 you know looks at it you know get that fire you know whoever gets that fire gets life
+1:49:30 that's a strong sense of justice right okay bronze dragon okay okay you got the bronze dry I'm go quickly
+1:49:38 man cause oh wait we got some good stuff for 115 can't wait
+1:49:48 so there is small differences
+1:49:52 [Music]
+1:49:53 uh between the bronze dragon and copper dragon the ladies for you can look up what they
+1:50:02 say with the little differences you know I'm saying they got Manta like wings
+1:50:10 mottled with red and green discolorations so all these copper dragons got some green in there some
+1:50:17 green tent kind of like that uh turquoise flow that you know can also look coppery you know Sign in
+1:50:24 what I'm saying so there's a green and copper protection red copper connection as well
+1:50:37 uh just looking at there attributes
+1:50:48 all right we got breath weapons right
+1:51:01 so you got that breath in numbers 21 that's giving you life that dragon breath now you got specific weapons that
+1:51:07 are breath weapons uh look at this
+1:51:18 that's Fade Away into the eyes acquiring an appearance of glowing turquoise but not huh
+1:51:28 all right so these dragons got breath and the breath can be weapons right they got acid
+1:51:36 they also have a cone of gas that slowed anyone within slow motion okay
+1:51:45 what's it got to do with healing or not you know surely they can do that they got other type of
+1:51:54 uh you know ways to be benevolent and give another life right so
+1:52:02 these metallic dragons you know I'm saying again look at the Templar I got a whole drop on metallic dragons
+1:52:12 gold silver bronze Copper Brass so when they talk Brazen serpent right you gotta look into the brass drags you
+1:52:21 gotta look into the copper dragons you gotta look into the bronze tracks and I mean
+1:52:29 maybe that'll give us some clarity on numbers 21 Brazen serpent right you got platinum dragon steel dragons
+1:52:37 iron dragons Mercury tracks okay yeah man it's a frequency War
+1:52:44 you better know what elements nag is coming in ah
+1:52:51 yeah yeah we touched on a lot of this before man let's keep going
+1:52:59 [Music]
+
+## Chapter 21: Dragons of wisdom (1:53:03)
+1:53:03 and again one of my favorite books especially when we talk drag and drop that will pick up from here and get a
+1:53:10 lot of drop out of this you know we're going to start and just hop off as much as we can at 115 for sure for sure I love this
+1:53:18 connections they're making here um you know with a dragonfly turn of the surface of whistle
+1:53:34 by Marco Morrow pink okay belly fat is belly flop
+1:53:43 belly fly with a knot
+1:53:54 how y'all really I know you I know how y'all feeling but how y'all really really know man
+1:54:01 the water for certain way with God man just let me know how much it means to you
+1:54:09 to get some of this job and see clearly serpent or Dragon right
+1:54:19 so they pop this off way back in the Marriott Angelic extraterrestrial serpents we're talking dragons whatever
+1:54:26 they say sir but I'm saying Dragon tired of saying Serpent and you thinking I'm talking about a snake they're talking about Primal dragons
+1:54:35 leading up to the commencement of the current 140 000 year cycle Angelic extraterrestrial dragons of wisdom began
+1:54:44 arriving on the Myriad for many corners of the cosmos in order to participate in the creation of what was destined to be
+1:54:51 a Divine Paradigm to produce this Earthly Paradise alien emissaries use their creative Dragon powers to
+1:54:59 crystallize the shapes of lemerion landscape according to the Divine Minds predetermined plan all solidified from
+1:55:07 form inherited the spiraling imprint of Sign in
+1:55:12 the Primal drag the spiral with my God
+1:55:20 along with one or more of the beasts seven principles following the completion of their momentous work some
+1:55:28 of the Creator gods and Madison's elected to remain on Earth as protecting nature Spirits Divas for the duration of
+1:55:38 the cycle
+1:55:39 [Music]
+1:55:46 ah just when the world of these dragons were completed meaning extraterrestrial dragons landed on a mirror in order to
+1:55:55 serve fledgling humankind as teachers or praise kids right preach means Preston
+1:56:02 King means John the media hello praise King
+1:56:11 dragons huh while acting as teachers of both the Practical and spiritual Arts to their adopted people these Dragons Were
+1:56:20 A manifestation of the serpent on the tree or the Pacific Garden to eat it collectively they and the Angelic
+1:56:28 serpents are mentioned in many creation myths worldwide as the two four or seven Immortal twin sons of the Dragon goddess
+1:56:37 of solar Spirit who arrived on Earth as courageous and culture bearers at the beginning of the current cycle of time
+1:56:45 so this is many different cultural depictions of what they would call Creator guys right but we're just
+1:56:53 talking frame and shape or flow and you know everyone has their theories right so
+1:57:01 and they got a chapter on Cyclone cyclopian service okay
+1:57:06 [Music]
+1:57:09 they arrived near the beginning 140 000.
+1:57:12 your cycle uh Serve the People of moon west teachers and praise K or Quake okay
+1:57:25 [Music]
+1:57:27 first serpents they keep saying first androgynies you know what I'm saying so we're going to dodge the thoughtism because this author likes to try to
+1:57:35 connect a lot to this stuff always Atlantis and all that stuff where you notice some tragedies connects to their
+1:57:42 chemical serpent so we dodged that
+1:57:54 uh so talking about this move
+1:58:05 and Kumar drive just going quickly the name Kamar reflects both their path to Union as well as their inherent and
+1:58:14 androgenous nature the syllable ma represents the female principle or matter the syllable ra it's the
+1:58:23 identifying sound of the male principle or spirit and cool with the sound of their Union I see androgynous Serpent of wisdom the
+1:58:32 syllable coup combines the letter K and architect and archetypal symbol and sound denoting both The Serpent and the
+1:58:40 wisdom so the K the kai like a Marvel car according to the author denotes the
+1:58:47 archetypal symbol of the dragon and wisdom in the car and the who or the
+1:58:54 high the sound symbol of the Creator's breath ain't that crazy because the high which they call who
+1:59:03 is the breath in the pictopaleo fifth letter breath or reveal right the high
+1:59:11 my wave Surfers already know so that can't be an accident that the ha is the breath and picked up
+1:59:19 paleo Hebrew is also what they're calling the Creator's breath and we just talked about that dragon breath and the Sign in
+1:59:27 K or the car connects to the dragon of wisdom let's go I can't make this stuff up
+1:59:34 yeah yeah yeah man so it's a whole drop on Sedona I'm
+
+## Chapter 22: Sedona and spiritual sites (1:59:43)
+1:59:43 telling you we're going to take our time with this dodge all the hijacks man Arizona all right come on now we're back
+1:59:50 in Arizona because of their their auric sensitivities meaning the marians were fully aware of the Earth's etheric energy grid which is the dragon
+1:59:59 lines or Ley lines they know that the planets Dragon players at the property of amplifying and purifying whatever was
+2:00:07 placed within the parameters so they consistently constructed their parks and temples directly over these power spots
+2:00:14 some of the more powerful word taxes thus chosen became the sights of the entire Lemurian holy cities one holy
+2:00:22 mecca for example was built over a huge Dragon's Lair in the area of what is now Sedona
+2:00:32 and they put that match in parentheses because we're just talking holy city so before you put your Edge slime on us
+2:00:39 we're just talking about holy cities upon the vortex of Sedona which
+2:00:47 eventually became a colony of moon little marians built numerous energy conductive temples impairment
+2:00:55 which sounds a lot like what they call the tartarian flow right all these uh highly conductive buildings and all that
+2:01:03 stuff the auric fields the Tesla flow right corroding spiritual growth and
+2:01:11 evolutionary development which is why they had to change your grid because they can't have you spiritually growing and evolving like
+2:01:20 that nah nah so we're gonna catch up on this uh
+2:01:29 Return of the serpents or the dragons of wisdom flow I'm belly flopping for the dismount
+2:01:37 we'll get back in this book searches for imaginary Kingdom the legend of the prester
+2:01:44 talking that car guitar flow the Khan flow they just say had to have the K the kai represents this Dragon this Khan was a
+2:01:53 car Qatar car Qatar Cafe India Superior 13th century author is modernizing these
+2:02:02 car Qatar Katan lived in certain Hills which I passed he went by one of these Street passes between the Western and
+2:02:11 internal parts of middle Asia between all time and the Tian Sean and
+2:02:19 in the valley between these mountains lived a certain that story in the past oh a powerful man holding sway over the
+2:02:26 people called naming belonging to the nestorians oh the region of the car Catan yellow Dashi
+2:02:36 is described so I'm gonna take this back and get some of this yellow Dashi flow because it goes deeper on the death of
+2:02:43 Khan Khan and the story proclaimed himself a king and that's where it's called King John right back to the who
+2:02:52 was president for that 11th century 12th century as well surfing away
+2:03:00 we'll press the time and who who is yellow Dashi man
+2:03:10 40 tries they got into the tango
+2:03:25 seven tribes that's where they went to war right according to the swords of the East Genghis Khan impressed to John with the warden went to Warren Tango which is
+2:03:34 what Canada you know upper North America right so okay
+2:03:43 oh yeah it is this one gets real real juicy with the manga flow
+2:03:51 they get real good with the manga flow good job but the complete Dead Sea Scrolls in Sign in
+
+## Chapter 23: The prophecy of Joshua (2:04:01)
+2:04:01 English belly flop into this spot here that's talking about
+2:04:08 uh you know these are some of the qumran broken Scrolls you know so we try to put them back together
+2:04:15 of Moses or David Apocrypha right so as we make our dead smile into some of the
+2:04:22 greatest uh theories of all time as we y'all and make a wake up stretch and
+2:04:29 stretch our mind bones into our theories and say is Moses David
+2:04:36 is Anna joke bad mother of Miriam Anna mother of Miriam joke bad
+2:04:45 is that Hannah Lady Hannah wife of the Preston is uh
+2:04:52 Khan Kane Charles V Holy Roman right so here's another connection with Moses and David
+2:05:00 they don't even know because of the similarities between Moses and David who wrote this scroll right here
+2:05:08 three small K4 fragments which partly overlap 2q 22 published by Andy baliette
+2:05:15 b-a-i-l-l-e-t represent a historical Narrative of an unnamed speaker in the first person with the single actual name
+2:05:23 of OG king of prashan okay belliet and the editor Eileen Schuler
+2:05:32 wonder whether the narrator is David and the subject is his fight with Goliath a theory based on a few verbal
+2:05:39 similarities to first Samuel which cannot however easily account for the mention of all apart from his height
+2:05:48 which was comparable to that of the Giant Goliath so it is the same all the same Goliath
+2:05:55 that David had to go against and Moses had to go against OG David had to go against Goliath
+2:06:03 is it the same Preston right because both Moses and David based on this
+2:06:10 Marvel flow of President John they both fit this description when you researched that Moses was the king of kush for 40
+2:06:18 years he's a king and a priest he has a priesthood you know along with Aaron man so you know David obviously King and Priests
+2:06:28 he's oppressed his anointed car and he's anointed by uh Samuel who's
+2:06:36 also has a mother Hannah just like Moses it's because it gets real crazy okay
+2:06:45 as time and on the other hand has argued at the topic of the fragment is more likely to be the defeat of all by Moses richly elaborated by the tar God
+2:06:54 mistress and top so they're confused on whether it's Moses or David
+2:07:00 not just us man not just us all of his servants hit OG his height
+2:07:08 was all those dots means that there's a there's a break in the scroll and a half cubits two cubits were his
+2:07:16 breath a spear like a cedar tree of Shield like a tower the Nimble footed He Who removed them seven stating did not
+2:07:26 stand and I did not change the Lord Our God broke him I prepared wounding slings
+2:07:33 together with bows and not blank blank for war to conquer 40 cities into route blank blank blank
+2:07:41 so either that was Moses or David sounds you know they got the OG flow it might be more shake you know but then
+2:07:49 you got these slings might be David man you got the prophecy of Joshua right
+
+## Chapter 24: Moses as King of Kush (2:07:55)
+2:07:55 this is Joshua kicking that dry Sign in
+2:08:03 for behold the son is born to Jesse son of Perez son of Judah he is to take the rock of Zion and from there he is to
+2:08:12 possess the amorites to build a house for Hawaii the power of Israel gold and silver blank blank blank Cedars and
+2:08:20 Cypress trees will he bring from Lebanon to build it and the sons of blank blank and David
+2:08:27 or Hawa and Dave the Lord will make him dwell in security the Lord of Heaven
+2:08:34 Will reside with him forever but now the animal rights are there and the canonized blank blank inhabit whom I
+2:08:41 consider guilty whom I have not sought blank from you all right so look
+2:08:50 you got a prophecy of Joshua in the qumran dances growing he's
+2:08:58 prophesying about David returning to build the house for a while the rock of Zion son of Perez
+2:09:07 born to Jesse father of David so why is Joshua prophesying about King
+2:09:16 David what's the connection between Joshua and David
+2:09:25 God I mean unless David is Moses and that's
+2:09:31 his eyes I'm just saying with some great Apocrypha you know when we talk about
+2:09:39 Joshua and this David connection and this prophecy of David he ain't prophesied
+2:09:46 about Jesus that's the real Joshua he's prophesying about King David man
+2:09:52 not a son of David David man
+2:09:57 Moses was king of kush for 40 years man
+2:10:04 so Moses took the city I mean book of jasher page 160 of the PDF pulled it up
+2:10:14 so Moses took the city by his wisdom and the children of kush placed him on the throne instead of King kill Kiana some cushion they placed the
+2:10:23 Royal Crown upon his head and they gave for him a wife adoniah Kush I came former wife of kill keanus and because
+2:10:30 Moses didn't want to you know uh have any babies with her she had a plot uh to Dethrone him
+2:10:39 after 40 years all right and he got an honorable discharge because he said he's no real good shot he doesn't want to
+2:10:46 have no babes with me so they said all right Moses man just you have to step down but we love you
+2:10:53 man and that that's all before he was put in the dungeon for 10 years or actually right after that he was put
+2:11:01 in a dungeon for 10 years and that's all before he came out and saved Israel I'll praise the why right that's after you
+2:11:09 know after that he came out to free the tribe from Egypt man went went head up with the pharaoh
+2:11:16 after being king of kush for 40 years and being in a dungeon for 10 years and support feeding him and he gets out the dungeon and then he pops off for a walk
+2:11:25 he's about 60 some 70 years old by that time
+2:11:41 but Moses was king of Kushner for Moses did not turn his heart nor his eyes to the wife kicking on us all the days he
+2:11:49 reigned over Kush and Moses feared a while his life and Moses walked before Hawaiian truth with all his heart and
+2:11:57 soul so this is what he's been crowned king of kush we'll get back to him
+2:12:05 but just realize Moses it's a king not just what they give you in the Bible right
+2:12:13 40 years king of kush next time we'll get this document land of the Jewish Indians how the Hebrew Bible made race
+2:12:21 and territory in the early United States by William or Matthew William dog Dollar Sign in
+2:12:29 Tree Dollar Tree d-o-u-g-h-e-r-t-y all right I'm just letting you know
+
+## Chapter 25: Time travel in Marvel stories (2:12:36)
+2:12:36 what's coming all right this is a drop I barely started looking into but we're gonna start digging on it we got a brand new series Mormons digging deeper but
+2:12:45 before we do we're gonna dig even deeper man and get in get some drop to set up for that series and get it going it's a
+2:12:52 great document I found called Gatewood Farnsworth debate on Mormonism I'm a leader link so you can get ahead of me
+2:13:00 get ahead of me my life all right cause we just popping up man hey
+2:13:06 came the Conqueror man seem to be bouncing in between the timelines on the quantum flow they got
+2:13:15 them popping off in Ant-Man right Avengers flow Nathan's first foray in the 20th century
+2:13:24 under the king identity because he's jumping through the timelines boss Nathaniel tries to return to the 31st
+2:13:33 Century he's all over the place but overshoots by A Thousand Years discovering a war toward Earth that use Advanced weapons they no longer
+2:13:42 understand he finds it symbol to conquer the planet expanding his Dominion throughout the Galaxy
+2:13:49 reinvents himself as king to conquer or Holy Roman Emperor uh Charles V or
+2:14:00 uh gengar's car you know he seems to be bouncing
+2:14:08 all around the timelines and it gives us you know is this
+2:14:16 technology real it's the centimani stone real it's his time traveling drop forever
+2:14:24 yeah King is jumping all around the timelines man he's hijacking Preston John
+2:14:34 as with the Crusades John Travis the world until he finds the island having love right he gains this technology called The Evil Eye making him see
+2:14:43 clearly as a plague sway seems to wipe out the citizens of Atlantis Avalon John
+2:14:50 prepares to sit apart to see the survival which replacement suspended animation again back then Moses flow
+2:14:58 now he's you know his his eyes were never dim right life force was never a
+2:15:04 lesson right it's a spinning animation however Kang appeared
+2:15:13 Kang appeared trying to get John to join him as a result of the battle John was sent into the past
+2:15:22 so something about this time travel situation sent John into the past versus in suspended animation that was
+2:15:29 sent into the past he attempted to manipulate events in the past advising of Frankish Kings to battle the Vikings
+2:15:37 uh he was stopped by thunder strike they're not in that store so there's a lot going on who was
+2:15:44 investigating a town King and reverted to a medieval time I'm just saying it appears
+2:15:51 he's all over the place he even went to Africa man and suspended animation John and the Sea were later found in Africa
+2:15:59 by Human Torch all right which Africa man which one man clearly they're saying they're around a bunch of negroes all
+2:16:07 right while wandering in the desert John found a tribe of badoons b-e-d-o-u-i-n-s and took the stone of
+2:16:15 power and what's this got to do with the Santa Monica this is a whole nother drive we go touch
+2:16:24 on them next time Stone of power right great power
+2:16:32 the stolen power is an object of great power come on man an object of great power
+2:16:42 that was passed from generation to generation man we talking about in the butt line among the band of badoos who Sign in
+2:16:50 travel somewhere in the Middle East when this tribe discovered the Mystic known as President John that came to worship Him and gave him the stone as a
+2:17:00 gift just really mad by the stone he slew his followers believing himself to be a master of the universe
+2:17:07 oh man just drove him crazy this untimely
+2:17:15 led to the Clash against the heroes known as thing and Ironman so they had to try to make president go crazy start
+2:17:22 slaying his followers so that they can come in The Avengers can be the hero I don't rock with that man I don't write
+2:17:29 with that story but there is a centimani stone and there are stones of power
+2:17:37 and you can Recon more okay we'll get some more on this cane but he keeps Reinventing himself going a thousand years over here 31st
+2:17:46 Century 20th century uh 11 12th century is not out depicted right right
+2:17:54 11 12th century not out the picture hmm things that make you go
+2:18:03 hmm right
+2:18:11 things that make you go hmm are you mad
+2:18:19 you popped all over the place and the timelines
+2:18:22 [Music]
+
+## Chapter 26: The Stone of Power (2:18:25)
+2:18:25 is this is this gang's car in the 1500s now
+2:18:33 1200s huh
+2:18:40 things that make you go right okay God for this man we're talking stones
+2:18:50 and power to money Styles best Dismount of all time Kane going crazy in the timelines I
+2:18:57 leave this great list of books uh we got a lot of these as well at the top Lottery and 432 the drop.com
+2:19:06 and you know we're going through a great transition a great migration you know into more of a private server so shout
+2:19:14 out to my it knockers and you can still access the website and the links uh the the menu could lead you to the library
+2:19:22 and the chat room as well if you have any issues getting on just let me know and I'll send you a more direct link to what you need to access
+2:19:31 that Fort Worth to the drop.com to water for your patience but not just somebody great list of books for you to dig on
+2:19:37 that have a lot to do with the Preston a lot that we've never even seen before like Empire
+2:19:46 [Music]
+2:19:48 all kinds of good job Atlanta President John yeah we'll be dug on some of that before
+2:19:56 foreign
+2:20:07 talking about the Portuguese that are looking for the press that I get they found they find nobody won't let them go
+2:20:15 and so they call them president the Rama President John by Robert silverberg so much Drive about the Press there we
+2:20:22 impressed at 114 going on 115 and we just getting started there's so many books about President John
+2:20:30 the priest king you never heard of right praise God they never told us about
+2:20:41 or who or who was pressed a child the so-called black man that ain't
+2:20:49 popping up in your black history oh you got to go deeper copper color firing now Sign in
+2:20:56 for this history about President John so we got a lot to do right
+2:21:05 we got a lot to do from the Marvel flow to the flow right
+2:21:14 this here is called the imaginary war between Prestige press to John and Elder
+2:21:21 never heard of it we gotta dig on it right I'm just saying I'm over here belly
+2:21:28 flopping finding new links and drops and this is a good one that has a good preview to it I wish we had time now but I'm already
+2:21:36 over to Albemarle so we'll go pick it up at 1 15 but and this is going to lead to 1 16 17 18.
+2:21:45 clearly there's a lot happening because they're connecting to John the sandbagna
+2:21:53 Solomon Bentley Azar attend those tribes Elder
+2:22:00 12th century Europe electrified by a letter addressed to Byzantine emperor Emanuel from a Christian King so-called
+2:22:08 press the job living beyond Arab lands and a land of Wonder and riches yeah
+
+## Chapter 27: The letter of Prester John (2:22:15)
+2:22:15 among the Nations subject to his ruler listed the ten lost tribes of Israel and their King described by eldad almost 300
+2:22:24 years before is that right so we have more witnesses let's get the first paragraph toward the
+2:22:32 end of the 9th century a strange looking traveler made an appearance in the Jewish community of Coloradoan North Africa today in north north central
+2:22:41 Tunisia or we're talking Tennessee Tunisia Tennessee this Drew up dad spoke only a strange
+2:22:49 and unfamiliar Hebrew and claimed to come from the Lost tribal Dan he carried lost traditions and stories from the 10
+2:22:57 laws tribes of Israel living beyond the legendary River San Banyan
+2:23:05 with their King and arming these accounts in trans Jewish communities worldwide and nurture legends that have
+2:23:14 persisted even into today about prestige and it's all about the accounts of
+2:23:22 Preston John man so I'm going crazy having a good time man what about you all we enjoying the present child
+2:23:29 investigation are you not entertained we'll get to it I'm just letting you know it's coming
+2:23:38 obviously I can't even do all this for 115 but these links are enough to get laid through 120 right we out of here man
+2:23:47 remember this link as well come on another book right another document
+2:23:53 right we out of control with the president investigation the issue with the say it with me
+2:24:01 Anatoly for the Manco this is going to connect so much of the secret model history because again
+2:24:08 great equals Mongolian so when you hear is talking about the great the great ones and who's the great ones who
+2:24:16 are the rules we're talking Israel and this is right here on the cusp of Genghis Khan taking the
+2:24:24 his name is also Georgie so when you got Babylon in the Kingdom of Georgia you got this Georgie flow now
+2:24:33 you also got a uh righteous Georgie's too so not all georgies are Ganges but he is a Georgie
+2:24:40 but he's also probably still in that title too he's probably still in the George title too right and they're connecting that with
+2:24:49 the evod which sometimes they also connect with the John the Eva and the John how he's still in the Johns the Evans the cons
+2:24:58 the genghis's all these are still entitled by Kang Kangaskhan
+2:25:06 he wants to be a great one so bad so this goes deep man and uh Sign in
+2:25:14 and the Russian flow the Tsar flow the evine flow oh man the
+2:25:20 varying flu we're gonna take our time with it don't trip
+2:25:30 just know just now okay
+2:25:42 anecdolly Flamenco
+2:25:55 thus the great equals model of Conquest that led to a formation of the Empire whose Center was in Russia where the
+2:26:03 Andrews playing a key role in international trade okay
+2:26:09 Mongol Empire had sold Russian slaves yeah Genghis and they were selling Israelites because when they start
+2:26:17 talking about Mongolian a lot of times they're talking about getting his cut
+2:26:23 not the real gray not the real Arab not the proper
+2:26:30 the army of Russian Mongolian equals great Empire so over and over again they're letting
+2:26:38 us know all right all right all right it's good it's too good
+2:26:46 whoa Mongols great ones right you see great
+2:26:53 ones Mongols Mongols equals the gray ones right you
+2:27:01 see that so this is what the gray ones are Israelites all right the Israelites are the gray ones all the roofs are the
+2:27:11 kinds which is what the Mongol history is the Israelite history my nugget is the indigenous American history of India
+2:27:19 Superior manager Cafe loose
+2:27:28 oh man okay I want to talk that barangian drop but
+2:27:35 George Georgie Yuri Rourke oh this is Genghis Khan
+2:27:43 titles the titles all right we'll get back to all that way and obviously we got a lot more Marvel
+2:27:53 Quantum flow to connect and time travel flow to connect I wanted to really go crazy stretching our minds my
+2:28:01 our mind bones with the quantum man but next time man quantum mechanics differs from classical physics and that energy
+2:28:10 momentum angular momentum and other quantities of a bound system are restricted to decree discrete values
+2:28:18 quantization objects have characteristics of both particles and away
+2:28:25 wave particle duality and there are limits to how accurately the value
+2:28:32 of a physical quantity can be predicted prior to its measurements given to the set of initial conditions and is this
+2:28:40 okay it's traveling time and it's Quantum mobile we're talking Quantum
+2:28:46 information Quantum technology Quantum field theories uh the quantum flow of time right
+2:28:57 yeah see Marvel right the quality Rim right
+2:29:04 look at Ant-Man get that Quantum Rim drop they traveling through time I mean I
+2:29:13 wouldn't be surprised if they popped up you know around this to come save flow you know and jamming up nuggets the Cubs
+2:29:22 say the historical Israel Indian Tragedy by George Jones remember that yeah we'll be back I'm just to come say
+2:29:31 isn't they call it Israel Indian
+2:29:44 the Israel Indian connection belly flopping man Sign in
+2:30:00 [Music]
+2:30:05 Shakespeare's talking about and again this appears to be the last great
+2:30:12 you know I'm saying priest king man priest right here in America you know and he was trying to unite the
+2:30:19 tribes right here so they got they're calling it in Israel Indian tragedy man
+2:30:27 going against this Harrison in there look at this man the lives of President Harrison look at the small print
+2:30:36 and the Indian Israel Indian chief to come say with a themes the description and you Lucian illusion
+2:30:45 so they're calling it The Israel Indian chief to come say and this Israelite
+2:30:53 right here at home was making the Last Stand of uniting the
+2:31:00 tribe of Ezra to come says War 1811.
+2:31:07 research that the queen says common or Dragon Poland comment the dragon that was being seen man
+2:31:17 you know what was to come all this shikamma would flow all symbolizing what was happening
+2:31:26 these were Israelites and they were Confederate against David they were Confederate against the cold
+2:31:35 say is David gonna rule again well
+2:31:49 Ezekiel 37 you know surely I'll take the children of Israel from among the Nations where they have gone will gather
+2:31:57 them from every side and bring them into their own land and I would make them one nation in Atlanta on the mountains of
+2:32:03 Israel and one King shall be king over them all and they shall no longer be two Nations
+2:32:11 one car not two not three this is written
+2:32:20 by multiple prophets Ezekiel Hosea Jeremiah reading it in Psalms 89 Zechariah 12.
+2:32:33 David my servant shall be king over them and they shall all have one Shepherd they shall also walk in my judgments and
+2:32:41 observe my statutes and do them then they shall dwell in the land that I have given to Jacob my servant when your
+2:32:48 fathers dwell and they shall dwell there they the children children's children forever forever
+2:32:57 and my servant David my servant David shall be their car their prince forever
+2:33:08 who or who President John
+2:33:16 who got that water that Fountain of Youth that man sucks yourself take the wheel
+2:33:24 who got that water copper colored cars found here Jose three
+2:33:30 Israel shall abide many days without a king or Prince without a sacrifice but afterwards the children of Israel
+2:33:37 shall return seek the Creator and David your king multiple Witnesses man multiple awarenesses
+2:33:46 so we asked the big questions as we take this wake up stretch you might call it a stretch we say it's right on time
+2:33:53 who is Anna the same as Hannah
+2:34:03 and it's Hannah whose name means favor grace and beauty
+2:34:13 the same as joke bad joke bad Moses's mother in the to not
+2:34:26 whose name means Glory so we're giving glory to the beauty of the most high
+2:34:35 [Music]
+2:34:43 and is that why there appears to be this joke pad drug bad on Hannah flow and even a
+2:34:50 parallel right a chalk bed and Hannah were felt to be parallel cases proven by Sign in
+2:34:58 the fact that handed to like Joe Betty said to have been 130 years of age when she conceived now we're talking Samuel
+2:35:06 and is this the same Hannah as lady him
+2:35:16 as the mother of Moshe Miriam and Aaron Lady Hannah
+2:35:27 who in this case is the mother of David Softly wife of the Pressed lady hand
+2:35:37 and next time we'll dig even deeper on this tahama flow
+2:35:42 [Music]
+2:35:46 and Princess limbo of her body Gotti Imani you know is this the hard hit we looking for
+2:35:54 daughter of Hannah or Mariam do we have a Miriam connection with the
+2:36:02 princess a limbu of her body got it and Mommy do we have a limbo flow
+2:36:09 is that another connection is Rooster dad oh we could bring in the Armenian flow
+2:36:17 now is Rue sedan also white for David the fourth king of Georgia now we're bringing in the
+2:36:24 princess tomorrow back to the Uriel flow and you know how that story goes how
+2:36:32 that stuffery go and as they talk about David saucing
+2:36:40 son of Lady Hannah or Anna mother of Miriam
+2:36:48 and you know we'll get back you know again you know we've got a lot to get back to but I told you it's going to take us well
+2:36:55 beyond question 120 it's going into these narc sagas and this narc Saga flow has everything to do with these Heroes
+2:37:03 coming out the caucuses you know what I'm saying and this caucus connection connects with the kazaria flow as well you know I mean connects with the
+2:37:11 Russian flow the Russia flow right back to the Mongol flow okay and the sauce
+2:37:21 and all this stuff man he end up saying so slim to look menacing didn't we say
+2:37:30 the one with the daily glance to see clearly and the name Sauce little literally connects to
+2:37:37 looking menacing man I can't make it up it also connects to
+2:37:44 he who is Worthy he who is worthy he who has the look
+2:37:53 right to look right to see clearly
+2:38:01 that look right the one with the deadly glass man you got that dragon you got that fire
+2:38:09 who or who is Preston
+2:38:16 [Music]
+2:38:22 this has been 114 installment of the President John investigation
+2:38:31 you got that look you got that deadly glass you got the evil eye you dropping on the
+2:38:38 the timelines the time traveling you popping out of us suspending
+--- END OF TRANSCRIPT (PARTIAL — tail pending) ---
+2:38:46 animation man with Kang in there man hey man it's Moses David man
+2:38:54 is Hannah and a duck Batman and of course you know is Kong
+2:39:03 Charles V things to make you go hmm
+2:39:11 for sure for sure at the water for surfing away cause man you know say hijack free out there
+2:39:20 man definitely believe in yourself rely on Hawaii
+2:39:28 and allow Hawaii to reveal to you you know who to trust man Dodge those deceivers they may come in the name of a
+
+## Chapter 28: Concluding thoughts (2:39:28)
+2:39:36 while they might come in the name of drop Nation man Dodge the deceivers pray for discernment that Mama can help
+2:39:44 you see clearly on the intentions of the people around you stay clear man because Knox is hijacking and getting hijacked
+2:39:53 left and right so we need the real ones man to you know make sure you are truly surfing the wave
+2:40:01 and becoming the water and high up in The Ether man you got to be the eat the rope in man love to Natural by love
+2:40:08 because you are natural by uh stay up
+2:40:16 so
+2:40:18 [Music]
+--- END OF TRANSCRIPT ---

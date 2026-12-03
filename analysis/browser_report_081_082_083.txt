@@ -1,0 +1,301 @@
+Prester John full-extraction batch #81–#83 completed end to end. All three videos were worked in order, each kept PAUSED throughout, with the full transcript panel loaded and one panel PDF saved per video. All three videos have captions (English auto-generated transcript in the "Show transcript" panel); none had to be stopped for missing captions, and no bot check appeared.
+
+PDF SAVES (per the recovery note: each save returned only a runtime file reference, no file appeared in any destination folder I could check; I did one save per video, no re-saves, and do not declare any PDF lost — the delegating run collects them from the browser's runtime outputs dir by task ID):
+- #81 (O4FOdzIHWm4): PDF file reference f1, 2.9 MB.
+- #82 (A5JUrQ8UiBc): PDF file reference f2, 2.5 MB.
+- #83 (WTz5KOjMJGU): PDF file reference f3, 3.0 MB.
+
+STALE-SNAPSHOT HANDLING (fresh re-reads banked in every case; first reads discarded):
+- #81: the first-load tail showed a repeated "given a new name and they will be" loop ending at 2:55:31. Discarded. Three later full-panel fresh reads agreed on the closing-remarks tail banked below.
+- #82: the first-load view was cut off at 3:12:24 "[Music]" by the view size limit. A fresh re-read found three further segments through 3:12:43, banked below.
+- #83: the first reads of 4:18–4:20 showed closing-remarks-style fragments and inconsistent ref numbering. Fresh re-reads plus per-segment element reads showed the true 4:18–4:20 content is a read-aloud about Nehushta / the Babylon captivity, and confirmed the 4:21–4:22 closing remarks. The fresh re-read is banked below.
+Note: on all three videos the player CC control reads "Subtitles/closed captions unavailable", but each transcript panel loaded a full English (auto-generated) transcript, so captions exist and were used. Chapter times for #81 and #83 are exact times from the "In this video" Chapters tab. #82 has no Chapters tab and no chapter list in its description, so its chapter times below are the first transcript segment under each transcript chapter heading. All transcript text below is quoted verbatim as the panel shows it (auto-caption spelling and grammar preserved, e.g. "president investigation", "preston john"); where the panel's list view truncated long segments, the full text was read from the individual segment elements.
+
+================================================================
+#81 — https://www.youtube.com/watch?v=O4FOdzIHWm4
+Title: khandrop 2022 | Pt 79 | Prester John the Noble Ethiopian | BLACK Saracens / Cathayans of India MAJOR
+Channel: 432 The Drop Radio (45.6K subscribers)
+Duration: 2:55:33 (175.6 min)
+Published: Feb 18, 2022
+Views: 8,671
+Likes: 339
+Captions: Yes — English (auto-generated) transcript in the panel.
+
+Full chapter list (34 chapters, auto-generated, exact times from the Chapters tab):
+0:00 The investigation begins
+2:27 Identity and history
+3:53 The culture of rest
+5:53 Seeking King David
+7:38 Maps and connections
+10:44 End of days revelation
+14:03 Pure water and heritage
+16:03 Geographical truth
+19:14 Chronology of the Khan
+22:24 Frequency and image
+25:45 Breaking the yoke
+29:04 Seeking the creator
+31:26 Timeline reconstruction
+35:10 The fountain of life
+37:48 Divine protection
+41:51 Clarity of vision
+44:35 Addressing the adversary
+47:42 The search for Prester John
+51:05 Living the code
+53:56 Building the wall
+57:30 Wisdom's voice
+1:02:06 Breathing life
+1:05:23 One nation, one shepherd
+1:10:08 The gathered remnant
+1:14:00 Healing the wound
+1:16:26 The everlasting covenant
+1:20:17 Historical expeditions
+1:25:52 Cathay and the Americas
+1:33:20 Mongol empire wars
+1:45:06 The Tangu and the tribe
+1:53:26 Grand Canyon archeology
+1:59:47 Zion and the Rockefeller link
+2:04:33 Chronology and truth
+2:10:06 Final restoration
+
+First 3 transcript segments (verbatim):
+{"timestamp": "0:05", "text": "nothing comes closer to understanding the truth of what they"}
+{"timestamp": "0:13", "text": "covered up then this search for khan david king david"}
+{"timestamp": "0:22", "text": "welcome to the president investigation installment"}
+
+Last transcript segment (verbatim):
+{"timestamp": "2:55:31", "text": "them"}
+
+Overlap anchors — 3 segments immediately before the tail (verbatim):
+{"timestamp": "2:51:03", "text": "third became especially fruitful pomegranate for the geographical imagination garden"}
+{"timestamp": "2:51:11", "text": "of eden the region of untold islands indies in which the plural term indeed"}
+{"timestamp": "2:51:20", "text": "is etymologically one in the same as indeed so india is this indies india major"}
+
+Tail — last 30 segments, 2:51:28 to 2:55:31 (verbatim):
+{"timestamp": "2:51:28", "text": "we're just talking what they call north america today but you're not in north america you're in the farthest east right the"}
+{"timestamp": "2:51:36", "text": "farthest ori it came to rest once and for all there also were less mysterious more"}
+{"timestamp": "2:51:43", "text": "valid definitions of the three india's"}
+{"timestamp": "2:51:51", "text": "among the medieval geographers but for most europeans even the learned"}
+{"timestamp": "2:51:58", "text": "ones even the europeans that had knowledge even the learned ones the term covered a vast and distant region"}
+{"timestamp": "2:52:06", "text": "of dark skinned people so when they talk india's the third india the farthest east the orient"}
+{"timestamp": "2:52:14", "text": "untold islands rim of darkness they're talking about a region of dark skinned people"}
+{"timestamp": "2:52:22", "text": "so far away that they're writing myths and legends about you culminating in a countless array of islands in one direction and in ethiopia"}
+{"timestamp": "2:52:31", "text": "the biblical cushion all this ethiopia all this is indeed and this is presta john of the three"}
+{"timestamp": "2:52:40", "text": "india's"}
+{"timestamp": "2:52:53", "text": "one for the northern tribes one for israel no longer two two separate tribes"}
+{"timestamp": "2:53:00", "text": "one solid tribe that rocks in cold hey look at the cold though"}
+{"timestamp": "2:53:06", "text": "popping off in david's hands so that that fire burn"}
+{"timestamp": "2:53:17", "text": "hey man that means we're still seeing clearly man i'm gonna keep the fire burning i'm just gonna turn it down a little bit"}
+{"timestamp": "2:53:26", "text": "oh we am i able to make a a flip flipple dismount man"}
+{"timestamp": "2:53:33", "text": "okay can we do it man the volume on this thing"}
+{"timestamp": "2:53:47", "text": "since i just put it on you for a second"}
+{"timestamp": "2:54:00", "text": "ah that's some good job too oh man i told y'all we got so much i'm about to pick this one up you know this is we just read the quest of the"}
+{"timestamp": "2:54:07", "text": "dragon and bird clan this is coming really right out of that recon they're going right into swan nights man"}
+{"timestamp": "2:54:15", "text": "but to dig on this we have to dig back into the forbidden histories of america back into what the definition of the"}
+{"timestamp": "2:54:21", "text": "swan is back to the barber burberr but you know we'll get that in in 80"}
+{"timestamp": "2:54:28", "text": "most likely i mean we got these up for a reason we got a lot to serve but for now let's uh let's"}
+{"timestamp": "2:54:36", "text": "see we talking about here with chronology because we talk about it a lot and other people do too other people do too so"}
+{"timestamp": "2:54:45", "text": "let's see if we can get about two or three minutes from each one of these uh you know great recon fish off the show"}
+{"timestamp": "2:54:52", "text": "let's see which one this is i had a couple of them up and left the drive nation for all these lengths seen i mean you know you know"}
+{"timestamp": "2:55:00", "text": "who you are i know you don't do it so i scream your name out all the time but i know you do it because you want us to find some you want us to find something"}
+{"timestamp": "2:55:07", "text": "together so i appreciate everybody in the emails since all your support you know i'm saying throughout the years"}
+{"timestamp": "2:55:16", "text": "and your continued support i'm not we appreciate you because without you ain't no way we could surf this way"}
+{"timestamp": "2:55:24", "text": "ain't no way we could surf this way come on man don't want to get this chronology on"}
+{"timestamp": "2:55:31", "text": "them"}
+
+================================================================
+#82 — https://www.youtube.com/watch?v=A5JUrQ8UiBc
+Title: khandrop 2022 | Prester John pt. 80 | TUSAYAN (To Zion) Grand Canyon, Nehushta Queen Mother of Judah
+Channel: 432 The Drop Radio (45.6K subscribers)
+Duration: 3:12:50 (192.8 min)
+Published: Feb 21, 2022
+Views: 4,572
+Likes: 250
+Captions: Yes — English (auto-generated) transcript in the panel.
+
+Full chapter list (55 chapters; times are the first transcript segment under each transcript chapter heading, as this video has no Chapters tab or description chapter list):
+0:02 Introduction to Tusaya
+2:36 Copper-colored natives
+4:32 Zion and grand canyon
+7:50 Name changes and transfers
+9:35 Prester John connection
+12:11 Historical register
+15:03 Artifacts and Zaya
+17:26 Lebanon and exiles
+18:58 Matriarchy and order
+22:35 Princesses of David
+25:06 Solomon and Lady Dragon
+31:20 Timeline adjustments
+35:15 Voynich manuscript
+38:07 Queen Tamar and David
+41:24 Timeline correlation
+42:56 Secrets in spanish archives
+46:33 Coronado and Sibola
+48:21 Seven cities of gold
+51:29 Discovery of Tusaya
+53:52 First contact with Hopi
+55:41 Little Ice Age
+58:41 Mapping the Americas
+1:03:48 Impact of colonization
+1:07:32 Antarctica's climate
+1:09:18 India Superior
+1:15:31 Biblical rivers
+1:17:32 Garden of Eden
+1:20:43 Pomegranate promised land
+1:24:49 Sibo and Tusayah
+1:27:36 Zion and Rockefellers
+1:30:22 Weapons of war
+1:32:26 Judeo-Roman Amazon
+1:35:38 Cherokee lineage
+1:39:12 Copper dragon
+1:44:12 Queen of Judah
+1:46:54 Serpent and Dragon
+1:51:16 Copper-colored inhabitants
+1:55:06 Creation power
+1:58:47 Old Testament power
+2:03:59 Name of the Creator
+2:07:10 Meaning of I AM
+2:12:11 Phonetic connection
+2:16:46 New name for Creator
+2:20:56 Prester John investigated
+2:23:38 Ancient names and truth
+2:25:15 Wisdom and wealth
+2:29:03 Extolling wisdom
+2:30:53 Tribe of music
+2:34:21 Vatican Library
+2:39:16 Fabricated dates
+2:42:33 Anatoly Fomenko
+2:47:54 Middle Ages existence
+2:50:50 Joseph Scaliger
+2:55:26 Glitch in history
+3:01:03 Naga view and wisdom
+
+First 3 transcript segments (verbatim):
+{"timestamp": "0:02", "text": "oh we back man we back baby welcome back to the president investigation installment number 80 and we sprinting"}
+{"timestamp": "0:10", "text": "right through this thing on our way to preston john 100 hey goalkeepers all the contributors at 432"}
+{"timestamp": "0:18", "text": "to drop radio and a half to the family espanola history channel left this great comment about this to zaya"}
+
+Last transcript segment (verbatim):
+{"timestamp": "3:12:43", "text": "we're getting zombie and just look out for us man ahab to the drive shabbat up"}
+
+Overlap anchors — 3 segments immediately before the tail (verbatim):
+{"timestamp": "3:08:36", "text": "and forty one my naga to build in a sec and the water to you we're gonna keep it going 20k we're gonna keep it going on"}
+{"timestamp": "3:08:44", "text": "up so we can keep it you know go to the well go to the septic go to the solar panels build the shelters like the 500"}
+{"timestamp": "3:08:51", "text": "coal keepers they got us you know fully popping off they got our fire"}
+
+Tail — last 30 segments, 3:08:58 to 3:12:43 (verbatim):
+{"timestamp": "3:08:58", "text": "burning in halal to our 500 call keepers we know that with just a little bit we can do a lot and that's what you've been seeing over"}
+{"timestamp": "3:09:07", "text": "185 donations to get to the 12 441 mark ayatoma nagas on the venmo"}
+{"timestamp": "3:09:18", "text": "everything you're doing we're staying up in our section man it takes a lot of tribal energy and that's what the tribe of music is bringing you"}
+{"timestamp": "3:09:26", "text": "so you know support everything you see and popping off man this is what hawaii's putting on our harp on to do you know we come to that entrance together you know"}
+{"timestamp": "3:09:35", "text": "together and through that entrance to that door we got our amma what does mama say about the entrance"}
+{"timestamp": "3:09:44", "text": "man for the dismount what does mama say about the entrance yeah mama say pull up man"}
+{"timestamp": "3:09:52", "text": "there's not wisdom called understanding put forth her talking your framer in the top of the high places by the way"}
+{"timestamp": "3:10:02", "text": "where the paths meet we're talking the intersection guard the intersection she stands beside the gates"}
+{"timestamp": "3:10:11", "text": "at the entry of the city"}
+{"timestamp": "3:10:16", "text": "[Music]"}
+{"timestamp": "3:10:17", "text": "at the coming in right at the door at the entrance you got your mama big mama giving you that breath and that"}
+{"timestamp": "3:10:25", "text": "revelation and big daddy big papa giving us that why that added security"}
+{"timestamp": "3:10:35", "text": "that foundation that hook then you get your food you cut off today you're cut off nourishment"}
+{"timestamp": "3:10:42", "text": "and then you build your wall then you build your fence outside my noggin because now you have something"}
+{"timestamp": "3:10:49", "text": "surrounding something to contain and we say ahab for helping us contain our tribe"}
+{"timestamp": "3:10:59", "text": "build a fence for joy world blue purple red white linen gold thread the water to my goalkeepers all of you"}
+{"timestamp": "3:11:07", "text": "all of you you know you are my fence building nagas you know who you are we building for joy world mama's crying at the"}
+{"timestamp": "3:11:15", "text": "entry of the entry of the city after coming in at the doors she cries aloud"}
+{"timestamp": "3:11:23", "text": "i'm here"}
+{"timestamp": "3:11:32", "text": "oh you thoughtless understand prudence and you fools be of an understanding heart you need to put it together"}
+{"timestamp": "3:11:39", "text": "for i will speak excellent things mama speak for herself and the opening of my lips shall be right things for my mouth shall utter"}
+{"timestamp": "3:11:47", "text": "truth and wickedness is an abomination to my lips i'm talking big mama with the breath with the revelation with the look"}
+{"timestamp": "3:11:55", "text": "all the words of my mouth are in righteousness and there is nothing perverse or crooked enough they are all plain to him that understands and write"}
+{"timestamp": "3:12:03", "text": "to them that finds knowledge we're here to find knowledge together"}
+{"timestamp": "3:12:11", "text": "and pop off and know there ain't no north america they just found us here my nugget"}
+{"timestamp": "3:12:18", "text": "they just found us here and say it with me any uh"}
+{"timestamp": "3:12:24", "text": "[Music]"}
+{"timestamp": "3:12:26", "text": "they just found us here we coming in high with presta 81 look out for the cold keeper series part two digging on that"}
+{"timestamp": "3:12:35", "text": "we just certainly waving time and battle time hey hop to the battles"}
+{"timestamp": "3:12:43", "text": "we're getting zombie and just look out for us man ahab to the drive shabbat up"}
+
+================================================================
+#83 — https://www.youtube.com/watch?v=WTz5KOjMJGU
+Title: khandrop 2022 | Pt 81 | Prester John or the Noble Ethiopian | G'birah HaDoda Yudi RUSADAN [AMAZONS]
+Channel: 432 The Drop Radio (45.6K subscribers)
+Duration: 4:22:39 (262.7 min)
+Published: Feb 23, 2022
+Views: 4,586
+Likes: 223
+Captions: Yes — English (auto-generated) transcript in the panel.
+
+Full chapter list (26 chapters, auto-generated, exact times from the Chapters tab):
+0:00 The King of the East
+6:01 Melchizedek and Eden
+14:13 The Four Rivers of Eden
+19:38 Prester John's Message
+25:02 The Mongol Connection
+30:32 The Holy Grail
+35:18 Arthurian Romances
+42:02 David as Antichrist
+50:25 Indian Chivalry
+55:25 The Toledo Manuscripts
+1:00:06 Mandeville's Accounts
+1:05:36 Queen Mothers of Judah
+1:10:16 Cars and Russians
+1:18:45 Shifting Timelines
+1:25:33 Vassals of the Horde
+1:35:12 Exile to Babylon
+1:46:26 Papal Subjugation
+1:56:37 Saracens and Pagans
+2:03:54 Scottish Roots
+2:12:05 Great Khan Connection
+2:19:27 The Ganges and Eden
+2:30:36 Amazon Queen Mothers
+2:55:26 The Copper Dragon
+3:34:56 The Rodon Knights
+4:02:26 Captivity of Nahushta
+4:21:29 The Final Dismount
+
+First 3 transcript segments (verbatim):
+{"timestamp": "0:03", "text": "among the hebrews we find the idea of an"}
+{"timestamp": "0:09", "text": "apocalyptic king of the east contained in the prophecies of isaiah in"}
+{"timestamp": "0:17", "text": "the book of revelation these prophecies were likely the source of the king of the east motif in the writings of the"}
+
+Last transcript segment (verbatim):
+{"timestamp": "4:22:38", "text": "choose a"}
+
+Overlap anchors — 3 segments immediately before the tail (verbatim):
+{"timestamp": "4:18:05", "text": "during this babylon captivity for the dismount"}
+{"timestamp": "4:18:14", "text": "they're exiled to babylon right so this is why we're popping off with all this babylon flow exilar flow rajahiraja"}
+{"timestamp": "4:18:21", "text": "prestaflow and lady hannah rusadan flow in this case this gabera gabriela"}
+
+Tail — last 30 segments, 4:18:30 to 4:22:38 (verbatim):
+{"timestamp": "4:18:30", "text": "how you say gabriella title of the queen"}
+{"timestamp": "4:18:39", "text": "is connecting directly with this nahushta hawa describes their exile to babylon as"}
+{"timestamp": "4:18:48", "text": "hurling the king and his mother who gave birth to him"}
+{"timestamp": "4:18:55", "text": "once again presumably nahushta into another country where they will die they will not return to the land even"}
+{"timestamp": "4:19:03", "text": "though they long to return because we have no evidence to testify otherwise nahushta is"}
+{"timestamp": "4:19:11", "text": "jehovah king's biological mother especially when jeremiah 22 26 speaks of the mother who bore him if the mother who bore him"}
+{"timestamp": "4:19:21", "text": "is different from his mother listed in the regnal or the you know uh you know rex"}
+{"timestamp": "4:19:29", "text": "uh you know regna or antion regnum all this is king kingdom"}
+{"timestamp": "4:19:37", "text": "formula and the two second kings account and from the gabera with him in jeremiah 13 logic dictates that the narrator"}
+{"timestamp": "4:19:45", "text": "would identify these different women in some matter to their identities as such this woman receives great attention as this king's"}
+{"timestamp": "4:19:55", "text": "mother and we'll pick it up right here in 82 the only text shows"}
+{"timestamp": "4:20:02", "text": "the text only shows other characters acting upon or for nahu star copper dragon"}
+{"timestamp": "4:20:10", "text": "and attributes no off-screen actions to her her roles therefore are difficult to determine from these verses alone and the reader must infer the nature of her"}
+{"timestamp": "4:20:19", "text": "functions her appearance with the king while wearing a crown of her own indicates her status of"}
+{"timestamp": "4:20:27", "text": "importance in the royal court possibly as a region for the young king her location in the list in which she"}
+{"timestamp": "4:20:36", "text": "occurs suggests a position of prominence also her power was sufficient enough to warn"}
+{"timestamp": "4:20:43", "text": "her exile by nebuchadnezzar he said nah nah nah you can't be in"}
+{"timestamp": "4:20:50", "text": "captivity over here you gotta go uh back to to russia back to the roost you got to go uh somewhere outside of"}
+{"timestamp": "4:20:59", "text": "this because you got too much power in this exile but we're just talking exile arcs"}
+{"timestamp": "4:21:08", "text": "and we'll pick it up man in our 82nd installment"}
+{"timestamp": "4:21:15", "text": "of the investigation of presta john the andrews"}
+{"timestamp": "4:21:24", "text": "the kings and the queens of jerusalem the swan knights"}
+{"timestamp": "4:21:33", "text": "and the gabarras the queen mamas the andrus"}
+{"timestamp": "4:21:41", "text": "which is all the same as the mongol which is all the same as the china chinese japan kapong"}
+{"timestamp": "4:21:52", "text": "cherokee all happening right in our facebook hey to our mama's hey up to the lady dragons"}
+{"timestamp": "4:22:00", "text": "on the wall and my nagger they after you for surfing the wave with a naga all these years"}
+{"timestamp": "4:22:08", "text": "i do it for you because we are the function and we're in a race to wake up we're in a way a race to awaken"}
+{"timestamp": "4:22:17", "text": "or you know to activate you know before they activate in their fullness we have to activate we"}
+{"timestamp": "4:22:24", "text": "have to remember who we are and the pictures were a thousand words"}
+{"timestamp": "4:22:38", "text": "choose a"}
+
+================================================================
+End of batch #81–#83. All three videos were left paused with their transcript panels open (tabs t1, t2, t3). No accounts were created, nothing was paid for, and no bot check appeared.

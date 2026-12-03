@@ -2,12 +2,1483 @@ n: 90
 title: Prester John #88 | Moor's Indian Charity School, Council of Three Fires, Ice Age Glaciers in America
 video_id: 3RIrtnV51vY
 url: https://www.youtube.com/watch?v=3RIrtnV51vY
-duration_seconds: 11992
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 11992 (3:19:52)
+published: 2022-06-03
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 4927
+likes_at_capture: 244
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-30 12:40-12:56 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 1435 (verified by count from the saved panel PDF + verified tail read: 1405 from PDF, 30 appended from tail)
+first_segment: 0:02
+last_segment: 3:19:45
+fetched_date: 2026-11-30
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/090_3RIrtnV51vY.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space. Tail (after the PDF cutoff at 3:15:39) from the live panel read in the same browser run (analysis/tails/090_tail.json), overlap-verified against the PDF.
+- This report's first-3/last are PLAIN blocks: the first segment is PDF-sourced (the panel print is the source) and was checked against the report's first-3 block; the last segment was verified against the report's tail block.
+- Report format for this batch: numbered chapter lists ("N. Title — time"), plain-line tail blocks, no separate overlap anchors; corroboration is from in-range tail segments where the PDF overlaps the tail (>=5 EXACT), and from the report tail block + first-3/last check where it does not.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button was ignored for this batch per the assignment, so no CC-button reading is established — the "Show transcript" panel is the source of truth.
+- Repairs (7): Variant-A split 14:54/15:00; token-only strip 39:59; Variant-A split 1:12:14/1:12:22; Variant-A split 1:21:04/1:21:12; Variant-A split 2:02:56/2:03:05; Variant-A split 2:32:38/2:32:47; Variant-A split 3:13:05/3:13:13.
+- 'Sign in' bleed: 43 segment(s) contain the trailing "Sign in" UI token (page-chrome bleed, same class as the 1529 counted across #001–#089); flagged, NOT bulk-stripped — cleanup pass is ledger item pj-signin-bleed.
+- CHAPTERS: chapter times in the report are Chapters-tab-style times; this file's times are first-segment-derived (0-30s after the report times, as elsewhere).
+- GAP: the PDF print ends at 3:15:39 and the tail starts at 3:15:46 — a 7s gap with no captured segment, recorded as a genuine gap, not filled. Tail corroboration is the report tail block (30/30 vs the tail JSON) + first-3/last vs the report.
+
+## Chapter 1: Moors Indian Charity School (0:02)
+0:02 moore's charity school what is it is it charity for the night
+0:12 is it more confusion
+0:14 [Music]
+0:16 what's the purpose what's the purpose of a more charity school founded in 1754 in lebanon
+0:26 in lebanon connecticut now colombia uh-oh
+0:34 by the puritan calvinist minister eliezer willard to provide education for native americans all right so
+0:43 to provide education what type of education oh for native americans who want to be
+0:50 missionaries right and start preaching the gospel the spell
+0:58 to the naga tribe so they can use you they can convert you conform you to their beliefs
+1:06 make you desire it to go then and poison your people's minds
+1:12 [Music]
+1:14 this is the more charity school this is more psychological warfare
+1:22 on the native indigenous nigest who the treaties were on and against
+1:33 eleazar will lock became involved in education and when samsung or Sign in
+1:43 native american ass reverend willock for instruction the english school with teacher eliezer
+1:50 willock and just one native student samson transformed moore's indian
+1:57 charity school from 1750 to early 1770s 49 native
+2:05 american boys and 18 native american girls were educated at the school
+2:14 between 1766 and 68 o'coon went on fundraising he went on a fundraising tour in britain to raise money for the
+2:23 school the fundraising effort was extremely successful
+2:31 raising 12 pounds in donations reverend willock took the fundraising money
+2:39 he said cool he moved the school's location and used the money to build dartmouth
+2:49 controversy existed samson o'coon charged all the money has done has made dr willock's family very
+2:57 grand in the world so even the one native naga student he had said yo this dude just took the money and bounced
+3:06 what did he do the school survived for only a fairly short time as connecticut was located
+3:14 far from native american territories on the frontier british colonies in north america and because willock
+3:22 desired to expand the institution to include a school for europeans bang right
+3:30 so he came in fundraising act like he cared about these native american boys and girl
+3:37 he even wanted to bring them jesus have him singing in the churches right
+3:45 and then he got greedy and said yo i'm going to do this for the europeans because they need more land they need
+3:53 more stuff right they need more
+3:55 [Music]
+3:59 so the truth came out right you used us to raise money
+4:06 got your money got your donations even your one indian said uh hey man
+4:14 all the money has done all the money has done is it has made dr willock family very
+4:23 grand ma it made them come up because who knows how much more money they raised on the back end you know after
+4:30 they had this on the front end you know i'm sad anyway i mean either way good for them
+4:38 let them have their uh missionary college which became an ivy league college in dartmouth and
+4:46 how many times this situation repeated how many of these ivy league schools were originally conceived as indian
+4:54 schools and indian colleges with one purpose one desire to make these
+5:01 native tribes missionaries to make these nuggets
+5:14 out of their damn biological chemical weapons man to weaponize them
+5:23 to weaken them so that they don't care about their tribe no more man they care about whatever mission you giving them now
+5:32 there's one uh quote from one of these tribal leaders you know when their tribesmen you know came back from
+5:39 the college there their young ones came back from the college they said man they're no good to us they can't they can't hunt they can't
+5:48 they'll notice you know start a fire like they don't know how to fight they can't do nothing they can't do nothing to make sure we survive
+6:00 yeah they can spread the gospel that's about all they can do Sign in
+6:04 [Music]
+6:05 this was the purpose of the moore's indian school specifically
+6:16 the moore's indian charity school this was the forerunner of dartmouth college
+6:25 which was later established in new hampshire it's at the british point of first before we even talk about bran man cause
+6:32 this is really the whole point of a lot of these schools i mean they ain't talking preston we got to surf the wave to get on our press to flow they ain't bringing that
+6:41 up in public school that ain't the type of education they giving that that's not the mission they want to put us on
+6:49 your commandments driving up they definitely don't want you driving up oh no oh no boss
+6:58 we're talking about joseph brad right
+
+## Chapter 2: Joseph Bradley (7:03)
+7:03 [Music]
+7:12 what's this got to do with danville man oh mohawk military political leader based
+7:19 in present-day new york it was closely associated with great britain during and after the american revolution
+7:26 so the same allies that the consent was flown with you know he already was flown with right perhaps the native american of his
+7:34 generation best known in the americas and british because he was relative diplomatic you know he was you know trying to push
+7:42 different um you know just insights on how to bring these stripes
+7:50 together man you know what i'm saying the way he
+7:53 [Music]
+7:54 was you know really masterminding his way you know it wasn't
+8:02 that tecumseh way per se but he had his own way you know i we're reading about it i'm trying to you know study his philosophy but he seems
+8:11 to have a connection you know what i'm saying with the confederate you know tribes of the
+8:17 comb say you know um it's hard to tell because you know we just we just weren't there you know i'm saying we don't know who all these
+8:26 allies are you know we don't know who all is in britain and who all is in this but the fact that they're at war with these
+8:33 american so-called americans these hijacks you know straight up from europe just popping up
+8:40 you know i mean um you know these brits kind of seem to have you know some type of other
+8:49 you know solutions or whatnot and again we don't know if we're talking about white brits or you know other tribe that would be you know
+8:57 a naga today that's in britain would be considered british right so anytime you hear britain doesn't mean we ain't talking nagas same thing with an american he said oh
+9:05 he's an american he could be a naga like me from igerwood like you know we don't know so you know don't just you know jump out
+9:12 the window because you see british you see american like we don't we don't know what the confederacy is what's really popping off what we do know is that it
+9:21 didn't succeed in the end right so at the end of the day you know Sign in
+9:29 via trickery and cowardness and all that other stuff the comb say had to take an l
+9:39 the confederate tribes under under big tech you know i mean they they couldn't tribe up they couldn't get the rest of the tribe to fight with them so
+9:48 they had to take a nail right we had to take a nail even in our script we had to take an l
+9:54 we were put under a ruach tardy ma we were put to sleep
+10:01 and i believe you're witnessing like that last kick around these 1700s 1800s
+10:10 that last press to flow we ain't gonna be no homeborn slave i think we've seen the last of it in
+10:18 these 1800s and it kept going throughout the 1800s and 1900s
+10:25 the seminal wars and the creek wars kept going it continued you had no time to be no homeboy slave you was fighting off
+10:34 the hijack trying to tribe up and you were fighting against these treaty-making you know what i'm saying
+10:42 traitors to your land that thought that they had the rights to make these treaties and sell off all
+10:49 this land not even sell it just give it up just give it up
+10:59 because they weren't selling it for nothing might as well have just been giving it up man but they had no right
+11:07 to sell or give your land away and this is what the company was fighting for the fort wayne treaty
+11:14 was the last straw 30 million acres nah he said man y'all better not settle on
+11:21 that land that those hijacked tribes thought that they could sell to you you better not do that harrison washington
+11:29 y'all better not step one foot on them last cause they had no right to sell this give it up to you
+11:43 [Music]
+11:49 joseph pratt interesting character man interesting character here
+11:58 [Music]
+12:10 skipping right here it says uh
+
+## Chapter 3: Bradleys Legacy (12:15)
+12:15 [Music]
+12:17 that's kitty right here says brad let's get the whole thing in the legacy brad acted as a tireless negotiator for
+12:24 the six nations to control their land without crown oversight or control he used british fears of his dealings
+12:33 with the americans and the french to extract concessions his conflicts with british administrators in canada
+12:41 regarding tribal land claims were exaggerated by his relations with the american leaders so he's kind of playing both sides
+12:50 you know this is one side to the story we don't really know his side but let's go says brant was a war chief
+12:58 and not a hereditary mohawk satchmo so he wasn't hereditary mohawk priest right we are talking
+13:06 presters they might call chief or sh or satchem his decisions could be and sometimes
+13:14 we're overruled by the sacrums and clan matrons however his natural ability
+13:22 his early education and the connections he was able to form made him one of the great leaders of his
+13:29 people and of the time the canadian historian james paxton
+13:40 wrote that brandt's willingness to embrace numerous aspects of european culture is preference for wearing european Sign in clothing
+13:49 and that he was a devoted member of the church of england has led to brad being criticized for not being sufficiently
+13:57 indian enough so his people like yo you you switching up man
+14:04 many of the critics would prefer bran to have been a leader like the combs because the kum say wasn't switching up
+14:14 or pontiac leading his people into a brave but doom battle with the white man
+14:22 paxton wrote this line of criticism is based on the erroneous notion of first nations people
+14:30 being static and unchanging and fails to understand that a people like the mohawks could and did change over time
+14:39 paxton wrote that brant grew up in a world where the palantines and scot irish settlers were
+14:46 his neighbors and he understood that european colonization was not going to be undone leading him to attempt to secure the
+14:54 best possible future for his people by seeking an accommodation with the europeans
+15:00 [Music]
+15:04 well
+15:05 [Music]
+15:08 you know i'm not sure where he stood on the treaty of fort wayne you know all these you know i guess he was involved with the treaty of paris
+15:17 that created this heart in the fighting of the chickamauga war dragon canoe in there
+15:25 but you know it seemed like he didn't really just want to scrap it out you know but he also didn't want you know to be disrespected you know by
+15:32 the invader either so i guess he sort of served as a buffer between both sides but
+15:39 that's a that's a tricky place to be at right the situation of six nations on the grand river was better than that of the iroquois who
+15:47 remained in new york his lifelong mission was to help the indian to survive the transition so in his mind he's doing this for his people you want
+15:55 to help them survive this transition that cannot be under the court said like yes there will be a dog
+16:02 who's who's going with me so that's the mentality you know i'm saying to both you know tribal leaders at this
+16:09 time but his people wanted him to be more like big tech right
+16:17 so he wanted to help his people survive the transition from one culture to another like you know what's happening it's kind of like the day
+16:26 you know certain people like hey man you can't fight it you know you yeah the ai's already here man you might as
+16:33 well buy your robot right now man okay by the best robot dog you can because robot dog is gonna be everywhere
+16:40 man you might as well man nothing you could do hey you always got that the cool saying i was like man we gonna make our
+16:48 stand like we we ain't walking into this other matrix we ain't walking into this matter verse
+16:57 you know for us these days we start with the cold because we see you can be strong like the combs say you can have all
+17:05 you know i mean even in the battle of thames you know t-h-a-m-e-s where they said to come say
+17:12 you know had his last battle you know he had 500 nagas with him you know
+17:20 and he went up against 4500 still put on a hell of a show still put on a hell of a brave you know uh Sign in
+17:29 last day you know but uh i mean 500 people
+
+## Chapter 4: The Cold (17:38)
+17:38 i mean think about whoever you consider a super duper shock caller you know thug of thugs or not even
+17:46 thunder does but just you know you know one of them movers you know what i'm saying ain't gotta be no super dug but maybe
+17:54 you're a shot caller you know maybe something goes all the way up you might be able to imagine this person with 100 people by their side couple
+18:03 hundred maybe like on call you know think about like the uh like the og's in these different areas
+18:11 you know i think about jay prince you know shout out to prince you know big you out here you know shout out big you you know
+18:18 and you know whatever shot callers you know you got whack 100 going around you know if someone wants to go all the way up you know could they make a phone call
+18:26 get a hundred knockers you know immediately two hundred dollars i mean that'll be pretty strong i mean even malcolm x
+18:34 you know something go up he called the nation or he could call his people you know get a couple hundred people up there something
+18:41 like that maybe more i mean but the coons say i mean people ready to die for you though not just march and not just hear a
+18:50 speech you know not just have a scrap not just scare some people but really like y'all
+18:58 not 500 on you know 20 people i'm talking like 500 knowing that they got to go up up
+19:05 against 5 000 500 of them type of you know what i'm saying like okay so this is where we gonna do it well let's go like that's a different
+19:14 type of power 500 nagas show up ready for anything 500 like
+19:23 so even though he was going up against the united states corporation with their 5 000 i mean
+19:30 he had to be a a boss of boss a boss of bosses
+19:37 to even after all that fight you know to still have them type of numbers you know
+19:43 on call to to fight that last fight so that's what they mean by they want him to be like tech you know i
+19:51 mean he's ready for whatever but he said no there's nothing we can do you know he had already made that decision you know i'm saying
+19:59 he wasn't gonna fight that type of fight according to how they breaking it down but again we don't know so
+20:08 we ain't wiki you know we're digging on these ancestors man so i like to bring it up all with respect because i don't know
+20:17 we don't know even when i'm talking push my taha we're taking it from the sources we can gather to put a picture together
+20:25 based on hindsight being 2020 these treaties are real they execute them even to this day
+20:33 you know what i'm saying and we know this morris shield situation is true we know this moorish connection with
+20:40 these uh you know certain tribes psalms 83 you know i mean that have been confederate against a wise people
+20:51 a while see that we do know how we got there is what we're trying to backtrack on and put the pieces together
+21:00 so his attempt to create pan-tribal unity proved unsuccessfully he tried it his
+21:09 way at least he tried it though he didn't have to do this you know he tried something so you got to give him
+21:17 respect because you don't know you know those those details you know what i'm saying but someone tried to bring the Sign in tribes
+21:24 together though his efforts will be taken up a generation later with shawnee leader
+21:33 tacoma say so tech really followed the blueprint of this pan-tribal unity
+21:41 that bran put down that joseph brandt was putting down and then maybe militarize it more you know that type of thing but
+21:49 you got to respect where he got it from you got to it must be something respectful of how he kicked it in just just because he was meeting with both
+21:57 sides or yadda yadda you know what i'm saying that'll be like moses
+22:05 you know uh meeting with the pharaoh you know trying to negotiate with the pharaoh just because he's trying to make negotiations don't mean
+22:13 he's weak or he's trying to accommodate let him know of course moshe's like look man let my people go if you do that
+22:22 you'll get your life you know and you know possibly have some life you know say but if you don't here comes the
+22:30 plagues we're going to talk some more about the ice age and the plagues that happen because this little ice age really was a
+22:38 worldwide plague man and it wasn't just america because it appears that hawaii was
+22:47 you know um you know showing the pay you know i'm saying with this cold front this coldest time and over a thousand years
+22:55 hit america virginia cold it was colder here than in europe when they came over here they didn't get no sunny paradise
+23:04 but even over there africa even in antarctica they were feeling the
+23:12 direct effect of this global war worldwide freeze over even if they try to downplay nah man
+23:21 it's an ice age it's glaciation right we've been talking glaciation lines in america get the last drop
+23:30 so brett really popped off his version of this pan tribal unity
+23:36 [Music]
+23:41 but it proved unsuccessful but tecumseh took up the flow
+23:48 in more recent time brad brandt's legacy has received debate due to his use of slave labor register okay
+23:56 once african slavery was introduced uh oh african slavery right
+24:04 let's go introducing to north america by european sellers some iroquois such as brett did
+24:11 on african slaves yeah we don't know the details you know
+24:20 which you know which tribes and what we're talking about but we know that
+24:27 israel had slaves and you know said even isaiah 11 said you're gonna take those into captivity whose captives you were
+24:36 so that wouldn't be crazy to you know have another tribe in captivity whose
+24:42 captives we once were you know we don't know the details of the slavery man but
+24:50 we are just talking to coops let's get to tech and really kind of show you how this is
+24:57 connecting a little bit
+25:09 cool cool means to ride
+25:16 let's go let's go give us some good drive let's just
+25:24 just kind of saw brad down here after the american revolutionary war ended in 1783 the united states claimed Sign in
+
+## Chapter 5: The Great InterTribal Conference (25:32)
+25:32 the lands north of the ohio river by right of conquest britain had renounced its claims to the area in
+25:40 the treaty of paris so you got france all over here they call in this area new france they make the treaty of paris
+25:48 which pretty much stalled out the butt whipping they was getting from dragon canoe in the chicago
+25:57 oh representatives of king george iii and great britain representatives united states please stop whipping us please stop
+26:04 whipping us is what they say in response indians convene the great inter-tribal conference at lower
+26:11 sandusky in the summer of 1783 speakers most notably james or excuse me joseph
+26:18 brett argued that indians must unite to hold on to their land so hold up
+26:27 hold up so at this great intertribal conference right he's tribing up
+26:34 to his best ability the way he sees the future and how things are going and you know how we can bring him together and bring us together
+26:43 he ain't saying everyone you know don't unite he's saying you got to unite to hold on to your last he's not in favor of giving up the
+26:52 indian land and nagaland i think that's a big point with brad he was representing at least the unity and the fact that you
+27:01 gotta fight for your land hold on to your land they put forth the doctrine that indian lands were held in common by all tribes
+27:11 so no further land should be seated to united states without consent of all the tribes
+27:21 so with the treaty of fort wayne that was the issue 30 million acres of land without the permission of all the tribes
+27:31 is asinine it's craig craig is disrespectful 30 million acres of land
+27:42 30 million joy worlds man we're building a fence on one acre my night 30
+27:49 million joy worlds you just gonna give them up 30 million without everyone's consent come on the comments say in a later speech he
+27:58 said look we don't even have the right to sell our land it's hawaii we can't sell what hawaii gave us
+28:07 y'all that want to sell it y'all ain't connected to this like that maybe you don't connect to the creator
+28:15 maybe this ain't your lot my birthright so you wanna fake like you are this
+28:22 cherokee confederacy able to sell our land
+28:29 brown wasn't having that he argued that indians must unite to hold on to their lands and they put forth the doctrine that
+28:37 indian lands were held in common by all tribes that's like us putting all our naga feel
+28:45 together you know for those in the position right now to own land and we put it all together and we say all
+28:52 this is income none of us have the right to sell any of it unless we all want to sell nagaville
+29:01 we keep inaugurated but we must all want to sell not you know what i'm saying
+29:09 so no further land should be seated to the united states without consent of all the tribes
+29:16 this idea made a strong impression on to comb say just 15 years old when he attended the conference
+29:24 so he was a little homie at the time that that uh you know mohawk was popping off joseph brown was popping no he was just 15.
+29:32 over there soaking up gang like yard how's it going to work and you know what am i going to do
+29:40 as an adult he would become such a well-known advocate of this policy that some mistakenly thought it had originated with Sign in him
+29:48 but he was soaking it up the united states however insisted on dealing with the tribes individually
+29:57 getting east to sign separate land treaties man they afraid of our unity monarchy
+30:07 so they said now we will rather go to the separate naga villes and you know if we can get them off of
+30:15 you know joy world and then get them off a nappy goat farm and then we got two you know they they don't want it to be
+30:23 a collective united decision it's divide and conquer right getting each to sign separate land
+30:32 treaties in january of 1786 shawnee division signed the treaty of
+30:41 fort finney surrendering most of ohio guys so fort wayne was 1809.
+30:51 treaty of fort finney was 1785.
+30:56 whoa so just like the fort wayne treaty
+31:07 popped off everything popping off and you know this 1811-1812 to come say war
+31:14 two years earlier 1809 is when they gave up 30 million acres in the treaty of fort wayne it's like the same thing happened with
+31:22 the treaty of fort finney it was one year before it all started happening
+31:29 1780 or you know sherlock 17 i think 76
+31:37 1775 or 1776 it's when the chicago war popped off so this is i guess a couple years after
+31:46 the treaty of paris all right there we go now we got it so they have this little break in action
+31:53 then comes the treaty of fort finney and then it's on it popping again i mean
+
+## Chapter 6: The Treaty of Fort Wayne (32:00)
+32:00 you remember what it's looking like 1785 they said right so
+32:10 that's right here so they you know about 10 years into the war the treaty of paris is
+32:18 right here 1783 it says the end of the american revolutionary war but it wasn't the end
+32:26 of the chicago war so this is a demarcation period where
+32:32 [Music]
+32:34 you know maybe certain other tribes that started out fighting stop fighting right about here
+32:46 but the shikamagua never stopped fighting
+33:00 no major war quasi war all this is indian war barbary war we're just talking about the knights
+33:08 monaka which is the shikama same war the kulim sage war
+33:16 here's where the treaty of fort wayne was done they have a break into action with the treaty of paris here comes fort finney
+33:24 [Music]
+33:26 and it don't stop it don't stop wow
+
+## Chapter 7: New Border War (33:39)
+33:39 surrendering most of ohio later that year malunta was murdered by a kentucky militia man
+33:47 initiating a new border war and we know that these kentuckies were heavily infiltrated i think about
+33:55 ten thousand ishmael lights were migrating into kentucky at this time so remember that Sign in
+34:04 to comb say now about 18 years old became a warrior under the tutelage of his older brother she said cow jessica
+34:13 who emerged as a noted war chief to come say participated in attacks on
+34:21 flat boats traveling down the ohio river carrying waves of immigrants into the lands that shawnees had lost
+34:29 they said now you ain't coming in here now you ain't gonna settle here he was disturbed by the sight of prisoners being cruelly treated by the shot he's
+34:38 an early indication of his life-long aversion to torture and cruelty for which he would later be celebrated
+34:46 1788 to come say jessica and their family move westward relocating near cape
+34:53 giraldo missouri they hope to be free of american settlers only to find colonists moving
+35:01 there as well this parasite is everywhere this parasite is affecting the whole earth body
+
+## Chapter 8: White (35:11)
+35:11 tecumseh would be like the white blood cells fighting the infection except you know white means pure right
+35:22 white's a tricky word i mean it's white can also refer to
+35:30 [Music]
+35:40 original inhabitants of europe
+35:51 or north africa right
+36:01 white yeah
+36:10 buddy so when they're referring to white they're not just talking about
+36:18 complexion they're talking about north air africa morocco
+36:27 they're white you see the senses 97 white don't just think
+36:35 white think white you know what i'm saying think white man
+36:43 wow okay let's go let's go
+36:53 let's go back for a second man joseph right so he's popping off
+37:02 this is connection with this uh indian school
+37:12 and there's so many treaties my knock has got to dig on man
+
+## Chapter 9: Indian Council (37:22)
+37:22 in august and september he was present at unity meetings in in detroit shout out to my detroit nagas and on september
+37:29 7th at lower sandusky ohio was a principal speaker at an indian council attended by the wyatt
+37:36 dots lenape shawnee cherokee ojibwa ottawa
+37:43 and the mingo the iroquois and 29 other indian nations agreed to defend the 1768 ford stand
+37:52 with fort stanwix treaty signed between representatives of the iroquois great britain 1768
+38:01 it was negotiated between sir william johnson his deputy george quagon
+38:08 and representatives of the air corps the fort stanwick
+38:20 treaty boundary line with european settlers by denying any indian nation the ability to cede any
+38:27 land without common consent of all so this was their solution like no more land man can't give up no more land becauseSign in y'all
+38:35 scared man without comment to say everybody no we gotta either stand and fight or do something
+38:45 something gotta happen now
+39:00 you know this is a psychological warfare when you're digging on this more indian charity school again and
+39:08 you're gonna see how it connects more and more more and more i mean dartmouth
+39:18 okay you even got harvard indian college man institution established 1640s in order to educate
+39:26 native american students at hartford college yeah it seems to be this indian school
+39:34 connection with all these ivy leagues man i mean you know we go ahead and start digging on it you know bit by bit but
+39:42 not just them you know it means it seems to be the foundation of education in america
+39:50 mainly to indoctrinate you my naka first now they try to make oh well
+39:59 you know we want more europeans here more asians in these schools and more it is some more that but that's the more and more war monarchy
+40:07 they really want you they they want the brightest nagas to go to these schools
+40:16 they want to pretend that they're white schools now right white schools but they are white schools man
+40:25 right harvard
+40:33 in reality they want the brightest minds the brightest naga minds cause if they get you then you're not trying to raise no
+40:42 [Music]
+40:44 no gright with them you know you if they get you
+40:47 [Music]
+40:48 to be a missionary for their mission to have your careers just like uh football players and
+40:56 basketball whoever you know it's like they they get our best athletes that would normally be the protectors
+41:05 these big strong tall big nagas are supposed to be on the front lines
+41:12 fighting these hijacks for the tribe you know i'm saying protecting mothers and children and protecting their villages instead they're getting millions of
+41:21 dollars living in penthouses chasing women around the world they ain't worried about the struggle
+41:28 they worry about separating themselves getting away from y'all divide and conquer
+41:35 get the brightest minds get the biggest strongest athletes put them into our mission
+41:43 because it's not just about making you christians for the mission the mission is to get you docile
+41:51 to get you to not care man to put you in the mind of hijack city
+42:02 yeah i mean from cas.umt.edu
+
+## Chapter 10: American Indian Education (42:10)
+42:10 american indians higher education before 1974 from conor's colonization and
+42:18 self-determination by david r m beck you know really breaks down these indians and you know
+42:26 how they're being affected by these indian schools it's kind of interesting it says although let's get it bigger europeans and
+42:34 americans involved american indians and their educational systems almost from first contact it was
+42:42 only in the 19th and 20th centuries that the united states government made a full-scale assault and took control of virtually Sign in all
+42:50 aspects of american indian education with the purpose of forcing or encouraging assimilation so before they
+42:58 say oh you know moore's indian school
+43:07 our purpose is to provide education for native americans who desire to be missionaries to the native tribes
+43:15 they didn't say forced here they said desire right but you know how these you know how the moors
+43:23 and language can be you know you have to look deeper into what desire we're talking about
+43:31 whose desire we're talking about yeah with the purpose of forcing or or
+43:41 encouraging assimilation missionaries right to be missionaries to the native
+43:49 tribe assimilated syncretinized fused
+43:57 [Music]
+44:06 this assault right this is warfare to lie to these people these children
+44:15 you know to take their their mind bones away so this assault began with treaty-based
+44:25 support for education in government schools run by both federally higher school teachers and
+44:32 missionaries paid for directly with the money the tribes received for their land
+44:40 wow wow so the money they got
+44:47 for selling their land somehow based on these treaties
+44:55 went back into these schools that would indoctrinate them to put them in a european mind frame mind
+45:04 bone the money they got for their lands is now going into the assault
+45:12 on their minds and their spirituality to use that money to fund the psychological war the spiritual war
+45:21 they don't get their land back and they got to use that money for more devastation assimilation
+45:29 by the late 19th century the federal government recognized the failure of day schools in the assimilation process
+45:36 turned to the use of boarding schools on reservations and all through which indians were trained in vocational domestic skills and which
+45:44 were intended to sub to sever children's ties to their cultures that's the purpose
+45:52 i can't say no better than this the purpose of these indian schools
+46:01 is to sever you from your culture from your mind from your spirituality they give you
+46:09 their jc they give you a new god they're separating you from hawaii you ain't going to hawa first you praying in the
+46:17 name of jc oh praise jc wow
+46:24 you didn't do that before this hijacked man it's a more and more war can't you see
+46:33 they're helping others these treaties are helping all this they setting up shop on your head bone
+46:42 migrating doing laps around their queue
+46:51 taking over indiana in india superior and indianapolis
+46:58 the capital of the indians their goal
+47:10 was to domesticate you wild nagas their goal was to sever your ties your
+47:19 children's ties to the culture during this time few indians were Sign in
+47:29 educated at a college level the english and later americans expected expected those who were educated to use
+47:39 their education to help in the assimilation process bay yeah to provide education for native
+47:48 americans who desired to be missionaries to the native tribes please help us educate
+47:55 quote unquote the rest of you nagas please help us civilize you we're missionaries
+48:03 but we need your magic to get through to the rest of the people if you're good to us they'll be good to
+48:10 us wow i mean right in our face bone they using us like they've been using this
+48:18 man writing our facebook moore's indian charity squad
+48:26 can't believe it man this is dartmouth man this is dartmouth man we're just talking about education
+48:35 which were intended to sever children's ties to their cultures you know how important that is for them to sever your ties
+48:44 your culture is everything you're led your power your medicine
+48:56 during this time few indians were educated at college levels all right so these educational systems while disrupting
+49:03 reservational life and culture focus almost exclusively on industrial domestic not intellectual trading
+49:10 the quality of education provided was so low that even indian students wishing to attend college were
+49:17 often academically ineligible for entrants not into the 60s and 70s when indian
+49:25 communities were finally able to begin the arduous process of retaking control of their educational systems and
+49:33 institutions from the grade school through college levels that situation began to seem at all promising from the
+49:40 preschool grade level grade school levels to the founding of the tribal community colleges
+49:56 in private indian run colleges such as naes college there were the beginnings of an attempt
+50:04 to infuse tribal cultural infuse tribal cultural knowledge into teaching and learning systems in ways
+50:13 to which indian communities could adapt curriculum to their specific needs and ultimately control the standards for education
+50:22 got it got it boss got it you know you you you go ahead and dig on this uh travesty
+50:30 here man uh this is an interesting piece right here it says uh franklin benjamin franklin's
+50:37 famous description of the 1744 reply of six nations chiefs
+50:46 to the offer made by virginia representatives to educate indian children
+50:53 reflects indian understanding of the value of european higher education systems so
+51:02 before we talk colleges and ivy league colleges and harvard indian schools and dartmouth moore
+51:10 indian schools here is a reply from these six nation chiefs to these virginia representatives that
+51:19 wanted to educate their little knox oh you want to educate our children here's our reply here's what we think
+51:27 about your european higher education systems because it seems to be at our detriment
+51:35 it seems to include no value to driving us up and kicking you off this
+51:43 land because if we ain't kicking you off this land what do we do making deals and deals and treaties and treaties
+51:51 giving up more land more land fear fear fear here's what they had to say about the indian
+51:59 or the european higher education several of our young people were
+52:07 formally brought up at the colleges of northern provinces Sign in
+52:14 they were instructed in all your science but when they came back to us they were bad runners
+52:23 ignorant of every means of living in the woods unable to bury their cold or hunger
+52:35 you made us weak man i mean all praise of why you know that
+52:44 we can start forming our communities and learning how to live you know off the grid a little bit and
+52:52 learning how to you know get ourselves back into you know that dragon shape that we're supposed to be but
+53:00 going after their schools and shut our culture off it made us go after their culture man look what happened to the
+53:06 culture are you cultivated or do they say you in a cult or you must be in a cult now cause
+53:14 you care about your culture your actual culture you care about keeping the cold of hawaii you must be in a cult huh
+53:24 oh you're doing agriculture agriculture y'all not just talking about doing your own agriculture you must be in a coke
+53:32 dog talking about culture they took your culture away you came
+53:40 back the tribal chiefs said look man several of our young little nagas you know went to your colleges and they
+53:48 came back to us they couldn't run man they couldn't run man just think about they couldn't they
+53:56 couldn't run like they used to run they're ignorant of every means of living in the woods they have
+54:05 no ability to survive man he took their survival away they're unable to bury the
+54:12 cold or hunger neither knew neither how to build a cabin basic stuff that we learn in joy world
+54:21 right now how to build you know little sheds right cabins take a deer or kill an enemy
+54:30 they forgot to kill enemies they're not trained to kill an enemy no more
+54:37 they think the enemy is their friend their inamity with enemies they spoke our language imperfectly it's
+54:46 not even pure water no more they're neither fit for hunters warriors
+54:54 or counselors we can't do nothing with these little nuggets after you teach them in your high education systems
+55:01 your european high society systems bring our little nagas back useless
+55:11 they were totally good for nothing but the european mind says what
+55:21 you got a certificate you could work a job you could have this career what's a career without your land boss
+55:31 what's all your monies without your tribe boss what happened to your tribe oh they got massacred oh god
+55:38 but you got dollars you drive a benzo you got a condo
+55:45 you got a mansion you play for this team you play for that team good for nothing
+55:52 because to the tribe yeah you know you could run a football but can you run you know what i'm saying
+56:00 can you run can you really run i mean yeah you know you
+56:07 [Music]
+56:09 you know all the mathematical equations but uh can you survive the cold can you survive hunger can you live in the woods
+56:20 can can we counsel you i mean can you counsel others in your ways and your culture are you a warrior
+56:28 can you kill the enemy damn you can't well you're totally good for nothing boss
+56:37 we are however not the less obliged to your kind offer though we decline accepting it
+56:46 and to show our grateful sense of it if the gentleman of virginia will send us a dozen of their sons uh oh
+56:56 i like this talk this the talk we need to be talking why are you educating us Sign in
+57:03 you're learning from us you wrote fables about us our priesthood our prestas
+57:11 oh you want to educate the descendants of president john you want to share some education on how
+57:20 to be us we can go to your colleges get into all this debt gotta pay you back triple the
+57:27 amount that we borrow just to go work for the man
+57:34 come on man hey we're declining your uh stink ass off for a matter of fact why don't you send us
+57:42 a dozen of your sons we will take great care of their education
+57:48 instruct them in all we know and make them make men of them whoa
+57:58 in your face in your facebook i love that speech man that's in the senate report 1969
+58:07 page 140 so no play play we'll educate your boys and we're going to make men out of there how about that
+58:14 they're going to learn how to live in the woods man they're going to learn to take care of themselves in the damn you're gonna learn who the enemy is
+58:24 oh you don't want that so why would we want your stank-ass education man i like this dog because now we just care about brown
+58:33 university oh my daughter's getting into colombia yeah she's going to be a doctor
+58:42 as much of a doctor as they're going to teach you to become and all the oaths you got to take just to become a doctor you still don't know how to save a life
+58:52 not in the woods you don't you don't know how to you know make your own elixirs and medicines and all that stuff
+58:59 you don't know how to truly be a medicine man right a medicine woman right princeton here my son went to princeton
+59:08 yale ivy league ivy league indian school indian school indian
+59:16 school to hijack the naga's mind bone so they can come back home worthless good for
+59:24 nothing boss totally good for nothing is what their higher education system is
+59:32 european higher education system i know my nuggets you know we think we got to send our children to these
+59:38 colleges to get educated to get a job man buy them some land
+59:46 and watch them pop off man we learn to educate ourselves again
+59:54 to be bosses to run businesses to be supported by our own community and we learn we don't need that much
+1:00:02 we don't need a million cajillion gajillion of their paper fiat monies we need to tap in to our inheritance
+1:00:12 that's that ancient love song you already rich my nugget you just figuring it out
+1:00:18 this is your land this is your land the comb says trying to tell it nothing
+1:00:25 right shiny chief formerly a native american confederacy promoting inter-tribal unity
+1:00:34 we heard that in a minute because these tribes today ain't trying to unify with us cop of color cons found here
+1:00:42 they want to take our titles they want to paint their images on the comb side
+1:00:51 so they can say hey that's me you can't take them off of this they proud of this we are
+1:00:59 the sons and daughters of the combs yeah based on this sketch right
+1:01:10 come say was in the middle of a more and more war even though
+1:01:17 his efforts to unite native americans ended with his death in the war of 1812 he became an iconic folk hero
+1:01:24 in american indigenous and canadian popular history Sign in
+1:01:34 all this he had to go through just to get to the point you know of checking all these tribes for all these
+1:01:42 treaties you know being born in ohio at a time when the far-flung shawnees were reuniting in their ohio country
+1:01:49 homeland during his childhood the shawnee's lost territory to the expanding american colonies in a series of border
+1:01:57 conflicts the kumshi's father was killed in the battle against american colonists in 1774
+1:02:05 tecumseh was therefore mentored by his older brother chessecow noted war chief who died fighting in
+1:02:14 1792 so what can he do his dad died fighting
+1:02:22 his brothers died fighting well what you think tech's gonna do you think you think he's just over there just kicking it with the
+1:02:31 british and yada yada you over here slipping
+1:02:38 we ain't seeing this type of energy man since since tupac man for real for real i mean that's the kind of energy that
+1:02:45 kum says bringing that's why they had to shut that down he's talking about you're not in the jails and uniting all nagas under you
+1:02:54 know what i'm saying thug life man that's the comb say man i'm talking about tupac attack man
+1:03:03 the combs say join shiny chief blue jackets arm struggle against further american encroached encroachment so
+1:03:11 he started rocking with blue jack
+1:03:24 indian leader in the north west indian war so he was leading the northwest indian
+1:03:31 war wow because that's that's all we talk about right
+1:03:39 right whoa and this is primarily popping off after their
+1:03:48 treaty of paris situation and fort finney situation where they're giving up damn near all of ohio right their
+1:03:56 homeland he said nah we ain't going to do this no more but then they did it again in 1809 gave away 30 million acres of land
+1:04:06 to clemency said we ain't going to do this no more we're going to war for this we ain't giving up no more land now i'm not gonna try to buy land
+1:04:14 why you buying land i don't get it you don't understand any of these awards man
+1:04:23 but my my real knockers you know what i'm saying man they understand you know
+1:04:32 what it means to put our noggerfield flag up man we representing for the shikama
+1:04:45 for all the indigenous nuggets today whether you were descending of this side of that side whether you're a
+1:04:54 descendant of the chickasaw or the shawnee or the choctaw or the delaware i'm not gonna
+1:05:02 weigh in this together i think maybe they didn't see clear that the war couldn't have been avoided you
+1:05:09 know they had to trap up dead or they leave it to you today right if they would have known what they were leaving
+1:05:17 to you today i guarantee the clemson would add much more support man but today we have a chance to make a difference and us digging on this is not
+1:05:25 the point that thing ever put the blame on no tribes but to say that we gotta tribe up
+1:05:31 and our mission to drive up is the same that's joseph brad
+1:05:40 the three councils the combs say and of course what we're talking about
+1:05:47 here the inter tribal tribe up
+1:05:54 unity under blue jacket Sign in
+1:06:05 so to come say join blue jacket against the high jack was kidding when ended
+1:06:13 which ended in defeat at the battle of fallen timbers like 1794
+1:06:30 so whatever this defeat is you know you see that
+1:06:39 there is a demarcationist that is suddenly no major war and suddenly this so this whole
+1:06:47 roundup you know all this stuff was brewing just to pop back up look at the cold say war from that point we ought to pop it
+1:06:56 on it pop in my niagara when were you a slave they say slaves were brought here to 1600s by night
+1:07:06 and what was the slave door during all this war you thought it was just some white people war american revolutionary war white british
+1:07:13 and white uh you know american anglos the whole entire war whatever war they
+1:07:22 call it philippine war mexico war all this is still you banana wars
+1:07:30 even the vietnam my dad was in vietnam you know he was a musician he had to
+1:07:39 play taps every time his you know homie died or someone died he was playing at home he played it so well
+1:07:47 they kept him off the you know front lines of battle just so he can play his horn his horn saved his life and without
+1:07:55 his trumpet i probably wouldn't be here today my father
+1:08:05 was put in vietnam by his mother this is how crazy my family is man
+1:08:12 my grandma signed my dad to war she didn't want him playing his jazz music he couldn't play jazz in the
+1:08:21 church my dad was supposed to go to the olympics as a hurdler or long jump you know doing track and field
+1:08:30 he had to go to vietnam because his mama said so this is how they done her mind bone it wasn't her fault it's just how she was
+1:08:39 brought up poisoning the mind
+1:08:49 this is what led up to the poise all this
+1:08:59 when were you a slave by not this is
+1:09:11 depressed out to the battle of fallen timbers
+1:09:21 a lot of nagas fell final battle in the northwestern indian war struggle between native american tribes affiliated
+1:09:29 with the western confederacy and their british allies
+1:09:37 they are confederate against you right psalms 83.
+1:09:50 and with the loss of most of ohio then there's the trainee tree of greenville
+1:09:58 say we're going to look at these treaties look closer formally titled treaty with the yandotz
+1:10:05 wyondots 1795 treaty between united states and indigenous nations of northwest territory
+1:10:13 including the hawaiian dots and the delaware here come the delaware back in the equation
+1:10:19 they been making treaty
+1:10:30 it was a sign of fort greenville now greenville ohio on august 3rd 1795 might back it up
+1:10:38 so this treaty refined the boundary between the indigenous people's lands and the territory for european-american
+1:10:45 community settlement they just wanted to settle settle setup and made invading va it was signed at fort greenville
+1:10:53 now greenville ohio august 3rd 1795 following the native american loss at the battle of fallen timbers a year Sign in
+1:11:02 earlier ended with the northwest indian war in ohio country limited indian country to northwest ohio and began the practice of
+1:11:11 annual payments following the land concessions damn here comes the taxes here come the tax
+1:11:20 the parties to the treaty were a coalition of native american tribes known as the western confederacy
+1:11:28 a united states government presented by general anthony wayne it's got to do with the treaty of fort
+1:11:36 wayne and local frontiersman
+1:11:48 treaties 1805 dakum says younger brother ten sky wat
+1:11:58 who came to be known as the shiny prophet founded a religious movement oh he's talking about keeping the code that called upon native americans to
+1:12:07 reject european influences and return to a more traditional lifestyle
+1:12:14 and it went the indian schools 1808 takuma saying scott watawa established profits down a village in
+1:12:22 present-day indiana that grew into a large multi-tribal community
+1:12:31 nothing we doing is new driving up ain't news just a matter of
+1:12:40 us coming together with one consent man when you gotta talk reckless where you
+1:12:48 gotta be reckless we can say hey let's keep the code of hawaii and in that code you're going to see the magic shift in your favor man you're
+1:12:57 going to see the spells get broken because you're listening again you're harking into hawaii you're putting the creative first
+1:13:06 and with that you can make your battle cry because you got hawaii fighting with you and can't no one stand up
+1:13:14 okay no one stand up to the creator without our creator we die like men with our creator we rise like cons
+1:13:32 traveled constantly speaking the prophet's messages eclipsing his brother in prominence to come say proclaim that native
+1:13:39 americans own their lands in common and urge tribes not to cede more territory
+1:13:46 unless all agree his message his message alarmed american leaders of course right he's talking unity
+1:13:55 as well as native leaders who sought accommodation with the united states we're gonna talk some more of this uh
+1:14:03 push my taha and these accommodations and again ain't about you know hurting nobody's feelings about
+1:14:11 it you know it's just like i and we can understand how any tribal
+1:14:18 leader or chief has to protect his tribe but we can now also see with wisdom the
+1:14:25 errors of our ancestors ways we can't defend this no more
+1:14:32 you could say yeah give up all our land that's going to make our people live right
+1:14:40 no it's going to be a slow death they're going to lose their identity i'll assign these treaties and let's pretend
+1:14:48 you know that uh you know that we had nothing to do with
+1:14:55 but hawaii knows and you're gonna get you're gonna get that word based on what you've done to the
+1:15:01 children of ours the children of israel you're gonna get that work it's just what it is
+1:15:08 we had to get to work we had to get our work you gonna have to get your work we can't save you we're not your savior
+1:15:15 but you could save yourselves code up tribe uh put yourself in the best position
+1:15:24 to uh answer to hawaii you know what i'm saying that's that's all you got one shot to put yourselves in the best Sign in
+1:15:32 position because you've been accommodating the united states corporation it's time for you to accommodate the code
+1:15:42 that's your only solution your only hope in 1811 when takumsay was in the south
+1:15:51 recruiting allies americans under william henry harris defeated tenskawa tawa at the battle of typical new and destroyed prophets
+1:15:59 that's the last time we got that takuma was away gathering to try rallying the tribes and that's when they attacked prophet state
+1:16:08 went to kumsay was away divide and conquer in the war of 1812 the columns they joined his cause with the british
+1:16:16 recruited wars warriors and helped capture detroit in august 1812. the following year he led
+1:16:24 an unsuccessful campaign against the united states in ohio and indiana and again just
+1:16:32 for clarity purposes we're about to get this document you know that's really anti takum saying they try to be like oh well what war has
+1:16:40 he won you know yadda yadda well clearly he put his influence up in
+1:16:49 you know not only tribed up who he could try but
+1:16:57 because again if everybody ain't driving up you can't get mad at to come safe for not ultimately winning the war
+1:17:05 you can't point the figure well what war has he won what war did you help him with and he should have been fighting as hard as he had to fight
+1:17:14 if you didn't tribe up if the other confederacies didn't drive up with the devil right
+1:17:22 the adversary come when u.s naval forces took control of lake erie in 1813
+1:17:30 dakomsay reluctantly retreated with the british into upper canada and this is when he fought his
+1:17:37 last battle the battle of dames on october 5th 1813 in which takum say was killed
+1:17:49 and the loss of uh the powerful the comb say caused the collapse of you know much of the work
+1:17:57 you know his brother had been killed in the battle typically he lost his other brother he lost his
+1:18:05 father you know he was killed i mean that was the hard ball you know what i'm saying
+1:18:17 the siege of detroit was also known as the surrender of detroit or the battle of fort detroit early engagement in the british u.s war
+1:18:26 of 1812 a british force under major general isaac brook or brock with native american allies
+1:18:34 under shawnee leader tacomse used bluff and deception to intimidate all right so yeah they popped off so
+1:18:43 it appears that he did help you know win whatever skirmish that was but you know the the final
+1:18:51 battle it's 500 nagas versus 5 000 man what do you want from the from the big bro the cold side you know
+1:19:00 it could have been 5 000 on 5 000 if it wasn't for these treaties which is why we gotta
+1:19:07 do this because we lost nagas man because it is so i'm not going hard enough on these you know treacherous
+1:19:15 you know what i'm saying ox treacherous brothers treacherous you know family that went against the unity
+1:19:24 i'm not going hard enough y'all getting off easy but you ain't gonna get off i'm here to tell you you ain't gonna get
+1:19:31 away from this you feel this in your heart bone the script says when we wake up and see what happens it's going to be weeping it's going to
+1:19:40 be morning you feel it already we had to bring it to the 1800s because in chronology they pushed time
+1:19:48 back hundred years so that the combs say war imagine if they pushed that back eighteen hundred years and you're Sign in
+1:19:56 reading about it in history at year one you're at year one
+1:20:06 what happened in 1813 you know you're in in the 200's 300's you know talking about
+1:20:14 a king or a prophet or you know a chief of whatever you're not knowing that this took place in the 1800s i know and even when i tell you
+1:20:23 you're still going to be like nah that was in the bcs why because they say so
+1:20:30 they added 1800 years in some instances to your timeline a thousand years 300 years whatever
+1:20:39 time shifts the lands he fought to defend were eventually given to the u.s so all that death for
+1:20:48 nothing he went all or nothing man balls to the wall either we win or we lose everything
+1:20:56 either way we're going to lose it all you know if we don't fight we're gonna lose it off a show or we're gonna leave it to
+1:21:04 our children in 2022 to try to figure this out he said i'm gonna make my stand here i'm not gonna wait for my great great great
+1:21:12 great great great grandchildren to put this together to to get these 500 noggins together we got firing in august we're going up
+1:21:20 man let's go that's how we feel today you want to wait and make
+1:21:29 the issue be on your grandchildren and your children when you know better today
+1:21:36 you got to hope that that what you pass on to them you know in this metaverse is gonna stick man
+1:21:47 we have to make our rise i believe we're doing it the right way
+1:21:55 by purifying ourselves so that our creator can hear us again give us the wisdom
+1:22:02 to proceed that won't cause unnecessary unnatural
+1:22:11 death in the minds of our people but will bring life to our people we don't know the battlefield like the
+1:22:19 combs they know we don't know life in the woods like deshawn ain't knowing
+1:22:26 but perhaps we can know the cold more than anyone
+1:22:33 any one of our ancestors ever knew it just like a wad saying it's gonna be written in a heart bone
+1:22:42 we can be on cold more than all of our ancestors were ever on call and in this we can secure our lands
+1:22:50 cause hawaii will secure it forwards as he did with moshe and the exodus and joshua and khandawi
+1:23:03 we solidify our force field again we cannot be touched and we cannot be faded
+1:23:10 and one noggin will again be able to go against 10 000 hijacks
+1:23:17 20 nagas against 20 million on our zechariah flow love to come fresh
+1:23:27 his legacy was one of the most celebrated native americans in history grew in the years after his death although details of his life have often been
+1:23:35 obscured by mythologies hey man
+1:23:43 so much to dig on with the comm say with joseph brand the mohawk
+1:23:50 the chickamauga 1789 1790 tecumseh traveled south to
+1:24:00 with chester cow to live with the chickamauga near lookout point so he was brought into this his brother brought him in his dad was already
+1:24:09 fighting he was already going up some shawnee's already lived among the chicago who were fierce opponents of u.s Sign in
+1:24:18 expansion and this is what it is you can't have you can't have it no other way either you're a fierce opponent of the
+1:24:26 hijack or you're gonna turn into the hijack slowly but for sure if not you your
+1:24:34 children your children's children just a cow led about 40 shaunies and raids against the colonies the kum say
+1:24:42 was presumably among them during his nearly two years among the shikimawa tecumseh probably had a
+1:24:49 daughter with a cherokee woman the result the relationship was brief the child remained with her mother
+1:24:57 they're at war they don't have time to be raising a family yeah he's like take take the baby keep him safe it
+1:25:05 wasn't like he didn't want to kick it with the mama he's like yo hi the child if anything that's my child hider going to hiding
+1:25:14 i'm at war with these so
+1:25:23 you know he had been with the chickamauga two years about it this is what i said
+1:25:30 all these chickamauga wars to come says in it he's a he's a teenager his brothers are in it his pops had already passed before
+1:25:40 they started their timeline of wars the war was already going in in the early 17th this wasn't the first
+1:25:48 time knights was fighting back we've been fighting the whole time i know that's why i said when did you
+1:25:55 why do you believe you were brought from africa on a slave ship and been in captivity on some plantation for hundreds of years
+1:26:04 with some negro revolts here and there here's your negro revolts but
+1:26:11 it never stopped it never stopped it never stopped man
+1:26:18 you never stop and i can never stop fighting back
+1:26:28 treaty of fort wayne and i can never stop fighting back
+1:26:36 negotiations primarily involve the delaware tribe and what 10 years later the delaware get
+1:26:44 removed the miami get removed treaty's no good this treaty gave up twenty nine million
+1:26:53 seven hundred and nineteen thousand five hundred and thirty acres of native american land
+1:26:59 this is after they gave up ohio other notable treaties you got the
+1:27:07 treaty of saint mary fort wayne obviously
+1:27:18 and say mary i believe this is when the delaware and then were removed man
+1:27:26 look how much land was given now of tippecanoe 1832.
+1:27:34 all this is after takumsay's death clark's grant
+1:27:43 grouslin vin scenes 1804 greenville 1795.
+1:27:54 miss uh nina something like that 1826 treaty of chicago 1821 so dig on some of these treaties got the
+1:28:02 treaty of wabash 1840 and that's getting more into that wabash
+1:28:09 river we talked about these kentuckians man
+1:28:18 all these so-called volunteers coming out of kentucky to fight against the comb saying man
+1:28:29 tribal ishmael migrating at the same damn time as these treaties and these wars is popping off man 1785 come on man
+1:28:39 come on man you just peacefully migrated is this is this your story man
+1:28:48 yeah the been ishmael tribe it's your story out of ohio treaties giving up all atlanta ohio now you just popping off in the Sign in
+1:28:57 ohio valley watching you real close
+1:29:15 sons of ishmael confederacy oh they got poor whites in their tribe
+1:29:24 interesting they created a colony in kentucky
+1:29:35 1790 so 1790 there in kentucky right
+1:29:43 kentuckians is going to war now volunteering all these volunteers coming out of kentucky crazy
+1:29:50 crazy talk
+1:30:01 the war of 1812 left an indelible mark on our nation's history kentuckians played a vital role
+1:30:11 so in the midst of things they popping off man setting up cities like muhammad mecca
+1:30:19 morocco and cairo walking around their cube
+1:30:25 350 mile triangular migration route
+1:30:34 can't make this stuff up this makes you just shake your head
+1:30:45 make you just walk around shaking your head all day the ishmael was like the ishmaelites disappeared from historical memory after
+1:30:53 the indian laws for sterilization of feeble-minded and sub-human families went into effect in 1907.
+1:31:03 see even when you make treaties somehow the jammer just still comes back to you man today we don't know who's behind the
+1:31:12 veil man but i'm willing to bet they look something like us you know
+1:31:20 glaciation lines man come on man how you gonna have glaciation in america well
+1:31:28 we talked last time about the little ice age so it's freeze-overs popping off around here
+1:31:36 it's nothing nice to the hijack it's not nice to know about it fort wayne moraine wabash they're making
+1:31:44 wabash treaties i can't make this up
+1:31:51 glaciation glaciers glaciers i mean you got to think about this this is
+1:31:59 indiana illinois louisville kentucky
+1:32:31 glaciation is the process condition or result of being covered by glaciers
+1:32:38 or ice sheets all right let's say ice sheets okay
+1:32:48 limit of glaciation approximate edge of glacial advance
+1:32:56 so this is where the ice sheet is advancing ice
+1:33:03 sheet man ice sheet so when we talked about
+1:33:12 the little ice age just ain't no play play i mean this is popping off
+1:33:18 approximately right between these 1300s you know i mean
+1:33:28 up until 1850 and some would say that even now we're still kind of getting out of the glaciation or
+1:33:36 you know ice age any type of thing so during our captivity and during all the struggle we're having and during all
+1:33:44 this fighting and all this death ice ice ice baby
+1:33:53 ice ice baby white eyes vanilla ice man
+1:34:03 ice ice in america glaciers in america hawaii is Sign in
+1:34:10 plaguing the land now because of all this hijacking death the comb say die ice is popping off
+1:34:18 dragon canoe died ice is popping off my nagas is dying and the ice is piling
+1:34:25 up is this when the ice wall was formed in article
+1:34:39 i mean it's an interesting theory because they're theories of causality several causes sick here's their number one thing you
+1:34:47 know when they talk about the ice age i got a small clip i'mma get for the dismount on this ice age but
+1:34:55 they pretty much focus on the solar radiation and not a lot of solar cycle whatever and maybe there's fog
+1:35:05 word for word they they kick this first right they only really focus on the volcanic activity you know causing
+1:35:13 global cooling yadda yadda
+1:35:20 lack of solar radiation lack of the sun we got to put it together we're talking europe we're talking europe right so
+1:35:27 we're talking black pay plague black death the sun wasn't even coming out for him like that you got esteban in the cartoon
+1:35:36 series they're begging for young esteban to bring out the sun once a year like bring out the sun today please that's the
+1:35:44 let the sun come shining through i said wow they really had no sun they
+1:35:52 really were in darkness and they came over here and they brought that over here
+1:35:59 they were plagued over here like the same parasite was plagued over there and the parasite i'm saying it
+1:36:08 very uh that's the nicest way i could put it because you're going around spreading disease everywhere you go
+1:36:16 but you don't want to talk about the disease you don't want to talk about the black play but it's listed as one of the
+1:36:23 possible causes for this ice age ice age resulting in glaciation
+1:36:33 glaciation which is the result of being covered by ice
+1:36:44 okay all right put it together back
+1:36:52 was it the solar radiation or was it the volcanic activity or maybe it was the changes in the ocean
+1:36:59 circulation or maybe it was the variations in the earth's orbit and the tilting of the axis
+1:37:08 or maybe it was the inherent variability in global climate
+1:37:14 because inherently it's gonna vary or maybe it was the decreases in
+1:37:22 the human population really let's talk about it let's talk about the decreases in human
+1:37:31 population indian war indian war indian war texas indian cherokee indian seminole
+1:37:40 southwest indian northwest india maybe it was that hawaii wasn't pleased with the
+1:37:49 decrees of his people maybe it was these ep
+1:37:57 these epidemics they call it emerging in the americas upon european contact
+1:38:06 they didn't want to talk about this in a little video about the ice age that we're going to get for the dismount they want to focus on back volcanic activity
+1:38:16 and solar radiation they don't want to focus on european contact because then they have to say
+1:38:24 damn am i truly that much of a pestilence that i would bring so much death to the americas that it
+1:38:32 would cause a mother sucking ice age that hawaii would curse this land
+1:38:39 to such a degree because i showed up here that these epidemics are emerging Sign in
+1:38:47 out of european contact what kind of european cocktail
+1:38:54 texas war seminal war war war war more and more monada when i say
+1:39:02 european i mean you know what holy roman emperor charles
+1:39:10 boyd look like man right the first uh european emperor
+1:39:16 uh conqueror of the of the inca right he look like a regular naga right he's a european right
+1:39:25 so i'm not saying white people as you know white people right but we talking glaciation white right
+1:39:35 we talking north africa why yeah
+1:39:42 we're talking to more and more war these tribes didn't come over here and get cozy
+1:39:50 no ah they have a chance to come over here and get cozy boss
+1:39:59 europe the baltic sea froze over twice in 1303 to 1307
+1:40:07 unseasonable cold storms rains the little ice age brought colder winters to parts of europe and north
+1:40:15 america farmers and villages in the swiss alps were destroyed by encroaching glaciers
+1:40:22 in the mid 17th century canals and rivers and great britain and that the netherlands were frequently frozen deeply enough to
+1:40:30 support ice skating and winter festivals everybody's feeling it it's not just in america but
+1:40:39 it seems to be hitting the hardest in america
+1:40:48 little ice age by anthropo anthropologist brian fagan of the university of california santa barbara
+1:40:54 tells of the plight of european peasants european peasants
+1:41:03 from 1300 to 1850 famines hypothermia bread rice they needed bread
+1:41:11 and so this is all happening during all these riots during the indian wars
+1:41:19 come on man put it together my night
+1:41:30 seems like a courage to me seems like a plague right famine hypothermia riots rise of
+1:41:38 despotic leaders brutalizing and increasingly dispirited peasantry
+1:41:47 late 17th century agriculture had dropped off dramatically alpine villagers lived on bread made from ground nutshells mixed with barley
+1:41:56 and oat flour historian wolfgang bearinger has linked intensive witch
+1:42:05 hunting episodes in europe to agricultural failures whoa he's linking the witch hunting going on
+1:42:14 in europe to the agricultural failures what
+1:42:22 the more witches you hunt the more your crops ain't gonna grow seems like a personal problem they got with hawaii
+1:42:30 and who are these witches right they're calling ten sky tawa takom's saying and they're witches too because
+1:42:36 they possess this type of energy that they're not familiar with
+1:42:45 witch hunts lead to agricultural failures come on
+1:42:52 so this is a plague right for example outbreaks of the plague were often
+1:42:59 blamed on jews here goes to witch hunts jewish populations were murdered but they don't talk about this
+1:43:07 with the holocaust because they talked in hundreds and they know they ain't talking them we're talking hebrews 1300 Sign in they're being
+1:43:15 murdered in an attempt to stop the plague body bag
+1:43:22 so they know it's a play who's playing now you say who's play just a random play
+1:43:31 or is this play connected with your p contact
+1:43:38 emerging in the americas no you just want to talk volcano activity okay
+1:43:47 but why wouldn't the dragons be popping off why wouldn't the dragons be popping off out that volcano
+1:43:55 the first river thames frost fare was in 1608 and the last 1814.
+1:44:05 so in some ways it's like you know we're just coming out of this freeze over
+1:44:14 we got last time that this threw off the early colonizers i guess so who had
+1:44:21 expected climates in north america to be similar to that of europe however
+1:44:29 historians agree it was one of the coldest time periods in the last 1 000 years that's a long time
+1:44:36 to get the record of the coldest a thousand year period
+1:44:45 that's like saying man is going to be the coldest has been since the year 10 22. see
+1:44:53 that's helico a thousand years you're gonna break a record the largest drought
+1:45:01 of the past 800 years no water this hella ice
+1:45:11 so yeah this ice age seems to have quite a bit to do with the glaciations
+1:45:21 literal glaciers in america during this time of your migration man you walking around your cube in the ice
+1:45:30 man with your holy mountain of harmonics
+1:45:38 or harmonics have anything to do with this freezone
+1:45:46 uh you know they they bring up this greenland ice sheet a lot and you know we've seen you know this connectivity of greenland how we could
+1:45:54 pretty much walk the green lane in the 1500 maps i mean
+1:46:02 was grayling recently froze over is that like a tropical paradise as well like antarctica was
+1:46:12 is it real snow is it fake snow i mean what's going on what's going on in danville man
+1:46:20 con con so you know the say it was known as an
+1:46:29 orator you know the president knew how to speak man and his his brother apparently had a stutter they said so you know he had
+1:46:37 to do most of the speeches you know but really the prophet you know his brother you know what i'm saying would be really known as
+1:46:46 you know i guess the uh the hard bone you know i'm saying of the operation but they worked you know side by side
+1:46:54 here's a speech he gave to governor william harris so here goes his harris again
+1:47:04 oh yeah oh yeah i mean don't play with the legs now william henry harris principal chief of
+1:47:12 the choctaw are we talking president william harris
+1:47:19 senior
+1:47:36 there we go old typical new day car and it's crazy how they be naming themselves after these places of death
+1:47:45 you know what i'm saying where they put the profit down when they now they're gonna call themselves after typical now Sign in his name is typical
+1:47:52 this jabroni over here his name william takum say sherman he's named after tecumseh
+1:48:00 someone that he would be trying to kill he's named after only the only the parasite man
+1:48:09 is about this total takeover take over your name take your titles take your land cause he don't got any
+1:48:18 he don't got any by birth look at him he don't have anything by bert he's about complete takeover take your
+1:48:25 titles your name your inheritance
+1:48:37 so the comb say has a speech to this harris brother i wish you listen carefully
+1:48:46 as i do not think you understand what i so often have told you since the peace was made you have killed
+1:48:55 some of the shauna walls shywa knows the winnebagos
+1:49:06 delaware miami's have taken our lands
+1:49:15 we cannot long remain at peace if you persist in doing these things i mean the indians have resolved to unite to
+1:49:23 preserve their lands but you try to prevent this by taking tribes aside and advising them
+1:49:30 not to join the confederacy the khans the original confederates
+1:49:40 the united states has set us an example by forming a union of their fires we're going to get on the council of
+1:49:48 fires to og we do not complain why then should you complain if the indians do the same thing among their
+1:49:56 tribes you buy land from the village chiefs who have no right to sell if you continue to buy
+1:50:04 lands from these petty chiefs there will be trouble because they are petty
+1:50:12 chiefs they ain't no big time big dragons selling our land you buy them from the petty chiefs
+1:50:18 and i cannot foretell the consequences ain't no play playing to cooper
+1:50:26 the land belongs to all the indians that cannot be sold without the consent of all we intend to punish these village chiefs
+1:50:34 who have been false to us it is true i am shanna wall
+1:50:43 but i speak for all the indians wayan dalty's miami's delaware's kickapoo
+1:50:52 patawatomi's winnobago shana horis for the
+1:50:58 indians of the lakes and for those whose hunting grounds lie along the mississippi even down to the salt sea my
+1:51:09 forefathers were warriors their son is a warrior from them i take only my existence
+1:51:17 from my tribe i take nothing i am the maker of my own fortune
+1:51:27 oh could i but make the fortune of my red people as great as i conceive when i commune
+1:51:34 with the great spirit who rules the universe he's going directly to hawaii
+1:51:44 the voice within me communing with past ages tells me that once and not so long ago
+1:51:51 there were no there were no white men on this continent not so long ago
+1:51:59 oh but now they say oh well i'm part cherokee i'm part choctaw my descendants were such and such
+1:52:08 here they go taking titles finding a place to call
+1:52:16 it then belonged to the red men who were placed there by the great spirit to enjoy it
+1:52:25 wait they migrated from africa huh is that what he said oh you were placed here by a while
+1:52:35 both they and their children now are once happy people are miserable driven back by the white man Sign in
+1:52:42 who are never contented but always encroaching the way the only way to check this evil
+1:52:50 is for the red man the copper color naga cause red is copper to unite in claiming a common and
+1:53:00 equal right in the land as it was at first unite the tribes claim a common and
+1:53:07 equal right in the land as it was at first and shout and should
+1:53:16 be yet for it was the gift
+1:53:23 of the great spirit to us all we're talking inheritance man we talking inheritance
+1:53:32 and therefore the few cannot seed it away forever what sell a country why not sell the air the
+1:53:41 clouds the great sea as well as the earth sell everything then man you're gonna sell the country
+1:53:49 backward have the americans driven us from the sea and on towards the setting sun
+1:53:55 are we being forced like a
+1:54:03 like a galloping horse but now we will yield no further
+1:54:10 but here make our stand brother i wish you would take pity on the red people and do what i have
+1:54:18 requested the great spirit has inspired me and i speak nothing but the truth to you
+1:54:25 sound like moses talk let my people go
+1:54:34 sound like moshe talk sound like press to talk let my people go one thing about the preston
+1:54:42 is he on the front lines for his knockouts one thing about mo shay he on the front lines for his knockouts dowie front lines for his knackers
+1:54:51 joshua front lines for his nuggets to comb say front line for his nagas
+1:55:01 the great spirit has inspired me let's go
+1:55:11 and this is a continuation of you know part of that speech sell a country when i sell the air
+1:55:18 the clouds of great sea as we as well as the earth did not the great spirit make them all for the use of his children
+1:55:27 brother i was glad to hear what you told us you said that if we should could prove that the land was sold by people
+1:55:36 who had no right to sell it you would restore it i will prove i will prove
+1:55:46 that those who did sell did not own it did they have a deed a title no you say
+1:55:53 those proof someone owns lands those chiefs only spoke a claim and so you pretended to believe their claim
+1:56:00 only because you wanted to land but the many tribes with me would not
+1:56:08 agree with those claims they will never they have never had a title to sell and we agree this proves you could not buy
+1:56:17 it from them if the land is not giving back to us you will see when we return to our home from here how it will be
+1:56:25 settled it would be like this we shall have a great council
+1:56:32 at which all the tribes will be present we shall show to those who sold that they had no rights to claims they set up
+1:56:40 and we shall see what will be done to those chiefs who did sell the land to you is he lying
+1:56:49 what happened to those chiefs man i am not alone in this determination it
+1:56:56 is the determination of all the warriors and red people who listen to me brother i now wish you listen to me
+1:57:04 if you do not wipe out that treaty you talking about fort wayne man we talk about 30 million acres of land man
+1:57:13 if you don't wipe out that treaty if you don't cut it out man it will sing that you wish to kill all Sign in
+1:57:20 the chiefs who sold the land i tell you he ain't playing
+1:57:27 nana right i tell you so because i'm authorized by all tribes to do so
+1:57:37 damn if you don't give up this land back if you don't get his land back
+1:57:44 every chief that you did business with is gonna die and i'm authorized to do so
+1:57:53 i am the head of them all whoa what's the comb say talking about right
+1:58:03 we just got the israel indian connection get the last drop
+1:58:10 we're talking israel right we're talking press the flow
+1:58:20 he's letting them know i am the kind
+1:58:27 just like genghis khan went up against his own brother
+1:58:34 his own unc his own uncle the president that we so are these brothers
+1:58:43 so are these moors going at the head performing confederacies and treaties on
+1:58:52 the head because he is the head this is why i push my ties like look man we don't got no monarch we don't got no
+1:59:00 cage we ain't got no head you ain't gonna be ahead of us you always want to be out of everything and clearly that's where they they
+1:59:08 differ you see he's the head based on appointment of the great spirit right he's ahead
+1:59:16 based on appointment of the hierarchy of the tribes they have order
+1:59:23 pushing them they wanted a new order a new world all my warriors will meet together
+1:59:31 with me in two or three moons from now then i will call for those chiefs who sold you this land and we shall know
+1:59:38 what to do with them if you do not restore the land you will
+1:59:45 have hand you will have had a hand in killing them
+1:59:58 heavy words from tech heavy words from tech
+2:00:07 to comb say travel solved to recruit more allies first he met with harrison who reported that the combs they wished everything to
+2:00:15 remain in his present situation to his return our settlements not
+2:00:22 to progress further although tecumseh continually propose peace and refrain from attacking white settlements
+2:00:30 harrison spies reported that tecumseh's followers were preparing for war with tacomse away
+2:00:40 meeting with other native leaders trying to trap him up harrison decided to take advantage his absence harrison noted affords the most
+2:00:49 favorable opportunity for breaking up his confederacy now we got before that they acted like it
+2:00:56 was uh uh the prophet's fault that he you know he he egged them on with all these shows
+2:01:04 of power and all this witchcraft and all this stuff in reality they saw an opportunity and they took it
+2:01:16 to break up his confederacy his tribe november 1811 harrison's army marched the prophets
+2:01:24 down the headquarters of the confederate confederacy although native warriors launched a surprise attack as harrison's troops up approached the
+2:01:34 soldiers fall back successfully and they burned the town surprise attack well apparently
+2:01:41 the prophet ten scott tower he knew they was coming so all this oh he egged us son you know Sign in
+2:01:49 he he uh he provoked this whole thing
+2:01:57 nah he was already looking at the favorable opportunity for breaking up his confederacy
+2:02:06 he was ready and did the best he could but he fell
+2:02:16 what the comb say came back he concluded that any chance for peace with the white settlers had vanished uh
+2:02:23 it was all the way out with his remaining followers he set out
+2:02:32 for upper canada so he went from indiana shot up north right upper canada
+2:02:40 he planned to meet you know he wanted more allies right he needed the british officers and negotiating alliance against the
+2:02:48 americans by continuing to expand onto their lands repeatedly revising treaty boundaries and finally by attacking them outright
+2:02:56 white americans had driven the native confederacy to ally with the british so they were driven to make this alliance
+2:03:05 this was the last you know last ditch effort man and even that wasn't enough
+2:03:18 even though you know they changed the image of these indigenous nagas you know
+2:03:26 i like this picture cause you can see how shook harrison and then were right
+2:03:34 how shook they were coming up against big tech because anyone who don't give a damn no
+2:03:42 mo who truly don't give a no more who has no fear
+2:03:51 it's the worst possible outcome for the hijack when you don't fear them at all you know what i'm saying well they don't have that fear
+2:03:59 factor they know it's going to be a problem i want the present boundary line to
+2:04:08 continue should you cross it i assure you it will be productive of bad consequences
+2:04:16 we're just talking about the big army tech man and you know
+2:04:26 you know you get different you know we're piecing it together so we're getting different versions of these speeches and you know let's see you know
+2:04:35 hearing what different perspectives had to say about the uniting of these tribes
+2:04:58 yeah they don't they don't look like they were provoked it looked like they almost set it up you know
+2:05:05 they knew where he was going they waited till he left he had to go to try to drive him up and if he had it all to do again he
+2:05:14 probably would have stayed right there in province prophet's town just popped off you already know
+2:05:21 he wouldn't have left his bro they say the comb say means shooting
+2:05:29 star or common or meteor and the media is the
+2:05:35 presta and the presta is the dragon
+2:05:53 who is the father of ushi yupa happy birth who is the sister of push
+2:06:01 my taha over here it says you know she's the daughter of the sun mythical that's all
+2:06:10 they give us in the moon mythical you know another link says that she's a daughter of father choctaw and mother
+2:06:17 choctaw born in 1760 of the choctaw people
+2:06:29 to people at the time the lands were claimed by france right you got the treaty of paris
+2:06:38 calling this choctaw land new france but it would become u.s territory Sign in
+2:06:44 with the louisiana purchase which only took place because of all these trees
+2:07:08 born 1751 all right so here's his 1760 here's his 1751 a new france or choctaw
+2:07:15 territory here it costs her father in key choctaw
+2:07:23 and he was 21 and her mother was ish ishkey so that's like father one mother same
+2:07:30 thing says they don't really know their names because they don't have the records to say but she married james garland
+2:07:39 you know we got on garlands last time you know i mean really big
+2:07:46 and fighting the nagas in the war of 1812.
+2:07:52 it's all coming back to 1812 to come says wars so garland was fighting against the combs right
+2:07:59 fighting against the shimano fighting against the mexicans fighting against the utah judah
+2:08:08 she's married to this hijacked or she's married to james garner and john garner's the son of james god
+2:08:16 got it okay we're just putting this war together on both sides man seeing who's who
+2:08:26 i know you see inky you're like inky inky like you know
+2:08:34 like sumerian talk inky i mean is it spelled i-n-k-i but an interesting correlation
+2:08:41 she married james garland in 1777 in new france they were the parents of two sons she died at 42.
+2:08:58 inky all right father inky and choctaw so inky is
+2:09:07 father it's a title so even in samaria talk enki
+2:09:14 is father husband of mother choctaw
+2:09:21 father of not home teemo choctaw and push mata
+2:09:30 talking father talk to her mother talk to inky and ishkey right okay in key
+2:09:38 is the usual choctaw word for father other options are on key
+2:09:57 is not spelled or pronounced with the like choctaw would really be cocktail
+2:10:09 yeah man would be
+2:10:32 which was a major area of connection for not just a choctaw but all the cherokee
+2:10:41 all the tries man all these indianapolis is the capital of the indian city but not at this point over here
+2:10:50 you see how it was hijacked into their harmonic mountain muhammad and
+2:11:14 were choctaw board in the old choctaw lands literally around 1740 these lands passed between spain and
+2:11:22 france during the 18th century before coming into the united states possession
+2:11:30 in the 19th century eventually becoming parts of the u.s states of mississippi in alabama
+2:11:38 oral tradition that they were killed during a creek raid my night is so this beef between the choctaw and the creek
+2:11:45 is an ancient beef and as it go back as ancient as like the biblical tribes are going back and forth like israel and
+2:11:53 moab is going back a long ways and you know it seems like these type of tribal beasts
+2:12:02 you know are paralleling you know a lot of these biblical tribal beasts right so we're talking about the migration of
+2:12:08 ishmael god on their village 1770 so you know push
+2:12:17 must have hated the creeks man because according to the oral tradition his parents were killed by the creeks right
+2:12:25 so he's not going to try but what the colts say especially when the the comb says fighting alongside of the creeks and the Sign in creeks
+2:12:33 killed his parents so we're getting an understanding of the emotion on both sides
+2:12:42 due to their deaths occurring well before written records were kept in that society their names were unknown
+2:12:48 also choctaw moors for the aloof
+2:12:58 we just dealt with the more indian school and now we know we got a choctaw more connection right we already knew
+2:13:05 that though we already knew but the choctaw morse
+2:13:14 held that the names of the dead were no longer spoken and thus pushed my taha when ass would state he had no parents
+2:13:22 when pressed about his early years he would often tell the ruling tale the following tale push my taha
+2:13:32 never had a father nor a mother a little cloud once seen in the northern sky it came before a running a rushing wind and
+2:13:40 covered the talk talk country with darkness out of it flew the angry fire the angry fire it struck a large oak
+2:13:49 and scattered its limbs and its trunk all along the ground and from that spot sprung forth a warrior fully armed for
+2:13:57 war and that man was pushed spoken by push mata in response to john calhoun secretary of
+2:14:06 war 1824 yeah
+2:14:17 inky and we got a piece of this before out this indiana university
+2:14:25 to come say and push mata you know they're going back and forth you know we read some of the comments say speech to
+2:14:34 harrison you know the easter bro is here but they they pretty much just skip over all the kumsay speech and go
+2:14:42 right into the push my to her speech but you know you know the author's gonna tell their
+2:14:50 side of things but with his belly flopping in it
+2:15:00 on page five tecumseh was classed by many of his contemporaries as the most powerful
+2:15:08 debater of his generation and this was saying much for it was during the day of clay calhoun and webster so we just got
+2:15:16 his uh or at least push his response to cow home you see all these characters coming to life here realizing the fuller
+2:15:24 full power of his oratory the quorum say surmise if he could get to speak to the choctaw people and
+2:15:31 the general counsel they would not be able to resist his magnetic eloquence
+2:15:42 he said just put me before your people let me talk to him so the council was assembled and to come say with his
+2:15:48 suite of dirty warriors bedecked in hannaflee of
+2:15:55 panoply of paint and feathers filled in before the council fire to deliver his address we must bear in mind that that
+2:16:03 shawnee spoke an entirely different language from the choctaw and chickatal chickasaw the shinies belonging to the algonquin
+2:16:12 stock got it got it while the choco saw chickasaw were of the muskogee in stock and spoke muskogen
+2:16:20 dialect therefore it was necessary for each speech to be translated by an interpreter
+2:16:27 so all might understand the great shawnee chief was thoroughly
+2:16:33 familiar with past relations between all indian tribes and the whites and he began by recounting all the wrongs
+2:16:40 perpetrated on the indians by the pale face assisted landing of columbus he related how the white man had beguiled
+2:16:48 the indians along the atlantic coast to parts with their lands for a few trifling beads and little fire water
+2:16:56 leaving them beggars vagabonds peons and strangers Sign in
+2:17:04 in their own lands to be scored and despised by their pale-faced neighbors he told how the shawnees had
+2:17:11 and other northern tribes were being stripped of their patrimony he laid down the principle that the great spirit had given the western
+2:17:19 hemisphere to all red people in common in that no particular tribe and anything more than the right of
+2:17:28 possession to the lands and he lands and therefore asserted any relinquishment of title by one tribe
+2:17:35 to be null and void because many of the owners had not joined the transfer
+2:17:43 these wrongs he declared have been made possible by ingenuity of the whites
+2:17:49 and attacking only one tribe at a time so they didn't track attack everybody because then they have
+2:17:57 a unity a unified tribal indian front coming at them but they do one at a time
+2:18:06 they can get one treaty at a time but if all indians would join and combine their forces in one attack
+2:18:15 at one time the white man could be driven back over the mountains where he came
+2:18:26 then the golden opportunity was now at hand to join hands with the british and scourge from their revered hunting grounds eternal
+2:18:34 eternally the hated pelface he closed his eloquent address with a
+2:18:41 stirring appeal to the patriotism of the choctaw
+2:18:49 and chickasaw asking if they would await complete submission or would they not join hands and fight beside the
+2:18:58 shawnees and other tribes rather than submit
+2:19:08 peaceful slavery or dangerous freedom you're gonna fight with us or you're gonna
+2:19:17 completely submit man cause that's what's going to happen eventually to clemson's purpose had been fully accomplished
+2:19:24 his magnetic words seem to arouse every vindictive sentiment within the souls of the chalk
+2:19:33 star choctaw and chickasaw wars so they was filling them at first their savage enthusiasm had been stirred
+2:19:40 to white heat when push mata calmly stroked before the council fired and begin his wonderful reply to come
+2:19:49 say speech and that's what he picked up last time you know i mean he's he's just gonna say
+2:19:56 hey man how you gonna bring us peaceful people to war we don't have no beef with the whites
+2:20:10 he says oh man this this shiny orator has portrayed in vivid picture the wrongs inflicted on his
+2:20:18 and other tribes by the ravishes of the pale face the candor and fervor of his eloquent appeal breathe
+2:20:25 breath or breathe the conviction of truth and sincerity and as kindred tribes naturally we we sympathize with the
+2:20:34 misfortunes of his people oh we feel you man we feel you brother but then he's gonna say i'll see you on the battlefield i'm fighting with the
+2:20:42 whites but we're kindred tribes which means we are family this is a family talk we have a man
+2:20:51 we can you know address the shortcomings of our nation and we can address the shortcomings of your
+2:21:00 nation especially when it led to the downfall of all of us naturally we sympathize with the
+2:21:09 misfortunes of his people i do not come before you in any just disputation either for or against these charges
+2:21:15 so i'm not really here to even argue you know if they've done good to you or not but it's my purpose to contradict
+2:21:25 it is not my purpose to contradict any of these allegations against the one i'm not even gonna contradict it you know what Sign in i'm just gonna say
+2:21:34 we're friends we have a tree but neither am i here to indulge in any indiscreet denunciation of him
+2:21:42 which might bring down upon my people unnecessary difficulty and embarrassment because we made treaties
+2:21:50 because we made treaties so i'm not here to go against your allegations of the white man but i'm damn sure not here
+2:21:58 you know uh fighting because i don't want my people at harm you know i don't want my people
+2:22:05 embarrassed
+2:22:20 war with some alien hoes seeking the destruction of the choctaw chickasaw my fellow tribesmen nah
+2:22:27 none of these are the enemy we will be called on to me nope they're not my enemy they're my
+2:22:34 friend if we take up arms against these whites we must of necessity meet and deadly
+2:22:41 combat our daily neighbors and associates in this part of the country near our homes we don't want no smoke
+2:22:50 how about now choctaw how about now
+2:22:58 chickasaw how about now delaware how about now miami how about now
+2:23:06 i don't think you had a choice well i guess slavery is a choice but if you wanted freedom there was no
+2:23:14 choice but to fight with the comms say man if the comb says words be true and we doubt them not then the shawnee's
+2:23:22 experience with the whites has not been the same as that of the choctaw these white americans by our skins our
+2:23:31 corner cotton our surplus we eating over here we're eating we got guns and tools man they they hook
+2:23:40 us up man we in the house we house now we house now
+2:23:47 it is true we have befriended them but who would deny that we have been abundantly reciprocated
+2:23:56 they have given us cotton gin simply which simplify the cleaning and cell of our cotton i mean come on okay
+2:24:05 i can't even do this now but just know that the choctaw chickasaw delegation
+2:24:12 who has ever gone to saint stephen's right this is esteban manager esteban is
+2:24:20 venerated as saint as the bond saint stephen because he let them right through how we could
+2:24:28 with his uh turn code endings he was murdered
+2:24:37 by the nagas that said uh nah man you you can't have you can't steal our women you can't steal our turf courses
+2:24:46 you can't bring us no more decorations and weapons of death so they called him the first martyr
+2:24:53 christian martyr in america black ass esteban saint stephen
+2:25:01 black stephen is venerated as saint stephen is esther by nico
+2:25:08 who was on the same side as these choctaw moors
+2:25:17 you seen the picture as you see in the picture so it marked in inmarked contrast with the experience of the shawnees it would
+2:25:25 be seen that the whites and indians in this section are living on friendly and mutual beneficial
+2:25:33 terms forget not old choctaw and chickasaw that we are bound that we are bound we
+2:25:42 are bound in peace treaties of peace and fresh
+2:25:49 we are bound in peace to the great white father at washington
+2:25:57 george washington is called the great white father my knight by the choctaw by a sacred tree Sign in
+2:26:06 and the father has never violated that treaty and the choctaws have never yet driven to the necessity of taking
+2:26:16 up the tomahawk against him and his children you know our father this white father
+2:26:24 we trust him we don't want to raise a tomahawk against we have no such calls that choctaw and
+2:26:34 chickasaw have no such cause either real or imaginary but rather it is a question of carrying
+2:26:41 on that record of fightality and justice for which our forefathers ever probably stood in doing that which is best
+2:26:49 calculated to promote the welfare of our own people yeah
+2:26:56 my fellow tribes man we are just people we don't just take up the war path without a just cause and honest purpose
+2:27:03 so these people being over here slaughtering and stealing your land it's not a just cause to come sail here
+2:27:10 shaking his head damn damn damn the great white father in
+2:27:16 washington damn damn that sacred treaty and the great spirit will punish those
+2:27:23 for breaking their word so because you made a treaty with the devil you can't break that because the great spirit will punish y'all so
+2:27:31 here's the fear and then later he says anybody that wants to fight with the combs say you're gonna be killed
+2:27:40 anybody who wants to fight for freedom you're gonna die yeah man
+2:27:48 we're on mutually beneficial terms we are living friendly with these whites
+2:27:58 we are peaceful people let's go
+2:28:09 let go so this is what's going on man this is what this migration is it's really hidden for
+2:28:16 this migration you know had the protection of push my taha the choctaw the chickasaw
+2:28:23 the delaware all these treaties were in favor of this migration this glaciation
+2:28:35 i don't know if they were in favor of the glaciation but they sure were in a little ice age
+2:28:56 they have profits for themselves looking out for themselves not for all black
+2:29:07 wanted peop part in this confederacy with the hijack is not protected under these treaties at all
+2:29:31 what about now y'all wanna fight now you still trust the great white father
+2:29:40 washington he's still good to you washington
+2:29:48 is the washington oh boy it's getting too good to us man
+2:29:55 the great wife father the great white father in washington is the watch to talk
+2:30:03 it's a more and more war dawg we're making our way to this dismount remember my naga i mean you might be
+2:30:11 asking how how these knights get into this man
+2:30:18 29 verse 8 and it shall be as when a hungry man
+2:30:25 dreams and behold he eats but he awakes and his soul is empty
+2:30:32 or as when a thirsty man dreams and behold he drinks but he awakes and behold he is faint
+2:30:40 and his soul has appetite so shalt the multitude of all the nations be
+2:30:46 that fight against mount zion the treaties the confederacies the
+2:30:56 multitude of nations that fight against you
+2:31:09 stupefy yourselves and be stupid blind yourselves and be blind you that Sign in
+2:31:17 are drunken but not with wine that staggered but not with strong drink
+2:31:30 how do we get like this how do we get drunken how do we get blind and stupid how do we
+2:31:38 start staggering making these decisions choosing down not using up
+2:31:55 for hawaii's poured out upon you the spirit of deep slave
+2:32:04 nazis couldn't choose up if they wanted to man that's why i don't blame nobody that's why i can't point those figures at tribes that's looking out for
+2:32:11 themselves man we were looking out for ourselves first man but we were looking out for ourselves we started you know looking out for these other
+2:32:19 powers before ourselves man her wife put us in a deep sleep
+2:32:28 put brother against brother it's not their fault it's our own fault
+2:32:38 i ain't mad at nobody i got no grudge against nobody man to this day i got folks that really done me wrong
+2:32:47 but it's my fault you know what i mean you got to take responsibility we got to
+2:32:53 take responsibility a while has put us in a deep sleep because of our
+2:33:02 in how you say uh iniquity right or out of coldness has closed
+2:33:10 your eyes which is how you got blind and why close your eyes poured out upon you
+2:33:19 the ruach of sleep how does it say in this other translation here
+2:33:28 for hashem has poured out upon you the ruach tardy
+2:33:43 and has closure in naeem or your eyes namely that of your navy
+2:33:52 and your heads your seers as he covered wow
+2:34:01 so we got a rule antarctica spirit of deep sleep and it led us to all this treaty business that led us to all this infighting
+2:34:10 we had to the three fires canceled we had the council popping up
+2:34:18 but because of this ruach tardy ma nakas couldn't agree nagas couldn't tribe up
+2:34:27 we're in a deep sleep and we're just not coming out of it we're just now returning to seekawa and our priest khan
+2:34:36 oppressor to come tremble into hawaii in the end of days
+2:34:44 the three fires canceled traditionally we are known as the nesh nabek man
+2:34:51 man sent down from above that's profit talk right a confederation nation confederate
+2:34:58 nation comprising of the ojibwe order by the wad me pata what told me
+2:35:06 hello to the fam that linked the pot that was told me with you know the whole entire um concoct key
+2:35:13 region man popping off so you have the oj boi the otherwise
+2:35:20 me which is directly connected with the concocky our confederacy is referred to as the
+2:35:28 three fires council recognizing that each tribe functioned as brethren to serve the alliance as a whole the ojibwe
+2:35:35 our eldest kinsmen were first in igniting the flames of counsel they are the keepers of the medicine
+2:35:44 and faith
+2:35:45 [Music]
+2:35:46 kind of like the levites you know what i'm saying entrusted with the sacred scrolls and teachings of our ancient Sign in
+2:35:55 middleweight middleweight lodge the audewar were second in to build a
+2:36:03 fire as one people they are the keepers of the trade responsible for providing food and goods to the nation
+2:36:11 in the past they commissioned and conducted large hunting trading expeditions that created inter tribal
+2:36:19 and later european alliances devoted to the council and their duty to the people they were fierce warriors and protectors
+2:36:28 of the vast trade that were controlled by the national bank and apothem told me we are the youngest brother and last to
+2:36:37 build our own fire the translation of our name refers to our duty to the council keepers of the fire
+2:36:46 patawatomi are responsible for protecting and nurturing the nest nabec council fire
+2:36:53 for it is at the root of our culture and defining to us as a people still today we are called upon to
+2:37:01 rekindle the flames of our past lighting the path to our future as national bay
+2:37:09 naga will you like a fire will you rekindle the fire will you keep the flames burning
+2:37:20 will our people remember their duty
+2:37:23 [Music]
+2:37:25 as keepers of the fire keeping that fire burden means you keep that fight going
+2:37:35 [Music]
+2:37:38 so mainly you know you had this uh ah what is it wah
+2:37:50 and you can read more about these keepers or maintainers of the five i'll leave these links for you check
+2:37:59 them out man dig on it man cause you know they were joining together man these one why young dots algonquins niss
+2:38:08 nipissing sucks mescawaki know tecumseh had his own confederacy
+2:38:18 and the mongol history will be called the kane right the kane is the confederacy
+2:38:26 priest to the potter one told me shared this suffering faith man
+2:38:31 [Music]
+2:38:32 you know this here you know another one to dig on a little backstory of the papa told me
+2:38:48 first europeans to establish friendly relations with the plateau tommy or people of the small prairie where jesuit
+2:38:55 black robes right missionaries 16 4 for the next 120 years these jesus baptized their children offered mass
+2:39:04 anointed their sick bestowed extreme function upon a dime 60 years after the black robes
+2:39:13 remember that uh cobra drop man that dragon drop talking about these black robe hijacks man it's the same thing
+2:39:23 ceased missionary work and left the party with tommy a baptist minister from fort wayne here comes the wayne treaty
+2:39:30 met with chief meno meanie and his people many were even hostile to this version
+2:39:39 of christianity so he's a catholic coming out here they say well that's strange which seemed at odds with the way they
+2:39:48 understood the means of salvation elders among them still told stories of the almost mythical black robes
+2:39:56 oh yeah you got to dig on this protestantism catholicism and these black robes and how that differed
+2:40:04 you know and i mean you know all of it led to a trail of death
+2:40:12 the book trail of death letters of benjamin marie petite includes correspondence from kolkata
+2:40:20 including this petition he stated an american minister
+2:40:27 was to draw us to his religions but neither i nor any of my village wish to send our children to his school Sign in
+2:40:36 nah cause they gonna come back weak not being able to fend for themselves think
+2:40:43 tribally no culture nor to his meetings we have preserved the way
+2:40:49 of prayer taught our ancestors by the black robe who used to be at saint joseph
+2:40:58 yeah these black robes left a trail of death and for the dismount you know make sure you
+2:41:05 get some drop on this benjamin as well great place to pick up next time you know going even deeper on this path
+2:41:13 that will tell me because you know again they are directly connected with this concoct key region
+2:41:21 [Music]
+2:41:23 the pata told me teach their children about this seven grandfather teachings of wisdom respect
+2:41:30 love honesty humility bravery and truth towards each other and all creation each one
+2:41:37 which teaches them the equality and importance of their fellow tribesmen and respect for all nature's creations
+2:41:46 the importance of patience and listening as it follows the water spiders journey to retrieve fire
+2:41:53 for the other animals to survive the cold as an important part of the cold states
+2:42:02 confederacy patawatomi warriors took part in the kum says war they rock with tech right
+2:42:11 war of 1812 and pure's war purest war is another one to dig on all this is during 1812 man we gotta
+2:42:20 go within 1812 to these separate wars all one ward oh their alliances switched repeatedly between great britain and united states
+2:42:29 as power religions shifted between the nations and they calculated effects on their trade and land interest
+2:42:38 at the time of the war in 1812 a band of patawatomi inhabited the area near fort
+2:42:45 dearborn where chicago developed all right so these patawatomies were originally kicking it
+2:42:52 in chicago led by the chief blackbeard blackbird right now you got the chicago blackhawks
+2:43:01 right damn so the blackhawks is named after really this chief black bird man
+2:43:09 and nuska told me a force about 500 warriors attacked the u.s evacuation column leaving fort dearborn
+2:43:17 they killed most of the civilians and 54 of the captain's forced and wounded many others
+2:43:23 [Music]
+2:43:24 george ronan the first to graduate of west point to be killed first graduate of west point to be
+2:43:31 killed in combat died in ambush the incident is referred to as the four
+2:43:38 dearborn massacre patawatomi chief named mok topoki or black pheasant
+2:43:46 canceled his fellow wars against the attack later he saved some of the civilian captives who were being ransomed by the path to
+2:43:54 atonement come on man yeah in the united states treaty period
+2:44:02 apatow to atomic history began with the treaty of pearce 18 or 1783
+2:44:09 with so-called entity revolutionary war i don't think so it looked like it was all happening
+2:44:16 hepato the patawatomi had a decentralized society with several main divisions based on geographic locations milwaukee
+2:44:24 wisconsin area detroit or haran river st joseph river and the concoction
+2:44:33 river and we got you know briefly yeah you know a lot of these tributaries and stuff have been altered Sign in
+2:44:42 you know these damn dams man damned up the place it's not what it used to be tippecanoe wabash river illinois river
+2:44:51 lake pure del des plaines fox rivers all inhabited by the potawatomi
+2:45:00 it's concocted seems to hold a lot of the key and this is what the kunsan is fighting for man
+2:45:08 the patawatomi is holding down the concoct key departed with tommy is holding up the
+2:45:16 concoction
+2:45:29 you know it's right there near morocco right so it got moored up you know what i'm saying so
+2:45:37 how are they not the direct beneficiaries of all the wars of all the death of all the treaties i mean how are they not
+2:45:46 benefiting has their peacefully migrated into your lands man
+2:45:53 they said about ten thousand people were part of this ben ishmael man you might as well triple it man
+2:46:00 and when the comb say only has 500 nagas going against five thousand imagine if the trials of ishmael was by his side
+2:46:09 add another ten thousand just add another five thousand to the cumulative army and you got victory man that's all
+2:46:16 it would take that's all it would have taken that's it
+2:46:34 damn dams man
+2:46:47 i know we dug a little bit on the damn dams in the concocted torrance
+2:47:03 what was it called the grand rapids dam or something
+2:47:10 [Music]
+2:47:19 the grand rapids damn my night for the dismount was a damn located on the wabash river
+2:47:30 got my here's the wabash river okay they damned up the place right probably around this typical new situation right
+2:47:39 because the wabash went right through prophet's town and tippecanoe right through the harmonic mount
+2:47:48 but they dabbed up the place right hmm
+2:47:56 where's this holy amount of harmonics today is it under the damn damn
+2:48:06 is it under the damn damn that damned up the wabash river on the state line between wabash county and knox county oh
+2:48:14 u.s states of illinois in indiana oh the damn dam was built in the late 1890s
+2:48:23 by the army corps of engineers the us army dams up the place to improve navigation
+2:48:31 on the wabash river the dam is located near mount caremail mount carr man
+2:48:39 which was also called in the script a holy mountain and look to the bro 9 spiral is also on
+2:48:46 mount carmel and utah same mountain range you know what's going on man but
+2:48:55 it's called a holy mountain and we're just talking the holy mountains of harmonics
+2:49:01 [Music]
+2:49:03 elijah sent that dragon fire on the false prophets of baal right there
+2:49:10 here's sir let go yeah man
+2:49:19 [Music]
+2:49:22 you know get these links prior to 1852 the grand key marsh was the largest wetland in the area
+2:49:29 500 acres man like we got before 500 acres turned into 30 000 acres 500 000 acres
+2:49:39 turn into thirty thousand now they want restoration of the wetlands you just destroyed four hundred and Sign in
+2:49:48 seventy thousand acres of wetlands just get that through your headphone i'm
+2:49:55 talking about the amaricon holocaust copper color race foul here
+2:50:01 [Music]
+2:50:03 now applied to the descendants of europeans hijack city parasites take the tiles of the copper color
+2:50:12 redmond redma redma rema ramani
+2:50:22 oh yeah we just talking to pomegranate knocks man yeah man
+2:50:31 talking new beginnings yeah now they want to hijack up the
+2:50:42 place man we know we talking pomegranate knocks but you see what they do to our legs you see what they do to our ladies right
+2:50:51 you see what they do to the lakes in real time get out of here man hijack city
+2:50:59 i gotta subscribe to you to get pomegranate job yeah we know what it is man it's all
+2:51:07 good we already got it the
+2:51:17 hebrew pomegranate we already got it the hebrew for both pomegranate and grenade is the red mine
+2:51:26 and we're just talking about the red mine copper cutter races found here
+2:51:37 now they want to restore the marshes
+2:51:48 restore but what's under these waters these damn dams man have sunken naga cities
+2:51:58 it's now about sports attractions man
+2:52:03 [Music]
+2:52:04 they popping off man tourism what have they done
+2:52:13 to the indigenous lands look at a man looking like straight up hijack city
+2:52:21 look at him man just look at him man this ain't normal y'all this ain't normal to look this ugly man you know
+2:52:30 what i'm saying this ain't normal for people look at this guy look at that this ain't normal to have this many ugly people in one photo man
+2:52:38 i'm just trying to tell you man you talking parasites man all right i'm just keeping it real pop the watermelon indian seeded their
+2:52:45 land to the u.s government in the treaty of the camp typical new this is well after the death of the combs said
+2:52:54 they ended up giving they landed and they left the concocted valley
+2:53:08 and here comes ishmael 1905 all right 1800s they left the valley ishmael migrates
+2:53:16 here they go benefiting off the destruction of our people ain't that some
+2:53:25 recon the concoction concocted torah all right it was a big flood going back 19 000 years
+2:53:34 they're bringing in the ice sheets we're talking glaciation i mean maybe it's all one thing point of origin of the flood of lake
+2:53:44 chicago landscape of chicago still shows the effect of the tour particularly at the concocting
+2:53:52 river state park 4 000 acres primarily in concoction
+2:54:09 they just got a hypothesis about floods man they really don't know you know i mean they don't have no conclusion it's just a hypothesis before
+2:54:18 the tour in the valley of the kankakee river near the city of concoction noise was neither deep nor broad Sign in
+2:54:25 it was a wide plane of marseilles marseilles drift with a small river the early
+2:54:32 outflow spread across the plane at his highest level the torrent found shadows in the menuka ridge
+2:54:39 followed across the ridge to the drift plane in the west
+2:54:44 [Music]
+2:54:46 he's talking concoctee and this is a nice 28-page document you
+2:54:53 can dig on and get further drop on the concoct key yesterday at the day and uh like i said you want to get your
+2:55:01 geological drop on and really see this beautiful wetland you used to have so much life so much
+2:55:08 wild life yeah i mean when they take out 400 000 acres of
+2:55:17 wetlands how much life did they kill
+2:55:20 [Music]
+2:55:26 you talking about the grandchild
+2:55:36 what does this wetland they call it what is this river what is this water got to do with the grand cars
+2:55:44 it's a 93 page document digging on it so those are great places to dig on when you want to go deeper we're talking
+2:55:52 concoct and even in the hindu flow you know they got this con car connection
+2:56:02 some type of concol river torrent going on as well right commemorative site for the nag
+2:56:12 the nagas is always connected with the kankka what's it got to do with the concoction
+2:56:21 can't make this stuff up what's it got to do with the ganja
+2:56:29 these concocted towns vanish with harley trace so yeah with that changing of the waterways
+2:56:38 goes more disappearing of naga towns like the ghost towns in america's west
+2:56:46 lost towns have vanished leaving hardly a trace you know dig on these noggin lands that
+2:56:56 went up missing man with these damn dams like the great uh grand rapids damn right
+2:57:09 damn damned nothing but damns number damning up the place man for the
+2:57:16 dismount we'll get it here you know we just got about this benjamin pratt he has his documentation on his plateau tommy
+2:57:24 catholic missionary at the twin lakes served from 1837 to 1838
+2:57:30 [Music]
+2:57:32 all right train as a lawyer okay traveled to new york with a group led by bishop simon bruce
+2:57:40 first bishop of the catholic diagnosis dionysius of vincennes vincennes
+2:57:47 petite was seen to vincennes sent to vincennes indiana where bishop brute ordained him as a roman catholic priest
+2:57:55 so then what he comes on over here well he's already over here father petite was known for his
+2:58:04 compassion towards the patomi parachute parishioners joined them on their forced march to the
+2:58:12 new reservation lands oh they loved him right he was just there they're a private
+2:58:21 priest right so you don't have your khan no more now you need their father petite they kill your cards
+2:58:28 and give you a petite father kill the strong khan give you a petite fire
+2:58:35 but tommy trailer death martin in honor of father petite at saint philip duchess duchene's part in lynn county
+2:58:44 kansas dedicated september 28 2003 his experience and observations of his missionary work Sign in
+2:58:52 man hijack city man super missionary huh yeah
+2:59:00 so you got it something happened man
+2:59:06 and it appears to be a worldwide famine worldwide drought worldwide
+2:59:16 ice age all around this time of european contact treaty on treaty
+2:59:24 more on more war whatever the cause the effects were
+2:59:35 pronounced we don't know yeah you do yeah you do even in china it was feeling this
+2:59:43 then as now the most populous county in the world the ming dynasty fell in 1644 undermined
+2:59:50 by among other things erratic harvest in europe rivers and lakes harbors froze they had frost fears because it was so
+2:59:58 cold just to know
+3:00:07 that this climate change when they came invading let you know that hawaii exists man that things changed drastically when the
+3:00:16 hijack you know went around went about our destruction you know this parasite went around
+3:00:24 spreading pestilence it caused amma to show her displeasure the earth to show
+3:00:33 [Music]
+3:00:36 the pain and the mourning of the bloodshed of the righteous ones of the treasured ones
+3:00:42 [Music]
+3:00:44 that they've cut off from being a nation hurricanes everything they feeling it
+3:00:51 all so many people died of disease in the americas after the arrival of columbus
+3:01:01 56 million according to the latest research what 56 million nuggets die
+3:01:10 because of disease or because of the more and more war
+3:01:17 or is it all the same thing little ice age was a cold period that
+3:01:26 stretched from the 16th to the mid 19th century
+3:01:35 you know dig on the charts man i mean just see that it's off the charts it's off the chain and how could it be correlated and not correlating at the same damn
+3:01:43 time floods famine
+3:01:52 you got floods and you got drought at the same that time it's crazy you got heat and you got cold at the same time
+3:02:09 again these years 1300 to 1850 right during ishmael's migration right
+3:02:17 during columbus in there right during the time they dropping you off off the slave boat right
+3:02:25 all right during the time of the shikimawa shikamaga shikamaga war
+3:02:32 the comb says war pack eyes expanded far south into the atlantic making shipping
+3:02:39 to iceland and greenland impossible for butts on it
+3:03:00 get the links in the drop drop chatter chat to chat chatter like i said you got these bronies trying to tell you
+3:03:07 something man about this ice age for the dismount let's get it press the ada 89 coming in high allow y
+3:03:15 drop nation we way up way up
+3:03:24 what are we talking about man let's go yes hello everyone my name is Sign in
+3:03:33 i help support nasa's office of stem engagement at the gutter space studies in new york city and i just want to quickly share with
+3:03:41 you a few resources for further exploration relating to pictures so i posted some links in the chat related to
+3:03:49 these resources first i want to share with you about the global ice viewer and images of change and then also a very
+3:03:58 cool animation that is called nasa climate change the right sample of ice age glaciers
+3:04:06 so the first one globalized viewer is an interactive tool that lets you access these visuals to learn
+3:04:14 about how climate change has affected glaciers the eyes and continental ice sheets worldwide it also lets you learn about the
+3:04:23 satellites and the instruments that look at this the next one is images of change so this
+3:04:32 is a gallery that features images where you can say when you can see very very dramatic changes some of them are related to
+3:04:41 climate change some are not uh the one that i'm showing right now on this screen is um the hellham glacier
+3:04:50 but there are many other images that you can access and you can see the before and after and the dates that the images were taken
+3:04:58 so a pretty cool website that i recommend for you to explore and the next one is and you see all this
+3:05:06 melting and greenland and all this stuff man i don't think greenland had ice before this little i say he's my noggin
+3:05:13 let's go that lets you kind of turn back
+3:05:22 122 000 years and kind of like place a camera above the north and the south poles and see how
+3:05:31 these massive sheets of eyes thickened and thinned over time so something that may be
+3:05:38 interesting to you to learn more about the pictures and how they changed and that's it for me thank you
+3:05:50 great thanks rosalba okay so we have one question in the uh culinary box from dennis um and the
+3:05:59 question is how does a geologist find a date for historic glacier expansion um there was a slide about chemical data
+3:06:07 but mike if you um would like to weigh in on that that'd be great yeah that's that's a great uh question obviously
+3:06:16 it's that's like that's a key thing right that's why when methane defined the little ice age
+3:06:23 this back then the scientists weren't even showing it occurred so there's there's a few ways we do it uh
+3:06:30 two of the main ways that we figure out when the glaciers were bigger or when they when they shrunk is
+3:06:37 when they advance in some places like this is common in switzerland actually and in other areas they advance over trees
+3:06:45 and they kill the trees and they incorporate that wood from the dead trees into their deposits
+3:06:52 so then when the glaciers shrink and go back to where they are like for example now if you walk around
+3:06:59 the sediments or deposits left by the glaciers when they were bigger you can sometimes find these pieces of wood
+3:07:07 well now you could tell they don't know what they talking about pieces of wood and you're gonna date the wood and see how big the glacier is man they don't know what they've gone they don't know
+3:07:16 what's going on with these glaciers and i could use that to figure out how long they've been exposed to the air so basically what i do is i figure out how
+3:07:24 long sediment or glacial debris or deposits have been when the glacier put them on the landscape and how long they've been
+3:07:32 exposed to the air and that tells me when the glacier is bigger Sign in
+3:07:41 cosmogenic dating or surface exposure dating where we can measure how long things have been exposed to the air at the surface of the earth
+3:07:52 i see a second question yeah if you want to go ahead with the second question um that would be great let's back it up this is the error so basically what i
+3:08:01 it's a just lying about just lying about right
+3:08:12 because they were so big that people didn't move them and it's a lot to explain in detail but basically
+3:08:20 what when something's exposed to the air it causes chemical changes in the surface of the rock or anything like our
+3:08:28 like our skin as you know when you're exposed to the sun you get chemical changes in your skin
+3:08:35 sorry i can't speak anymore it's just it's a sunburn sorry
+3:08:44 man hijack city is glitching out trying to talk glaciers man go get the job tall tree with a dude legend dj big ten would
+3:08:53 do top battle poetry keeping him going yeah we had a nice marathon in it look out for the for the fifth wave man we popping off
+3:09:01 shabbat show 2.0 fresh out shabbat we're popping off the fifth wave look out for the new schedule man and the water for
+3:09:09 your patience with us you know we're driving up over here it's a lot of moving parts but it's all happening thanks to y'all man
+3:09:16 thanks to your steady contribution to support joy world brendan savala michael sanders man what did he do
+3:09:24 mikhail excuse me groovy hugh contessa taylor aqua tai bazaar tracy
+3:09:31 slo combs i entree zion marlin man brendan zavalam i see you man all the repeat contributors we appreciate
+3:09:40 you because at the end of the day we need a fence we need a boundary and uh you know it means a lot you know
+3:09:46 it's more than just symbolic to us it means a lot to build they've done so much tearing down my
+3:09:54 naga day it's our turn it's our time you know what i'm saying to bill so keep building with a noggin man
+3:10:02 keep leaving your great comments man and you know keep dropping the drop because we appreciate it we read it we dig on it
+3:10:10 you know yeah we we hitting the presta you know straight up man we going to press the 100s so
+3:10:17 get your boot bones and buckle your boot bones man you know what i'm saying the drops about to be dropping non-stop and we're going all
+3:10:26 the way to preston 100 we're continuing on our flow and we're doing it because of you man all praise of why drop nation
+3:10:34 you're keeping us going man you're keeping us going man hey up to all the kinds we are the fountain of you hey isaiah
+3:10:43 brown you already know appreciate all you do but this one is one i can't bear to
+3:10:51 watch i know so well of the backstabbing that has taken place and which still persists to this day
+3:11:01 this is what we're talking about creole kid where the dude lawrence richardson all the night is you know great additions to our
+3:11:09 conversations tammy lynn what it do my name in spirit is a case you hey
+3:11:17 pop off we're talking to cod again acadia they love to boston of baltimore man he's over the wave
+3:11:25 surfing man he's over here in 2017 luciana yeah she said uh pondering on 88
+3:11:32 gonna take down my thoughts keep focus we all drive enough we all gotta focus man dragon slayer what they do
+3:11:40 and they hope you ain't a real dragon slayer man come on man he said look at the cold keepers oh wow patwa
+3:11:47 family something looks something some things look better now jamaican people chat partwa like myself Sign in
+3:11:56 he's talking about the cold keepers man hey how to my jamaican knockers man king brian dan drop for my migration path i'm following the
+3:12:05 triangle having made it west but born in florida so you're gonna go all the way around man the west is calling man all right bro man holla at your quality
+3:12:14 iowa hawaii 10 sc see the 10 tribes whoa
+3:12:23 scrillionaires popping off alabama oh derek barry almost three and three once
+3:12:32 that happens you become exceptional to accomplish more yeah because a while has
+3:12:41 you know made sure we got purged from our iniquities more than 91 000 dams in the u.s these
+3:12:49 damn dams man more than fifteen thousand six hundred as it is dance along with imagine how much flourishing plant
+3:12:57 life before these rivers and streams were clogged up america truly had the beauty flourish planes
+3:13:05 now there's desert 91 000 damn dams my noggins is dropping that drive charles
+3:13:13 johnson man peace amaru khan peace peace all of this
+3:13:19 soulful souls soulfully sowing seeds man no doubt calling israelites black is a
+3:13:27 bad word so is israelite but let's go otherwise you're colorblind the prophetic hebrew history book
+3:13:36 was transcribed by the conquerors and calendar conquistadors inserted themselves yeah man they always try to hijack
+3:13:45 we see it clearly great job bro we always been here and they know it
+3:13:52 man lawrence what it do hunter what it do my surfboard beat up but i haven't seen waves like this since
+3:13:59 the water broke out a lot wise though templar says sorry to interrupt classroom bit been binge watching
+3:14:08 through this press the flow but here i have to ask is this plague the hebrews
+3:14:14 is glaciation the same as what a hebrew would call a holocaust wouldn't these be the moors who bent the
+3:14:22 knee to quick reminder in the barberry treaty 1787 equals 1200.
+3:14:29 templar been saying same year same year the little ice age dates of eleven
+3:14:38 hundreds to thirteen hundreds with that all lines up with the duplicated history we dropped you see my naga while we got depressed
+3:14:46 john 88 while we on 89 and while we going out honey and once we get to 100 on this
+3:14:54 youtube platform then please believe you know where to find us from there man you know say we're going to be exclusively
+3:15:01 kicking it chilling back you know in our spot and our secluded alcove man
+3:15:09 back to the drop man back to the job man they over there digging on that hong kong right now live on the radio
+3:15:17 falling back man dragon child man we in cold we do it for nagaville
+3:15:25 and you know what i'm saying just know we're transitioning to here to be here exclusively you know what i'm saying so
+3:15:32 all our job from presta john 100 and one and all you know it's going to be right here
+3:15:39 yeah we will probably do snippets and have the full drops right here so we don't need nobody else's censorship
+--- END OF TRANSCRIPT (PARTIAL — tail pending) ---
+3:15:46 nobody else's jam ups man you come over here and you're gonna get that drop just like this exclusive we don't care
+3:15:54 about the algorithms you don't care about you know the their numbers and oh this many views we don't care about the
+3:16:01 views we're just going to drop the videos for the tribe tribe for free for monogamous and if you want to support pre-order you press the pack
+3:16:09 too they're almost in in you know we almost got the shipment in from our distributor manager and we could fill them up with the next
+3:16:18 20 presto john's i think this one got 61 through 82.
+3:16:23 hey and then we got you know the next press the three with all the you know additional drops man all the links and books that we're
+3:16:30 adding to the series we're going to keep them in our time capsule keep putting them out for you in future presta packs
+3:16:38 and in my naga i mean you know look out for the uh chop and screw reconstruction pack listening party
+3:16:46 we partying on the land bumping that screw it in child of the ninth spiral set for real get the reconstruction pack it's our
+3:16:54 time capsule it got the drop on it got detox drop uh you know live you know drop videos
+3:17:01 uh radio shows my niagara from yourself to real nice spiral including the most comprehensive
+3:17:09 uh you know i'm saying music pack along with the mod pack i mean a whole lot of songs a whole lot of
+3:17:17 music and this one also has the chop and screw version of each song on it all in 432 hertz swag frequency 32
+3:17:27 in the drop shot you know i'm saying my pack is popping off as well man over 50 60 tracks man
+3:17:34 get to my pack one man and pop off with a nugget man this is what we do this is where we at get all the drive
+3:17:42 and continue to be m-h-o-e shout out to the try try man we come a long way
+3:17:52 i'm not gonna come a long way building for joy world he hopped in all the lands popping off
+3:18:00 cop land would it do not get here what it do that'll be go for me all the way up
+3:18:07 fence building august is still building coming down the other side look how beautiful and level this fence is and
+3:18:15 we'll continue to add our pickets and do we do man what goes on inside our fence hey we tried enough
+3:18:24 we keeping the water flowing it takes a lot to build you got to have builders love the con
+3:18:32 club eh still out there popping off support so we can keep getting materials to the cons
+3:18:40 you know but to get more posts more pickets you know what i'm saying we're gonna start getting the sealer and start sealing up the wood making sure we
+3:18:47 protect our wood and all that dry man it's beautiful this is what we doing man i mean this is
+3:18:55 what you doing you know what i'm saying everything we're doing is going towards our tent
+3:19:03 our tenant meeting for our cons hey hi for your donations they have for your support
+3:19:11 and the watermelon for surfing wave in the 88th installment of our
+3:19:20 hour not there our president john investigation shalom to the cons
+3:19:30 to the shop by
+3:19:45 a wow
+--- END OF TRANSCRIPT ---

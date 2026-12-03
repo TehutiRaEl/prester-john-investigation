@@ -1,13 +1,1422 @@
 n: 61
-title: khandrop 2020 | Pt. 60 | Prester John, or The Noble Ethiopian | "Break His Yoke From Off Your Neck"
+title: khandrop 2020 | Pt. 60 | Prester John, or The Noble Ethiopian | Break His Yoke From Off Your Neck
 video_id: r7PDZArmusM
 url: https://www.youtube.com/watch?v=r7PDZArmusM
-duration_seconds: 11610
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 11610 (3:13:30)
+published: 2020-09-29
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 6693
+likes_at_capture: 360
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-29 04:07-04:16 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 1374 (1347 verified from the saved panel PDF + 27 from the clean live-panel tail re-read, 2026-11-29 04:31-04:42 PST; last segment not independently corroborated)
+first_segment: 0:01
+last_segment: 3:13:28
+fetched_date: 2026-11-29
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/061_r7PDZArmusM.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL (CLEAN RE-READ): 27 segments 3:07:36-3:13:28 from the clean live-panel tail re-read (browser task ran 2026-11-29 04:31-04:42 PST, video paused, panel read from ~3:07:00). This REPLACES the REJECTED tail read (analysis/tails/061_tail.json, marked REJECTED). Overlap anchor 3:07:28 matches the saved panel PDF EXACTLY. '[__]' is the panel's own redaction placeholder as shown. No line is repeated in this tail. The closing three segments (3:13:14 'hey man i'll see you on the next one man...', 3:13:21 'why shall', 3:13:28 'you') match the closing words of the REJECTED tail read at corrected timestamps — the rejected read had looped the sign-off three times from 3:12:31; the clean re-read shows it once, at the end. That agreement is NOT independent corroboration (same task family, rejected as a whole). Last segment NOT independently corroborated by a second browser run.
+- CAPTION GAPS (from the final file, timestamp jumps >20s, nothing invented): 12:25 -> 12:46 (21s), 1:46:15 -> 1:46:38 (23s), 1:52:00 -> 1:52:21 (21s), 1:57:58 -> 1:58:22 (24s), 2:55:18 -> 2:55:42 (24s), 2:56:24 -> 2:56:45 (21s), 3:09:07 -> 3:09:29 (22s), 3:09:56 -> 3:10:24 (28s), 3:10:37 -> 3:11:49 (72s), 3:12:26 -> 3:12:59 (33s); no segment in the PDF or the tail re-read at those points.
+- Repair 2026-11-29: 13 merged lines split (11:12/11:20, 24:10/24:20, 31:38/31:46, 1:07:46/1:07:53, 1:16:21/1:16:30, 1:20:38/1:20:46, 1:38:23/1:38:30, 1:42:21/1:42:28, 2:23:59/2:24:12, 2:33:16/2:33:25, 2:37:48/2:37:58, 2:41:59/2:42:07, 2:59:54/3:00:01 — the 'Skip navigation' link was interleaved between the timestamp and its segment text; tokens stripped) + 2 token-only strips (54:33, 1:29:38); CC line STANDS (this run's report establishes the 'unavailable' reading); builder header window/fetched_date corrected. 'Sign in' bleed: 43 occurrences in segments remain (pj-signin-bleed).
+- CHAPTERS: 10, titles AND times match the browser report 10/10. DURATION: the player showed 3:13:29 vs the playlist's 3:13:30 (1s difference, the usual rounding). PUBLISHED/VIEWS/LIKES: published 2020-09-29, 6,693 views, 360 likes at capture. Last segment 3:13:28 vs 3:13:30 duration — 2 seconds of outro with no captions is normal.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
+- TAIL READ REJECTED: the browser task returned 9 final segments (3:12:31-3:13:28), but the same task's tail reads for #060 and #062 were proven false against their PDFs (0 exact of 77 and 0 exact of 31 overlap segments), this read shows the same looping signature, and its phrase 'see you on the next one' appears 0 times in this PDF. Uncorroborated; NOT used here (see analysis/tails/061_tail.json, marked REJECTED). A clean tail re-read is delegated to the next browser task. Counts above are from the PDF itself.
+
+
+## Chapter 1: The chronological investigation (0:01)
+0:01 presta john who is preston john and we've been on a journey we looked at
+0:10 this man from every angle you know that we could find so far to discover are we looking at something that's for us or against us
+0:19 or is neutral are we looking at phantoms and we're looking at reflections and duplications you know we got into the
+0:26 chronology anatoly for the main goal we start to put it together and we know that over a thousand years have been added we know about the three
+0:34 fundamental time shifts chronological time shifts 333 years 1054 years
+0:42 and 1700 78 years i mean they shifted our timelines man we're talking
+0:48 john's we're talking johnny the baptist we're talking elijah oh we're talking elijah
+0:56 why is sending a messenger we're talking elijah sparking it off throwing that dragon fire down so
+1:05 you know this is a a checkpoint this is not the end of press the giant when we talk preston john part 60 my noggin
+1:12 this is a checkpoint you know i was going to pop off you know start blowing the shofar man start going crazy but you know what man i'm act like i've
+1:20 been here before i'm gonna act like i'm like a baby folk or not we didn't win championships before let's act like we want to be folk
+1:28 because we know we want to hit that tree that uh 3p you know we want to you know i'm saying take it back to the house for Sign in another one and another
+1:36 one and continue to investigate so let me tell you something like this the president investigation never ends
+1:43 but not it can never end because we're talking about seeking hawaii
+1:52 hosea 3 go yet love a woman beloved of her friend and adulteress even as hawaii loves the children of
+2:01 israel though they turn into other powers and love came raises what does it mean what would cakes and raisins be today my
+2:09 knock oh your christmas trees all this material this material that your tvs your social
+2:19 medias everything man that's really distracting us and this is why we're coming to a nice launching point because
+2:26 when i say the investigation continues i'm not saying that our investigation is always going to continue on youtube
+2:34 for you to witness us here for the hijack to peek his head through the dough hijack the flow or you know i mean
+2:44 really at this point man anybody that's coming behind us behind our flow i'll praise our creator i'll praise hawa
+2:52 can i get a a la waa a loud wild drive nation all praise our creator anybody coming behind us just
+3:00 getting caught up in the tail spin at this point they just getting caught up in the tail spin they over there talking about our our
+3:07 old recap you know what i'm saying i mean i put it like this my [ __ ] all praise for what this is part 60 of i mean
+3:16 60 parts 60 two-hour three-hour investigations over 150 hours of published recon
+3:24 a-hop to the tribe man for all that you've done and everything that you've contributed you know you are to get us here
+3:31 to keep the water flowing we cannot be here without our shabbat and you know this is our thing this is our flow this
+3:40 is our hosea three and four let's go for the children of israel shall shall sit solitary many days without a command
+3:49 they say king in english but we're referring to a khan because we're about to get into the khan khans
+3:56 the rexnet goose the rex
+4:07 we're talking about we're talking about who got the keys we're talking about the president
+4:16 the children of israel have sat solitary all these days because of what because we keep
+4:23 turning to other gods loving cakes of raisins man all the bs
+4:30 right all the bs so we sat solitary man what does that mean to be solitary
+4:38 it means ain't nobody got your back right now you don't feel like nobody got you you want somebody to check in on you you want somebody to call you
+4:46 you in solitary my knock you like how come can't nobody help me i'm trying to get some help
+4:53 you in solitary my night ain't no nation around us helping us ain't nobody sparking off for us ain't
+5:01 nobody reaching out to help us at all not even us we start you know climbing up this crabs in the barrel everybody trying to knock
+5:10 you back down the nagas come together tribe up keep the code and you still got nagas
+5:17 against us for tribbing up and keeping the cold something wrong with you man
+5:25 but i guess that's what it means to be solitary
+5:32 hey the naga has been solitary many days without the kind
+5:40 without praying sacrifice pillar effort or tariffing that's all your holy stuff my nagging
+5:49 that's all your spark off high technology you know i'm saying high tuned up frequency stuff you know that's your things
+5:57 when you wake up you want your things back you want your stuff they can't be us because we are returning they've had Sign in
+6:06 their heaven you can't be us when we talk preston john you better shut your mouth you better shut your mouth jack hammer
+6:14 you better shut your mouth because you're not qualified to speak on the regal negro you weren't checking for them
+6:21 until you heard that we was checking for now you caught up in the tail spin tumbling around looking crazy we having
+6:29 some fun right now this is preston john number 60 my knock why have we done it we started investigating before we even
+6:38 discovered this script and ain't nobody talking about it we keep we keep reading it because ain't nobody talking about it because you can't you know what i'm
+6:45 saying you know muddy up these waters no more we see clearly my noggin ain't nobody talking about it
+6:54 ain't nobody talking about president john until we start talking president john afterwards shall the children of israel
+7:03 return hello you back my naga we pop off
+7:10 negoose king khan king naga rex nagoosh rex naga
+7:19 king of kings king of ethiopia king of abyssinia we're talking naga nagoosh
+7:27 they say [ __ ] nagger dodge the vowels come back home we're talking dracon
+7:35 we're talking dragon oh no we're talking the dragon that moses made
+7:42 that breathes life on you my noggin don't be afraid of the fire the water the ether don't be
+7:49 afraid of the earth the elements because you are returning israel returns seeks the creator
+7:59 and who oh david the khan oh but i thought somebody else is going to be
+8:07 king somebody else is going to be king somebody else is gonna be king somebody else
+8:15 is gonna be king somebody else is gonna be king oh well i guess that's just talking
+8:23 about something new we gonna get this for entertainment purposes because you know
+8:30 jabroni's like this get caught up in the tail spin and sometimes we have teachable moments out here hey shout out to dr tracy and let's go
+8:37 man we just talking about returning the children of israel will return seek
+8:45 their power and kandawi king david
+8:53 meditate on it my nagging let's not go too fast we're going to go real slow for press john 60 my nag
+9:01 we're going to slow it down for the real ones for the little homie in the back of the class manager
+9:08 hey after everybody that popped off to eat the packs they're on their way my nagas you know i'm saying if you ain't heard from us yet just
+9:17 email us but make sure you just check for because this is gonna you know all be included man we're gonna put all this drop in
+9:24 we're gonna put some of this in the regular eat the pack and then the press the pack it's gonna be all this drop a naga oh 60 my noggin
+9:32 yeah i'm saying the videos the flow everything because we won't stop seeking
+9:39 hawaii and david our car we were already popping off and then you
+9:48 know what i'm saying all praise the wild the tribe you know you know how the tribe goes you know how the tribe gets popped off
+9:56 this hosea three and it's like yo see kawhi and we right now we on press
+10:03 the 60 minute we're searching for david in the timelines we're searching for david Sign in
+10:09 all throughout the plane in every india we're talking about the three indias if you don't know about the three
+10:17 india's you ain't popping off yet but just know that you're in india superior
+10:23 and you're seeking hawaii and we or prester which means priest
+10:31 john which means king and shall come trembling to hawas so once you are reconnected with your power
+10:40 directly you now start to seek your priesthood you're cold and you are humbled
+10:48 coming trembling unto your power and to his goodness
+10:56 in the last days in the end of days yeah
+11:04 hey man congratulations to y'all for getting this far for rocking the code and all the ways you're doing it you ain't got to do it with us you ain't got to like us you ain't
+11:12 got it you don't even have to be able to stand this manager just keep the code and we're rocking side by side i don't have no gripe with nobody man
+11:20 you keeping the cold only people i gotta gripe with are people that are purposely disrespecting the creator man you know what i'm saying that that just
+11:29 you know gets my funny bone tingling my noggin you know what i'm saying so keep the code and i'm with you you know what i'm saying that's it
+11:37 don't ask for you know more than that out of your ark just ask that they keep the cold because in the end the days you're going to keep
+11:46 the cold that's what happens when you see kawaii and by keeping the cold you know you and your dad we flow
+11:54 what do you mean is a new king huh oh what do you mean a new king oh that's something new
+12:02 oh that's something new we're gonna have some fun today hey shout out to the aquas for sending this in
+12:09 hey the wall of protection man i tell you i tell you and can we just ask that question that familiar question
+12:17 can we ask the familiar question did a black man discover the fountain
+12:25 of youth press the giant press the y
+12:46 the negro you know you would think even to learn man that they would have it by now
+12:55 this ain't even up for debate the cop of color khan you know whether he's black or white
+13:03 ain't even up for debate because all you're gonna see is the white washed images until you start to dig
+13:11 and see clearly the reason why we're searching my family
+13:18 my people my people is that you need to know that you are already popping off here and i'm not talking about coming from africa am i
+13:26 talking about no migration from africa you need to know that you're connected to lands beyond the pole
+13:34 you need to know about tara sancha hey man shout out to saku for that
+13:43 beautiful map you need to know that you're in holy land you are in promised land you are in edon columbus brought the hebrew interpreter
+13:51 to find you this is what the press the series is this is what the diary flow is this is what searching for david is
+14:00 searching for the khan searching for your priesthood and when you start to search you start to realize
+14:07 it's happening right here it's happening with you and it just started popping off
+14:15 in the last couple hundred years and we're gonna get you know into the chronology a little bit in this one you know about Sign in how recent
+14:23 this uh you know brainwashed scandal you know i'm saying this takeover has been that you think
+14:31 you ain't been you know in leadership that that you think you've been the tail and not the head all this time
+14:40 professor john they were looking for them right they were looking for them right the portuguese
+14:48 were looking for them right for how long count it up count it up count it up my
+14:56 nah how many years were they searching y'all tell me man hey man hey shout out to the drop drop
+15:04 chatty man y'all listening live man let's go man shout out to the drop drop chat you in the building let's pop off man eat their squad
+15:12 putting it down all the time on the tdr wheel man y'all go ahead and tune in download the app because we have to press the hour and
+15:20 we're just talking about how long were they searching for the priest king this is letting you know right here that something's afoot
+15:28 something's something's mysterious about this naga this net goose that's king
+15:36 this rex what man in history have you ever seen
+15:43 searched for for 500 years man so yeah are we talking about a superhero
+15:52 well i guess man if you got if you got the drop if you got the fountain you know i mean i will go ahead and uh
+16:00 surmise to say that if king david preston john
+16:07 or king soliman or moses or johnny the baptist
+16:15 if they got the drop if this man got the drop on the fountain of youth
+16:22 he might be a superhero he might be a superhero man i mean i'm
+
+## Chapter 2: Fountain of youth and lineage (16:28)
+16:28 just saying oh you'll see man just wait for it wait for it just wait for it i got y'all right he got the fountain
+16:38 whoever drinks of it three times without having eaten would have no illness for 30 years sounds like superhero powers and when he
+16:46 is drunk of it he will feel as if he is eating the finest meat and spices for his fool of hawaii's grace
+16:53 a person who bathed in his fountain whether he be of a hundred or a thousand years will regain the age of 32 know that we
+17:01 were born and blessed in the womb of our mother 562 years ago and we just keep asking what
+17:10 man do they search for for 500 years i'll wait
+17:18 because i guess we get i guess we got nothing but time i know my nag i guess we got nothing but time
+17:27 we talk about the fountain of youth right we just talked about the fountain of youth 562 years ago and since then we
+17:36 have bathed six times okay so my wave surfaces know all this this is president john 60. before we go
+17:44 in you know they gotta know what we're talking about before they get caught up in the tailspin in other words preston john was letting
+17:52 readers know that by the miracle the fountain of youth he was 562 years old and going strong
+18:02 what man do they search for 500 years so
+18:08 you might have seen some of these slides before but my naga you are being you know i'm saying redeem man you
+18:17 the veil is being lifted so the repetition breaks the spell when you see it again it unlocks even deeper layers of the of the Sign in mischief of the forgery
+18:26 we're going to clear your mind bone of the forgery monaka they turned you into mythology we're
+18:34 talking 16th century we're talking 15th century we're talking 17th century 18th century we're talking to combs say
+18:43 but how do they turn this into mythology prester john prester john
+18:54 right
+19:01 el presta one right
+19:10 you know i like to bring together substantiating evidence you know i like to bring multiple sources together
+19:18 especially when we talk about you know something that is you know wrapped up
+19:24 in an appearance that can be changed over time we need multiple sources
+19:33 and a little common sense if presta john is the imperato de los abercenios the emperor of
+19:41 ethiopia could he be anything other than a copper colored khan
+19:48 i know that's not up for debate for the wave surfers but my noggin you wouldn't believe it man it's 20 20 the hijack
+19:56 is popping off in full effect man 500 years is searching for
+20:06 as a result of this interpret interpolation building on the fountain of youth herodotus had identified ethiopian 1500 years before
+20:15 which one right which one we're talking about a vague term like india europe's difficulty in making contact
+20:23 europe's difficulty in making contact
+20:29 with the khan of course 500 years the portuguese is searching
+20:39 europe's difficulty making contact with preston job was of no moment for he was immortal
+20:48 is he a super naga is he a superhero i ain't talking about that fake isu
+20:55 super naga you know the one that they say is uh the new king right
+21:02 oh yeah let me clear my throat we got a new king in town matthew 28
+21:09 all power all powers been given to me all powers been given to me there's a
+21:17 new declaration being made there's a new king in town right
+21:30 hey this jabroni's watching us pop off we're about to have some fun with this don't even trip this jabron he's watching the naga pop
+21:37 ball talking about my naga my naga yeah the hijacks in full effect
+21:44 this is preston john 60. so we gotta pop off i mean any fuel is good fuel to keep the fire burning
+21:53 who's the new king in town well it couldn't be this one right because uh they ain't they ain't found them yet right
+22:02 so this must be the old king that they couldn't find that they had to replace with a phantom what a duplication
+22:10 a new king he was immortal
+22:20 why do you need anything new our way
+22:27 we'll get into we'll talk about it you know we'll talk about i'm just saying he's immortal why do you need anything new
+22:38 right we're talking common sense
+22:48 but common sense you know what they say about it just ain't coming you got it man
+22:54 y'all got you already popping off man let's get it ezekiel Sign in
+23:04 let's go 34 because we got to break this down like
+23:11 we've never broken it down before man you surfing the wave to this point you got here man hey congratulations to you
+23:21 you know so many people got so many traps and snares man so many land mines anything can set them off anything can make a naga switch up these
+23:30 days but you still hear you surfing away with me hey hop to you man congratulations to you
+23:38 and congratulations to all the cons man the steel surfing the wave ezekiel 34
+23:44 we're talking about the sheep
+23:52 verse 20 therefore thus says hawaii until then
+24:01 behold i even i will judge between fat cattle and lean cow because you thrust with side and with
+24:10 shoulder and push all the weak with your horns and till you have scattered them abroad therefore will i save my flock more to the story is hawaii
+24:20 is saving his flock her flock ama abba's flock to ignore who that is and what that is
+24:29 and to see the obvious cover the obvious switcheroo into a new king
+24:37 but how can it be a new king we got an immortal king an immortal david therefore will i save my flock and they
+24:44 shall no more be a prey and i will judge between cattle and cattle and i will set up one shepherd over them we're talking
+
+## Chapter 3: Searching for king David (24:53)
+24:53 futuristic time this is ezekiel the prophet i would set up one shepherd
+25:02 over them we don't have room for two kings man you dig we don't go from hosea 3
+25:11 seeking hawaii and david to here's a new king in town all power has been given to me that's called hijack city
+25:19 and it's okay for a hijacker to live in hijack city it's it's even okay for the hijack to get caught up in our tail spin from
+25:28 time to time we call them teachable moments around here and i will set up one shepherd over there
+25:36 and he shall feed them even my servant die we he shall feed them
+25:43 and he shall be their shepherd and i will be their power
+25:52 my servant david is their shepherd the one neo in the matrix neo in the matrix my
+26:00 noggin who else can't you find for 500 years unless he's able to pop in and out the matrix might not
+26:09 i'll wait we'll get deeper i mean this is presta john 60.
+26:16 don't trip my noggin get the playlist the playlist is up you know i mean just go to the presta jump playlist and let it ride and get the press to pack because we're
+26:24 coming in hot click the link below and hello for everybody real talk man i mean it felt so good to see everybody excited about the knowledge everybody can't wait
+26:33 to get you know i'm saying just a beautiful flow in the flash drive you're helping us out you're helping our land out managing you know i'm saying
+26:41 i've already been able to you know put a nice a nice chunk aside for a new land purchase already you know what i'm saying just
+26:48 with what you've done so hey all praise hawaii you know let's keep on building let's keep on doing this together ether packs man the eat the pack one is
+26:57 the fundamental one you got the whole flow you know the balance of how we flow how we teach how we rock how we surf Sign in the wave
+27:04 we got the frequency flow you got the indigenous true flow you got you got the uh you got the scriptural the code flow you know what
+27:11 i'm saying we got all these you know different flows that you can connect to as well as you know i mean the flat drop you know all that is in the ether pack
+27:19 one you know and then we're going to keep that flowing and then they eat the band got mostly the flat pack flat pack in it you know what i'm saying a lot of flat drops
+27:27 going to be right there to eat the pack and they eat the band and the press the pack man got all 60 of the presta john videos and the links
+27:35 and books my naga so get the links below because this lets us be able to take this wherever we go so that we don't have to
+27:43 have an argument with no jabroni we already got a link like this you know i'm saying we already got a file like this that we can pull up
+27:51 as a flash drive on our keychain or whatever and we got all the drop on us at all time in any environment any battle my naga
+27:59 you are suited up so click the link below for the packs hey after everybody who's popped it off you'll get all your drop within the next two or three weeks you've been real
+28:07 patient and we're just catching up so halal who are they looking for for 500 years man
+28:16 i mean you know what we talking about ezekiel 34 i will set up one shepherd over them and
+28:23 he shall feed them even my servant david he shall feed them he shall be their shepherd i hawaii would be their power and my
+28:32 servant david prince among them i who i have spoken
+28:39 i will make with them a covenant of peace so if you want to cover into peace you better be rocking with khan dhawi because with condy we
+28:47 my servant david who's prince among them comes your comes your covenant of peace oh no
+28:55 nah boss we don't want that we don't want to come in a piece i mean
+29:04 not the hijack at least not the high j because they want to see us pop off man the hijack just want to see us pop off for some reason
+29:12 the hijacks always in our classroom looking around waiting for us to pop off my knocking
+29:20 they just waiting patiently for us to pop off so that they can introduce something new yeah leave it right here we're coming
+29:29 right to you leave it right here we're coming right to you ezekiel 34 i will make the covenant of peace why
+29:37 because you're rocking with hawaii and david just like hosea 3.
+29:43 see when you jump about the tanakh into fairy tale ville you might get it twisted you might end
+29:50 up with a new king you might think you need his blood for your salvation
+29:56 and ignore your own yeah man yeah
+30:05 let's go man let's just you know pop off this is 60. this is a celebration again this is not the end this is just a
+30:12 marker you know what i'm saying i don't know if we'll always label them press the giants we'll always be in the in the conversation of it we'll always
+30:19 be in the investigation of it let's pop off the monogamy let's pop up look at the aquas but he said man you see this man
+30:27 now we have fun with stuff like this and you'll see why uh let's pick it up from right about
+30:34 here Sign in
+30:46 do you believe in superheroes my naga hey it's gonna clear up it's gonna clear
+30:57 but maybe it's just the hijack that brings the static in to make it you know not so clear
+31:05 see he's going to have a good time with this word noggin just to him you know it connects to something you know more of a feel good
+31:12 inside of him you know he's like naga
+31:15 [ __ ] naga [ __ ] naga [ __ ]
+31:17 he don't understand the king and the khan and the dracon he's just that he's still
+31:24 stuck at the naga [ __ ] he's just stuck at the knocking [ __ ]
+31:30 you know let me get a quick refresh and see if this hijack can wear off a little bit
+31:38 you know we'll get a little clearer picture in this man you know so i want you to pay attention to the vibration you know i'm saying the
+31:46 information will come just pay attention to the vibration and obviously dodge your own damn
+31:58 hijacks do you believe in superheroes my naga
+32:12 you believe in superheroes so you see it man you already see it man
+32:23 this is uh just for entertainment purposes you know i'm saying don't get too irritated with these heathens you know what i'm saying as they dig on
+32:31 our tail spin and i know you don't represent all quote unquote white people but y'all got to really start paying attention just around the world and
+32:39 stuff like this and this frequency that this cat's saying you know this is inherent and you know you're tried
+32:46 right it's all tribal this is inherent in your try this type of uh scoff scoffing you know arrogance you know when it
+32:55 comes to our drop yeah man y'all been surfing away if you know about the dr tracy fiasco man go get that drop dear
+33:02 dr tracy and you see how we rock with stuff like this and we're going to just kind of curve around this jabroni just for
+33:10 entertainment purposes but see how he's trying to be in our flow see how hard he's trying to be in our flow
+33:18 leech off our drop leach off our information he don't bring you nothing but the crumbs from our table manager
+33:27 you know little links that he's pulling out nothing but crumbs from our table and comes with nothing of his own
+33:35 and just wants to send this into their jc new king but this is just for entertainment purposes
+33:44 because you already been surfing the way many over here trying to give us super
+33:53 nagas we just got the noggins with the super powers we got our super powers right here man
+34:03 it's the vibration
+34:18 did you hear how he came in i told you this for this for entertainment purposes man look at how he comes in to our beautiful
+34:27 secluded alcohol man to our sanctuary just look at this guy man look at this guy in the box look at jack in the box
+34:35 man we got our superpowers right here man it's the vibration
+34:44 welcome to presta john installment number 58
+34:51 58 installments of preston john preston john was john the
+34:59 baptist he wasn't a black superhero that whoa
+35:06 how dare you jack can we just call you jack in the box can we just call you jack-in-the-box Sign in
+35:15 jack how dare you come spit on our floor walk in our dojo
+35:23 and say some jabroni type of stuff like that do you see how slick jack is he come over here nodding acting like he's cool
+35:31 with us and then comes and takes uh a deuce on the dojo floor manager john
+35:39 preston john was john the baptist he wasn't a black superhero that he wasn't a black superhero
+35:49 oh you mean black like wicked he wasn't a wicked super okay okay it's fork tongue jack fork tongue
+35:57 he wasn't a superhero
+
+## Chapter 4: Identifying the priest king (36:08)
+36:08 then why jack is there a monument searching for this super noggy
+36:14 the real super night for 500
+36:24 years i mean they say again man we just talking about the net
+36:33 goose job when i say noggy we're talking that goose we're talking the khan the king the
+36:40 queen right the queen right see it's a lineage with us this is not
+36:51 information jack in the box he dodged a height jack his complexion might be
+36:59 chestnut or bay not very dark in color but more of what a ruddy brown
+37:08 he is much he is very much a man of breeding middling statue who's saying all this
+37:15 about lebanon dangle jack also known as david jack
+37:24 jack jack in the box we're talking about preston john of the indies
+37:30 preston john of ethiopia or abyssinia jack we're talking david
+37:38 but you need a new king and we have an old car you need a new king
+37:46 we got an old neck goose
+37:55 we're talking portugal yeah this is a portuguese monument
+38:08 but he ain't he ain't the copper colored khan but he's what we found right here
+38:16 and what we've been looking for right here oh and he even controls the flow of the now
+38:24 river at its source the most faithful of president john's believers even argued he was able to control the
+38:31 flow of the nile river at its source we talked mississippi
+38:41 jack in the box man listen to me man listen to us we talking president john when the real title was negooze
+38:50 my naga see you over here on this play play jack in the box
+38:57 we using you for entertainment purposes you caught up with our tail spin jack presta john real title
+39:06 is negoos right the net goose the rex nagoos the naga my naga not you jack because you are far
+39:15 from any goose no we're not talking [ __ ] jack sorry man sorry man
+39:22 we're talking my naga jack whatever differences existed between ethiopians his practices christianity and christianity and rome they both
+39:31 focus on the enemy they shared the most faithful oppressor john's believers even argued he was able to control the flow of the now
+39:39 you're saying he's not as jack did you say this ain't no superhero Sign in
+39:54 presterjaw in the most exclusive club of personalities who had staying power for centuries not years or minutes he's
+40:03 immortal jack come on man
+40:12 come on jack it's all happening man and the one thing you need to know is that it's all connected
+40:19 and it might not connect for you jack you know what i'm saying but damn sure is connected for us managing you know i'm saying not you jack because
+40:28 you're far from a noggin oh boy if you only knew right in describing the encounter otto traced
+40:36 preston ancestry to the magi the magi are the mongol even anatoly flamenco
+40:44 says so and it's even written in the one thousand dollar book medieval empire the israelites jack yeah it's a
+40:52 one thousand dollar book but imma let you get a sneak peek jack because we already got the drop jack
+40:59 magi we know as the three wise man now they calling him an astorian jack because that connects to
+41:06 an old wise counsel or a wise king or a wise you know i'm saying or king with why
+41:15 wise counsel i mean it's all about the wisdom and we talk wisdom we're talking solid mom right we're talking magic
+41:22 which means we're talking magic jack in the box you stay in that box jack when you gonna let you out that box jack
+41:32 auto trace presto prestigious ancestry to the magi we know the master three wise man so now
+41:39 in the new test preston john becomes this ethiopian eunuch jack
+41:46 who's who's rocking with baby jesus we're talking jesus are we talking joshua jack
+41:54 oh jack there's two joshuas and you know that you say it out your mouth in this video that we about to drop
+42:02 imma let it play imma let it play jack i got you it's my turn jack you ready you already sparked it off you already popped it off
+42:10 jack stay in your box jack jack not for real man baby jesus or joshua there's two joshuas you know they added
+42:18 a thousand years now we're back to the eleven hundreds twelve hundreds now we're back to quizzical jack now we're back to
+42:25 topplezine um hmm the rodons forbidden history of
+42:34 america jack 1828 copper color racist found here jay don't act like you don't know he black
+42:43 a copper color raises value right and one of the magi balshazar was said to be black making him the
+42:50 ethiopian king's ninth or great grandfather so we talking black jack
+42:59 we're talking black jack and we're talking holy land we're talking tarzan jack all right cause you're saying that this
+43:07 uh immortal priest king
+43:15 you're saying that this is not a superhero well he might not be here to save
+43:23 you right because a hero is you know a messenger you know i'm saying sent by a strong power in this case we have
+43:32 our creator who's sending our messengers that are through the power of the most high
+43:39 bringing us salvation in different forms as long as we keep the cult you keep the code you listen to moshe
+43:47 you will be saved out of captivity most moses is not your savior through the power of the most high
+43:55 he's saving you the most high is your only savior i'm talking isaiah 43.
+44:04 you know we're going to look at isaiah we're going to you know pee back into jeremiah i just want to be clear i just want to be clear jack that
+44:12 we're not adding anything because as we read jose three and five search for hawaii and david jose three Sign in
+44:20 first four through five you know let's pop in on uh isaiah 43 let's make sure we're not tripping uh
+44:29 jack in the box and i'ma let you pop off maybe maybe it's my turn so you know maybe
+44:36 we'll see we'll see all right all right all right
+44:44 okay so we're not tripping jack uh isaiah 43 verse 11.
+44:48 i know you don't read this because you're stuck in the in the new king uh romance love to the templars the new romance new hero
+44:56 but is is jc a superhero or you would say so he's walking on water what's joshua do
+45:05 we'll read about it don't trip jack we got all day this is preston john 60. we do this jack we do this verse 11.
+45:13 i even i am hawaii and beside me there is
+45:20 no savior so when you say you got to turn to this
+45:27 crease when you say you got to turn to zeus when you say oh because i know zeus i'm saved because i know each soos
+45:35 i'm saved jack there ain't no other savior we don't say because we know joshua we're saved
+45:44 because we know moses we're saved oh because we know david we're saying none because we know why we are saved
+45:52 then we get on our priests conflo beside hawaii there is no
+45:59 savior i have declared and i have saved and i have announced and there was no strange god among you
+46:08 therefore you are my witnesses says hawaii i am
+46:17 no savior let's go let's let the jabroni speak maybe
+46:25 we don't got all day we got a lot to get to uh johnny you know what i'm saying so you know chill with the play play
+46:32 let's go man we popping off man four four wow blow them trucks pop off
+46:47 do you believe in superheroes my naga you believe in superheroes my nugget
+47:04 really over here trying to give us super nagas we just got the noggins with the super powers
+47:14 and we got our super powers right here man it's the vibration
+47:21 welcome to presta john and installment number 58
+47:28 58 installments of preston john preston john was john the
+47:36 baptist he wasn't a black superhero that was a the real jesus you know and that's what you're going
+47:44 for let me see if there's any more cool maps on oh no no no jack-in-the-box no you do not escape out of your box you stay your ass
+47:53 in your box and you sit right here you get this work you gonna get this work jack in the box oh jackie gonna get this
+48:00 work today we're gonna have a nice little gumbo nice little flow as we keep it flowing keep the water flowing we're doing this
+48:08 for entertainment purposes only i mean you know in terms of your your uh stand-up
+48:16 performance my nag my nag
+48:26 john was john the baptist he wasn't a black superhero that was a the real jesus
+48:34 you know and that's what you're going for let me see if there's any more cool maps on there here's preston john he suppose he's this is black man and i
+48:42 know it racist jack this a black man and i know it and then you're gonna say he wasn't a
+48:50 black but he sure looks like a copper naga there and you knew it that's why you had to point it out Sign in
+48:58 didn't you racist i mean uh jackson john was john the baptist he wasn't a black superhero that
+49:05 now what information did you pull out you're staring at president john 58 jack
+49:12 you better respect his work you gonna get this work you're gonna respect hawaii you're gonna respect the tribe when you step in our
+49:21 dojo dr tracy no you gonna get this word because this is what we do jack that's
+49:30 what we do it for you gonna just tell us he ain't a brother a brother right we call him we call us brothers he ain't no oc
+49:39 ain't no real one why because you believe so president john wasn't this
+49:46 you know he he's not the new jesus now that's very interesting that you said the new jesus you know pay attention to that
+49:54 part man preston john preston john was john the baptist he wasn't a black superhero that
+50:03 was a the real jesus you know and that's what you're going for let me see stop
+
+## Chapter 5: Iconography and truth (50:12)
+50:12 preston john was john the baptist because you notice he just changed the subject after this he gave you
+50:20 nothing else one more time before i go off up in his head bone man killed jesus
+50:27 you know and that's what you're going for let me see if there's any more cool maps on there here's preston john i suppose he's this black man and i know
+50:35 it that is you know better intense but they were nice what is he freestyling
+50:43 you trying to freestyle facts jack you want to freestyle some facts jack stay in your box jack stay in your box
+50:51 who knows what we got going on 11 44 i see i'm going to be doing something on that 11 45
+51:00 hopefully i'll get to that so you're only about 10 minutes in that's nothing for you guys you can sit here and learn
+51:07 all day look at professor john receives the eucharist oh now he wants
+51:14 to point out look at preston john right because he don't look black jack he likes this image he like this then
+51:23 uh you know jack like this one here let's back it up man let's back it up let's take it slow i already told y'all man we we're going to take our time
+51:32 we're going to take our time with this who knows what we got going on 11 44 i see i'm going to be doing something on that 11
+51:39 45 hopefully i'll get to that so you're only about 10 minutes in that's nothing for you guys you can sit
+51:47 here and stay in your box jack we over here on some real recon we're using you you know sometimes
+51:57 the tribe just needs you know something just to you know you know bring us together and just have a good time with you know what i'm saying this is that moment for us jack
+52:05 so thank you for doing this drive for real for real man uh this is the image look how excited he get
+52:13 when he sees this image right when he sees this image of president john
+52:20 and learn all day look at professor john
+52:29 come on man come on man oh man ah come on man
+52:39 i can't make this [ __ ] up man all right there's one thing i need to know man so we can't we can't make you know
+52:48 president john b from ethiopia uh jack you know you know we can't do that we can't
+52:54 we can't make him from ethiopia but if he's from ethiopia he might look like this right Sign in
+53:02 whether we're talking ethiopia east or ethiopia west north or south all the india's
+53:09 all the ethiopians just by default my knock i'm talking to my nagas not you jack you're you're you're in your box
+53:18 you know i mean that's that's where the uh jabronies are you know what i'm saying you're in the house of the jabroni's in your box yeah i'm talking to my neck
+53:26 goose we talking about the legendary fountain
+53:38 the magi right the presbyter
+53:53 let's get it right here a wise grace a person who bathes in this
+54:04 fountain whether he be of a hundred or a thousand years will regain the age of 32.
+54:14 now when it there jc uh supposedly he was hung on a tree what in the book of acts you know he's hung on a tree so
+54:22 he was hung on a tree with a 33 but every time you baited that fountain you back to 32.
+54:33 i mean y'all smarter than me you know y'all put this together you know we're just talking about the rex naga in town we're talking about
+54:41 that we i don't go to i ain't got to go far to put this david flow together it's right in front of our face bones
+54:50 everywhere we look we know we're talking about the negotias of ethiopia but then you say which one
+54:59 which naga which which chestnut bay
+55:13 we got that before man left uno for that great drop man back in 2016 man so the cabin in the guys the niagara
+55:21 okay you see we talking about uh john i mean jack i know you're still in your box you know what i mean
+55:29 but you know go ahead and take a peek out see we talking about the naga
+55:38 the negus the lions of judah
+55:46 negotias jack okay okay man so when i say naga i we talk
+55:52 naga we're talking about the khans the kings talking about sham jack
+56:02 i'm gonna press the job we're just putting it together in real time
+56:10 this is our investigation you know how it is man when you are really searching for something man you're really searching for something
+56:19 and you got people in there just trying to kick your books around trying to kick around your stuff because they see you popping off this is what it's like to be caught up in our
+56:28 team see he played this as some type of uh
+56:36 you know degrading thing like oh look i caught him in a naga moment a naga's being nagging a nagas let me take
+56:46 man let me take you into this moment right here and this is president john 60. you know we could do some reflecting we could do some reflecting
+
+## Chapter 6: Prophetic connections (56:53)
+56:53 you see jack right here in this moment i was preparing for my tribe
+57:01 to meet me on the lam or not i mean not you might not but you know my knackers
+57:08 this is right before you know the cuv 2020 there's a couple days earlier i was getting familiar with some of the back roads jack
+57:16 so that when my tri was here we can take the best path necessary to get to the land and when you see me popping off like
+57:24 this is because i was literally man lost offending backwards and look you know all praise of why i had my gps on my atv Sign in
+57:33 jack and i made it back into the highway jack and i'm excited like a mug jack because i popped off
+57:40 and i said now i know my way and all praise the wild you know we got
+57:48 to our land to our peace you know one of them you know i'm saying and uh
+57:54 all praise hawaii for the tribe so you you caught me in the naga going naga moment
+58:01 jack because the khan's gonna be a car and celebrated victory just like this president john 60 is a victory
+58:09 and i guess you was just supposed to be a part of it man he was just supposed to be a part of a
+58:15 jack-in-the-box look at jack-in-the-box hey i didn't even peep the face of old jackie boy
+58:23 can i take a screenshot of this face maybe this is going to be the thumbnail jack this really looks like jack in the box just look at his eyes
+58:32 look at his eyes look how disgusted he is a naga going nagar look at his lips they're disappearing
+58:38 again jack this is what it looks like when the naga go naga this is why you uh
+58:45 got this scowl on your face
+59:00 shut up
+59:14 jack we're just popping off
+59:23 jack they tried to erase us they tried every trick in the book so that we will never
+59:31 find our creator directly again no one comes in our hoods to tell us to connect directly to the creator jack
+59:40 i don't want to make this about you i'ma move on from this just let this be a teachable moment jack you walked into our dojo
+59:50 with this scowl on your face jack there's not a lot of room and time
+59:58 for this type of uh static you know the static that you're in right now
+1:00:06 that's what the end of days is about these aren't the end of our days jack that's why we're popping off
+1:00:14 and you're scowling because you know this is the end of your days no more synthetics on this earth plane
+1:00:24 unless they're keeping the code in the frequency ready to tune all the way up into mama and that's it
+1:00:34 you can't just keep kicking new testament jargons about jc trying to syncretinize him into condy
+1:00:42 that is sin cretinism jack that is a fusion jack of things that should not be
+1:00:49 fused yet and you're not breaking down no real connection between president john and jc other than the fact
+1:00:56 that we're talking joshua and other than the fact that we're talking johnny the baptist
+1:01:06 because now we have to look at all the priests kings all the prestige and this is why you're scowling because you see us popping off
+1:01:14 man yeah do you believe in superheroes my
+1:01:22 naga you believe in superheroes
+1:01:37 many over here trying to give us super nagas we just got the noggins with the super powers
+1:01:47 and we got our superpowers right here man it's the vibration
+1:01:54 welcome to president john installment number 58 and this jabroni
+1:02:02 jack in the box you want to chime man you want to say something jack go ahead go ahead 58 installments thank you
+1:02:10 jack-in-the-box now get your ass back in the box you stay there man until we speak on you man Sign in
+1:02:16 until we speak on you we're just popping off the coat for alta rock you know
+1:02:24 connecting it with the ken knights director bites you know back to the jeremiah flow back to the cafe
+1:02:29 coffee the cafe the cafe that the jaw flow he don't know what
+1:02:37 we're talking about y'all he's in the box we're popping off president john 58 you
+1:02:44 see we popping off or you want to get some of this tail spin jack okay okay
+1:02:50 all right so let's talk john the baptist preston john preston john was john the
+1:02:59 baptist he wasn't a black superhero that that what that was
+1:03:05 yeah the real jesus all right one more time we're gonna pop
+1:03:12 off y'all i told y'all man this is for entertainment purposes only man
+1:03:19 john oh man john was john the baptist he wasn't a black superhero that
+1:03:27 that what jay that was a the real jesus you know
+1:03:38 what's wrong man like hey why are you doing this with your voice and going great like come on man you talking to grown
+1:03:46 people why are you doing these childish voices even the way he reads
+1:03:53 these links that he's getting from you you already know taking crumbs off the table
+1:04:00 playing games with these childis as voices jack this is why you're in your box
+1:04:08 superhero that was a the real jesus you know and that's what you're going
+1:04:15 that's what i'm going for got it god that he's the real jesus no jack
+1:04:24 i don't need to make anybody the real jesus when there is no jesus you can't make something real that never existed
+1:04:34 now am i trying to make him the real joshua i don't have to because joshua by definition is a prester
+1:04:42 john priest king i don't have to squeeze him into joshua it fits my nag
+1:04:49 kitsakoto the mormons know they call him jc jack did you know or are you in your box
+1:04:57 but guess what quizzical automatically fits the title of priest king he led his people to the promised land jack
+1:05:05 yeah mo shay he's king of kush for 40 years according to the book of jasher jack
+1:05:13 did you know that or are you in your box king of kush priest priest king
+1:05:22 preston so this is what we see we're talking our lineage our ancestors
+1:05:29 this ain't got nothing to do with you this ain't for entertainment for us we're using you for entertainment at this point
+1:05:36 jack this is a victory a victory lap a resting power to the real one neighborhood nipsey
+1:05:44 you probably don't know nothing about it cause you're in your box jack but we reached preston 60 for the real
+1:05:53 one nipsey man hello hawaii man peace to the streets man everywhere you know i'm saying peace to the real ones we do it for the real ones
+1:06:02 jack you don't know what we're talking about because you're in your box so the real jesus no we don't have to
+1:06:12 make him the real jesus he's the real david jack that's what we're going for see when you assume things you make an ass
+1:06:20 out of you man don't tell us what we're going for don't tell us our motto jack you know what our motto
+1:06:27 is jack hosea three sikhawa and the baptist he wasn't a black
+1:06:35 superhero that was a the real jesus you know and that's what you're going Sign in
+1:06:42 for let me see and then you chase yourself that's what you're going for no jack i'm going for hosea three all right we're talking king that we and
+1:06:50 who did you say he was man eight fifty-eight installments
+1:06:58 of president john preston john was john the baptist he wasn't
+1:07:05 all right let's go preston john was john the baptist
+1:07:13 let's uh tear up this whole theory of this e-zeus being the king
+1:07:22 because you know it's something new jack let's talk about it john
+1:07:30 the baptist man let's let's just belly flop i mean not you know let's let's start with the new
+1:07:38 jack let's start with the new matthew 17. let's start with the new let's see how we can put this together jack because we know they like to
+1:07:46 give a little truth in their devil pie you know what i'm saying a little piece is that going to be a little true
+1:07:53 because they're going to need you to connect to a jack that's just how how the alchemical serpent rocks man we're talking alchemy we're talking
+1:08:02 energy lego i want to get it from
+1:08:08 let's go right here right here
+1:08:24 this is big enough for 12 right here but i'm saying to you that elias has come already let's back it up so he's talking about
+1:08:32 the issues again jack i know i call you jack but there really ain't no j
+1:08:40 so i guess you're more like yak yak yakity yak how about that man your yak in the box
+1:08:47 oh got em again jack entertainment purposes don't get offended and so look
+1:08:56 check this out yeah but i say unto you that elijah or elias is come
+1:09:04 already this is what your zeus is remember there's no jay jack so it's just issues or zeus you know jupiter you know the
+1:09:12 same thing they've been worshipping packaged in the new with a new king a new hero a new romance you worship jupiter jack okay
+1:09:21 that's what you've been worshiping that's what you brought over here jupiter jack all right jupiter saturn this is what you rock with
+1:09:28 all right zeus jack this is you or ra right or what horus you know how you want to flow atlantean
+1:09:37 priest kings are not our priests kings jack atlantis is a hijack yeah atlantis ain't us even if nagas want to connect to the
+1:09:47 shiny stuff verse 12 again but i say unto you they're asking your zeus excuse me if i just call him zeus jack
+1:09:56 okay he said unto them elias truly shall first come and restore all things now he's actually speaking a bit
+1:10:05 of truth drum roll jack you're in the box you might as well bang on the drum jack
+
+## Chapter 7: The covenant and the redeemer (1:10:12)
+1:10:12 or yeah but i'm saying to you that it lies come already and they knew him not
+1:10:18 elijah came already and they didn't know but here's how he puts his own little suffering and open
+1:10:26 have done unto him they've done unto him whatsoever they listed likewise shall also the son of man
+1:10:34 suffer now he brought it back to him stop it hijack city zeus stop it zeus cut it out man you just said a
+1:10:43 little bit of truth let's just hang on that for a second elijah came already they knew him not Sign in
+1:10:51 then the disciples understood that he spoke unto them of john the baptist jack if you got that previous drop
+1:10:59 you already know yeah yeah kitty yak don't talk back stay in your box man
+1:11:05 john the baptist is elijah
+1:11:14 because the even the disciples know even the disciples know that he's just speaking of johnny the
+1:11:22 baptist man who you just said is let's just make sure we're not tripping
+1:11:32 it wasn't a black superhero that was eh 58 stalumas
+1:11:44 john was john the baptist he got you got you guys president john
+1:11:50 is johnny the baptist even your zeus
+1:12:02 is saying it's so but the connection here is elijah
+1:12:10 now how can we further connect elijah let's go to malachi 4. stay in your box jack
+1:12:19 yeah and don't speak back just stay in your box man for for here on out you're going to stay in your box i might give you a little
+1:12:26 dismount as i you know go ahead and uh you know spiral up but you know for now stay in your box yakity yak don't talk
+1:12:34 back malachi 4 for behold the day comes it burns as a
+1:12:45 furnace and all the proud and all the work that work wickedness jack shall be stubble
+1:12:53 bearing false witness on hawaii is the ultimate wickedness and the day that comes shall set them
+1:13:01 ablaze says hawaii of hosts that it shall leave neither root nor branch but unto you that
+1:13:09 fear my name or we say respect or obey because their english wants to get us into a fierce spell
+1:13:18 you know what it means to be obedient shall the son of righteousness arise with healing in his wings and you shall go
+1:13:26 forth and gone ball and calves of the stall and you shall tread
+1:13:33 down the wicket so when you talk about that gum man you talking about the third letter in the picto paleo
+1:13:42 hebrew jack god it means literally that you're gathering that you're walking you're going to be
+1:13:49 treading down the wicked for they shall be ashes under the soles of your feet this might not mean much to you
+1:13:56 jack maybe you know from a from all a perverse point of view you you might think that
+1:14:03 um that you know you're good and you know i'm wicked you know that the world is wicked you're good you know
+1:14:10 no jack you are the wicked because what does it mean to be wicked
+1:14:20 it means number one that you're putting a power before your power and you're forgetting about rule number one don't put no power for your power
+1:14:27 why because beside me there is no savior once you break that you're in the
+1:14:36 you're you're in the vein of wickedness man all right you're in the you're in the line the the company of wickedness at this point
+1:14:45 you gotta first understand commandment one and know that you don't need another save see jack
+1:14:52 it's a teachable moment even for you even if you're in your box man okay we wouldn't do this if we didn't
+1:15:00 care about you i'm not asking for the utter destruction of everybody that looks like you jack
+1:15:08 because everybody that looks like you ain't you everybody that looks like you ain't got the same frequency or are making Sign in the same choices
+1:15:16 i fall back and just leave it to hawaii and know that there ain't no other savior but our creator it's very simple it's very easy
+1:15:26 malachi 4 remember you the law of moshe
+1:15:33 because look we popping off this might not mean much to you chet but our enemies being ashes under the souls of our feet
+1:15:42 we gotta think about who our enemies are first we gotta know who we are you shall tread down the wicked well who
+1:15:51 are we who are we to speak such such you know nonsense right because this must be
+1:15:58 nonsense jack it must be nonsense for us to take a hold a foothold of who we are
+1:16:07 and by the way jack don't don't go crazy when we talk dragon and nagas we just say meteor jackie
+1:16:14 you talk meteors all the time jack i mean come on we're talking meteors right we're talking dragons we're talking
+1:16:21 meteors but honestly jack because i'm asking you who are we we are the ones that have been found here jack
+1:16:30 not brought here on boats we are the fierce ones that you fought jack the violent ones that you fought jack
+1:16:38 male or female man or woman is a dragon jack
+1:16:45 yeah y'all [ __ ] up jack y'all kind of [ __ ] up jack because it was easy to conquer a
+1:16:53 dragon when the dragon fell asleep but now that we popping off and sparking off
+1:17:01 jack we remember who we are man preston john 60 if you don't know anything by now at
+1:17:08 least walk away with this jack then when we talk the american and this
+1:17:15 country america you need to know who is the america and when we say god
+1:17:22 we're talking priest we're talking we agree a native of america got you
+1:17:31 originally applied to the aboriginals or originals or the copper color
+1:17:39 races that were just now found here by the europeans so what we're saying jack is that you
+1:17:46 just found all these brown-skinned copper-colored nagas
+1:17:54 right here and according to the british museum circa 1530 right here is
+1:18:02 india's superior i mean you see cuba jack you see a south america jack
+1:18:10 and right here in the four corners i brought the mormons up for a reason jack because they knew they were going to the
+1:18:16 land of president john judah is utah as you die
+1:18:24 the spanish spelled it y-u-t-a utah utah or you da cathay jack india superior
+1:18:32 when you talk indians we're talking superior indians the tribes of prestige the tribes of moshe
+1:18:40 meshi mexico mexico the same word play jack and it's ain't no play play
+1:18:47 this is the outline of the ms map in the british museum showing connections between marco polos asia and the new
+1:18:54 lands circa 1530 bearing straight also known as the strait of antion let's talk about the anon
+1:19:02 kingdom the kingdom of annie on the rex regnum jack and how did genghis khan
+1:19:09 fight the war with preston john did he cross from way over here or did he just step on over
+1:19:16 and have a nice squabble right here for the promised land my naggers
+1:19:23 now i'm just talking to my noggies jack you're in the box you're in the box you're in the box we got presta giant in north Sign in america
+1:19:30 you're in the box matter of fact john does north america exist or we're just talking asia and if they lie to us
+1:19:38 and have us calling this thing north america the whole damn time when we're just in greater asia india
+1:19:46 superior land of prestige cathay mexico
+1:19:54 messi is moshe where are we jack are we in the east of the west because you know we flip the maps i mean you're a flat
+1:20:02 earther right copper color races are the kind jack
+1:20:11 and that's all we're talking about with elijah we're talking the khan remember you the law of moshe
+1:20:19 my servant which i commanded unto him and who robbed for all israel even statutes and ordinances behold
+1:20:26 i will send you elijah the prophet jack
+1:20:38 before the coming of the great and terrible day we're talking end of days again jack we're not talking about something that's happened already we're talking end of days
+1:20:46 elijah is coming we're talking messengers man right i mean let's back it up to uh
+1:20:54 chapter one malachi one you know we're talking messengers right jack we just wave surfing man we do this jack
+1:21:02 like a lot of y'all get it twisted but you know drop do this you know that's what we do you know what i mean we're just bringing it all together y'all gonna be patient
+1:21:11 and see what we're building all price why because if you're gonna tell us that anybody's built what we've built
+1:21:18 over the last four or five years or so you out of your monkey brain mind you know what i'm saying
+1:21:26 all praise for why we've built what we've built our perspective our flow our dragonfly
+1:21:34 360 degree flow and if it ain't about the cold don't bring it up to me if you're on your emotions don't bring it up to me
+1:21:43 i mean i just appreciate the trial that's rocking man that sees clearly in that nose man
+1:21:50 that we coded up and everything we do is for the clarity and for the code cause that's all we're
+1:21:58 talking about that's all we talking about
+1:22:08 let's get it right here verse nine and now i pray you and treat the faith for a while that he may be gracious unto us this
+1:22:15 has been of your doing will he accept any of your person says a while of hawa of hosts oh that there were even
+1:22:23 one among you that would shut the doors that might not kindle fire on my altar in vain
+1:22:31 you want to talk to kendall and talk to vanity i have no pleasure in you says hawaii of hosts neither will i accept an
+1:22:38 offering at your head so we don't need those sacrifices we've been the sacrifice
+1:22:50 the table of hawaii is polluted and the fruit thereof even the fruit thereof is contemptible verse 13.
+1:22:58 you say also behold what a wariness it is and you have snuffed at it
+1:23:06 says hawaii of host and you have brought that which was taken by violence
+1:23:14 violence jack violence but now apply to the
+1:23:23 descendants of europeans because of violence
+1:23:30 who's their marukan
+1:23:44 who's the american this is what it means when we see kawaii
+1:23:53 first it's that there ain't no confusion that there ain't no robbery and
+1:24:01 nothing's taken from the children ever again so much has been taken from us that Sign in
+1:24:10 right now we pop off we are in remembrance
+1:24:18 yeah they work wickedness that work wickedness are built up yeah they try a while
+
+## Chapter 8: Geography and history myths (1:24:27)
+1:24:27 and we and now we call the proud happy yay they that work wickedness are built
+1:24:35 up yay that tri-hawa and are delivered then they that feared oh why spoke one
+1:24:43 with each other and hawaii hearkening her and the book of remembrance was written before him for them that feared or obeyed
+1:24:52 our creator kept the code and that thought upon his name and that they shall be
+1:24:59 mine says this is our treasure in the day that i do make even my own treasure
+1:25:07 will i spare them jack that's our story that's why we're searching because we've been spared
+1:25:15 we could have been destroyed by by the wickedness of your people and we could have been destroyed by the wickedness of our own
+1:25:24 but hawaii spared us his own son that serves him what
+1:25:32 as a man spares his own son so this new son is replacing
+1:25:40 his own son that's his own people then shall you again discern between the righteous and the wicked between him
+1:25:50 that serves for one him that serves him not this is what we're doing right now we're in the process of discernment
+1:25:57 even as we investigate to discern the righteous and the wicked that just means who's really on the cold
+1:26:05 and who's trying to trample and now just because somebody might be off cold don't mean they really are wicked it means they might not be
+1:26:13 you know know the uh you know flow no they drop they might not be surfing the wave yet you know so it's not about declaring
+1:26:21 people wicked for us it's about those that are purposely trampling righteousness purposely trampling the
+1:26:29 code that makes you wicked not because you messed up this shabbat or that should buy or yada yada
+1:26:35 is cause you purposely don't give a damn and you're purposely seeking to destroy
+1:26:42 those that do
+1:26:51 behold i send my messenger what messenger we're talking john the baptist we're talking elijah
+1:27:00 and he shall clear the way before me come on jack you still in your box you ain't broke
+1:27:07 out have you made me send my dog squad you know to go fetch them dogs jay
+1:27:16 behold i send my messenger who's the messenger jack because right
+1:27:24 now you got a new king who is the messenger for why that comes to clear the way
+1:27:32 before hawa and hawaii whom you seek will suddenly come to his temple in
+1:27:40 the messenger of the covenant whom you delight in behold he comes says hawa
+1:27:51 but who may abide the day of his coming and who shall stand when he appears for he is like a refiner's
+1:27:59 fire who the messenger jack
+1:28:07 messenger back to malachi 4.
+1:28:17 for behold the day comes and it burns as a furnace and all the proud and all that work wickedness shall be Sign in
+1:28:26 stubble behold i will send you the messenger
+1:28:35 oh elijah the prophet elijah the prophet the same elijah the prophet that
+1:28:43 is being spoken of in matthew 17 who is john the baptist the same john
+1:28:51 the baptist that you just called president john jay it's time for you to take a walk with us jack let's go
+1:29:00 the same john the baptist that you just called preston john jay hey this is that one thousand dollar book
+1:29:07 i've been telling you about jack and we've been surfing the wave with and i've been sending this out to make sure everyone got this drop
+1:29:14 and please believe either pack you're gonna have this drop let's go
+1:29:21 this is paige we own 313 all right of this one thousand dollar book
+1:29:29 medieval empire of the israelites see jack we ain't just talking [ __ ] oh you know oppressed it couldn't have
+1:29:38 been this and you know he was really a christian he was really john the baptist the super you know christian of christians and he came from christianity
+1:29:45 you're saying all this and you ain't proving nothing what you're gonna read it off a page and that's it or you're gonna
+1:29:53 give us some substantiating drop some evidence see the drop is the water jack maybe you need some i guess that's why
+1:30:01 you're over here i guess that's why you're in your box look the symbol of the grail right you
+1:30:08 like to talk holy grail don't you jack let us return however to the holy blood and the holy grail the symbol of the grail is a symbol of authority and
+1:30:16 traditions which are inherited it is part and parcel of the legendary preston john the legend of whom was spread widely in
+1:30:24 the middle ages john oh john the baptist or elijah
+1:30:32 was the master of the huge empire he was omnipotent and all powerful kings and czars were for him only subjects
+1:30:40 tractors paul camirus paul caramis calls john the king of kings now we're talking about the rex
+1:30:49 nagoos the naga jet so when i say naga i'm referring to the king of kings and i'm letting my nagas know
+1:30:58 that we are in the flow in the vibration of our diawee of our queen sheba
+1:31:07 of our you know mamas of our fathers of our regal nation track
+1:31:15 this ain't got nothing to do with you the king of kings wrecks neck this rex regular ain't got nothing to do
+1:31:22 with no hygiene because by nature you're the head and not the tail
+1:31:28 but this job this prester combines in himself spiritual and
+1:31:36 secular authority now we just got that he's immortal you said he ain't no superhero jack i'm
+1:31:44 gonna need you to recant that statement because this looks very superhero-ish to me but i'm not talking the issues i'm
+1:31:52 talking about judah not jewish he combines in himself spiritual
+1:31:59 and secular authority that means he got authority over the spirit flow the
+1:32:06 the ether flow and the earthly flow jack this is authority now who takes
+1:32:13 this immortal authority away the same authority they were searching for for how long jack count with me 11 45
+1:32:23 to 16 45 this is a monument in portugal
+1:32:33 huh he ain't no superhero well you show me
+1:32:41 you know the uh qualifications jack i mean you got a very high bar you want to set man if you Sign in
+1:32:48 don't think this is a superhero the real supernova he got the spiritual authority and he
+1:32:56 got the earthly authority and he can say about himself pressed to john by hawaii's grace lord of all lords who are
+1:33:05 beneath heaven who are only beneath heaven from the rising of the sun of paradise on earth if they say the sun rises in
+1:33:14 the east and sets in the west then the rising of the sun to paradise on earth must be talking about west west y'all
+1:33:22 a west west yo land oppressor john america
+1:33:30 rising of the sun to paradise on earth presto john
+1:33:44 so they had to replace this with jc and when you say that we try to make this the new jesus or you know trying to
+1:33:52 look man look man that jabroni that you were worshiping that jupiter wishes he was the real president
+1:34:01 that that jabroni wished he had the actual authority if you had the authority you wouldn't have a scripture in matthew 28
+1:34:10 saying all powers now given to me i now have the authority under heaven and earth how could that be
+1:34:16 there's already a pressure only are beneath heaven from the rising
+1:34:24 of the sun to paradise on earth how do you replace this with the matthew 28 and all the medieval sources preston
+1:34:32 john controls and holds back the tries of gog and magogs and controls the scenes and unseen worlds jack
+1:34:41 does jesus control the scene in unseen world well if he does he's just duplicating
+1:34:48 presta john now here's the here's the rub here's the rub
+1:34:56 if john is john the baptist then he can't be jesus right
+1:35:04 i mean by default so now you got a joshua
+1:35:12 and a presto job or a david or you have a moses and a david
+1:35:20 which is why in our investigation we compare you know these particular caricatures you know i'm saying we we try to get the babies off the bath
+1:35:28 water over here and say okay moses you know fighting giants david fighting giants
+1:35:37 moses king of kush who is the hindu kush or the ko fara al tarak
+1:35:44 and are these the same as the karakatai under wang khan and preston john and hong kong you know i'm saying
+1:35:51 so we're tied into mongol history because the mongol history is the russian or russian history
+1:35:57 and the ruses are the picks or the and ruse which are the kindred to the kings of jerusalem
+1:36:07 so the mongol history plays it's the israelite history and then we got of course the indigenous
+1:36:16 history that's connected you know threatened through all this now they're saying this president john controls the scene
+1:36:23 and unseen worlds he impedes the penetration into his kingdom of lions and giants or
+1:36:30 the imperial military units of who genghis khan
+1:36:38 who would be the lions and who would be the giants they say the giants according to the epic literature or
+1:36:45 of those times were worshipers of the wolf in back of that marco polo they had the genghis khan
+1:36:52 and uh who's that batu khan or kublai khan and they were all the wolf people talking about being wolf people
+1:37:00 so they always talk about being wolf people over there man i worshipper of the wolf is to worship the dog to worship the dogs the worship
+1:37:07 the sinus the follies and you're gonna have to tell me about the shepherd's syphilis jack i'm not gonna let you out that box Sign in
+1:37:15 you ain't getting out this box man some sources maintain the kings versus alexander the great roman empire oh gear king of denmark and others may
+1:37:24 have visited the kingdom of president john and there were accorded legitimate legitimatization of their status as rulers
+1:37:32 in order for you to be legitimate legit you need to come see the presta con da we
+1:37:41 see there ain't no room for your jc jack not when this is real and just like you acknowledge that they added a thousand years to the timeline
+1:37:52 check it we're right back there in the same spot 12th century 11th century 13th century as the real drop that's gone down
+1:38:00 that's what flamenco anatoly has been breaking down that's when the true history is happening and they pushed it back
+1:38:08 thus adding time oh yeah it's a it's a crazy uh tango they do
+1:38:15 but john's kingdom is named the empire of the great khan and we both know that this is where they
+1:38:23 were looking for the great khan even in the british museum is going to tell you that
+1:38:30 they finding them india superior here oh columbus he's lost looking for india we're going to get on this cuba man
+1:38:38 we're going to get in this cube man let's go man y'all ready to pick it up y'all ready to pick it up and how we doing man
+1:38:44 how we flow make sure we oh perfect y'all hey man we right we hey we got them right where we want them
+1:38:53 because they say they saying that preston john is johnny the baptist well let's talk john because the talk john is to talk to kang
+1:39:01 the khan so you in order to be a legit ruler on earth my naga you're gonna have to come see
+1:39:08 david the same david hosea three you search for hawaiian khan
+1:39:14 die we the same david we're going to get on our joshua flow
+1:39:23 here we go get on our joshua flow can we just talk to reflections right let's go let's go so john's kingdom is named the empire
+1:39:31 the great khan in mysterious and miraculous stories that is the con father this is where they get the godfather from we're just talking khan
+1:39:39 father and slavic about khan or vatican batu is vodka let's push jack aside man he's
+1:39:48 out of here let's go so check it khan khan we're here we hear my noggin let's go let's go i'm talking to you let's go
+1:39:56 so we know the vatican is the by two now the batu also just means house so it doesn't have to refer to gangs khan's batu cod
+1:40:05 that's just you know something that could be a coincidence or maybe just you know named in that you know named after that
+1:40:13 but we're just talking about the house of the khan the house of the khan the vatican is by definition the house the bot
+1:40:22 of the car all right who sits at the center of the world oh i mean you are a flat earther right
+1:40:30 jack all right man let's push him back to the side i had to take out your box for a minute center of the world jack all right
+1:40:38 all right let's go let's go man let's have some fun man we're going we going we're going to get
+1:40:46 it like this hit it right here man let's go to 208 actually
+1:40:53 i wrote a couple pages down jacks i didn't want to miss nothing you know what i'm saying now let's go my knock let's pop off
+1:41:01 that's poppa let's go to 208 you pull it up you shout everybody should have this by now man we
+1:41:10 done you know we didn't make sure man we had a whole a whole telethon to make sure this went out yeah so Sign in
+1:41:17 hopefully you got it if not if you still ain't got it don't even trip and go ahead and email me man music at 432
+1:41:24 the drive.com let's go all right 208 we're pulling out we pulling the
+1:41:32 let's talk john the baptist let's talk john
+1:41:40 most likely up back in the backyard so we talk carry it we're talking the car all right
+1:41:47 they were trying to baptize the car even among the kid on themselves and the tribes of western manchester who were subordinate to them some
+1:41:56 christian element was found that gave rise to the appearance of prestige when he mentioned christian
+1:42:04 element they're just saying he's connected to the magi he's connected to the ancient love song he's connected to the lineage
+1:42:12 that says most likely this is a reflection of johnny the baptist so oh jack in the box you know
+1:42:21 it wasn't that off man wasn't that off oh jack in the box it wasn't that off i mean maybe there is a connection
+1:42:28 man shout out to the originals shout out to the originals man let's go ahead and get some original vibration
+1:42:35 going on
+1:42:42 we come here for the vibration sometimes we have fun with the information
+1:42:49 but the vibrations leading us back to the water we don't nobody nothing else
+1:42:57 but to maintain our flow to stay true to not switch up to be the strong arrow
+1:43:06 shot by the strong arch this is press the child installment number 60 popping off in the
+1:43:22 investigation elijah the prophet
+1:43:31 is john the baptist is president john is the messenger
+1:43:39 the messenger before the coming of the great the great and terrible day what day is that this is the day we keep talking
+1:43:47 about right we just had our day of atonement you know just popped off the tabernacles managing we
+1:43:54 just blew them trumpets y'all saw me popping off even jack-in-the-box was was scowling at me when i was popping
+1:44:01 off my blowing the trumpets for you know what i'm saying in real time in udall with the scowl on his face because he's
+1:44:09 looking at that terrible day and oh boy he shall turn the heart of the fathers to the children and the
+1:44:18 children the heart of the children to their fathers lest i come and smite the land with utter destruction
+1:44:32 so let's put it together john the baptist
+1:44:38 matthew 17 is elijah
+1:44:45 john the baptist is a reflection of president china
+1:44:55 or you could just say it's all the same thing now who was he baptizing let's let's slow down right
+1:45:03 we're talking about the baptist let's not get it twisted i'm not saying he's saying holy ghost oh holy ghost
+1:45:11 no we ain't talking the holy ghost who is he baptized
+1:45:21 matter of fact how many baths did presta and his tribe take in the felt
+1:45:33 because we know we're just talking black kings and you know i know you say he's not black he can't be a black
+1:45:40 superhero right but these nagas in these ghettos these jews these judas
+1:45:49 and these ghettos we need us a hero and the hero is the messenger Sign in
+1:45:58 the messenger has been sent to pave the way yeah the messenger has been
+1:46:07 sent i will send you elijah right he already had his flow
+1:46:15 now he's coming back before the great and terrible day
+1:46:38 oh behold i send my messenger and he shall clear the way before
+
+## Chapter 9: Miraculous biblical accounts (1:46:47)
+1:46:47 me ain't this important to anybody are we the only ones seeing cliff
+1:46:59 i know islam got their own messenger right that's why we're not talking about the same power
+1:47:06 see our power sends messengers from our stock from our tribe and from our
+1:47:13 flock we don't have no other prophets outside of israel never why would hawaii need a prophet
+1:47:23 outside of israel or not why when there's a forever king
+1:47:31 forever behold i send my messenger and he shall clear the way before me
+1:47:39 we're back to elijah right so this brings in our moses david connection again
+1:47:47 it would make sense with the most shade joshua flow especially since in certain sources in the quran
+1:47:55 joshua is the son of maryam not mary yeah you gotta marry him and a mary man
+1:48:02 we got reflections right but who's the messenger
+1:48:08 john the baptist and who's he baptizing
+1:48:21 know that we were born and blessed in the womb of our mother 560 two years ago and have taken we have
+1:48:28 bathed in the fountain six times bathed in the fountain of youth six times so
+1:48:36 when we talk about johnny the baptist factor in president john factor in the
+1:48:44 fountain factor in the water most likely this is a reflection of john the baptist
+1:48:51 baptizing in what he bathed his tribe his whole tribe
+1:48:59 six times manager in the fountain of youth and this is at 11 65 this is out the 1165 letter
+1:49:07 i so his tribe have been bathed and babed and bathed in the water
+1:49:14 that's a real baptism when you turn back to the age of
+1:49:26 32.
+1:49:29 these waters in the beach don't do that there's water in your bathtub in the pool don't do that that's a fake
+1:49:36 baptism that's a what that is a reflection of a baptism
+1:49:44 that's a reflection of john that's a reflection but not just like the pope is a reflection of
+1:49:51 press to john today your baptism of our reflection of the fountain that the water was turning the tribe back to the age of 32.
+1:50:07 that's a baptism so when you say john the baptist jack jack in the box he's still there you know i don't know man but
+1:50:14 you know i'm sure you in your box going crazy by now hey welcome welcome to the drop you know
+1:50:23 enjoy enjoy the flow enjoy the water because we're just talking the water the baptism
+1:50:31 the reflection we're just talking to priest king let's go and once we see
+1:50:40 john the baptist christ christ must appear shortly thereafter so who's their christ who's their anointed
+1:50:47 who's their joshua well there's a lot of reflections of this joshua Sign in
+1:50:56 but they're all going to circulate around this time period
+1:51:02 the same time period as kids are called who led his people to the promised land
+1:51:10 just like joshua and this is why the mormons call him jesus although they mean joshua so when
+1:51:20 you talk john the baptist and who is he baptizing
+1:51:28 factoring kids are cold
+1:51:35 the priests can't factor in joshua especially when we're talking duplicates and phantoms i mean
+1:51:43 joshua 3 alone will let you know that you got apostles you know jesus got his
+1:51:51 apostles how many apostles he got an apostle jc got 12 apostles something
+1:52:00 crazy
+1:52:21 in a while said unto joshua when joshua 3 verse 7 this day will i begin to magnify
+1:52:28 you in the sight of all israel that they may know that i was with moshe so
+1:52:38 i will be with you see so this is an example of a documented point
+1:52:46 where hawaii is making a covenant saying i'm going to be with you the christian says well jesus was always there and he's the son so
+1:52:55 there needs to be no declaration he's just the son and he is god all these assumptions without any proof
+1:53:07 this day will i begin to magnify you in the sight of all israel this is what hawaii does
+1:53:14 when he raises a khan that they may know as i was with moshe so i will
+1:53:22 be with you and thou shalt command the priests that bear the ark of the covenant saying when
+1:53:30 you are come to the brink of the waters of the jordan you shall stand still in the jordan whoa you saying
+1:53:39 presto john is not a superhero but this priest king joshua
+1:53:46 who you love that joshua walking on water but this joshua right here though
+1:53:53 this joshua right here is doing real magi frequency
+1:54:02 connectivity with the water behold the ark of the covenant verse 11 of a while
+1:54:09 all the earth passes on before you over the jordan now therefore take you 12 men out of the tribes of israel for every
+1:54:19 tribal man wait a minute joshua got 12 disciples
+1:54:25 and you got to choose your joshua and it shall come to pass when the souls of the feet of the priest that bear the
+1:54:34 ark of hawaii the lord the power of all the earth shall rest in the waters of the jordan that the
+1:54:42 waters of the jordan shall be cut off even the waters that come down from above so joshua because of the powerful walk
+1:54:51 stops the water falls and parts to jordan allowing the tribe
+1:54:58 to walk on dry ground that's not superhero stuff
+1:55:06 i think we got a bunch of superheroes in the tanakh manager i'm just talking to my nagas now i'm just talking to my nut
+1:55:14 let's go let's pop off okay so we got 12 men joshua one out of each tribe now
+1:55:24 that that's fair that makes sense okay
+1:55:32 and the feet of the priests that bore the ark were dipped in the brink of the water for the jordan overflowed all its banks all the time of the harvest that the waters which came down Sign in
+1:55:41 from above stood and rose up in one heap a great way off from adam the city that is beside zaratha
+1:55:50 and those who went down towards the sea of arabah even a salt sea were wholly cut off and the people passed over right against
+1:55:58 jericho we're talking joshua we're talking to quetzal
+1:56:04 kodo we're just talking to lofty draka the rainbow dragon joshua right
+1:56:14 the bow in the sky and the priest that bore the ark of the covenant for why stood firm on dry
+1:56:21 ground and this is better than uh walking on water when you can park the entire you know river when you could park the entire
+1:56:30 flow my knock when you can control the water you know i mean this is a whole other level of magi when you can stop the waterfall allow
+1:56:39 the whole tribe to pass over on dry ground who did eat seuss lead anyway where did jesus take you
+1:56:48 did jesus take you anywhere all david's take you somewhere in my life all my shades take you somewhere
+1:56:56 you overcome the static in real time man that story over there is a bunch of fluff no war popped off
+1:57:04 no priest king you know what i'm saying no slicing and dicing no hijack free ism just a promise to
+1:57:12 return you better choose your joshua and know that this joshua is also returned and you're going to
+1:57:21 choose your joshua because this is the one they're afraid of we're talking priests cause right priest king khan
+1:57:30 12 men right
+1:57:38 joshua chapter one
+1:57:50 hey we made it y'all preston john number 60 and i'm glad we're doing this in style like this now we styling them
+1:57:58 this feels like a victory lap
+1:58:22 so when we talk joshua when we get back into this john the baptist and there's jesus being born you know who are we talking about
+1:58:30 if president john is john the baptist then the jesus they're talking about that's this sign that has this star of
+1:58:37 bethlehem which is really just a dragon shooting star meteor right
+1:58:45 so whenever oppressors popping off you see this dragon in the sky moses my servant is dead now therefore
+1:58:52 arise and go over this jordan and all these people into the land that i do give to them
+1:58:58 even to the children of israel every place that the soul of your foot shall tread upon to you have i given it
+
+## Chapter 10: Concluding reflections (1:59:07)
+1:59:07 come on as i spoken unto moshe from the wilderness in this lebanon even into the great river the river euphrates
+1:59:16 what we talking about euphrates in america all the land of the hittites and unto
+1:59:23 the great sea towards the going down of the sun shall be your border that is going to connect with the arnon or any uh straight of antion
+1:59:32 connection the borders so i will be with you and i will not fail you nor forsake you be strong and of good courage
+1:59:41 this is hawaii shouting out to the naga today be strong and of good courage for thou shalt cause this people
+1:59:49 to inherit the land which i sworn to their fathers to give them only be strong and turn not from it to
+1:59:58 the right hand nor turn to the left that you may have good success wherever you
+2:00:05 go this book of the law shall not depart out of your mouth we keep the code by not Sign in
+2:00:13 but thou shalt meditate day and night that you may observe to do according to
+2:00:20 all that is written therein for then thou shalt make your ways prosperous you gonna pop off that's why
+2:00:29 we popping off jack in the box and then shall i have good success have not i commanded you be strong enough
+2:00:36 good courage be not a frightened neither be dismayed for hawaiian power your power is with you wherever you go my life
+2:00:45 this is joshua one they want to talk jesus we talking joshua he laid it out and joshua won
+2:00:52 keep the the book of awhile the book of the law shall not depart out of your mouth you meditate there in day
+2:01:00 and night that's why we talk the cold that's why we meditate on the cold that's why we clarify the cold
+2:01:07 anybody got any issue with clarity regarding the code monogamy you need to check your frequency you need to do a frequency
+2:01:16 check because the book of the law should not depart out of your mouth we are meditating there in day and night
+2:01:26 getting the clarity we're just talking clarity we're talking the baptism
+2:01:35 right the fountain of you and this christ is joshua
+2:01:46 but check it thus in the middle of 11th century a.d prince juan howe are we talking the china flow the kana flow
+2:01:55 where's china where's china let's go the son of heaven was murdered
+2:02:03 1004 or 1048 this is at the same time as jc what
+2:02:13 he ain't in obc we talking about 5bc we're talking about recently
+2:02:23 so we're not talking that jc not if we're talking the 11th century damn sure not if you're talking 15th
+2:02:31 century because now you're running into the prester jc you can't you can't rock this time period and not
+2:02:40 running the president john and if you're running into the preston
+2:02:48 then you're running into the messenger the elijah if you're running into that
+2:02:55 you're running into the actual joshua there's no time for this this is where that thousand years come into play this is why they pushed you
+2:03:03 back so that they can create a history to have a timeline for this you give you a thousand years back there's no time for this you have a real
+2:03:11 joshua popping off man you have a question popping off
+2:03:20 we're just talking about johnny the baptist right yeah man
+2:03:28 what he's talking about johnny
+2:03:41 hey man let's uh you know check a couple more things i i love this document i i was going to get just that part man but
+2:03:48 i'm gonna get a couple more pieces out of this and like i said the investigation continues this ain't no one off you know we never stop
+2:03:57 searching we never stop searching or not we never stop searching for our awhile
+2:04:05 we never stop searching for the priests for the car
+2:04:19 as you see there's a lot of dropping here we're talking silk road where's the real silk road man where's
+2:04:26 india where's china um where's the real
+2:04:33 silk rock
+2:04:43 let's talk josh Sign in
+2:04:59 i'm just belly floppy y'all look at this man this is the compilation itself of a contemporary
+2:05:06 biblical canon is by no means ancient as many most likely think in the new testament were
+2:05:15 it turns out the new testament joshua
+2:05:23 so you got an old testament joshua and you got a new testament joshua
+2:05:32 we just got at the old testament joshua got 12 disciples too right i'm sorry uh jack-in-the-box i might
+2:05:41 have to crack your box open so you can get this work new testament chronicles along with the
+2:05:50 old testament a certain book of genealogy and a certain book of jesus christ now
+2:05:57 who's ceramicists let's go man let's go all right you know
+2:06:05 hey man let's talk council of trent right because all this was happening all this is happening
+2:06:13 all these councils the council of trent in the 16th century forbade laity
+2:06:21 the reading of heretic translations of the new testament unconditionally
+2:06:28 so for any other you know translations or for you know before they kept trying to remix a remix they say anybody any of you common people
+2:06:37 you know you you can't read uh you know these translations you know what i'm saying you're gonna be stuck just like they do now in the new king
+2:06:45 james the the new new international version and permitted the reading of old testament books
+2:06:53 only under the supervision of a bishop
+2:06:59 so you can't even dig on the tanakh unless you're under supervision
+2:07:05 that should tell you something only under the supervision of a bishop
+2:07:13 and it goes into its uh orthodox khari it's the car it's the karakatai you know i mean
+2:07:20 we know we're talking nakara which means black or it means you know melanated copper color cause
+2:07:27 the karakattai the kate kata is cafe where's cathay
+2:07:34 where's cathay you saw it on the other map as well so we know where cathay is we know where tangu
+2:07:41 is we know where india's superior is man and once you know where indie superior is the rest of the map should start making sense and you should definitely
+2:07:50 start making most sense to yourself man to yourself let's keep it going you know i'm just i'm just digging on some stuff man y'all
+2:07:58 i don't mind just surfing you know a little bit with a knife i mean surfing a little bit what at night
+2:08:05 let's go to play 278 i had a couple points i just wanted to you know look
+2:08:12 into over here it's a lot it's a lot to see no doubt about that it's a lot to see
+2:08:19 you know it's not easy to stay on point you know what i mean but you know we are battle tested this is
+2:08:28 what we do and allow the water continue
+2:08:36 we had where we at okay we had 281 all right let's go to
+2:08:48 278 breaking down these phantoms and
+2:08:59 duplications breaking down that caesars sees his messiah to the core a hop to the hakka man you know what i'm saying for you Sign in
+2:09:07 know bringing so much water you know to these reflections you know what i'm saying from the tip top why i mean let's go 270 yeah yeah yeah
+2:09:17 we talking vaticans man we're talking vaticans again okay okay let's get some clarity let's get some
+2:09:23 clarity for jack in the box man
+2:09:38 great king charlemagne did you know that charlemagne only means great king um so who's charlemagne
+2:09:49 who's charlemagne who's king claus the pale okay okay okay you know
+2:09:58 let's get it from here
+2:10:15 and the conquerors epic among 279 a single religion still has not been formed as
+2:10:22 the empire's ideological basis there was the uninterrupted annexation of
+2:10:28 ever newer and newer lands and in the state of a mixture of languages and rivalry of cultic
+2:10:36 paradigms prevail everyone drew from the local pagan cults whatever was expedient for the glory of
+2:10:44 the conqueror this in particular found its reflection in the legend that alexander the great having conquered egypt took from the hands of
+2:10:53 the local priests the symbols and the title of the pharaoh thus becoming the earthly embodiment
+2:11:01 of the sun god now let's see how we flow with this that is
+2:11:09 he became a living god in the east they called conqueror the father of the khans
+2:11:16 or khan by two so back to this house of the khans
+2:11:23 so more than just being the title of one of the genghis khan's sons or grandsons you know i mean we're seeing at this bot
+2:11:32 literally just talking about the confo house box
+2:11:40 how does this play how does the vatican play heavy the word pope became a key for
+2:11:48 understanding all subsequent political processes ah so they went from the kind father
+2:11:56 to now they call him the father oh father father father you ever wonder why they call him father because he's supposed to be the father the kind
+2:12:05 the con by two now it gets really interesting when you
+2:12:16 bring in this czar's zara grant all right the czar grad is the same as istanbul or constantinople right a century later
+2:12:25 they named it constantinople the roman catholic remember catholic is still cathay catholic is still katai kara katai
+2:12:35 presta john wang kong you know has his tribe of karakatai or the black cat day or the cafe is
+2:12:43 promised land or pure land so it's these nagas of the pure land now they call them catholic
+2:12:51 and then they took the term roman from romani romani hijacked free
+2:12:59 roman you know now you're talking the high jack history you know i'm saying redmond in hebrew means pomegranate
+2:13:08 so romani is just referring to the pomegranate people which joshua and caleb had to get the pomegranate to prove that they were in
+2:13:15 the promised land so romani rome all referred to promised land just like jerusalem
+2:13:23 just like constantinople okay the roman catholic church will do
+2:13:32 this in the 15th century so they changed the name after finally being separated from the bezen team remember 1452 papu bull
+2:13:41 subjugate the saracens or all the Sign in
+2:13:43 [ __ ]
+2:13:44 all the hebrews subjugate all the hebrews put them in perpetual captivity 1453 the byzantine empire falls the next
+2:13:53 year right after 1452 and who was responsible we already know it's a cool right to
+2:14:01 take over same thing that happened then is happening continually this is 1452
+2:14:09 1453 1492 they find you and me huh they're looking for the car the con
+2:14:17 is right here so byzantine falls in 1453 then you got the whole uh more expulsion out of spain 1492 but
+2:14:27 what are we talking about another duplicate of what's happening here in cathay in the land of president john and
+2:14:35 india superior the byzantine all right let's go let's go let's go
+2:14:43 let's go this belly flop to uh 396 man let's go
+2:14:56 we making moves around here we making moves around
+2:15:15 yeah we cut through this hijack and right now i'm in the sword man the blade can't even be no sharper man i mean at this point you got
+2:15:24 to drive my noggin you got the drive man that's what the eat the packs are for man make sure you got the job you got the links
+2:15:32 you got the flow you got the books you got the videos you got the music manager you got the maps
+2:15:39 eat the pack what are we talking about here man what are we talking about here
+2:15:46 anatoly for mango flamenco discover there are parallels with the gospel
+2:15:53 right what's the spell what spell is being casted what god spell right what spell is being cast
+2:16:02 in the biography of pope gregory the seventh who died supposedly in 1085 he also showed that many chronicles 10 54
+2:16:10 a.d this a key point right here jack jack in the box still there busting down your box can't go nowhere we got you in the ether
+2:16:19 lock jack you're in the ether lock now you belong to us you're in the ether lock you stumbled into the ether
+2:16:27 you can't get out of your box jack 10 54 a.d so-called fundamental shift of what
+2:16:34 10 53 years you said it jack they added a thousand years a fundamental shift jack
+2:16:44 so it's implied as year one in accordance with the high jacks birth or we're talking about the actual
+2:16:52 joshua this means that the medieval chroniclers often dated the birth of
+2:16:59 christus as 1054 the anointed joshua did joshua you know was he born
+2:17:07 at 1054 the real joshua the real ketzel the lofty one
+2:17:17 so we pay attention to these markers and we know that there's a fundamental shift of at least 1053
+2:17:26 years now let's go back a few pages let's go back a few pages let's go back a few pages man to you
+2:17:34 know let's go around this point right here man just just flow with me on this one this flow of me on this one man it's
+2:17:41 about to get good if it ain't already let's let's start connecting this man
+2:17:50 this is amazing this is amazing right we're just talking about the priest king right
+2:17:57 the continuous connections of the local rulers with the jude egg center or judah so the connection with the local rulers in judah
+2:18:06 of the empire are clearly traced in asia as well well i guess so because we're in
+2:18:13 india superior we're in asia grand torturing right i guess so Sign in
+2:18:21 the family tree of the afghan royal family i mean we talking about afghanistan
+2:18:28 royal family now listen up real close my knockout could be just talking about you yeah believe it or not just talking to
+2:18:36 you unless see how amazing this is right this is cited in the book by the
+2:18:44 japanese writer every masakubo the israelites came to ancient japan love the mayo talking about that japan
+2:18:52 right okay okay get that caramel man every single monday uh seven o'clock pacific time man let's
+2:19:01 go according to the legend the rulers of afghanistan are the descendants of ancient
+2:19:10 israelites from the tribal pension huh how you say let's go
+2:19:20 it is extremely revealing that this assortation assertion was expressed only in the 17th century that is
+2:19:27 after the breakup of the empire of the birth of islam the breakup of the empire of the
+2:19:35 birth of islam the adherence of this virgin maintained that king
+2:19:41 shall had a son jeremiah
+2:19:50 so which jeremiah we're talking jeremiah jeremiah jeremiah that says that khan david will
+2:19:59 be raised again don't don't jeremiah say david we're going to be raised again hold up though we're talking about
+2:20:06 jeremiah right you see the son of king saul
+2:20:15 and you know that david did his best to preserve you know what i'm saying you know the lineage you know i'm saying of saul
+2:20:22 you know i mean he didn't go destroy everybody that was related to saul you know i'm saying he actually raised him up you know out of respect
+2:20:30 so check it did saul have a son jeremiah
+2:20:39 who also had a son named afghana and is this where we're getting afghanistan
+2:20:48 it's just named after the son of jeremiah jeremiah died approximately at the same
+2:20:55 time as his father shall is this some more drop afghana
+2:21:04 secured a high position in the rule of king dave come on man come on man
+2:21:11 body bag fully i'm just belly flopping with y'all man i just wrote some stuff down quick notes man we're just surfing away from pressing john 60.
+2:21:20 jack's still in the box it's all happening king saul's son is jeremiah
+2:21:28 and then we just say man that david took care of the lineage man you know he wasn't a tyrant right
+2:21:38 jeremiah son afghan high position in the rule of king david
+2:21:45 david took care of saul's people he didn't even want to kill saul you know that and remain at the royal court during the
+2:21:54 rule of silence that's an interesting piece man let's keep it going 400 years later during the troubles in
+2:22:03 israel the afghan family resulted in the province of gur all right you keep hearing about this girl khan now the center of
+2:22:12 afghanistan now you know that af ghana is the son of jeremiah and just right quick didn't we say
+2:22:20 managing i mean aren't we asking some very key questions one does israel have any other savior
+2:22:29 but what who's the savior savior of israel who's the savior of israel
+2:22:37 i even i am hawaii beside me there is no savior
+2:22:46 who's the savior israel hawaii says me what does jeremiah say Sign in
+2:22:55 the son of psalm i mean we getting all kind of dropped man you know we got this connection with daniel being the
+2:23:03 son of david the second son of david now we got this jeremiah connection i'm
+2:23:10 glad we're making it right here again this is just a checkpoint so that we can say that we made it that we did 60
+2:23:18 installments 60 parts 60 segments 60 you know i'm saying 60 waves
+2:23:27 of press to john i mean that's amazing it's taking years we've taken our time we haven't overdone it
+2:23:34 you know to me we've done at a great pace praise of walk hey i know we got a lot of drive a lot of comments that y'all left on the last
+2:23:42 one we'll get that next time i mean this is president john 60 we're going to keep going you know what i'm saying we're going to keep going
+2:23:51 just know that just know that all right i just want to read this you know just
+2:23:59 get clear you know because he's the son of soul right but it says this is jeremiah the son of hill kai
+2:24:12 hmm is it play play are we being play play which one is it
+2:24:21 is jeremiah the son of phil kaya or is jeremiah
+2:24:28 son of king saul what do y'all believe either way
+2:24:37 you know that his children were taken care of by king david
+2:24:45 now what does jeremiah say i mean is he'll kaya side i mean do it
+2:24:53 do we have to go there but not we're talking benjamin right we do know
+2:25:00 that saw was from the tribe of benjamin uh oh that can't be no coincidence
+2:25:08 so is he the son of king of the tribe of benjamin
+2:25:20 to whom the word of hawa came in the days of josiah josiah the son of amman king of
+2:25:27 judah the 13th year of his reign what does he say let's go to chapter 30.
+2:25:33 it's going to be the best dismount of all time tonight let's go i wasn't expecting to do president john 60 man i'm over here
+2:25:42 you know doing other things i'm getting these eat the packs ready for y'all man look forward to getting the first wave out this week and in a couple weeks get another wave out
+2:25:50 the water for your patience and your support for our entire tribe and you know this is making us pop off man and you know what i'm saying we're
+2:25:58 we're just stepping up you know into our shoes man walking on the plateau that wise already giving us already giving us the frequency
+2:26:06 already giving us the frequency to take care of us jeremiah 30 verse 9 what do we say
+2:26:15 but they shall serve hawaii and david their king whom i will raise up unto them
+2:26:24 so now we know jeremiah's people was taken care of by david that jeremiah died around the same time as his
+2:26:32 pops king shahu or sau and he even prophesied about david
+2:26:39 being raised up unto israel when managing we just are talking about
+2:26:46 in the end in the end of days right jeremiah's prophesying about the end of
+2:26:55 days and in this prophecy he says david their king whom i will raise up unto them
+2:27:03 they shall serve awa and david right it shall come to pass in the day says Sign in
+2:27:11 hawaii i will break his yoke from off thy neck and will burst your bands and strangers shall no more make you their
+2:27:20 slaves and you shall serve your power hawa and david your king whom i will raise up
+2:27:29 when in the end of days come on man
+2:27:39 ain't this the same thing we just got
+2:27:47 ain't this the same thing we keep on getting like it's the first time left to the
+2:27:56 templar the children of israel shall sit solitary many days without a king now we're searching afterwards shall the
+2:28:04 children of israel return and see kawhi and david their king and shall come dribbling to a while
+2:28:10 in the in the end in the end you seek ho wah and
+2:28:17 david in the end you will serve
+2:28:25 and david your car whom i will raise up
+2:28:35 you don't have room for another kind you don't got room for another king this ain't no debate and this ain't no democracy
+2:28:43 this is get down or lay down but not whom i will raise up
+2:28:56 so is you know jeremiah the son of hill kai or the son of sahu both are coming out of
+2:29:04 benue hmm rocking with dave
+2:29:16 rocking with that we this is an interesting part you know i was gonna get some of this because it's going into the kish which is going into
+2:29:23 the cash or the kush which connects us back to the ash you know we talked a little nimrod at shore last time and how
+2:29:31 you know a lot of their stores interchangeable this asher and nimrod yeah i mean so it looks like there's two kush's
+2:29:38 ones under cushion ones under cash or ash and moses is the king of cash
+2:29:47 for 40 years let's go let's get a couple more uh you know pages out of this and we'll wind it all up and we'll wind it on
+2:29:56 up man let's get it at uh let's go 377 let's go to
+2:30:01 page 377 of the doc man
+2:30:20 yeah man yeah man we ain't gonna let our foot off the neck bone on the hijack initially christians pray
+2:30:28 not to jesus oh you're all about jc now yeah i was shy initially you christians did not pray to y'all shy
+2:30:36 in the name of your house but to the mashiach yeah there's a difference man there's a difference
+2:30:44 food between the messenger right malachi i'll send you the messenger elijah
+2:30:53 johnny who's baptizing you in the water
+2:31:00 and this there's no j my naga there's no check so now you're all about issues before
+2:31:08 you is about the mashiach man the messenger the messenger
+2:31:15 so if they were one is to translate precisely they were not christians they were meshians or
+2:31:23 mashikans mexicans messiahs
+2:31:37 in which connection the story of their christ the messiah subjectively recalls the legend of prometheus because now they want to tie
+2:31:46 in their hijack and give you another sacrifice did you know that prometheus is a
+2:31:54 self-sacrifice oh it remained too general and therefore too abstract to be understandable by Sign in
+2:32:02 each and every one it had to be filled with vivid details now they want to send [ __ ] eyes just like jack-in-the-box which touched the
+2:32:10 hearts of people who saw around them only evil and cruelty someone concrete had to suffer to
+2:32:17 in order to redeem the sins of the world here we go hijack city and then a virgin appeared about a man who was
+2:32:24 depressed and humbled the same as everyone and at the same time was the earthly incarnation
+2:32:31 of their dog i mean god you know hey this is the making of a hijack right we're talking
+2:32:40 12 disciples he called apostles how many uh disciples did joshua had
+2:32:47 right right
+2:33:05 we just surfing the wave i mean you can read all this about the code of mithras and all that you know you know you we got this before let's go
+2:33:16 oh yeah marion cyrus simoramusis
+2:33:25 i mean you know they take an original and then they flip it right because they start
+2:33:32 with the marion and then you have another mary right
+2:33:42 by jack city
+2:33:49 yeah he was hung on a tree right zeus was hung on a tree acts 10 and we are witnesses to all that
+2:33:58 he did both in the country of the jews and in jerusalem and they put him to death by hanging him they didn't say by slicing them up and
+2:34:06 doing all this stuff by hanging him they put him to death acts 5 the god of our fathers raised
+2:34:14 jesus who you killed by hanging him how many nagas do they hang jack in the
+2:34:22 box or you love naga cause you just want to hang you a [ __ ] we can't be your [ __ ] anymore we're
+2:34:30 out we're outside of your box now you got to step up into the wrecks in that goose
+2:34:37 yeah they took him down from the tree acts 13. peter 1
+2:34:45 and 2 he bore himself our sins his body on the tree tree tree tree tree to treat tree
+2:34:53 galatians 3 christ redeemed us from the curse of the law so we talk about keeping the code and the code is now a curse in
+2:35:02 the new testament having become a curse for us for it is written cursed be everyone who hangs on a tree
+2:35:09 is that why they hating the naga on the tree yeah crucified and hung or different
+2:35:20 things you know what i'm saying you know what i'm saying jack-in-the-box
+2:35:28 that's all we saying over here want a couple more man let's go to the top a little bit
+2:35:35 let's back it up all the way to the top as we dismount out of this one thousand dollar book that's doing nothing but slicing and
+2:35:44 dicing the hijack city
+2:35:55 let's get it right here on page 104 check that 107.
+2:36:12 okay talking columbus right we're talking
+2:36:20 india superior again where's india superior where's preston john according to the
+2:36:29 british museum india superior is the land of press the job king of the three indians right emperor
+2:36:36 the three indians in the judean war itself there are places that testify to the fact that Sign in
+2:36:43 this composition was created after the voyages of spanish admiralty
+2:36:50 what composition man yes flavius oh yeah you gotta dig on flavius you gotta dig on the areas peace so's
+2:36:59 the peaceful family marco polo or paulo love to type battle we'll get there we'll get there
+2:37:06 flavius wrote about the judean war and about rome but when and about which wrong researchers are unanimous that flavius was a talented man of letters
+2:37:14 but only that and the antiquities of judeans he makes an expanded synopsis of the bible functioning as its popularizer
+2:37:22 to inquire as to when the antiquities were written does not make practical sense in the to judean war itself there are places that
+2:37:31 testify to the fact that this composition was created after so this josephus antique antiquities
+2:37:39 was created after the voyages of the spanish admiralty and the visceral of india which one got to be talking about
+2:37:48 superior because we're talking columbus who came looking for the great khan that is the 16th century man
+2:37:58 16th century it just hap all this is just happening
+2:38:05 to us my people that's why you don't hear about the 1500s and 1600s man because it's just happened
+2:38:13 when they found the naga in india india superior that is hey does asia
+2:38:21 even exist are we just talking uh you know india's superior i mean does
+2:38:30 north america exist or we're just talking cooper you know i'm saying you know what i'm saying you know what i'm talking about you know so that's a big point right
+2:38:39 here that you know this this jargon that's being put together is happening after this spanish
+2:38:45 conquest manager after this colombo this christ of ophra remember christ
+2:38:53 christopher is their christ this is who they're worshiping this is the christ of all fear oh fears that golden land promised land who's leading
+2:39:02 them to the golden land this is who they worship man sinusophagus dog-headed christopher
+2:39:10 16th century it's all happening it's all switching up it's all changing uh
+2:39:17 let's get it man 188 we almost there y'all we almost there let's go let's go
+2:39:24 best dismount of all time i know best
+2:39:26 this man of all time
+2:39:39 let's get it right here 198
+2:39:50 oh yeah we're just talking that rubric i remember that william of rubick drop this is a good drop you know i mean
+2:39:58 we're not gonna ponder too cold on this now but we've done you know plenty of recon into this tartar [ __ ] situation and for those
+2:40:07 that need to know more about the ruse when we talk about the and ruse who are the ruse the roofs are the
+2:40:14 mongol the mongol are the great ones you know these are all coal words for jerusalem the kings of jerusalem the cause
+2:40:23 even after the mongol after 15 years after the conquest of the ruse by the mongols if of course one believes traditional
+2:40:30 historiography because if you don't believe traditional [ __ ] you know that roofs are the mongols you know you're just
+2:40:38 talking about the genghis khan presta john and that you know saying world war more or more william a rubric go look into it even
+2:40:47 after the mongol tartar has succeeded in building their own settlements among the slavs rubrics bewilderment looks Sign in somewhat
+2:40:55 comical from the modern point of view the women also as also ours wear decorations on the head the men wear
+2:41:03 upper clothing like the german the ambassador clearly expected to see savage nomads by the way even in
+2:41:11 kara karamson somewhat later wrote that the travelers of the 13th century did not find any differences in the clothing of
+2:41:19 our and the western people that is ordinary people lived in the expanses of the empire who were
+2:41:27 indistinguishable from the europeans and from each other the ruse the tartars and other tribes
+2:41:34 right kangaskhan preston john all together so just where are the
+2:41:41 nomadic mongols the conquerors there are none in authentic history there are none there are no you know
+2:41:50 nomadic you know what i'm saying you know mongol conquers you're just talking about the tribes of king david the ko far out to rock the
+2:41:59 karakatai we're talking about the chickamauga the mexicans there are none in authentic history they
+2:42:07 have been galloping on their spirited horses for several centuries now only on the pages of official hysteria
+2:42:16 there are none one more page and then we'll get one more out of this one man we have too much let's get it in 196 man
+2:42:27 actually let's take it to 188 that was 196.
+2:42:30 let's go up a little bit to 188 for the dismount here we just popping off man when you keep digging on that
+2:42:38 you know it's going to bring you all the russian tartar connection this is what we've been digging on
+2:42:46 [ __ ] just means great one the roofs are you the roofs are you
+2:42:52 reconstruction of the world history rome and ruse rome and ruse
+2:43:02 they've been trying to reconstruct the mongol right
+2:43:18 let go drop nation let go
+2:43:28 the slavs the ruse let's go man the coast sacks man the cath stars
+2:43:36 the cafes there's information in the moscow chronicles about the existence of the cold sox among the troops of the
+2:43:43 golden horde and further the name kosak was given to that part
+2:43:51 of the troops who were among the armed forces of the horde's light now the horde just means order
+2:43:59 horde is the order so what order right in the second half of the 12th century there were independent tribes living in eastern and central asia who
+2:44:07 bore the name kosak hordes it turns out that the mongols in relationship to the slavs conducted themselves rather strangely for
+2:44:15 conquerors and orthodox church was built at the khan's headquarters
+2:44:23 caught up from the first days of the organization of the order or the [ __ ] with the establishment of military settlements
+2:44:31 within the boundaries of the horde they began to call upon the clergy and to establish a church hierarchy the metropolitan cereal moved from
+2:44:39 northgood northgard to live in key so this is a big spot in the roof's history where the metropolitan
+2:44:47 the metropolis of all roofs was established for him
+2:44:58 check it right here the medieval document maintained 1248 two ambassadors who arrived from the mongol empire held discussions with ludwig the ninth
+2:45:07 and they reported that the great khan where they're calling who considered himself Sign in
+2:45:14 on his mother's side the grandson of president john so yes mongol history has
+2:45:21 everything to do with president john you know all of their portuguese you know looking for
+2:45:28 all that so all this is one thing and it definitely has everything to do with america right
+2:45:35 because it's right here in north america if it even exists we're just talking india superior so if it has everything to do with the
+2:45:44 with america menage has everything to do with the copper colored races found right here in america and this is
+2:45:52 the whole point this is why you start searching because hawaii knows you're going to need the breadcrumbs to get back to the water so you know
+2:46:01 you're the american you know that you are already here because you're the imara khan
+2:46:08 you already here because you already got the water you know a price of water water keeps
+2:46:16 flowing you're already here man
+2:46:24 because you see clearly
+2:46:29 that we have found
+2:46:38 oh no president john's not no black superhero he's just john the baptist well john the baptist is a black uh a so-called black
+2:46:47 superhero is presta john right
+2:46:54 johnny the baptist is a copper color naga found here which is talking to khan
+2:47:04 khan yeah we talking the real superhero
+2:47:18 the khan he's saying he's he's related to president john on his mother's side so maybe he's
+2:47:26 going through the the genghis khan flow because remember genghis khan took a lot of president john's daughters and married them into his people so therefore
+2:47:34 on his mother's side car this is why they're going matrio matriarch you're matrilineal because
+2:47:42 they have to connect through the mama to get back to the water to the john
+2:47:50 recognized baptism i guess so he took six baths at least he took six baths at least so now we see
+2:47:59 how the word play go how the play play go yeah man
+2:48:06 we came a long way man i mean let's let's check let's check on all jackie boy here
+2:48:14 let's check on old jackie boy cause you know he he tried to tell us that we ain't who we are
+2:48:23 you know pop on for another man we
+2:48:31 he tried to tell us that we ain't who we are at a place south of egypt on the catalan
+2:48:38 map but serious and king is described as being always at war with the christians of nubia
+2:48:46 huh who are under the rule of the emperor of ethiopia of the land of
+2:48:56 presterjam john in french priest john presbyter johannes
+2:49:04 hey this is president john is considered by zarar to be one of the main reasons
+2:49:12 for prince harry's whole enterprise is the reason why it's all happening it's the reason why they can't
+2:49:18 stop looking for not my naga
+2:49:27 it's the reason for the whole get down for the whole
+2:49:38 shakedown i'll check it right here can we talk Sign in
+2:49:49 about hearing the navigator man right here navigator zeal the final may seem surprising in the light of the
+2:49:57 dismal history of race relations that was to ensue as a result so before that nobody was tripping for
+2:50:06 by this time most educated europeans consider preston john to be black
+2:50:14 you know so-called black copper-colored races found here right
+2:50:21 found right here okay so the question is jackie boy
+2:50:31 are you an educated european i mean most most educated you're not all
+2:50:39 right because you know a hijack gonna be a hijack
+2:50:47 but if you had a little brains in your head bone you already knew that presta john it's a knock
+2:50:57 but we're doing all this recon bringing up all these sources you know what i'm saying and this cat over here is just sitting down scowling at us as we pop it
+2:51:07 off my [ __ ] cause we popping off man blow them trumpets man pop off for
+2:51:16 hawaii do you believe in superheroes my naga
+2:51:27 you believe in superheroes
+2:51:38 lily over here trying to give us super nagas we just got the nagas with the super
+2:51:44 powers we got our superpowers right here man it's the vibration
+2:51:54 welcome to presta john installment number 58.
+2:52:02 now you see it he had to rush in to press the pause he'd even want us to pop off he's just acting over here like you want to pop off
+2:52:10 he didn't even want us to pop off but this is what he really wants to say 58 installments of
+2:52:18 preston john preston john was john the baptist he wasn't a black superhero that was
+2:52:26 a the real g all right enough for you uh back in your
+2:52:34 box jack back in your box yak yakity yak don't talk back
+2:52:40 he wasn't a black gee most educated europeans considered president
+2:52:48 to be a brother this is out of lost tries and promised
+2:52:59 lands you know president john 60 we got to take it back to where it all began
+2:53:07 and uh we got you know a lot more just relaxation victory laps to take in this
+2:53:14 great document you know it's taking our time digging on the sandman yeah getting back into that investigating further into the fountain
+2:53:22 of youth we still gotta really you know dig even further on the romance is like the tutorials you know i'm saying
+2:53:29 uh you know the participles i want to go into the vaughan manuscript i want to go into you know the
+2:53:37 hadn't to come say war my nagging see how this all connects you know what i'm saying with the tribe yeah i mean i mean it's all happening
+2:53:44 right it's all happening definitely want to you know get into this caddo caddo that's a lot to do you know what i'm
+2:53:52 saying with a lot of things man i mean we're just getting started man you know what i'm saying really really we just get started but again we
+2:53:59 might not do it all here we might do it all exclusively at 432thedrop.com you know what i'm saying i don't want to give Sign in youtube everything
+2:54:07 i can't give youtube everything not when we're just now popping off i'm talking about the abassini the ipdos
+2:54:14 the greek epithelps burn face they say right complexion we're talking black complexion huh
+2:54:21 which ethiopia which kush come on man
+2:54:28 i mean they knew when we was talking about you know
+2:54:35 pj press the job that they're dealing with something
+2:54:41 that's already here
+2:54:56 but at least for the length of a historical moment the seekers of president john did not seem
+2:55:03 any more perturbed by his black than his jewish aspect so we know that he's of judah
+2:55:11 and we know that he's a copper-colored khan and we know that we're fighting right here right here in north america
+2:55:18 right according to the british museum 15 30.
+2:55:42 holy y'all remember this right here man i
+2:55:52 mean just popped it off as well get back a little bit
+2:56:01 we talked about the last noble image y'all remember that i mean we're just hitting some golden spikes we're just hitting a few golden spikes
+2:56:11 esteban eco and they got a whole chapter on esther by man we gonna get back in that city to go we will be back in the cities ago
+2:56:20 let's go to uh chapter 10
+2:56:24 it's 12 let's go a couple
+2:56:45 we're talking about leaving the legend of preston john in the abyssinian dust right we're talking about the emperor of abyssinia's right is that
+2:56:54 what it says oh no but he's not black he's john the baptist that means john the baptist ain't black
+2:57:02 ain't a cop of color car no john the baptist can't be because jesus can't be and all this stuff right so this
+2:57:10 iconoclasm one-on-one it's incretin ism it's diffusing together of all these ideas
+2:57:18 and no one's paying attention to the concrete foundation of truth that we're talking about the emperor of apocenio
+2:57:27 or ethiopia
+2:57:36 he too was a living legend a living symbol of the demystification of the east ending like the legend of president john
+2:57:44 in the abyssinian dust with that legend went for the time being all hope of a noble image
+2:57:52 of the negro to counter the one that was coming with growing force out of west africa so now we got a new nip
+2:57:59 a new image out of africa but the copper color con right the regal naga
+2:58:09 suddenly we don't know who we are no more suddenly the regal naga is out
+2:58:16 you know yeah the the strong african brute that he called it you know oh the african brute the brute
+2:58:23 you know oh yeah the strong slave that's what they tried to make us look like that's the image shout out to my you know oxen aquis
+2:58:32 and aquas in africa monaka because we got all you know our tribe is everywhere so i love our family everywhere
+2:58:41 but you see what they've done they took a different image we don't got this image no more right we don't have king david Sign in this way
+2:58:49 with that legend went for for the time being because we put we popping off we sparking all all hope
+2:58:58 of a noble image of the negro or the naga to counter the one coming so when president john went to the
+2:59:05 abyssinian dust guess what back to hosea 3.
+2:59:13 jeremiah 30.
+2:59:20 but they shall serve a while their power and david their kingdom i will raise up what happened what
+2:59:29 what happened when your noble image was taken away monogamy you had no recollection of who you are the children of israel shall sit
+2:59:39 solitary you shall sit solitary that means you have no recollection of who you are without a king or a prince
+2:59:47 then you search for a while then you seek then comes your david flow but before
+2:59:54 that you're solitary man you're in solitary confinement man i mean let's talk sam danielle right you
+3:00:01 in solitary but now it's all becoming clear
+3:00:08 who's the knight who's the oriental president legends sources hey i'm aqua thai battle keegan brewer
+3:00:16 popped it off who's the oriental because president john ain't no black man no superhero
+3:00:25 no way right but who's the oriental who ruled a land teeming with marvels
+3:00:34 and they said he came to the aid come on we know dog gone well he didn't come to hate it nobody outside the tribe or not
+3:00:43 stop the play play who's the oriental president john ain't no black man he says right
+3:00:51 holding the tab x marked spot templar up
+3:01:00 el preciani red ethiopia oh who or who was pressed a child
+3:01:11 i mean somebody gotta pay you know somebody gonna have to pay
+3:01:21 somebody about to come clean you know it's time for someone to tell
+3:01:29 us how it really really is man without the play play no play
+3:01:38 what's happening in the kingdom of the priest king in the farthest parts of the world that they just found
+3:01:45 us we have certain great and inhabitable uninhabitable islands on which all the time hawa reigns mana we're
+3:01:54 talking dragon bread come on man this is the kingdom of preston john we got dragon bread being
+3:02:02 rained twice a week collected and eaten by the people come on man these men who live in
+3:02:10 heavenly nourishment each lived for 500 years come on man we back to the water again
+3:02:18 fountain of youth oh man remember this we got the cavern
+3:02:28 of dragons right it is so long and wide and excessively
+3:02:36 difficult and most severe and severity and difficult with deepness and depth that is most deep and most cavernly
+3:02:43 and full of secret places this cavern of dragons indeed in this place there are infinite
+3:02:50 thousands of terrible dragons which the residents of those surrounding provinces guard with the greatest diligence lest any wizards from india
+3:02:59 which india or elsewhere are able to steal one of those dragons yes jack-in-the-box get out your box angels
+3:03:06 or dragons and dragons or real free phineas for in fact the princes or the khans of these indians are accustomed to
+3:03:14 have dragons at weddings and at other banquets of theirs and without dragons they do not consider the banquet to be Sign in complete and just as
+3:03:22 cattle and mule herders are accustomed to humbling humanized the horses young to teach to maintain them and call them by their own names to place brittle and
+3:03:30 saddle on them to ride them to ride them comb to ride them anywhere they wish so to these men who
+3:03:38 have custody and command of these dragons the dragon commanders humble the same dragons by their incantations
+3:03:45 the magi and teach them subdue them and call them by their own names place
+3:03:52 brittle and saddle on these dragons and ride them whenever and wherever they wish
+3:04:03 you were playing admirably by leading your dragons here and there by the head and the tail the dragons are like dogs would be
+3:04:10 playing with and preston john had to drop everywhere because the dragons
+3:04:17 were sent out everywhere when it pleases preston john our clemency desiring to know all the news from every part
+3:04:25 we send them with those flying dragons through the air through every climate of the world
+3:04:32 every climate we talk guitar song this is the letter of president john 11 65.
+3:04:42 you're going to have to deal with it man who's his oriental who got to drive
+3:04:50 we're putting it all together am i not in real time and they ain't stop searching for
+3:04:58 and neither will we because we got a code to keep
+3:05:08 and when we keep our code that means we have returned israel has returned
+3:05:15 and we are seeking our power directly with no hijacking between
+3:05:25 and all praise our hawaii we have the clarity to put together our
+3:05:33 investigation into the priest king and i ask you like i've been asking for
+3:05:42 60 installments my knocking come on say with me man say it with me
+3:05:50 did a black man discover found you and who
+3:05:58 oh who is prince the giant it feels so good to fly to [ __ ]
+3:06:06 with hawaii to seek our kind of cons to know that we are in the
+3:06:13 clear because once you have no power for your power you see clear and you keep it that way and we keep it
+3:06:23 true we keep it steady water so don't even trip we're just getting started i just
+3:06:31 want to thank y'all for hitting this checkpoint this mark with me with the tribe and just you know support every way you can you know i mean
+3:06:40 because now it's not about finding new drop it's about applying the drop that we've already found and have already tested and have
+3:06:48 already you know pressurized and we continue to get that drop out that purified substance and that is you
+3:06:55 drop nation all praise are created for popping off pj60 hey tell a friend support to eat the
+3:07:04 packs and hit those tribe up forms we're going to be getting at y'all i'ma get at y'all personally man i want to make sure you know what i'm saying
+3:07:11 we signing i see y'all surveys some of you ain't got your surveys yet i got y'all hit the tribal forum below and i'll get
+3:07:19 at y'all personally and we're gonna we're gonna you know we're gonna check in check in clock and clock in all praise areSign in created
+3:07:28 because we will search and find the water to flow
+3:07:36 amen the water continues
+3:07:52 wow hey hey
+3:07:58 we did it again y'all know what man y'all know what man
+3:08:03 hold up man hold up man stop the music
+3:08:16 hey man we can't get out of here yet man we can't get out of here yet man without popping off this strudel fresh out the oven man love to the real one
+3:08:25 man veteran eye peace and power man to the real one man van gogh man i mean super producer van gogh man i
+3:08:33 mean veteran i go check him out go go dig on his uh page his youtube man all his flow you know i'm saying go hit him up on ig
+3:08:42 veteran hi hey man new strudel you know i'ma drop it separately but you know since y'all hung around for over three hours my
+3:08:50 knockout let's get this for the dismount man hey man drop feature presentation man veteran icon drop produced by van gogh hey man i'm
+3:09:00 just gonna let y'all dig on it in real time man we talking about that wake up stretch cause it's that last stretch man wakey
+3:09:07 wakey man let go papa
+3:09:29 up stretch van gogh turn that base up yes for all the sleeping dragons then they wake up
+3:09:37 yet then we might say some things to make the place upset kundalini
+3:09:56 feed
+3:10:24 like a live show great alive for the greater five with a lightsaber and a hoodie glow super sonic like i'm gary payton going
+3:10:31 super saiyan with a bloody nose play sonic bloody sunday across the night in this complex
+3:10:37 ain't no play play this
+3:11:49 [__] rest in peace the tecumsah demanding the myth the drop handed me pif i'm sunk in the sea like atlanta's
+3:11:57 [__]
+3:12:02 uh sacrificed another lamb let your [__]
+3:12:10 live on the ground george floyd central glen stole the land stolen land and carving no fish in the sand armin
+3:12:17 the fifth in my hand extend no clip in the can load up the pipe with a grand con drop with the plan chickamauga the
+3:12:26 clan divided we fall united we stand we might say some things to make the place
+3:12:59 we popping off man go what it do veteran eye press the job number 60.
+3:13:14 hey man i'll see you on the next one man i see y'all man because we see clearly live
+3:13:21 why shall
+3:13:28 you
+--- END OF TRANSCRIPT ---

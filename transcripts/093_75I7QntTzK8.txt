@@ -2,12 +2,979 @@ n: 93
 title: Prester John #91 | Arab "Proper" vs Arab "Pretenders", JOKTAN (Yucatan) is Khatan, Khatai is CATHAY
 video_id: 75I7QntTzK8
 url: https://www.youtube.com/watch?v=75I7QntTzK8
-duration_seconds: 7573
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 7572 (2:06:12)
+published: 2022-06-10
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 5045
+likes_at_capture: 243
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-12-01 00:14-00:22 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 916 (verified by count from the saved panel PDF + verified tail read: 901 from PDF, 15 appended from tail)
+first_segment: 0:02
+last_segment: 2:06:11
+fetched_date: 2026-12-01
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/093_75I7QntTzK8.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space. Tail (after the PDF cutoff at 2:03:56) from the live panel read in the same browser run (analysis/tails/093_tail.json), overlap-verified against the PDF.
+- This report's first-3/last are PLAIN blocks: the first segment is PDF-sourced (the panel print is the source) and was checked against the report's first-3 block; the last segment was verified against the report's tail block.
+- Report format for this batch: numbered chapter lists ("N. Title — time"), plain-line tail blocks, no separate overlap anchors; corroboration is from in-range tail segments where the PDF overlaps the tail (>=5 EXACT), and from the report tail block + first-3/last check where it does not.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button was ignored for this batch per the assignment, so no CC-button reading is established — the "Show transcript" panel is the source of truth.
+- Repairs (2): token-only strip 1:12:11; Variant-A split 1:46:58/1:47:06.
+- 'Sign in' bleed: 27 segment(s) contain the trailing "Sign in" UI token (page-chrome bleed, same class as the 1671 counted across #001–#092); flagged, NOT bulk-stripped — cleanup pass is ledger item pj-signin-bleed.
+- CHAPTER-TIME DISCREPANCIES (the PDF print governs; the report's time is recorded, NOT banked — same class as #67 ch18 1:00:14 vs 1:01:14):
+  - ch1: report 0:00 / PDF 0:02 (no segment exists at the report time; the heading sits immediately before the 0:02 segment in the print)
+- CHAPTERS: chapter times in the report are panel-heading-derived (no Chapters tab in this UI); this file's times are first-segment-derived and match the report exactly except ch1 (see discrepancy below).
+- DURATION: the stub said 7573s; the report player duration is 2:06:12 = 7572s, consistent with the last tail segment at 2:06:11. The report duration governs.
+- TAIL: 15 in-range segments (2:02:06–2:03:56) corroborate the tail; 15 tail segments appended after the PDF cutoff at 2:03:56.
+
+## Chapter 1: The Afghan lineage (0:02)
+0:02 according to the tanakh king saul was the son of kish
+0:13 you know get the job we've been talking kish kush cash you know there's a cash there's a kush there's a kish
+0:20 a member of the tribe of binyamin one of the twelve tribes of israel
+0:27 saul married and had four sons and two daughters the
+0:39 sons were jonathan abanada
+0:54 and mikhail pushed on folklore and some historians suggest that king
+1:02 saul had five sons instead of four the fifth was named
+1:10 jeremiah hey shout out to neighborhood net man his name is
+1:18 hermes or hermes you know what i mean but it's all jeremiah man it says the legend describes melaka
+1:26 afghana so you got afghanistan today as the son of jeremiah
+1:34 grandson of king
+1:36 [Music]
+1:39 so there's a lot in the so-called middle east a lot of so-called arabic tradition that goes directly into
+1:47 [Music]
+1:49 israel into the tribe of benjamin right now it's something different but Sign in
+1:56 originally you know you have a direct connection
+2:02 with the tribal benjamin king saul and then you know in the um
+2:07 [Music]
+2:09 medieval histories of the israelites by uh rob grisham or robert grisham i believe
+2:17 you know talks about how david had
+2:26 jeremiah you know in his court you know i'm saying so he served in davis court after
+2:34 the death of saul so jeremiah literally grew up in the quarter kingdom
+2:45 it is mentioned that if ghana was orphaned at a young age and brought up by king david bane
+2:52 second witness when solomon became the king afghan was made commander-in-chief of the army
+3:01 afghana is also credited with the building of the first temple in jerusalem
+3:09 afghanistan afghanistan built the first temple in jerusalem the temple mouth
+3:18 arabic called haram al-sharif right so then you got this ah rasheed
+3:25 family popping off and this al rashid family you know it's popping off directly out of afghan which is coming out of
+3:33 jeremiah which is coming out of sahu you know also connected with king david
+3:43 so just because they try to claim something as you know islam today or arabic today or middle east today
+3:51 you're still talking america and you're still talking the prophets of israel i just want to make that connection as
+
+## Chapter 2: Critique of treaties (3:59)
+3:59 we dig on another great one you know dig on this joke talk and see how this joke telling flow also
+4:07 connects with the arabic flow and you know how so much has been covered up over there you know
+4:15 as they rewrite their quran and they walk around their cube but i ask you man
+4:21 all that walking around the queue all that marching around the cube in the
+4:29 1700s and before right i mean before we're talking migrations 1785.
+4:39 on the head bonus she can go on the head butter to come say what did it do we know what these treaties done i mean
+4:47 but what do you think morocco you know what do you think it's done
+4:55 to the indigenous khan of america we suffering you walking around cubes
+5:02 what did this cube do for us so if it does if it's done nothing for us we know it's done everything to harm us with
+5:10 your harmonics your harmonics didn't do nothing to save these nagas from brutal
+5:17 genocide your treaties did nothing to save us out of nothing ever only yourselves and this is why we are
+5:26 over here focusing on this particular time you know time in the timeline monok
+5:36 i mean this ain't no play play i mean this is obvious hindsight 2020 we all know we've been destroyed by these
+5:44 treaties man 30 million acres at a time being given up treaty of fort wayne
+5:52 driving up against the comb said what did it do man you know it didn't help us did it help black people or her black
+6:00 pete we black right we black now you white we black but we got a white snow
+6:09 of glaciation popping off right whether it's a wise curse or the curse of these damn
+6:16 harmonics right we got mohammed being set up mecca said uh the cube popping up and look how big Sign in
+6:26 this area is man it says 380 mile circuit some 350
+6:32 mile circuit that's a big piece right they can't just you know up and remove this entire holy
+6:40 mountain of harmonies can they can these damn dams flood up all these areas and you know
+6:47 you think something's underwater there man yeah i think they made treaties on the head bone of the
+6:55 man and if these treaties they're nervous and all they did these treaties didn't
+7:03 help us and all they did was hurt you know i mean all this all this you know pride for what moab
+7:11 all this pride for what amman ishmael all this migration and pride for what
+7:19 look at the death look at the slaughter you proud of that we speaking on behalf of the indigenous
+7:25 nigers already here already is serving our creator only man
+7:33 the mexicans the philippines all my nagas man we we're here for you man cause we still here fighting
+7:42 we talking afghan car i thought we was talking afghan man
+7:49 because afghan is the son of jeremiah we didn't need to see it in a thousand dollar book although it's in a thousand
+7:58 dollar book get it out the drought library but you can also get it right here wiki man hey
+
+## Chapter 3: Arab proper identity (8:06)
+8:06 house of king saul tribal benjamin is the afghan so when they say arabic
+8:13 sometimes they're still speaking code word for benjamin code word for israel
+8:21 when they put that on our crest they say uh you know andrew's rules saracens head
+8:29 wisdom is the conqueror of fortune then they say uh well the word saracen is used
+8:36 in the early centuries of the roman empire describing the arab drive but we're just talking about
+8:45 lost tribes of israel boss what do arabs have to do with israel
+8:52 i know on paper you just say oh well you just talking about the ishmael lights and and the tribes of isaac and jacob and all that right
+9:01 yeah but they're using a lot of stuff interchangeable man i mean air for them
+9:10 you know still falls under under this afghan flow this afghan
+9:20 is the son or grandson of king
+9:26 [Music]
+9:28 chief of the army rocking with king solomon and king david
+9:35 man so you know he's a co-keeper so the code is there now we talking middle east are we talking asia
+9:44 let's go boss let's talk choctaw will they also called kata all right
+9:52 back it up so knowing that afghan
+9:58 is the son of jeremiah ooh jeremiah right and then they say younger son of eber progenitor
+10:07 of 13 arabic tribes here we go again with the arabian business
+10:14 but he's the son of the hebrew ibrahim eber is the caverra
+10:22 cavera ki vera kieber is the hebrew is the hebrew man anya
+10:30 we're going to talk india hey this is presta john installment number 91 we popping up shabbat shalom Sign in
+
+## Chapter 4: Tracing Joktan's descendants (10:38)
+10:38 we outta here don't stop won't stop
+10:50 the drop don't stop me popping up how y'all feeling man how y'all really really y'all be leaving great comments my naga mom said keep pushing man hit
+11:00 press the 100 on the head bone so we ain't gonna stop we're gonna keep pushing hit press the 100 on your headphone let's go
+11:09 all right so joktan who is one of the sons of eber along with peleg right peleg of the days of pale the earth's divided
+11:17 cataclysm is popping up atlantis is sinking when peleg is popping off right
+11:25 younger son of eber progenitor of 13 arabic tribes he's the son of evil let's go
+11:33 many of which as has uh shabbat or sheba oh fear
+11:48 have been identified the name seems to mean the younger or the smaller or he who humbles himself
+11:56 okay now we've been talking all for right we're talking philippines
+12:03 city of gold but ofer is a person all right over is also a land but it's also a person like a lot of this stuff
+12:12 the name seems to me the younger or the smaller he who humbles himself and for his humility jok tom was re
+12:20 rewarded by being made the ancestor of 13 tribes the place of settlement of choctaw's descendants is given as
+12:28 from mesha or mexica or mexico we're talking choctaw keep it in mind let's go
+12:37 as dal goes unto safar mountain of the east where's the east right so
+12:44 don't be thinking middle east stay right here at home because we're just talking meshi mesha bashika who's talking choctaw
+12:54 or yoktan or the yucatan so if we're talking yucatan and we're talking meshi
+13:02 mexico you see exactly where we go and where they go there they go
+13:09 the district indicated is in arabia well where's arabia because you know we know where asia is at
+13:17 but targom pseudo jonathan identified sephora with safar v marsafar bomb
+13:24 so this set far could also be the safari you know what i mean like you know safari jews and all this whole bloodline
+13:32 but the seth r is also you know connected with you know this area and the meshi
+13:41 mesha you know connected with all this so josephus the search that they're dwelling was from kofan c-o-p-h-e-n
+13:49 an indian river and part of asia but where's asia
+13:56 yeah where's pottery potter ice cafe florida cathay asia florida
+14:04 tyree we're just talking america right so many cartographers got to china
+14:13 you're coming out of south america peru you go over paris paris
+14:21 into china or cafe or what florida will be right here still
+14:28 right so what does florida got to do with china man i mean it's on the maps right 1561 carter marina
+14:36 1620 a la carte de navagar planet sphero de rosseli 1508 against
+14:44 south america going right into asia indian superior so do not let these people trick you fool
+14:52 you pull you nowhere man because you're right here at home in arabic literature joke talking in
+14:58 arabic literature means the name karta we've been talking about the cast now all right we're getting closer kara Sign in
+15:07 katai let's go genesis 10 choctawn is described as the
+15:13 ancestor of several south arabian tribes he's the ancestor of eber but let's go
+15:21 in accordance with this statement arab genealogists hold katan to be the first king of yemen whoa
+15:29 whoa so just like we got that afghan in afghanistan is coming from the loins of jeremiah and king saul
+15:39 connected with king darwin jopton
+15:48 son of eber is connected to all these arabic you know progenitor of all these arabic
+15:56 nations just like afghan but these arabic nations wasn't just popping off on some walking around the cube muhammad and
+16:05 yada yada they were connected directly with the tribes of ezra titles man
+
+## Chapter 5: Defining the proper Arab (16:14)
+16:14 now in accordance with the statement arab genealogist told katana to be the first king of yemen
+16:21 and his son and successor yarub the first person who spoke arabic
+16:28 first person speaking arabic that they you know claimed so much these other nations right
+16:35 with the first person speaking arabic they're saying they're saying his granddaddy is joktah
+16:44 son of eberman this is but the legendary form of the tradition that katan was the progenitor
+16:52 of the southern arabs or arab proper while the ishmael heirs were originally
+17:00 of non-arab style whoa
+17:09 whoa hey i didn't mean to open up on a body bag but say it with me body bag
+17:18 for the illusion i don't even read this the whole way i'm just belly flopping with y'all man like whoa
+17:25 whoa everything we are insinuating they just laying it out of the jewish jewish encyclopedia so
+17:33 we're saying they faking the funk man we're pulling up the the veil right pulling the skirt up saying was
+17:41 seeing what they hiding under this thing man cause yeah man you know sometimes they need to get these skirts pulled up
+17:50 man i mean look man arab
+17:57 proper right is what they're saying this arab tribe thing connection
+18:04 with the sarah said described as an arab tribe from the sinai desert
+18:14 oh you mean arab proper oh they're over there in asia oh you mean asia major
+18:23 oh they're in india this is an indian river oh you mean india uh
+18:30 superior indian major asia asia major
+18:38 we're just talking arabic proper see you didn't know there was a different differentiation
+18:47 a difference between arab non-proper and error proper man gotta
+18:56 got a boss it's preston91 got it we gotta get it gotta have him by now
+19:05 while the ishmael like arabs were originally of non-arab
+19:15 stock so what's arab stock what's the proper arab stock i mean the proper arab stock means that
+19:24 you're connected to eber right choctaw
+19:32 qatar yeah whose son was the first to speak
+19:41 arabic and y'all rube looks a lot like y'all cool man right okay Sign in
+19:49 whoa but i gotta read this again this is but the legendary form of the
+19:56 tradition that katan was the progenitor of the southern arabs
+20:09 arab tribes saracen lost rise to israel
+20:17 so you mean to tell me that the arab proper is the israelite the arab proper is the israelite
+20:28 is the saracen is the ruse of rush
+20:35 clancy all andreas mess that all the way up because wisdom is the conqueror of
+20:44 fortune and while you're walking around your cube talking about a war on terror in
+20:53 afghanistan and yemen wow
+
+## Chapter 6: Historical manipulation (21:00)
+21:00 knowing that yemen all these harmonics man these harmonics
+21:10 knowing that yemen is the sun
+21:18 foreign
+21:30 king of yemen yemen yemen
+21:40 yemen so this war on terror in afghanistan
+21:47 pakistan somalia yemen might have a lot more to do
+21:56 with israel than you think what are they destroying when they're going to war in afghanistan what connection are they severing
+22:05 there in yemen
+22:14 progenitor of the southern arabs while the ishmael like arabs
+22:21 the ishmaelite arabs are the ones you know ishmaelites walking in circles
+22:30 ishmael's migration right they're mac
+22:38 then the arabs non-proper
+22:45 the fake arabs i guess you would say are migrating to the land of the proper era
+22:53 right try to put it in their turn
+23:01 they are pretending to be arabs error proper is not the same as
+23:09 ishmaelites or moabites or any of that if ishmael ain't a proper
+23:16 none of the confederacy is proper proper air around right
+23:25 non-arab stock but pretending to be arabs
+23:31 they adopted arab customs and intermarry with genuine arabs or what
+23:39 the wives the women that are taken in captivity from all these wars all these wars
+23:48 more on war so all this is happening they migrating and then they start marrying into the
+23:57 family whether we talk in the family of benjamin or just the tribes of israel while you at war right they take your
+24:04 women and then they're marrying in to get the title but they're not proper they are
+24:12 pretending they're adopting the customs of the originals
+24:19 which had nothing to do with muhammad but we're going to talk it and intermarry with genuine heirs and Sign in
+24:27 being therefore called musta rabs mustaras mustards all right
+24:34 another son of katan who was called gur or jer home immigrated to northwest arabia and
+24:42 founded a kingdom in the this tradition was probably invented at
+24:51 a later date in order to establish a close relationship between the northern and southern tribes because it is added
+24:59 that ishmael married a woman of the tribe of garhoom and became a member thereof
+25:08 and girl whom worked for whom is the son of drop time so yeah ishmael married their women
+25:15 right took them captive because they had war to become a member of the tribe now
+25:23 what's wrong ishmael what's wrong strong man i mean you know
+25:31 walking around you're cute your women ain't good enough
+25:37 to be proper arabs marrying an ishmael like
+25:44 you know sister ain't good enough your women ain't good enough you have to
+25:51 marry into something right this is what we're talking about man so we talking about man this is hijack
+
+## Chapter 7: Genesis 10 and duplication (25:59)
+25:59 city we had war while y'all marrying our women and marry into our royal homes and houses
+26:07 inheritance and taking titles now you the cherokee now you did this now you the hebrew you you all this ebert talk
+26:15 right yeah well
+26:22 children of lot where's your lot if you were secure in your life you wouldn't be making these treaties
+26:30 ishmael if you was a proper heir you wouldn't be marrying in
+26:37 to air improper because the ishmael light arabs were
+26:46 originally enough non-arab stock but pretending to be arabs
+26:56 they adopted arab customs intermarried who
+27:00 [Music]
+27:02 ishmael married a woman of the tribe of girl whom jerome
+27:11 ishmael himself man had to marry into the jock time flow which is the ibr
+27:19 flow but we're just talking hebrew right genesis 10 right these are the centers
+27:30 of noah's sonship hammond j pitt now here's some duplication for your headphones right
+27:39 you got you know we we touched on before josephus bringing in this message out of nowhere
+27:48 i'm saying an ancient denomination still to be shown
+27:57 verse six uh genesis 10 you got the descendants ahead kush egypt put kanan the descendants of kush now here's where the duplication
+28:06 comes in because we just got in the afghan flow about this kish right
+28:14 according to the tanah king saul was the son of kish so kish is the father of king saul
+28:22 of the tribe of benjamin now what does kiss have to do with kush and what his kush had to do with cash i mean
+28:31 i'll let you look it up and decide but kush
+28:40 right Sign in
+28:49 [Music]
+28:55 the sentence of rama is another sheba and dada or maybe you know they saw the same
+29:02 descendants of kush both shebas but she was popping up over here skipping ahead to shem's descendants
+29:12 you got eber elder brother of japan so some say shem is the youngest you
+29:20 know i'm saying of the three brothers and you know others say he's the eldest father of all the children of evil
+29:28 who is the elder brother or shem is also the elder brother of jacob children were born the descendants of
+29:37 shem elam ashore we're going to talk some ashore r
+29:46 blood and iran the descendants of aram oozehole gether and mash ark paksha
+29:54 became the father of sheila and shenla like shalom
+30:02 became the father
+30:19 for in his days the earth was divided are we talking pangaea are we talking atlantis what are we talking
+30:27 and his brother's name was joktar so that's the pedigree of john ton whose father's eber whose father is
+30:35 shellah whose father is ark paksha whose father is whose father is no got it
+30:45 so todd's popping up with pedigree right he has pedigree man pedigree
+30:54 all right and not a jokta which we got you know just now also qatar
+31:02 you know he's popping off as the first king of yemen
+31:13 where's jimmy he's an arab proper right
+31:25 from meshech mesha to safar original stock
+31:39 his son girl is who ishmael married into
+31:48 god ishmael married in so he could be an air proper
+31:57 progenitor of the southern air we are seeing
+32:06 clear and clear man as we are getting the picture downloaded in real time
+32:12 that this is all connected okay
+32:23 so these duplications come in with this kush line man or this kiss line you know what i'm saying because
+32:30 you got kush you know popping off sheba and her volley
+32:38 and then you got jack time over here become uh became the father of allah
+32:55 [Music]
+33:03 [Music]
+33:04 avala
+33:18 and although uh unless i'm missing it translations have opher also listed
+33:26 under the descendants of kush we'll try to see if we can find another translation in a minute but you know you see the shiva
+33:34 havala flow you know i mean are there duplicates like that of this sheba you know land of sheba this
+33:41 hyvala flow or you know what i mean is it all one thing man
+33:50 for those that are able to understand you know like you know joseph's be talking about when he talks this mess check flow
+33:57 there's also a mark on their ancient denomination still to be shown like it's still to be Sign in
+34:04 revealed you ain't got all the drop yet for there's even among them a city called mazaka which may inform those
+34:11 that are able to understand that so is the entire nation once called
+34:20 but now we're on our mesha right now we're on our mesh flow getting to our afghan flow you know the
+34:30 afghan flow is the arab proper flow we're talking haram al-sharaf right
+34:39 we're talking uh afghani migrated to a place known as tak
+34:48 salaman so he went somewhere connected with solomon i remember
+34:55 he was serving under solomon so yes we're talking solomon and generations later
+35:03 kaiz abdul rashid a descendant of ghana embrace islam so here's
+
+## Chapter 8: The Afghan-Islamic connection (35:10)
+35:10 the pivoting point all right this cobb abdor
+35:24 so you got the rasheed tribes but they are coming out of the tribe of benjamin
+35:33 son of kish a member of the tribe of benjamin we're talking
+35:40 [Music]
+35:43 his grandson afghanistan and it wasn't until
+35:55 abdul rasheed who was a descendant of afghan embraced islam so that's when they switch it up from
+36:04 being you know the tribe of israel you know worshiping the israelite you know i'm
+36:11 saying power to the islamic power
+36:18 arabic but are we talking air proper okay
+36:28 we're gonna talk muhammad in a minute just hold that hold that we're still talking time
+36:35 we're still talking air proper okay and we're talking phantoms of
+36:42 duplications because we got an offer a vala and a sheba coming right out the line of eber
+36:50 or shim nothing to do with this kush up here havala sheba right
+36:57 or we're just talking kish i mean which what is it man which one is it man
+37:04 it's a kisher kush man all right i mean as you see it's getting uh mighty
+37:11 mighty amazing i mean okay so jock tom second son of the two
+37:21 sons of eber there is an arab tradition that joktah or qatar was the progenitor of all the
+37:30 purest tribes whoa of central and southern arabia
+37:38 okay we're just talking pure now we're arab proper and this is why the ishmaeli arabs were
+37:47 not were of non-arab style because they weren't coming out the purest tribes
+37:55 we're talking the tribes of isaac god
+38:04 purest tribes of central and southern arabia we're talking arab proper my naga but i never was
+38:12 even taught to make that distinction i thought those arabs were the arabs that they can all claim air under these seeds of ishmael and all
+38:20 that but they are pretending
+38:27 they are pretending to be arabs pretending to be arabs while they walk Sign in
+38:36 around their cubes migrate like it's all good right we're the proper
+38:45 we got proper harmonics well what did these harmonics do in the da cones say well
+
+## Chapter 9: Harmonics and symbolism (38:56)
+38:56 i mean i see 1810 on the map you know all this is 1800's typical new
+39:03 flow mecca
+39:11 1810 right here somebody left a great comment said that they're reversing you know i'm saying uh
+39:19 our flow from left to right you know when we were primarily right to left knockers reading from right to left
+39:26 did they reverse our harmonics with their holy mountain is it holy to the creator or holy to
+39:34 their power bye for me talking about me
+39:52 that was worshiped as a deity by the treacherous templars you know not the real og templars love to the bro but
+40:01 the treacherous templar we gotta talk these cathars too man oh
+40:10 boy yeah i'm just taking my time with this because this is their goat this their sabbatical goat
+40:18 and even if this image was redrawn by elephants levi you know it's all a part of their
+40:25 foundational flow they know it's a deity they know
+40:33 it's not hawaii has nothing to do with the creator never gave them this this energy to serve they know
+40:41 they know by for me equals mahamet right here on the map we're talking the
+40:47 idolatrous neighbors of preston john
+40:54 oh ishmael migrate okay pretending to be here
+41:03 ishmael arabs were originally non-air pretending all right all right let's go
+41:12 let's get this clear because you know it's it's never been presented to me you know this way so you know we're we're presenting it
+41:20 real fresh real primary men sauce love to the bro yourself look out for the reconstruction
+41:27 pack let's get it man cuz i can't make this stuff
+41:35 all right so so you know we're still talking over right cities of gold
+41:42 but we see this duplication kiss or kush you know wiki what you got
+41:50 what you guys say about jump talk i know you got some drop your time
+41:57 second of the two sons of evil we got that all right so he's popping off sheba over
+42:08 now ofer is a portal region mentioned in the bible famous for as well king solomon received a cargo from ofer
+42:15 every three years and we've been connecting that with with the philippines you know what i'm saying you got solomon islands over there you got a lot of stuff
+42:24 popping off with this offer i mean it's a lot of gold drop popping off around this my knock has been dropping it for a long time
+42:32 but just see how this parallels a lot with not just the kush flow but you know with the nimrod flow
+42:39 it just seems to be a duplicate when it comes out this line of ashore like you know the same things that's you know
+42:46 being popped off on the kush side is being popped off by the ashore side you know i mean but let's talk about it man
+42:53 let's talk about it so pseudo philo's account choctaw Sign in
+43:05 was first made prince over the children of shem just as nimrah here we go with the
+43:12 duplications and fennec were princes over the children of ham and japan
+43:20 okay so joketime's very important right we don't talk about them enough but what's this connection with
+43:28 the eucharite the landership in his version the three princes command
+43:37 all persons to take bricks for the tower of babel however twelve including several of joktan's own
+43:47 sons as well as abraham and lot refused the orders choctawn smuggles them out of shinar and into the
+43:54 mountains to the anoints of the other two princes
+43:59 [Music]
+44:00 so abraham said nah man i'm not going to take or to bake bricks for the tower battles
+44:08 excuse me so so they were commanded to bake bricks
+44:14 to make this tower about okay but joktan
+44:25 his sons abraham and lot all refused jacques smuggled them out of shinnar
+44:33 all right there's an arab tradition that jokton was the regenerative of all the purest
+44:40 tribes there we go again of southern arabia jacques has been identified with kata all right with a k now they're
+44:48 using the cube same thing with the word right you can use q on q um or
+44:55 k u n choctaw is also carton
+45:03 ancestral figure of the car tonight whoa who's that who's the cotton knights man
+45:10 we're learning something new we die tying our arabian uh nagas you know what i'm saying i'm talking on arabian arabia
+45:19 or arab proper you know i'm not talking that you know i'm saying pretenders i'm talking the proper arabs
+45:27 three of joktan's sons have connections in south arabia sheba is described it's identified
+45:35 as the ancient south arabian kingdom of sabah right that's where you get this with the
+45:42 sabians you know what i'm saying hey let's go hazard mob f
+45:49 has been identified with the south arabian region of and according to various bible
+45:57 dictionaries the name hazard means court of death which reflects a meaning similar to the arab folk
+46:04 etymologies of the region haldaram according to rabbi era kaplan
+46:10 is interpreted as denoting the south and it was a fortress to the south of yemen's
+46:18 sonar wow since obsolete theories are okay these got to be the best ones if they're
+46:25 going to call them obsolete let's collect the they say remember means
+46:33 great or great ones so when they say mongol they mean the great ones so that's how you connect these great ones
+46:41 with the hebrews with the americans and they about to do it right here because we're talking joktan so we're
+46:50 talking hebrew we're talking and we're talking america let's go all in one
+
+## Chapter 10: Mongol and American links (46:57)
+46:57 one sentence let's go obsolete theories based on a literal reading of genesis 10 30 which states that choctaw's
+47:06 descendants migrated eastward suggested that jokton is the progenitor of the race
+47:16 now we're talking con flow right we just connected as we've been doing the Sign in
+47:24 the mongol flow the mongol history the hebrew history with the
+47:32 joktan shim flow and the american history let's go
+47:39 because he's the progenitor of the race including east asians where's asia
+47:48 and the indigenous peoples of the americas
+48:00 for the illusion with the yucatan peninsula supposedly
+48:09 being named after choctaw my naga come on man yucatan all that is mexico and they just
+48:18 said from mache you know what i'm saying to the uh how they put it
+48:28 how did they put it from mesha thou go to the safar
+48:37 and safar also means book or connection right like you know the at safar so this measure like i said connects with
+48:46 moshe connects with mexico just like the choctaw connects with the yucatan
+48:53 so we're just talking meshi all day meshika moshe we're talking shim talking jock time being the progenitor
+49:02 popping off because he's the prince of shem and these are the khans of khans this is where judah's coming out of
+49:09 david is coming out of man and who's these cottonites man
+49:17 ancestral figure of the cod tonight oh man
+49:24 the term cod tonight with a q q a h t a n i e
+49:30 refers to arabs wait arab proper don't get it twisted with the pretenders who originate from south arabia
+49:39 the term kharton is mentioned in multiple ancient arabian inscriptions found in
+49:48 yemen you know where else is mentioned man
+50:09 so what kind of ways they spelling man okay
+50:16 okay
+50:37 let go it's getting too good to us now man it's getting too good to a knock
+50:45 too good to it okay
+51:18 just digging on uh you know we're digging on a lot but
+51:26 we're talking about joktan's son see if i can get that right quick
+51:40 they call them girl whom over here girl this reminded me of this gurt chan
+51:47 right here garkin gurkhan this j-u-r situation but again it's qatar
+51:56 yeah you know as you see
+52:11 is the katah whether you spell it with a q
+52:18 or with a k they just they just called him the progenitor
+52:26 and these traditions are there's of the mongol right
+52:33 we're talking the great ones these mongols these genghis and these huang khan prestige who is the
+52:42 king or chief or the khan of the karakata is the cafe
+52:52 cafe is right here on your map spelled with a c-a-t-a why why because this is the katana
+53:00 right just to prove it i mean clearly you know with circumstantial evidence
+53:10 katan is cathay is katan is kata all right Sign in
+
+## Chapter 11: Katan and Cathay (53:17)
+53:17 they just said that jackpot has
+53:26 a theory right it's not just the progenitor the mongol but also the progenitor of the
+53:34 indigenous people of america connected with the yucatan the joktan is the yucatan
+53:48 the car tonight qatar is the ancestral figure
+53:57 the katan the car kata land oppressor john
+54:05 is the cafe katana just like with the ruse they say first found in catness right
+54:15 calfness is cathay is katan or joktan
+54:23 or yucatan and look how all this would be where mexico would be right yucatan you know from mesha meshi
+54:32 katan cathay is exactly where you know the yucatan peninsula and all that would be so
+54:40 wow i just never took it that step further connected katan with jock time you know what i'm
+54:47 saying but jokton's so important and knowing that choctaw is also spelled with the q
+54:57 or even as they say it here
+55:17 qatar in arabic literature that's why you got to tie in you can't front on the arabic flow because a lot of this original arabic language
+55:26 in connection with the hebrew language is all one thing and one people we're talking error proper so while i'm going in on the more and
+55:34 more war i'm also rescuing the babies out the bathwater with the tribe tribe so we're not just saying oh arab
+55:42 oh that's just ishmael nah nah arab ain't just ishmael man because ishmael arabs are not the
+55:50 original stock they are the pretending arabs
+55:59 and in arabic literature jugtan is also spelled with a k or q katan
+56:08 with a k or q karkatan kane or western liao
+56:15 and they're all connecting with the shi shishi and the all met kalelus flow man
+56:21 existed 1124 ce yellow dashi proclaimed himself king in the year 1124.
+56:30 while still in mongolia mongolia
+56:37 didn't they just say that he's the progenitor of the race
+56:44 [Music]
+56:45 who's the mongolois various indigenous a grouping of various indigenous people
+56:52 indigenous to large parts of asia and the americas and europe and oceania
+57:03 america asia right huh huh asia cafe
+57:09 is katai son of eber
+57:19 so when we're getting this cafe eber on the map we're also getting cafe cafe and quivera on the map means you
+57:27 have eber and choctawn on the map and jogton is the son of ebert
+57:35 just like you have anand or antion on the map son of david anam and david all these are your people
+57:42 [Music] Sign in
+57:44 leaving a breadcrumb for you they gotta name it after your people so you remember when you see
+57:50 these old masks who you are
+57:58 the catans use the name kara kata or holla kata see how they put the cube back on there
+58:06 to refer to themselves holla like a lie right praise
+58:13 the phrase translates as black katan come on
+58:20 letting you know no right like black cafe
+58:28 but its original meaning remains unclear of course because don't connect it with
+58:34 john in the promised land prince hashem since no extent
+58:43 records from the empire survive i wonder why treaties the only surviving historical records about the empire come from secondary
+58:51 sources since the empire took on trappings of chinese state of a chinese state we've been talking
+58:58 china back in that hawaspi right so chinese historian generally referred to
+59:05 the empire as western lao dynasty emphasizing his continuation from the lao dynasty in manchuria the gherkins
+59:14 jerk comes referred to the empire as dashi or dashi lena after its founder to
+59:21 reduce any claims the empire may have had to the old territories of the lao dynasty
+59:30 here we go with the muslims see how they always come in muslims historians muslim stories initially referred to the
+59:36 state simply as qatar or qatar
+59:57 is whose descendants
+1:00:06 their place their life starts in mexico
+1:00:13 the yucatan right because we're just talking you could test yep
+1:00:24 indigenous peoples of america yucatan karakatai
+1:00:33 cafe talking mongols
+1:00:42 mongolia okay so again cara spelled with a q
+1:00:49 car is spelled with a k right katai same thing spelled with a k katai
+1:00:56 kata also spelled with a cube
+1:01:00 [Music]
+1:01:02 katani early islamic historians identified katan with choctaw
+1:01:11 [Music]
+1:01:14 in the hebrew bible yeah
+1:01:25 keep going but you see how deep this actually gets i mean remember afghan it's just the son
+1:01:34 of jeremiah i mean we're talking proper errors now right so
+1:01:41 okay katai
+1:01:55 we've got sheba and ofer you know coming out of the lineage of jupta sheba and ofer but they also have a
+
+## Chapter 12: The prosperity of Shem (1:02:03)
+1:02:03 sheba and an over coming out of kush right and havana we gotta find the one who also puts the Sign in
+1:02:12 offer in this let's keep going who's jock sean
+1:02:23 according to the bible he was the son of abraham and his wife or concubine qatar couture
+1:02:32 whom he wed after the death of sarah jacques shawn had five brothers imran mehdi medellin
+1:02:42 is well as two half-brothers ishmael and isaac he was keturah's second son and
+1:02:50 abraham's fourth josephus records that abraham contrived to settle them in colonies and they took
+1:02:57 possession of the troglodytes and the country of arabia felix
+1:03:06 as far as it reaches the red sea jacques sean became the father of sheba and dada here we go
+1:03:14 he's also the father of shiva and sheba is also coming out of choctaw the don had three sons named ashorin
+1:03:23 [Music]
+1:03:24 let to she and louie in mean history of the protestant kings tabari
+1:03:31 says that the wife of the north arabian ancestor adnan
+1:03:36 [Music]
+1:03:39 was a descendant of jokshan or yakshan i mean looks to me like another phantom
+1:03:46 and another duplication and how does this phantom fit in to the pie to the whole pie
+1:03:55 this is from the digit thedigitcole.library.wic at c.edu
+1:04:03 the prosperity of shims if i get it bigger you know i'm having a good time impressing 91
+1:04:11 digging on the drizzner prosperity of shem supposed to be the earliest inhabitants of america
+1:04:18 shem the second son of noah had five sons who inhabited the land that began at the euphrates
+1:04:26 and reached to the indian ocean and their names were elon ashore artifacts i loved and arrayed
+1:04:43 salah the son of a foxhole was the father evil okay so that means that his uncle
+1:04:52 hebrew's uncle is ashore just keep that in mind for research purposes all right so
+1:04:59 we're going to talk ashore but you know ashore is the uncle of choctaw
+1:05:09 salah the son of arfoxide was the father of eber okay
+1:05:17 so our foxside has a son salah
+1:05:27 okay okay okay so shem son ashore right his brother ark fox has
+1:05:37 salah who has hebrew okay god whose eldest son was called jock top this jock tom was the father of 13 sons
+1:05:45 who were heads of as many nations so they first they said arabic nations right but then you realize we're talking air proper we're still talking
+1:05:53 israelites right or you know those coming right out of this lineage connected with you know shem the the baruch of a while
+1:06:03 the tries are why with regard to the countries which they possess very little can be said with any
+1:06:10 certainty okay so but most of the ancients were of opinion
+1:06:20 that the east indies china japan must have been people by the descendants
+1:06:27 of shin through choctaw his great great grandson as the north and south american indians
+1:06:35 are reasonably believed to be of different origin and as much as the natives of the south
+1:06:44 were found to be not only more civilized than the rude tribes of the north when first discovered by the europeans but Sign in
+1:06:51 their personal appearance religion language exhibited so striking a diversity which should have once
+1:06:59 authorize this belief many have supposed that choctaw or yucatan
+1:07:05 a province of meshi mesha mexico derives his name from choctaw
+1:07:11 among these areas montanus is the foremost and he thinks that john himself either passed into america or that this
+1:07:21 continent or that this continent was people by his prosperity manager and this is what we're popping off with
+1:07:29 because we're popping off as far as the origin and identity of nations can be traced by some similarity
+1:07:36 of names aries montanus and his followers seem to offer plausible conjecture as yucatan yokotan jupiter
+1:07:45 in its contracted state bears a very great resemblance to jongtan we leave however this opinion as we
+1:07:52 found it a mere conjecture still while we're under the necessity of giving
+1:07:59 to the mexicans mashikans and the inhabitants of the other southern regions oh man
+1:08:07 i get the next page there we go a different origin from that of the present red man of the
+1:08:16 north it is quite reasonable to suppose that the earliest colonies that settled in americas were of the line of shem
+1:08:24 and came no doubt from the eastern and northern parts of asia which one
+1:08:32 such as china or korea so they keep talking asian
+1:08:40 we're talking india superior they talking china we talking china they're talking katan and cathay we're talking cat tayo
+1:08:49 khan we're talking florida too hey mexico so jock town yucatan all this drop all what they talking about the mongol
+1:08:57 flow you got mongi right here tango where genghis khan with the war with the preston everything's here man
+1:09:05 everything's been duplicated from here over it to their their new world because this must be a new world if you're duplicating
+1:09:13 everything into it this can't be arabia arabia when it's not the proper array
+1:09:22 but we know that our nagas you know had to drop they were given the keys
+1:09:37 and from the latter the journey could easily be performed as we shall afterwards see the descendants of shem were certainly the first the prosperity
+1:09:45 of noah that arrived at a state of civilization no not egypt
+1:09:52 ham and kush hammond kush morocco
+1:09:55 [Music]
+1:09:56 what man you you abandon shim all of a sudden the first of the prosperity prosperity of noah
+1:10:05 to have civilization man did they get this by walking around the cube or being in cold with our creator
+1:10:15 and constant consequently might be looked upon as the authors of innumerable monuments of antiquity which
+1:10:22 are scattered over the vast continent for the present indians of north america were utterly unacquainted with the art of constructing them as well as their
+1:10:31 history even by tradition and you don't know that you just found us here in asia major
+1:10:38 of ham the third son of noah we have nothing to say as his prosperity possib posterity
+1:10:46 are not considered to have anything to do with the early people of america except in as much as refers to the
+1:10:54 claims of the car carthaginians by passing through the streets of gibraltar at a very remote period when according to some Sign in historians
+1:11:02 they discovered this continent but this we shall examine in its proper place we talking error proper
+1:11:12 it to say now that hammy or hamilton was the founder or ham was the founder of almost all
+1:11:20 african nations and the philistines and canaanites and the whole confederacy
+1:11:26 more and more war just more validation when they talk uh you know the settling
+1:11:34 of america we know we're talking the cop of color races found here
+1:11:41 found here found here by the europeans
+1:11:49 yeah man this is why they had to take your titles even the arabic titles man they had to take
+1:11:57 everything make it seem like we nothing callers black say we from africa right
+1:12:04 and our title is now being applied to the descendants of europeans that are born here because your ass thank you
+1:12:11 from africa so it's a free for all since you're going back to africa even though you were just found here as the copper- colored races
+1:12:20 right now it's a free-for-all they can take your titles they can take your heritage
+1:12:27 menage and give it to their descendants man give it to their descendant they've been taking your titles for a
+1:12:36 mighty long time they've been hijacking the con titles the indigenous knockers of america
+1:12:44 titles oh man descendants of shem elam asher arc
+
+## Chapter 13: Asher and Nineveh (1:12:53)
+1:12:53 paksha lude and era okay then jock time
+1:13:01 comes out the ibraflow from our paksha and shaliah his uncle or great uncle however
+1:13:11 you know it's coming out you know i mean is as sure and as sure just like choctaw is
+1:13:19 very hidden and very duplicated and uh and i mean duplicating duplicated i mean
+1:13:30 all right so he got ashore second son of shem son of noah right
+1:13:37 ashores brothers were elon mark fox i lose got it got it got it okay
+1:13:44 uh prior to the discovery the dead sea scrolls there was a contention here some confusion uh oh
+1:13:52 in academic circles oh yeah talking academia they're confused
+1:13:59 whether asher or nimrod built the assarian
+1:14:04 cities of nineveh resin and rahabath and kala
+1:14:13 since the name asher can refer to both the person and the country well i mean just
+1:14:22 looking at i sure we see that ashoria or assyria you know it's definitely connected directly with this
+1:14:30 name at shore why would they credit nimrod for building all these cities because it's coming out of kush
+1:14:38 okay but it looks like you got two builders here we go with the duplications you know you got nimrod and you got asher both of them are super
+1:14:46 duper popping off right but ash is not really talked about he's not mentioning very much son of sham but the son of kush this
+1:14:55 mighty hunter nimrod he's getting credited with all these assyrian ashurian cities
+1:15:05 that really belong to asher right neneve reza Sign in
+1:15:15 so who built these great city sir walter riley devoted several pages in his history of the world 1616 to reciting
+1:15:24 past scholarship regarding the question of whether it had been nimrod or asher so sir walter riley
+1:15:32 he had some scholarship concerning this academic the academic circles has some
+1:15:39 scholarship concerning this whether nimrod or asher built the city of assyria
+1:15:47 both in the jps tonight 1917 and 1611 king james bible clarify the language of the septuagint and vulgar trans
+1:15:56 translations of genesis 10 verse 11 through 12 by explicitly crediting asher as the founder
+1:16:03 of the cities of neneve so the 1611 gives the credit to asher what happened after that
+1:16:11 what the new king james don't new test new international version don't
+1:16:18 but the tanakh did um sound like they covering something up sound like a cover-up right
+1:16:26 the ge's version of the book of jubilee is affirmed by the 15 jubilee scrolls found among the dead sea scrolls of firms that the contestant lands in
+1:16:35 genesis 10 verse 8 through 12 were apportioned to ashore how many witnesses is that you got the
+1:16:44 tanakh you got the 6 to 11 and you got the book of jubilees you know confirmed within these dead sea
+1:16:52 scrolls that ashore built these great cities that's very important that means it's
+1:17:00 right there in the line of shem right son of sham that means these are shammite cities right
+1:17:07 these great cities that they want to credit to kush right ham and kush but it can't be him and kush hammond
+1:17:15 kushmo not when asher's building your great cushite cities oh you don't
+1:17:22 want that you don't want that so they change that you don't want to give you know i'm saying
+1:17:31 uh jeremiah you know son of son of salu his credit you know saying you want to
+1:17:39 you know give this uh afghanistan flow to just you know
+1:17:45 [Music]
+1:17:46 these other tribes you know ishmael and all these other tribes you don't want to give you know
+1:17:55 joktan the flow the yucatan flow you know you want that to be him and kush
+1:18:03 all of us our relations to the indigenous americas you know what i'm saying you can't cover
+1:18:10 up forever but you could do a couple twists and swerves and put different doctors out make us feel like we from somewhere else
+1:18:17 and then it starts all coming together for us that joktan is katan is cathay
+1:18:26 the qatar is jogton yucatan is cathay which is why cathay's right here that yucatan
+1:18:34 in asia connected to america i mean south america florida cafe
+1:18:43 choctawn qatar got it
+1:18:52 got it so not only is i sure being duplicated
+1:18:59 but check it man check it i sure goes deeper now we got to talk chronology because
+1:19:07 now they're going to start going crazy into the bcs with a short a sore right now it's a whole nother thing and so
+1:19:15 right sumerian so we just went from the hebrew you know biblical flow timeline
+1:19:22 and just jump skip belly flop into samaria right Sign in
+1:19:31 asher call out sure s-h-e-r-q-a-t was the capital of the
+1:19:39 oldest syrian state but who built to syria was it nimrod or was it asher
+1:19:46 now we talking uniform okay they they they got us in 2000 bcs and such
+1:19:54 and such middle assyrian empire 1 365 bc dodge all these hijacks because you could just be talking
+1:20:03 more you know recent pop office connected with the yucatan connecting with
+1:20:11 america man america so neo a syrian empire 900 bc all right
+1:20:22 they're connecting it with all this stuff occup occupation of the city itself continued for approximately 4 000 years from early dynastic period to the
+1:20:31 mid-14th century a.d interesting i mean what happened then
+1:20:39 back to the more and more war when the forces of turmoil massacred its predominantly christian
+1:20:46 population the site is a world heritage site having been added to the organization's list of sites in danger 2003.
+1:20:55 now they're in iraq and all that right this is astr lives 65
+1:21:02 uh hold up what'd they say 2003 following the conflict that erupted following the us-led 2003 invasion of
+1:21:10 iraq and the result and as a result of a proposed damn damn
+1:21:19 which would flood some of the site so not only have they been flooding our
+1:21:27 largest cities here but they're flooding all of our cities connected everywhere whether we say
+1:21:34 it's asher over here or asher over there you know i'm saying all of it's connected with us man you know i'm
+1:21:40 saying it they're proposing a damn damn 1003 so most likely it's already popped off
+1:21:48 uh you know they saying china's blowing up all these tibet structures and statues and all these different
+1:21:56 things everyone's going crazy destroying evidence man evidence of what the people look like and who they are for real for it
+1:22:04 now they got a damn that's supposed to flood their sight and it says i sure sits uh 65 kilometers
+1:22:11 or 40 miles south to the side of nimrod so here's this ashore nimrod flow and we just got
+1:22:19 that they don't know if it was ashore or nimrod who built the great cities
+1:22:28 of assyria and now with a syrian bringing us back way to the bcs 2000 bcs
+1:22:36 but they still put asser right next to nimrod right yeah south of nineveh so asher built all
+1:22:45 this this is all shim land all this is shimla let's get it over here asher city let's
+1:22:53 look at this fandom asher city also spelled ashore one of the first cities built after the flood why not
+1:23:03 after the flood okay after the days of peleg right the earth divided
+1:23:11 okay choctawn and peleg are brothers sons of eber okay
+1:23:19 okay and asher
+1:23:28 descendants of shem elon asher
+1:23:37 and eber's coming from ark park shot grandson i got it man man we just
+1:23:46 trying to line all this up from its beginning it would grow in
+1:23:55 influence to become the city of assyria from ash and my knocking so nimrod didn't build it no one's saying that but Sign in
+1:24:02 this is what they've been put into the conjecture we're talking about the son of shim it was located
+1:24:10 south of nineveh on the tigris river okay etymology asher is named after a son of shem ashore
+1:24:18 the name is drawn from the root r a a s r meaning to advance to progress from this
+1:24:25 it's apparent that the sons of noah wish to fulfill the commandment to increase the population of the new world
+1:24:34 into which they had come yeah okay
+1:24:43 though rarely mentioned by name as capital the city represented one of the most influential civilizations of the ancient world out
+1:24:51 of the hall of government their armies would be sent to conquer most of mesopotamia and the middle east all the way
+1:24:59 to egypt right just skipping down here it says in the third generation after the flood nimrod
+1:25:07 son of kush began a building program spreading out along the banks of the tigers river and over towards the
+1:25:14 euphrates and america at the same time his uncle asher built four cities nineveh
+1:25:23 and razing after the fall of babylon babel long-lived asher his brother arfix sod
+1:25:30 lived to be 438 years old would have fled with his growing family to a safe distance upriver establishing a town
+1:25:39 below kaila or cali his family would call the town by his name
+1:25:46 much like the people of ur the true god would be so forgotten back
+1:25:53 that's how we get here man that's how we forget we forget our power we forget ourselves
+
+## Chapter 14: Deification of ancient figures (1:26:00)
+1:26:00 and they would soon begin to worship but god they damned that whoa so first the city is named after
+1:26:09 then after they fall they name a god after aston why well
+1:26:16 because to these you know lost tribes coming later right they're looking at after as the son of shin you know i'm saying
+1:26:25 shem you know to any you know regular unlearned person would be like an angel would be like a god to
+1:26:33 that you know what i'm saying his son asher just like nimrod will be considered and deified later so
+1:26:41 asher became deified later they named a god after him then right
+1:26:48 a temple to this guy would dominate the city after the capitol had been moved so this is why you're seeing his name
+1:26:54 whether you see the god asher or this or the city or the assyria kingdom you know i'm saying or you're just talking asher your son
+1:27:03 hashem you know i mean you're getting back to the root again you got the god ashore
+1:27:10 ashore all right eastern semitic god so now you're in semitic guy
+1:27:19 shamatic god right but it's really a person that's being venerated later on right
+1:27:27 and the head of the assyrian pantheon and mesopotamian religion intimate in the mesopotamian religion worship mainly
+1:27:35 in northern mesopotamia in parts of north east syria south east asia minor they have to call it asian minor because
+1:27:43 this my naga cafe it's asia major asia
+1:27:50 major man we popping off we're talking asian major man we're talking arabs proper
+1:27:59 remember man you know what i'm saying choctaw just got a special flow because when you talk john you're
+1:28:07 talking the purest tribes you're talking the kata you're talking to cafe Sign in
+1:28:16 you talking cafe with a k or c or q
+1:28:20 [Music]
+1:28:22 cafe kata afghan
+1:28:29 it's all making sense it's all making sense man rocking with david and solomon
+1:28:38 king saul's grandson afghana and this is why you know it gets us
+1:28:45 talking about these pure water tribes
+1:28:59 because we're not talking about no pretenders man
+1:29:08 ishmael arabs were pretending these
+1:29:16 so-called arabs are coming directly out the tribes of hasherah of israel which is why they've been
+1:29:24 confederate against us and going so hard i mean i just had to figure this out because they walk around this cube like they're going crazy
+1:29:32 ishmael pretending to be arabs and claiming arabia and they're claiming these kingdoms under nimrod and all this hammond kush
+1:29:40 business man and we just like you gotta make it make sense man
+1:29:51 you gotta make these damn damns make sense just like you're damning up the place over there grand rapids dam was a damn located on the wabash
+1:30:00 river on a state line between wabash county and knox near mount caramel uh love to my aqua
+1:30:07 top battle and uh i'll be yami michael has been popping off man dropping that cairo drop and
+1:30:15 you know all this connecting and it's really exciting stuff man to see it all come together all my noggin surfing wave on the ig
+1:30:23 already know i may uh maybe sign up for this i'm already signed up man
+1:30:32 yeah i mean you know get this drop man i mean i got it on the in the drop uh drop drop chatter chat to chat chatter
+1:30:40 hey i'm everybody surfing waving the drop chat a box
+1:30:49 because you already know you know maps like this love the confact man he's probably not
+1:30:58 where's north america man he's really popping up caught fatty out to you man the bros really kicking that
+1:31:05 drizz knife man the water to you for leading us to the water let's keep breaking down these damn it's crazy and
+1:31:12 we're just talking to the damn dams man we're just talking damn dance confetti out to you bro
+1:31:20 you know i mean this is a you know incredible map because it's starting to get even clearer man
+1:31:27 love to the aqua aqua kawaii empire island black girls would it do all right i mean all these you know you
+1:31:35 still see the morocco flow same place it has you know at the other map morocco mecca all that still right there all
+1:31:44 right you got the four corners here we've been digging on this cochise county we're gonna get back on that with the esteban flow but
+1:31:53 right where cochise would be it says eden man hey
+1:32:09 moab okay yeah all this is all this is happening you got cairo popping off this illinois flow you know
+1:32:18 i'm sad so i ask you man i mean is it is it play play yeah man this this stuff's starting
+1:32:26 to hit a lot different these days we're just talking kara karkata black cat day cat they also means pure Sign in
+1:32:34 land man so you know that's why they say you know all this you know has to do with this
+1:32:41 purity these pure tribes not the pretenders not the pretenders my night the real ones the pure tribes the kinds
+1:32:51 of kinds not the pretenders man
+1:32:59 let's get it from here man off this great uh you know discussion going on on facebook you know
+1:33:08 just they talking about the cobblestone
+1:33:11 [Music]
+1:33:13 something about it being used as a toilet you know but somebody you know i don't know what's going on somebody stealing it they're following it
+
+## Chapter 15: Islamic origins (1:33:21)
+1:33:21 i was gonna pick it up from here in the quran 34 let's get into the serve man let's talk service man
+1:33:29 talking sarah let's go and those books and those before them
+1:33:37 rejected the truth and these have yet attained a tenth of which we gave them but they gave the lie
+1:33:45 to my messages how terrible was then my disapproval and thou was not at the side of the mountain when we
+1:33:54 call but a mercy from thy lord that thou mayest warn a people
+1:34:01 to whom no warner came before thee that they may be mindful
+1:34:09 these people man these pretenders had no warner that means they had no profits they had no no messengers
+1:34:16 so by the time they got muhammad coming in 700 a.d or whatever man they finally
+1:34:23 got a messenger man they finally got a warner man they finally got someone to warn them
+1:34:30 about something but who sent him right we're going to get into the wasp next you know just talk about that for the
+1:34:38 dismount come right back in on it this is preston91 but who's warning them right i'm talking about who's these adversaries that the president is up
+1:34:46 against who's who's tribed up with gang is god right all right we're in 32 2 the revelation
+1:34:54 of the book there is no doubt that it is from the lord of the worlds or do they say he has forged it
+1:35:02 nay it is the truth from thy lord of dale thou mayest warn of people to whom no warner has come before thee that they
+1:35:11 may walk all right what kind of people never had a warner never had a messenger this is why they want to steal your
+1:35:19 message it's still your message and then you know really link on to their messages so clean because they never had a moses man think about it man
+1:35:28 they never had a joshua you know i'm saying they never had an elijah you know what i'm saying i mean
+1:35:36 ada we you know they had to crown themselves right and their profit is coming from
+1:35:43 this anointing that according to the owasp is coming right from this thoth right to hootie flow which
+1:35:51 makes sense for their egypt connection with permission of the of the pharaoh they're migrating
+1:35:59 and these are the announcements relating to the unseen which we we reveal to you
+1:36:07 thou does not know them neither nor thou nor their people before this he didn't even know
+1:36:15 hawaii says you only you of all the families have i known of all the families of the earth
+1:36:22 they had no warner they had no one a while didn't know that or why didn't send no one to that
+1:36:31 so be patient surely the good end is for the beautiful man then it says the uh Sign in
+1:36:38 the moabites and many nights though distantly related to the children of israel distantly
+1:36:46 through abraham following other elohim other powers were with king balak
+1:36:53 and moab wanting balaam to curse the children of israel returning from the egyptian slavery passing by the
+1:37:00 territory yet awa objected to this and numbers 22 let's go ahead and get it
+1:37:10 and the children of israel set forth and pitched in the plains of moab on the side of jordan by jericho
+1:37:17 and balak the son of the poor saw all this all that israel had done to the ammo rights
+1:37:24 and moab said unto the elders of many now shall this opportunity lick up all
+1:37:31 that are around about us as the ox lick lick up the grass of the field and balak the son of zapporo was
+1:37:40 the king of the moabites at that time and balon said unto god who's god
+1:37:47 malach the son of japan king of moab has sent me has sent unto me saying behold there is
+1:37:54 a people come out of egypt which covers the face of the earth man they talking about us
+1:38:02 to them we're just covering the face of the earth coming out of bondage come now curse me them pure venture i
+1:38:10 shall be able to overcome them and drive them out and god said unto balaam thou shalt not go with them
+1:38:19 thou shalt not curse the people for they are baruch they are blessed
+1:38:29 see boy i've been trying to curse us for a long long time
+1:38:37 numbers 22 first two by locks said locked the son
+1:38:44 of support saw all that israel had done to the amorites and moab was so afraid of people because they were many
+1:38:52 they covered the face of the earth and moab was overcome with dread they've been afraid of us
+1:38:59 because of the children of israel and moab said unto the elders of media now with this multitude look up all that's
+1:39:06 around us they're gonna take everything the grass of the field and belok the son of zappora was the
+1:39:15 king of moab at the time and he sent messages into belong the son of beyord which is by the river to the land of the children of his people to call them
+1:39:23 saying behold there is a people come out of egypt behold they cover the face of the earth
+1:39:32 and they abide over against me
+1:39:40 now come therefore i pray you curse me these people man moab been cursing us for a long
+1:39:48 time making treaties on treaties for a long time this ain't nothing new man
+1:39:56 ain't nothing new under their son right that we may smite them this is what they did with their treaties man in real time
+1:40:05 and that i may drive them out the land for i know that he whom thou blessed his blessing he who thou
+1:40:13 cursed his curse and the elders of moab and the elders of many and departed with the rewards of divination in their hand and they came to malam and spoken to him
+1:40:22 the words of balak and he said unto him said unto them lodge here this night and i will bring you back word
+1:40:29 and the lord may speak unto me and the princes of moab abode with balaam
+1:40:46 king of moab has sent unto me saying behold the people that has come out of egypt it covers the face of the earth now come
+1:40:55 curse me them pure venture i shall be able to fight against them and shall drive them out and hawassen to belong
+1:41:04 thou shalt not go with them thou shalt not curse the people for they are baruch Sign in
+
+## Chapter 16: Psalms 91 and restoration (1:41:19)
+1:41:19 yeah we in our presta 91 let's go ahead and get psalms 91 but not as we
+1:41:26 tie this all together you know i mean and connect a few things on into preston 92 and
+1:41:33 hey allow one man shabbat shalom we we see it clearly we see the gang we see the name and the rules of the
+1:41:41 gang oh king of moab you've been cursing us for a long time i mean what did psalms 83 say
+1:41:50 they are confederate against you they said come let us cut them off from being a nation
+1:41:57 to the name of israel be no more in remembrance they've consulted together with what could say man
+1:42:04 against us do they make a covenant psalms 91 oh thou that dwells in the cover of the
+1:42:13 most high and abides in the shadow of the almighty i would say of hawaii who was my refuge and my fortress my power
+1:42:22 whom i trust that he will deliver you from the snare the foul they they cursing us the hawaii's our deliverer
+1:42:31 and from the knows some pestilence that's uh moab at him you know that's that's ishmael in there right
+1:42:39 he will cover you with his opinions we're talking his feathers we're talking feathered your car
+1:42:45 and under his wings shall you take refuge his truth is a shield and a buckler thou
+1:42:53 shall not be afraid of the terror by night nor the air that flies by day or the pestilence that walks in darkness
+1:43:00 moab nor the destruction of that waste at noon day a thousand may fall at your
+1:43:09 side and ten thousand at your right hand this is why they mad son this is why they afraid
+1:43:16 it shall not come near you only with your eyes
+1:43:23 shall thou behold and see the recompense of the wicked these treaties we gonna see with our eyes
+1:43:30 we will behold your recompense i'm talking to the wicked the pretenders
+1:43:39 for thou has made hawaii who is my refuge even the most high
+1:43:46 over everything thy habitation there shall no evil befall
+1:43:53 you how do you make hawaiian habitation say it with me ktc you keep the cold now you are in the
+1:44:01 habitation of the creator and ain't no evil gonna befall you my nagger neither shall any plague come near your
+1:44:09 tent my naga for he will give his angels his tricons charge over you to keep you
+1:44:17 in all your ways they shall bear thee upon their hands lest thou dash thy foot
+1:44:25 against a stone thou shall tread upon the lion and ask the young lion and the serpent shall
+1:44:33 thou trample under your feet i'm talking the alchemical serpent man because he has set his love upon me
+1:44:41 he's ktc therefore i will deliver him i will deliver her
+1:44:48 i would set him on high what is utah mean what does judah mean hi my noggin because he has known my
+1:44:57 name he shall call upon me and i will answer him i will be with him in trouble
+1:45:04 i will rescue him and bring to him honor with long life will i satisfy him and
+1:45:13 make him to behold my salvation not jc not muhammad the creator salvation
+1:45:21 my salvation and we're just popping off man loud
+1:45:36 yeah confact they dabbling up the place illinois to indiana and everywhere else man
+1:45:43 we're gonna get more on these damn dams connected with the concoct key because they damning up the place with their Sign in damn spells man their damn
+1:45:52 harmonics their damn powers for the dismount man they're damning up the place man what
+1:46:01 does you tell me what is you taught me hi you'd all i would set you high
+1:46:09 oh i saying i will put you in your own land you you that's tech huh children of hawaii i'll put you in your
+1:46:17 own land man and you know we're going to come back in out i'm
+1:46:24 tying back it is a wasp last time we got some china drop now we're getting you know a little bit of this mohammed drop this origin of
+1:46:33 muhammad denison right and it says right here now for upward
+1:46:40 for a thousand years the angel warrior gabriel alias thoth had been to louis mogg his most faithful
+1:46:49 sub god so these are sub gods these are fallen ones thought they know real power he's a sub
+1:46:58 he's trying to substitute into the power and louis mogg had promised gabriel when he overthrew baal and cast him
+1:47:06 in hell he would give to gabriel a great heavenly kingdom so gabriel gets a kingdom right
+1:47:13 thoth gets a kingdom right and everybody wants to be down with this kingdom all of a sudden
+1:47:21 so they're walking around their cubes because gabriel inspired him man gabriel who is thought inspired muhammad right
+1:47:30 the lord said gabriel raised upon the earth one muhammad muhammed baffa man and inspire
+1:47:38 him through his angel hosts and the angels inspired muhammad to go once every month in the year into the cave of
+1:47:46 hurrah on which occasions gabriel came in person thoth came in person
+1:47:54 and talked with muhammad who had seuss in great perfection 12 years in peace that gabriel inspired
+1:48:02 mortals through muhammad but at the end of 13 years muhammad attained his sufficient strength to draw the sword
+1:48:10 for gabriel's doctrines and with the
+1:48:16 sword it was a more and more war and gabriel through inspiration caused
+1:48:25 the muhammadans to come commemorate this as the beginning of his kingdoms because now he has the sword draw
+1:48:33 and they therefore consecrated the sad part of time and on the first meeting of the faithful
+1:48:40 and gabriel muhammad being under inspiration or the spell uh and you know
+1:48:47 remember thoth had the in the emerald tablets thought that this uh slave vibration so they're calling it inspiration
+1:48:55 so muhammad himself is under the slave operation of the gabriel thought
+1:49:03 speaking before the multitude saying there is but one god he is god heaven is his this is what they'll say in islam
+1:49:12 one god but they're coming with a different power and a different inspiration because they never were
+1:49:20 given a warner before but now they have thought thoth got their back yeah
+1:49:29 thoth got that back yeah it's too real too true
+1:49:36 it's too real too true and it came to pass that wherever muhammad went
+1:49:45 there was sure victory like that the like of which had not been for centuries so they've got their
+1:49:54 warner they got their pop offness muhammad muhammad was shown by this
+1:50:01 gabriel and he used it as a battle cry for his soldiers this flow was all about
+1:50:10 soldiers and swords and battle cries verse 29 nevertheless many of the Sign in
+1:50:18 israelites and jews so-called were apostates in fact eating flesh and marrying with other people so okay
+1:50:30 eating swine or eating flesh interesting marrying with other peoples gone
+1:50:38 now after the fall of the great empire egypt her people migrated westward oh here we go for the dismount
+1:50:47 her people migrated westward hundreds of thousands of them and they settled in western europe europa where these people marry with the
+1:50:56 aborigines their offspring were called druids picks look out for the pig series could be coming in hot girls
+1:51:05 whales well the welsh gauls jahans
+1:51:13 all of which are egyptian names preserved to this day
+1:51:24 so they say this gabriel popped up talking to muhammad we see clearly
+1:51:32 that we're just talking thoughts man yeah thoth alias gabriel then sent this
+1:51:41 message to luima luimong is who they call christ he's supposed to be the real name right
+1:51:49 second thou art not christ which is all knowledge but a usurper pretended so now they even got pretenders
+1:51:59 third that i may be what they are by my own hand help you to cast out bail asherah
+1:52:07 and all the romanian and arghasian guys so this oah speed just gives you this
+1:52:14 battle of these fallen gods battle of these entities that are battling for your energy
+1:52:22 battling for your energy accordingly gabriel applied for jerusalem his station so doth took over
+1:52:31 the promised land right apollo right atlantis car and for the heavens they're
+1:52:37 unto and for 1 000 million slaves gabriel
+1:52:44 uh was rocking you know for these uh hebrew slaves
+1:52:52 he applied for jerusalem as his station and for the heavens they're unto because the heavens right are connected
+1:53:01 with the land for 1 000 million slaves my noggin
+1:53:08 yeah i'm talking gabriel alias thought and this is the origin of
+1:53:17 godzilla and this is the origin of their mohammed or their me because by
+1:53:26 family equals muhammad khan and
+1:53:33 the author about it has everything to do with androgyny and androgyny is the alchemical serpent
+1:53:41 not the dragon right two different things the dragon is the life the vessel in which the spirit is
+1:53:49 contained unknown to these hijacks oh but the serpent is the impersonal nature of the unconsciousness as it
+1:53:57 bursts into consciousness this serpent is always a part of the symbolism that
+1:54:04 brings the opposites together the androgynous god male and female androgynous god who's
+1:54:13 the union of king and queen male and female androgynous god is their buffalo
+1:54:22 is there muhammad and it's right here
+1:54:30 with the fear spell champagne moraine glaciations
+1:54:39 and uh ice ice walls and ice sheets
+1:54:46 hey we're representing for ebay we represented for the real ones man
+1:54:54 we bring it all back home for the choctaws not the pretending arabs but the real ones man Sign in
+1:55:03 i'm talking about the qatar the cafe
+1:55:10 the original flow the purest tribes my night
+1:55:20 the katah the golden ones
+1:55:27 the remnants the your love song this is what we do it for
+1:55:36 the indigenous night is man the yucatan the jock time khan the karakata
+1:55:43 the mashi the mesha oh they say this is identified with mecca oh so they changed mesha to mecca
+1:55:53 wow wow you know what i'm saying wow are we just talking mocha now gotcha
+1:56:02 we're just talking oh fur the place for which solomon brought the gold well
+1:56:08 ophir is the son of choctaw last time that i checked
+1:56:17 yeah i mean offer right sheba over gotcha avili
+1:56:27 of shiba yokta
+1:56:38 jokta interesting uncle moore they said it's
+1:56:47 really amara so sodom and gomorrah was destroyed by two dragons
+1:56:55 and the real name is amor it's not gamora it's amor like the amorites
+1:57:04 wow that's why gamora went down got it okay
+1:57:11 we're just talking amorites anymore huh i think we see it clearly my nugget
+1:57:19 asher man you know i sure is building the nineveh asher's building a syrian
+1:57:27 we still talking shim which means we ain't talking ham and kush we're talking aka which means we're talking acadia free phoenix we're
+1:57:36 talking to katie and green jackets man it's all happening around here man we having too much fun and we're connecting
+1:57:43 the reality you know uh hey you got to get out your feelings man with the pro 9 safe facts over
+1:57:51 over feelings man the lost kingdom of annie will be picking it up right here and preston 92 man been working away to it
+1:58:01 william uh harris is it harris yeah or hannes william hannah's got the drop man uh
+1:58:10 they call it an alternative history hey we're just talking ana you know some will call it kana and they
+1:58:17 will put a k or c in front of ana that's always said choose your canon could you talking kena kanan
+1:58:25 or you just talking any uh any regna hey a loud
+1:58:34 the tribes know what it is man you know what i'm saying you know we're going to get real mappy you know just dig on what's going on man
+1:58:42 with the antioxidant lost civilization they're going to connect it with british columbia vancouver and all that
+1:58:50 all that's connected directly with oregon and washington all the way down to cali man so
+1:58:58 it says uh similar to other mysteries and lost places in our past like atlantis
+1:59:05 all right this is el dorado camelot or troy might we begin to resurrect this mysterious place from not so long ago
+1:59:14 by assembling the fragments of our recorded animals of history and find the lost civilization of andy yeah
+1:59:22 [Music]
+1:59:24 hey this is the press to our president john installment 91 for the tribe try Sign in
+1:59:33 a loud
+1:59:50 they go amen yeah man
+2:00:07 again you got quivera which is keyberry or heber or eber and ebird
+2:00:16 is near the yucatan jock time right son of eber choctaw anya
+2:00:23 son of the preston man as last it's all happening right here man you know
+2:00:30 sept means seven cities of go what do you see right there in the middle
+2:00:38 sibo
+2:00:52 and again we're just talking choctaw we out of here baby
+2:01:05 wow let go
+2:01:37 oh yeah this fusang's interest in history one thousand years before the european m explorers arrived in the new world a
+2:01:44 chinese monk by the name of hua sean ah accompanied by four other monks sell nor
+2:01:52 to japan and the kamkatka peninsula they continue
+2:01:59 east to modern day alaska south to the pacific coast he called this area fusang
+2:02:06 referring to a chinese mythological tree ah we're about to get on that mount
+2:02:12 we're rhyming get some more details into that but what tree we're talking tree of life mulberry tree which is said to be in the
+2:02:21 east where the sun rises each morning the sun is said to rise from foosa and fall on
+2:02:28 ramu man i'm talking about rhyme we having a good time man yeah amen
+2:02:37 it's all happening man ain't the water for your continued energy your continued
+2:02:44 support man surfing away with us because you know we surfing the way with you man love to abby yeah we're going to get
+2:02:52 some of this book of the earth dismount next time we got more time to fall back in it but this is definitely a belly flop session
+2:02:58 right here appreciate our true skin grace media and we'll also get your comments coming in hot man uh you know
+2:03:07 we're just talking about we gotta represent for shim because they're gonna represent for him and kush
+2:03:16 we all family but it's a tribal war more or more man
+2:03:24 and we ain't having no more of this man no more of these harmonics man there's a lot of drop nation you know
+2:03:32 how we do one shepherd forever my servant david shall be
+2:03:39 king over there and they shall have one shepherd walk in my order and it says ktc
+2:03:48 observe the cold keep it cold and do it and they shall dwell in the land that's all we're talking about is our
+2:03:56 land that i have given to jacob my servant we're in your father's dwell choctaw
+--- END OF TRANSCRIPT (PARTIAL — tail pending) ---
+2:04:04 yucatan mexico lose yeah and they shall dwell therein they and
+2:04:12 their children their children's children forever and david my servant david my servant david my serv
+2:04:22 shall be their presta their prince for ever
+2:04:30 i will make a covenant forget about their treaties i will make a cove
+2:04:39 covenant of peace with them it shall be for an ever lasting treaty we're going to make an everlastin
+2:04:48 covenant with awa and i will establish them the creator establishes us we don't need your
+2:04:55 paperwork and multiply them and will set my sanctuary in the midst of them forever forever ever
+2:05:04 my dwelling place also shall be all for them this is why they mad this is why they never had a warne
+2:05:12 never had a prophet before it's a wise dwelling place ain't what their i will be their power this is
+2:05:20 had to go to false powers and they shall be my people
+2:05:28 and the nations shall know the hijack will know i am a what that sanctifies
+2:05:35 hasherah when my sanctuary shall be in the midst of them for
+2:05:43 ever and we bad cons we did it again allowed wild to the try shabbat shalom
+2:05:53 keep popping off and keep the water flow challah
+2:06:11 you
+--- END OF TRANSCRIPT ---

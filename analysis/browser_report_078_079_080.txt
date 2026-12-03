@@ -1,0 +1,334 @@
+Prester John full-extraction, batch #78–#80 — all three videos completed in order, each with video PAUSED throughout, full transcript panel loaded, one panel PDF saved per video, and the tail read verbatim from the panel.
+
+IMPORTANT READ NOTE (applies to #79 and #80): the first transcript reads of the tail region returned a stale snapshot that did not match the visible panel. I discarded those early tail reads and re-read the tails fresh (new queries plus panel screenshots with the panel scrolled to the end) after the panels re-rendered. The tails banked below are the currently displayed panel content, cross-checked across multiple fresh reads and screenshots. Chapter titles/times for #79 chapters 102–116 were likewise re-extracted fresh; chapters 1–101 were verified against fresh spot-checks at 3:11–3:12. No bot checks appeared. No accounts, payments, or trials were created. One accidental click on #80 opened a video options menu (an Up Next video's "More actions" menu); I dismissed it with Escape — nothing was selected, the video stayed paused at 0:04.
+
+PDF SAVE RESULTS (per the recovery note: one save per video; each save returned only a runtime file reference, and no file appeared in a destination folder I could check — I did not loop re-saves; the delegating run collects the PDFs from the browser runtime outputs dir by task ID):
+- #78: file reference f1, 1.9 MB
+- #79: file reference f2, 2.8 MB
+- #80: file reference f3, 2.2 MB
+
+================================================================
+#78 — video 1rDr6ct0HzE
+Title: khandrop 2022 | Prester John #76 | Did a "BLACK MAN" Discover the Fountain of Youth? What is ZZYZX?
+URL: https://www.youtube.com/watch?v=1rDr6ct0HzE
+Channel: 432 The Drop Radio (45.6K subscribers)
+Duration: 1:33:26 (93.5 min)
+Published: Feb 1, 2022
+Views: 2,816
+Likes: 160
+Captions: YES — full transcript panel loaded ("In this video" panel, Transcript tab). Note: the player CC button tooltip said "Subtitles/closed captions unavailable", but the transcript panel loaded completely, so captions exist via the transcript.
+Video left paused at 0:35. PDF: f1, 1.9 MB.
+
+Full chapter list (#78):
+0:00 Questioning North America
+2:16 The Prester John investigation
+6:52 Seeking the creator
+11:24 Code keepers and community
+16:52 Searching for the fountain
+24:02 Mapping India Superior
+34:02 Identifying the black ruler
+44:18 Prester John and the grail
+52:11 Immortality and history
+59:33 The Zzyzx water mystery
+
+First 3 transcript segments (#78):
+0:01 does north america even exist i mean sure it does we all know north america exists
+0:10 of course it does then again i was only told that it does i flew a lot of airplay miles i drove
+0:17 thousands of road miles i have not seen anything to confirm the below hypothesis
+
+Last transcript segment (#78):
+1:33:25 [Music]
+
+Overlap-anchor segments, immediately before the tail (#78):
+1:28:32 fat con art vodka narc got to drop yeah yeah he's popping off man he's popping up
+1:28:40 hey aqua when i want to get
+1:28:48 in they won't let me in but all praise the creator i'm in now to show someone
+
+Tail segments, last 30, #78 (1:28:55–1:33:25):
+{"timestamp": "1:28:55", "text": "how much to pour a lot but hey you know they just trying to you know stop the flow but they can't stop the"}
+{"timestamp": "1:29:03", "text": "water they can't stop the water all right there's a couple links here"}
+{"timestamp": "1:29:10", "text": "hey love to papa daddy bro tammy jerusalem what to do hey we popping off man hey slow cool"}
+{"timestamp": "1:29:18", "text": "aqua top enzyme and we up man we up for the tdr live we just had to get a few things flowing and"}
+{"timestamp": "1:29:26", "text": "you know sometimes you just got to take a step back right quick you know we wanted to do a lot at one time but we just needed to rest and rejuvenate so"}
+{"timestamp": "1:29:34", "text": "we're coming tonight every morning man so look out for us on the tdr live those are my co-hosts let's get to it"}
+{"timestamp": "1:29:42", "text": "a couple links up let's see what they talking about the zzy zx hey how about watching"}
+{"timestamp": "1:29:50", "text": "the daily adventures of me dot com let's see what they talk about zzzyx bizarre las vegas road strip stuff"}
+{"timestamp": "1:30:00", "text": "yeah man you see this right a lot of y'all seen this hmm"}
+{"timestamp": "1:30:12", "text": "just pass it on by like we always do driving from la to vegas you know to utah"}
+{"timestamp": "1:30:22", "text": "you're going to see zzyzx and it's going to just say roll like it's just a road you're not going to"}
+{"timestamp": "1:30:29", "text": "comprehend that you're talking about 13 000 acres of healing water right god"}
+{"timestamp": "1:30:37", "text": "but he's just a crackpot okay let's get to it"}
+{"timestamp": "1:30:50", "text": "directly off the exit you can find the edge of a beautiful soda lake the lake is an alkyly salt and clay rim leg that is"}
+{"timestamp": "1:30:58", "text": "usually dry in the winter which is when we visited consequently when it's dry the salt sheet may be as thick as 20"}
+{"timestamp": "1:31:06", "text": "centimeters thick if you spend some time exploring you can find remnants of the railroads that went through this neighborhood"}
+{"timestamp": "1:31:14", "text": "as well as evidence of salt mining so he had a mining claim right"}
+{"timestamp": "1:31:23", "text": "we got mounds over here my night oh boy boy"}
+{"timestamp": "1:31:54", "text": "you know you're dealing with an ancient world man"}
+{"timestamp": "1:32:10", "text": "come on man they over here on this play play but they can't stop the flow and they can't"}
+{"timestamp": "1:32:18", "text": "stop the drive hey allow my knife checkpoint to checkpoint"}
+{"timestamp": "1:32:26", "text": "[Music]"}
+{"timestamp": "1:32:34", "text": "if i can scroll back up here i want to see what this saying"}
+{"timestamp": "1:32:39", "text": "[Music]"}
+{"timestamp": "1:32:40", "text": "on this easy one who knew that so much history and beauty"}
+{"timestamp": "1:32:47", "text": "could be found on such a random street unless it's not a street into zz"}
+{"timestamp": "1:32:55", "text": "y z x row well you know we we"}
+{"timestamp": "1:33:02", "text": "we digging on it aqua said she you know passed through the vortex it looked like she was looking at these"}
+{"timestamp": "1:33:09", "text": "giant trees"}
+{"timestamp": "1:33:25", "text": "[Music]"}
+
+================================================================
+#79 — video QX8MDtPLBiU
+Title: khandrop 2022 | Part 77 | Prester John, or the Noble Ethiopian, Greatest of Earthly Rulers
+URL: https://www.youtube.com/watch?v=QX8MDtPLBiU
+Channel: 432 The Drop Radio (45.6K subscribers)
+Duration: 4:02:13 (242.2 min)
+Published: Feb 2, 2022
+Views: 4,822
+Likes: 242
+Captions: YES — full transcript panel loaded (Transcript panel; 116 chapters). Note: the player CC button tooltip said "Subtitles/closed captions unavailable", but the transcript panel loaded completely, so captions exist via the transcript.
+Video left paused at 0:06. PDF: f2, 2.8 MB.
+Note: the description contains no chapter list; the chapter list below is the transcript panel's chapter headings, with each chapter's start time taken as the timestamp of the first transcript segment following that heading. There is a 52-second gap with no transcript segment between 3:59:52 and 4:00:44.
+
+Full chapter list (#79):
+0:08 Chapter 1: The missing king
+1:34 Chapter 2: Chronological shifts
+2:28 Chapter 3: Titles and phantoms
+3:44 Chapter 4: Merging archetypes
+4:45 Chapter 5: The search for truth
+5:48 Chapter 6: The mystery of Zzyzx
+7:20 Chapter 7: Curtis Springer's legacy
+8:52 Chapter 8: Water and healing
+10:44 Chapter 9: Obscuring the past
+12:40 Chapter 10: Uncovering remnants
+14:30 Chapter 11: Bottling the springs
+15:46 Chapter 12: The return of Israel
+17:20 Chapter 13: The true shepherd
+18:57 Chapter 14: Direct seeking
+21:11 Chapter 15: Jeremiah's message
+22:28 Chapter 16: Reversing captivity
+24:10 Chapter 17: Anchored in truth
+25:54 Chapter 18: Frequencies and codes
+27:25 Chapter 19: David's lineage
+28:37 Chapter 20: Restoring the tribes
+30:18 Chapter 21: Ownership of heritage
+31:57 Chapter 22: Inheritance and intent
+33:33 Chapter 23: Distinguishing the hijack
+35:18 Chapter 24: Time of trouble
+37:24 Chapter 25: Breaking the yoke
+38:46 Chapter 26: The immortal king
+40:13 Chapter 27: A call to return
+41:42 Chapter 28: Waters of life
+44:03 Chapter 29: Global geography
+45:56 Chapter 30: India Superior
+47:36 Chapter 31: Evidence in the desert
+50:24 Chapter 32: Controlling the narrative
+52:04 Chapter 33: Ecosystem exploration
+55:36 Chapter 34: The history of occupation
+58:08 Chapter 35: The takeover
+1:00:15 Chapter 36: The hidden land
+1:02:56 Chapter 37: The broadcaster's story
+1:06:07 Chapter 38: The trade route
+1:09:03 Chapter 39: Mapping the connection
+1:10:17 Chapter 40: North American illusion
+1:12:37 Chapter 41: Lake Tawundi
+1:14:13 Chapter 42: Serious science
+1:16:07 Chapter 43: Reptile expertise
+1:19:11 Chapter 44: Mars rover research
+1:20:32 Chapter 45: Ancient humans
+1:22:26 Chapter 46: The first Americans
+1:24:22 Chapter 47: Military intervention
+1:25:58 Chapter 48: Colonization efforts
+1:28:32 Chapter 49: The Springer era
+1:30:15 Chapter 50: The artificial landscape
+1:32:05 Chapter 51: Dam construction
+1:34:04 Chapter 52: The investigation continues
+1:35:24 Chapter 53: Healing powers
+1:37:18 Chapter 54: The Grail revealed
+1:39:04 Chapter 55: Gospel connections
+1:40:57 Chapter 56: The European search
+1:42:10 Chapter 57: The Templar connection
+1:44:11 Chapter 58: Medieval empire
+1:45:44 Chapter 59: Discovery of Asia
+1:47:19 Chapter 60: Global strategy
+1:49:22 Chapter 61: The Hebrew Priest-King
+1:51:02 Chapter 62: Geographic inspiration
+1:53:06 Chapter 63: The true emperors
+1:54:50 Chapter 64: Hijacked royalty
+1:56:59 Chapter 65: Portrait analysis
+1:58:56 Chapter 66: Hidden power
+2:01:04 Chapter 67: The Templar truth
+2:04:00 Chapter 68: Columbus's mission
+2:06:18 Chapter 69: The Book of Prophecies
+2:08:08 Chapter 70: Converting the Indians
+2:10:27 Chapter 71: The Moses parallel
+2:12:34 Chapter 72: The Interpreter
+2:14:12 Chapter 73: Lost tribes identity
+2:15:37 Chapter 74: The Saracen King
+2:16:48 Chapter 75: Search for news
+2:17:46 Chapter 76: Library of secrets
+2:19:07 Chapter 77: Historical documents
+2:21:14 Chapter 78: The immortal legend
+2:22:36 Chapter 79: Ethiopian color
+2:24:20 Chapter 80: Defining the region
+2:26:22 Chapter 81: A wondrous concoction
+2:28:23 Chapter 82: Wise counsel
+2:30:10 Chapter 83: The rest of the rivers
+2:32:10 Chapter 84: Redemption signs
+2:33:51 Chapter 85: Tolerance and race
+2:36:18 Chapter 86: Historical geography
+2:38:09 Chapter 87: The ends of the earth
+2:40:17 Chapter 88: The quest for the khan
+2:44:12 Chapter 89: The Hebrew interpreter
+2:46:57 Chapter 90: Multiple titles
+2:49:50 Chapter 91: Mouthpiece of the encounter
+2:51:00 Chapter 92: The mission of 1500s
+2:53:22 Chapter 93: Cathay and China
+2:56:12 Chapter 94: Redemption and hope
+2:58:19 Chapter 95: Martial Jewish power
+3:00:57 Chapter 96: Psalms 83
+3:03:39 Chapter 97: The real Roman Emperor
+3:05:45 Chapter 98: The forged identity
+3:07:39 Chapter 99: Tribute and power
+3:10:04 Chapter 100: Misunderstanding the Khan
+3:11:49 Chapter 101: The desire to help
+3:14:00 Chapter 102: The Templar arrest
+3:16:28 Chapter 103: False accusations
+3:18:55 Chapter 104: Islamic idolatry accusation
+3:21:00 Chapter 105: Burning at the stake
+3:23:04 Chapter 106: Slaves of the treasury
+3:24:41 Chapter 107: The crescent symbol
+3:26:43 Chapter 108: The fragmentation of faith
+3:28:36 Chapter 109: Spitting on the cross
+3:30:43 Chapter 110: The final execution
+3:32:53 Chapter 111: The discovery of news
+3:34:51 Chapter 112: Reporting the search
+3:37:14 Chapter 113: The timeline contradiction
+3:39:44 Chapter 114: The Portuguese mission
+3:42:25 Chapter 115: Printing history
+3:44:24 Chapter 116: The final dismount
+
+First 3 transcript segments (#79):
+0:08 who is prestigious who or who is president
+0:19 six years we've been asking this question writing your facebook the bigger question is how did you
+0:28 forget about the most key player when it comes to
+
+Last transcript segment (#79):
+4:02:07 and always remember to stay up suit up and choose a wow
+
+Overlap-anchor segments, immediately before the tail (#79):
+3:56:49 1402-1532 all this is during charles the fifth period this article claims that the hebrew
+3:56:56 expectations for redemption led by the ten lost tribes or the the thirteen tribes
+3:57:05 were influenced by their hopes that preston john would help them eradicate the ottoman islamic threat so everybody
+
+Tail segments, last 30, #79 (3:57:12–4:02:07):
+{"timestamp": "3:57:12", "text": "wanted him to choose signs the muslims knew that wasn't going to happen it was already popping off"}
+{"timestamp": "3:57:20", "text": "but the christians still had hope lead to their hope"}
+{"timestamp": "3:57:27", "text": "european hope they all needed depression"}
+{"timestamp": "3:57:35", "text": "this is the 77th installment of our presta child investigation"}
+{"timestamp": "3:57:44", "text": "because we too have hope yeah"}
+{"timestamp": "3:57:52", "text": "we got hope to him or not we got hope"}
+{"timestamp": "3:58:03", "text": "that why that they may know that it is you alone no ij"}
+{"timestamp": "3:58:12", "text": "whose name is the most high over everything the most"}
+{"timestamp": "3:58:19", "text": "high over all the year that's right mhoe let them be ashamed and frightened yeah they're ashamed and they're frightened"}
+{"timestamp": "3:58:28", "text": "because of this inevitable consequences for them"}
+{"timestamp": "3:58:35", "text": "the consequences of you being found"}
+{"timestamp": "3:58:43", "text": "let them be abashed and perish fill their faces with shame oh who"}
+{"timestamp": "3:58:52", "text": "all these damn tribes all these tribes that teamed up against us"}
+{"timestamp": "3:59:00", "text": "they made a covenant they made one consent that the name of israel will be no more in remembrance"}
+{"timestamp": "3:59:07", "text": "they cut us off from being a nation they cut off the treasured ones"}
+{"timestamp": "3:59:13", "text": "they cut off a wise people and they lifted up their own heads"}
+{"timestamp": "3:59:21", "text": "they lifted up their own stank-ass heads"}
+{"timestamp": "3:59:28", "text": "called themselves royals but we coming in hot"}
+{"timestamp": "3:59:37", "text": "we coming in high because we know that at the end man which is the beginning"}
+{"timestamp": "3:59:47", "text": "we will serve hawaii our power and david"}
+{"timestamp": "3:59:52", "text": "whom i will raise up unto them and we will see kawhi directly"}
+{"timestamp": "4:00:44", "text": "in the end of days we search for hawaii and i we"}
+{"timestamp": "4:00:52", "text": "are who was preston child"}
+{"timestamp": "4:01:04", "text": "is he the magi the daddy llama is he mo shay king sally ma"}
+{"timestamp": "4:01:14", "text": "or are we just talking dave for seeing clearly"}
+{"timestamp": "4:01:24", "text": "that the templar is you the royal is you"}
+{"timestamp": "4:01:32", "text": "the priesthood is you and we'll continue right here digging on the greatest"}
+{"timestamp": "4:01:41", "text": "of earthly rulers managing simply titled"}
+{"timestamp": "4:01:59", "text": "die to the tribes hey hop to the real ones keep the water flowing keep the fire burning"}
+{"timestamp": "4:02:07", "text": "and always remember to stay up suit up and choose a wow"}
+
+================================================================
+#80 — video goN0NShfvCw
+Title: khandrop 2022 | Pt 78 | Prester John or the Noble Ethiopian | Mongols, Israelites, Indians and ICONS
+URL: https://www.youtube.com/watch?v=goN0NShfvCw
+Channel: 432 The Drop Radio (45.6K subscribers)
+Duration: 2:45:26 (165.4 min)
+Published: Premiered Feb 13, 2022
+Views: 6,542
+Likes: 395
+Captions: YES — full transcript panel loaded ("In this video" panel, Transcript tab).
+Video left paused at 0:04. PDF: f3, 2.2 MB.
+
+Full chapter list (#80):
+0:00 Identifying Prester John
+1:33 Chronology and Context
+3:52 Tribal Identity and History
+6:12 Investigating Prester John
+8:35 Merging Historical Narratives
+12:25 Encyclopedia Britannica Data
+15:56 The Quest for the David Figure
+18:50 Revisiting the David Narrative
+22:54 Iconoclasm and Identity
+26:40 Charles V and Historical Truth
+30:20 Refuting False Unity Narratives
+33:40 Iconoclasm and Image Erasure
+39:30 The Role of Khan and Priest Kings
+45:30 Abyssinian Identity Explained
+52:10 Cartography and Historical Erasure
+1:14:00 Psalms and Prophetic Context
+1:27:20 The Davidic King and Future Restoration
+1:32:30 The Emerald Scepter and Tribal Wisdom
+1:46:40 The Swan Knights and Ancient Trading
+2:08:20 Synthesis of Global History
+
+First 3 transcript segments (#80):
+0:01 who is presta john and look at the shoes my naga look at the shoes
+0:09 now this ain't depressed to here this the king of hijack city
+0:18 and every time we talk about our press to flow we always gotta bring it back to old charlesy boy all the the family rocking with them to
+
+Last transcript segment (#80):
+2:45:21 in udall for nagaville the wada you are truly appreciated
+
+Overlap-anchor segments, immediately before the tail (#80):
+2:41:04 at that time listen up for the dismal man egypt and the continent of america were one and the same say it again
+2:41:13 egypt and the continent of america were one and the same say it again love the coutinho egypt and the continent of america were
+2:41:22 one and the same this is the old world this is the whole world
+
+Tail segments, last 30, #80 (2:41:31–2:45:21):
+{"timestamp": "2:41:31", "text": "it says the whole world and even in this uh carter carter marina nova map you see it again"}
+{"timestamp": "2:41:40", "text": "indie superior cathay and tangu when you know tibet is right there with it too mexico right"}
+{"timestamp": "2:41:48", "text": "there florida there we in the whole world we popping off"}
+{"timestamp": "2:41:55", "text": "i appreciate all my dogs for seeing clearly what or not we're gonna get this document next time i just pulled"}
+{"timestamp": "2:42:02", "text": "this out the drive live brand you see the sun think the sun doesn't come up man i've been popping off all night with you we're gonna dig on the prison and"}
+{"timestamp": "2:42:10", "text": "suppress the john digging all this portuguese flow and how they're looking for you know that someone under this title who"}
+{"timestamp": "2:42:18", "text": "may or may not be the king david but it's someone who's rocking this title with her they're giving him this title we're going to get more into this"}
+{"timestamp": "2:42:26", "text": "chronology this flamenco and we're going to keep popping off man and you know just let you know"}
+{"timestamp": "2:42:33", "text": "that this gallon girl petavis added over a thousand years to the timeline"}
+{"timestamp": "2:42:41", "text": "joseph scala girl batavias these two guys right here man"}
+{"timestamp": "2:42:48", "text": "it's all been their work and we got to look a lot deeper you know and get into this mathematical approach"}
+{"timestamp": "2:42:55", "text": "that antoni for the manco did to put together this timeline but we gotta question the veracity"}
+{"timestamp": "2:43:03", "text": "of these jabronis that want to make everything so called ancient man"}
+{"timestamp": "2:43:12", "text": "so-called ancient this is how we know that right now we're in the tomb you"}
+{"timestamp": "2:43:20", "text": "know we in the flow presta john king pope saint khalif yeah"}
+{"timestamp": "2:43:28", "text": "three wise man turned into the three wise man but just know"}
+{"timestamp": "2:43:38", "text": "that we're just talking to preston and this was their questions for the dismount was preston john's tail a cheap"}
+{"timestamp": "2:43:46", "text": "rip-off of medieval romance about alexander the great was president john the christian tibetan lama who ruled the mythical kingdom of"}
+{"timestamp": "2:43:55", "text": "shambhala or sibola or shangri-la was president says president john wasn't"}
+{"timestamp": "2:44:02", "text": "christian after all uh oh but was in fact a tibetan or indian or possibly a mongol"}
+{"timestamp": "2:44:10", "text": "great one who rule uh just ruler who just had christianity"}
+{"timestamp": "2:44:17", "text": "attributed to him after the fact bang president john was the king of ethiopia or abyssinia"}
+{"timestamp": "2:44:24", "text": "where more nestorian christians could be found historians right old king renowned for wisdom"}
+{"timestamp": "2:44:32", "text": "president john was patriarch john of india who visited pope collects this ii in 11 22 uh man so"}
+{"timestamp": "2:44:40", "text": "we got more questions we are answering ourselves man and we're just popping off with the presta john investigation"}
+{"timestamp": "2:44:48", "text": "installment number 78 man hey keep surfing away my naggies and just remember to stay up"}
+{"timestamp": "2:44:56", "text": "to suit up and to choose up at all times and dodge all hijacks"}
+{"timestamp": "2:45:04", "text": "at all costs and you do that by mhoe support mhoe get your mob pack one in the drop shop you know click the links"}
+{"timestamp": "2:45:12", "text": "below hey hi to my real ones i appreciate y'all for serving weight with me and for nagaville support joy world help us build a fence"}
+{"timestamp": "2:45:21", "text": "in udall for nagaville the wada you are truly appreciated"}
+
+All three videos have captions (full transcript panels loaded); no video was stopped for missing captions. All transcript quotations above are verbatim from the panels as displayed at the end of each video's read, with truncated panel lines verified in full against the individual segment elements. Spelling and garbled auto-caption wording (e.g. "alkyly", "no ij", "presta child", "airplay miles") are reproduced exactly as the panel showed them.

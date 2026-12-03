@@ -1,0 +1,26 @@
+== #69 (Nt3AYn1CXTs): banked 1220 segs, reread-PDF build 1216 segs (diff 4, expected splits 4) ==
+  anchor 2:53:44: EXACT
+  context 2:53:09: EXACT
+  context 2:53:19: EXACT
+  context 2:53:27: EXACT
+  context 2:53:35: EXACT
+  context totals: 4/4 exact
+  reread segments: 29 (first 2:53:44, last 2:57:44)
+  reread first == anchor: True
+== #71 (bubO9u4H-kY): banked 1441 segs, reread-PDF build 1438 segs (diff 3, expected splits 3) ==
+  anchor 3:20:32: EXACT
+  context 3:19:26: EXACT
+  context 3:19:35: EXACT
+  context 3:19:43: EXACT
+  context 3:19:57: EXACT
+  context 3:20:05: EXACT
+  context 3:20:15: EXACT
+  context 3:20:23: EXACT
+  context totals: 7/7 exact
+  reread segments: 30 (first 3:20:32, last 3:24:34)
+  reread first == anchor: True
+  refrain region 3:16-3:17 (14 segs): banked vs reread-PDF IDENTICAL
+    3:16:38: found david my servant with my holy oil have i anointed him
+    3:17:19: have found david my servant with my holy oil have i anointed him king
+    3:17:26: of the indians whom i have ordered to avenge my wrongs to rise up against the many headed beasts
+    3:17:34: to him i have brought victory against the king of the persians i have placed a great part of asia beneath his feet

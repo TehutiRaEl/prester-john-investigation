@@ -2,12 +2,938 @@ n: 109
 title: Prester John #107 | Slaying of the Giant "Antigoon" Ogier by Silvanus Brabo / Solomon Barbur / David
 video_id: eOFTniUt_tE
 url: https://www.youtube.com/watch?v=eOFTniUt_tE
-duration_seconds: 6509
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 6508 (1:48:28)
+published: 2023-02-06
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 3039
+likes_at_capture: 159
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-12-02 ~03:12 PST (PDF save time)
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 889 (verified by count from the saved panel PDF + verified tail read: 887 from PDF, 2 appended from tail)
+first_segment: 0:00
+last_segment: 1:47:57
+fetched_date: 2026-12-01
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/109_eOFTniUt_tE.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space. Tail (after the PDF cutoff at 1:47:40) from the live panel read in the same browser run (analysis/tails/109_tail.json), overlap-verified against the PDF.
+- This report's first-3/last are PLAIN blocks: the first segment is PDF-sourced (the panel print is the source) and was checked against the report's first-3 block; the last segment was verified against the report's tail block.
+- Report format for this batch: numbered chapter lists ("N. TIME Title", time first), plain-line tail blocks, no separate overlap anchors; corroboration is from in-range tail segments where the PDF overlaps the tail (>=5 EXACT, or unanimous agreement where the overlap holds fewer than 5 segments -- thin-overlap rule), and from the report tail block + first-3/last check where it does not.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button was ignored for this batch per the assignment, so no CC-button reading is established — the "Show transcript" panel is the source of truth.
+- Repairs (0): .
+- 'Sign in' bleed: 26 segment(s) contain the trailing "Sign in" UI token (page-chrome bleed, same class as the 2187 counted across #001–#104); flagged, NOT bulk-stripped — cleanup pass is ledger item pj-signin-bleed.
+- Duplicate timestamps in the PDF build (the panel shows two entries at one second; kept as separate segments): 0:00, 5:48.
+- CHAPTERS: chapter times in the report are the first-segment times (build times equal report times exactly for all 9 chapters); this file's times are first-segment-derived and match the report exactly.
+- DUPLICATE TIMESTAMP: 0:00 has two segments ('yeah' / '[Music]'); kept as separate segments (panel shows two entries at one second, same class as #105 22:19 and #96 3:57:37).
+- DURATION: the stub said 6509s; the report player duration is 1:48:28 = 6508s, consistent with the last tail segment at 1:47:57. The report duration governs.
+- TAIL: 28 in-range segments (1:44:29-1:47:40), 27 EXACT + 1 TRUNC (1:46:56, PDF-longer 'Sign in' bleed -- the PDF text governs, tail variant recorded); 2 tail segments appended after the PDF cutoff at 1:47:40.
+
+## Chapter 1: Introduction to the theme (0:00)
+0:00 yeah
+0:00 [Music]
+0:05 the center of two days since Antiquity so now we can read this clearly on our
+0:14 minds
+0:17 [Music]
+0:33 [Music]
+0:40 which is
+0:43 [Music]
+0:46 coincidence
+0:47 [Music]
+1:26 Ethiopian
+1:31 [Music]
+1:34 say it with me what's a drag
+1:41 [Music]
+1:48 the abled city fabulous Sign in
+1:51 [Music]
+2:04 it is
+2:06 [Music]
+2:13 video
+2:14 [Music]
+2:23 Aladdin Ethiopia from the Greek word
+2:31 Ethiopia Greek word the native name is
+2:41 [Music]
+2:43 ridiculous they say Greek Ethiopians
+2:52 just talking about that fire in your eyes cause you see clearly
+2:59 I'll be seeing you
+3:03 [Music]
+3:04 've never seen in the old name
+3:16 now we're talking about this mixed multitude of Moses yet Moses has a mixed multitude
+3:25 for media nights and all the canines
+3:29 [Music]
+3:31 Moses hasn't been exposed to I'm not talking about black and white let's talk about a mixture of tribes
+3:38 who's leading this tribes mixtures of tribes including Israel as native
+3:53 [Music]
+3:54 see I must
+3:58 [Music]
+4:05 come on come on
+4:11 who else could be represented the emperor of the ABCs
+4:28 foreign
+4:32 [Music]
+4:37 [Music]
+5:39 is the same husband David hurts
+5:46 [Music]
+5:48 [Applause]
+5:48 [Music]
+5:54 that's the joke
+5:57 [Music]
+6:05 is David first let's keep on that present especially when we start getting
+6:11 into the king of the islands are saying this is
+6:20 [Music] Sign in
+6:29 in America Miss David is the son of David first that's why he's a David
+6:37 lady Israel during this Persian to Babylon
+6:45 Islamic captain
+6:48 [Music]
+7:02 Hey Brother
+7:04 [Music]
+7:10 native name
+7:12 [Music]
+7:19 these are really multitudes the mixed multitude
+7:27 foreign
+7:34 [Music]
+7:45 [Music]
+7:54 [Music]
+8:03 [Music]
+8:17 [Music]
+8:20 according to Modern experts David rubini claimed to send it Ascent
+8:27 from the biblical travel approval and made obvious by his choice as well as Brotherhood with them
+8:35 [Music]
+8:38 he has a Brotherhood with a divided that's the house
+8:43 [Music]
+8:44 we're talking about
+8:46 [Music]
+8:51 no
+8:53 [Music]
+8:56 Hebrew
+8:58 [Music]
+9:09 just like the rhymes
+9:11 [Music]
+9:19 thank you because David's old story calls the Temple of all rather than cover it's
+9:27 still Hebrew a quick detour is necessary in order to
+9:34 establish its latest information Muslim tradition does not put much importance off
+9:42 according to its narratives the Oasis of khabar fell to miles
+9:49 [Music]
+9:51 remember
+9:55 [Music] Sign in
+10:06 [Music]
+10:21 [Music]
+10:40 [Music]
+
+## Chapter 2: The role of David and Solomon (10:49)
+10:49 right here
+10:50 [Music]
+10:52 that was just an intro yeah
+10:54 [Music]
+10:56 come on let's go and I'll give you the deposit get some water do it right now
+11:05 High electric water
+11:08 [Music]
+11:09 get your members off so let's go Solomon
+11:18 what's up it's always funny uh
+11:23 [Music]
+11:26 priesthood as well right so
+11:29 [Music]
+11:30 um you know we're giving information a certain way it's important not to close your mind around it as if everything is
+11:39 absent like they'll say NASA means to deceive even Hebrew
+11:46 but then NASA means to deceive in Hebrew then what's a Nazi
+11:54 just about change makes one deception and one priesthood I'm saying so you know
+12:03 things could mean different things according to context as I always say yeah
+12:11 you're talking about
+12:12 [Music]
+12:14 you know one with the purpose leading the cons through the code
+12:22 so I'm not talking about deception we're talking about not C but suddenly we say not sign and we got deception
+12:30 decide your own heart Salma salmon and
+12:38 uh sometimes so we say choose your candy
+12:47 ain't coming out of hand this came and this Hunter
+12:55 let's dig on it David deferred to his awesome President
+13:01 John has a son with Hannah he's pretty much
+13:14 [Music]
+13:18 this is my son of David the first all right give you a little bit brother princess Dar shout out to the lady dragon
+13:25 [Music]
+13:31 this might give a little more about it genealogies it's different titles
+13:40 [Music] Sign in
+13:45 foreign
+13:51 [Music]
+14:01 [Music]
+14:17 [Music]
+14:26 here we see clearly that his his brother Solomon first
+14:30 [Music]
+14:37 says
+14:45 [Music]
+15:00 convenient
+15:05 [Music]
+15:12 exact same as David
+15:20 it'll mention his brother Solomon they just mentioned his sisters
+15:28 his dad is still David the first time foreign
+15:36 [Music]
+15:53 [Music]
+16:06 they just say
+16:09 [Music]
+16:15 [Music]
+16:22 they were LED against they were they were that against the followers of Muhammad
+16:29 by Solomon which are the sons of president
+16:34 [Music]
+16:39 first there's
+16:58 [Music]
+17:01 okay let's go you feeling in the holes of the store
+17:09 job
+17:11 [Music]
+17:32 [Music]
+17:41 [Music]
+17:44 foreign
+17:45 [Music]
+17:52 [Music]
+18:10 they're trying to make it at the same way and the Jewish Army is placed an importance on Solomon and Allah and that
+18:19 there's supposed to be some followers of his love are they just talking about the followers who we were laid against
+18:30 all right let's go their Leader's name reveals
+18:37 leadership that connects to the Jewish Academy the significance of this connection Sign in
+18:44 appears to be down into the warehouse
+18:53 [Music]
+18:57 okay oh
+19:17 [Music]
+19:27 [Music]
+19:36 foreign
+19:37 [Music]
+20:02 [Music]
+20:04 therefore the Nazi for a brief period until the
+20:11 displacement and about 478 so they're connecting the United States
+20:18 [Music]
+20:39 231 years after the commission this turned out to be the year
+20:46 [Music]
+20:58 so the Nazi ended up in the Arab peninsula in particular in Yemen and Medina
+21:06 yeah they always say that jump time Katan is the first king of human
+21:15 took an air proper Ryan you see the pieces we put in separately let's go Persian kings perils the first comment
+21:24 the first attempted to exterminate the Babylonian Affairs the Pharisee exilar it's all our kingdom so all the
+21:33 excellent loves the most important sectarian Center
+21:47 [Music]
+21:52 [Music]
+22:04 of C
+22:07 [Music]
+22:10 it was a place where the XLR was Ultra the second was crucified
+22:19 punishing him intentionally successful against the Persian 4 1955
+22:31 itself for a short period of following the disaster the daughter of the axillary Medina
+22:49 let's go satellite Hannah right without investigating the reason for
+22:58 such apparently anti-semitic campaigns by Byzantine and Persian leaders within a few Decades of
+23:05 consequence was that the offices of both the older family and the extra large and the Nazi ended up in Medina this should
+23:13 perhaps be the most important change into the Judaism since the first century 18 it should also cause it to a
+23:21 significant input for two of the five Partners quote unquote in an economical
+23:28 and commitment economical Foundation of Islam yeah
+23:34 [Music]
+23:42 and perhaps leaders of Babylon and Tiberian Jews respectively and in
+23:49 earlier paper the nasara in the Quran I argued that the consensual notion that
+23:57 in the sovereign Sign in
+23:59 [Music]
+24:06 [Music]
+24:13 [Music]
+24:18 sorrow will be together with Judah okay however since
+24:26 Babylonian and Tiberian Jews were Fierce competitors since Time Warner conflict
+24:34 and warfare was all but certain sometimes
+24:39 [Music]
+24:41 they were Fierce competitors now we're talking about northern southern tribes and we're just talking about other
+24:48 confederacies that are claiming that our titles are directors
+24:56 [Music]
+25:00 a little more of this and we'll keep going at the beginning of the sixth Century the Arab peninsula was penetrated by four main Refugee groups
+25:08 okay
+25:09 [Music]
+25:12 refugees they're on the move leadership seems to have concentrated around Medina a family of the acts alive
+25:21 Jews malachite Christians wasabis
+25:29 and the levite corazelle
+25:36 [Music]
+25:40 this was an explosive mix that we see that would need some relief the guys
+25:49 [Music]
+25:56 son of jabala and paint the Oasis of khabar
+26:01 [Music]
+
+## Chapter 3: Refugee groups in Medina (26:03)
+26:03 567. remember kabar is Hebrew or compare let's go to expel its Hebrew attempt that's how
+26:11 long you've been at War more and more to these were all dark-skinned people in America let's go the citizens return
+26:20 later to make another living with data cultivation and commerce
+26:28 the fact that each of the families in the Oasis fortified their homes and stay homes to carry security situation
+26:37 sectarian neighborhood one of those Jewish Family tribes
+26:44 sent from Moses the name not dare indicates that this time represents the
+26:52 sea so we're talking about Levi connections we're talking about Parent Connection
+27:01 [Music]
+27:10 it could be flipped and twists you know again contact is everything
+27:17 and
+27:23 [Music]
+27:31 how does it change so in the 12th century Jews called cabal Sign in
+27:39 or Heber
+27:44 [Music]
+27:47 God
+27:49 [Music]
+28:01 [Music]
+28:02 feeling good
+28:09 [Music]
+28:11 feet all right
+28:20 so now we're in the 12th century nowhere else we're in 12th century
+28:29 you guessed it man you guessed it
+28:32 [Music]
+28:34 estimated before 1302 XLR David
+28:38 [Music]
+28:42 his brother is alive 12 22 .
+28:55 his brother is salima
+29:04 [Music]
+29:06 thank you
+29:12 [Music]
+29:15 sorry my uh oh 11 35
+29:21 11 90 I'll win the 12th century now boss they're the signs of
+29:28 the rest of time
+29:33 [Music]
+29:41 11.95 so we're the 12th century now boys
+29:53 [Music]
+29:58 thank you so in the 12th century Jews called khabar Hebrews
+30:08 had their government in time you were ruled by our anonymous
+30:19 so in the 12th century they as Genie is validating the big robot a
+30:28 nun who is the Jewish king of Tahoma foreign
+30:34 [Music]
+30:53 [Music]
+31:02 he's ruling at this time and we're picking up in the story David will be me David would be his dad
+31:21 was called or anyone
+31:30 hey uh
+31:48 [Music]
+31:53 that's fine now Sign in
+32:01 pointed about 40 large towns 200 villages
+32:12 [Music]
+32:14 walkable Arab probably Peninsula with about three hundred
+32:22 thousand that is three hundred thousand he took a bear
+32:30 in America in this particular region Islamic history teaches that it is not
+32:38 possible because Muhammad had allegedly expelled the Jewish women
+32:47 we're talking about America at that time cabarr had long been a man
+32:54 [Music]
+32:56 we talking about America the word of art is a Biblical word really
+33:02 [Music]
+33:03 easy
+33:08 [Music]
+33:11 is Hebrew yeah it's a Biblical word boss
+33:17 silly now you're just being silly
+33:22 [Music]
+33:24 a bar is a Biblical word does not important
+33:32 which originates in terms of uh is their context originates in turn flows through
+33:39 the desert of Eastern Sea where's the where's there huh
+33:47 his original Turk City coming out of back to Morocco back to Mary
+
+## Chapter 4: The Messianic story of David (33:55)
+33:55 the Northeast into the new phrase where's the Euphrates River in America
+34:02 this identification constitutes of contestants be content
+34:11 according to the Bible Reuben's tribe was brought to the Gabor River into Exile
+34:20 according to the Bible according to the Bible kabar River they were brought to kabar
+34:27 River into Exile and this location became its own pace the river also
+34:35 provides for the setting for the Book of Ezekiel and the Hebrew Bible as the location of
+34:43 this Messianic story Ezekiel say Ezekiel 37.
+34:52 one Shepherd David will be one Shepherd David will be one champion one Shepherd David that sounds like a
+35:00 Messianic store but I'm not talking about JC
+35:07 [Music]
+35:09 nah boss can't let him play with that one boss
+35:12 [Music]
+35:14 let's say three and five you gonna wake up you gonna return
+35:22 David
+35:30 [Music] Sign in
+35:33 put that right Ezekiel
+35:44 says it not once but multiple times it's a Messianic store I'm glad they say
+35:51 it I didn't say it they say
+36:02 okay because we we're getting back like the valley of dry bones
+36:10 it's a story about a Shepherd leading his flying
+36:18 and I will set up over him verse 23 see 34.
+36:24 I will set up one Shepherd over there and he shall feed them even my servant
+36:32 we go again right Christians don't like that even my servant David he shall feed them
+36:41 and he shall be their Shepherd Shepherd Iowa will be their power and my servant
+36:48 David God among them I have spoken
+36:54 Jeremiah 30 whom I will raise up to you the part of kicks off and says that yeah
+37:02 David is a righteous kid you don't got no smut on his name
+37:09 he's the appointed leader in the age to come because of the Merit that you learn a righteous King
+37:17 so in the Age Two come latter days and the days age to come who's the appointed
+37:24 anointed because he was a righteous kid can BJC
+37:31 boss he was not a kid he was not Anointed with the Holy oil
+37:39 it is not the appointed leader in the end of Chicago talking about a Messianic age right we're talking about Ezekiel
+37:47 Messianic story that clearly lets you know that David is gonna feed his flock
+37:53 and beat up one ship over there
+38:00 how many two three one Shepherd over there so your house
+38:08 shot can't be the one shot mother Hopper can't be the one shot this is Ezekiel a Messianic Story one Shepherd is
+38:17 referring to my servant David who is their prince forever
+38:25 foreign
+38:33 [Music]
+38:56 two sticks
+38:58 [Music]
+39:04 join them one to another into one stick in your head so you put these two sticks together
+39:12 that's the Masonic strawberry they crucify their Jesus on the cross on
+39:20 your tab all the two sticks that are put together your hands
+39:29 Ezekiel had to Bear the sins of Israel 430 days
+39:39 is
+39:43 [Music]
+39:54 [Music]
+40:03 my servant David shall be their friends forever David my servant shall be there come
+40:11 forever Sign in
+40:12 [Music]
+40:18 like this song's 89 .
+40:24 receipts around here I have made a covenant with my chosen I have sworn into daily forever will I establish your
+40:33 sins by David by servant Dave shall be there
+40:39 God forever or over I will make a covenant of shallow one it shall be an
+40:47 Everlasting Covenant with them I will establish them and multiply them
+40:55 Set My Sanctuary in the midst of them forever
+41:02 if my servant David shall be king over there at once one Shepherd and I two I three
+41:11 to four they gonna keep the cold they gonna keep the cold right ezekiel's letting you know Jeremiah's
+41:19 letting you know Jose is letting you know Psalms David himself was letting you know
+41:25 Psalms 1 10 is letting you know I or
+41:32 why setting his decree to make me David Lord of all Israel but he said to me wait till Saul
+41:39 passes away for one range not encroach on another
+41:47 I verse four shallot the Hawaii
+41:55 [Music]
+42:03 Beat It
+42:06 [Music]
+42:07 .org you will call 833-422-4255 oh
+42:18 shall have one Shepherd and they also shall walk in my ordinances observe my
+42:26 statutes and do them another you are keeping them come and because of that the first thing that comes is what your
+42:34 land man your land comes immediately that's crazy right the land that I gave to Jacob my
+42:42 servant were your fathers dwell and they shall dwell there they hate their children right we're talking about
+42:49 children dwelling safely ain't that the point
+43:00 for our children to dwell safely with the what the presence of a was at your right hand
+43:11 struck down Kings on a day of his anger but why
+43:18 protect us as he always protects the righteous by doing that we keep the goal
+43:29 till we tapping into the land to be back in order but first we had to
+43:36 see Kawaii and keep the call Covenant is with David he is the chosen
+43:44 the anointed with that oil the firstborn the highest of the Kings
+43:52 the Rex neck goose who is President John if he's this high if he's this high it's
+44:00 going to be extra biblical type of recordations you know what I'm saying you're gonna find King David outside the
+44:08 Bible if he's that high of a king of the earth and now we see clearly that he's hidden
+44:15 in the title pressed of John Immortal King the one who will be raised up again
+44:23 you can't usurp that you can't hijack that that is forever
+44:31 because Hawaii has forever Mercy my Covenant shall stand fast with him Sign in
+44:38 David is he see his seed which is a combination of
+44:45 feminine energy and masculinity together will rise up
+44:53 it also will I make to endure forever you can't front on David you want to
+45:01 boast your outside over David you are now taking away your Covenant he said your endurance your Baruch
+45:11 taken away you know saying the mercy because the mercy ain't with no yeah I
+45:20 would shine man
+45:30 surely I would not be false unto David his sea shall endure for him now yeah I wish I see you man
+45:40 we're talking die we it shall be established forever how many ways do you need to get it from
+45:49 Ezekiel Jeremiah let's go
+45:57 the target I mean I mean how many ways do you need to get it it's a Messianic story popping off in
+46:04 Ezekiel right the river also provides for the setting
+46:12 for the Book of Ezekiel in the Hebrew Bible as the location of the Messianic
+46:19 story The hamashiach One Shepherd story okay
+46:26 I love Madness let's get it back stay make sure we step in the
+46:31 in the fire try one more time
+46:47 gotta stay in that photo
+46:49 [Music]
+
+## Chapter 5: Tribal connections and lands (46:56)
+46:56 okay we're making a decimal I don't know foreign
+47:01 [Music]
+47:26 women in it let's go okay
+47:32 all right Ezekiel
+47:36 [Music]
+47:43 to come we're in all nations that had troubled the Jews
+47:54 putting an end to all these nations Gathering you wherever you've been scattered right we're all the nations
+48:00 that have given you any type of issues that is all nations in the temple of
+48:08 Jerusalem would be reaping for that purpose the Iraqi Kurdistan city of zako
+48:15 at the river appears to have been chosen by a large Jewish Community as the Jerusalem Emissary so
+48:23 they going crazy right they're taking these little privacies and they're applying it to their Regions they're applying to their people their hijacks
+48:32 their history it's like okay we're gonna
+48:34 [Music]
+48:36 we're gonna choose that area none of them are applying to America which is why you know that we are in the real age
+48:45 the message is getting across that we're already home we're waking up we're seeing clearly we got the dragonfly
+48:53 perspective an account about Ruben David rubini by the Contemporary Jewish Chronicles Sign in
+49:02 it knows that Houdini was from a distant country for the district before this
+49:11 month
+49:12 [Music]
+49:13 David Rubin is from kindy crazy boss
+49:21 [Music]
+49:29 [Music]
+49:42 this North America is this one okay
+49:55 [Music]
+50:10 it's North America's China okay
+50:14 [Music]
+50:16 cold okay and good and disappear there's nothing there is
+50:24 North America
+50:29 [Music]
+50:40 day Ruben was from a distant country of
+50:47 India and we kind of how many countries this India got he's from a distant country of an Indian Superior
+50:56 he was introduced as a Hebrew and brother of the king of two
+51:03 the latter would be the heir apparents
+51:09 [Music]
+51:13 so
+51:15 [Music]
+51:18 how many brothers does David have
+51:22 [Music]
+51:24 they just all mixing in their conjunction so That You Don't See Clearly we're talking King David who is the head who
+51:33 is the one chef
+51:35 [Music]
+51:38 Indians used to be a nickname for the this old tribes
+51:45 [Music]
+51:47 because I guess you know they don't got their titles no more just call them Indians specifically referring to the Ishmael
+51:55 lives oh right
+52:04 [Music]
+52:17 Martin Luther's time a book referred to the airport has
+52:22 [Music]
+52:24 Mr John
+52:31 [Music]
+52:36 is popping up in the timelines no matter what history we digging on we're talking about Sign in
+52:42 Ethiopia India and here Here Comes Preston John again
+52:55 so Cabarrus Eber cover
+52:59 [Music]
+53:01 cabarr was part of the area of the Indians in other words
+53:09 kabar or Eber is part of India's Superior
+53:16 in other words covera is part of India's Superior okay we got any of you know
+53:23 okay
+53:27 [Music]
+53:33 a book referred to the Emperor of Ethiopia has pressed your time
+53:40 Who is the imperato senior
+53:48 the Emperor of ethio is
+53:56 [Music]
+53:59 have seen I've seen it is the native name imperato right right
+54:17 [Music]
+54:21 Emperor Ethiopia is
+54:29 the lands upon the newly discovered sea round team
+54:36 to Eddie around the cable who could have opened South Africa that's crazy because right around that
+54:44 Cape a good hope South Africa the Portuguese we're looking for press the job 100 years
+54:53 [Music]
+54:55 this crazy relationship is from South Africa where they were
+55:03 popping off into the voyagers and Crusades even from Africa looking for president
+55:10 from 11 45 12 Central 12th century 12th century the hero baby in the 12th century
+55:18 [Music]
+55:19 11 45 to 16 45 I'm not 500 years
+55:27 come on 500 years look a compressor job
+55:33 [Music]
+55:35 foreign
+55:36 [Music]
+55:55 [Music]
+56:03 foreign
+56:07 [Music]
+56:34 and Ruby's Rubens are related to either a river in the Euphrates Basin or to cabarr whoa
+56:43 [Music]
+56:48 activate this is a juicy leg I told y'all
+56:59 especially when you got a dragonfly perspective and you know who the air is proper is right let's go into this my Sign in
+57:06 season go get pressing 91 get that air proper drop cause you're way more into it so now you know that it's a Hebrew
+57:14 proper
+57:16 [Music]
+57:20 and Euphrates River you might have more to do with the habar river
+57:27 then we think this all could be one thing the Covenant
+57:33 in the Euphrates base Bears over here in an easy face
+57:42 another body bag the most important things for Jews or Hebrews is the one through the five of
+57:50 today visions
+57:53 [Music]
+57:58 however undisputedly Abraham's first born Ishmael
+58:04 from the second son Isaac were born a redhead Esau who said
+58:14 redhead it's the red Ruddy which is a brown
+58:20 [Music]
+58:22 go and the younger twin brother Jake
+58:29 first born were has dramatic consequences to the leading when I what he saw was once in
+58:37 dire Navy was betrayed by Jacob who obtained he saw his birth fries in exchange for a bit
+58:44 [Music]
+58:45 he's already sell his birthday how was he betrayed
+58:51 [Music]
+58:54 you think Hawaii would have ordained that did he go but why I would have gave him that pass and started the 12 tribes
+59:01 of Israel on an accident go play with Hawaii don't bear false with brotherly let down rationalize is why
+59:10 Jacob's menus took Primacy over everyone else and particularly those and he saw his name is wrong
+59:18 any consequences
+59:21 [Music]
+59:32 a meaningless treachery over the purpose amounts to something only when we remember that Abraham's inheritance
+59:40 entail the promised land the birthright was to an Amazon
+59:48 supposed to be the emperor of the world foreign
+59:55 [Music]
+1:00:17 [Music]
+1:00:24 always on channel the king of the Jews were supposed to be the emperor of the world not just Israel the entire Earth Jacob
+1:00:34 wrestled with
+1:00:36 [Music]
+1:00:38 afterwards as a result the 12 tries it is
+1:00:51 for the children
+1:00:53 [Music] Sign in
+1:00:56 the seat over the inheritance of pivotal point and Messianic history
+1:01:02 [Music]
+1:01:12 and energy you know what I'm saying first born Isaac you know I might have
+1:01:20 had an intention to say okay my first boy because he's my first phone imma give him
+1:01:27 you know Rebecca it was in communication with the Creator you know was given a
+1:01:35 flow like yo don't don't let him do that this is who the birthplace
+1:01:40 [Music]
+1:01:43 could it happen if Esau hadn't already sold his Burger did it happen
+1:01:53 [Music]
+1:01:54 did Judah king of Judah Genesis scepter would never depart from Jew to happen by accident
+1:02:01 [Music]
+1:02:02 well you know you need to put the story and all the pieces together sometimes
+1:02:12 [Music]
+1:02:16 Ismael is going to have an issue with Isaac he saws
+1:02:25 regardless of this uh red lentil situation
+1:02:32 this is called the Covetous has been a big issue
+1:02:40 issue why we've been there more and more regardless of who got the birthright we
+1:02:47 all have captivity today arguing over a Birthright see it's kind of protected
+1:02:55 gold seems very protective
+1:02:58 [Music]
+
+## Chapter 6: American artifacts and history (1:03:05)
+1:03:05 the size typically propose a new religion that would go back to adamant
+1:03:17 [Music]
+1:03:19 pay attention it potentially opens the succession
+1:03:30 that's a good place to do we got a few more pages
+1:03:35 [Music]
+1:03:38 let's just have some fun with this man
+1:03:42 [Music]
+1:03:49 touch
+1:03:52 [Music]
+1:03:56 low Treasures of Utah and Ben histories of America
+1:04:05 death of the Republic I guess that's the new choice
+1:04:09 [Music]
+1:04:15 [Music]
+1:04:22 one of the resources you know connected with Calaveras flow another one is Sign in
+1:04:30 [Music]
+1:04:38 I'm just breaking this up because they talked about a lot of six hundreds it's muhammadin situation happening
+1:04:46 around 600s and this kabar flow and all this let's also keep in mind on what's happening in the 600 700s
+1:04:54 there's something very familiar to those right bodies on bodies
+1:05:02 [Music]
+1:05:04 situations
+1:05:06 [Music]
+1:05:18 snake around reptiles around these crosses swords and Dragons
+1:05:25 they even say dinosaurs one time Diplodocus dinosaur in the 1920s the Tucson Arizona in Tucson Arizona
+1:05:35 [Music]
+1:05:47 thank you all right so you got Hebrew artifacts 1920s
+1:05:55 [Music]
+1:06:01 describes this discovery book columns or Roman Jewish Rome
+1:06:10 [Music]
+1:06:14 from a Hebrew word remote
+1:06:17 [Music]
+1:06:30 [Applause]
+1:06:31 [Music]
+1:06:35 what's
+1:06:38 [Music]
+1:06:49 sure they'll be changing these legs
+1:06:53 [Music]
+1:07:18 promised land in America
+1:07:23 [Music]
+1:07:27 a mixture of Jewish Christian objects and symbols
+1:07:35 artifacts however is very much a business here in the
+1:07:42 half-century of the Carol engine is
+1:07:46 [Music]
+1:07:49 okay
+1:07:55 [Music]
+1:08:09 here is like the mark let's go son of Judah
+1:08:14 [Music]
+1:08:16 America
+1:08:18 [Music]
+1:08:19 so the mores America connects to America Sign in
+1:08:31 you just don't want to talk about this job because the history lights
+1:08:38 [Music]
+1:08:39 during this time of war against the sons of David
+1:08:47 such as such as King Solomon sons of David
+1:08:57 Roger here Roger a man married
+1:09:04 these were the kinds already rolling in America why wouldn't America be named after that
+1:09:12 [Music]
+1:09:13 it's already happening you don't need no American specification none of that you know whatever you know what I'm saying
+1:09:20 you don't need none of that this is happening at 700 600 many members of his
+1:09:27 family descended from the axolots foreign
+1:09:37 [Music]
+1:10:04 many members of his family whose family
+1:10:14 [Music]
+1:10:17 so it's like the David on David wall popping off as well we had infighting of our own dividing lines going at it
+1:10:31 Cleveland's records speak of Theodore Roose as a leader of many people who leave the Roma
+1:10:37 [Music]
+1:10:38 Journey
+1:10:41 [Music]
+1:10:44 problem is landing Promised Land typing slow coffee and others believe that their dorms is a Hebrew leader in the city of
+1:10:54 Rome however this is too literal the reading your mind your doors is not hotter than
+1:11:02 the Hebrew king of seven 17 reminders
+1:11:08 [Music]
+1:11:18 [Music]
+1:11:23 America theodorus the future teacher theodorant of Mary
+1:11:33 adjective Nehemiah
+1:11:37 [Music]
+1:11:44 is also known as their normal king of science David
+1:11:53 [Music]
+1:12:03 confuses him with his father who wears the same name
+1:12:09 [Music]
+1:12:22 protecting the secrets of Silence
+1:12:25 [Music]
+1:12:26 let's talk about this song on the death of his father
+1:12:33 get about 765
+1:12:42 leader of all the Jews so Sign in
+1:12:51 [Music]
+1:13:04 and at first the Jews tried to claim then they said we can't claim them because then we gotta claim to be here when Columbus gets here and that
+1:13:11 wouldn't make sense because we are funding the slave trade can't be looking for ourselves putting ourselves in captivity
+1:13:20 we can't claim that we are these we're money because they are the tall techs
+1:13:28 [Music]
+1:13:40 so while they're talking about all this 600 Business all right
+1:13:46 [Music]
+1:13:53 August 567-ish stuff and come over here
+1:14:01 [Music]
+1:14:06 that's right around the same time frame as the 775 all this is happening in the American and
+1:14:14 coleus was ruled by Sylvanas talk Tech so
+1:14:19 [Music]
+1:14:25 it's a toad Texas these Jews can't claim to be related to The Tall text because they're now
+1:14:33 they're the Native Americans now the Jews got a class B Native Americans
+
+## Chapter 7: Sylvanas and the Swan Kingdom (1:14:43)
+1:14:43 this summer which side of it remember this time shift so
+1:14:49 you know could this be the same
+1:14:53 [Music]
+1:14:56 as the brother of David's sauce the son of David Burns project
+1:15:06 [Music]
+1:15:09 separated by a few hundred years of remember the three major chronological times
+1:15:16 333 years
+1:15:23 [Music]
+1:15:30 red
+1:15:33 [Music]
+1:15:43 [Music]
+1:15:46 I'm a granny
+1:15:48 [Music]
+1:15:51 Okay so they know it fits in with his kebab they were really slow
+1:15:58 Atlantis was founded University BC by the Babylonian accent
+1:16:10 [Music]
+1:16:16 put it together my life
+1:16:19 [Music]
+1:16:29 thank you foreign Sign in
+1:16:34 [Music]
+1:16:48 [Music]
+1:16:57 assistant to build it up
+1:16:58 [Music]
+1:17:00 is the army
+1:17:06 [Music]
+1:17:09 they took this whole line it ended live right just get this old piece right so you just get the whole
+1:17:18 part about the overheads like a separate link so we saw all day they took this out of the book they took
+1:17:26 this part out of the book because they didn't want you to relate no face to this Sylvanas
+1:17:34 I didn't want you to think about no All American Solomon in the same paragraph now we read about Genghis Khan going to
+1:17:42 war against attack Google yeah
+1:17:45 [Music]
+1:18:10 read this a thousand times but it's clear and clear every time we come back
+1:18:20 [Music]
+1:18:32 and what is David and Roger Horizon talk about
+1:18:39 David the first who is chattera together
+1:18:47 so solid mind souling is a title so he will also wear the title solely love
+1:18:56 even if his son isn't also a solid mind and his sons are also Davis all this is title Roger Raj is a title troll is a
+1:19:05 title General's a title soul is a title press is the title panty and all these attacks John's a title
+1:19:15 [Music]
+1:19:19 is the time
+1:19:23 [Music]
+1:19:26 solely
+1:19:31 [Music]
+1:19:34 solely solely miles
+1:19:45 [Music]
+1:20:01 [Music]
+1:20:09 word of the day remember that
+1:20:11 [Music]
+1:20:13 barbar means were just hijacking the swan time the
+1:20:20 swan title goes all the way back to the ruler of soul s
+1:20:30 back it up kalebos found a new version
+1:20:37 [Music]
+1:20:44 again
+1:20:46 [Music] Sign in
+1:20:52 [Music]
+1:20:55 now we're talking BC because you change the height
+1:21:03 it's the road
+1:21:07 [Music]
+1:21:17 [Music]
+1:21:26 the Sun 775 A.D and America Empire
+1:21:36 talking about an American Empire I'm talking about quiver we talking about India Superior for the discipline he had
+1:21:46 inflated trading vessels known as the ships
+1:21:49 [Music]
+1:21:51 the ships are shaped like swabs with the cells that was beautiful gliding White
+1:21:58 Swan after the defeat of surveillance on taxes
+1:22:02 [Music]
+1:22:03 the members of the royal family Israelite royal family were sent to
+1:22:10 Europe where they were out of the protection of nearby where's my key so they were protected in
+1:22:21 Europe because we have people there right we got Israel here
+1:22:30 are based on the activities at Savannah's brother
+1:22:42 which is the swan boats the legends of old gear the day
+1:22:48 Son of God free control doomeday by eats actually refer to tawada
+1:22:57 we're also known as America
+1:23:01 [Music]
+1:23:05 State called me but man in the head that dead was located right near Arizona
+1:23:18 [Music]
+1:23:22 Rhode Island's down the East Coast all that used to be the sun was the man in man and rolled up the kingdom of Rhoda
+1:23:30 in America with a giant overheads of the automaker body bag
+
+## Chapter 8: The mythical cities of gold (1:23:39)
+1:23:39 foreign play
+1:23:45 let's press the 106 wave for the this man
+1:23:54 put it together
+1:23:56 [Music]
+1:24:08 all this stuff is all happening in America we're talking America where the giant ogre heads of the
+1:24:18 almonds are found where the Western shashia are found foreign
+1:24:39 [Music]
+1:24:58 Rhode Island Rhoda is with a game
+1:25:06 [Applause]
+1:25:10 also known as the roads Sign in
+1:25:14 [Music]
+1:25:16 where great Jewish words the Rhone Valley and River were named
+1:25:26 Merchants were used many of them subject Ireland Ireland and
+1:25:36 the first century they did United with their cousins tonight
+1:25:57 so that happening is 607 100
+1:26:01 [Music]
+1:26:05 was part of the Rival or excuse me
+1:26:17 was a hijack
+1:26:19 [Music]
+1:26:21 complete false advancing definition
+1:26:29 [Music]
+1:26:35 this really LED you know that this was five from Western Empire of his
+1:26:42 love is the swan Texas
+1:26:50 right on your Facebook this is a bit I know that this is
+1:26:57 America so they use the King Arthur or thorian history to create a false genealogy we
+1:27:07 got that according to Keegan Brewer and loss of Legends Preston John the Legends and his sources
+1:27:18 [Music]
+1:27:19 the 8th Century due to an admission to an American Indians to save everybody today
+1:27:26 thank you uh which enemies
+1:27:30 [Music]
+1:27:32 foreign
+1:27:33 [Music]
+1:27:59 for his Kingdom in France which he had left in
+1:28:06 the hands of his brother
+1:28:09 [Music]
+1:28:11 or Nathan said he died 7 93 killed in the Battle
+1:28:18 of Colorado he then appointed a British David Prince Jacob so these are all
+1:28:25 connected to the tribes and the Sea today we just like we're reading in the script out here seed is forever right
+1:28:32 Israel
+1:28:39 [Music]
+1:28:46 who married was married to Jacob's daughter Jacob was a descendant a chaos
+1:28:52 [Music]
+1:28:56 as well as the Jewish royal family Awards Jacob was the leader of British Jewish
+1:29:03 settlers and commands that reminded Jewish settlers and ukulele made of two main groups the Latin Jewish
+1:29:13 groups from Frankish Empire Sign in
+1:29:15 [Music]
+1:29:18 Europe and the British Jewish group for the British Isles Ireland Scotland and
+1:29:24 all that Nehemiah Brandon Germany I swore determines and
+1:29:33 to his death in 798.d he was one of Charlemagne's leading advisors he learned about the man who Commandments
+1:29:39 from Gerard a member of the Swan night family that came to Charlemagne's Court in the swan boat he married a Dallas a
+1:29:49 daughter of Nehemiah Duke Neymar that's why nice ancestors had come to Ireland from kaleos in the second and
+1:29:58 third centuries a day okay so this is before the 500s of the
+1:30:05 David Houdini flow intermarried with the descendants of Nathan the red or the road up grandson of more Joseph
+1:30:14 Mark Joseph was a grand central Vegas or David the first
+1:30:22 the great Roman Jewish Warrior who defeated the giant American
+1:30:28 Emperor of all God oh gear and Tycoon
+1:30:36 then David had to go against Goliath didn't David slam slay a giant
+1:30:45 and we are uh you know investigating that this Sylvanas Solomon Bravo Barbara
+1:30:53 Swan time is David and here goes this David who has to defeat a giant
+1:31:02 in America called OG like Moses had to go against the org
+1:31:10 right David Moses connection
+1:31:16 means Oak and describes the stature so you have
+1:31:25 this giant being described as an oak oak tree because of his stature his
+1:31:34 anti-going is a giant and Bravo for the first founding father of his collectors
+1:31:42 or the Preston had this lady which I then we gotta get into the old God
+1:31:50 script the whole language
+1:31:55 [Music]
+1:31:59 titles
+1:32:02 [Music]
+1:32:26 connected with solely
+1:32:29 [Music]
+1:32:33 press each other this is
+1:32:43 [Music]
+1:32:51 up around here flow
+1:32:55 [Music]
+1:33:00 and uh See Clearly that this is an American Empire this is an India Superior Empire this is the kingdom of
+1:33:09 Judah this is the kingdom of tribes of Israel Jerusalem
+1:33:16 right in your Facebook oh God it's a legendary
+1:33:25 and I believe that is that they refer to the all-neck culture in Mexico I'm out of here I'm out of here
+1:33:34 you know we took this out the Army culture of Mexico Mexico Sign in
+1:33:45 [Music]
+1:33:47 's motion
+1:33:49 [Music]
+1:33:50 talking Moses again the love will always present time
+1:33:55 [Music]
+1:34:05 David got the cold just like Motion
+1:34:10 [Music]
+1:34:27 beautiful artwork showing King David doing his thistle
+1:34:32 [Music]
+1:34:42 and
+1:34:46 [Music]
+1:34:51 King day we had to put that work in
+1:34:56 [Music]
+1:35:05 so how many times you got to drop
+1:35:09 [Music]
+1:35:18 back to great book the medieval Empire of Israelites
+1:35:25 will definitely be back in this source some more of this air problem man Afghan
+1:35:32 and all that Jeremiah flow of a king you know and all that
+1:35:39 and we'll get back you know really digging on this conveyor this cupboard together
+1:35:47 is Ebon and just know again is a place named by the Spanish
+1:35:54 conquista yeah each swerved it we're talking to eBay
+1:36:02 1541 for the mythical cities ago
+1:36:08 that he never found I'm talking to New Mexico Arizona we're
+1:36:18 talking Mexico talking all back we're talking silver Vegas
+1:36:25 [Music]
+1:36:29 and I guess on the surface they say they never found the gold
+1:36:35 [Music]
+1:36:38 Series today about all these uh portals and dimensions and
+1:36:46 the whole cities could be hidden in plain sight you know you know you just wondered they had the frequency
+
+## Chapter 9: Mapping the lost empires (1:36:55)
+1:36:55 today really had the frequency to walk in on cover where they in the right frequency where they in the right
+1:37:03 dimension foreign
+1:37:05 [Music]
+1:37:11 [Laughter]
+1:37:15 [Music] Sign in
+1:37:21 [Music]
+1:37:28 [Music]
+1:37:30 it is not at all unlikely that when some party from the Rio Grande Valley and searched for game of gold across the
+1:37:39 mountains in the wilderness line to the east suddenly Amazed by The Apparition of a dead City silent tenderness but
+1:37:48 bearing the evidences of a large population of vast resources and Architectural knowledge
+1:37:55 mechanical skill high-tech knives wonderful energy
+1:38:03 [Music]
+1:38:09 should have associated with it the story's heard from childhood of the mythical Center of
+1:38:16 riches of power so they heard about you from their childhood mythical riches in power
+1:38:24 Arizona Mexico
+1:38:40 [Music]
+1:38:54 I'm definitely gonna start digging on some more of these Maps
+1:39:09 foreign
+1:39:14 [Music]
+1:39:30 [Music]
+1:39:49 set us so much going on right here eat the packs links on links Windows full of
+1:39:57 links I know I got a lot going on I'm just what can I say my life together
+1:40:03 [Music]
+1:40:20 we got someone that teaches them some famous
+1:40:24 [Music]
+1:40:29 and yeah
+1:40:34 [Music]
+1:40:44 man way out of here barely barely any of what I wanted to
+1:40:52 get to today so I got custom 107. opal
+1:41:00 and yeah yeah
+1:41:15 type is orbus terrarium
+1:41:27 as you scroll over it right there you know obviously you see Peru South America right
+1:41:34 [Music]
+1:41:41 what's everyone
+1:41:44 [Music]
+1:41:49 Nehemiah here's another name is one
+1:42:02 we got it up here see you Derrick
+1:42:12 Thierry and Marie Emery
+1:42:20 is the OG first son of the Hebrew King of the
+1:42:26 Seven Cities of ghosts said to Mania he's got the coverage Sign in
+1:42:33 [Music]
+1:42:35 and then we look on this map Anne Murray
+1:42:43 uh
+1:42:48 [Music]
+1:42:55 and a cavera corvetta with a cute
+1:43:05 [Music]
+1:43:10 disabled corvetta spelled exactly the same q-u-i-v-i-r-a it's also
+1:43:20 k-h-e-v-i-ra that's also k-h-e-e-v oh is also Hebrew man
+1:43:30 or cover if you're talking Arab problem you know what I'm saying jumped on eBay
+1:43:51 [Music]
+1:44:09 hi Mary is a battery
+1:44:13 [Music]
+1:44:17 I'm married
+1:44:19 [Music]
+1:44:27 [Music]
+1:44:29 we had 70 75 80.
+1:44:33 you talking about the America
+1:44:42 [Music]
+1:44:53 [Music]
+1:44:58 noted in the American West the city describes the Coronado as rich and gold with Laurie
+1:45:05 rooms that's like gorillas
+1:45:24 this is the lordy rollers they talking about rich and gold
+1:45:34 he spent 15 40 foot to the 15 42 searching for his favorite land on Treasure
+1:45:42 uh quiver or Ebay continue to appear on mass throughout
+1:45:50 the 18th century spawning the imagination of a map leader and explore why did they stop putting you know
+1:45:57 minutes after the 1700s since it was on a match throughout the 17 months so the 18th
+1:46:06 century then they took it off the map also then they took it off the map and you got annia right
+1:46:17 another mythical
+1:46:20 [Music]
+1:46:22 all the studies of gold wealthy Empires supposedly fell
+1:46:30 in the North American continent or NDS appeared
+1:46:39 in the land of Preston
+1:46:43 [Music]
+1:46:48 this is your 106 installment of the pressure job investigation writing in
+1:46:56 baseball right from the horrible with his gut post Sign in
+1:47:01 [Music]
+1:47:03 and spreading that blasphemy trying to replace David
+1:47:10 who is the one that is
+1:47:14 [Music]
+1:47:16 the age to come who's coming with the age to come
+1:47:24 will be raised up who is one Shepherd forever
+1:47:31 is so much fun as an honor to do this with
+1:47:40 you and the investigation
+--- END OF TRANSCRIPT (PARTIAL — tail pending) ---
+1:47:50 choose up so
+1:47:57 [Music]
+--- END OF TRANSCRIPT ---
