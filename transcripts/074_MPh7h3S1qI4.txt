@@ -2,12 +2,1709 @@ n: 74
 title: khandrop 2021 | Prester John #72, Deliverer Called CHINA, Romance of Parsifal, and the GOLDEN Fruit
 video_id: MPh7h3S1qI4
 url: https://www.youtube.com/watch?v=MPh7h3S1qI4
-duration_seconds: 13349
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 13348 (3:42:28)
+published: 2021-10-31
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 4714
+likes_at_capture: 215
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-29 12:14-12:53 PST
+transcript_status: PARTIAL — panel text 0:01–3:39:04 (1632 segments) plus 11 verified closing segments (3:41:10–3:42:22); HOLE 3:39:04–3:41:10 (126s) not yet captured; file ends at the video's last segment.
+segments: 1643 (verified by count from the saved panel PDF: 1632 panel segments 0:01–3:39:04, plus 11 closing segments 3:41:10–3:42:22 from the live-panel tail read; HOLE 3:39:04–3:41:10 not yet captured)
+first_segment: 0:01
+last_segment: 3:42:22
+fetched_date: 2026-11-29
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/074_MPh7h3S1qI4.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- PARTIAL: panel text ends at 3:39:04; the tail between 3:39:04 and 3:41:10 (126s) still needs a follow-up browser capture with the panel scrolled to the end and the video PAUSED. The 11 closing segments after the hole are the verified live-panel tail read (see TAIL CLOSINGS note). Do NOT present this file as the complete transcript.
+- TAIL CLOSINGS (browser task 49fbc16c, 2026-11-29 12:14-12:53 PST): 11 segments 3:41:10–3:42:22, verified verbatim from the live panel; the last segment was confirmed individually against the panel. Overlap anchors vs the panel PDF: {'EXACT': 7, 'TRUNC': 1, 'SUBST': 0, 'MISSING': 1}. The full tail between 3:39:04 and 3:41:10 is NOT in the PDF and NOT in this file — it is the 126s HOLE, to be filled by a follow-up panel re-read.
+- Repair 2026-11-30 (finalize run): 7 merged line(s) split (44:45/44:53, 1:09:23/1:09:31, 1:18:05/1:18:13, 1:32:00/1:32:08, 1:40:27/1:40:35, 2:48:10/2:48:18, 2:56:48/2:56:49 — 'Skip navigation' interleaved; tokens stripped) + Chapter 4 heading restored ('Solomon and the oath' 16:56 — mangled into the 16:44 segment line, same class as the #62 ch5 restore) + 1 chapter heading(s) cleaned of trailing 'Sign in' bleed (report-corroborated titles); builder header window/fetched_date corrected. 'Sign in' bleed: 48 occurrences in segments remain (pj-signin-bleed).
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
+- The browser task's summary quoted a higher segment count and a later last segment than this PDF shows; those figures are NOT used here. The panel print ends at the cutoff above; the tail is captured separately. Counts above are from the PDF itself.
+
+
+## Chapter 1: The quest for Prester John (0:01)
+0:01 from the 17th century onwards scholars and orientalists began to put forth their explanations for the phenomenon of
+0:08 presta jai preston john is a phenomenon
+0:16 unraveling president john's 17th and 18th centuries although firmly associated with ethiopian common parlance many of these
+0:25 writers posited from having read marco polo's travels in other texts that he was a monarch who had once
+0:33 existed in asia which won monaghan
+0:44 this was an exceedingly common point of view and a great many therefore attempted to refute the association
+0:52 between prestige and ethiopia where's ethiopia
+1:01 presta john in ethiopia have an association
+1:13 it seems like the fountain of youth and this so-called black man also have an association
+1:21 but of course they were initially looking in ethiopia right oh man
+1:30 oh man while most of us associate the founder perpetual youth with the new world or america
+1:38 or india's superior especially florida that has only been the case for the last
+1:45 500 years for a much longer stretch of history
+1:53 dating all the way back to the fifth century bc its home was believed to be ethiopia Sign in
+2:02 that's weird you know they're looking for president john in this place called ethiopia
+2:09 you know but somehow in the last 500 years they started searching in america right
+2:19 god a great many therefore attempted to
+2:28 refute the association between president john and ethiopia and explain using ethiopian linguistics how it all came
+2:35 about portuguese missionaries were becoming increasingly familiar with the customs and languages of ethiopia and
+2:43 this allows such linguistic investigations to take place we know the portuguese is looking for
+2:52 this is a portuguese monument my nagging to the seafarers who were looking for for
+3:00 500 years looking for one man right
+3:07 well they looking for you and they stopped looking in so-called africa so-called ethiopia over
+3:15 there only in the last 500 years why
+3:24 not who did they find in the last 500 years
+3:33 they found you they found us this is why they stopped looking in 1645
+3:42 where were they then my naga where was charles kento then popping off black king charles in there esther by
+3:51 nico in the 1500s columbus and then right the dogheads right
+3:59 yeah yeah man very yeah we're just talking ethiopia
+4:07 did a black man uh discover the fountain of youth you know the goal wasn't always
+4:15 to help liberate the holy land but also to experience this king's secrets of immortality
+4:25 but where is he this black man they say and why did they change this link up hey
+4:32 get out of here man they didn't switch this whole thing up man they used to have a beautiful picture of the presta here y'all don't believe me
+4:40 y'all don't believe me man and there was this picture right here man red ready red ready lucky lamar woody
+
+## Chapter 2: Ethiopia and the Abyssinians (4:49)
+4:49 dude el preston imperato de los
+5:02 this naga is the emperor of the abyssinians
+5:10 your last noble image hosea three and five you went a long time without a king
+5:18 sacrifices man all your sacred things man are gone man one day you will return israel you will
+5:28 return yahshua you will return and seek hawaii and con da
+5:36 we so why are they calling him el presta juan emperor de los abasinios
+5:44 why they've been searching for the presta in ethiopia managing
+5:52 what is this connection in ethiopia that they're searching for the priest
+6:00 king and well the certain they're searching for the fountain of youth
+6:08 and of course they're searching for the president right this association between president and ethiopia
+6:16 clearly we know that uh there's a greater asia at play but we also got to know clearly what
+6:25 ethiopia means etymologies latin ethiopia from greek ethiopia
+6:36 from eptops from ethiop all right all this is ethiopia the native name is abyssinia Sign in
+6:50 what's an abassini abyssinia old name for ethiopia
+7:00 presta john emperor de los abbas it seems like the old names are connected to old places that are not
+7:09 the current places like we're going to get back it back into with japan zapangu kapongu
+7:18 city of gold is not the same japan it is today man that's a different japan that's a
+7:25 different asian that's a different china that's a different tibet
+7:32 i mean you know different cathay hey it's a different promised land man
+7:41 different taurus everything's been switched everything even ethiopia because ethiopia
+7:48 it's not a place name it is a general name to describe swarthy nagas like this
+7:59 or abyssinian or i'll be seeing you arabic
+8:06 the name for the region said to be from america or mixed okay
+8:14 mixture okay what do you associate a mixture with depressed
+8:23 when you look at moshe did he have a mixed multitude or was it just israelites
+8:34 mixed what about this abyssinian this
+8:41 prestigiano the abbasinios hijack city
+8:50 let's get it all right i mean what about this it's talking about a mixture right we're not talking just a racial white
+9:00 and black we're just talking about tribes tribals mixture all right we're talking about ken
+9:07 knights wreck-it bites get the drop press the job man we popping off
+9:14 let's just back it up let's back it up we're gonna come back to it keep all this at play keep it all in mind
+9:22 let's just belly flop the psalms or 2nd samuel 16.
+
+## Chapter 3: King David's transgression (9:29)
+9:29 this belly flap was belly flop man
+9:36 verse five and when king david came to by harim behold there came out then it's a man of
+9:44 the family of saul whose name was shamai the son of gareth he came out and kept on cursing as he came
+9:53 and he cast stones at david oh they'd be throwing stones right oh they be throwing stones
+10:02 and that all servants of king david and all the people and all the mighty men were at his right hand and on his left
+10:09 and thus said shaman when he cursed be gone be gone thou man of blood and base fellow
+10:16 so this is when dawi was experiencing the backlash from the transgression
+10:23 you know and we still got some investigation to do was kanda we a murderer
+10:31 we know he was a killer because you know he's on the battlefield slaying giant slaying hijacks all day
+10:39 but was he a murderer we did some pretty interested investigation you know some
+10:46 previous drops on that you know love to mak mag you know what i'm talking about you know uh digging on lady hannah and
+10:54 queen tamar and a lot of phantoms and duplications but going with the narrative he had killed
+11:01 the man right took his wife bathsheba bang bang here comes solomon right so okay
+11:10 all right i mean certain things don't add up you know i mean in such a major transgression how could
+11:17 such a king like solomon be born out of that union it seems like there was more to the Sign in
+11:25 story hawaii verse 8 has returned upon all
+11:33 the the all with the blood or all the blood of this house of sahu so
+11:41 this cat from the house of southwest popping up right he's like man the creator's returning all the blood of the house of sahu
+11:48 and who's stead thou has rain so man you took you took the throne from saul and you know he's all mad at this stuff
+11:57 and hawaii has determined or delivered the kingdom into the hand of absalom your son and behold thou art taken in
+12:04 thine own mischief because thou art man of blood so he just popping off at that week
+12:11 this is he's cursing right this is a curse in his language that he's really putting on that we a negative vibration
+12:20 he's putting on the khan amen you know
+12:27 the khan shows up then said abba shah the son of zarua sarua unto the king
+12:35 why should this dead dog curse my lord the king i mean like any kind would like any kind should
+12:44 you know you got a wall of protection a bit shy ain't on no play plays like man this
+12:51 dead dog is over here cursing the king the khan and the khan said what have i
+12:57 to do with you you sons of zarua so let them curse
+13:04 they want to pop off let them pop off it must have been in them already right
+13:12 it must have been in their heart bone it must have been in their spirit right so let them curse because hawaii has said unto him
+13:20 cursed david who then shall say wherefore hast thou done so and david said to abu shai
+13:28 and to all his servants behold my son who came forth of my body seek my life
+13:36 my son seeks my life man i ain't worried about these scoffers i'm just taking you on a tour in the
+13:44 life of king david man his own son is seeking his life based on this you know tearing apart
+13:52 of the of the throne of the power of the kingdom based on this transgression that we're
+13:58 still looking into of murder so david has to pay by eventually you know
+14:07 having his son slayed even though he didn't want his son to be slayed but his son got slayed absalom then his firstborn i believe which
+14:15 bathsheba was also uh killed you know what i mean so that's two children he lost
+14:22 based on the slaying of this man you know i mean you're right uriel you know i mean the uh the hit type right
+14:31 the mighty man you're real right so yeah yeah we talked about yuri and that's a whole nother story man
+14:39 you know just in your free time look up queen tomorrow lady hannah yuri and the arranged marriage between the
+14:48 two and just see how the story starts to you know compare this urielle
+14:55 with condo we in this yuri with this other david who was you know linking up with queen tamar
+15:03 so parallel timelines in history anatoly for the mango in that story david was
+15:10 not a murderer though and yuri was popping off way out of cold
+15:19 so it gets deep but let's go let's go to let him alone let them curse man they
+15:26 want to curse let them pop off man they want to bear false witness let them pop off man
+15:33 for hawaii has bitten him it may be that hawaii will look on my eyes and that hawaii will requit me good Sign in
+15:42 for his cursing of me this day so david said yeah obviously
+15:49 you should be slayed you know but uh you know i'm gonna do good you know i'm gonna fall back and maybe a
+15:57 while would give me some type of good for his cursing today you know so david and his men went by the way and shamai went along the
+16:06 hillside over against him and cursed as he way threw stones at him cast dust
+16:13 he's just popping off blaming david for taking saul's throne and all the days of saul would have been a better leader
+16:21 right had the rose been reversed so should be king he's just cursed he's
+16:28 just popping up he doesn't know right he's throwing stones casting dust and the king and all the people that were
+16:35 with them came wary and he refreshed himself there uh and absalom and all the people the man of israel came to jerusalem
+16:44 all right so they just popping off
+
+## Chapter 4: Solomon and the oath (16:56)
+16:56 fast forward to first kings chapter two when darwin is you know on his deathbed
+17:04 they say right so now the days of david drew nigh that he should die and
+17:12 he charged solomon his son saying i go the way of all the earth be thou strong
+17:19 therefore and show thyself a man and keep the charge of hawaii your power to walk in his ways to keep his statues and
+17:28 his commandments and his ordinances and his testimonies ktc alone
+17:36 according to which is written in the law of moshe that thou may prosper and all that you
+17:43 do man we we teach to try the proper frequency so that all
+17:51 things you do are baruch you know what i'm saying you want to be baruch you being cold you want to build
+17:58 you build building code the wave you're swimming in
+18:06 the frequency you keep determines the building you're gonna do determines the structure you're gonna have
+18:15 without this you have no fortification no wall of protection
+18:23 hawaii is real but the scoffers are being weeded out man they can't help it they cursing they
+18:32 throwing stones and yeah dog we gave him a pass but don't think uh
+18:40 it was really going to rock out like that right you don't think hawaii just forgives your scoffing because someone
+18:48 decides to give you a pass i mean verse 4 hawaii may establish his word which he spoke concerning me
+18:58 saying if you if thy children take heed to their way to walk before me in truth with all their heart
+19:07 with all their soul this shall not fail them he said a man on the throne of israel so all we had to
+19:15 do according to this word of darwin
+19:23 talking to solomon he said look i promise you a while will establish his word which he
+19:29 spoke concerning me saying if your children take ye to their way
+19:36 to walk before me in truth not false witnessing not covetous
+19:43 no powers before your powers keeping your shabbat no vanity on hawaii's name you know
+19:51 no killing your brother no stealing from your brother no adultery you know you know my nugget Sign in
+19:59 honoring your father your mother your friend your shaper above to walk before me in truth with all your
+20:06 heart with all their soul
+20:12 there shall not fail thee he said man on the throne of israel moreover
+20:20 you know also what joab the son of zarua didn't to me even what he did
+20:27 to the two captains of the host of israel unto abner the son of nir and
+20:36 and shed the blood of war and peace and put the blood of war upon his girdle that was a about his loins and in his
+20:45 shoes that were on his feet do therefore according to your wisdom see david has a hit list on his way out
+20:55 he ain't let no bs slide man yes they say no turn to cheek naga right
+21:02 here you know khan david has a special relationship with the frame and shaper mama loves dog
+21:09 darwin you know he's telling solomon look man before i go here's some unfinished business joab
+21:18 take care of that you know what to do and let his head go down to the grave in peace
+21:27 but show kindness until the sons of bar zillah the gilead gileadite and let him be
+21:34 of those that eat at my table or thy table so they drew nigh unto me when i fled from
+21:42 absalom your brother and behold there is with the shamai the son of garage so it's the
+21:51 same jabroni that was cursing the car you know in his affliction right the benjamin might of borrowing
+22:00 who cursed me with the grievous curse in the day when i went to mana hain but he came down to meet me at the
+22:08 jordan and i swore to him by hawaii saying i will not put thee to death with the sword now therefore hold him not
+22:16 guiltless you know let's not say he's you know free and clear
+22:24 for you are a wise man solomon man and thou will know what thou ought to do
+22:31 unto him and you shall bring his head down to the grave with
+22:38 blood he didn't get it's not gonna pass like that he said look i swore i wouldn't put
+22:47 him to death you do what you gotta do though because his curses
+22:55 you know that's something you gotta uh you have to rock out with that you start cursing the most highs
+23:04 anointed you start cursing those the most high has you know literally put on the path
+23:12 of the cold and the flow and the water that's something you're gonna have to live with and you're gonna have to rock
+23:20 with you know a car might be peaceful a car might do his best to shadow one
+23:27 but at the end of the day everyone has to uh
+23:34 you know atone for the energy they put out man oh yeah
+23:42 and the king sin called for shamai and said unto him build the house in jerusalem and dwell there and go not
+23:49 forth dance anywhere else man for on the day you go out and pass over the brook kadran
+23:57 know thou for certain that thou shall surely die your blood shall be upon your old head
+24:06 and so in the wisdom of solomon he said he put him a house arrest you leave here you leave this house
+24:14 in this city you leave this house your blood should be on your own head
+24:20 your own head bone and shaman said unto the king the saying
+24:27 is good as my lord the king has said so will you your servant do and he dwelt in jerusalem many days Sign in
+24:36 oh but it came to pass after three years so he was in house arrest for three years man that two of the servants of shamai ran
+24:44 away into akish son of makkah king of god and they told shema saying behold your servants are in god and shamaya
+24:52 rose saddled his ass and went to god to a kiss to seek his servants and shema went and brought his servants
+25:01 from gosh and it was told to solomon that shamai had gone to jerusalem to god that was coming back
+25:09 so he was on probation he didn't tell his bo where he was going i mean and the king sent and called for
+25:16 mine and said it to them did i not make you swear by hawaii and forewarned you saying no
+25:24 for certain that on the day you go out and walk abroad anywhere else man you gonna die and you said to me the saying is good i
+25:32 heard it you know why did has not kept the oath of a while
+25:40 and the commandment that i have charged you with the king moreover said moreover to shamaya
+25:47 thou know all the wickedness which your heart is privy to if thou did to my father to david my
+25:56 father you know what you did man to the khan you know what you said about the khan therefore why shall we turn
+26:06 your wickedness upon your own head but king solomon shall be blessed and
+26:13 the throne of david shall be established before hawaii for ever
+26:24 man you better be careful who you scoffing at hawaii got a way of making you eat your
+26:33 words and as far as diawee as far as
+26:45 proverbs chapter nine amen verse 7 he that corrects a scorner
+26:56 gets to himself shame i mean once you know somebody's just you know there to
+27:03 hijack the frequency to be a scorner to be a scoffer they don't need no correction you don't need to
+27:11 work it out get on the phone and hey man you know this is what they gonna do
+27:19 it's no point in reproving a wicked man that has wickedness on his heart bone wickedness on his tongue
+27:27 it becomes unto him a blood he's blotted out reproved not a scorner
+27:35 unless he hate you i mean that's all you do is create hateful energy and hateful energy
+27:43 turns a temporary situation into a permanent situation
+27:50 there's never a need to make a permanent situation out of a temporary situation you know you scored
+27:58 you could be mad you could move on with life hey it's temporary but the hatred you create by even
+28:07 trying to correct this wicked man reprove this wicked man reprove not a scorner because the more you address that
+28:15 scorner that scoffer the more that scoffer would just hate you imagine if king david had disciplined
+28:22 uh shamai you know right on the spot that scoffer would end up hating david whereas before
+28:31 you know they were scoffing they were displeased you know they felt some type of way you know but then it would have turned the hatred in you know
+28:39 you know led to a permanent situation right on the spot so you know at least solomon gave him an opportunity gave him a way out gave him
+28:47 a way to live but he couldn't keep the oath reprove not as corner
+28:54 lest he hate you reprove a wise man and he would love you don't you see the difference when you
+29:01 correct a wise nugget how much they love you for it how much they Sign in
+29:08 love the opportunity to get right now skorner gonna look back at you well
+29:17 who you think you are what code you talking about why you think you so right why you got
+29:26 to be right all the time oh you must think you got all the drop reprove a wise man and he will love you
+29:36 give to a wise man and he will be yet wiser teacher righteous man and he will
+29:42 increase in learning i'm going to conserve all my energy
+29:54 to choosing up with the wise nagas not the scorners not the scoffers
+30:02 not the haters because you know you try to reprove a hater and he's just gonna hate lest he hate you you know
+30:11 but a wise naga is the ones you need on your squad ktc you know because it ain't about being perfect but
+30:19 a wise knocker really want to do good really want to be great be a great con and they're going to love you for giving
+30:27 them an opportunity to be greater you know to be closer to the creator it's truly baruch
+30:34 and anyone that truly wants to be close to the creator is looking for any reproof or correction they can get
+30:42 but don't correct no scorner because you get to yourself shade
+30:51 hey this is the wisdom of hawaii right here man this the wisdom of hawal right here you know
+31:00 yeah man who or who is prester job
+
+## Chapter 5: Dragon etymology and lore (31:10)
+31:10 is he the dalai lama is he moshe
+31:26 [Music]
+31:29 the shooting star the dragon the real president
+31:39 the real energy frequency and vibration the real abyssinians or ethiopian
+31:48 so when they say president john of the abyssinians they're talking about the native the native tongue right
+31:59 the native name is abyssinia
+32:20 negro right right to burn like the burning ones like the fiery ones right
+32:29 oh like the fiery looking right so them talking about cena ethiopia talk
+32:37 they're bringing it back to this dragon fiery remember the one with the fiery glass man remember the etymology of
+32:45 dragon man let's get it man we popping oh we out of here man preston john
+32:52 100 here we come on man we we signed up at the right time man we left that static in the dust at
+32:59 the right time we've been doing this for the right amount of time man to surf the right wave
+33:06 we give all praise all credit all glory to our creator that's all we've been doing because our creator gave us this
+33:14 frequency right they call it the kundalini rising we say the dragon the dragon etymology just means to see
+33:23 clearly but since we're talking ethiopians and abyssinians and specifically idiops
+33:31 then we're talking the burning ones the fiery looking and i said was the etymologies of the dracon
+33:39 perhaps the literal sense is the one with the deadly glands deadly looking right
+33:47 fiery looking right reminds me of the levite then flowing the sacred text where he had this deadly
+33:55 glass and fiery eyes eyes like suns you know i'm saying fiery glass right deadly glass the
+34:04 dragon idiot is the what fiery looking right Sign in
+34:12 come on the burning the burn the burn face now they ain't talking about your complexion they're talking
+34:19 about your fiery look man they're talking about that that look you give as a dragon
+34:28 that look they were talking about in 1828 when they were talking about what's a dragon monogamy first we said what's
+34:36 an american right the originals the the original dracons
+34:44 the copper color cods khan so what's a dracon
+34:52 i can't make this up oh yeah this wing serpent yeah the oh the fiery like the fiery looking
+35:02 shooting media right imaginary serpent isn't imaginary
+35:11 you still think dragons are imaginary or are they fierce
+35:19 violent people this says a fearsome violent person male or female as this man or woman is a
+35:27 dragon fiery-looking okay so now you know that this person can be a
+35:35 dragon with a fiery glance a fiery look hold up what suppressed us since we know that
+35:43 we're talking meteors yeah oppressor is a
+35:51 is a medium thrown from the clouds from such violence to the hijack
+35:59 that by collisions set on fire we're talking the fiery ones with the fiery glass
+36:07 with the deadly glasses depressed is the media is the dragon
+36:17 we just talked eat the opinions and abyssinians man let's go man
+36:25 hey man to the black man you know what they're looking for a black man in ethiopia with that fiery
+36:33 glass with that fountain of youth and why did they
+36:41 remove the picture of the preston from the website that used to be this
+36:48 yeah man i mean just to you know just so you know we don't know play play we do cash receipts i mean
+36:57 you might have to belly fly back to preston john number 20 to get the drop let's go
+37:05 we just popping off yeah man professor john number 20.
+37:13 this is the picture that's on the same website theroot.com
+37:25 same picture you see presta one emperor the abyssinians right
+37:40 and we gotta wonder why they took this off you know why they took this down i'm just belly flopping man
+37:48 but those moabites and those that are under that banner are protected under these treaties because these are the treaties done
+37:56 against you to take down your priest king here which is why you never heard about him even from your melanated
+38:02 brothers oh good good guy because not all of us rocked together and the kingdom that was taken down wasn't
+38:10 theirs they hijacked it and claimed it was theirs they didn't have the fountain of youth
+38:18 they weren't located near the terrestrial paradise but they hijacked it all under the
+38:26 general term of more great disinformation and many others which we heard rendered us so happy that we cried
+38:35 with joy and pray god to grant us hell so that wow
+38:41 we might behold what we so much desire yeah i mean that's what happens when you belly fly my noggin you know we
+38:49 you know we're in 71 now that's 50 press the john's ago drop is just popping off man you know what i'm saying right now Sign in we're in a
+38:58 victory lap because we didn't even think we'd get to 50 i mean we were trying to get to 50. now we on 71. now we talking about 100
+39:06 you know just just put it on a hundred man you know what i'm saying put it on the real man and yeah i appreciate all y'all wave surfers for
+39:15 getting us this far and um yeah what a great glorious feeling to do 100 installments and
+39:23 you know i like shooting way way way up you know i'm saying for the great you know uh marx to hit the great
+39:29 checkpoints so hey why not monogamy you see with your own eyes man the same link
+39:38 that used to have this picture here of course they have removed it right
+39:49 okay all right man we we popping off man and it feels no better we we better be getting our
+39:58 wardrobes popping off i mean this is 71 and we just getting started that was just the intro and i'm glad you're here
+40:06 with me i'm surfing away with you and ain't no greater feeling in searching for hawaii and condawi with the shabbat
+40:15 let go
+40:37 and sources pdf look in the drive library be patient with the website we're making a lot of transitions behind the scenes man
+40:46 working out some great things so hey hi to my i.t nagas let's go
+
+## Chapter 6: Locating Prester John (40:57)
+40:57 right at the same time europeans were becoming increasingly familiar with asia's diverse cultures for this reason while
+41:05 some ex examine the connection between president and ethiopia others claim that president john
+41:11 was to be located in china or tibet so we're just breaking this down right
+41:22 china or tibet so first we say where's china then we say where's tibet
+41:40 let's check out this rush map again africa you know the whole
+41:48 little india here and the whole situation i mean europe and all that you come to this side
+41:59 and you run right into tibet and this ain't no play play we're going to get on some of this mock khan or
+42:07 mangika so you can see that this mangi is monkey right this is i believe
+42:14 kublai and we're going to talk a little more about tango i mean or
+42:22 tanduk i mean t t ndec is tango very important place man and
+42:30 right here you got to bed and you got another tibet you got a little tibet here and a big tibet right so
+42:38 they're looking for president john and asia they're looking for president china they look for president in tibet and you say which one they're
+42:46 looking for president john in ethiopia the the portuguese looking for 500 years my noggin
+42:53 right here you see cathay man which one what's cat day we're talking the car
+43:00 we're talking to katai right now we're just talking tibet or china
+43:08 fifteen forty eight for tyler may is flow left china right here they're looking for the preston right british british
+43:15 museum got the preston literally in the same exact area
+43:22 oh man
+43:35 oh yeah we got the press to pack up too i mean we got none but map packs and press the pack popping off right here for Sign in your presta john
+43:44 of course this is brought to you by prester pack if you ain't got your presta pack hit me up music at 432 the
+43:51 drop dot com leave a comment i got you anybody that got the drop deals of the week they're all going out this week
+43:59 to you for supporting the wave man hey
+44:09 [Laughter]
+44:17 [Laughter]
+44:20 british museum you know i'm just showing you the receipts right so british museum same place india superior same place cafe
+44:28 mongi or bagni they have right here mexico right here and presterja right here
+44:37 this would be the bearing straight with across nowhere into the other asia or russia russia which is why you see
+44:45 this russian and ruse connection with the kings of jerusalem or the khans like the press to john
+44:53 all the same folk connected holding down the vortexes but where's capon gu
+45:01 where's the real japan right wait one thing at a time just know that preston john
+45:08 is on the british museum maps right next to india superior
+45:20 this is why they're searching for a monaga this is why the searching for while some examine the connection
+45:29 between preston john and ethiopia others claim that president john was to be located in china or tibet with philip avril and others even
+45:37 claiming that president john was the same as the dalai lama
+45:45 so this is the original dalai lama a figure who had only come to the attention of the europeans in the 17th
+45:53 century so by the time they're hearing about some dalai lama they then heard about the president during his time
+46:00 some declared agreement and during this time sherlock some declared agreement and other disagreement with
+46:08 the hypothesis put forth by skelliger that the ethiopians were initially mongol subjects
+46:15 residing in asia who had fled the advances of genghis khan
+46:25 which asia why not which asian
+46:33 the one connected south america showing that there's no north america just asia
+46:48 the deliverer a man named china who lived and was living at the same time they said of
+46:55 moshe would moshe and china be the same people
+47:03 let's go we're talking indie superior monkey right
+47:12 no tan duke right yeah
+47:19 tan duke it's the cool little uh story about this
+47:29 red rose knight you know it's a definitely a hijacked story or press the job but you know definitely has a couple of
+47:38 gems inside of it that we gotta dig on and i'm just digging on some of this tan duke drop man you know
+47:46 i'm just surfing away
+48:07 um charles the great okay
+48:41 surf the wave right here because this is about to get real x
+48:49 with these tangles and these tan dukes man all happening in real time man oh yeah Sign in
+
+## Chapter 7: Tanduk and the Great Khan (48:58)
+48:58 peter hellion cosmography let's get it 1652.
+49:04 peter alien was an english ecclesiastic of the 17th century with an active interest in history politics and
+49:11 geography the following excerpt begins with the firm refutation of skeletor's hypothesis that the ethiopians were
+49:19 originally an asian people why is he saying this right which asian
+49:28 ethiopians are asians i think they're just trying to tell you that you're in asia
+49:37 and these ethiopians which is just a generic term it's a greek generic term for
+49:45 so-called dark skinned people wherever they are in the east west oregon in between
+49:52 any area of black people so-called is in ethiopia they're pretty much telling you straight to your face that ethiopia is asian
+50:01 enough you did that this is where they're looking for the president this is why in the british museum in the same area
+50:09 you know in this asia right because you see south america here connected with
+50:17 which should be north america but you don't see no north america right
+50:26 you don't see no north america right so asia's here you know this is 1531.
+50:34 this is 1530 but they're putting asia on the other side of the bering strait
+50:45 so which one is it right clearly this is all asian
+50:51 some generic these are generic terms presta john
+51:01 in asia or cathay we're going to talk a tie and cat day will of course you see florida and asia that should tell you
+51:09 something so let's get it
+51:22 those of most note in tanduk t-e-n-d-u-c
+51:30 itself korras or quarth warism the ordinary scepter the culture of the
+51:38 kings of te duke before it was subdued by the tardis
+51:44 okay i saying a lot in one line so you got 10 duke now on
+51:52 our maps we see tan goo but do we see tandoo
+51:59 in america this is how we're connecting coeur d'alene taking the time putting our story together with this
+52:06 so-called mongol history mongol just means great one so once you know that it's the history of these great ones and you are them
+52:14 but these great ones are also called the hebrews or ethiopians or asiatics you know all these things or morse but which
+52:23 ones right which great ones right so we're going to connect this
+52:32 tan goop tan duke a little different before they take us to the other side of the world we already know
+52:43 that tango is right here in so-called north america over monkey right do we have any other
+52:52 maps correlating this tangu flow
+53:01 bang bang back to north america over here
+53:09 we run right into the same this is india superior because you see it over the same monkey
+53:18 the same tibet the same can say province of kensei all right same things we're finding in
+53:26 the other maps and of course we're just talking cathay right cathay all right all right Sign in
+53:36 so we got tango there tango here right the same t-a-n-g-u-t
+53:45 it's right here t-a-n-g-u-t hey for the kicker though for the kicker though man we need to
+53:53 we need to go back in these maps man let's check out this taurus sonde map
+54:09 i want to look real close at this tara's optima
+54:17 so you got south america now you got a whole lot of land going on you got a lot of lag going on man
+54:24 antarctica man right they all try to make it some small little spot on the map on the bottom but man
+54:31 you got all this area mapped out and it's all holy land right horizontal
+54:38 which means holy land look it up now instead of putting the tangu right here
+54:47 in so-called north america they put tan duke way over here
+54:57 t-e-n-d-u-c now we're gonna see just like to put asia over here right
+55:04 it's really over here this tan goo is tan duke t-e-n-d
+55:11 you see let's go
+55:27 to those of most most note in tan duke itself chorus the ordinary supporter of the kings of tanduk
+55:36 before it was subdued by the tartar so now they talking genghis khan and them subduing press to john king david
+55:45 and since that also the karakora or karakoram or it's chingus or singas
+55:54 and you'll see the cin pop up just like china yeah i mean um just like sapongo is also sin pongu
+56:03 and sin is also this chin or land of sin was first honored with the title of king so
+56:12 before it was subdued by the tartar since that also the car chorus where changus was first honored with the title of king
+56:20 this is when genghis took the khan twelve hundreds the kings hereof bearing the port of
+56:28 kings in the office of priests were anciently called by the name presbyter
+56:36 john or prestige bang so they took the titles and started passing these titles around
+56:45 but they weren't the real prester they weren't the real bloodline right they're just mocking this kingdom
+56:53 to this day my knock the pope is the president the prester is the o.g pope but you know
+57:01 we're speaking their languages now right a title now erroneously confirmed by some of the
+57:09 emperors of the abbasin wow
+57:22 so now these emperor of the abba scenes or we just got the abbasinios
+57:30 is the native name for ethiopia which just means mixed or like a mixed
+57:38 multitude so they're still in the title presta john
+57:45 now erroneously conferred by some on the emperor of the abyssines or the ethiopians in
+57:52 africa concerning which it is a wonder that's gallagher joseph skalaker a man of such
+58:00 infinite reading should be so deceived and by the authority of his judgment deceive so many for finding that there was a
+58:08 presbyter johannes in the north of asia and hearing vulgarly that the title gave it unto him in africa
+58:17 he fell upon a fancy that his abyssine emperor was formally of so great power as to extend his
+58:25 empire over india right we're in india superior let's go and north of asia and then this last for
+58:34 the assurance of his conquest to hold his residence a monstrous and undefensible fancy for besides that Sign in
+58:42 all histories even those of the abyssines themselves are silent in it how improbable it is that a
+58:51 king reigning in the heart of afric frick should subdue the most remote parts of
+58:58 asia yeah how you reigning way in africa but you subdued the most remote parts of asia unless you
+59:07 are uh in asia
+59:13 in the most remote parts is american
+59:23 and there keep his core so many great states and most possible nations priests nations
+59:32 being interposed and so that's so memorable and exploits should be buried in silence and found an old
+59:39 record but in scallinger's head besides it is well known and generally granted that the presbyter john of asia
+59:47 was bisect a nestoria got this last time which refers to an old king
+59:54 renowned for wisdom that's what a historian is old king renowned for wise counsel
+1:00:03 but he that is so called in a freak of the sect of jacobites and further that the christians of idiot are
+1:00:11 circumcised which never was reported of those in asia letting this pass therefore
+1:00:18 as an unwar warrantable and ill ground fancy we are to know that formally this
+1:00:26 province of ten duke was under the old kings of cathay oh
+1:00:33 to the time of sin chin sin come or singhis or jingus
+1:00:42 the king thereof so fall back hold up what's it say in the fine print because we're talking about the old kings of cafe we've been talking about where
+1:00:50 cathay is right coconut i mean we taking it real slow right
+1:01:01 we're taking it real slow right you know we looked at this last time
+1:01:08 this kapon ghoul situation sometimes spells senpai
+1:01:15 yeah we still in the 1500s at the very bottom it says what a map of america and the way to china as
+1:01:24 men believed it to be which an old pilot showed to king henry the seventh in the year 1500 so
+1:01:31 we've been in the 1530s the whole time with these maps this is 1500 yeah yeah we're looking for this island that's no
+1:01:40 longer even on the maps this japan situation that's between this florida barbados you know and the
+1:01:48 mainland right so somewhere between this should be an island you know these current maps they don't have that
+1:01:56 but you do see that this north america situation as you see florida right here we're still in north america right
+1:02:05 and it's called what cathay see the red letters c-a-t-h-a-y the whole thing
+1:02:15 this is the great khan of cathay china land unknown right
+1:02:23 this is a fire dragon huh okay but it's just a myth right okay all right okay
+1:02:32 you're in cafe cafe means a pure land manager they found you in the promised land
+1:02:40 this is why they called the tribes of preston the karakatai because the ketai is the cathay and the car meant black
+1:02:49 which meant black cathay or these melanated tribes of the promised land right here in asia or india superior
+1:02:59 let's go now it's important to remember here that
+
+## Chapter 8: War between Khan and John (1:03:07)
+1:03:07 the province of ten duke that we just got on tara sanctum according to the fine print here and Sign in
+1:03:15 preston john legend and his source is compiled by keegan brew crusade text number 27
+1:03:22 it says 10 duke is actually tan goo body bad
+1:03:30 so we're gonna have some fun with this tan duke
+1:03:38 is tan goo i'm just talking cafe
+1:03:49 let me get back to that taurus let's get back in that taurus santa for a second
+1:04:01 wow let's have some fun
+1:04:18 and you even see the abyssia right here
+1:04:26 way over here they put the 10 duke t in duc tan duke
+1:04:35 here where the other maps have tango here but tango is tandoo
+1:04:43 you see how far they have it over here again
+1:04:51 t-e-n-d you see t-e-n-d-u-c tandu province of tan duke
+1:05:01 right under the old caves of cathay we just saw where cathay really is so where is tan duke it is actually tan
+1:05:10 goo okay so where's tangu oh right here near you
+1:05:18 in north america for india superior they don't have it over here this time
+1:05:26 right it's just in this proper place over monkey right let's talk monkey man we're about to get into the monkeys
+1:05:34 just know that tan duke is tangu it's the same tango that we've been
+1:05:42 seeing in this battalion and this rush map t-a-n-g-u-t
+1:05:50 and you got tibet right here so they're looking for them at the bed and asian they got this tan duke tango situation popping off
+1:05:58 and you know they talking about you man but we about to just show you for sure that they talking about you man this is
+1:06:06 preston john 72 man
+1:06:16 [Laughter]
+1:06:22 so let's be clear this is this the 72nd installment of the presta giant investigation
+1:06:36 [Laughter]
+1:06:41 i get mixed up sometimes man can we just be going in bone but yeah we are 72 man it feels great man
+1:06:49 so tan duke is actually tangu the name of the mongolia group defeated by genghis khan early in the mongol conquest
+1:06:57 so again they're telling us that tangu is not just a place but it's the name of a group of people
+1:07:06 these great warriors these mongols mean great that were defeated by genghis khan early in the mongol conquest but marco polo
+1:07:15 mistook this for a place name and so tanduk was interpreted as a plane somewhere in asia
+1:07:23 a misunderstanding that permeated many of the early modern sources
+1:07:31 but why can't it be both i mean if it's a group of people plenty of places are named after groups of people or one person you know i'm saying like
+1:07:38 mongi so it's not a stretch but we see clearly that tan duke is
+1:07:45 tango so you know let's uh fall back to you know let's keep surfing the wave in this document
+1:07:53 in this fine print when we talk about this damn duke and tango Sign in
+1:08:08 um now the
+1:08:20 how the presta john and his people may battle with genghis khan right now the story goes that when professor
+1:08:29 john knew that genghis khan was coming against him with all his people he went against him with all his people and they went so far that they came to
+1:08:38 the plane of tang tan dukes so this is why it's so important because this is the place of the war that popped off
+1:08:46 the war that popped off my with preston john and gang's car so
+1:08:53 you know when they put it way over here they just don't want you to know that it happened all right here in
+1:09:02 north america man you know what i'm saying tan duke is tangu
+1:09:12 tangu is an indian superior
+1:09:23 he went against him with all his people and they went so far that they came to the plane of tanduk and there they made camp 20 miles distance from that of
+1:09:31 genghis khan and both sides rested so that they could be fresh and ready on the day of battle in this
+1:09:39 way as you've heard these two enormous armies were on this plane of tan duke or tangu
+1:09:47 and one day genghis khan and his astronomers brought before him both christians and sarah's sins and he commanded them to
+1:09:54 tell him who would win the battle between him and the president john the astrologers performed their art the sarasotas able
+1:10:03 but the christians showed it to him frankly they placed before him a stick and split it
+1:10:11 through the middle lengthwise then place one half over there and the other over here and the other half over there
+1:10:19 no one was touching them then they put the name genghis khan on one half of the plank and on the
+1:10:25 other half that of preston john and they said the gang is caught sir now look at these two pieces of wood and see
+1:10:33 that this one has your name on it and the other one that's the name of the preston when we have made our enchantment whichever one of the pieces
+1:10:40 of wood ends up above the other will win the battle so they trying to get whatever edge they can get genghis khan said that he was very happy
+1:10:49 to see this and told the astrologers to show him as soon as possible and so the christian astrologers took up their salty
+1:10:56 red certain songs and made their enchantments in chapman sin then the piece of wood
+1:11:04 that had the name gang is kind on it without anyone touching it touched the other and rose above that of presta john now
+1:11:13 okay this is just letting you know how serious this war is between gage khan and the preston king david you know what
+1:11:21 i mean now let's get even more specific into tango and these people
+
+## Chapter 9: Tangu and the Silk Road (1:11:28)
+1:11:28 who are this tribe tangu also known as the western she
+1:11:36 and this is what we said before whoa when did we hear this she term before
+1:11:42 this ex-i term she or she uh a sovereign state centered on what are
+1:11:49 now the western chinese provinces of gansu
+1:12:02 is actually the name of a people not a place but this confusion on marco polo's part comes to permeate
+1:12:10 permeate many of the early modern sources in later attempts to unravel preston john's origin Sign in
+1:12:19 they just gave us all the drop and i don't even know if they know that they gave us all the drive but now we've connected tangu
+1:12:25 as a place first of all with you right because we're just talking
+1:12:33 tango right okay okay
+1:12:42 and second of all we're connected with the people that they call the western shia people
+1:12:53 where do we hear this she turned before my nugget because this is getting good
+1:13:00 well we gotta talk about the western she people right that are the tangu people do we have any
+1:13:09 other validation on this tangu wikipedia let's get it so the western shia or the shi shia
+1:13:18 that's why you got him as she and shia also known as the tango empire
+1:13:27 and known as the me tan goose and tibetans whoa
+1:13:37 so is this why we have tangu india superior and there should be tibet
+1:13:46 right here over monkey but they chose not to put to bed on this map but on the roosh map
+1:13:54 when we look at the same area with the tan goop right so we got tangu
+1:14:02 monkey and yeah so what does this have to do with
+1:14:11 tibet and tangu and you my naga your history you know what i'm saying this is
+1:14:18 your area this is your this is shameless land my noggin right so the shia has to do everything
+1:14:25 with the land of shin if you're talking the tangos and the tibetans
+1:14:33 so they're saying the shia was a tangu ruled empire in the dynasty and dynasty of china which one which
+1:14:42 existed from 10 38 to 12 27 right before genghis khan rolled up on president john in 1202
+1:14:50 then you got kublai and you got monkey popping off yeah i'm saying or monkey let's get it and what are now the northwestern chinese
+1:14:58 provinces of ningxia gansu eastern ghingai and shanxi
+1:15:05 north eastern shenzhen and southwestern enter mongolia actually popping off so
+1:15:13 the shia occupied the area around the hexi corridor stretch of the silk road whoa whoa whoa so we put it
+1:15:22 together they said the most important trade rule in north china central asia
+1:15:31 their extensive stance among the other empires of lao song and gen was attributed to their effective military organizations
+1:15:40 that integrated calvary chariots archery shields artillery they had all the drop
+1:15:49 they made significant achievement significant achievements in literature art music so it's not just some
+1:15:56 warriors popping off doing war things they were artists musicians they were
+1:16:04 you know writers they had literature in architecture which was characterized as shining and
+1:16:13 sparkling architecture man like what cities of go
+1:16:19 [Music]
+1:16:25 the real japan cities of gold i mean so this is letting you know where the silk road is man
+1:16:34 silk road ain't over there man sheba had the spices they popping off the silk road
+1:16:42 where's tango so these people they said were near this Sign in
+1:16:49 silk road situation i mean man what if this is the silk road yeah i'm sad this is why they don't want us to pop
+1:16:58 off knowing nothing about greenland today i mean what they say about tango and the silk road
+1:17:10 the western she occupied the area
+1:17:17 around this hexi corridor which is a stretch of the silk road so
+1:17:24 this tango is around this stretch of silk road
+1:17:32 that was very important this is a gansu corridor they say
+1:17:44 important historic region located in modern western consul yeah yeah yeah yeah i'm saying i'm sure we got a lot of drop in there
+1:17:54 so that means the silk road you know this is the area that they occupied so knowing where they're at and where was the silk road man
+1:18:05 we got to put it together it's right in our face bone though this much i do know because we just talked in the western
+1:18:13 she and they had b for genghis khan yeah i mean what it say
+1:18:25 so the full title of the sheet as named by their own state reconstructed so the name by their own
+1:18:35 state which god is thinking about these all max just right quick because they said the almax called themselves the she
+1:18:44 and now you hear that these she or these tengu you know is their own name right their own flow
+1:18:52 so this shia let's get to the almond the all men left the real history ww
+1:19:00 let's get right to it the allman called themselves the shee my nagging i mean damn we just
+1:19:07 brought the tango in with the place and then brought it in with the people
+1:19:12 [Music]
+1:19:16 you did american people like the american omics or the american
+1:19:23 tango or the american western she
+1:19:31 or the shi shia right what do these almonds have to do with the chinese they are the chinese they're
+1:19:40 the original khans did the originals just like you what does it say
+1:19:48 yeah these noggins had architecture architecture man
+1:19:55 that was characterized as shining and sparkling music
+1:20:03 art literature right military all the drive the full title of the shia western shia
+1:20:11 as named by their own state reconstructed as yeah man you tell me what that word is
+1:20:18 which word by word denotes white hi hmm
+1:20:28 white right like that aztec or ass land that people of whitening so we're just talking pure
+1:20:36 like pure land like cathay high like lofty like udall right
+1:20:44 kingdom great like mongol like more right or you know summer kingdom the
+1:20:53 corresponding chinese name white high great shia state that's what they're really calling them the white
+1:21:02 high grade sheer state was also used we're just talking about the shear right
+1:21:13 i mean because the almond called themselves the the same name they use when they were
+1:21:22 in china but i can't come home man and then we say where's china you see this map of the ptolemis Sign in
+1:21:30 gospel guskavi 1548 with la china right here near mexico then we got the atlantic journey monthly
+1:21:38 set day about 10 days away journey from mexico to the mainland of just china or this cafe and then we see these maps which
+1:21:47 got the cat they drop all over all up to the temple are popping up to the templar popping all the way
+1:21:57 sometimes we get a little gifty around here but we surfed away man my busy man my busy
+
+## Chapter 10: The Crusades and prophecy (1:22:05)
+1:22:05 let's get that cafe mat back oh yeah man hey is this
+1:22:13 you gotta have fun with this man it's so much to you know consider you know what i'm saying
+1:22:20 so much to dig on you know sometimes you gotta get a little bit memey
+1:22:29 gotta get mimi yeah man so somewhere between florida and the mainland and china should be an island
+1:22:38 of capangu which is japan the original this is cafe all right this is china
+1:22:47 so this is the great khan in china ride by wood florida
+1:22:54 so where's the silk road where's tango let's go
+1:23:02 where's china yeah okay okay okay okay
+1:23:12 okay boss ain't nothing to see here boss not in america right i mean we're just talking to civilizations of
+1:23:19 america and the fact that the all men caught themselves the she or she she because that's the same name
+1:23:28 they used when they were in china on man
+1:23:36 come on man can't make this up man so they are the sheep they are the sheep
+1:23:44 they are the western that got rolled up on by genghis khan talking about the kingdom of the great
+1:23:51 shia of the white and lofty and suggested the name refers to a peak in the hellen helen
+1:23:59 mountains named the white and lofty mother the region was known to the tangus as
+1:24:09 menja ninja into the tibetans as menya another name the tan ghouls used for their state was
+1:24:18 kiwi which means the state of ten thousand secrets
+1:24:27 western shia or shishi is the state's chinese name western refers to its location west of
+1:24:35 the lao lyo and jin dynasties as well as the song
+1:24:42 so i think these are all you know tribes that were you know tribed up with the shia pointing to the shia dynasty is a historical name for the region that
+1:24:51 originated from the 5th century shia state the name tango is derived from the alt
+1:25:00 tag form first found in or con inscription stated 735 which is transcribed in chinese
+1:25:10 or all right tangu is used a common name for certain tribes in the
+1:25:19 um gansu region into the 19th century the tangots called themselves minab
+1:25:28 transcribed in chinese as menya or maya okay
+1:25:36 the tangos originally came from tibet menage where is tibet
+1:25:45 it appears that according to this rules map to bet ain't where you think it should be man
+1:25:54 tibet hey where you think it should be Sign in
+1:26:03 cause it's right by monkey monkey yeah right by tango
+1:26:13 so keep all this in mind as we read in this she history that what the tangos originally came from tibet
+1:26:20 ginkai according to chinese records which called them the dongxing
+1:26:30 the tanku were descended from western kiang people and describe the steeps around kiang
+1:26:38 lake and the mountains to itself the kang was a name given to various
+1:26:49 groups of people at china different periods of ancient china the king people are generally thought to have been
+1:26:57 tibeto birming origin though there are other theories oh man we gotta get into this
+1:27:05 kang situation man i know this is deep man hold up i just gotta click on it man
+1:27:14 you never looked at these canes before it seems like king king
+1:27:21 okay so they're part of the ancient cave
+1:27:42 yeah they got a bunch of different origins of these words you know to ride to go by wagon to ride off
+1:27:49 to hunt from the cherry chariot turf all right
+1:28:04 so the kang tribe expanded eastward enjoying the hong i'm just belly flopping we gotta dig on these eyes i mean same way that we put together the
+1:28:13 indigenous tribes of america you could put together this mongol history and it's going to surf the wave parallel monogamy because it's the same
+1:28:22 people these are the indigenous kinds of america you can't be popping off with your indian tribe and not connect with
+1:28:29 this mongol history man because this is filling in all the gaps between the indigenous americas the hebrew israelites
+1:28:37 and these mongol khans you put all three together and bangla bang my you see yourself clearly
+1:28:45 man we're gonna get back to these kegs man but you know it's gonna connect some of these try this tribe up this man
+1:28:54 the kangs then you got the tanks oh man oh man okay okay okay let's go
+1:29:03 we just talking the which means we're just talking the we talking you
+1:29:12 because the all men call themselves the she bang okay
+1:29:25 back to preston john the legend of the source we're just getting receipts so in the fine print it says tangu also known as western sovereign nation
+1:29:34 sovereign state centered on what is now the western chinese province is a god su time gu is actually the name of a people
+1:29:43 not a place not a place
+1:29:50 okay let's back it up again right around here i just want to look at a couple of things before we
+1:29:58 start connecting this monkey flow and get into these romances you know just surfed away we out of here let's go
+1:30:06 we outta here
+1:30:08 [Music]
+1:30:09 let's go man
+1:30:28 why not why not let's go the fifth crusade took place between 1217 and 1221 and two theaters the holy
+1:30:36 land and egypt belief in president john here had an important impact on world history being partly responsible for the
+1:30:44 failure of the crusade as a whole so they blaming the president because they say oh he didn't help us he didn't help us
+1:30:51 against the muslims yeah they needed his help to fight against Sign in
+1:30:58 the more right they said if anyone could help it's this nagane goose who's over here slaying all
+1:31:07 these persians and sultans and all this situation all this king david history that we're here
+1:31:14 and then that blends into the genghis khan history because genghis khan stole the title of david stole the title of
+1:31:21 presta john and stole the title of the car so by the time you're in 12 20 12 30
+1:31:29 you're talking genghis but before that before you know 1202 when you're talking president you're talking to president
+1:31:36 and this is how you differentiate monogamy between those who are carrying this title so you don't have to look at something in the 1300s and be like oh
+1:31:44 man this president john i ain't feeling what he was on that's not the real president that's the president in the genghis line you got to stick with the
+1:31:52 president the david line and i'm talking to david's monarch believing president john here had an
+1:32:00 important impact on world history man these crusades popped off because of president john they're looking for the
+1:32:08 president for 500 years man they're looking for you
+1:32:17 in the for condo we good
+1:32:30 so they were trying to destroy islam forever man they thought the president was gonna help them they're gonna meet up with the president
+1:32:38 jerusalem this they took to me that the president john was coming from the east
+1:32:46 to help them win the crusade the holy roman and prophetic ii was believed to be the king from the west he too never arrived so their
+1:32:54 prophecy was all wrong all back the leaders of the crusade waited for six six months for president john to arrive and wrote letters
+1:33:02 to the major political figures of the time in europe including pope honorees the iii informing them that president john was on his way
+1:33:11 but when nothing eventuated the crusaders made their offense southward towards cairo in 12
+1:33:19 21 and they're thoroughly repulsed by the muslims so these muslims
+1:33:26 repulsed these christians right the day in waiting for president john was pivotal first it allowed the muslims
+1:33:33 to regroup and defeat an invasion in the north from the sultanate of rome in modern turkey
+1:33:40 second and most importantly the delay allowed to change from dry season to monsoon season although it rains a little in egypt the nile flow varies
+1:33:49 greatly between the seasons burgeoning in summer contrary to european rivers which virgin
+1:33:56 in winter for the fifth crusade marching southward in july 12 21 this meant that previously dry crossings were not
+1:34:05 flooded the muslim armies exploited this fact cornered the crusaders between two waterhole watercourses and decimated
+1:34:13 them thus presta john was a part of the a theology ideology for the failure of the
+1:34:22 fifth crusade blame the president blame the press everybody want to blame the president
+1:34:29 it's hard to be depressed because you know when it's all good they'll say yeah
+1:34:39 yeah but you know uh you know this was supposed to happen you know you you depressed when it goes all
+1:34:46 bad they say man how was you depressed man if the roads were reversed i would be running things much better
+1:34:54 than you preston i'm gonna blame the press it seems like they always want to blame the president man Sign in
+1:35:04 i guess it's a recurring theme in the tribe tribe
+
+## Chapter 11: King David's genealogy (1:35:12)
+1:35:12 god oh yeah
+1:35:23 looking over here before i get into this monkey man i just every time i surf this wave i always
+1:35:30 find some super cray cray man for us to apply in the investigation
+1:35:48 and look how they describe this this david in this letter in 1221 the relation
+1:35:56 they die davey first version all right so this is you know all popping off
+1:36:03 at the same time frame dodging all this hijack it says the aforementioned king david
+1:36:11 may god protect him whom god protects is the youngest of his brothers his father king israel
+1:36:19 may god spare his soul had six sons and he was the youngest of them all with the death of his father his firstborn
+1:36:26 brothers succeeded him and this king just like his father king israel and his father so
+1:36:34 you read about all the israel the first israeli seconds and all this stuff in the forbidden histories of america these israels end up being the total tax
+1:36:43 connected with sylvanas to texas also known as solomon the builder so when you see king israel just know that there's multiple king israels that
+1:36:52 end up connecting with the toltec line in america so you can't be no indigenous naga today and then say that
+1:37:00 oh this israel flow this flow is just some white man that that they brought over here nah this was
+1:37:08 already here this kid's a corolla flow he was one of the israels manager this code they were keeping the shabbat they were keeping the frequency they were
+1:37:16 keeping is already here no matter what title tango shia business and that these are israelites
+1:37:25 so you can't be indigenous without connecting with the kingdom of israel in america which means you must connect with darwin
+1:37:34 but first you got to connect with the gold exodus 20 goddess enco
+1:37:43 so just like his father king israel and his grandfathers and great-grandfathers were subject to the great king of the
+1:37:50 persians who was called the khan khanna which means in our language king of king of kings and his
+1:37:59 land was from kasar khasgar kashgar of tubalis gom
+1:38:07 bala sakum which is beyond the river which is called in the persian language of the river gian
+1:38:15 hey out to the temple i mean these giants you know i mean are we just talking about the the river of the presta job
+1:38:23 but they spelled john with a g right the aforementioned king of the persians called together his astrologers and
+1:38:31 asked them to predict the future and tell him what was going to happen with his death don't it sound like the script
+1:38:41 these kings of persian babylon trying to get their oracles to tell them about these signs and these visions right
+1:38:49 these dreams as it was their custom they took a virgin boy and having cut off both his arms that collected his blood in the face so
+1:38:57 they took a virgin board cut off his arms collected his blood in the vase and implored him to foretell the future
+1:39:07 damn that boy before he had died foretold everything to them
+1:39:14 so this virgin voice told him everything as he was dying with no arms man Sign in
+1:39:22 indeed he said that a certain king david by name a very noble man would
+1:39:28 make the kingdom of persians his subject this is going to start sounding familiar real quick
+1:39:37 going to sound like the new test when they're searching for oh baby jesus right because he was supposed to be you know
+1:39:45 the one to supplant you know this uh this ruler at the time so here comes david a very noble man
+1:39:54 he's going to make the persians his subject the afros said the king of the persians questioned them about this if they knew of any such king
+1:40:01 in those provinces who was called david and they said no one was called by such a name however king israel had a very small son
+1:40:10 who was called david who is of no importance they said but the aforementioned king said to his
+1:40:19 astrologers let us send word to his brother so that he may send him to us and in this way
+1:40:27 let us kill him and we will free ourselves from his name so the hijack ben wanted to free themselves
+1:40:35 from the name of david david ain't just something in your biblical scripture it's something in the
+1:40:41 reality of america in the 1200s eleven hundreds and before that it's the reality that
+1:40:49 this name changed the course of the world manager king of kings con of cons
+1:40:56 hosea 3 search for awa and king david why to read about it let's go you talking about
+1:41:05 the king of india right that he should send him his brother because he wished to do service to him and honorably advanced
+1:41:13 and truly when david's brother heard mentioning this along with a certain of his devotees in whom he had great confidence he sent his brother
+1:41:22 to the king of the persians unaware of his vicious plan and while the boy was coming to the king of persians the king greatly rejoiced at his arrival the boy
+1:41:30 kissed the ground before him and saluted him most devotely the boy was very beautiful darwin was very beautiful and when the
+1:41:39 king saw him he immediately immediately felt pity for him the two wives of that king were present there
+1:41:47 one of whom was the daughter of king john the paternal aunt of david's father king
+1:41:55 israel the other was a daughter of king from whom he had his son who was called philip
+1:42:03 do you not fear god they asked him the boy came to you under your faith and is under your protection and he touches
+1:42:10 your carpet with his feet and you want him to be handed over to death for nothing
+1:42:20 and his wives greatly reproached him for this for one was a christian woman named the paternal honor of that father of
+1:42:27 david and the other was an unbeliever so the king felt shame in his heart and considered what he should do
+1:42:35 finally with divine permission you know kind of sounds like mo shaikh when the king or the pharaoh was trying
+1:42:43 to kill all these hebrew boys and yet you know his wife you know his woman
+1:42:50 saved him right petition for him right say we just found this boy he's a
+1:42:57 blessing let him be a son into us right without delay the boy rolled off with his men
+1:43:06 and god stirring him on he rode for 40 leagues by day and night speeding up
+1:43:13 his return by changing his horses often and after this the king scribes and astrologers came to him
+1:43:20 and reproached him that he did wrongly because he allowed the boy Sign in
+1:43:36 all right let's get it from his because he allowed the boy to return then the king was immediately sorry for what he had done
+1:43:45 and he sent the horseman after him to apprehend him so he let him go then he felt sorry about it you know so he
+1:43:52 but not sorry in a good way he's like oh man what did i do i should have just killed him so he sent his people after him but they didn't find him for indeed he had
+1:44:00 escaped by divine will and at length he came to his brother's land three years later his brother died truly
+1:44:07 everyone from the kingdom gathered before him elected him the boy to be their king because he seemed handsome distinguished and bold and with divine
+1:44:17 strength at the first good omen they promoted him to his rank following the custom of his predecessors then they
+1:44:25 anointed him as king finally they bound to him as wife the daughter of the king of dama
+1:44:34 and he made such a great effort that he brought together a greatest abundance of people which certainly no one can count
+1:44:42 and he rode through the land of konkana the king of persians the aforementioned konkani king of the persians came to opposing with a great
+1:44:50 multitude and they fought each other then by divine will and with the help of a living a life-giving cross
+1:44:59 are we talking about a towel that has some type of technologies king david prevailed and subdued him
+1:45:09 and the greatest part of his people was the greatest part of his people was killed except those who cleansed themselves with the bath of baptism oh
+1:45:18 man well we're talking about presta john with the fountain baptism is a little different
+1:45:27 than you might think when it comes to christianity see when it comes to the fountain of
+1:45:34 youth according to this the root.com you know they were in the fountain of youth
+1:45:42 when they talk baptism i mean whoever drinks three times without having eaten will have no illness for 30 years and
+1:45:50 when he is drunk he will feel as if he has eaten the finest meat and spices for his food of hawaii's grace a person that bathes
+1:45:58 in this fountain or is baptized in this fountain whether he be of a hundred or a thousand will regain the age of 32.
+1:46:07 so baptism back then or bathing in the fountain of water brought you back to the age of 32
+1:46:15 know that we were born and blessed by root in the womb of our mother 562 years ago
+1:46:27 we were born and blessed in the womb of our mother 562 years ago
+1:46:34 and they asking us where's preston john for 500 years 11 45
+1:46:41 to 16 45 and since then we have bathed or been baptized in the water
+1:46:50 six times yeah by this miracle this water is
+1:46:57 miracle right they think miracle they think jesus the miracle is already here man
+1:47:06 right and someone has to lead you to this water because they were 562 years old and
+1:47:14 going strong europe's difficulty of making contact with preston john was of no moment for
+1:47:22 he was immortal europe had difficulty making contact with this immortal miraculous
+1:47:31 priest king king david prevailed subdued him and the
+1:47:40 greater part of his people was killed except those who bathed or cleansed themselves in the water
+1:47:47 indeed the aphro said konkana king of persia was captured bound with golden Sign in
+1:47:53 shackles and led captive on a chariot in the land of king david
+1:48:03 but the aphro said king david subdued to himself that man's entire land which is called the kingdom
+1:48:13 of the king of kings of the saracens and i ask you what does a saracen look
+1:48:21 like what does the sarasota look like huh
+1:48:29 and why is this a saracens hey
+1:48:37 a saracens head we just talking about the rules
+1:48:44 right so who's the sarah said right the papa bull says to
+1:48:50 subjugate all services president legend and his sources is talking about these
+1:48:59 sarah sands that are what king of kings of the saracens we're just talking king david
+1:49:11 king of kings of the saracens in this land there are 64 great cities of which it's called you know they got
+1:49:18 all these names man okay
+1:49:34 oh there's a lot of scallop scallager technology dropping this as well that i
+1:49:42 kind of stumbled on i never seen before
+1:49:56 it's getting real real around here but it's getting real real hold up man this is
+1:50:04 let's talk about this red rose knight man they tried to hijack in this story and i'm not gonna get the whole thing but
+1:50:13 i'll belly fly with you i mean we're talking richard right richard johnson the most pleasant history of tom and
+1:50:21 lincoln he's going to lead us right where we need to be into these romances into this
+1:50:28 monkey situation let's go the present excerpt derives from an early 17th century english prose authorian
+
+## Chapter 12: Arthurian romances (1:50:36)
+1:50:36 romance again what is a romance love to the temple are entomology
+1:50:43 romance a story written or recited in a verse telling of the adventures of a
+1:50:53 knight or hero etc right before they went into it being
+1:51:00 about love we're just talking about these romance right
+1:51:07 are we talking about remini hebrew khan of khans
+1:51:16 you talking about love story well that came later in the 1660s love affair
+1:51:24 that came later but the romani are we talking about the pomegranate
+1:51:32 pomegranates you know for those that are surfing the way the hebrew word of the day redmond is pomegranate connected with
+1:51:40 the promised land but who's connected with the promised land a knight a hero
+1:51:47 they made it about king arthur right joffrey of monmouth created an authorian history and genealogy that was false
+1:51:56 so that he gives all the truth behind king david into this fictional character king arthur and they
+1:52:04 call it a thorian romances but these are king david stories camelot is kalelus and sir lancelot
+1:52:12 is lancelin yeah yeah told y'all man i mean
+1:52:22 israel the third went south to the toltec lands of mexico his grandson my care and merrick who is mexico
+1:52:30 of the told tech was the grandfather of tapouzi who is israel the seventh who is the priest of kitsukohu2 Sign in
+1:52:40 who left cholula for rhoda we're talking arizona
+1:52:47 and a thousand a d he rejoined the remnant of the rodents
+1:52:54 who led east he led east and then back to europe and some of the latin jewish rodents or hebrew rodons
+1:53:04 settled in northwest spain whereas trained warriors they were welcome in the fight to preserve the freedom of
+1:53:12 the northwest of northwest spain from the muslims so again they were trying to get the prestigious
+1:53:18 right to fight in these wars against these muslims and these christians from these you know holy uh
+1:53:27 roman situations you know they it was like you had three tears you had these christian folks and then you had
+1:53:35 the muslim folk and then you had the hebrew right the hebrew rules where you're getting all this latin jewish jewish jewish
+1:53:42 you know press the flow that's the reality that's the real spirit you know i mean this muslim flow and christian flow is
+1:53:50 spinning out of this king david history mainly you know say spinning out of the
+1:53:57 reality of the american history the toltec history which are the israels
+1:54:06 manager which are the swan knights and we just said what's a romance it's a story about
+1:54:14 a knight or a hero like a swan knight and who would be the hero
+1:54:23 so venus told texas solomon the building or nehemiah depending on you know which
+1:54:33 part of story you're picking up on the barbers the hebrew word of the day swan right swan knights he had a fleet
+1:54:43 of trading vessels solomon did solomon the building fleet of trading vests was known as the ships of solomon or the
+1:54:51 swan boats ships are shaped like giant swans with its cell like the wings of a
+1:54:59 beautiful gliding white swan
+1:55:10 we're talking lancelot we're talking lancelin rodriguez said it was tapazin's great grandson top as his son was lane calvo
+1:55:19 who is lancelot i mean lancelin of camelot i mean kalei luz which means
+1:55:26 what promised land or pure land like cathay like kara katai rodrigo el city
+1:55:33 and his father diego ladies who is jacob married into the david exo-lark family
+1:55:41 in spain barcelona menage and then lance a lot sister is shamina
+1:55:50 of kaleilas whoa yeah okay okay
+1:55:58 okay so this richard johnson letter 1607 the present exit derives
+1:56:07 from early 17th century english prose all thorium romance its author richard jefferson all the little known in the
+1:56:15 21st century was a contemporary of shakespeare who was extremely popular so this is a very important drop
+1:56:24 although the present book has not focused on fictional texts
+1:56:31 the inclusion of one example is used to demonstrate preston john's role right man we're talking a lot
+1:56:40 let's go man let's go so this red rose night what happened with this night at the court preston
+1:56:48 john and how the red rose knight slew a dragon with three tongues and kept a
+1:56:54 golden tree in the same country with other attempts that happen so this story you know i
+1:57:02 mean you know just get right to it they're in this palace having high towers
+1:57:13 and it said it's standing in the air like greek pyramids all right to which he's supposed to be the palace
+1:57:21 of some great potential therefore calling sir lance a lot or like we just got Sign in
+1:57:30 oh yeah yeah we're getting right into the romance's man sir lancelot or who
+1:57:38 sir lanceland of kalelus monaka this is the real spill popping off
+1:57:47 sir lancelot with two other knights unto him he requested them to go up from the city and to inquire the country and who
+1:57:55 was the governor thereof for which thing they promised to do so arming themselves
+1:58:03 they went up into the city where they were presented unto president john
+1:58:11 now this is in the 1600s and whoever at this point is calling themselves the president i mean but
+1:58:18 the story continues and you know ends up being you know some competition for the prester's
+1:58:27 daughter you know whoever could slay the dragon which you know is hijacked it's a 1600 preston not 1200 presto
+1:58:36 if you're talking about slaying a dragon and not riding a dragon because in the present john letter he got infinite thousands of dragons and
+1:58:45 caverns full of dragons and dragons are popping off dragons are at the banquets dragons are at the weddings
+1:58:52 and now suddenly you slaying dragons man come on man hi j
+1:59:00 city the interesting part is this gold tree man this is what i like right here all right so but among all other devices
+1:59:09 he told the english knight of a tree of gold which now grew in his realm and yearly brought forth
+1:59:16 golden fruit but he could not enjoy the benefit thereof by reason of a cruel dragon that continually kept it
+1:59:26 so the dragon's so cruel because he won't let him have the golden fruit for the conquest of which golden tree he had many times silently proclaim throughout
+1:59:35 the part of the world that if any knight does attempt to conquer it my good fortune bring the adventure to an end
+1:59:43 he should have in reward there of his daughter the fair and galatora in marriage to which many knights
+1:59:51 reserted as well as 14 countries as his own nation but none so proved so fortunate to accomplish the wish
+2:00:00 conquest but lost their lives in the same adventure that for i fully believe if all the nights in the world were similar
+2:00:07 together yet they were all unsufficient to overcome that terrible dragon so just keep in mind when they talk about
+2:00:15 this golden fruit scenario yeah i'm saying because it kind of you know leaked this
+2:00:23 connection in and a few other sources man so again we're just talking about the tree of gold
+2:00:34 and this golden fruit all right so keep this in mind this golden fruit
+2:00:41 uh and tree of gold and this connection with this presser john and his cruel dragon that kept it to himself right he didn't want
+2:00:50 to give up the gold so so this golden fruit man this you know belly flopping to one of our
+2:00:57 favorite books of all time legend or lost tribe and promised lance by ronald sanders everything's all this
+
+## Chapter 13: The Golden Tree legend (2:01:07)
+2:01:07 stuff's in the gray drop library a after the record keeper aqua tybanza
+2:01:14 golden fruit right golden fruit the catalan map presents the essential
+2:01:21 imagery and lore of this tradition page 15 scope or baked 14 shallot
+2:01:31 all right the wall is depicted as well as alexander himself
+2:01:38 satan gog and magog who are identified here as tartars now all right well
+2:01:46 that would connect with this gang is kind flow but it says this antichrist Sign in
+2:01:53 but there are peculiarities in the presentation for one thing the iconography is as elsewhere on the map rather free
+2:02:02 of explicitly christian symbols so it's hard to talk anti antichrist without really a strong connection with
+2:02:11 christianity so if you're not talking antichrist in terms of christianity
+2:02:17 what's the anti-christ if christ just means anointed
+2:02:26 whose anointed anointed of the greeks anointed of the romans i mean you know who's
+2:02:35 anointed are we talking about anti anointing anti zeus my naka anti jupiter
+2:02:43 monogamous goat but there are peculiarities in this presentation for one thing the iconography is elsewhere on the map
+2:02:50 rather free of explicitly christian symbols for another there's an odd serenity about it all
+2:02:57 with nothing of the terror normally to be found in christian versions of apocalypse and antichrist so
+2:03:06 this antichrist isn't so terrible for some reason there's no christian symbology around it you know
+2:03:14 they're just talking about the catalan map and this imagery and lore about this catalan map you know what i'm saying and
+2:03:22 this king that's on it that seems to be referring to an antichrist the depiction of antichrist is
+2:03:30 essentially startling in what is the largest and most elaborate scene on the map we see a benevolent
+2:03:39 king a benevolent medieval monarch in the three-pointed crown who is the only king by the way who is standing
+2:03:47 on the whole map and get this man because it's supposed to be the antichrist but he doesn't have the same terror
+2:03:56 in christianity you know associated with christianity with nothing of the terror normally to be found in christian visions of
+2:04:04 apocalypse and antichrist this anti-crisis especially startling
+2:04:12 because he's a benevolent he's a good king you know he's a positive guy he's a positive monarch
+2:04:20 with a three-pointed crown but he's still the anti there christ which is what is startling to these people
+2:04:28 that if this guy is good then the christ must be bad the anointed that is being referred to
+2:04:36 must be negative if this good king is being presented the only king by the way
+2:04:43 who is standing holding out two branches of a golden
+2:04:50 fruit towards his followers now where will we be able to connect a
+2:04:57 golden fruit from a golden tree or did they just give us the drop and press the giant legend and his
+2:05:04 sources of golden tree with golden fruit when the dragon is guarding this golden tree
+2:05:12 right holding out two branches so this good king who's seems to be an antichrist but he's not
+2:05:20 terrible he's holding two branches of a golden fruit towards his people
+2:05:27 nobles clergy peasants virgils whatever that is i who are gathered around him in various
+2:05:36 postures of obesity they are surrounded by trees flowers and more golden
+2:05:44 fruit all suggesting a domain of abundance and tranquility but how could he be
+2:05:51 the antichrist and they say how can this man be anything but a savior so he seems to be the more savior
+2:05:59 character not this christ nah he seems to be the one that is
+2:06:06 actually giving to his people and bringing his people abundance not this jc there is nothing of the
+2:06:13 traditional imagery of jesus about on the contrary the inscription below this scene reads antichrist
+2:06:22 so he can't be no savior according to christianity because he's being labeled on this catalan map as an antichrist Sign in
+2:06:31 but what does it mean to anti-whose christ and ty who's anointed he will be rared at corazon and the
+2:06:40 galilee and when he is 30 years old he would begin to preach in jerusalem and contrary to all truth he would say
+2:06:49 he is jesus christ son of the living god whoa
+2:06:57 so they're giving you the story that the hijack used
+2:07:04 literally as the story of jc because he's the only one saying he's
+2:07:13 son of the living god and you know he's here to you know rebuild this you know what i mean so this story
+2:07:20 it's almost like jc is the antichrist he's the only one that fits this bill
+2:07:29 he's only one that's when he's 30 years old he began to preach in jerusalem i mean this is the christ story but he's the antichrist
+2:07:37 this don't make no sense this don't make no sense the second mention of jc on the catalan map there
+2:07:45 then is in context that hardly seems christian at all the language is ambiguous ambiguous only
+2:07:52 the words contrary to our truth suggests criticism of the antichrist but even these lose much of their bite in
+2:08:00 the light of their jewish authorship perhaps as a conscious ruse or out of the provincial delusion
+2:08:09 the man who is to rebuild the temple of jerusalem will have to make some assertions contrary to truth
+2:08:16 in order to be allowed to proceed but what pious jew of the 14th century will hold against him
+2:08:23 this means of achieving such an end get this drive man so
+2:08:32 how could it be anything but a savior right or should we say a mashiach
+2:08:45 yeah we gotta dig on this catalyst map some more man but pay attention to the golden fruit man you know because he's holding
+2:08:54 out two branches of a golden fruit towards his followers and then they're surrounded by trees
+2:09:01 flowers and more of the golden fruit and what are they kicking here with this dragon this tree
+2:09:09 of gold by reason of this cruel dragon continually kept it the conquest of the golden tree
+2:09:18 so he wants this golden tree that has this golden fruit that this dragon
+2:09:28 is protected you know they say he's a cruel dragon how dare you dragon you know keep this
+2:09:34 golden fruit away from us man this tree of gold which grew in his rim
+2:09:42 yearly brought forth golden fruit a nugget so this preston has a tree of gold
+2:09:51 that bears fourth golden fruit that's protected by a dragon that's all you need to know
+2:09:58 golden fruit golden tree protected by draka
+2:10:07 and this so-called antichrist was really a benevolent monarch and a three-pointed crown only king standing
+2:10:14 holds two branches of a golden fruit towards his followers and they're surrounded by trees flower and more flowers and more the golden
+2:10:23 fruit all suggesting a domain of abundance and tranquility how can this be anything but a mashiach
+2:10:32 bringing that golden fruit bringing that water to the tribe tribe
+
+## Chapter 14: Ten Tribes and nomads (2:10:38)
+2:10:38 we're just talking about the president even in the 1600s monaka they had these
+2:10:47 kinds of stories and it gets so much deeper and got so much more in this book i can't wait to get back into it but we're Sign in
+2:10:54 going gonna make a real sincere uh you know headed towards our dismount right here so yeah we know we're just talking about
+2:11:03 the press we're just talking about the president let's get back in that lost drives before we get on our romance flow
+2:11:16 let's get it over to some of the juicy stuff that we love digging on and
+2:11:24 i just want to remind you you know part of the building blocks this document right here was definitely part of the building blocks in our
+2:11:31 investigation uh cleared up a lot you know of the illusion real quick you know um
+2:11:40 first you're thinking man is this a myth you know this is mythology and they're bringing so many facts that connect so much you know i'm saying that you know for
+2:11:49 sure that you're surfing a serious serious wave right here and this just made us take it more serious you know what i'm saying
+2:11:57 hey how tall my noggins that ben surfing this wave man from the tip tip top with a nugget because really in real time it's all
+2:12:06 happening and this we know for sure
+2:12:26 um i'm just belly flopping right now and what followers at first is a what follows at
+2:12:33 first is a veritable description of the heavens a series of brief biographies from adam noah
+2:12:41 moshe yeah they're collecting a lot of docs man a lot of documents
+2:12:48 i want to get back even further though
+2:12:55 [Music]
+2:12:59 they say columbus had a copy of address and you know address was one of his favorite books you know that he really
+2:13:06 leaned on to you know clarify some of his so-called prophecy as he says
+2:13:18 but you know they keep going into the second address
+2:13:27 we gonna pick it up right here man you know just for old times sake
+2:13:45 just for old times say my knife surfing away
+2:14:01 now we just mentioned this gian river and you know it's through out there is it the presta john river got me thinking about what
+2:14:08 rudolph sanders had mentioned the john river we'll pick it up from here for a couple pages and you know get on to some great drive for
+2:14:15 the dismount where then is this remarkable country
+2:14:22 i'm on 27 of the pdf promised lands lost tribes and promised land
+2:14:28 our magnificence rights press to john dominates the three india's extends to
+2:14:35 farther india where the body of saint thomas and the apostle the apostle rests
+2:14:44 it reaches through the desert towards the place of the rising sun and continues through the valleys of
+2:14:53 deserted babylon close to the tower of babel suddenly the vague immensity takes on a biblical
+2:15:02 10 so you're looking for president john you're connected to three indies the three india's you know what i'm
+2:15:10 saying and suddenly you start getting real biblical this is deep in when john informs us that his territories comprise the pisan
+2:15:20 paisa which is one of the four rivers that rise up out of the terrestrial paradise according to the second chapter of Sign in
+2:15:27 genesis furthermore like the land of avila around which the biblical python flows john's country contains gold
+2:15:36 like the golden fruit the onyx it also flows with milk and honey a hint that the location of this rim is
+2:15:45 provided by genesis 2 13 which tells us that another of the four rivers of eden the gun they spelled gian
+2:15:54 before right with the g-e-o-n we said could be john now they give us a
+2:16:01 g-i-a-n like jihad quote compassed or compassed the whole land of ethiopia or we're just talking
+2:16:09 about cenia john tells us that this his place is in susa the ancient capital
+2:16:17 of persia but this also implied proximity to ethiopia and the vague geographical imagination
+2:16:25 the vague geographical imagination of europe as the countries pass the continental
+2:16:33 rim of
+2:16:45 the continental rim of the president letter clearly somewhat south of the original tartar centers of the legend was to be
+2:16:53 increasingly identified as ethiopia the zarastro like character that's why we've been digging off sir
+2:17:01 raster before zara's through sarah sarah structures or something like that
+2:17:08 well they say zarastro or zara streustra this character who thus begins to emerge
+2:17:17 can be perceived as deeply bound in the imagery and mythology of the ancient east so is president john the original's a
+2:17:26 raster you know i mean flo in some ways he is another version of the noble non-european
+2:17:34 so this ain't no you know so-called caucasian they're trying to make a clear distinction whose western counterpart we have come
+2:17:43 upon in the fortune islands but there are significant differences unlike the fortunate islander this sophisticated oriental
+2:17:52 knows both the value of money and the necessities of war the western idea was founded in the classical simplicity
+2:17:59 and closeness to a fresh and fertile nature whereas this oriental one reposes in a natural environment
+2:18:07 that is harsh and forbidding and old and that yields of minerals and miracles more readily than vegetation
+2:18:15 the way of life and vision for the west was essentially democratic thus or this eastern one is the best of all
+2:18:23 possible monarchies the fortunate islands beckoned to pioneers presta john's domains to pilgrims and
+2:18:31 saints while the quote noble savage sings of a future far from the clutter
+2:18:38 of decadent civilizations our noble ethiopian makes a last plea for the treasures both men
+2:18:45 material and spiritual that may still be found among the rubble of a sacred past he represents a kind of
+2:18:53 archaeological rediscovery a digging up of hellenistic christian origins in the east
+2:19:00 you're in the far east man about to prove it to which western europeans have finally been drawn in the age of the crusades
+2:19:09 the president legend thus emerges as a christian counterpart to those visions
+2:19:16 of a long foreign ancient east that we have glimpsed among muslims and jews on the iberian peninsula
+2:19:24 indeed it represents insertion for europe in general that tolerant spirit represented above all by medieval spain
+2:19:33 and acceptance of that east in some of its cultural and racial complexity
+2:19:39 what's it got to do erase monogamy in fact the president letter may and at
+2:19:46 least in part have jewish roots really this might be a hebrew thing let's go in the desert that separates the mountains
+2:19:54 from the sandy sea the writer tells us an underground river or river Sign in
+2:20:01 turns into a large river in which an abundance of precious stones is to be found quote beyond this river
+2:20:09 he goes on are ten tribes of jews who though they are they pretend to have
+2:20:16 their own king or nevertheless our servants and tributaries so if president king david is the king of
+2:20:24 you da then yeah he's saying that the other 10 tribes are acting like he's not the king of
+2:20:32 israel and just the king of judah you know they're acting like they got their own king they're making their own kings right is
+2:20:41 that biblical let's go nothing more is said on the subject in the original version of the letter but it is noteworthy
+2:20:49 that in the embroidered versions produced by later generations this passage is among the ones that underwent
+2:20:56 the greatest amplification so they done did some changes to this passage then there's some changes
+2:21:05 to this naga you know i'm saying who's representing right here about this san manon river and these other tribes that pretend to
+2:21:14 have their own king in an english version of 1507 so this came later for example
+2:21:21 the weak kings of the above passage became a great king of israel whom president john concedes
+2:21:31 to be twice as strong as i am so the later version of the letter instead
+2:21:39 of these kings being you know tributary unto the president they are now these the great king of
+2:21:47 israel you know i mean and now preston is saying that they're twice as strong as him so they are emasculating president they're
+2:21:55 weakening him in this 1507 whereas before ah nah
+2:22:02 nah nah before he's talking about what they pretend to have their own king nevertheless there
+2:22:10 are our servants and tributaries later wrong you know oh he's saying they're twice as
+2:22:17 strong as him right so dies the height jack and he had under him 300 kings 4 thousand princes dukes
+2:22:26 earl's barons night squires without number without number and here he seems to have become an
+2:22:33 alternate version of present time himself he's talking about the 1507 flow indeed it is very likely that some sort
+2:22:42 of identification between president john and the king of israel between the remote realm of the christians and the final refuge
+2:22:49 of the 10 lost tribes lies buried in the very sources of this
+2:22:57 legend the possibility seems very close to the surface in the early central asian version
+2:23:04 provided by hugh of jybala with his intimations of tartars and the king of the kaizon
+2:23:12 only a generation after bishop hugh he celebrated jewish traveler benjamin of te doula
+2:23:20 described the relationship he had heard about between four of the lost tribes
+2:23:27 and a nomadic people called the cold far which we connected previously with the dajjal
+2:23:35 in the muslim folklore or in the quran about this anti-christ flow you know but he's
+2:23:44 called this coffer situation he's called a ko far right and here we are
+2:23:51 with this ko far out to rock you know i mean to torah and they're supposed to be this desert
+2:23:58 tribe and kind of reminds me of that marco polo netflix uh series you know with this prester in the desert
+2:24:06 that's the cold frog to rock you know i'm saying they control these deserts now they got this show called dunes or do likeSign a in remake of
+2:24:14 doom which they got these desert people riding on dragons at the end of the movie right put it all together
+
+## Chapter 15: Geography and history (2:24:23)
+2:24:23 the code for out to rock eventually were not christians but their purported relationship with some of the lost tribes
+2:24:31 resembles that of president john and could have had something to do with the making of the latter's legend
+2:24:39 so this code for al tehran seem like they're the same as the kara katai
+2:24:46 under wang kong presta john kara meaning black or melanated katai meaning
+2:24:53 cathay might be the same people these are just tight toes just go far out to rock
+2:25:01 seems to remind us of the keffer culvert drop this the jaw drop this you know um
+2:25:09 you know anti whatever you know in both the two both the uh you know bible new tests you know
+2:25:17 connected with this quran flow this anti situation but the anti their anointed
+2:25:25 is our real mashiach our meshia is their anti-christ he did
+2:25:33 our mashiach is their deja in islam our mashiach our our lifted up one our anointed one
+2:25:42 is the anti their anointing you see i'm saying so don't be fooled by these christian
+2:25:50 or islam titles of dijons and anti-christ they're both pointing at king david they're both pointing at the ko for all to rock
+2:25:59 they're both pointing at the president you got to get the fine print man
+2:26:06 because that's always the greatest flow man this confused geography has ancient and honorable roots the first verse of the
+2:26:15 book of esther describes the realm of the persian king zorus whose palace was on susa and
+2:26:22 extended from india unto ethiopia and greek and roman artists there's a similar vagueness
+2:26:30 so this is vague geography about a vast region taken in by terms like quote india
+2:26:38 and ethiopia where we're seeing that clearly when we see india superior
+2:26:45 we see clearly that there's a vagueness with their genealogy or excuse me geography
+2:26:54 and we know that india or china i mean all these are titles and we see it right over here with us before it's over there with them
+2:27:03 so it's like they took a snapshot and recreated their world retitled everything over there to appear that it's
+2:27:12 the actual old world or promised land situation that's why tara's son today ain't tara sanchez
+2:27:20 back in the day china today ain't the same persia is not the same india is not the same ethiopia is not
+2:27:28 the same in japan my naga is not the same we're talking kapong goo
+2:27:36 kaka let's get it man for the dismount man for the dismount
+2:27:53 so we got a similar vagueness when it comes to ethiopia a similar vagueness when it comes to india
+2:28:00 indian ethiopia the latter even in its narrowest sense comprising a much larger area than present-day
+2:28:06 ethiopia so the og ethiopia the og abyssinian is much larger than the present-day abyssinian ethiopia
+2:28:15 beginning just south of the first cataract of the now and about his relationship with the better known persia in the apocalypse of saint thomas the
+2:28:24 apostle moves easily between persia and quote india starting roughly with the fifth century Sign in
+2:28:32 apocryphal writer sudo abdis who described the exploits of apostle thomas bartholomew and matthew and each
+2:28:41 of the three indians this later concept became a standard one in the middle ages one of the three
+2:28:48 indians face quote ethiopia so that would be africa today quote ethiopia right so they're telling you where the three
+2:28:57 indians are one is facing that ethiopia right according to pseudo-abdias the second
+2:29:06 faced persia and the third occupied the ends of the earth
+2:29:12 what did they just find you at my noggin copper-colored races found here by the european you were found in the ends of
+2:29:20 the earth in the further east india orient
+2:29:28 that's why they're telling us that there ain't no north america that this is cathay that this is monkey
+2:29:37 right next to florida oh man yeah
+2:29:45 this is what they saying right so one faced
+2:29:53 africa one face persia and the other occupied the ends of the earth between the ocean and the rim of
+2:30:02 darkness that's you that's where they finding us the third became especially fruitful for
+2:30:08 the geographical imagination uh they call it america today right the region of untold islands khan in which
+2:30:17 the plural term india's etymological etymologically is one and
+2:30:24 the same as indies so they say you're in the indies west indies
+2:30:31 these indies the talking nds came to rest once and for all there also were less mysterious
+2:30:40 more valid definitions of the three india's among medieval geographers but for most europeans even learned
+2:30:48 europeans the term covered a vast and distant region of dark-skinned
+2:30:54 people so if you're in an india it's an area of dark skinned people if
+2:31:02 you're in ethiopia it's a vast vague area distant air distant region
+2:31:10 of dark-skinned people culminating in a countless array of islands
+2:31:17 in one direction and in ethiopia the biblical cush in the other so we talk three india's monogamy we
+2:31:26 talk india superior this is not play play
+2:31:34 that they found you right here copper color cons foul here
+2:31:41 dark skinned people right yeah man yeah man
+2:31:51 at some point you're gonna have to get off your own play play america
+2:32:03 yeah america some point you're gonna have to get off your own play play
+2:32:16 if they're saying it's the region of these dark skinned people and the color of copper you know is that you know i'm saying
+2:32:24 red ruddy rich deep brown copper you know what i mean and you know that these copper-colored cards
+2:32:34 these natives that these are these ethiopians that these are these abyssinians these
+2:32:42 are these indians of the same india superior because where's north america
+2:32:51 does it exist right does it exist but not does
+2:32:58 north america exist i'm just surfing away
+2:33:10 we just surfing the wave impressive 72.
+2:33:14 [Music] Sign in
+2:33:25 [Music]
+2:33:47 wow
+2:33:48 [Music]
+2:34:14 foreign
+2:34:19 [Music]
+2:34:25 [Music]
+2:34:28 [Applause]
+2:34:28 [Music]
+2:34:30 [Applause]
+2:34:31 [Music]
+2:34:32 [Applause]
+2:34:34 so if kapong gu is supposed to be right here
+2:34:42 between florida and the mainland right this little gap you know if you're looking on these maps like
+2:34:49 this it should be you know this would be the area barbados and all that and then kapongo
+2:34:56 would be right in his pocket right here you gotta ask yourself where did it go
+2:35:04 that they called it japan
+2:35:06 [Music]
+2:35:08 and is it still right here kapong the original japan
+2:35:23 and when they talk about the legends of zappongu and this ancient connection with this name
+2:35:30 of japan and they called it wawa some call it walk walk you know what i'm saying the land of gold
+2:35:39 [Music]
+2:35:41 where did it go right you see mongi here you see the same map
+2:35:49 [Music]
+2:35:52 except they're not showing you florida on this side but on this map you see the same thing
+2:35:59 but you see florida here's florida greenland you know the whole flow cafe
+2:36:06 so you gotta choose up you gotta surf the wave my noggin
+2:36:14 legend of japan he said they found tremendous quantities
+2:36:22 of gold the king's palace is roofed with pure gold all this gold the legend of wakwa
+2:36:30 land of gold gold pan and rivers in japan and they got their whole flow around
+2:36:38 this thing i'll leave this link again for you
+2:36:43 [Music]
+2:36:47 they want to talk about how japan produced 255 tons of gold and i'm just asking like they're getting
+2:36:53 these numbers but which japan man which japan
+2:37:01 the one by florida huh let's go
+
+## Chapter 16: Mangu Khan's reign (2:37:10)
+2:37:10 yeah man we're just talking in the stories and their stories
+2:37:27 name for old king renowned for wise
+2:37:36 counsel oh he's a nestorian christian oh he's an
+2:37:43 old king renowned for wise let's dig on this monkey man this monkey
+2:37:52 is where you sitting on his mind gee or monkey this monkey is also mangu
+2:38:07 [Music]
+2:38:24 also spelled m o n g k e
+2:38:28 [Music]
+2:38:31 monkey is mango khan
+2:38:38 and this is a specific mongol khan he's born 1208
+2:38:49 his brother is cool blind if his brother is cool blind who's his
+2:39:00 papa well his grand papa is genghis
+2:39:08 he's the heir of the mongol empire so this monkey also spelled mangu
+2:39:17 and we see all the we see it on all our maps as the mong gui right
+2:39:25 spell m-a-n-g-i this is monkey
+2:39:32 on the roosh map again
+2:39:41 m-a-n-g-i right next to tibet but now we know something now we're starting to get the story
+2:39:50 while we see these names monkey
+2:39:58 also spelled mongoo but he died 12 59 swedish one grandson of genghis khan and elected
+2:40:06 great khan 1251 last man who held this title to be based in the capital caracorum in central mongolia under his rule
+2:40:16 the city achieved an unprecedented splendor in the mongol empire continued to expand in a rapid race territory became so large and diverse
+2:40:25 that monkey was the last great khan capable of exerting real authority over the mongol
+2:40:32 conquest monkey himself had won famed during
+2:40:40 batu's western expansion and distinguished himself in the field so is this battle son batu khan which
+2:40:49 became the vatican vatica in the west monkeys armies led by his
+2:40:57 brother hugh lego launching an attack on iran
+2:41:04 crush the last resistance there we're talking persia so where's the real persian the mongols in advance on iraq
+2:41:13 taking the capital baghdad in 1258 from there they moved to syria 12 59
+2:41:20 damascus and aleppo like i said we've got to get on the molecular codexes then reach the
+2:41:28 shores of the mediterranean sea in the east monkeys armies under the
+2:41:37 command of his older brother the famous cool black outflanked the chinese in the south and captured the thai kingdom of
+2:41:47 province in china then they brought much of the present-day vietnam under their susan suzeranty or authority
+2:41:55 meanwhile the main mongol forces began to advance against china proper 1257 monkey took personal charge of his
+2:42:03 armies within china disease ravished his flanks and monkey died in the field Sign in
+2:42:11 he was succeeded by his brother kublai who competed completed the conquest of china strict man monkey tried to
+2:42:19 preserve the the old mongol way he his contemporaries judge him to be a
+2:42:26 benevolent ruler all right so monkey or monkey
+2:42:35 was saying was a good guy you know he was a benevolent leader
+2:42:41 [Music]
+2:42:47 and on these maps like i said he's popping up all over the place but at least you know it gives us
+2:42:56 you know something to go off of something to connect and to continue to recon further
+2:43:03 this manga is also mongoo or mango monkey monkey huh
+2:43:12 that's what they're getting the monkey drop huh all right all right and again on our maps
+2:43:23 like the rush map it's spelled m-a-n-g-i instead of m-o-n-k
+2:43:31 c-k-e and it's right here so they're saying it's the last
+2:43:39 great khan holding down central mongolia well where's the real central mongolia
+2:43:46 and does north america exist man i mean we're still talking to western shia except these are genghis khan's foe
+2:43:55 right because the she went to war gang is caught in it genghis khan
+2:44:02 rolled up on the sheet
+2:44:14 let's get to these wars
+2:44:36 hmm yeah they got some so much connectivity in the mongol flow
+2:44:43 where the nagas to surf the way
+2:45:04 oh yeah they talking about the katan you talking about the karakatai his katan or these katana people or also
+2:45:13 the cafe people which are the same people now you can see the key words and you
+2:45:20 can dig on it man you can keep digging let's talk gangs
+2:45:26 [Music]
+2:45:28 seventeen-year-old kung yoi succeeded his father emperor renzon
+2:45:35 of the western shia as emperor posthumously emperor wanzong western she little besides the
+2:45:43 rise of temujin right tim eugene is genghis khan
+2:45:51 so little besides the rise of genghis and his conflict with western xi is known about the huang's arms reign
+2:45:59 1203 this is one year after they say genghis khan went to war with president john targrel
+2:46:07 was defeated by tim jean or you know so they're putting it at 1203. tal grew is
+2:46:15 wanka khan of the carius he was the blood brother of the mongol chief yes
+2:46:24 served as an important early patron in ali to just agree son chimajin later known as genghis khan
+2:46:32 so what they don't know is that the prestige and genghis used to you know be side by side
+2:46:41 david basically adopted genghis into his tribe genghis wanted more
+2:46:48 you know i'm saying you know tends to happen you know what i'm saying uh you give a nag a little bit
+2:46:56 i'm not gonna want that much more you know what i'm saying it's just the curse that's what within the naga that you want Sign in to covet
+2:47:05 more and covet more presto john was giving him life genghis could have played his position genghis could have got that water
+2:47:13 instead he wanted to be the kind right he wanted to be the guy he was looking at preston like you know
+2:47:21 what man i could do a better job than than than the president king david himself
+2:47:27 who was bred to do what he do who flows in the water he's flown in genghis he wanted all that
+2:47:36 this is the conflict they're talking about the conflict between tam eugene
+2:47:45 and the president himself popping off in real time so the monkey flow you know it's
+2:47:53 directly correlated with the ganges flow and the ganges flow directly went against the western she
+2:48:01 who are the almighty flow and the all men called themselves the she the same name that they used when they
+2:48:10 were in china but then you gotta ask you gotta ask the famous question for the dismount man you know
+2:48:18 who is china you know we had our
+2:48:25 owaspy up the other day yeah i mean it's very important correlation that they're bringing in with this chin
+2:48:33 and we always get pieces of it for you you know what i'm saying let's get a piece right here you know surfing the wave in china
+2:48:40 because china just like tan goo it's not just a place name it is a
+2:48:47 person tangu is a person china
+2:48:56 is a person now they say he's a person that's living
+2:49:02 at the same time as moshe you say he's a person who's delivering
+2:49:12 his people so who's china
+2:49:21 this is out that a waspy flow and you know we're gonna start trickling this back in with foundation you know foundation that we're getting
+2:49:29 from our flow so all right let's just pick it up here man it's gonna be the best dismount of all time man
+
+## Chapter 17: History of China (2:49:38)
+2:49:38 now it says history of china they spelled t-s-h-c-h-i-n
+2:49:45 apostrophe e china of j feth founder of china
+2:49:55 now you know you're gonna have to dodge your own hijack just like with mo sock just like moses
+2:50:03 just like most son where josephus you know tries to hide him into the lineage
+2:50:10 into the genealogy of jpeg good to be doing the same thing with this china flow
+2:50:17 let's get a couple stanzas here says these are the generations of seven antecedents of china
+2:50:26 the chosen of the great spirit or mars otherwise in fondness in olayah
+2:50:44 [Music]
+2:50:47 with their own flow now he began as showy or tish to shook lee begin to she to shine
+2:50:57 low or shine alone who began who began china
+2:51:03 gifted in suis and sarges of six generations okay it sounds biblical right
+2:51:12 of these so young and also were prophets Sign in
+2:51:19 of what they called jehovah or or moths of course dodger hijacked so
+2:51:26 we're finding the connection really between this china flow and the moses flow in a sense you know what i'm saying like
+2:51:33 according to the glossary and this osp they lived at the same time and there's also somebody named capelia
+2:51:41 which you got to do though of these are so so young and our soul were prophets
+2:51:48 and our show was a seer but the six generations could hear the voice and they walked up right
+2:51:57 keeping the code right keeping the commandments of a wah as revealed in the zoroastrian
+2:52:06 zara through stream law so dodging all the hijack they're keeping the call the lawgivers
+2:52:14 you know they're walking upright i show it was basket maker after the manner of a man the man
+2:52:21 zarathustra and china his son so our show was a basket man basket
+2:52:31 maker after the manner of the manzara through so raster
+2:52:39 in china his son was the fourth birth of our shows was the fourth birth of our show's wife
+2:52:47 song like moses china was okay i didn't even see this coming man
+2:52:56 [Music]
+2:52:58 of copper color right he's copper colored khan just like moshe
+2:53:07 and very large but his hair was red like a fox like red fox huh
+2:53:14 and he was bashful and few in a few words so he they're comparing them to moshe
+2:53:33 said i have had other sons my words are wise and true china was unlike any child born in the world for boy
+2:53:42 child or girl chad or physician could tell which but rather to the boy kind was he
+2:53:50 the angel of jehovah or hawaii came to me before the birth and said the child shall be called china
+2:53:58 signifying no sex as it is written among the and the ancients is sued
+2:54:05 having no earthly desires so no sex didn't mean that they were transgendered by by the you know just meant that
+2:54:13 he didn't have those type of earthly desires you know it's back to that chastity flow that we're digging on the
+2:54:20 nights you know i mean and you know these uh therian stories of these chase nights and all this stuff so
+2:54:28 they're copying the story of these issues which is where they get jesus and act like this jesus character is
+2:54:36 the only isu or these original isu which had to do with these prophets that came without these earthly
+2:54:45 desires for he shall restore the chosen people
+2:54:54 hmm
+2:54:58 [Music]
+2:55:02 the restoration where if i told the physicians before
+2:55:09 the birth but they would not believe nevertheless by command of awa i sent 4-7 physicians to witness the
+2:55:17 birth lest it be said afterwards the surgeons have dealt wrongly with the child
+2:55:24 at his birth yeah you know i'm just bringing you to the water and a little more at a time you
+2:55:33 know connected with this china flow verse 18 for four years this great wisdom remained on him
+2:55:41 so he had all this great wisdom this great learning verse 17 and there came before him men of great learning philosophers Sign in to try him in his knowledge
+2:55:51 just like jesus the child right but they all went away confounded as if they were fools
+2:55:58 come on man more phantoms more duplications neither was it possible to ask him a question he could not answer correctly
+2:56:06 whether it was to read a tablet or to reveal the size and build of the temple he never saw
+2:56:15 or the sickness of a man who was far away for all things were to him as an open book for four years this great wisdom
+2:56:22 remained on him and his fame spread from east to west from the north to the south no man knew how far
+2:56:30 when he was asked how far he could see in here he said over all my land
+2:56:38 china's i could see everything i could hear everything and he marked with his finger saying on this tablet
+2:56:47 china land
+2:56:48 [Music]
+2:56:49 thus was the country named china which it bears to this day
+2:57:01 where's china this is the great khan of china cafe
+2:57:10 just like moses he's copper color he's copper color who's the copper color khan
+2:57:17 what's the romance about a night a hero
+2:57:25 or is the romance my naga about you copper color
+2:57:33 con the true america
+2:57:46 oh yeah oh yeah the moto g okay
+2:57:55 we just talking structure all we've been doing my noggins building
+2:58:02 so all you can do is walk in and you know continue the flow continue the mission
+2:58:10 get in where you fit it you know what i'm saying if it's structured we need then instruct you and
+2:58:18 by nature because you're natural right you're the native
+2:58:27 yeah man you cannot correct a scorner you cannot
+2:58:34 you know try to communicate with a scoffer
+2:58:40 [Music]
+2:58:42 it just leads to hate
+2:58:44 [Music]
+2:58:45 which leads to temporary situations becoming permanent problems
+2:58:57 us being you know some type of uh byword that's temporary because the copper
+2:59:05 color cons that were found here not brought here to america the copper races found here are the
+2:59:13 moshe mashika tribes are the china chinese
+2:59:21 knowing clearly that he's copper color like moses chyna was
+2:59:29 copper colored
+2:59:30 [Music]
+2:59:33 with it with red hair i guess he's the red ruddy copper colored naga too right just like the preston Sign in
+2:59:42 [Music]
+2:59:45 just like the prestige
+2:59:48 [Music]
+2:59:53 you don't switch up man it don't change up man the copper color is
+3:00:00 the copper color car already here right
+3:00:09 just like the preston this is the true copper color
+3:00:17 oh yeah preston hey man what a beautiful investigation
+3:00:25 to connect to the water of the priests king
+3:00:28 [Music]
+3:00:30 of the real china zorrasta and copper color motion
+3:00:38 [Music]
+
+## Chapter 18: Barbary wars (3:00:45)
+3:00:45 barbar hebrew word of the day
+3:00:48 [Music]
+3:00:50 who's the swan the barber is the swan
+3:01:00 [Music]
+3:01:03 when you see clearly that the bar bar is the swan then you know that this suanai business is very serious
+3:01:11 and these barbary treaties are very serious and they'll make it seem like the barber is about something in africa
+3:01:21 and the barbarians and all that other stuff but they're getting it from the hebrew word swan
+3:01:30 they're getting it in connection with these swans my niagara these swan knights
+3:01:39 that are the barber these this fleet of ships right
+3:01:46 the ships of solomon that are the swan boats and the hebrew word of the day
+3:01:55 is one barber
+3:01:58 [Music]
+3:02:00 connected to all these wars shikamaga wars and right before the dakum say war you got the barber war right
+3:02:10 the war with the swan the war with the swan night my knock
+3:02:17 [Music]
+3:02:19 or just solomon in there you know die we in there
+3:02:27 we just talking
+3:02:29 [Music]
+3:02:30 when we talked to kum say we're talking one of the greatest priest kings ever
+3:02:39 there's only one tecumseh does only ever be you know one
+3:02:48 pure water frequency like this that knew what the code is that knew how to communicate it and stood for
+3:02:58 [Music]
+3:02:59 this particular Sign in
+3:03:00 [Music]
+3:03:01 union this unity in cold with hawaii the true swans the true dracons
+3:03:10 [Music]
+3:03:18 [Music]
+3:03:19 and for you
+3:03:21 [Music]
+3:03:22 you are the swan knight and there's only one of you they try to make the barbary wars all about africa right
+3:03:33 many of the practice which practice state supported piracy in order to exact tribute from weaker atlantic powers this
+3:03:41 is history.state.gov for the dismount morocco
+3:03:50 was an independent kingdom algiers tunis tripoli oh the loose
+3:03:57 allegiance to the ottoman turks which are the moors my all this is more all this is more and more
+3:04:04 the barbary states in northern africa more and more which became barbarians right
+3:04:12 the united states fought two separate wars with tripoli 1801 1805 algiers
+3:04:19 you know all this until they made their treaty with the morocco sultan
+3:04:35 1775 dave muhammad of algiers declared war on the united states so this is all happening
+3:04:43 1775 this is well into the chicago wars
+3:04:51 so you're telling me all this has happened while at the same time you know i'm saying um
+3:04:59 they're supposed to be in africa fighting but they're over here fighting the craziest bloodiest wars they ever seen
+3:05:07 all these major wars is popping here but we supposed to believe that yeah they're ignoring all that and they're fighting their moorish war
+3:05:15 in africa right or is this north west a mexican ah
+3:05:25 and is it all going down right here all the real spill of it all with this barbary war business
+3:05:34 they make it seem like it's just about the you know confederacy going down with the algier and the tripoli and all that
+3:05:42 [Music]
+3:05:44 it says many european states commissioned privateers to attack each other shipping another and also uh participated in transatlantic slave
+3:05:53 trade yeah they're enslaving hebrews they're all working together the two major european powers great britain and france found an expedient to
+3:06:02 encourage barbary state's policy and pay tribute to them as it has allowed their merchant shipping and increased share of
+3:06:11 mediterranean trade and barbary leaders chose not to challenge the superior british or french navies prior to independence
+3:06:18 american colonists had enjoyed the protection of the british navy however once the united states declared independence
+3:06:27 british diplomats were quick to inform inform the barbary states that u.s ships
+3:06:34 were open to attack so during this you know chicago situation and
+3:06:41 you know them declaring the 1776 independence you know they're getting free from black
+3:06:48 royalty and they lost some of their black protection and they had to regain it through another treat you know pay Sign in
+3:06:56 attention 1785 you got mohammed of algeria he declared war against united states he captured
+3:07:03 several american ships the financially troubled confederation government of the united states right
+3:07:11 that's what they were called back then because they were paying tribute to the moors my nagging
+3:07:18 for helping them set up because it was a more and more war manager
+3:07:25 unable to raise a navy so this united states had no navy they were unable to raise a navy this is recent history
+3:07:34 they had all big and bad today but a couple hundred years ago that's why everybody's laughing today y'all they had no navy
+3:07:42 the morris had to get y'all set up you had to do these treaties right they were unable to raise a navy that
+3:07:49 would protect the u.s ships in contrast to the dispute without jairus u.s negotiations with morocco went well
+3:07:56 so algiers they were having beef with but morocco they were cool with i mean go
+3:08:03 figure right moroccan sultan city muhammad had seized the u.s merchant ship in 1784 after the united states had ignored
+3:08:12 diplomatic overtures however mohammed ultimately followed a pilot policy of peaceful trade in united states
+3:08:20 successfully concluded a treaty with morocco in 1786.
+3:08:28 [Music]
+3:08:31 however congress was still unable to raise the funds to satisfy the day of algeria
+3:08:38 they still couldn't pay their dues man they had no navy they couldn't pay their dues and they just did a brand new treaty in
+3:08:46 1786 on the head bone of dragon canoe and the sheikah magura and tecumseh and
+3:08:55 all of you ibaru and the swan knights anaki it's all happening this ain't
+3:09:02 about no north africa situation this is about an american situation
+3:09:11 we ain't full know more about where this is happening what's going on that you fighting for the promised land
+3:09:19 [Music]
+
+## Chapter 19: Arthurian literature (3:09:23)
+3:09:23 i mean this history is cray-cray when you bring it all into perspective
+3:09:29 [Music]
+3:09:30 and i'll leave this link so you can get all the drug you know finally they got a little navy and they you know start trying to push up on
+3:09:38 people the barbary states although they did not capture any more u.s ships began to resume
+3:09:45 raids in the mediterranean despite despite punitive british bombardments did not end their practices into the
+3:09:53 french conquest of algeria in 1830
+3:09:57 [Music]
+3:10:00 yeah the us navy greatly increased in size after the war of 1812.
+3:10:11 how could they increase in size after the war of 1812 whose war was it anyway
+3:10:21 manager you talking to come say right
+3:10:26 [Music]
+3:10:27 this is the last stand of the israelites car and after this they increase
+3:10:35 they got all this splendor they got all these ships their navy's intact they're popping off Sign in
+3:10:42 this was a turning point where we made our last stand and not everybody stood with tacom say
+3:10:51 so if you're popping off your black indian tribe and i'm asking you where were you when we needed you i'm pointing
+3:10:58 to this point in history my nagging when to come say didn't have all the tribes fighting the hijack
+3:11:07 he had to fight against his own people who sided with these
+3:11:13 treaties such as the choctaw monogamy the kunsan had to fight against the
+3:11:22 choctaw the choctaw were fighting against the creek against the seminal and against the shikamaga
+3:11:30 [Music]
+3:11:31 because they wanted to be on the other side of the and more war and that's just one example you want to be a black indian tribe
+3:11:39 today you better pay atonement for your people because without their support
+3:11:48 it all went to the hijack and you see us fighting every sense you see us fighting every
+3:11:56 sense and we're going to get on these philippines that we started touching on it you know by now that we're just talking about you banana wars is you
+3:12:05 and world war ii is you vietnam and my naga that's youtube but it all starts right here and you
+3:12:14 know really picks up right here starts starts way earlier than that we're talking 1200s we're talking 12th century
+3:12:22 [Music]
+3:12:30 this is what's going on we talk barbar
+3:12:33 [Music]
+3:12:35 quest of the dragon and bird clan great link i'll leave for the dismount apocalypse swan knight and the crusades turning a bit more to esoteric matters
+3:12:43 the legend of the swan knight it has been mentioned was included in the gianna genealogy of the famous leader of the first crusade joffrey of
+3:12:52 boiled bullion william retiree around the year 1170 was the first to mention this connection
+3:12:59 we pass over initially the fable of the swan although many people regarded as a fact that from it he had his origin
+3:13:08 because this story seems destitute of truth from this quote we can surmise that the story of godfrey's descent from the swan
+3:13:17 night was already current and that there were many people who took it quite serious although william of
+3:13:25 tyree was not one of them the latter who was archbishop of tyree was raised in
+3:13:31 jerusalem when that city was co-ruled by melissa the daughter of godfrey of
+3:13:38 bullion's cousin baldwin ii the legend legendary crusader history
+3:13:47 known as the crusade cycle beginning shortly after william retiree wrote the statement above appeared to have been composed by those believers
+3:13:56 in the swan night story whether fictional or at least partly based in true the suanet origin of
+3:14:05 godfrey de boulion can be shown to have links with the millennial thought that pervaded europe
+3:14:13 and the period leading up to the first crew saying and yeah they popped off the crusades looking for the preston
+3:14:22 i said they're looking for the preston right now this is the man they looking for for 500
+3:14:31 years we're talking swan nights we're talking arrows which means we've got to be talking Sign in
+3:14:39 romance's love to the templar for the dismount man i mean i mean i i've been you know
+3:14:48 really looking forward to you know digging on you know so much of this connection with these romances as we got before
+3:14:56 you know what i mean i mean when you look at this uh wolfram vine etching box of thorian poem
+3:15:04 the thorium history is the david history is the press to flow put into a fabled form
+3:15:13 they talk about this fairies fees he is half brother participles the story's hero right we're talking romance
+3:15:22 he is the child of their father god moretz first marriage to the moorish queen bella kane let's go they just throw it in your
+3:15:31 facebook right you talking about nagas this moorish queen and equals his brother in nightly ability because his
+3:15:39 father was white and his mother black pharisee fairfield's skin consists of black and white patches all come on man
+3:15:48 come on man his appearance is compared to that of a magpie or a parchment with writing on it though
+3:15:55 he is considered very very handsome man while serving the baruch of baldock french knight gul maru
+3:16:03 defends bella kane queen of the heathen nation of zaza ma from her enemies the two marrying she soon becomes
+3:16:11 pregnant with fair fees but the king will not allow her husband to participate in tournaments so he leaves one night
+3:16:18 and travels to spain to seek nightly combat in secret before he can go back he
+3:16:27 learns that his brother the king of anjal has died leaving him to inherit the kingdom returning to europe he
+3:16:35 marries her lloyd of wales and she bears him parsival
+3:16:42 he dies soon after a result of dark magic used against him in a joust against or outside of baghdad
+3:16:51 and is acknowledged as the finest night of his time and of course they start bringing this in to the holy grail right
+3:17:00 they identify themselves and after realizing they are brothers they embrace and go so parsival you know realize he's
+3:17:09 brothers with his fair fees right now he's with the huge saracen army and what do we say a saracens
+3:17:17 head is looking like my nugget right again you're talking copper color cods right in your face
+3:17:25 they say sarah's saying they say the lost tribes of israel saracens
+3:17:33 [Music]
+3:17:34 i mean i can't make this stuff up we talking romances come we talking romance is gone
+3:17:42 so he's leading this large saracen army right he got this moorish mother right all right
+3:17:50 while there the grail servant country arrives to take participle to the grail castle and participle invites pharisees and joy
+3:17:58 in particular heals the fisher king at the forties and becomes the new grail king all right
+3:18:05 so it's all about the holy grail and we got before it at the grill it's not just a cup it is a function
+3:18:13 you know the function is the presta the pressure is the function and the grail is the function is the precedent it is revealed
+3:18:22 that fair fees cannot see the holy grail because he is not a christian are we just talking about being in cold
+3:18:30 as a hebrew he agrees to be baptized or we're talking fountain of you
+3:18:37 and as soon as he is renounced renounces his heathen god jupiter he can see the crowd so who's the heathen god
+3:18:46 jupiter who's the heathen god today jesus who is us
+3:18:53 zeus who is zeus jupiter who's the heathen guy jupiter have they denounced jupiter have
+3:19:02 they denounced zeus no they just put him in christianity right but now that he renounces this heathen he
+3:19:10 keep he's ktc he got to drop his idols so he can see the grail Sign in
+3:19:21 fair fees and his new wife returned to his lands in the east reponse
+3:19:28 his wife gives birth to press to jai and they preach christianity at home so king david's preaching christ okay
+3:19:37 god come on dodge just know that president john is all up in
+3:19:43 all up in the romances man and they keep putting them in different characters and
+3:19:51 they keep changing you know participle is the grandson of the press participles the son of the press they throw it all over the place but they're letting you
+3:19:59 know that it's all about the holy grail renouncing your heathen gods
+3:20:07 and it's all about the preston man when you talk participle
+3:20:15 [Music]
+3:20:26 oh yeah oh yeah oh yeah let's see if i can get this link back up
+3:20:29 [Music]
+3:20:34 here we go here we go
+3:20:38 [Music]
+3:20:41 you might pick it up right here right here in the thick of things in this parseval the legend of the holy grail
+3:20:49 oh yeah you know which has a lot of dropping it connects things from the japan flow to
+3:20:57 the egypt flow you know what i mean to the ibaru flow the legend of the holy grail
+3:21:04 you see these uh contents
+3:21:09 [Music]
+3:21:11 for the diss man hey hi for enjoying a nice i mean refreshing
+3:21:20 dip in the fountain dip in the water and presta john 72 you know digging on the monkey the
+3:21:28 monkeys the lost tribes the promised land china the delivery the barbary wars man
+3:21:36 you know digging on you know a little bit of this raster flow which is great and of course just connecting
+3:21:45 you know everything that's already out there is ingredients for us to connect
+3:21:52 so much we've connected so far this investigation is about structure this investigation is about building
+3:22:01 oh boy oh boy what's this man this is a depiction of primitive man oh well you know this looks like yeah i'm
+3:22:09 saying and ain't you that ain't you man you know these are those uh splices and dices
+3:22:18 when you talk about parseval the holy grail the production of richard wagner's musical right so they did everything
+3:22:27 they did everything to try to get the word out about this preston they made it a musical
+3:22:33 [Music]
+3:22:37 a romance the tales of king arthur and the knights of the round tape will not only contribute at this time some of the chief ornaments of literature and art
+3:22:46 they also as i have said centuries ago formed the chief foundation of european romantic literature
+3:22:54 so this press the giant flow now that you know it's the original of the arthurian flow it's the original
+3:23:02 the foundation is the chief foundation of europe's literature before then were numerous classics and
+3:23:09 pseudo-classic romances but these were exotics and not not native products of western europe Sign in
+3:23:18 they're exotic because they're american the great legend of beowulf perhaps antidated them and little and so
+3:23:26 did the nimba london lied
+3:23:30 [Music]
+3:23:32 leed in his noble is primitive form uncontaminated by the later monstrosities of helen
+3:23:39 heldenbach so dear to the wagnerian heart but neither of these either then or since attained
+3:23:46 popularity or exerted the wide spread influence of the all
+3:23:54 therian tales yet arthur and lancelot and merlin and gwenevere have become household words
+3:24:02 among millions who have scarcely so much as heard as sick freaking
+3:24:09 creme de la hyde grimda i mean they just let you know that this is foundational
+3:24:17 recon i mean just to really dig you know i'm saying
+3:24:23 on what's inside of these romances right it's gonna blow your mind man when you connect
+3:24:31 these hidden gems that i know they're here within in his historia and his merlin 11 36-39 he sat down some of the round
+3:24:41 table stories though he made no mention of either tristram or lancelot who are far more important figures in the
+3:24:48 romances than arthur himself about 1155 wastes wace the norman poet a native of
+3:24:57 the island of jersey translated job freeze remember joffrey of monmouth this fake genealogy he made
+3:25:06 his historian into french verse and made some additions to it but supplied no new characters to teletristan or tristan
+3:25:16 appears to have been first put into permanent
+3:25:22 form 1160 by luke degas a minstrel of french ancestry but english by birth who live
+3:25:30 near south berry last part we'll get is this closely following these early romances came a
+3:25:39 far greater one for whom they merrily prepared the way merely prepared to weigh and who may be regarded as the chief
+3:25:48 founder of authorian literature and indeed of a whole school of british
+3:25:55 romance man and they keep talking about therian a theory and this all theory and that
+3:26:03 and for the dismal i mean what did a king and brewer have to say about this aetherian flow
+3:26:11 i'm gonna get this drop man and i'm gonna pop off and make some flapjacks for my tribe tribe i hear him
+3:26:17 popping off hey top of the soul my nagas we done did it again we keep doing it again yeah man
+3:26:25 the exact date of his writings is not known but there are good reasons for believing that he wrote his landslide in
+3:26:32 his early life between 1165 and 1170. now wasn't the president john letter also wrote at this time
+3:26:42 we're just talking about therian folklore right a little later probably 1170 to 75 map
+3:26:50 wrote his purse of all participle and the quest of the holy grail to him we must give credit of having first put
+3:26:59 lancelot participle and the holy grail into enduring literature
+3:27:05 and one with one possible exception all other writers on these those themes must be regarded
+3:27:12 as followers of him yeah okay
+3:27:15 [Music]
+3:27:18 so you got joseph of aramithia that robert wrote this robert de barine you got the history of the holy grail
+3:27:26 you know of course repeatedly percival the hero repeated thing they just keep repeating the same thing Sign in
+3:27:36 but it all popped off like they said from this joffrey of monmouth who created this fake genealogy
+3:27:44 under king arthur which was really king david you did we're just talking about the president
+3:27:52 that transformation was made by wolfram von echenbach who thus adopted the authorian
+3:28:00 legends into german literature again a thorian legends
+3:28:09 wolfram was still younger contemporary of a map and the others flourishing in the reign of emperor frederick de barbossa in the closing years of the
+3:28:17 12th century and opening part of the 13th he was an impoverished nobleman a vassal of the court of worthing
+3:28:26 all right so the more they keep talking about what is authority
+3:28:34 the more we keep you know tuning in
+
+## Chapter 20: Wisdom and conclusion (3:28:39)
+3:28:39 [Music]
+3:28:44 you know they try to implement their jc right that's the holy grail situation man but
+3:28:51 you know all this man is romantic because the holy grail has nothing to do
+3:28:58 with none of that you know narrative that they tried to pull later you know this holy grail had everything to do
+3:29:06 with this function and this function is what's being repeated what's being clarified
+3:29:13 you know through our code especially today
+3:29:17 [Music]
+3:29:19 but all they could do back then was try to put it in romantic form about this night about this hero
+3:29:27 and i would love to dig on this joseph of aramathia you already know that's going to connect so much try
+3:29:34 uh this tutorial you know i'm just being quick right here but the tutorial just like participle is going to flow when you just recon tutorial press or
+3:29:44 jump yeah i'm saying
+3:29:45 [Music]
+3:29:47 holy grail and just keep following the lead man you
+3:29:55 know what i'm saying uh we got some beautiful leads here for you to follow you see it's going to be a cake walk
+3:30:02 i mean a cake walk for us to get to presta john 100 man 100
+3:30:10 because my naga we already won and at this point this is a victory laugh for the con cons
+3:30:18 [Music]
+3:30:23 parcevale vowed to become one of author's knights and then to avenge her upon aurelius on
+3:30:31 his further way he met a knight in red armor who jeered at him and bade him carry to author a message of defiance
+3:30:39 participle delivered the message and was banteringly told by arthur that if he could go back and conquer the red knight
+3:30:49 he might have his horse and armor parcel went back found the night
+3:30:55 and slew here yeah man it gets real with these heroes
+3:31:03 he's real in these romances and so won the horse and the armor after that he spent some time as the guests
+3:31:11 and pupil of a grave a brave old night gur neman and learned from him all the arts of Sign in
+3:31:18 chivalry in time he was summoned forth to success
+3:31:28 who was beseeched in her capital bel ripard he overthrew her enemies and then he married her
+3:31:36 okay oh man you just keep seeing them
+3:31:44 mention the same thing about the grill and this whole connection you know like we keep saying
+3:31:53 it goes right back to the intro goes right back to the top of things when we talk about the authorian authorian history that
+3:32:02 joffrey amendment you know seems to be trying to you know slide up into our reality try
+3:32:10 to create a reality for us you know what i'm saying in real time and we know that it all starts
+3:32:18 it all starts with the origin the original ones it all starts with the prestas
+3:32:25 [Music]
+3:32:30 and to be
+3:32:31 [Music]
+3:32:32 in the same water walking the same footsteps man popping off side by side with the kind of cons
+3:32:41 they can't hide it no more man they can't fake it no more they can't you know create these false genealogies on the naga's headphone no more
+3:32:50 again what a keegan brewer say over here in the intro about this joffrey this joffrey of
+3:32:57 monmouth with his fake ass genealogy oh man but there was another relatively
+3:33:05 new school of british history headed by writers like joffrey of monmouth who created a false genealogy
+3:33:14 of kings through the line of a certain king author
+3:33:18 [Music]
+3:33:20 these histories were to be abhorred for their obvious falsehoods according to william it was a historian's duty
+3:33:28 williams said to prevent the spread of such fallacious nonsense being propagated by the likes of joffrey a man
+3:33:36 who had an uncontrollable passion for lying joffrey's method was suspect for in
+3:33:44 writing his history all he was doing was taking up infinite stories of british folklore adding them considerably from his own imagination
+3:33:53 and cloaking them with the honorable title of history by embellishing them with the latin tongue at the end of his
+3:34:01 lengthy reputation of joffrey in his new school of aetherian history
+3:34:09 william poses the following question is he dreaming of another world containing infinite kingdoms in which those things which he recounted earlier
+3:34:18 actually happened this is the question that we must be asked this is the question that must also be
+3:34:26 asked of the presta john legend the figure of president john priest and
+3:34:34 king ruled over a marvelous oriental empire and held a firm grip of the middle ages
+3:34:42 just like the legend of king arthur
+3:34:50 [Music]
+3:34:53 it looks like joffrey then hijacked the story of the preston into what they call
+3:35:01 romances right
+3:35:05 [Music] Sign in
+3:35:08 and now this authorian history which ain't nothing but a sham is a false genealogy of kings false
+3:35:17 genealogy of the presta false genealogy of the line of you your bloodline
+3:35:25 that he put through cake often as a romance
+3:35:30 [Music]
+3:35:32 but you cannot stop the drop and you cannot duplicate the preston
+3:35:40 this is presta jaw installment 72.
+3:35:48 loud wow we did it again
+3:35:58 [Music]
+3:36:00 shabbat up scoffers beware scorner's back back
+3:36:08 there ain't no escaping your frequency there ain't no escaping that negativity there ain't no escaping
+3:36:15 you're doubting of hawaiian downing of the cold keep on scoffing
+3:36:20 [Music]
+3:36:22 keep on scoring my nugget and let her work hit the water for surfing away with me
+3:36:32 cuz you already know my nugget we over here surfing away with you
+3:36:40 just seeing clearly that you are who they're searching for
+3:36:50 you're who they trying to track down but please know
+3:37:04 shamai arose
+3:37:07 [Music]
+3:37:08 he tried to be slick about it
+3:37:10 [Music]
+3:37:14 at the end of the day just know all the wickedness which is
+3:37:21 which your heart is privy to scoffers and scorners that you did
+3:37:29 what you did to david man what you did to the president shall return
+3:37:37 upon your own head bone
+3:37:41 [Music]
+3:37:43 david's last words man ain't nothing slide with the preston man
+3:37:52 [Music]
+3:37:55 and those scorners and those scoffers proverbs chapter nine
+3:38:03 left to our eye my a after abba
+3:38:07 [Music]
+3:38:10 yeah
+3:38:11 [Music]
+3:38:12 we got a deal wisely right wisdom has built her house
+3:38:17 [Music]
+3:38:18 and if wisdom's built her house that means she has something called Sign in
+3:38:26 you know structure which is the act of building and the minute mama is building with you
+3:38:36 remember the minute mama got you in the flow mama has built her house mama got the structure if you don't
+3:38:44 see it then it's not for you and by the time
+3:38:52 you want to scoff and score hey mama say don't try to correct
+3:38:59 don't try to reprove no wicked man
+3:39:02 [Music]
+3:39:04 you feel that wicked vibration on these you know you know i mean they
+3:41:10 hello why we gonna get there together we already over a goal and we know we got so
+3:41:18 so many beautiful endeavors man on this land to have and and many other pieces we get new land every year
+3:41:26 we're building different places and we're ripping up in real time a hot mahogany love
+3:41:33 for your continued contribution hey mahogany said what mahogany said what
+3:41:42 [Music]
+3:41:43 supporting the cause the will of the most high
+3:41:51 eric may say what it's up to us to look out for us because we one try one vibe on the same
+3:41:58 frequency living within the original code of our ancestors and dodging all hijack
+3:42:06 you know how we do it ktc forever the most high over everything allowed
+3:42:13 mho e tracy you got the drop my nagas we poppin all click the link below
+3:42:22 please help us build our fans continue our structure and keep the water flow
+--- END OF TRANSCRIPT (PARTIAL — tail pending) ---

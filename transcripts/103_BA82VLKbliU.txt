@@ -2,12 +2,1363 @@ n: 103
 title: Prester John #101 | A Queen Called KING, Tamar The Great, Lady Hana (Chana=Khan), RUSADAN of Georgia
 video_id: BA82VLKbliU
 url: https://www.youtube.com/watch?v=BA82VLKbliU
-duration_seconds: 9572
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 9571 (2:39:31)
+published: 2022-06-27
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 7795
+likes_at_capture: 410
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-12-01 03:33-03:49 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 1141 (verified by count from the saved panel PDF + verified tail read: 1116 from PDF, 25 appended from tail)
+first_segment: 0:02
+last_segment: 2:39:22
+fetched_date: 2026-12-01
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/103_BA82VLKbliU.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space. Tail (after the PDF cutoff at 2:36:17) from the live panel read in the same browser run (analysis/tails/103_tail.json), overlap-verified against the PDF.
+- This report's first-3/last are PLAIN blocks: the first segment is PDF-sourced (the panel print is the source) and was checked against the report's first-3 block; the last segment was verified against the report's tail block.
+- Report format for this batch: numbered chapter lists ("N. Title — time"), plain-line tail blocks, no separate overlap anchors; corroboration is from in-range tail segments where the PDF overlaps the tail (>=5 EXACT, or unanimous agreement where the overlap holds fewer than 5 segments -- thin-overlap rule), and from the report tail block + first-3/last check where it does not.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button was ignored for this batch per the assignment, so no CC-button reading is established — the "Show transcript" panel is the source of truth.
+- Repairs (10): Variant-C split 5:54/6:03; chapter-mangled restore ch34 'Hidden history and castles' (55:18) from 55:10 line; chapter-mangled restore ch39 'Silk Road and Constantinople' (1:03:59) from 1:03:52 line; chapter-mangled restore ch67 'Georgia-Ossetian relations' (1:52:19) from 1:52:12 line; Variant-A split 2:17:30/2:17:37; Variant-A split 2:21:36/2:21:44; heading Sign-in strip ch15; heading Sign-in strip ch22; heading Sign-in strip ch33; heading Sign-in strip ch53.
+- 'Sign in' bleed: 32 segment(s) contain the trailing "Sign in" UI token (page-chrome bleed, same class as the 2043 counted across #001–#101); flagged, NOT bulk-stripped — cleanup pass is ledger item pj-signin-bleed.
+- TAIL-REGION CHAPTER: ch92 'David Salsland government work' starts at 2:36:22 (exact Chapters-tab time from the report), beyond the PDF cutoff at 2:36:17; the heading is inserted from the report before the first segment under it (2:36:30). The heading itself is NOT PDF-corroborated.
+- TAIL-REGION CHAPTER: ch93 'Yury rebellion and deportation' starts at 2:38:04 (exact Chapters-tab time from the report), beyond the PDF cutoff at 2:36:17; the heading is inserted from the report before the first segment under it (2:38:11). The heading itself is NOT PDF-corroborated.
+- Duplicate timestamps in the PDF build (the panel shows two entries at one second; kept as separate segments): 2:49.
+- CHAPTERS: chapter times in the report are Chapters-tab-style times (auto-generated per the report); this file's times are first-segment-derived (0-30s after the report times, as elsewhere). Three chapter headings were restored from chapter-mangled lines (ch34/ch39/ch67); their times are the first segment after each heading. Four headings were cleaned of trailing 'Sign in' bleed (ch15/ch22/ch33/ch53).
+- DUPLICATE TITLE: 'David Salsland exploits' is both ch66 (1:50:39) and ch76 (2:07:38); both are in the file, compared by number.
+- DUPLICATE TIMESTAMP: 2:49 has two segments ('i know' / '[Music]'); kept as separate segments (the panel shows M:SS timestamps in the first hour, so two entries at 2:49 is a genuine duplicate, same class as #96 3:57:37).
+- DURATION: the stub said 9572s; the report player duration is 2:39:31 = 9571s, consistent with the last tail segment at 2:39:22. The report duration governs.
+- TAIL: 5 in-range segments (2:35:43-2:36:17) corroborate the tail, including the corrected 2:36:00 (see below); 25 tail segments appended after the PDF cutoff at 2:36:17.
+- TIMESTAMP CORRECTION: the report's tail line reads '2:36 casualty of the adoption...' (seconds dropped); the saved panel PDF shows 2:36:00 with identical text, so the PDF governs and the tail JSON's time is corrected to 2:36:00 (recorded in the JSON's 'corrections' field). The stub for this video was already PARTIAL (panel text to 2:36:17, from an earlier capture); this file overwrites it with the FULL transcript.
+- TAIL-REGION CHAPTERS: ch92 'David Salsland government work' (2:36:22) and ch93 'Yury rebellion and deportation' (2:38:04) start beyond the PDF cutoff at 2:36:17; the headings are inserted from the report and are NOT PDF-corroborated.
+
+## Chapter 1: Balcony drop recap (0:02)
+0:02 it's been so real i mean the real spill the spillionaire
+0:10 coming out of drop nation surfing the wave searching for the preston going back to some of the
+0:18 balcony drop man 2016-17 man
+0:28 wow how fast have we got here you know the 2022 and beyond
+0:37 yeah my naga you know i'ma go ahead and give you a bonus mate presta 101 hey papa
+0:46 press the 101 let go we outta here man hey this one's for the um
+0:55 wave surfers man you know i mean that's been rocking away from the very very tip i had to do something special for y'all as well as
+
+## Chapter 2: Transformation and flow (1:02)
+1:02 for you know all the brand new surfers man you know when we say balcony surf we just mean to remind you to go back to 2016 and you
+1:11 know get the king drop you know get the transformation get the drive nation flow you know to get to khan drive we have to do a lot of
+1:19 choosing up you know i'm saying and you know it's been a growing process for all of us you know in this in this way
+1:27 [Music] Sign in
+1:30 six years is a long time man
+1:32 [Music]
+1:38 i mean six years is a mighty long time it goes by so quick you know but when you look at the children i'm like yo you
+1:45 know i got a seven year old and i'm like man i started this when i was when you was one years old you know i started this first recording right
+1:54 here you know man didn't ever mean to be going this path you know i mean just the path that opened up
+2:02 a chance to confirm and validate our truth
+2:10 six years you know you get a phd you know what i'm saying so i declare i was telling my children i said i
+2:19 declare what every uh
+2:22 [Music]
+2:25 third shabbat june what was it june 26th
+
+## Chapter 3: Preston john investigation (2:32)
+2:32 preston john with the sunday i think we popped it off or dropped it on the sunday after shabbat so the
+2:40 sunday after every thursday thursday about every uh june and then in the month of june presta john
+2:49 i know
+2:49 [Music]
+2:51 press the john 100 you know press the john investigation day man where everyone kicks back gets a book out and just do
+2:59 some recon talk about the recon just revisit the reca amen all right y'all got it man
+3:07 after every third shabbat because you know the dates be changing but every after every third shabbat
+3:14 the day after every third shabbat man we still got that fire burning
+3:23 shout out to my fence building nuggets we got magazine transit man still touching the soil for joy world
+3:30 don't forget to uh you know keep your contribute contributions connecting for the cons you know that's on the road making these
+3:38 big sacrifices in a life man to build this fence and keep the flow going for the tribe so hey hi to my fence building knockers and
+3:46 all the contributors all the dragons on the wall supporting all the ways you're doing that 432 to drop radio i had to get this bonus for you man and
+
+## Chapter 4: The missing episode mystery (3:54)
+3:54 again man my balcony suffers you know um hey man if you know about the mystery
+4:02 of the 27th episode talk about it like yeah i know man apparently there was a missing 27 and
+4:12 we filled it in but there was a 27 that was done and i think you know i ain't gonna point no fingers
+4:19 but you know i uh you
+4:26 know he just went missing i guess all i can say you know yt you know why t the homie y2
+4:35 i don't think they wanted 27 out there man you know it got snatched off the tube i know i remember you know i know i
+4:42 didn't skip 27. you know that's crazy i didn't go for 26 but we did give a supplement 27 but it wasn't the
+4:50 og27 so that's just filling you in so when i say i go to i got depressed in one honey aquatized Sign in
+4:56 like man that's 99 he must have forgot 27 so she already knew this was coming
+5:05 press the one honey hey man for the real wave surface so we have no excuse even though press
+
+## Chapter 5: Six hour investigation (5:13)
+5:13 the one press the uh no this is what i want 100 was six hours man i didn't expect for it to be that long so come on man come on todd come here
+5:22 coming that was a six hour press the one i know man by the way i changed my name to hano you know what i'm saying so
+5:31 you can call me drop or those that love me call me hano because we got depressed the one
+5:38 i know yeah he already surfed away man i'm i'm just you know feeling good in this bonus man i'm
+5:46 i'm charged up with my nuggets man i just feel good i'm just smiling from here to here i got some rest i slept all day
+5:54 and uh i got a lot of catching up to do on the emails and just getting my packs out all my knocking support so the water for your support
+6:03 and for your patience and allow me to hit this checkpoint it was a big you know um it was a group checkpoint man it was a
+6:10 tribal checkpoint you know what i'm saying i know that we needed it right now so i pushed the line on it because i knew my knockers needed it right now to
+6:20 continue the investigation and have those conversations with your tribe with your family you know to have the validation out there man i have the
+6:27 sources represented you know i'm saying represent it so i'm just chilling man
+
+## Chapter 6: Honoring lady dragons (6:35)
+6:35 press the 101 can't believe i'm saying this you know what i'm saying charged up with you i want to talk to lady dragons on the
+6:43 wall shout out to the
+6:45 [Music]
+6:46 aqua hey can we talk to lady dragons for preston 101 i know the templar don't mind that
+6:54 for the aquas look out for the fifth way i got it done so i feel good about finally announcing that uh this coming
+7:02 shabbat you know we will be popping off the fifth wave man shabbat show 2.0 man i'll be i'll be rested up ready
+7:11 to go and we'll start the uh you know start the flow start the season and uh you know it it goes when when we
+7:20 ready to move you know what when we ready to pop off when we ready man so be the wave you know i'm saying so
+7:29 we ready and the wave is here so let's fall back let's talk some queen tomorrow you know or king tomorrow
+7:38 this is the queen named king i know right but you know shout out to my lady
+
+## Chapter 7: The fifth wave announcement (7:45)
+7:45 dragons you know i'm saying there's many times that the aquas have to take the wheel in we'll be remiss not to
+7:54 bring in the balance bring in the flow as much king talk as we talked to talk the queen name king name khan
+8:03 and many ties to aquas and even households today sherlock been doing a lot of talk a lot of
+8:11 popping up even aquas today a lot of houses man um my house you know i'm saying in terms of growing up
+8:20 you know uh mom and dad splitting up when i was 13.
+8:24 mama had to take the will many ways you know what i'm saying so you know it's like uh
+8:33 there's no second fiddle you know when it comes to big mama there's no second fiddle Sign in
+8:40 mama first of all creations proverbs chapter 8 you know you dig
+8:48 so there's a very special place for the righteous for the righteous aquas the righteous sisters man throughout the entire journey that stood on the front
+8:57 lines of [ __ ] the high amazon queen i'm talking kaleelawa
+9:15 ain't nothing like an opportunity to surf the web with you
+9:25 [Music]
+
+## Chapter 8: Byzantine empire connection (9:37)
+9:37 byzantine let's go the byzantine related to byzantium now
+9:44 istanbul the byzantine empire or the eastern orthodox church of a system or situation
+9:53 excessively complicated and typically involving a great deal of administrative
+10:00 detail so you know you got a very orderly a situation
+10:05 [Music]
+10:09 okay huh ancient greek colony founded by name
+10:17 byzus located on the eastern or european side of bosporus
+10:24 a straight linking to the black sea linking the black sea to the mediterranean the site of byzantium was
+10:31 ideally located to serve as a transit and trade point between europe and asia
+10:40 this is a very important point i'm glad that we get to connect because when we talk the best intimate empire
+10:48 we're talking to silk road man talking hanniah
+11:01 you're talking a very important connection in ancient russia russia
+11:11 you got kazaar now whether or not we're talking about you know russia russia
+11:20 just over there in this asia or we're talking about the connection in our asians you know this is a bonus so i
+11:29 assume you know that we're in asia but now look how big russia is man and remember the russia
+11:36 is connected to you man because you are the ruse the roots the roots the roots is on fire
+11:47 we don't need no water let them move burn let's press the water up
+
+## Chapter 9: Kazaria and lost tribes (11:56)
+11:56 talking about the lost tribes of israel
+11:59 [Music]
+12:03 the sarasota rush
+12:11 kazaria mazaka kazaria
+12:19 also known historically as mazaka an ancient city in what is now
+12:26 khasari turkey and now it's a large industrialized city
+12:36 in central anatolia seat of khazari province
+12:46 pay very close attention we talk car we're talking the car
+12:54 the car is the track the car is the track
+13:03 energy Sign in
+
+## Chapter 10: Dragon ball z and kai (13:19)
+13:19 still can't spell man well they gonna take it right to dragon ball z origins of key
+13:27 key is the kind come on man and this is what i mean like they create all this anime
+13:34 they create this anime just to they want to replace reality you know
+13:42 i'm saying with anime you know they want to replace you with something mythological fictional man
+13:50 the kai is the key we've been talking the car the whole time with the kara katai or the kara kawa
+14:00 the cherokee is the karaka ki kaku ki is the chick
+14:09 the chi is the chicago the chi is the chime
+14:21 the cheese the key the blast of kamehameha man
+14:33 but who's come on come on
+14:45 well i mean just pulling up the first link i see it's not very hard to recap
+
+## Chapter 11: African presence in Hawaii (14:58)
+14:58 this is the hawaiian royal family when i say hawaii and i mean
+15:02 [Music]
+15:04 the king kamehameha this link is called africana presence in
+15:12 hawaii you know you're talking about indigenous copper color cars
+15:21 each hawaiian ruler was very dark scanning with negro
+15:40 blast it's a ki blast or a shy blast like shikamagua
+15:48 oh you forgot
+15:55 [Music]
+15:57 can't make this stuff up mate we can't make this stuff
+16:08 oh man we're even wearing and dug on the chicken mug with dab these damn dabs there's a chica mogul damn damn it
+16:17 damn damn it i wonder what naga city got flooded by the shikamaga damn man
+16:26 it's preston 101 in real time man doing recon in real time man
+16:33 talking [ __ ] flood it
+16:43 city
+16:50 [Music]
+16:55 underwater tunnel man it's all kind of stuff happening man
+
+## Chapter 12: Underwater cities and TVA (17:05)
+17:05 you got underwater ghost towns all throughout tennessee just look up the what's that the tennessee
+17:12 tva or something like that
+17:29 and they always build these things as if there's some type of you know savior you know oh
+17:36 it's brought more irrigation to such and such so all it does is redirect water
+17:43 redirect water and then Sign in
+17:52 flood out other naga cities yeah the tva
+18:02 recon the tva about this tennessee damn dabs how many naga cities is underwater but
+18:09 i'm just talking chica maga man don't let me get ahead of myself
+18:18 does she come up
+18:32 i'm just you know we're popping off so she is she man chicago chicago
+18:48 so we're talking about the key we're talking about the car and i just want you to say this ain't no accident man
+18:57 you got the key you wouldn't say in our language you'll be a
+19:04 good language let's go
+19:17 let's go man so that's the she that's the key got it
+
+## Chapter 13: Dragon Ball Z to Kazaria (19:37)
+19:37 [Music]
+20:10 okay so we went all the way to dragon ball z from kai and i mean
+20:18 went to the key went to the chickamauga back to the kazaar i mean that's really way serving 101
+20:28 yeah i'm saying and uh bracelet why i mean we ain't making nothing up
+20:35 we're just putting humpty dumpty back together again so because arya this is all all that's going to tie into my lady
+20:44 dragon you know investigation man let's go so the cara or khazar
+20:53 ria the czar was the czar well
+21:01 it's our meaning right let's go also t-s-a-r
+
+## Chapter 14: Modern Kazars and Lazar (21:12)
+21:12 [Music]
+21:14 that's the emperor i mean you know that's the kind no other way to say it that's the king right
+21:21 an emperor or king okay
+21:31 simple enough
+21:37 [Music]
+21:49 so modern-day kazaars you know today if you put in case or i don't know
+21:55 what he gonna show us kaizos kzar
+22:04 kazari hold up right quick
+22:31 who's looking at the baby meetings gazar
+22:33 [Music]
+22:34 varian of gaza gaza like gaza okay variant of laser
+22:44 like alias are man i'm just you know
+22:47 [Music]
+22:50 they put the l on it suddenly variant of laser
+
+## Chapter 15: Lazarus and investigation (22:58)
+22:58 something about the carcasses i mean are these people even caucasian
+23:07 right and then we say elias are we click on lazar we got lazarus lazar lazaro
+23:15 jewish or hebrew german hungarian slope slovey and polish from a personal name of aramaic a reduced form of the
+23:25 hebrew bang something about kazaar happened to connect back to lazar and
+23:32 eleazar ping pong it's presto 101
+23:40 oh praise hawaii for the inspiration to do this bonus i was about to you know pop off and you know took
+23:48 some very important uh pressing pressing stuff but i said man nah nah nah one more man
+23:56 it's the last full this is the very last full presto john investigation installment on youtube you know one on
+24:04 one after that you can get 102 103 104 105 directly at 432 the drop dot com so
+24:14 i'll drop snippets here but you want that drop you got to go get it you got to check in with the tribe get in the drop chatter
+24:22 and enjoy the drive that's about to be dropping in the fifth wave by now we just belly flop into
+24:30 from kazaar to lazar to eleazar did y'all see that because i you know i don't got this written down you know what i'm saying
+24:37 and this has happened in real time real spiel all right all right i wasn't ready for it
+
+## Chapter 16: Real-time investigation (24:45)
+24:45 i wasn't even ready for that because we were just talking czar we were talking
+24:53 kazaria based on the case our flow i ain't even started talking mazaki yet
+25:01 you're a wave servers know where this is going right so i'm just breaking down khazar khazar
+25:08 which is also caesar which makes us look at these caesars and the way they gave us history and how
+25:16 they're pronouncing caesar with this c but the c connects with this k
+25:24 of khazar we said kazarian meaning
+25:31 quesad we know them caesar's case they went to khazarian jew right they
+25:39 they're linking it with the hebrew right away they leak it from kazaar to gaza i just
+25:48 clicked on the first i'm not even recounting hardcore though i'm just surfing the wave man just what are y'all saying over here
+25:56 they connect quesar with lazar and says c-l-e-a-z we said cool
+26:04 what is a liaison talking about i mean la's are
+26:12 [Music]
+26:13 how did kazaar flip the laser that was just like an alley-oop that was an ally you
+26:22 how did khazar get the gaza itself a variant
+26:30 of lazar and then they aliyupas and you might want to see laser
+26:39 we say like lazar and they say uh yeah just like
+
+## Chapter 17: Caesar and Kazaria flow (26:46)
+26:46 eleazar hebrew hebrew
+26:55 eliezer or lazarus yosef take the wheel
+27:04 okay okay we're just talking keizar and Sign in
+27:12 kazari i wasn't ready for this hey by the way free phineas might not
+27:20 get free free phoenix cause phoenix is also liaison
+27:43 phineas priests during the israelite exodus journey
+27:51 the grandson of aaron son of eliezer khan sherlock so
+27:58 we were close that's why we have to you know make sure we get that drive like it's the first time
+28:08 phoenix is the son of elias man look how close we was man all right so
+28:16 okay eleazar his laser exodus six got it
+28:24 lazar from kazar or gaza or gaza so even though this gaza strip flow is
+28:33 all liaison flow the gaza is the kaiza it's kazaria but who's who's kazaaria
+28:42 and who's liaison because
+28:49 it's getting too good because look man and liaison is the grass
+
+## Chapter 18: Priesthood and idols (28:56)
+28:56 of air aaron is the brother of moshe priesthood blue purple red white lenny go pray
+29:10 phineas is commended by hawaii in the book of numbers chapter 25 he put a stop to the play
+29:19 for having stopped israel's fall into idolatrous practices
+29:26 he was appointed high priest of israel just served away could be something could be nothing but
+29:34 how many liaisons you got um you know
+29:42 that are really you know proven to have staying power
+29:50 based on their accolades based on who they are you know to hawaii this eleazar
+29:58 was appointed high priest to his room hawaii said i'm pleased with you i'ma hold back this play cause
+30:05 you put an end to this idolatry connect the eleazar with the phantom
+30:15 duplications again love to the hot khan up to yosef for finishing that caesar's messiah bringing in that lazarus flow
+30:24 typologies fifth wave we out of here got it
+
+## Chapter 19: Hebrew name origins (30:33)
+30:33 hebrew lazar lazar composed of the elements l god or azar help
+30:42 meaning may god help him may hawaii help him hawaii has helped
+30:51 this was well established in central europe as a hebrew name but was also popular among christians
+30:59 because it is recorded in the new testament lazarus man
+31:06 phantoms and duplications let's press the one on one
+31:18 we gonna keep it going at four three two the drop.com four three two drop radio
+31:25 download the app for free we popping off he had all this time again now enjoy the ride
+31:32 it's gonna be easy an easy flow a patient flow
+31:39 a flow of redemption for the night lazarus new testament hijacked duplication phantom of the real
+31:47 deal the liaison delays are flow that liaison flows the grandson of aaron how does it connect to moses well how Sign in
+31:55 would it connect to mazaka because i'm just talking about kazaar
+32:03 lazar kazari they say it's a variant
+32:11 of laser that means
+32:18 lazar is coming first we talked about how the g's and c's are
+
+## Chapter 20: True rabbis and customs (32:26)
+32:26 interchangeable but the l's though you're just talking l
+32:37 l hawa and that azar they say is help
+32:44 so although we got that azar is a emperor or king but it's truly a king
+32:54 that's here to help it's not just any king kind of like a an arab
+33:00 and arab is really a robb a robber from the root rah
+33:10 love this templar we're going to get some great comments man we out of here i just had to do this bonus man i just had to we just had too much on the table
+33:19 and i just want to say you know i truly a hobby oh man you know this is for y'all for real everybody he's brand new to surfing the
+33:26 way this is for you you're not saying i appreciate y'all for tuning in man and sharing the drop and just being a part
+33:33 of the journey hey rob you know now you're talking about you know this teacher you know i'm saying this priest this flow so
+33:42 if you're not in the priesthood if you're not in cold you're not a true arab you're not a true arab
+33:50 which is where you get the arab property a proper rabbi a rap and a pretend arab you know what i'm
+33:58 saying who's not truly in the customs of hawaii but they're doing it all day walking around they queue you got kazaar
+34:08 we got ca took it to some dragon ball z flow all right so
+
+## Chapter 21: Dragon ball and life force (34:16)
+34:16 the key is the car laying the energy fighting power life force that's that dragon that's that car
+34:24 the car is the dragon okay now the car's yelling kamehameha
+34:32 [Music]
+34:36 but that is an actual indigenous kind of hawaii hawaii
+34:44 dark skin with negro features the car is the key as in the key or the shi kamagua which
+34:53 is also these all meg flow you know the shia dynasty x i x i a
+35:02 is the she is the key shikamaka been at war the whole time
+35:10 you know they had to be fighting with that car you know they had to be fighting with
+35:18 that fighting power that life force the force is a tangible energy inside
+35:26 every living being but you must have forgot we must have forgot about
+35:34 energy frequency vibration if you think dragon ball z is making this up
+35:41 if you think that this is not based on real life events in our story we're just talking energy
+35:49 what do you mean how you gonna make up energy karma karma kamikamikama kamili
+
+## Chapter 22: Royalty and Naga features (35:58)
+35:58 [Music]
+36:01 writing our facebook the whole time who knows that song man kamiyah come on
+36:09 the high is the breath the breath the breath forced energy depressed
+36:18 fighting power life force the force is a tangible energy inside every living being with this major focus being in the
+36:25 center of the body by drawing it out an individual was able to manipulate it and use it outside the body
+36:39 can be used for many different techniques because there are physical limits to the strength of the body itself it is necessary to increase one's
+36:47 key car to overcome this barrier and become stronger
+36:54 usually the more concentrated the masses are the more time the user requires to draw it out
+37:01 by powering up
+37:05 [Music]
+37:20 royalty naga royalty
+
+## Chapter 23: Loss of Hawaiian culture (37:27)
+37:27 i'm talking about my lady dragons on the wall
+37:42 piece of the queens
+37:56 so what happened to these queens what happened to the cons
+38:06 what happened to the dog is in hawaii
+38:26 if there's ever there was ever a paradise on earth the hawaiian the hawaii
+38:34 appeared to have had it baruch by gorgeous glorious climate the people passed and sun
+38:42 swam in clear water and participating in competitive games in sports
+38:50 what happened to the cons in hawaii
+
+## Chapter 24: Kamehameha and the wave (39:01)
+39:01 they infiltrated to the rescue came hundreds of white
+39:08 missionaries following the death of kamaya kamehameha the first
+39:17 in a misguided frenzy these foreigners began an assault on hawaiian culture that ultimately led to a complete
+39:25 demoralization of the native naga people and pave the way for the loss of their
+39:33 land
+39:48 1797 it's 18 24 talking king
+39:57 kamaya come on kamehameha
+40:00 [Music]
+40:22 kamehameha the wave right we're just talking about surfing the way hey don't mind us
+40:37 the kamehameha wave right he's surfing away we're still talking to kyle the key
+
+## Chapter 25: White traders and influence (40:45)
+40:45 back to the kazaar czar is the emperor that's here to help you
+40:52 so not their hijack heathen king but the khan the khan from hawa the consent from Sign in
+41:00 hawa to hell sometimes that's an ox sometimes it's an aqua
+41:05 [Music]
+41:07 and when it's all right and when it's all right it's one thing
+41:16 frame of shaper flow the comment hum high wave
+41:24 is the what they say you know eighth episode of dragon ball eighth episode of the
+41:30 emperor pilot saga this episode first aired in japan on april 16 1986 the american air day was october 28 1995.
+41:42 [Music]
+41:55 common heart took him 50 years to perfect
+42:06 master roshi puts out the flames on fire mountain with the coming homie i'll wave but destroys the castle in the
+42:14 process you know you wonder what they had to roll up on when they came up on kamehameha
+42:21 the first he said he gained gun control of hawaii because of his use of firearms obtained from white
+42:30 traders so was this how they got in was this how they infiltrated kamehameha
+42:38 car this talking car in hawaii man
+
+## Chapter 26: Kamehameha the Great (42:50)
+42:50 was the first to rule all the islands six other kings and a queen would
+43:00 succeed him to the throne like i said lady dragons on the wall
+43:08 we were talking about this james cook when we talking antion and how he you know was rolling up right there at the antion
+43:16 flow so he's important to the antion investigation as well as this hawaiian kamehameha investigation generally
+43:25 described as a very dark and extremely hassle copper-colored car
+43:34 kamehameha or kamad or kamayama the great
+43:41 as he is often called was a very capable ruler he encouraged industry promoting international trade
+43:47 check opposition or check depression and suppress crime so this is a preston
+43:55 you know every president didn't make all the right moves and this this and that you can always say oh this you know he he shouldn't have accepted
+44:04 no help from this and he should have done it up but we paying attention to the president's in the press the investigation and
+
+## Chapter 27: James Cook in Hawaii (44:11)
+44:11 that's not always about a man a lot of times it's about our aguas
+44:22 you know what i'm saying very dark extremely handsome kamiyah kamai kamayamaya the great
+44:30 very capable ruler he encouraged industry promoter international trade checked to hijack
+44:37 suppressed crime his greatest drawback however turned out to be the faith he had in europe captain james cook was the first white
+44:46 man to reach hawaii whoa he keeps coming up and we keep asking the same question we talking
+44:55 james cook or or uh captain hook like the peter pan found a youth flow you know
+45:02 are we talking james t curt of the star track enterprise boli going where no
+45:10 white man had reached before he visited the islands in january 1778. Sign in
+45:17 pulse 1778
+45:28 it's right at the pop offness of the shikamagua war the shishi
+45:37 shikamawa refers to the group that separated from all these other so-called cherokee
+45:45 that wanted to make deals make peace with the hijacks
+45:50 with treaties of pieces and friendships 19 or sherlock 1787 or so so
+
+## Chapter 28: Cherokee conflict (46:00)
+46:00 we're talking tennessee still tennessee valley authority that's the tva look it up that's the damn damn drop i'm still
+46:08 talking she should she shot town listen up man shout out to my
+46:14 shot down august because you got the key by key i mean car
+46:22 let's go 1778 so that's when james t kirk killed the star track
+46:30 enterprise boldly going with no white hat gone before pulls up on hawaii
+46:39 he's fighting hawaii at the peak of the pop-off-ness of the shi or the ki
+46:46 [Music]
+46:49 kikamaga wars that refers to a group of nagas we're talking the karaka that separated
+46:59 separated why because during the american revolutionary war the majority of the cherokee people wish to make peace with
+47:07 the hijack they say hell nah we going up with this land man they don't just get 30 million acres of
+47:16 land because they want to we going all the way up with this land i'm talking about dragon canoe
+
+## Chapter 29: Land inheritance and deal (47:23)
+47:23 cold side worrying about no deals worrying about your treaties
+47:32 they say what you gonna give up how much in 1809 up the fort wayne treaty 30 million
+47:40 acres of land 30 million acres of land that's our inheritance how
+47:49 much is that how much of that is your inheritance all of that is your inheritance all of it man they had no right to give it up
+47:56 no writing the combs they said how you gonna make this deal from under us up under us we weren't a part of your council to
+48:04 make that deal the shawnee weren't present the creek weren't present the seminole weren't present that's why they fighting
+48:12 these are the tribes that weren't present and you're giving up 30 million acres of land of our land our children's land
+48:19 they said nah man check that we go to war jay it's up there and from that point it kept being up it can't be enough it
+48:27 can't be a no we taught texas indian war karaka hawa we talked about the talk taxes
+48:35 belgians are in there okay yosef maruwa in there man we're talking sheep right they talking
+48:44 1778 right okay
+
+## Chapter 30: James Cook murder (48:56)
+48:56 1778 he visited the islands who captain james t kirk
+49:04 james cook man let's go let's go
+49:11 one hundo they call me honor man those that love me call me honor
+49:23 traded with the natives and was well treated after returning to hawaii in november 1778 Sign in
+49:34 and remaining into the next year he was killed when a coral arose between his c traveling companions in
+49:42 hawaii so captain james t kirk james cook captain hook he was murdered so a lot of them went
+49:50 over here man they got merc you know esther by nico style you know became martyrs you know what i'm saying
+49:59 catholic martyrs 1778 man
+50:07 kamayakamaya kamehameha
+50:10 [Music]
+50:12 lady dragons on the wall they cut our inheritance off man look at
+50:20 this copper color quay look at this copper colored car
+
+## Chapter 31: Naga connections (50:37)
+50:37 hey shout out my bro heads are kind man just look at this look exactly like my brother as a kind man for real for real
+50:44 hey shout out to aqua but yeah what it do i viper what it do man so
+50:52 i mean come on man come on man i can't make this stuff up man i can't make this stuff up man
+51:02 look just like the oc man let's go that's our key right there man
+51:11 we're talking shishi tsar kaizar ka
+51:18 kamaya kamaya emperor khan khan is car right
+51:25 let's go back talking kazaars you talking lasers
+51:33 l laser l ah ah
+51:41 so this quest has everything to do in its origin with hawaii
+51:50 and what is mazaka we got this right we got it before right
+51:57 also known historically as mazaka ancient city in what is now kazari turkey
+
+## Chapter 32: Istanbul and Cush (52:06)
+52:06 kazari khazari it's very close to istanbul so you see all this is coming together
+52:13 this turkey vibe but we're talking them turks but even in the o.g turk fly vibration
+52:22 you know you got this priestly press to flow and this is where they've been jacking man look how close this is to spain
+52:30 they had to they had about the re we about to read this ottoman flow right
+52:37 this ottoman turk flow and the war that this byzantine empire was fighting these weren't some traditional
+52:45 christians if nothing man these are hebrews these are hebrews and we're about to prove it again coming right out the kazari khazar czar
+52:55 czar emperor flow conflo dragon con flow cause sorry
+53:04 is it over here happening or is it where we're you know posted happening but we're just talking the rules and russia remember
+53:12 just because it's over here don't mean it ain't you the re
+53:19 ws is the rus the lady ruse i mean even right now you can look up lady rules bad
+53:27 lady rose andrews oh look at all this hijack man come on
+
+## Chapter 33: Lady Andrews investigation (53:37)
+53:37 man come on ah man come on man
+53:47 just gotta work a little just gotta work a little make sure you know we can get the proper
+53:56 representation of my queen lady andrews man
+54:07 all right come on
+54:21 royals man you know we talking to royals oh man
+54:29 it's ridiculous it's ridiculous man this is what we gotta contend with now this is how much they've hijacked our
+54:37 images i gotta be so specific
+54:52 let's just say lady andrews wow
+55:00 do i really gotta put it in black did i put it negro
+55:10 it's ridiculous yeah see they really coming behind man because it was never this hard to find
+
+## Chapter 34: Hidden history and castles (55:18)
+55:18 the aqua lady rosemary
+55:44 now it's all about julie andrews this is ridiculous man ridiculous
+55:52 and it's just a thousand pictures of the same person julie andrews as if we typed in julie andrews man
+55:59 that's crazy crazy tough
+56:06 [Music]
+56:08 even when you put black royals that's crazy
+56:20 they just give you black and white a thousand movie pictures of julia drew this is
+56:27 ridiculous for real for real
+56:35 [Music]
+56:43 you put black royal action you just get black and white now man
+56:54 ah this is interesting we got some castles you did they built these castles man who built these castles
+
+## Chapter 35: European nobility (57:04)
+57:04 all your things my [ __ ] all your stuff
+57:09 [Music]
+57:12 i mean this might be this here might be the last authentic image
+57:20 of the lady rose man i mean just checking around
+57:26 they be wiping them out man we see when we look at this andrew's crest you know you always see a
+57:34 naga on top right you know what i'm saying repeatable
+57:45 observable man so you know you see the six-pointed flow emeralds
+57:53 you're talking nobility nobility you've gone a long time without your nobility right now we're just talking lady
+58:00 dragons on the wall when you talk europe you got a mixture
+58:09 of families from the israelite families you know tribes of jacob you got tribes of moab you got
+58:16 tribes of edom you know you got all these tribes so when you're digging on the roman empire you know this tv show shout Sign in
+58:25 out to shonda rhimes you know she put a little bit of it in there but she tried to make it seem like they were mixed through
+58:32 some white man into nobility and that's that's the shame you know i'm saying when there was nobility all throughout
+58:39 europe already naga nobility didn't need no white to mix into
+
+## Chapter 36: Charles the fifth (58:47)
+58:47 this is not a secret when it comes to european history so that's why they can't claim europe
+58:55 without talking about tonight the takeover yeah you know who charles the fifth is
+59:03 man holy roman emperor this is the holy roman emperor charles the fifth man
+59:10 he's the empire he's the emperor of rome i mean i gotta tell you something saint maurice
+59:18 so all these naga saints and rulers and cons and all this stuff so
+59:25 andros again always with another on top chris the van ruse again we're just
+59:33 talking russia so when you see all this is like finding tara
+59:42 tara vista you know something on the map like just hella land when you talk europe you're talking russia you know don't you say oh this is
+59:50 europe now and all this unchartedness is rushing all this is russia all this is the house of ruse
+59:58 moore's in spain and moore's and france and moore's in italy are still connected with the house of ruse one way or the other either they fight
+1:00:06 against it or they with it we're just talking kazari right now though and the connection with istanbul so let's go
+
+## Chapter 37: House of Ruse (1:00:15)
+1:00:15 so when i'm talking russian ruse man just not talking the truth man
+1:00:24 we talking the truth man the towel man x marks the spot press the 101
+1:00:32 let go man you talking cathay talking captains clan rules clancy all andreas
+1:00:43 they say meaning the race of andrew well that's how they trying to link him in to their sites but we're just talking the ruse man right
+1:00:51 however from about year 1100 the andrews moved south to dumfordshire area of southwest
+1:01:00 scotland you know the scottish flag also has that town on it right same town
+1:01:08 same tile the house of rules with the naga on top scotland
+1:01:19 oh yeah they get into the into the inner workings of scotland but
+1:01:28 you know the scottish flag look like for scotland right so they still got
+1:01:38 that that ruse tower okay
+1:01:49 and this is where your towers or your tar or sanctus is connected to
+1:01:58 they say more and i say yeah we talking great but which house which tribe
+
+## Chapter 38: Prester John land (1:02:05)
+1:02:05 the original gray you got to be pretty great
+1:02:13 to have all all this territory and how does this connect with the anion the area
+1:02:21 [Music]
+1:02:32 mythical straight to any uh so all this is that russia flow this is at the british museum again 1530 marco Sign in
+1:02:40 polos asia showing this new land connection through what they call now the bearing stray
+1:02:47 to the land of the prester child and all this is that russia so it's
+1:02:54 connected directly to the atlanta presto child 1530 british museum president
+1:03:02 it's not very far from mexico presto john is not far from mozart
+1:03:11 moses meshi moshe osaka
+1:03:18 asia connects to presto john through anya which is the antioch kingdom ana
+1:03:27 all david flow all russia flow russia is the land of president all this is connected with the three india's god
+1:03:36 let's go let's go we're popping off man
+1:03:43 so khazaria is mazaka mazaka ancient city what is now kazari turkey hellenistic
+1:03:52 and roman times the city was an important stopover for merchants headed to europe on the ancient silk road
+
+## Chapter 39: Silk Road and Constantinople (1:03:59)
+1:03:59 [Music]
+1:04:05 because we talked mazaka mozak the founder why did they take
+1:04:12 this empire out the bezen team empire that is in 1453 now that's two or one year
+1:04:21 only one year after the papa bull 1452 doom diverses
+1:04:28 saying subjugate all these sarah says sarah says
+1:04:35 i'm talking to andrew talking you
+1:04:47 talking to tao scotland right okay
+1:04:59 this silk road flow is heavy because that's what it's all about this
+1:05:05 connection is genghis khan silk road you you've just connected my naga this silk road
+1:05:12 directly with moses directly with mazaka and you don't even know yet this silk road is an ancient moses flow
+1:05:21 genghis khan is hijacked the city was the capital of cappadocia and armenian and cappadocian kings
+1:05:30 regularly fought over control of the strategic city
+
+## Chapter 40: Fall of Constantinople (1:05:39)
+1:05:39 why did they take out the byzantine they were fighting over control of the strategic city
+1:05:48 the city was renowned for his bishops of both in greek orthodox and armenian apostolic faith
+1:05:55 after the battle of manza kurt where the byzantine empire lost to the incoming sabjuk
+1:06:02 empire turco persian monada turks right now we're talking to more and more war
+1:06:10 even over there even in turkey russia over there we talk russia again russia
+1:06:18 turkey all the same thing i want you to stay connected with the roots real tight on this one presto 101
+1:06:29 we're talking to picks right the a rabbis the rabbis right the rabbis
+1:06:36 air proper ruse is the truth it's going to connect you to some things
+1:06:43 [Music]
+1:06:45 capitol [ __ ] right these kings these kinds fall over control of the strategic city why is it strategic because of this silk Sign in
+1:06:54 road the silk road made it strategic the silk road was a network of eurasian or just asian
+1:07:02 trade routes or russian russian ruse trade routes active from the 2nd century bc
+1:07:09 until the middle of the 15th century and what happened dead smack in the middle of the 15th century
+1:07:19 the fall of constantinople the fall of constantinople
+
+## Chapter 41: Ottoman and Byzantine war (1:07:26)
+1:07:26 is the fall of the khan the fall of the khan also known as the conquest of khan
+1:07:34 st was the capture of the capital of the byzantine empire
+1:07:40 by the ottoman empire by night more and more war
+1:07:48 so whether we're talking 1492 columbus and all the way up to the comb say in chicago in the 1700s and pieces treaties
+1:07:57 of peace and friendship 1787 for hundreds of years it was already popping with these moors man
+1:08:07 they were taking down all the strategic areas from here to there from this russia to that russia
+1:08:14 from this asia to that age from this asia to our india superior
+1:08:22 connected through a trade route or uh straight up anti-air
+1:08:29 all the way to this connection with this uh mazaka flow all russia
+1:08:38 all russia all connected to the mediterranean flow kazaria is mazaka everything they do
+1:08:48 with the silk road right kappa doshi something called the battle of manza kirk fought between the byzantine empire and
+1:08:56 the subject empire this is what happened to mazaki this is what happened to mozart who
+
+## Chapter 42: Malazgirt battle (1:09:04)
+1:09:04 mazaka moses
+1:09:12 the battle of malays gerd was fought between the byzantine empire and the celtic
+1:09:19 remember these cell jukes these sultans for paying tribute to presto john condom khan's rex necklace
+1:09:28 king of king we're gonna get on this queen name king because it's all connected at the same
+1:09:36 thing and it's all the same thing queen of georgia
+1:09:42 back and told it dynasty let's go
+1:09:52 theme of iberia the decisive defeat of the byzantine army and the capture of the
+1:09:59 emperor romanus played an important role in undermining
+1:10:07 byzantine authority in anatolia in armenia and allowed for the graduate turkification or
+1:10:14 islamification mortification of anatolia many of the turks who have been traveling westward during the 11th
+1:10:23 century saw the victory of massacre as an entrance to asia minor or we're just
+1:10:30 talking asia major india superior we're just getting here a little there a
+1:10:38 little just so you know what's going all the way up so this battle of manza kurt signify this
+1:10:45 major loss in the fall of constantinople
+
+## Chapter 43: Papal Bull influence (1:10:55)
+1:10:55 fall of the car the city found on the 29th of may 1453 Sign in
+1:11:05 right when was the uh
+1:11:22 what was the doom diverses man i just want to compare these dates and i want to ask man you know is it
+1:11:29 something or is it nothing okay oh 1452 pope nicholas the fourth issue the papa
+1:11:37 boo doom that verse is on the 18th of june 14 52.
+1:11:44 telling them to invade search out capture vanquish subdue all sarah says
+1:11:51 a saracens had a nigga's head right
+1:11:58 but this is a [ __ ] all [ __ ] war going on a [ __ ] on naga war but really it's dragging on
+1:12:07 serpent war because the serpents are invading the dragons
+1:12:14 so this city fell continental pool talking byzantine
+1:12:21 we're still talking kazarian 1453 papa boo doomdah versus
+1:12:30 1452 so one year after this is put into play and go invade search out vanquish capture
+1:12:38 all that take their kingdoms right what kingdom are we talking about your kingdoms man my naga your kingdoms your stuff your
+
+## Chapter 44: Mohammed the Conqueror (1:12:47)
+1:12:47 things man 1453 is the fault of byzantine the
+1:12:54 attacking ottoman army the military structure established by
+1:13:03 muhammad ii otherwise known as mohammed the conqueror
+1:13:11 sultan muhammad the second it's a moral more war dog
+1:13:19 and then columbus comes over here 40 years later man who who helped him over here
+1:13:27 if they were already taking down our nagas over there but over there is over here we're just
+1:13:35 talking russia and it's all connected any uh
+1:13:44 all right okay slow down kazaria is mazaki
+1:13:51 mazaka well you know phyllis trojans ben let us know in his ecclesiastical history phyllis trojans
+1:13:58 was hence both ekka medical and local he included many tidbits of odd information about biblical events and the roman
+1:14:07 empire i'm reading out of becoming christian the conversion of roman cappadocia yeah we just talk capitol [ __ ] right by
+1:14:15 raymond van dam we talking mozart to founder mo shea mad [ __ ] go right
+
+## Chapter 45: Founder of Cappadocia (1:14:25)
+1:14:25 he included many tidbits of odd information about biblical events really what about the biblical events phyllis
+1:14:31 trojans when he mentioned mazaka let's get it bigger
+1:14:39 when he mentioned mazaka the original name for the city that eventually became kazari stop we just
+1:14:46 also confirmed that that khazar is mazaka and it's an important stop
+1:14:56 for merchants headed to europe on the silk road and at the capital of the city is
+1:15:03 cappadocia when he mentioned mazaka the original
+1:15:12 name for the city that became kazaria he noted that this name was derived from mozart the founder
+1:15:20 of the cappadocia so you went from kazaria Sign in
+1:15:27 to mazaka to mosul a person named mossad right
+1:15:35 founder of the cappadocians most socks names suggest some sort of shemetic
+1:15:43 derivation so we're back to talking shimites and hebrews and moses
+1:15:51 and his reputation as the founder of the cappadocian seems to hint at a foundation
+1:15:59 so blended within the name which you would never get from going to wiki just oh the
+1:16:06 kazarya is mazaki we're talking car
+
+## Chapter 46: Hebrew name derivation (1:16:12)
+1:16:12 we're talking czars right
+1:16:23 [Music]
+1:16:30 [Laughter]
+1:16:33 kamehameha the key right the energy the car the car they got dragon balls we're just
+1:16:42 talking dragons all right the car
+1:16:52 [Music]
+1:16:57 who got the dragon drop right who got the the con drop right
+1:17:05 original mazaka the original name for this city became kazaria the name suggests some somatic
+1:17:13 derivation mossad name suggests some sort of shamatic derivation and his reputation as the founder of the
+1:17:22 cappadocians seems to hit at a foundation legend for the region that was older than the
+1:17:29 adaptation of greek myths man greek mythology this area is older than the
+1:17:36 adaption or adoption of greek myth you gotta be talking
+1:17:44 ancient antiquity you gotta be talking foundational legend moses
+
+## Chapter 47: Moses and Mazaka (1:17:51)
+1:17:51 and then they scratch it out of history became casario khazari
+1:18:00 but you would never know that khazari connects all the way back to moshe or the kazaar
+1:18:10 caesar are you one of caesar's salad or a cazar
+1:18:17 in the early roman empire people outside cappadocia right that's the capital of khazar capital
+1:18:26 people outside of kappa doshi had heard of mossad the jewish historian josephus even tried to hide him in
+1:18:34 biblical genealogies we got that with this mess shaq right he says for those that are able to understand there's an ancient mark on
+1:18:42 their denomination we're talking the time this is 101 let's go
+1:18:50 although mozart is an intriguing primal ancestor how did mozart become a primal ancestor
+1:18:58 i thought we were just talking kazari capital city of cut capital
+1:19:14 is an intriguing primal ancestor he unfortunately remains completely obscure you don't know nothing about
+1:19:23 most not mo sock you just know about kazari today cappadocia
+1:19:31 phil estrogens in fact knew so little about the legend that he could not match up the consonants and vowels in order to Sign in make sense of the postulated link
+
+## Chapter 48: Lost memories and legends (1:19:39)
+1:19:39 between the city's name of mazaka and mo soch's name so he shrugged off and invented listen up
+1:19:47 invented a makeshift phonetic transfer after the passage of time the city was called mazaka through a swerving
+1:19:57 it went from moses to mazaka through a swerve moses is most mossa
+1:20:06 moshe mashi mashika the roosh
+1:20:12 connects directly with mexico the ruse lady roos in there
+1:20:20 yeah lady ruse in there connect directly with the mashika
+1:20:28 cause the mashika john it's not very far from mexico right
+1:20:37 and it's not very far from rush because the roost is on fire
+1:20:43 any i would be over here right connected with mexico right
+1:20:51 see clearly yeah kazari kazar mazaka threw a swerver
+1:20:59 makeshift phonetic transfer after the passage of time the city was called mazaka through a swerving
+1:21:07 in the later roman empire all that survived of whatever legends there may have been about mozart where his name
+1:21:15 his reputation and his enigmatic connection with the name of the city the myth of mozart the
+1:21:21 founder was a lost memory so when they invaded when they searched out when they captured
+
+## Chapter 49: Consequences of Papal Bull (1:21:31)
+1:21:31 in 1452 one year before they took out the byzantine which includes
+1:21:39 kazar took the kingdoms the dukedoms the principalities the dominions the
+1:21:46 possessions and all movable and all immovable that's everything man
+1:21:54 they took everything movable and everything that ain't movable and they gave all these things possessed them
+1:22:02 and reduced us to perpetual slavery that's serve forever to
+1:22:10 to them and they applied and appropriate to themselves and their descendants successors
+1:22:18 all of our kingdoms counties principalities dominions possessions and goods and they converted
+1:22:27 the converts right they their missionaries converted us to their use
+1:22:33 to their profit and they acquired and they possess
+1:22:41 our islands our lands our harbors our seas
+1:22:49 and they pertain them to king alfonso and his successors your kingdoms your dukedoms your
+1:22:57 principalities all your movable and immovable goods everything everything
+
+## Chapter 50: Byzantine empire end (1:23:03)
+1:23:03 1452 that's what the pope did it's a papal bull 1452
+1:23:11 fall of constantinople in 1453 back it up man byzantine empire the byzantine empire
+1:23:20 also referred to as the eastern roman empire or byzantium so this is a different roma remember
+1:23:28 remind redma means pomegranate right skull continuation of the roman empire in this
+1:23:36 eastern provinces during late antiquity in the middle ages capital city wisconsin noble we just Sign in
+1:23:42 talked about the fall of constantinople to the ottomans man
+1:23:52 the same crescent with a star right the same you know moorish situation right north
+1:23:58 africa right i can't make this up so this is pretty much moab versus
+1:24:07 israel right here in your face in 15 or excuse me the 15th century but 1453
+1:24:15 14 53 one year after this pablo bull to invade you
+1:24:24 search you out capture you vanquish you who all saracens
+1:24:33 a saracens head boss take the naga's head the red rudy naga
+1:24:40 take israel lost tribes of israel we are the sarasota the ruse is on fire
+
+## Chapter 51: Ottoman Turks influence (1:24:50)
+1:24:50 we're talking about the clan and ruse went against the ottoman turks or the
+1:24:59 moorish and there's more and more war
+1:25:06 been on and popping man they helped them find
+1:25:21 whose name is what david this is khan dawi right
+1:25:30 his name is david i can't make this up i can't make this up
+1:25:38 just let you know that he didn't forget who he was
+1:25:50 follow the continental capital the byzantine to the ottomans in 1453 is huge
+1:25:58 during most of its existence the empire remained the most powerful economic cultural military force they got that
+1:26:06 car they got that key in europe the terms byzantine empire and eastern
+1:26:13 roman empire were calling after the end of the realm so they weren't called that during they were called that afterwards
+1:26:20 its citizens continue to refer to the empire simply as the roman empire and to themselves as romans even in turkey
+
+## Chapter 52: Constantinople finale (1:26:30)
+1:26:30 remini roma romani pomegranate promised land a term which greece continued to use for
+1:26:39 themselves into ottoman times although the roman state continued and its traditions were
+1:26:47 maintained modern historians distinguish byzantium from its earlier incarnation because it
+1:26:54 was centered on concepts in oahu oriented towards greek rather than latin culture and characterized by eastern
+1:27:02 orthodox christian then dodge your own hijack man
+1:27:12 this is them you know bringing in it's the full-fledged invasion
+1:27:20 with their jc but nagas wasn't rocking like that here
+1:27:34 the fall of constance constantinople which occurred in may 29 1453 was the final phase
+1:27:43 final phase this was the finale of the byzantine more and more war with these ottoman
+1:27:52 turks from 1265 look at the date genghis khan invades preston john 1202
+1:28:00 now you got kublai and all this popping off this pops off the beginning of this ottoman war with the bezen team back in
+1:28:09 the kublai khan genghis khan wars and concludes this section concludes in
+
+## Chapter 53: Ottoman war timeline (1:28:16)
+1:28:16 1453 but it continues doma naga because the treaties continue to be put on you
+1:28:24 these are also the best you know what i'm saying all this is the same family
+1:28:32 whether you're in russia here or russia there land of roots there landon rooster america hearing
+1:28:38 america there it's all the same kindness they want the land for a maxim they want
+1:28:48 to land for atlantis nah man so we put it together man for a while
+1:28:59 the myth of mo sock the founder was a lost memory a fragment of an abandoned past a casualty of the adoption of greek
+1:29:08 mythology they just told you all this became greek centered and all that afterwards the imposition of roman
+1:29:16 rule or the expansion of christianity is talked about the orthodox invasion or expansion of christianity in
+1:29:25 a society that defined itself in terms of greekness romanesque or christianity most likely founder had become
+1:29:33 meaningless they would make they people meaningless monogamy they would make you meaningless
+1:29:40 but again we're just talking mozart founder of the kappa doshes fall of constantinople man
+1:29:50 kazaria whose capital city is cappadocia
+1:29:59 mazaka it was swerving through a swerving a makeshift phonetic transfer mazaka
+
+## Chapter 54: Mythology and memory (1:30:07)
+1:30:07 through a swerving but it was originally most soft
+1:30:17 we talking lasers and eleazars at liaison the high priest is the lazar
+1:30:27 the laser is the queso the khazari
+1:30:35 the khazaria is the lazar is the eleazar el hawa
+1:30:44 help him hawaii helps even with the czar title
+1:31:11 see where we had it a person appointed by government to advise on and coordinate policy in particular area
+1:31:20 these are all newer definitions 1917 and all that but an emperor king
+1:31:27 former emperor of russia you can't be a true khan if you're not appointed you know what i'm saying
+1:31:36 directly by the priesthood and the priesthood has everything to do with the lazar
+
+## Chapter 55: Caesar title definition (1:31:57)
+1:31:57 wow but now we're talking moroni again
+1:32:04 holy land through a swerving intriguing primal ancestor
+1:32:14 foundational legend mazaka the original name for the city that became kazaria noted that this name
+1:32:23 was derived from mossad the founder of the cappadocia okay
+1:32:30 cappadocia capital city what's up
+1:32:38 interesting thing when we talk about istanbul like we said you know now instant booze the center of a lot of this
+1:32:46 you know flow this ottoman flow and all that but istanbul notice the name though it's stamp
+1:32:55 right hebrew and in hebrew the city was sometimes referred to as cush
+1:33:02 cush tandina man man okay i think we get somewhere
+1:33:08 so where's ishtabu anything to do with kush i mean i had to go to the hebrew four Sign in
+1:33:17 well that's an interesting trivia fact ishtamboo originally called kush
+1:33:24 they call it kushtan dina christian dina rabati and we talk about them arabs and them rabbis
+1:33:32 talking hebrew literally great cush or great kush toddina or certain to kush ta
+
+## Chapter 56: Kush and Istanbul (1:33:43)
+1:33:43 istanbul is kush man kush stop where's the original it's damn boo you think it's right here
+1:33:51 why'd they have to put their bull on it why they put their bull on it all right just rounding some bases man press the
+1:33:59 one on one lego huh no hey just call me honor man just call me hano
+1:34:11 probably due to a distorted pronunciation of judeo man cut it man cut it man present-day israel has
+1:34:19 virtually disappeared so they don't use this name kush anymore it has virtually disappeared replaced by
+1:34:27 the hebrew transliteration of the turkish istanbul they transliterated out of kush man
+1:34:36 they don't use that kushtan dina no mo huh i wonder why they don't want this connection
+1:34:44 and you're gonna keep seeing this rum or rummy rumi title come up they're gonna connect it with the king
+1:34:51 king dynasty of course we're just talking khan but yeah this rum title keeps coming up
+1:34:59 to this roomy remy roomie just go
+1:35:11 aqua tamar is a special aqua they're not going to give you no real pictures of her but
+
+## Chapter 57: Queen Tamar of Georgia (1:35:19)
+1:35:19 we're talking to copper colored khan and i mean khan because in her own right
+1:35:28 her title is khan queen of georgia remember the
+1:35:39 vonnie mansker written in that georgia language right so tomorrow is proclaimed heir and co-ruled by her reigning father
+1:35:46 george iii now these are the righteous georgies you know you got the hijacked georges you got righteous georges
+1:35:55 you know at least they're under this cold keeping family you know i'm saying so these georges you know you can connect them to these
+1:36:03 bragging tonys right and the bragg and tony dynasty connect themselves to israel
+1:36:10 8th king of georgia 1156-1184 so anything pre-1200s you know i'm saying that's connected
+1:36:19 with this georgia flow this byzantine flow mazaka all this um you know this has a lot of israelite
+1:36:27 vibration too you know what i'm saying he became king when his father demetrius the first died 1156
+1:36:36 which was preceded by his brother's revolt against their father in 1154 so a brother revolted against their father kind of sounds like
+1:36:45 the david absalom situation his reign was part of what would be called the georgian golden age a
+1:36:53 historical period in the high middle ages so these golden ages another hit you talking israelites man
+
+## Chapter 58: Bragrantioni Dynasty (1:37:01)
+1:37:01 reaches peak of military power development george was the father acquainted tomorrow the great back it up
+1:37:13 again braggatoni dynasty a royal dynasty which reigned in georgia for the middle ages until the 19th century
+1:37:22 1800s when it's all happened being among the oldest extinct christian
+1:37:29 or hebrew you know because they just replacing the real labeling everything christianity to hide Sign in
+1:37:39 the hebrewism of it all ruling dynasties in the world in modern you you see the name of the dynasty is
+1:37:46 sometimes hellenized greek eyes referred to as the georgian brag ratings
+1:37:53 also known in english as their bracket shown and i will leave the link so you can dig on it further because it gets real deep
+1:38:02 into these bragging tonys man i just wanted to you know curve through this man as we going to press the 102 exclusive at 432
+1:38:11 the drop.com but uh all right so georgia third
+1:38:18 father tamar also called khan tomorrow is proclaimed air and co-ruled by her
+1:38:26 reigning father george iii 1178 but she faced significant opposition from the aristocracy
+1:38:32 aristocracy upon her ascension to full ruling powers after george's death of course you know i'm saying
+
+## Chapter 59: Queen Tamar reign (1:38:40)
+1:38:40 so tamar was successful in neutralizing this opposition and embarked on an energetic foreign policy
+1:38:47 aided by the decline of the hostile soldier turks here come these turks it's turks here's turks there's turks
+1:38:56 everywhere it's more there's more is there it's moore's all the time jamming up these
+1:39:03 ruling royal dynasties now you got tamar got to deal with these turks man these cold turkeys man cold turkeys now
+1:39:12 they said um and again thanksgiving they say he's about you know slicing up these turks or slicing the turkeys you know
+1:39:21 however their christian flowers are today but they said she had some some beef some opposition right some ops she had some
+1:39:29 ops right tamar had some ops okay so how did she defeat these ops i mean she
+1:39:37 had to get allies relying on military power elite tamar
+1:39:45 was able to build on the successes of her predecessors to consolidate an empire which dominated the caucuses so
+1:39:53 are these white people even caucasians because the caucuses belong to these asians these russians
+1:40:03 until its collapse under the mongol attacks mongol attacks we're talking genghis khan 1202
+
+## Chapter 60: Genghis Khan impact (1:40:13)
+1:40:13 it seems like queen tamar and this [ __ ] in this neck of the woods queen tamara was holding down the con ship
+1:40:22 during the worst of times her husband died
+1:40:29 her father died then she was married twice her first was more like a forced marriage thing
+1:40:37 uh 1185 to 87 to the ruse prince yuri now check it out
+1:40:45 they brought in the rules right i can't make this sound kevin ruse
+1:40:53 all right so she gets married and you know we're married to a ruse right i just said this is a ruse
+1:41:00 russia situation of course you know it has to be a royal family you know connection you know she
+1:41:08 wouldn't just be married anybody so he's this is yuri now we talked about before is this the same you're right
+1:41:18 all right just think about your ryan king david second samuel 11 we're going to get this again but
+1:41:25 uriah slept at the door he ends up you know beginning kill because david wants bathsheba right
+1:41:33 he's watching her bathe and all this stuff okay so for one-on-one i gotta at least one more time give one more hard push
+1:41:41 to innocent king david because i think they put some stink on david and they duplicated this yuri Sign in
+1:41:48 situation and yuri who was supposed to be the husband of bathsheba who then gets put in the front line for war
+1:41:57 ends up dying and then david mary sheba the first i believe a son gets
+1:42:04 he dies as a child as a curse type of thing and then here comes solomon and i say why would the most richest king of all
+
+## Chapter 61: Yuri and David connection (1:42:12)
+1:42:12 be blessed out of this union of this adulterous situation if this was the case but
+1:42:21 david later says man my hands are clean you know in his psalms he's like man you know i ain't sinned against nobody but why
+1:42:28 so that was his time to confess but he said i didn't sin against nobody but the creator
+1:42:36 so what did he say against your right or did they put the story in to smut his name uh he comes from a sinless man jesse he's a
+1:42:45 sinless man uh killiab is a sinless man right
+1:43:05 killian second son of daniel or david also known as daniel second son of king david
+1:43:14 one of three or one of four ancient israelites who died without sin including
+1:43:22 benjamin right 12 tribes of israel right benjamin jesse who's the father you're shy father
+1:43:30 of david abram who's the father of moshe but somehow moshe got some smart on his
+1:43:38 name or david got some smile on his knife but then daniel his son his bond is a sinless knocker who died without
+
+## Chapter 62: David and Bathsheba comparison (1:43:47)
+1:43:47 saying but david got some smiles it seemed like someone trying to put some smut on david's name
+1:43:57 by serving your ride the hittite is dead and we compared to sheba flow bathsheba flow with his queen tomorrow
+1:44:06 flow when he said is this the same flow is bathsheba queen tamar
+1:44:15 i mean queen of the kings to boil the gray
+1:44:39 she was regarded as a wise patron of culture arts sciences a devoted follower of the christian church mandarin hijack because
+1:44:47 the more that comes out the more you know they're just related to this far east orient you know i'm saying
+1:44:54 situation that was nothing to do with christianity a formidable warrior queen talking high
+1:45:01 queens in her own day and throughout history georgia was governed by several queens but only tamar was given the title mep
+1:45:11 or king she was the queen of the kings glory of the world kingdom of faith
+1:45:19 queen of the queens sound like the queen of the dragon drop game of thrones daughter king george the third third queen
+
+## Chapter 63: Tamar's royal power (1:45:28)
+1:45:28 burke of georgia tomorrow was born 1166.
+1:45:38 this is right around the press to flow david sauceland flow her status as king george iii's heir was unique a woman had never governed
+1:45:46 georgia before but her father determined and designating her as heir declaring it matters not if a lion is male of female
+1:45:56 while he was still alive he proclaimed tamar queen and vowed that they would reign jointly george iii
+1:46:04 thought that by doing so he would be able to teach tamar the art of monarchy while also securing her succession Sign in
+1:46:12 secession tamar on the other hand gave her first political test just or gave her first political test just after
+1:46:20 her father's death in 1184 she forged connections with other senior royals as well as the head of the
+1:46:28 georgian church michael the fourth marrying these to strengthen her claim
+1:46:35 to the throne tamar was pushed into an unhappy marriage
+1:46:43 now compare this with the bad sheba david flaw in second samuel except you know david's accused of murdering
+1:46:52 uriel uriah or yeah uriah but here she marries princess yuri
+1:47:00 compare the euro the yuri flow with this uriah
+
+## Chapter 64: David and Uriah narrative (1:47:13)
+1:47:13 and when the wife of uriah heard that uriah her husband was dead she made lamentation for her husband really
+1:47:21 and then went to mary david right come on man they try to make they're trying to put smut on both of them they're trying to
+1:47:28 make clean tomorrow seem like she's just gonna just bathe in the public and then say oops
+1:47:37 nah man something they ride something they ride
+1:47:46 talking to bruce right cave and roost land of ruse
+1:47:58 which means we gotta be talking about lady ruse
+1:48:15 the house of ann rose the ross clan ross
+1:48:22 lady ruse
+1:48:25 [Music]
+1:48:26 maybe the only surviving pitcher on the internet man they seem like they took a lot of legs down
+1:48:39 rusev
+1:48:52 queen of georgia bagrantioni of georgia 1194
+
+## Chapter 65: Prince Yury's role (1:48:59)
+1:48:59 died 12 50 12 45 daughter of david salzlin and queen tamar
+1:49:08 cerusa dad is the daughter of tabar daughter of king george right with
+1:49:17 weengenie.com now you want to see keep saying this oh sedia title as well the burdu khan or the
+1:49:25 goron duke you're going to see the island title pop up the oceania title pop-up these are
+1:49:33 all your family titles tomorrow the gray tamar is the wife of david saucelin
+1:49:42 david so they're ruling side by side
+1:49:52 son of jeter chaturan is depressed a child remember
+1:50:04 because david sausalin is also the son of roger haraju jadaron except they put the d on it but here we
+1:50:12 know we talking presta john who or who is president husband of lady hannah here
+1:50:22 here says the husband of princess rooseve which gives us the confirmation that rused is hannah
+1:50:30 hannah is a ruse but rusev is also
+
+## Chapter 66: David Salsland exploits (1:50:39)
+1:50:39 oh yeah the name of the daughter Sign in
+1:50:53 so the daughter of david is also david and tamara is also a rooster dad and so is her grandmama all right
+1:51:01 then you got prince tamar daughter of david the of georgia queen concert of cervan
+1:51:10 daughter of david iv okay so it keeps going is tomorrow time
+1:51:20 this is an earlier tomorrow same braga tony dynasty david the four
+1:51:30 son of george ii they're gonna keep going back from the you know back to the rooster dad
+1:51:37 so this you know different family trees of the same family
+1:51:44 princess rooster damn bragging tone so that's the wife of shadowrun or
+1:51:53 presta john okay putting it all together who's also lady hannah
+1:52:00 or connor okay
+1:52:12 i said hannah or come on man i'm out of here i'm out of here baby
+
+## Chapter 67: Georgia-Ossetian relations (1:52:19)
+1:52:19 so hannah in hebrew is also spelled with a c k or ak
+1:52:26 or c h or k na so when you see the hannah title it is the khan tyler
+1:52:34 like a davita david flow or anna anna also is the khan or anya
+1:52:42 or khanna or the land of canaan put it in at the end back to the hanan flow
+1:52:51 books of samuel you got hannah is the mother of the prophet samuel whoa
+1:53:03 sherlock all right a lot of talking i didn't i didn't i didn't put the samuel flow together because we're just
+1:53:12 talking the second samuel when you got this uriah flow that's yuri uriah david flow
+1:53:20 and samuel you know has a lot to do with this anointing of david okay
+1:53:27 right right okay and hannah
+1:53:37 is the mother of the prophet samuel also the khan
+1:53:43 [Music]
+1:53:45 also roosevelt the wife
+1:53:56 of president john baccaranteone right
+
+## Chapter 68: David Salsland and Tamar (1:54:05)
+1:54:05 of georgia like i said this rum title keeps coming up remind me of rome like like roma romani
+1:54:15 also roman rome come on man red man pomegranate
+1:54:22 promised land tomorrow now
+1:54:31 we know she's the wife of david salson this one has a different title for david sauceland they call him
+1:54:39 suleiman parawana paravane mongol chancellor in the court of self joke
+1:54:47 because this is during the babylonian exile man
+1:54:56 so the same roger hiraja whose son is david presta john son is david
+1:55:06 his brother is solid
+1:55:21 oh man okay okay take it real slow Sign in
+1:55:34 david sauced him right david sausan his wife is tamar
+
+## Chapter 69: Suleiman and Parawana (1:55:42)
+1:55:42 but not all the links are gonna give you that david salson here they don't even tell you who his wife is
+1:55:51 so you you know you gotta connect all these different titles of these davids you know i mean or you know names and
+1:55:58 different spellings same son of generon though
+1:56:07 son davis auslan son of jadarra prestige
+1:56:18 sedan is tomorrow or excuse me hannah
+1:56:26 and hannah and preston or russo dan and jeter they have david
+1:56:34 saucel got it got it
+1:56:41 who's also called solely ma because it's like president john he's the emperor of solei
+1:56:48 titled suli soli suli father of salamander first who will be the brother
+1:56:58 of david sauce also a suleiman and he will be chancellor in this court
+1:57:05 as an exilard in babylon
+1:57:17 so you got this georgia babylon flow [ __ ] counselor
+
+## Chapter 70: Uriah the Hittite story (1:57:28)
+1:57:28 [Music]
+1:57:29 in babylon got it all right so amazing
+1:57:39 tomorrow the greatest are we talking about she had to fight against these turks right it's more and more war
+1:57:47 tomorrow married twice her first union being to the rules prince yuri or uriah
+1:57:58 uriah the hittite whom she divorced
+1:58:10 so instead of david killing him in this story he gets divorced and expelled from the country so he did something shady
+1:58:18 he gets divorced and kicked out defeating his subsequent cool attempts so he tried okay well he got kicked out
+1:58:27 for trying to take over but this version of the story he's just a righteous servant and
+1:58:34 david just takes his woman you know what i'm saying like and this story with this david
+1:58:42 tamar situation which seems to resemble you know this bathsheba flow
+1:58:51 it's a righteous cool or i mean it's a cool and she righteously expels them and uh here comes
+1:59:00 her second husband the island prince david sauce like i said osetia titles allen titles
+
+## Chapter 71: Georgia and Mongol empire (1:59:08)
+1:59:08 popping up everywhere elania medieval kingdom now you talking
+1:59:14 persia ossetians they got all this over there now northern caucuses
+1:59:22 roughly in the location of later day casa all right modern modern-day oceania
+1:59:30 lania from an independence from its independence from the khazars in the 9th century until its destruction
+1:59:38 by the mongol invasion 1238 again all happening right after this gang is calm flow
+1:59:46 and by the time you know you got these you know kazaars later you don't know which which tribe is under these titles atSign in
+1:59:54 this point but at some point someone under the title or the elania title wanted
+2:00:01 independence from this khazar title now what time is this who's who's holding the titles down we don't know but we see that the same
+2:00:10 mongol invasion is up against tamar with the seljuk turks the ottoman turks the byzantine
+2:00:17 all this flow the same gang is calm flow 13th century 14th century flow is overlapping with this turkish overthrow
+2:00:25 ottoman flow and the fall of constantinople 1453 byzantine flow
+2:00:32 it's all one flow prince yuri
+2:00:41 initially
+2:00:42 [Music]
+2:00:44 she was unhappy right unhappy marriage she later publicly accused him of drinking and sodomy the nobility was
+
+## Chapter 72: David Salsland military commander (2:00:52)
+2:00:52 obliged to sanction her in force and the humiliated yuri was deported to constantinople
+2:01:00 despite yuri's attempts to return again tamar found herself a new suitor the island prince david
+2:01:07 sauceland david sausan is the son of roger here rogers chola ii presta john
+2:01:15 and it might be the one it might be the one that genghis khan rolled up on and they fought a war personally with
+2:01:23 what i'm saying but i believe this is the david right here in america georgia atlanta georgia america
+2:01:33 um that went ahead up with genghis con man thinking where head over games come
+2:01:40 and eventually led to this fall in 1453 after this doom diverse's paw poo boo
+2:01:49 bulldog to take down all y'all ravishing mammals issue vatican pebbles tricking adam and eve
+2:01:57 to buy the vatican apple david salson son of the preston
+2:02:07 now said uh leveraging her new husband previous experience as a military commander to
+2:02:14 develop and implement daring initiatives she also had two children by david sauceland a descendant of the noble bragg and tony femme
+2:02:23 so the bragging tony family by default must be the same family as the presta family the chola family
+
+## Chapter 73: Sainthood of Tamar (2:02:30)
+2:02:30 the soul is solely my family the israelite family that's why you got all these davids and davids and davis
+2:02:37 and anons and anna yeah let's go quickly man let's go quickly so i'm gonna leave these names for you tomorrow to grade georgia's queen of
+2:02:46 kings they keep saying she ruled in the golden age man
+2:02:54 queen of kings glory of the world kingdom and faith george's
+2:03:02 powerful noble saw tomorrow's soul roll as an opportunity to wrench back some of the autonomy
+2:03:09 they had lost under her ancestor king david iv known as the builder so this is david the builder
+2:03:17 she's the daughter of david the builder so not only does she marry a david she's
+2:03:23 the daughter of david the builder you gotta follow the davids in this flow
+2:03:31 let's just keep going a crazy real life story of george's only
+2:03:41 queen they didn't have the records of her Sign in
+2:03:52 fight in battle man but you know she was there that's why they call it warrior queen
+2:04:03 centuries after her death the sainthood was made official so now she's a saint just like all your other kinds
+
+## Chapter 74: Tamar's reign overview (2:04:12)
+2:04:12 we became saints today look at these dates again her reign lasted almost 30 years and
+2:04:20 after the sack of constantinople shack of the car byzantine same flow
+2:04:28 1204 that's two years after genghis khan invaded king david right here on this soil man
+2:04:35 [Music]
+2:04:36 she got caught in that same vacuum king tomorrow filled the power vacuum
+2:04:44 became an essential power at the crossroads of east and west
+2:04:52 unfortunately her son was unable to maintain georgia's stronghold in 1220 georgia fell to the mongol empire this
+2:05:01 is kangaskhan cool black guy more and more war man
+2:05:09 more and more war i'm talking tomorrow
+2:05:16 tomorrow
+2:05:22 [Music]
+2:05:26 saint tamara queen of georgia george of the roosh
+2:05:34 george the roost
+
+## Chapter 75: Georgia-Ossetian history (2:05:49)
+2:05:49 having taken off her shoes queen tomorrow climbed the hill of the matakini church of tattoo costs and
+2:05:55 knelt before the icon of the most holy theo taco
+2:06:02 i mean are these facts man after the initial victory of the georgian army launched into a series of
+2:06:10 triumphs over the turks here we go uh we're getting the babies out the bat for our neighboring countries began to regard georgia
+2:06:18 as the protector of the entire trans caucuses by the beginning of the 13th century twelve audits georgia commanded
+2:06:26 a political authority that was recognized by both the christian west and the muslim east east
+2:06:34 georgia's military success alarmed the islamic world right so tomorrow coming up
+2:06:41 got him all should get alarmed islam sultan rock aldeen
+2:06:47 was certain that a united muslim force would definitely decide the issue of power in that region and his enormous
+2:06:55 armies marched on georgia 1203 they came closer and closer right
+2:07:05 john the press depressed to john and supposed christian king and priests man
+2:07:12 the hebrew god let's go of a medieval kingdom in the interior of asia among biblical encyclopedia
+2:07:21 the locality of which is vague and undefined in the 11th and 12th centuries the nestorian missionaries penetrated into eastern
+2:07:30 asia made conversions among the kharit crete shout out big [ __ ] man
+
+## Chapter 76: David Salsland exploits (2:07:38)
+2:07:38 he know his history big crit tartars man which according to the earlier reports are said to have included the con or Sign in
+2:07:46 sovereign of the tribe the khan is the sovereign american they took the title america which means they took his
+2:07:54 sovereignty ang or ong khan is wang or king
+2:08:02 wan john is on who resided that car car and back to the car
+2:08:09 back to the way back to the car key
+2:08:17 cherokee car coral and to whom the afterwards celebrated genghis khan was tributary
+2:08:24 genghis khan stole this kind this name the syrian missionaries translated by analogy with their own language
+2:08:32 converting ongoing to hey let's go
+2:08:44 shout out to the bro so yada ton or yakata or yucatan they don't sound like jock town huh
+2:08:54 and rendering khan by priests again khan means priest
+2:09:04 where my khan's at amaro khan gone up preached up and their reports to the christians of
+2:09:12 the west accordingly their royal cover figured as at once a priest
+
+## Chapter 77: Tamar's religious devotion (2:09:21)
+2:09:21 and the sovereign of rich and magnificent kingdom they took your kingdoms your principalities
+2:09:29 your immovable goods man genghis khan having thrown off his allegiance a war ensued
+2:09:36 so he threw off his allegiance he threw off his loyalty to the president to the khan
+2:09:45 to the priests car a war ensued which ended in the defeat
+2:09:52 and death of hong kong in 1202 whoa so we surfing this wave
+2:10:01 and they keep bringing us to these dates it's 1203 1204
+2:10:10 now they say this united muslim force definitely could definitely decide the issue of
+2:10:18 power in the region and his enormous armies marched on georgia 1203 i'm just saying in 1202 is when genghis
+2:10:26 khan defeated the president they said right or his son da weed or david salseland
+2:10:34 son of the president i mean which one was it they don't know but it's all happening
+2:10:42 it's all happening
+2:10:47 [Music]
+2:10:49 so here comes tomorrow 1202 fighting the same forces having a camp near basiani rook a
+
+## Chapter 78: Georgians and Muslims conflict (2:10:56)
+2:10:56 messenger to queen tamar was an audacious demand to surrender without a fight and reward for her obedience the
+2:11:04 sultan promised to marry her on the condition that she embraced islam come on man you want to islam us today
+2:11:13 you try to islam the queen tomorrow wife of da we daughter of david the builder
+2:11:22 they clearly weren't islam that's why you islam it's more and more war these turks man cell jukes ottomans
+2:11:30 we're talking moab in there however he stated that if tamar were to cleave to christianity he would
+2:11:39 number her among the other unfortunate concubines in his harem when the messenger relayed this is just
+2:11:46 straight disrespect they bring in this queen right the noble man was so outraged that he slapped him in the face knocking him
+2:11:53 unconscious like man embrace islam you must be unconscious Sign in
+2:12:04 that come at queen tomorrow's command the court generously bestowed gifts upon the ambassador and sent him away with the georgian envoy and letter of reply
+2:12:14 your proposal takes into consideration your wealth and the vastness of your armies but fails to account for divine
+2:12:21 judgment while i place my trust not in any army or worldly thing but in the right hand of the almighty
+2:12:30 power awa in the infinite aid of the tao which they call the cross sticks
+
+## Chapter 79: Prester John investigation (2:12:39)
+2:12:39 we're talking the tao the tower my naga last letter in hebrew
+2:12:48 the sign that marked the covenant boy got knocked unconscious asking her
+2:12:55 to embrace islam brother don't islam us today you tried to force known the queens
+2:13:03 you married into our mothers to get your nobility we see clearly
+2:13:12 got slapped in the head bone your proposition man if you talking about wealth but you ain't talking about
+2:13:20 your devi your divine judgment with a while with our creator well i place my trust not in any worldly
+2:13:30 thing or army but in the right hand of the almighty power and the infinite a
+2:13:37 of the tau which you curse the will of hawaii not your own shall be
+2:13:44 fulfilled the judgment of hawaii and not your judgment shall reign i'm talking about the queen man
+2:13:54 queen tomorrow or
+2:14:01 girl cool ha tune tomorrow
+2:14:04 [Music]
+2:14:06 and instead of david the fourth the builder they this title for david as guess
+2:14:18 here you go this room or wrong room also known as
+
+## Chapter 80: Georgia's golden age (2:14:27)
+2:14:27 dimitri and they even got a mohammed title for because of this whole persian situation so
+2:14:34 he would also be the shah the shah is also the so appears that they even throw muhammad titles on
+2:14:43 israelites man because she wouldn't be converting to islam if she was already islamic so her
+2:14:50 daddy can be representing islam but he's carrying a title under this you know babylonian captivity eating all
+2:14:59 this situation so you know we're just dodging the hijacks okay
+2:15:08 and he's also the husband of rusev day oh man okay so back to the rules let's keep going
+2:15:19 david sausslin husband of tomorrow got it got it tamar daughter of david the fourth david
+2:15:28 the builder got it got it princess rusad
+2:15:34 wife of jadarra mother of david sausslet all right back to tabar okay
+2:15:42 got it and then you got this princess yuri which again we compared to uriah the head tie did david slay a man
+2:15:51 or is it innocent are they you know a false witnessing on the bro on the condyle we
+
+## Chapter 81: Mythological figure Salsland (2:16:00)
+2:16:00 saying he killed a man to smut his name up saying bathsheba's over here taking the some bath in the open you read the
+2:16:08 story just bathing openly for everyone to see does that sound like the aqua or are they putting false weddings and all that Sign in to create a story to smut up their
+2:16:17 name when uriah you're right
+2:16:27 uriah the hit time could be yuri right
+2:16:36 who got expelled because of some cool he said sodomy they said all kinds of things he's the ex-husband of
+2:16:44 tomorrow right bagrantini tamar the great
+2:16:53 uriah or yuri uriah or yuri
+2:17:07 the nobility proposed yuri or uriah andrei vitz andre like andrews because
+2:17:15 he's a ruse kevin roose duke all right but you got good roots bad
+2:17:22 rude she got a good israel bad is it you know what i'm saying so he was over there set tripping this choice was supported by the
+2:17:30 catholic coast mikhail and tamar's onru sedan who was a powerful figure at the court
+2:17:37 yuri was fetched and the two were wed with tamar remaining the ruling monarch so he was
+
+## Chapter 82: Consequences of Islam proposal (2:17:45)
+2:17:45 you know he was second fiddle he didn't like that yuri proved a successful military commander which was especially valuable
+2:17:54 because tomorrow usually only accompanied the troops partly without leading them into battle however the two did not get along well and yuri was
+2:18:03 reputedly debauched in frustration tamar requested and was granted an annulment
+2:18:22 offered that if tamar converted to islam he would make her his wife if not a concubine tamar had a large georgian army
+2:18:30 assembled in david sauceland leaded in victory over the several days long battle of bossini we gotta dig on that
+2:18:39 1202 whoa whoa whoa so david went to war in 1202
+2:18:48 the same way that they say genghis khan defeated the um khan in 1202 but who's the uncon for the dismount at this time
+2:18:57 my goodness david saw some led him in the victory at the battle of bassini
+2:19:06 in 1202 a muslim attack genghis khan so now you see this genghis khan is synonymous with
+2:19:14 this muslim flow this islam flow the kublai all that hijack is synonymous with this islam takeover
+2:19:22 [Music]
+2:19:24 counterattack several years later failed and in 1206 georgian forces occupied erze common cars davis saustan died 1207.
+
+## Chapter 83: Tamar's religious reply (2:19:35)
+2:19:35 over here it says the ump died in 1202.
+2:19:38 this is the same person same thing let's go for the dismount
+2:19:47 prince of melania he's chiefly known for his military exploits during georgia's war against
+2:19:55 the muslims against the moors
+2:20:03 that's why they don't want to talk david they don't want to talk david sauce nah son of the president
+2:20:12 no they don't want this conversation man david sauceland ocedian prince military
+2:20:19 commander now they don't want that
+2:20:26 tomorrow's husband let's go the georgian and ossetian relations is far longer Sign in
+2:20:33 than just a century they went through the most difficult transformation that this started when during the ancient
+2:20:41 times when allen's the ancestors of the modern hosetians living in the foothills of the caucasian mountains frequently went
+2:20:48 through dario george attacking the cartly iberian rain they was that was going in
+2:20:56 on these iberians right but this ended in friendly allied and even related dynastic relations between
+2:21:04 the two nations and lania and george one of the best examples of this was in 1188 david sauceland zarina
+2:21:13 uh czar or king tamara's wife or her husband's second husband
+2:21:21 second husband being her spouse gave him many opportunities to do a lot for the georgian government 1191 a group of
+2:21:28 quarters disgruntled with the queen's policy called prince yuri the husband of tamar back to constantinople where he had been staying
+2:21:36 and stirred up a large-scale rebellion so yuri came to rebel is that why he got killed or did david just kill an
+2:21:44 innocent man on the front line like they say and second sammy so the messengers went
+2:21:52 came told david all that johanna did and the messenger said unto david the men prevailed against us came unto us to the
+2:22:00 field we were upon them even until the entrance at the gate and the shooters shot at your serves from off the wall and some of the king's servants are dead
+2:22:09 and they and your servant uriah the hittite die then david said to the messengers this
+2:22:17 shall you say unto joab let not this thing displease you for the sword devours in one manner or the other make your battle more strong against the
+2:22:26 city overthrow and encourage is that what happened or did he rebel
+2:22:36 was there a rebellion with this jury because david saw some was fighting
+
+## Chapter 84: Suleiman and Parawana titles (2:22:48)
+2:22:48 against all these cell jugs man the powerful man was also highly educated was distinguished for his many
+2:22:54 skills some historians say that david is the real author of the great epic poem that knight and the panther skin oh now
+2:23:01 we're talking black panthers man and it keeps saying he died in 1207.
+2:23:09 this mountain right here press the 101 bonus time man i hope you all just enjoy the flow for the bonus
+2:23:16 uh the name george we've been talking about this george title again you got your righteous george and your hijacked george i'm about to get on these
+2:23:24 flapjacks in real time man the biblical meaning for the name george what is the meaning for george man they
+2:23:31 say one who walks the earth a farmer so you're talking about a husband right like husbandry one who is walking the earth one who's farming the land telling
+2:23:40 the land that's the title george so don't get it twisted when we talk these george titles man
+2:23:49 what it that we say about this man what about we say
+2:23:57 be gracious unto me or her why according to your mercy according to the multitude of your compassions blot out my transgressions
+2:24:04 did he kill a man wash me thoroughly from my iniquity and cleanse me from my sin for i know my
+2:24:11 transgressions i know what i've done and my sin is ever before me against you
+2:24:18 you only have i said he didn't talk about killing a man he said against you Sign in
+2:24:25 only have i said now you could translate that how you want to but
+
+## Chapter 85: Tamar and Yury divorce (2:24:34)
+2:24:34 what does he mean against the creator oh and if he did he did i mean we we know david is a warrior you know he kills men
+2:24:41 on the battlefield but is he a murderer is he guilty of murder or are they being false witnesses
+2:24:48 against an innocent knocker is he guilty of murder
+2:24:57 and done that which is evil in your sight that thou may be justified when you speak and be in the right when you judge behold i was brought forth in
+2:25:05 iniquity and incendia my mother conceived me behold thou desires truth in the inward parts make me therefore to
+2:25:13 know wisdom in my inmost heart a wild purge me with isab and i should vote i should be clean wash me and i
+2:25:21 shall be whiter than snow make me hear joy and gladness that the bones which thou has crushed may rejoice
+2:25:31 hide your face from my sins and blot out my iniquity create me a clean heart oh and renew a steadfast rock spirit within
+2:25:40 me cast me not away from your presence and take not your holy spirit from me restore unto me the joy of my of your
+2:25:49 salvation and let a willing rock uphold me then will i teach transgressors your
+2:25:55 ways and sinners shall return unto you deliver me from blood guiltiness
+2:26:02 while my salvation so shall my tongue sing aloud of your righteousness a wide open your
+
+## Chapter 86: David's battle victory (2:26:09)
+2:26:09 open down my lips and my mouth shall declare your praise for thou the light not his sacrifice
+2:26:18 else i will give it now we don't need to be sacrificing animals man
+2:26:27 hawaii's not delighting in that it's it's game over for that thou has no pleasure and burn off man
+2:26:37 the sacrifices of a while are broken spirit and broken and contrite heart oh wow thou will not
+2:26:46 despise you remember the cold david said
+2:26:53 blot out my transgressions cleanse me with a renewed spirit
+2:27:01 so that we are not putting no powers before hawaii taking hawaii's name in vain we keep our shabbat we honor our frame
+2:27:10 on our shape our mother the father we're not murdering we ain't sliding on each other no more
+2:27:17 we're not committing adultery we're keeping our oaths we're not stealing from our brother our sister we're not their false witness and we're not
+2:27:25 coveting our neighbor our brother anything of his man anything of our sisters we're not coveting this
+2:27:34 now we're popping off with thunder and lightning man so they invaded they searched out they get they they vanquished my naga they
+2:27:43 subdued all sarasotas
+2:27:46 [Music]
+2:27:49 okay this is for the lady dragons on the wall given a
+
+## Chapter 87: Georgian and Ossetian relations (2:27:55)
+2:27:55 hannah right connor favor grace he hawa has favored me
+2:28:04 with a child which is jewish hebrew grace yeah man the flower yeah
+2:28:14 the craft hawaii work maury to shine glow Sign in
+2:28:23 man my sister's got that glow give out love radiance man we poppin all
+2:28:30 cons priest anna annia also known as lady gabaret
+2:28:38 hannah right rajah raja jataram first presta talking to voynich manuscript the hebrew
+2:28:48 georgian language right indian language now we know we're talking the royal house
+2:28:59 and his son by his black pantheon wife was king vicarama pandian he had at least three sons ryan we're talking
+2:29:07 about the panty is the panty and prester john
+2:29:14 three sons by his hebrew wife lady gabaret hannah and then we got david
+2:29:21 salson popping off the eggs of lark georgia and he got his son hanan or annie or
+2:29:28 anyone prince of king of the hebrews and to hammer and his son soliman hebrew prince of
+
+## Chapter 88: David's political experience (2:29:36)
+2:29:36 king of talamas mary queen limbu labana of rubati
+2:29:44 hi amazon queens hanan anya lady gabriel had hannah was
+2:29:52 discovery title the goveret
+2:30:11 is the gaba wrath together for the dismal
+2:30:19 is the gaba rat lady hannah
+2:30:27 [Music]
+2:30:31 or the gevora oh boy
+2:30:38 the gaba wrath let's get it
+2:30:49 queen so that lady gabba wrath gabbard wrath is the queen by knocking the lady right
+2:31:03 you know we just speaking hebrew here man lady queen right gabor gabrora
+2:31:10 [Music]
+2:31:12 first sarah sephirah of the kabbalistic tree of life so this queen is even connected with this
+
+## Chapter 89: Yury's rebellion (2:31:20)
+2:31:20 tree of life right it is the second of the emotive attributes of the sephiroth it sits
+2:31:27 below bana across from cassette and above ha i mean you gotta dig on the kabbalistic tree of life but kavara is
+2:31:35 the essence of judgment didn't she say hey only the judgment of hawaii's what i
+2:31:43 care about not your titles and your riches she turned down islam because of the judgment of her
+2:31:51 the essence of judgment and limitation and corresponds to all in the element of fire my aquas are
+2:32:00 popping off in about here it is written and who are the officers we learned that they that
+2:32:09 there are three strength godvorah is strength fire is the officer of all the holy forms
+2:32:18 gaborah is the officer of all the holy farms we're talking about the khan to the
+2:32:27 left of the blessed holy one he is gabriel the vora is associated with the color red
+2:32:36 interesting right we're talking about the great fire of hawaii surfing the wave in real time heading
+2:32:43 battle time we can't talk fire without talking kamehameha Sign in
+2:32:51 dragon balls man y'all think it's play play
+
+## Chapter 90: David's military exploits (2:33:00)
+2:33:00 are you dragon ball heroes we're talking that fire we're talking lady dragons on the wall who got that
+2:33:09 car that car man
+2:33:18 we're gonna get back on our nobles man our royals man back to our roads back to our queens
+2:33:26 back to our guevaras dragons on the wall
+2:33:34 the cherokee drag goes the she the key the car
+2:33:42 that's separated from the rest of the hijacks the khazar
+2:33:49 khan kings which is the lazar the lazar
+2:33:59 because the casa is a very of the lazar
+2:34:11 we back man we're talking liaison high priest grandson of air we can't talk air without talking moshe
+2:34:20 foundational legend foundational legend for the region older
+2:34:27 than the adoption of greek myths josephus tried to put him in the
+2:34:34 genealogies as messiah we're talking mozart intriguing primal ancestor for those that are able to understand
+
+## Chapter 91: Georgian-Ossetian alliance (2:34:42)
+2:34:42 right mazaka through a swerving through a makeshift phonetic transfer
+2:34:49 now mosaic the most sock moses has become meaningless it's now kazari quezon
+2:35:02 we gonna keep it riding for our queens man who built an empire
+2:35:11 under tomorrow georgia reached its greatest territorial political height
+2:35:19 just sit on that for a minute man david's surname sauceland is the first
+2:35:28 known instance of it being used as a personal name the name is derived from the mythological figure sauceland
+2:35:36 what y'all heard about a mythological figure sauce who was one of the leading figures in
+2:35:43 the oceanian art epics whoa see we finally got a hard hit on what this sauceland title is all
+2:35:51 about and they're relegating it to mythology again just like most uh
+2:36:00 casualty of the adoption of greek mythology now our our nagas our foundational legends are
+2:36:09 intriguing primal ancestors remain completely obscure
+2:36:17 fragment of an abandoned past lost memory a lost memory
+--- END OF TRANSCRIPT (PARTIAL — tail pending) ---
+
+## Chapter 92: David Salsland government work (2:36:22)
+2:36:30 great fire hawaii mythological fire now
+2:36:38 so we gotta get on these snart epics now i guess mad cause the sauceland tide was
+2:36:44 coming out of this uh this flow that gives us a whole
+2:36:52 another rabbit hole some more bread crumbs man imma dig on it you know preston 102.
+2:36:59 here we coming in hot digging on the sauce lens more on the pantheons and some more on the cholas
+2:37:06 in this chaturang flow just press the giant
+2:37:15 the water to the cars for your contribution brandon zavala david a
+2:37:23 all my nagas we got nagas on the move we need your support your continued support
+2:37:29 [Music]
+2:37:30 you know for them
+2:37:31 [Music]
+2:37:35 hey they've taken all our our old testament you know
+2:37:44 just turn it into revelations right but what are they having revelations of what's their 16th century apocalyptic
+2:37:52 visions about 1500s dragons man seven-headed dragons coming out the wall
+2:38:02 dragons dragons everywhere in the sky man dragons dragons everywhere
+
+## Chapter 93: Yury rebellion and deportation (2:38:04)
+2:38:11 you know whenever they think apocalypse here
+2:38:18 comes the comments man and some uh people off the water
+2:38:27 dragons dragons everywhere we talking about lady dragons on the wall lady hannah
+2:38:36 or is it lady uh khan the water for surfing the wave
+2:38:44 in the 101st installment of the presto john investigation
+2:38:51 bonus style for the tribe tribe surfing away for the clan ruse we brought it all back
+2:38:59 to the truth and we did it with class and we did it with style my noggin and i appreciate all my knockers
+2:39:08 for the class for the style that you continue to rock with for the nobility that you continue to raise up
+2:39:15 and you never stop the drop for the queens for the lady dragons on the wall
+2:39:22 all praise are created stay up suit up choose allow
+--- END OF TRANSCRIPT ---

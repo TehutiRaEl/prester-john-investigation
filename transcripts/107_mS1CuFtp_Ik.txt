@@ -2,12 +2,1392 @@ n: 107
 title: Prester John #105 | David Reubeni and Hebrew Ha'Mashiach Antiquity in Habur, Heber, Khaibar, Quivira
 video_id: mS1CuFtp_Ik
 url: https://www.youtube.com/watch?v=mS1CuFtp_Ik
-duration_seconds: 10673
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 10672 (2:57:52)
+published: 2023-02-03
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 3418
+likes_at_capture: 167
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-12-01 06:24-06:41 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 1225 (verified by count from the saved panel PDF + verified tail read: 1202 from PDF, 23 appended from tail)
+first_segment: 0:02
+last_segment: 2:57:43
+fetched_date: 2026-12-01
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/107_mS1CuFtp_Ik.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space. Tail (after the PDF cutoff at 2:53:43) from the live panel read in the same browser run (analysis/tails/107_tail.json), overlap-verified against the PDF.
+- This report's first-3/last are PLAIN blocks: the first segment is PDF-sourced (the panel print is the source) and was checked against the report's first-3 block; the last segment was verified against the report's tail block.
+- Report format for this batch: numbered chapter lists ("N. Title — time"), plain-line tail blocks, no separate overlap anchors; corroboration is from in-range tail segments where the PDF overlaps the tail (>=5 EXACT, or unanimous agreement where the overlap holds fewer than 5 segments -- thin-overlap rule), and from the report tail block + first-3/last check where it does not.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button was ignored for this batch per the assignment, so no CC-button reading is established — the "Show transcript" panel is the source of truth.
+- Repairs (4): Variant-I dropped empty segment 3:07 (no text in print); Variant-A split 23:29/23:37; chapter-mangled restore ch46 'Lineage of Rubini' (1:50:29) from 1:50:19 line; heading Sign-in strip ch3.
+- 'Sign in' bleed: 37 segment(s) contain the trailing "Sign in" UI token (page-chrome bleed, same class as the 2187 counted across #001–#104); flagged, NOT bulk-stripped — cleanup pass is ledger item pj-signin-bleed.
+- MISSING SEGMENT(S): the panel print shows the timestamp(s) 3:07 with NO following text before the next timestamped segment (the 'Skip navigation' chrome tokens sit on their own lines where the text should be); the segment text was not rendered and no other source in this run carries it, so the timestamp is dropped rather than invented around. The gap is recorded as genuine, not filled.
+- CHAPTERS: chapter times in the report are Chapters-tab-style times (auto-generated per the report); this file's times are first-segment-derived (0-30s after the report times, as elsewhere). One chapter heading was restored from a chapter-mangled line (ch46); its time is the first segment after the heading (1:50:29 = the report time exactly). One heading was cleaned of trailing 'Sign in' bleed (ch3).
+- DURATION: the stub said 10673s; the report player duration is 2:57:52 = 10672s, consistent with the last tail segment at 2:57:43. The report duration governs.
+- TAIL: 7 in-range segments (2:52:50-2:53:43), all EXACT; 23 tail segments appended after the PDF cutoff at 2:53:43.
+- MISSING SEGMENT: the 3:07 timestamp is dropped (Variant-I) -- the panel print shows it with no following text before 3:17; see the MISSING SEGMENT note above.
+
+## Chapter 1: The quest for inheritance (0:02)
+0:02 but we your people whom you have called your first born yeah who's the first boy
+0:11 your only children and your fervent lover are given into their hands
+0:18 now if the world is made for our sex why don't we possess our world for an
+0:24 inheritance how long will this endure what Naga ain't asking this question
+0:32 right now how much longer do we gotta hold up to get some help
+0:40 hard to trust and now you turn coat knock his treaty making nuggets more and more war
+0:47 let's go and edges chapter 7 verse one let's go second Andrews chapter seven let's go
+
+## Chapter 2: The narrow entrance path (0:55)
+0:55 when I had finished speaking these words the dragon and the angel which had been sent to me the nights before was sent to
+1:04 me he said to me rise cool address and hear the words that I have come to
+1:11 tell you I said speak all my Lord then he said to me there is a c set in a wide place
+1:21 that it might be Broad and vast but it's entrance is set in a narrow place so as
+1:31 to be like a river whoever desires to go into the sea to look at it or to rule it if he didn't go
+1:39 through the narrow entrance how could he come into the broad part well whoa
+
+## Chapter 3: Inheritance and danger (1:49)
+1:49 oh wow another thing else there's a City built and set in the playing country and full
+1:58 of all good things but its entrance is narrow and it's set in a dangerous place to fall having fire on the right hand and deep
+2:07 water on the left there was one path only one path
+2:14 between them both even between the fire and the water so that only one person can go there at it at once
+2:22 if this city is now given to a man for an inheritance if the air if the air doesn't pass the danger before him
+2:31 how will he receive his inheritance I said that is so low
+
+## Chapter 4: Israel's decreed portion (2:41)
+2:41 then he said to me even so also is Israel's portion I made the world for their sakes
+2:48 what is now done was decreed when Adam transgressed my statues
+2:59 so these words as Angels kicking is directly from Hawaii and he's giving that real rap that real spillionaire man to give clarity to the con estrus even so also is Israel's portion I made
+3:17 the world for their sakes what has now done was decreed when Adam transgressed my statues I made the whole
+3:26 world for your sakes what do you mean where's your inheritance you giving that up when you're out of code
+3:33 well he didn't listen now you ain't listening and what's that Adam what's that athlete eating about man see the Discord we're gonna get some
+3:42 more of that you know we're gonna keep that investigation going into the apple of heat and man that golden fruit that
+3:49 Golden Nugget on the Catalan map let's go and welcome to President John 105. can
+
+## Chapter 5: Building the drop nation (3:58)
+3:58 you believe it 105 president jobs can we go to 200 you know if we go to
+4:05 200 man when we go to 200 man we're going to be exclusively at 432 to drop.com
+4:13 all praise the wall you know everything's an opportunity you know a website was being jammed up so you know I decided to kick some more president
+4:21 John's right here on YouTube and I believe that's the right thing because a lot of a lot of new wave Surfers are right here so I hope this is a good
+4:29 intro for you um yeah just served away see uh I mean the beautiful thing about the water is that you never know what the
+4:37 tide is bringing in you never know man every time you wake up top of the Soul Bowl you never know what that wall is bringing in man so keep yourself open
+4:45 man don't let yourself get jammed up hi Jay uh don't let no one control your frequency don't let no one control your energy you have no power over you my
+4:53 nugget you got the car right we got the car and we are drop Nation
+5:01 we got that wall and the address is talking about the
+
+## Chapter 6: The narrow path created (5:12)
+5:12 water the fire the water the narrow path to the Open Water how you gonna get to the Open Water if
+5:19 you don't go through the Narrow Path yeah I made the world for their sakes
+5:31 I made the world for the sakes but it's now done with the Creed by or when Adam transgressed my statues then the
+5:39 entrances of this world were now made narrow oh Sign in
+5:46 whoa so that changed that apple of discord um
+5:53 it changed the path itself you had an open path right now we got a narrow path
+6:02 and this wasn't one man's decision according to the store right this is two people's decision this is feminine
+6:09 energy and masculine energy making a choice right the dragon in the garden says hey man look
+6:17 you ain't never seen this clearly before I said don't eat that fruit yet man he didn't say never ever ever ever ever
+6:26 you know it just wasn't time you know the command at this point was don't eat the fruit it's like you telling your child don't
+6:35 cross the street I'm not saying never to cross the street but not now I mean there's cars coming
+6:42 there's buses coming there's random hijacks walking around you know I'm saying hold up you know
+6:49 stay stay close to I'm uh uh bye that's what the command is don't say it in two dimensions
+6:57 and it's not like Hawaii doesn't want Adam to see clearly and Eve to see clearly to see clearly
+7:04 there's an order to how you get your information there's a vibration to it you don't feed a child or a baby you
+7:11 don't feed a newborn baby a big place a big plate of steak right they don't they shouldn't be eating steak right a
+7:19 newborn baby and in many ways our our diet should be like a newborn child
+7:26 ain't nothing pure than Mama's milk man so we got to get that Arma
+
+## Chapter 7: Supporting the mission (7:34)
+7:34 so the the path was open then it got narrow once the outer
+7:41 coldness hit the transgression and what happened the Andrew says verse 12.
+7:46 pull up these links man you know I do a lot to make sure I get these you know all the links we go through right to you
+7:53 you don't have to wait for a press to pack to drop you don't gotta you know pay for information over here and uh you want to support your support but we
+8:01 always have dropped the information straight up I don't monetize the press to John's I don't monetize all the full full drops we drop there's no
+8:09 advertisements on these unless they force it you know I'm saying you know the hijack's always uh busy but you know we we monetize our drop Clips only now
+8:18 to raise money for Joy world and that's it man so you see we building a after all my nuggets contributing my steady contributors please click the links
+8:27 below uh you know scroll down and click that link please support Joy world because that's what we're building it for but you don't get no Jam UPS
+8:35 advertisements monetizations on our presser johns or full length drops that we dropped when we've been dropping you
+8:43 you don't get no interruptions I don't want nobody interrupting our flow man so allow while this is how we run our flow our channel right here
+8:52 um this is only uh what we do on YouTube is only like a Slither of what drop nation is doing behind the scenes so never get it
+9:01 twisted thinking that this is about YouTube you know saying we we enjoy teaching but we also enjoy building man you never know
+9:10 who we building with and how we building it that's the beauty you know I'm saying we we keep it on you know um we do our best to protect our knockers
+9:19 you know I'm saying privacy man you know what I'm saying um and it's a private flow it's a private building sometimes
+9:26 we come out you know I'm saying we'll show you we'll show you us you know join the land here and there but other than that Sign in you know it's a private bill you
+9:34 know you don't see his songs on Zoom every every week you know doing all that but look out for the sobone podcast man that's a way to see the cons you know
+9:43 I'm saying have a conversation and also contribute to that so a lot of why to the dragons on the wall for keeping the water flowing at four three two the
+9:52 drop.com look out for us man exclusively that's our home it's a home drive Nation
+10:02 many are trying to duplicate as many fantasy duplications but um there's only one spiral man
+10:10 there's only one way and we all the way up we're not above the barrier that noon is RC the sea belongs to us
+10:19 the nine is us and the spiral Is Us you know sometimes you in the spiral you don't know if you're going up or down in
+10:27 that spiral it looks the same Until you realize and I hope all my novice realize before it's too late if you're going on a
+10:36 downward spiral it's in your control you know I'm saying to reverse that frequency man and uh get on the one man
+10:44 you know what I'm saying Get on the Good Foot Man start flying nine above man Allah oh wow let's go
+
+## Chapter 8: Spiritual investigation (10:53)
+10:53 that wall question John's about the water this is your first press of John if you belly flop and President John 105
+11:00 congratulations it takes a lot of a lot of stones to barely fly you press the 105 and have never seen any press the
+11:08 job hey man click the playlist below we're gonna make sure we put the playlist in so you can surf the wave hey welcome this is what we talk about
+11:16 man that water man welcome we ain't talking about nothing crazy we're about to start talking about a little David rubini man but you know it's all good
+11:24 it's all good maybe some of that Daniel and matter of fact let me put this in now far it slips my mind I want to
+11:33 get back into uh that damn new man Daniel s
+11:43 cool mix yeah you can spell cooling with a q or whatever
+11:50 okay you can spell with a Q okay all right that's just my reminder to get on on the
+11:58 on a Killian flow because Kelly it is the second son of King David with Abigail die we you know what I'm saying
+12:07 so we on that come come remember what remember cool man you know it's a good time awesome talk about the cool meeting I'll make
+12:15 sure we know you might be a brand new wave sorry for just because we're in 105 doesn't mean we're gonna forget about you man we got you my nuts man
+12:25 what click was that hey
+12:34 I forgot what this Lake was but hopefully we give some time good definition man for you to rock
+12:42 oh yeah this is one of my favorite links right here this uh our modern Publications got got a lot of Drive man
+12:50 gonna get on this cold flow because remember generally we're just talking about Rising standing if you're spiraling up if you truly are on that
+12:59 nine Spiral Flow you got that new that means you won't rising up
+13:08 so if you're gonna be on and Beyond keep Rising keep the water flow
+13:18 we're just talking about rising up you know all right cool hello let's get a little more of this address
+
+## Chapter 9: Perils and toils (13:25)
+13:25 second ezres chapter 7. Sign in
+13:29 we in verse 12 then the entrances of this world were made narrow
+13:37 sorrowful you going through you know some Jam UPS you feel like they targeting you man you feel like you're
+13:44 getting uh picked on it happened after the transgression
+13:54 and toils you tired of working you tired of being a Slave it happened after the transgression
+14:01 they are but few and evil full of perils and involved in great toys for the entrances of this greater world are wide
+14:10 and safe and produce fruit of immortality
+14:18 so this narrow path is what you might be feeling right because this narrow path is harder for
+14:26 that water to flow you know we mad at them damming up our dams these
+14:38 damn dams and flooding out our Naga cities but that path was created by us being out of
+14:46 code serving other powers idols toils some you so tired of laboring for
+14:55 a boss you need paper and plastic it's the narrow uh interest that was
+15:02 created by the transgression it's been a long time without a k Israel
+15:11 Hosea three long time without a king that's created by the transgression
+15:19 toys some sorrowful narrow but listen there are but few and Evil
+15:27 they are but few and evil full of perils and involved in great toils
+15:34 for the entrances verse 13. excuse me yeah verse 13.
+
+## Chapter 10: The greater world (15:39)
+15:39 the entrances of the greater world are wide and safe we have to get there
+15:46 but we gotta go through the narrow entrance a baby got a baby gotta go through the
+15:56 narrow entrance you know to get to this greater world right to be born
+16:03 and you know address talks about you know uh all the great ones and you know how come
+16:11 they're all not just bored at once and all that and a while lets him know man you want a woman to be in labor with 10 babies at once man
+16:19 is that what you say uh mom's gonna provide as Ahmad provides and this energy
+16:26 is going to you know continue you know as promised in Psalms 89 that the seed and the Covenant is forever
+16:37 we talking King David if you are if you're brand new you're surfing away King David
+
+## Chapter 11: The copper Naga (16:45)
+16:45 is a priest king priest king oppressed so to continue the story of David the
+16:53 immortality of things you gotta you know look at these titles and say okay are
+17:01 they going to call him King David and will they call him Preston and these other you know folklores right these
+17:07 other mythological books and you know everything happening in the Far East far India India Superior was
+17:16 pathological it was a myth they know it was real they just turn it
+17:25 into Mythos they turn it into science fiction Marvel right but what is a Marvel
+17:33 a Marvel is a Wonder manager you are a Wanderer to this hijack they
+17:40 wrote about you they dream about you you got the Cities of Gold the paradisical paradisical rivers to eat and Flow Sign in
+17:50 you're guarding the secrets and you don't even know what you're guarding but your garden something very special
+17:58 they thought they could invade you forever in America they thought they could come over here and do a Immortal invasion
+18:07 a Perpetual slavery ain't no slavery lasts forever fool
+18:15 ain't no Invasion last forever food and ain't no Kingdom lasts forever except Hawaii
+18:22 and what is Promised by the Creator but that's to the remnant that chooses up
+18:32 you want to get distracted that's up to you you want to choose up that's up to you you want to spiral up that's up to you you want to spiral down that's up to
+18:41 you choose your path man the narrow entrance or the greater world that's wide and
+18:50 safe and produces fruit of immortality verse 14 so if those who live don't
+
+## Chapter 12: Righteous vs ungodly (18:58)
+18:58 enter these difficult and vain things they can never receive those that are reversed for them
+19:09 the reverse of difficult is what easy wide and safe
+19:17 the result reverse of vanity is what the real thing right the truth man the
+19:25 truth man so how you gonna get there if you don't go through these difficult and vain Matrix you got to go through the Matrix The Matrix is Vanity 101.
+19:39 but we caused it with our transgression now we gotta go through this difficult toilsome sorrowful time Jacob's trouble
+19:49 oh wow these vain things these holidays this
+19:56 paper money and plastic cars social credit scores Bitcoin and cryptocurrency tales from
+20:05 the dead Tales from the Crypt these vain things they can never receive those that are
+20:14 reserved for them if you don't go through the difficult times a while now therefore why are you disturbed
+20:23 saying you are but a corruptable man why are you move since you are Immortal why
+20:29 haven't you considered in your mind that which is to come rather than that which
+20:36 is present uh oh then I answered and said Sovereign Lord
+20:43 behold you have ordained in your law that the righteous will inherit these
+20:51 things but that the ungodly will perish the righteous therefore will suffer difficult things and hope for easier
+20:59 things but those who have done wickedly have suffered the difficult things and yet will not see the easier things
+
+## Chapter 13: Divine judgment and law (21:07)
+21:07 he said to me you are not a judge above Hawaii
+21:16 neither do you have more understanding than Hawaii most high I said most high I
+21:24 said most high over everything boss foreign
+21:32 hey I am understanding man you got more understanding than mama
+21:40 then pops yes let many parish who now live rather than that the law of Hawaii which is set
+21:49 before then be despised for Hawaii strictly commanded those who
+21:56 came even as they came what they should do to live and what they should observe to avoid punishment
+22:06 observe the cold right quantum physics the particle knows when it's being observed Sign in
+22:14 that is to be a witness how will you collapse the wave pattern
+22:20 as the head of the tail you're looking through their lens they're all they're all saying ah you're looking through there you're observing
+22:28 through the air lens you the tale you observed through a wise lens you keep the cold you're the head hit the Easy Button Brad is that simple
+22:37 no cat on my number two pencil that water
+22:46 let's go
+23:03 verse 22 nevertheless they weren't obedient to him they did not keep the coat but spoke against him and imagined
+23:12 for themselves Fame things they want them riches they want that dollar dollar bill y'all they want that big ass house right
+23:20 they make cunning plans of wickedness they want your land they want your things man they want your stuff
+23:29 and said moreover of the most high that he doesn't exist oh don't we hear this today
+23:37 prove your power exists right they say Big Bang Theory
+23:45 right and they didn't know his way they despised his laws and denied his
+23:53 covenants they haven't been faithful to his statutes and haven't performed his Works therefore address for the empty
+24:01 are empty things foreign
+
+## Chapter 14: The city and the bride (24:12)
+24:12 for behold the time will come and it will be when these signs of which I told you before
+24:19 will come to pass that the bride will appear even the city coming forth and
+24:26 she will be seen who now is withdrawn from the Earth
+24:36 so the bride is the city whose City what's it
+24:44 whoever is delivered from the foretold evils will see my wonders
+24:52 here's their hijacked they like to put in and christianize address man for my son who
+25:05 should we go back to Psalms 89.
+25:14 it's fun to do this every time to catch the hijacked slipping and their translations man
+25:22 I mean you know it's an honor man you know I'm saying to
+25:27 [Music]
+25:30 you know really uh make sure we got clarity when Hawaii is talking first boom
+25:38 remember we got this verse 27 Psalms 89 he shall call unto me thou art my father my God the rock is my
+25:48 salvation I also will appoint him first born highest of the kings of the Earth forever will I keep for him my mercy and
+25:58 my Covenant shall stand fast his seed also will I make to endure forever it is thrown as the days of Heaven if his
+26:06 children forsake my law walk not in my statues oh man say hey that's what we're talking about with address
+26:13 and keep not my Commandments then I will visit their transgression with the rod hey this is what we talking about with Andrews and their iniquity with Strokes
+26:22 ain't this what we're talking about with address the Narrow Path the transgression you want to get to the greater world right but my Mercy will I
+26:31 not break off from him I ain't ever gonna stop being merciful to the seed of who let's go nor will I Sign in
+
+## Chapter 15: David's enduring seed (26:40)
+26:40 be false to my faithfulness my Covenant will I not profane nor alter that which is gone out of my lips once
+26:49 have I sworn my Holiness surely I would not be forcing to David
+26:55 his seed shall endure forever
+27:03 so David got the con and the seed of David is forever and hazardous it say how much longer
+27:12 shall we endure just know that we endure forever we don't have to endure the Narrow Path
+27:20 forever but we we endure the remnant indoors and who's the first ball
+27:28 yeah you you ready I will appoint him first ball right
+27:36 it's about time to get these translations you already know the Dodge IJ for my son dot we first born will be
+27:45 revealed with those who are with him and those who remain Will Rejoice file 400 years after these things after these
+27:54 years my son died we remember we talking anointed will die along with all those who have
+28:03 the Breath of Life then the world will be turned into the old side in seven days like as in The
+28:10 First beginning so that no human will remain after seven days the world that is not
+28:17 yet awake will be raised up and what is corruptable will die the
+28:25 Earth will restore those who are asleep in it and the dust those who dwell in it in
+28:33 silence in the secret places will deliver those Souls that were committed to them
+28:42 so even when they try to Christian it up with their cries and their e zeuses why why
+28:51 we see clearly now even when they say you know you know we're not talking
+28:59 about that JC that Christ we're talking about
+29:07 something that's promised to be forever because he still is restored who is asleep
+29:16 so no one is truly dying
+29:27 hmm then the world would be turned into the
+
+## Chapter 16: Seven days of silence (29:35)
+29:35 old silence seven days like as in The First beginning so that no human will remain
+29:46 but this ain't death but neither why cause after seven days the world that is not yet awake will be
+29:53 raised up foreign
+30:00 so even though nothing's left in it some some must be awake because you know
+30:07 the world that is not yet away will be raised up and what is corruptable will die
+30:17 so instead of this son die whether we talking
+30:25 you know uh the press to himself like a Moshe flow where his body is
+30:34 unabated right his eye was never deaf his life force was never abated Deuteronomy was that 34. I mean you know
+30:43 this is interesting it's interesting especially when you got a dragonfly perspective
+30:49 you want to apply this to JC go crazy
+30:57 translations translations right oh man too bad we're not able to get the Sign in
+31:09 uh concordance on this right here man maybe somebody got it I would love to see what else they're putting
+31:17 as the translations pretty amazing let me um
+31:28 let me see some other translations foreign
+32:16 foreign
+
+## Chapter 17: The hidden land revealed (32:50)
+32:50 so you know I'm picking them right here around 30 because that's kind of where we are okay hold up let's go right let's go to 25.
+33:01 therefore Ezra or address empty things are for empty for the empty full things and for the fool look the time is coming
+33:09 when the signs appear that I told you about in advance and the city will appear Pig has a bride in the land
+33:17 that is now hidden will be openly display ain't that a little different already hold up man what they say over here
+33:25 man I'm glad we surfing away man my knockers got to drop let's go back
+33:32 bride will appear even as the city comes forth and she will be seeing who now is withdrawn from the Earth
+33:41 and this ceb transliterational translation bride
+33:51 preparing as a bride and instead of the city it says the land that is now hidden will be openly displayed
+33:59 whoa whoa whoa pink pal hey call me Hano
+34:14 for those that are able to understand let them understand
+34:34 so is this referring to the land behind the pope tomorrow's Beyond a pose is this referring to the land that's under the
+34:42 water with treasures under the water huh like the cities underwater
+34:51 and what's this JC crisis about right why would it be in this translation here so you could just take one translation
+34:59 and go crazy Christian my son JC is what you said huh
+35:06 whoever is delivered for the foretold evils will see my wonders for my son JC will be revealed with those who are with
+35:15 him what does it say in the ceb Translate foreign
+35:24 who was rescued from the evils foretold will see my wonders
+35:33 my son the anointed one will be revealed whoa
+35:42 [Music]
+35:44 that's why you know praise a while for that ruwa
+
+## Chapter 18: Unmasking false doctrine (35:52)
+35:52 immediately when I saw this JC what I do I changed it to David because I said these Christians have slid JC into this
+36:00 translation look at these people look at these people this is blasphemy we call them sleeping balls
+36:08 all it says is an anointed one man all it says is Anointed one
+36:21 verse 28 my son the anointed one
+36:30 will be revealed along with those who are with right don't that go along with one Shepherd
+36:38 forever David whom I will raise up to him Jeremiah 30 Ezekiel 37 Ezekiel 30 don't they go along with Hosea 3
+36:47 children of Israel will be what returned they will return
+36:56 seek Hawa directly the Creator directly and David your king Sign in
+37:05 Jeremiah 30 whom I will raise up unto them my son the anointed one who's the
+37:12 firstborn son 89 I will appoint
+37:20 him first born the highest of the kings of the earth JC
+37:29 is a straight up hijack Matthew 28 all power's been given to me how sway you're
+37:36 not the highest of the kings of the Earth you don't get no mercy with their Christ
+37:43 JC you get Mercy with the anointed one because forever
+37:54 forever will I keep for him my Mercy you don't get no Covenant with that fake ass JC because
+38:02 and my Covenant my Covenant my Covenant shall stand fast with him
+38:11 his seat also will I make endure forever you don't get no endurance with that
+38:18 silly ass hijack over there that Zeus over there his seed
+38:24 David C will I make to endure forever as his throne as the days of Heaven
+38:35 highest of the kings of the Earth forever will I keep forehead my Mercy
+38:43 I will appoint him first ball
+38:52 I have made a covenant because forever is Mercy built Psalms 83
+
+## Chapter 19: Covenant with the chosen (39:02)
+39:02 Psalms 89 verse 3 and the very heavens does he established Thy Faithfulness man ain't nothing like
+39:09 a faithful Creator and it's not like a faithful child ain't nothing like a faithful Arc
+39:17 a respectful Arc a loyal Arc aqua that's establishment
+39:25 drop Nation we've been building seven years to establish our foundation and hello why
+39:33 we out of here baby trap nation is solidified drop nation is Unified don't let no hijacks for you
+39:42 their transgression lead to a narrow path but there's a greater world
+39:53 there's a greater Covenant then they're telling us I have made a covenant with my chosen
+40:01 there's a greater chosen one there's an anointed one to be chosen is to be anointed first born right
+40:11 so they want to tell us chosen one right my son the anointed one
+40:17 who's the chosen one foreign false witness
+40:27 on Hawaii and give us this JC and then give us what
+40:37 their idea what's this land about man this city
+40:48 coming forth and she would be seen who is now withdrawn from the Earth all right so
+40:55 we'll keep going in this translation as long as we got a backup to uh cooperate
+41:04 do some comparison with you know Clarity with because it don't say JC
+41:11 it says my son the anointed who's the chosen one
+41:18 I have made a covenant with my chosen I have sworn into David
+41:29 if you're seated David that means forever forever will I establish your seed and build up your throne to all
+41:37 generations you think that don't include today you think we're gonna be on some play play you think we're over here for you Sign in to be playing with
+41:45 you think you could play with this frequency that you could play in this frequency man and not get jammed up
+41:53 you can't play without Ma you can't play with that wall I just wanted to David who I say
+42:05 I have found David or what I say I have anointed David with my holy oil
+42:13 have I anointed him who's the anointed one
+42:22 my son the anointed one who's the anointed one
+42:31 it's right on your face man Psalms 89 I have found David my servant with my holy
+42:38 oil I have anointed him it was the anointed one
+
+## Chapter 20: Judgment day wonders (42:53)
+42:53 come on man got em fantas duplications and they try to slide it
+43:01 JC how dare you man
+43:11 so what does it mean that this anointed will die and does it should it be translated as die or we're
+43:18 just talking about transformation is Preston gonna die or is he going to
+43:24 transform as he's being raised up
+43:39 and what's this land business man this land that's hidden that will be openly displayed I mean
+43:47 that's that's pretty Telecom my son the anointed one would be
+43:55 revealed along with those who are with him and those who remain Will Rejoice for 400 years
+44:04 after these years my son the anointed one you don't say Christ they don't say Jesus right
+44:11 we're saying anointed one I have found David my servant with my
+44:19 holy oil have I anointed him with my hand shall be shall be established with whom my hand shall be established my arm
+44:28 also shall strengthen him the enemies shall not exact for me who else that's a while talk about like this
+44:37 there ain't no confusion over here boss there ain't no second fiddle over here David plays second fiddle to nobody
+44:48 nobody he is the highest of the kings of the Earth also will I appoint him first
+44:57 born the highest of the kings of the Earth who's the anointed one
+45:10 well I know who it ain't translations translations huh
+45:20 I know who it ain't folks so is it a death
+45:29 that this anointed one first born appointed eyes of the kings of the earth
+45:35 is he died or is he being raised up it means this with her
+45:42 hijacking on this JC story right this raising up
+45:57 just raise enough of not just the president but of everyone who is a Remnant that is chosen to be a witness
+46:06 in these latter days
+
+## Chapter 21: Time of Jacob's trouble (46:17)
+46:17 a last for that day is great so that none is like it it is a time of trouble unto Jacob but out of it shall he be
+46:24 saved by who JC nah David don't pray to JC
+46:32 David talks directly to Hawaii comes out with dragon fire right Psalms 18. Sign in
+46:39 smoke out of his nose fire out of his mouth and it shall come to pass in that day sense of why that I will break his yoke
+46:47 from off your neck and will burst your bonds and strangers will no more make you their slaves man
+46:55 but they shall serve the Creator and David their King whom I will raise up to that Jeremiah 30.
+47:06 another witness this is the prester investigation
+47:14 so as another corroborating flow that someone is being raised up like Malachi 4 Elijah's coming back right Elijah the
+47:23 Tish by the Wonder Loy dot we whom I will raise up unto them
+47:38 who's being raised up I'll make this uh hijacked translation
+47:45 is he was saying that those who remain Will Rejoice 400 years and after these years
+47:52 my son the anointed will die along with those along with all those who have the breath
+47:59 of life so it's not just some martyrdom of David right
+48:06 it is everyone being transformed everyone who has a wise breath and we'll be going through this
+48:15 transformation for seven days
+48:27 like as The First beginning so that no human will remain and after seven days the world that is not yet awake will be
+48:34 raised up will be raised up
+48:42 whom I will raise up unto them right we're talking Dave
+48:52 with the cop Allah
+49:04 whom I will raise up God
+
+## Chapter 22: The rousable world (49:16)
+49:16 so this is an interesting perspective that we haven't really done and you know deep enough on and now that we can see the guy jacking with their Christ
+49:24 business let me see this is a serious ass hijack you know you know but what does it say over here
+49:31 in the ceb translation
+49:45 all right after these years my son the anointed
+49:52 one all and all who have human breath will die the world will be turned back to Prime Evil silence for 70.
+50:05 so you got like a seven day moment of silence as in the earliest Beginnings so that no one is Left Alive
+50:14 after seven days the world that isn't yet awake will be roused and the corrupt world would die
+50:27 so after seven days the world that isn't yet awake will be right what does it mean leave a comment man let me know what you
+50:35 think in the corrupt world will die so somehow you know I'm saying the
+50:43 corrupt the corrupt world is popping off still after this 70 days
+50:51 interesting the Earth will be will give back those who sleep and the dust will get back and silence
+51:00 those who dwell in it so no one's really dying everybody's Rising and the resting places will give back
+51:08 the souls that have been entrusted to them the most high will be revealed on the throne of judgment and mercy will
+51:16 pass away patience will be withdrawn and only judgment will remain truth will arise faith will recover strength
+51:25 and The Works will have their consequences reward will come about righteous deeds will like an unrighteous Sign in
+51:33 Deeds won't sleep the lake of Torment will appear and across from it will be the rest the
+51:41 place of rest hell's furnace will be displayed and across from it would be the life of paradise then the most high
+
+## Chapter 23: Light of the most high (51:48)
+51:48 will speak to the Nations that have been raised look and understand whom it is you have
+51:57 denied whom you haven't served whose ordinances you have despise look to one
+52:05 side into the other here is the light and rest and over there is fire and torn he will say these things to them on the
+52:13 Judgment Day a day that has no sun or moon or Stars no cloud or thunder or
+52:20 lightning nor wind the water or air no Darkness or evening or morning no summer
+52:27 no spring no heat no winter or Frost or cold no hell no rain or Dew no noon or
+52:35 night or early Dawn no shining up brightness or light but only the splendid
+52:41 of the light of the most loud a wise Splendid is all we need
+52:52 all will then begin to see what things are in store for them it would take a period of about a week of years this is
+53:01 my judgment and the arrangements made for it I have shown this to you alone
+53:12 I mean that's just like it just hit a little different this time you know hearing about this Rises and death and Rising but
+53:20 we know about the rising because what is what is Hawaii building in Germany about David
+53:28 and they're going to serve the Creator and David their King whom I will raise up into he ain't the only one Rising the
+53:38 Earth is giving back that frequency right he ain't the only one on
+53:48 anything one rising up we're talking that cold talk okay
+53:55 okay now so a lot of times you see like the king
+54:06 or Kim Kim is also cool Kim is also cool
+54:15 feminine now meaning of rising up that's keema all right
+54:21 she came here q i l which is interesting because you got names like Kimberly today like camera
+54:29 Kimberly which Kim is also called to rise interesting
+54:40 ah look at that as a masculine now Kim could mean someone who rises again so what and so
+54:48 it could mean an adversary who's Rising against your man gotta Dodge him hijacks man
+54:57 alive so let's get it back over here keep going
+
+## Chapter 24: Corruption of the heart (55:15)
+55:15 I answered and said verse 45.
+55:18 oh Hawaii oh Lord because you know he's talking to the angel who's speaking on behalf of her what or the Dragon
+55:26 and I say now blessed are those who are now alive and keep your Commandments they ktc but what about those for whom I
+55:36 pray for who was there of those who are alive who has not sinned and who of the
+55:43 children of men hasn't transgressed your Covenant now I see that the world to come will bring Delight to Feud the
+55:51 torments to many for an evil heart has grown up in US which has led astray from these
+55:59 Commandments and has brought us into corruption and evil art man we've seen it right now Sign in
+56:08 are people on demon time right everybody want to kill each other
+56:15 they think it's cool now I think my knowledge is rising up they're saying man this don't
+56:21 make no sense to slay my brother no more he brought us into corruption and into
+56:30 the ways of death it has shown us the past of Perdition and removed us far from life and that
+56:39 not a few only but nearly all who have been created he answered me listen to me and I will instruct you I will admonish
+
+## Chapter 25: Precious vs abundant (56:48)
+56:48 you again for this reason the most high has not made one world but two let's go
+56:55 for because you have said that the just of not maybe
+57:03 but few and the ungodly abound hear the explanation if you have just a few precious stones will you add them to
+57:11 lead to lead and Clay whoa he said you just said it's few
+57:19 so imagine man you had just a few precious stones where you add them to clay or lead I said Lord how could that be he said to
+57:28 me not only that but as the Earth and she would tell you deferred to her and she will declare to you Mama gonna tell you
+57:37 say to her you produce gold silver brass iron lead and Clay but silver is more abundant than gold and Brass more than
+57:45 silver and iron than brass and land and clay left in iron and clothing lay judge therefore which things are precious and
+57:53 to be deserved what is abundant and what is rare I said oh sorry Lord wow wow
+58:01 that which is plentiful is less is less worth for that which is more rare is
+58:09 more precious the answer way within yourself the things that you have thought for he who has what is hard to
+58:18 get rejoices over him who has what is plentiful whoa
+58:26 wow so he's man this is just cold
+58:36 coldax man he's giving him to him code X style man you know that X is the title he's
+58:44 bringing him right to the towel right to the the mark the sign the Covenant right letting them know
+58:52 you have something that's hard to get it's worth more right so what's it worth to you
+59:02 to get through this narrow path to get to the greater world what's it worth to you verse 60.
+59:09 so also is the Judgment which I have promised for I Will Rejoice over the few that will be saved because these are
+59:17 those who have made my glory to Prevail now and through them my name is now honored Allah
+59:27 I won't grieve over the multitude of those who perish man we ain't tripping on no haters man no hijacks
+59:37 we got hijacking there you got hijacks for we ain't tripping on them we ain't grieving over man but these are
+59:45 those who are now like missed and have become like flame and smoke they are set on fire and burn hotly and are
+59:54 extinguished
+
+## Chapter 26: Tormented by understanding (1:00:07)
+1:00:07 I answered o Earth why have you produced if the mind is made out of dust like all other created things for it would have
+1:00:16 been better than it does itself that the dust itself had been Unborn so
+1:00:24 that the Mind might not have been made from it but now the Mind grows with us and because of this we are tormented
+1:00:32 and I want to get more on this dust man because looking at that show dark materials or his dark materials or somethingSign in like that on Netflix it's
+1:00:41 Netflix I think it's enough they had this whole thing about dust does coming out the oroborioris Northern
+1:00:50 Lights they're saying is they call that dust and it's saying this dust just like the apple of Eden flow is responsible
+1:00:58 for the Discord or the transgression that's how the CR the church but there's different worlds and dimensions and so
+1:01:06 you got one world that you know is regular like dust is just dust and another world does this like responsible for
+1:01:13 supposedly all the free will and Chaos that the church would call chaos you know what I'm saying so they they teach
+1:01:21 the people in that world the dust is the problem where it's all the reverse that the dust is
+1:01:29 you know what I'm saying it's it's creation it's it's Hawaii it's understanding it's our mind
+1:01:39 but they call it dust it makes me just think about dust a little different when I read it in the
+1:01:46 script you know oh Earth why have you produced if the
+1:01:57 mind is made out of dust it's the mind made out of just dust dust or is it made out of dust you know what I'm saying and
+1:02:06 what is dust anyway let the race of man be lament and the
+1:02:15 animals of the field be glad that all who are born laminate but let the four-footed animals and the livestock Rejoice for it is far better with them
+1:02:23 than with us for they don't look forward to judgment neither do they know torments or something of Salvation
+1:02:29 promise to them after death so he's giving that argument that a lot of nodders will give like hey look man you
+1:02:36 know uh you know I don't want to be judged you know it's better to be an animal you
+1:02:45 know what I'm saying they don't have to know about no torments and salvation anything promised it's better just to be them than if if we can't get it right
+
+## Chapter 27: Judgment of works (1:02:54)
+1:02:54 you know we got to worry about all those that are perishing just a few not perishing yeah it's good to be the
+1:03:02 few but it's also hard to watch someone you love Parish man
+1:03:11 not get through that narrow path first 67 for
+1:03:19 what does it profit us that we will be preserved alive yet be afflicted with torment for all who are born are defiled and iniquities are
+1:03:28 are full of sins and Latin with transgressions if after that if after death we were not to come into judgment
+1:03:36 perhaps it would have been better for us yes me for the most I made the world and Adam
+1:03:44 and all those who came from him he first prepared the judgment and the things that pertained to the Judgment Now
+1:03:51 understand from your own words for you have said that the Mind grows
+1:03:59 with us they therefore who dwell on the earth will be tormented for this reason and having understanding they have
+1:04:05 committed inequity receive Commandments receiving Commandments have not kept them
+1:04:13 they're not ktc and having obtained a law the cold having got the cold they dealt
+1:04:21 unfaithfully with that which they received what then will they have to say and
+1:04:30 judgment or how will they answer in the last times for how long a time as the most high
+1:04:37 been patient with those who inhabit the world and not for their sakes but because of the times which he has
+1:04:45 four ordained I answered if I have found Grace Sign in
+
+## Chapter 28: The soul at death (1:04:56)
+1:04:56 in your sight oh Lord show this also to your servant whether
+1:05:02 after death even now and every one of us gives up his soul we will be Captain rest until those
+1:05:11 times come in which you renew the creation or whether we will be tormented immediately
+1:05:18 good question right he answered me I will show you this also but don't join yourself with those who are scorners
+1:05:27 whoa if they don't believe they don't believe they want to talk there uh wing wang let
+1:05:35 them talk that way anyway man you ain't got to go back and forth with no scoring to hear the score
+1:05:42 some people are attached to static they're attracted to drama they attacked at the murmurs and you know talking you
+1:05:50 know what I'm saying just you know uh vain things stinking vein things their actions are fact they scorn
+1:05:59 they scorned a wise works you know what I'm saying don't join yourself to those who score in Hawaii
+1:06:07 nor count yourself with those who are tormented for you have a treasure of Works laid up with the most high
+1:06:16 but Naga you put that work in right every day top of the Soul bone we putting that
+1:06:25 work in whether we doing it with our family with our you know wife and children man uh what our tribe man with
+1:06:32 you know just you know tribbing up with ourselves you know what I'm saying with the most highlight you put that
+1:06:40 Treasure of working don't worry about no uh haters man don't don't worry about no hijacks
+1:06:47 don't worry about no scorners man don't count yourself with those they might try to count themselves with
+1:06:55 you they might call themselves hey man I'm with you man I'm with Hawaii I'm with Drive Nation not hot man don't
+1:07:03 count yourself with them scorners man you know the frequency of a scorner they love the static man they love to
+1:07:12 score they love to talk about their problems your problems
+1:07:19 for you have a treasure of Works laid up with the most high a lot why people see the fruit
+1:07:28 people see the fruit of your labor drop Nation people see our fruit
+1:07:35 they seen our fruit all across the plain nagas is eating because of the fruit
+
+## Chapter 29: Torment of the scorners (1:07:44)
+1:07:44 that's being you know fresh fruit being produced Monica from the foundations and the root of the truth that you've been
+1:07:52 spreading Treasures of Works laid up with the most
+1:08:00 high but it won't be shown you until the last times for concerning death the teaching is when the decisive sentence has gone
+1:08:10 out from the most high that a man shall die as the ruach leaves the body to return again to him who gave him it
+1:08:19 adores the glory of the most high first of all you don't get tormented right away and
+1:08:26 this and this and that unless you that type of hijack I don't know but what we're reading here man is that you
+1:08:37 are being adored in the glory of the most high first of all
+1:08:45 it adores the glory of the most time and if it is one of those who have been
+1:08:51 scorners and have not kept away you got that Covetous on your Hardball
+1:08:58 you bearing false witness on your Naga on purpose you manipulating
+1:09:07 your fellow ox and Aquas and to being scorners with you and if it is one of those who have been Sign in
+1:09:16 scorners and have not kept away the most high and that have despised his law
+1:09:22 and who hate those who rock with Hawaii they say fear we know what that means
+1:09:30 that you're obedient to the law that you're obedient to the cold they hate you because you're obedient to Hawaii these Spirits won't enter the
+1:09:39 habitations won't enter into habitation they don't have nowhere to go mama don't
+1:09:46 accept you they will wander and be in torments immediately ever grieving and
+1:09:53 sad in seven ways the first way because they have despised
+1:09:59 the law the most high the second way because they can't now make a good
+1:10:06 repentance that they may live the Third Way they will see the reward laid up for
+
+## Chapter 30: Seven ways of grievance (1:10:12)
+1:10:12 those who have believed the covenants of the most high
+1:10:21 I will appoint him first ball I have made a covenant with my chosen
+1:10:34 I have sworn unto Dave my servant foreign
+1:11:00 the third way they will see the reward later for those who have believed the covenants of the most high the fourth way they will consider the torment laid
+1:11:09 up for themselves in the last days the fifth way they will see The Dwelling Places of the others guarded by dragons
+1:11:17 which they call Angels remember this is a christianized translation with great quietness
+1:11:27 the sixth way they will see how immediately some of them would pass into torment the Seventh Wave which is more
+1:11:35 Grievous than all the afro sideways because they will pine away in confusion
+1:11:42 and be consumed with shame and will be withered up by fears seeing the glory of
+1:11:52 the most high they see I mean don't let Hawaii be in Psalms 18 form with smoke out of his
+1:11:59 nose and fire out of his mouth and they will be withered up by fear seeing the glory of the most high
+1:12:08 before whom they have sinned while living and before whom they will be judged in
+1:12:15 the last time let them see a dragon they're gonna go crazy right now this is the order of those who have
+1:12:23 kept the ways of the most high when they will be separated from their moral body in the time that they lived in it they
+1:12:31 painfully served the most high let's go sometimes my night is be like man
+
+## Chapter 31: Joy of the righteous (1:12:38)
+1:12:38 I'm keeping it cold but it's still so painful right go 88
+1:12:46 now this is the order of those who have kept the cold kept the ways of Hawaii when they will be separated from the
+1:12:55 Mortal body so you don't die manager it's just a separation from your mortal body
+1:13:01 into your Immortal but right so in the time that they lived in it they painfully served the most huh and we're
+1:13:10 in Jeopardy every hour right at Jacob's trouble that they might keep the law the law Giver perfectly therefore this is the
+1:13:19 teaching concerning them first of all they will see the great joy the glory of him who takes them up for
+1:13:28 they will have rest in seven orders let's go the first order oh let's get it man
+1:13:38 and welcome to Preston 105. they don't get no more Priestly than this let's go we're talking to code the order the Sign in
+1:13:46 first order because they have Labor with great effort to overcome the evil thought which is fashioned together with
+1:13:53 them that it might not lead them astray from life and to death you kept the code which means you overcame that evil within yourself that
+1:14:02 wickedness man Allah the second order because they see the perplexity in which the souls of the ungodly wonder and the
+1:14:10 punishment that are wasted the third order they see the testimony which he who fashioned them gets concerning them
+1:14:18 that while they live they kept the cold kept the law which was given them in trust the first fourth order they
+1:14:28 understand the rest which being gathered in their Chambers they now enjoy with great quietness they got
+1:14:35 their Shabbat guarded by the Angels guarded by your cars and the glory that awaits them in the last days the fifth
+1:14:43 order they rejoice that they have now escaped from that
+1:14:51 which is corruptable and that they will inherit that which is to come which they see in addition the
+1:15:01 difficulty and the pain from which they have been delivered and the spacious Liberty which they will receive with joy
+1:15:10 and immortality you got that you got that water
+
+## Chapter 32: Shining face reward (1:15:20)
+1:15:20 the sixth order when it is shown to them how their face will shine like the sun
+1:15:27 let's go we gotta get baby out of here boss
+1:15:34 and how they will be made like the light of the Stars being Incorruptible from then on the seventh order which is
+1:15:43 greater than all the previous mentioned orders because they will rejoice with confidence
+1:15:50 we are covered in cars and because they will be
+1:15:59 bold without confusion or why and we'll be glad without fear for they hurry to see the face of him who in their
+1:16:07 lifetime they served and from whom they will receive their reward and Glory you
+1:16:13 are hurrying to see the face of Hawaii which makes the seventh order greater
+1:16:21 than all of them wow wow this is the order of the souls
+1:16:31 of the just as from henceforth is announced to them previously mentioned are the ways of torture which those who
+1:16:38 would not give heed will suffer from after this I answer what time therefore be given to the souls after they are
+1:16:47 separated from the bodies that they may see what you have described to me he said their freedom will be for seven
+
+## Chapter 33: Soul's freedom after death (1:16:55)
+1:16:55 days that for seven days they may see the things you have been told
+1:17:03 and afterwards they will be gathered together in their habitations I answered if I have found favor in your sight show
+1:17:11 further to me your servant I just want to know I just want to know for all of us man let's go whether in the day of
+1:17:18 judgment the just will be able to intercede for the ungodly ain't that another great question
+1:17:26 can you help somebody out right can you hook somebody up can you intercede for
+1:17:33 someone out of code right the ungodly or to Intrigue the most high for the can you hook him up right can you talk
+1:17:41 to the most high can you get them in the club can you get him in a party imagine this is a nice righteous party a
+1:17:49 nice club spot for the righteous can you help get them through the door if they don't know Hawaii
+1:17:58 whether fathers for children Sign in
+1:18:11 it is popping off man I'll get a little more and we're gonna continue this in 106 let's go
+1:18:18 I still got some David rabini but this is amazing man amazing Drive so whether fathers for children or
+1:18:27 children for for parents or Kendrick for Kendrick or Ken's folk for the next can of friends for the for those who are
+1:18:35 most dead he answered me last part what good is this since you have found favor of my son I will show
+
+## Chapter 34: No intercession (1:18:43)
+1:18:43 you this also the day of judgment is a day of decision and displays to all the Seal of truth even as now a father
+1:18:51 doesn't send his son or son his father or a master is slave or a friend him that is most dead that in his place he
+1:19:01 may understand or sleep or even be healed so no one will ever pray for another in that day neither will one lay
+1:19:10 a burden on another for then everyone will each bear his own
+1:19:16 righteousness or unrighteousness
+1:19:26 that body bags the ojc New Testament flow that this jabroni is going to get on the
+1:19:33 cross and die for your sins how is he gonna die for the ungodly
+1:19:40 who's out of code because of the blood of JC you can now forget about the Ten Commandments right
+1:19:48 you could just do all kinds of whatever and then come back and ask for forgiveness through the blood of JC right they gave the hijack a loophole a
+1:19:57 hijacked loophole through another sacrifice of another person who's supposed to be the firstborn but
+1:20:06 ain't the firstborn who's supposed to be the anointed but ain't the anointed ain't the appointed
+1:20:14 and definitely ain't the highest King of the kings of of the earth man never went to war for you like David
+1:20:23 like Joshua let's go like Moshe
+1:20:32 real prestas man Mr President hour man we do it for the real presses that keep
+1:20:39 the water flow sometimes we gotta slow it down
+1:20:45 too many mind too many mindful can't nobody intercede for you
+1:20:54 everyone would each bear his own righteousness or uh righteousness man
+
+## Chapter 35: Judah's tents saved (1:21:02)
+1:21:02 allow a while now it's time to talk about some David rubini right now
+1:21:11 hey man why why also shall save the tents of Judah first that the glory of
+1:21:18 the House of David and the glory of the inhabitants of arushalayim
+1:21:26 do not magnify themselves against you and remember the covenants with David you can't magnify yourself above Judah
+1:21:35 the scepter it's with Judah you love saying always man Genesis tells us that right so
+1:21:42 the meaning of acceptance with Judah is that there's one Shepherd David Khan forever whom I will raise up to you so
+1:21:50 Hosea 3 and 5 again right so many witnesses this is just more
+1:21:58 witnesses they have JB dragons view nine nine man
+1:22:05 oh I will save the tents of Judah first this is order
+1:22:13 how many gonna be jealous of this Covetous knockers right you'd rather fight against Judith than
+1:22:21 let Judah be raised up first be on first right out of order from Hawaii Sign in
+1:22:29 you better fight against David then have David be one Shepherd forever right you wanna put your house shy against Dave
+1:22:37 make up a Yahoo make up a new Son of God a new firstborn
+1:22:44 a new anointing nah that new anointed claims to be the seat
+1:22:51 of David Son of David why he's an Immaculate Conception boss
+1:22:59 it's not enough to be the Son of God he's a son of David too as an Immaculate Conception you ain't got no Daddy but
+1:23:07 he's a son of David no man they tied JC into David because David
+1:23:16 got the keys Judah got the keys Genesis tells us the sectors with Judy that's why they gotta tie into the
+1:23:24 bloodline you can't magnify yourself against Judah that's why they gotta tie JC into the bloodline so he can magnify himself
+
+## Chapter 36: Ruach of grace (1:23:33)
+1:23:33 right now that's high Jack City we Dodge the high checks type battle taught us that in that day's shower while defend the
+1:23:42 inhabitants of Jerusalem and he that is feeble among them even the weak the weakest Among Us on that day shall be as
+1:23:51 David in the House of David shall be as a why
+1:23:58 more witnesses and the angel and the jackana for a
+1:24:07 while before them and so all y'all all y'all are gonna be as the dragon of what
+1:24:13 all y'all gonna be as be as Hawaii as what that means you won that means you got
+1:24:22 One Source One connection that means you are plugged in my nugget that means you are popping off and it shall come to pass in that day that I will seek to
+1:24:31 destroy all the nations that come against arushalayan and I will pour into the house of thy we and upon the inhabitants
+1:24:40 of Arusha life the spirit the ruach of Grace and supplication
+1:24:47 Mercy forever Psalms 89 Mercy forever Covenant forever
+1:24:55 forever is my Mercy built right and they shall look upon me whom they
+1:25:02 have pierced and they shall mourn for him
+1:25:08 look upon me whom they have pierced that means you have caused Affliction to
+1:25:16 the Quran you have hurt the heart of Hawaii you appears to why with your transgression that doesn't
+1:25:25 mean JC being pierced through the wrist on the cross Christian fall back you pierce to why
+1:25:33 and they shall mourn for him as One Mourns for his only son
+1:25:45 then they shall look upon me not JC and they shall mourn for him
+
+## Chapter 37: The righteous branch (1:25:53)
+1:25:53 Hawaii As One Mourns for his only son and shall be in bitterness for him as one is in
+1:26:01 bitterness for his first born Here We Go Again we just talk and die die we House of
+1:26:10 David right Zechariah 12 Ahab JB hey Matt Gomez got
+1:26:17 some job man he's hey share the connection right keep the calls
+1:26:23 Exodus 20 Psalms 89 Jeremiah 30 Isaiah 11. let's get that right quick Ezekiel
+1:26:30 37 Hosea 3 so multiple Witnesses my knockers man my nuggets got my back man Sign in
+1:26:38 I got real nagas in his classroom it's an honor to share this classroom with my real nuggets
+1:26:46 every classroom got a professor but over here man we got you know many nuggets that you know I'm saying drop that drop you know what I'm saying and
+1:26:55 it happened to all y'all for real for real I enjoy man seeing my nuggets go from
+1:27:04 the back of the class to the front of the class for real hey hey uh let's get that right quick uh Isaiah left
+1:27:14 one through five and there shall come forth a shoot out of the stock of Jesse oh yeah we talking about it righteous
+1:27:21 Branch right we talking about a baby we're talking about an offspring
+1:27:31 and a twig shall grow forth out of his roots and that ruach of Hawaii shall rest upon
+1:27:39 him and that ruach of Amma of wisdom and understanding so David got feminine
+1:27:45 energy with the mama he got masculine energy with the Abba right he got the spirit of counsel and might
+1:27:54 he got the spirit of knowledge and the respect of Hawaii
+1:28:02 he got the respect of Hawaii and his Delight shall be in the respect of Hawaii
+1:28:10 so why doesn't want you to be afraid of him or why I want you to respect and be loyal
+1:28:18 even if it means he gotta check your ass to get you there like any father would like any mother would
+1:28:25 and he shall not judge after the sight of his eyes neither decide after the hearing of his ears
+1:28:34 but with righteousness shall lead just the poor and decide with equity for the meek of the land he shall Smite the land
+1:28:42 with the rod of his mouth in the breath of his lips shall he slay the wicked and the righteousness shall
+1:28:52 be the girl of his Lord and the faithfulness the girdle of his ring
+1:28:59 we're talking about the shooter Jesse which is Dave more Witnesses
+
+## Chapter 38: Investigating Daniel (1:29:14)
+1:29:14 so we're gonna get uh the David uh rubini drop and then you
+1:29:22 know kind of surfed away back in this uh David Alco with a krq needs to rise
+1:29:32 and make a quick comparison again between this Daniel here and this Daniel here Kelly is also known
+1:29:41 as that and perhaps this has given us an insight into the timeline we're dealing with
+1:29:50 when it comes to the Genghis Khan invasion or the Nebuchadnezzar Invasion because Nebuchadnezzar just means Nebo
+1:29:58 defend my boundaries Nebo
+1:30:07 defend my boundaries Nebuchadnezzar
+1:30:16 did Nebuchadnezzar or shadowman Azar or Genghis Khan
+1:30:23 did he hijack or you know I remember he was taking all the the brightest out of the tribe of Judah
+1:30:30 the the most you know uh high-powered novice he could find one of
+1:30:38 them was Daniel right as well as uh you know uh Michelle Bendigo and all that right so
+1:30:47 Daniel could just be referring to this Daniel L
+1:30:55 and he's very important especially if you consider him a son of David you see why he's so important
+1:31:03 because not only is he a son of David we're investigating I mean don't get in the way of our investigation now we're
+1:31:10 just learning to ask the right questions if that Daniel's the son of David he is Sign in
+1:31:16 the Second Son of David king of Israel not only is the son of David but he is a
+1:31:24 sinless man he is without any transgression never transgressed the code
+
+## Chapter 39: Sinless israelites (1:31:41)
+1:31:41 later rabbit Traditions they may miss one of four ancient israels who died without sin if I ask you who died
+1:31:48 without sin they're gonna say Jesus you see how JC hijacks all these all this great energy in Israel
+1:31:56 you got four ancient Israelites who die without sin oh nope you got Jesus you got an anointed you got a firstborn
+1:32:05 nope you got Jesus who's on the right and a hand of the Creator nope
+1:32:11 Jesus on the right hand not mama even Psalms 110 you know I'm saying hey
+1:32:19 hey come here my right hand will I make your enemies your footstool even Dave is being told to come and kick
+1:32:26 it with Mama man come to the right hand mama got you imma make your enemies your footstool
+1:32:34 and now we're finding out that there's not one but four ancient Israelites who died without sin for ancient Israelites who died without
+1:32:42 sin the others being Benjamin right Benjamin Jesse we just read about the Jesse the
+1:32:51 the shoot of Jesse right Jesse's a sinless man so that Isaiah 11 man they have to
+1:33:00 automatic and there shall come forth a shoot out
+1:33:08 of the stock chassis what's the stock of Jesse the stock of Jesse is without saying
+1:33:19 and I mean it's funny because if you reverse this Jesse you know instead of uh
+1:33:28 j-e-s-s-e he switched the last two letters around the ES Jesus oh man because he died what I'm
+1:33:37 saying Jesus is hijacking everybody back now he's Jesse too
+1:33:46 he's a sinless man admiram the father of Moses which leads us to keep asking the question is David
+1:33:55 another wow
+
+## Chapter 40: Moses and David (1:34:01)
+1:34:01 is he another reflection or of Moses are they it's David and Moses
+1:34:09 the same since Moses was king of kush for 40 years according to the book of yahshua
+1:34:16 he is a king like David is a King David is a priest like Moses although Aaron is the priest you know
+1:34:25 Moses is still a Khan it's still a priest you know what I'm saying oh what I mean and both of their fathers
+1:34:33 are sinless men I mean come on Davis pops and Moses pops are both
+1:34:39 Israelites who died what else said the throne eventually passed to his
+1:34:48 younger half-brother Solomon Daniels younger brother is Solomon
+1:35:03 who is that he will be a son of David
+1:35:11 cool yeah we're gonna come through this man back to the mama need ass Moses Mama
+1:35:19 needed his flow right you know we're talking about who wrote the uh set for him as well right who wrote this except for hummus
+1:35:28 quote the book of precepts the book of the cold Commandments yeah Daniel wrote his code
+1:35:37 his suffer hot as well Daniel wrote it Moses Mama nieces comes and writes his own coal another comparison Sign in
+1:35:46 we're talking sons of David we're talking another Moses mama need it
+1:35:54 son of Ramba and Ron bomb sure looks a lot like
+1:36:01 uh amra I mean my am I making this up
+1:36:09 rambam seems a lot like I'm wrong Moses Mama Nita is the son of Ramba
+1:36:18 Moses is the son of amra come on man I can't make this stuff up we talking about Israelites who died
+1:36:26 without sin all right we're gonna come back
+1:36:35 so hey the Ahmad Gomez got another popping up let's go man we
+1:36:44 for the dismount in this press the hour press the investigation
+
+## Chapter 41: David Rubini (1:36:52)
+1:36:52 uh David Dewey Dodie like dodecahedra like Dodie dodecahedra
+1:37:04 you can't talk though decahedron you can't talk that easy that mercury flow is the Star of David
+1:37:14 you just don't see it in the fourth dimension right Fifth Dimension okay what does a cube look like in the fourth
+1:37:24 dimension we're talking tesseracts man so yeah you got to expand your mind ball
+1:37:34 this die way it's the king of rubati robot Gotti
+1:37:42 money so he's the king of Ruben God Manasseh and everything else
+1:37:53 is that why he'll be called David rubini rubani let's pick it up from here
+1:38:04 David rubini David Rubin let's talk about this connection and we're going to read um
+1:38:11 you know it's about 50 pages in there see I'm gonna start it off and we're gonna continue to impress the 106. man we are on our way
+1:38:19 we are on track we've took a taken a necessary breath popped off in the quantum
+1:38:26 popped off man you know and you know flat right one-on-one we've been popping off so they uh for surfing
+1:38:34 this wave my knives let's go so they gonna take us to the 16th century which brings me to an important point
+1:38:47 all right they say 16th century David rubini new body uh we're just comparing these characters we're getting me hard
+1:38:56 hits man so fall back we don't know anything like we're just asking questions we're asking the right questions
+1:39:04 because it's leading us somewhere you might think you got a conclusion fall back IJ get to the back of the clay
+1:39:14 we got that wall
+1:39:26 okay I'll be looking on time my nice good ain't no time right only the way perfect
+1:39:34 oh yeah we're just getting started man that was just the intro let's go let's go
+
+## Chapter 42: New chronology (1:39:43)
+1:39:43 so when they bring us to the 16th century they're bringing us to the 1500s right
+1:39:52 and David rubini rubati here according to genie.com
+1:40:00 it's Circa 1200 so that's about a 300 year cat
+1:40:13 say it with me for the man goal oh
+1:40:21 for Mexico's new chronology argues that the dawn of human civilization occurred about 1200 years before
+1:40:28 and what we consider the 9th 10th century it is largely based upon dates allegedly Sign in
+1:40:36 obtained through textual analysis and astronomical calculation along with arguing
+1:40:44 for a short chronology they argue that an intentional falsification of history took place in the 16 to 1800s
+1:40:54 so if at Manco this Russian chronographer who've been putting in that work as his version of the timeline and we
+1:41:02 can look at him we've uh used as a comparative tool in our classroom
+1:41:09 in our investigation his work is saying something that's going to blow your mindbone that most of what you consider Antiquity in history
+1:41:18 is coming out of the so-called Dark Ages right 1600s 1700s you know 1500s you know what
+1:41:27 I'm saying and push back in time 300 years a thousand years 1800 years but the real
+1:41:34 history took place let's say in the 15 1600s and then was pushed back to the 1200 so it seems further away why so you
+1:41:43 don't connect to it as much it's harder to connect to something a thousand years ago but something that took place in the
+1:41:50 1800s like the Combs say huh that's easier to connect with than knowing that the says connected with these
+1:41:59 Hebrew tribes right here in America is like a Moshe flow popping off with him and his uh brother the the prophet ten
+
+## Chapter 43: Historical distortions (1:42:08)
+1:42:08 scottahawa hey look man what will the real history will the real
+1:42:16 story stand up because the State tried to what gather the tribes unite the tribes to fight against the hijacked that was
+1:42:24 our last stand my nugget a couple hundred years ago just a couple other years ago this hijack is way more recent than weekday
+1:42:33 anatoly's proven this they argue that most historical records are authentic but that the interpretation of them has been largely
+1:42:41 and intentionally distorted they claim don't claim to have found or they don't claim to have found any final
+1:42:49 conclusions but they do believe the methods of History archeology uh philology physics chemistry mathematics can help
+1:42:59 solve the problems they found flamenco's new chronology
+1:43:07 was one of the main reasons that I created see truth from the outset I wanted to know which parts of financials
+1:43:15 new chronology are valid and which parts are or not while I've come a long way in determining the extent of its validity
+1:43:22 I'm still working on the comprehensive analysis of it and I encourage people who are interested in sciences and
+1:43:29 Humanities to join in as well flamenco's new chronology is almost 50 years in the making my serious studies
+1:43:38 into it really began when I made this website on January 2nd 2019 and we've
+1:43:45 been surfing away with a Manco well before that the Trap Nation let's go since then my studies into format
+1:43:53 because new chronology have become increasingly more critical and rigorous than when I first began I do not believe
+1:44:02 in flamenco's new chronology my thoughts on what's legit and not legit are spelled out in my examination article so
+1:44:10 hey it's up to your interpretation right he has his reasons that he doesn't believe in what he believes in but he
+1:44:19 just said he's still working it out so I don't think he could come to no conclusion if he's still trying to work it out and flamenco's been put in that work for
+1:44:27 50 years building this new chronology so he he come trying to figure out what's violent
+1:44:35 hey man you got to get in the mind blown up for Malcolm but it's all good believe it or not believe it what what I don't
+1:44:42 believe in is Skylander potatoes chronology so at least it gets us thinking about these time shifts man Sign in
+1:44:49 what time shifts let's get it right here the popular notion is that the human
+1:44:58 civilization Dawn maybe six to ten thousand years ago for manco's new chronology condenses this down to 1200
+1:45:05 years ago by arguing the events whoa and again we don't want to bear false
+
+## Chapter 44: Simultaneous reigns (1:45:14)
+1:45:14 when it's off in America you know is he you know saying that with um you know that's a factual thing of oh
+1:45:22 1200 years ago is as far back as we go or is this what they're interpreting it as because I've never really read from
+1:45:31 Michael say uh all history only goes back 1200 years he says that you know what we consider
+1:45:38 Antiquity ain't quite an ancient enough you know they've been using more recent history and purposely pushing it back in
+1:45:48 our history books they'll take the same King from 20123
+1:45:56 push it back three years to 1700s that that's a big diff psychologically you're like oh 1700s but if I said it was 2023
+1:46:05 you say whoa what's up what you have a different entry so then when they push you back a thousand years you really ain't interested 1800 years now
+1:46:13 we're talking BCS you really are interested but it's the same king or queen from 2023 that they just pushed back
+1:46:22 1800 years to the year 200 A.D my life this is for real for real with Gallagher
+1:46:30 and batavia's was doing events of civilization were artificially
+1:46:42 placed further Back In Time by shifts
+1:46:50 of roughly 333 years 1053 years and
+1:46:57 1778 years call it 1800 I'm making this up this is for Mancos 50
+1:47:06 years of Recon this jabroni can say he agrees or disagree that don't mean nothing to the Recon
+1:47:13 we know that these chronological time shifts happen we know that they added at least a thousand years to the indigenous at least they added a thousand here and
+1:47:22 what happens when they add a thousand years that means they push back a thousand years of real
+1:47:29 real story real history right so if they push back what's happening
+1:47:35 with drop Nation a thousand years to 1023 A.D
+1:47:43 they've now created a 1 000 year Blank Slate because they pushed back Real History A Thousand Years
+1:47:50 now they got a new they got a recent history to fill in of a thousand year blank slate and this is what they've done with all this stuff Roman history
+1:47:59 Greek all this stuff man Egypt everything everything you know the Egyptian chronology all
+1:48:08 messed up they over there stacking up the suits as if they're not raining simultaneously in different areas they
+1:48:15 just acting like oh Pharaoh okay and then there's another pharaoh and then there's another Pharaoh they're granted simultaneously in different areas in
+1:48:22 many cases so that Antiquity definitely ain't true you gotta condense a lot of that stuff
+
+## Chapter 45: Time shifts (1:48:32)
+1:48:32 and then you add it to what they purposely done in our history books they could take King David now
+1:48:39 really from 1500 and now making a BC knocking or 1800.
+1:48:49 Templar Take the Wheel but someone asked me to go further into Sign in
+1:48:56 that and we've gone way deeper into for the manko and true chronology we got a
+1:49:03 whole series on uh true chronology you know and all that you know we seven eight ten part series I don't know
+1:49:09 we we've dug deep into this chronology so
+1:49:15 again that's roughly 333 or 330 10 50 1800 years right
+1:49:24 okay so let's pay attention to this 300 year shift right
+1:49:37 you got a David the first real body kangaroo body Circa 1200 .
+1:49:53 impossibly possibly right you got a David rubani possibly the same person that they're picking up in the 16th
+1:50:02 century or 1500. 1200 1500 it could be according to the Flamenco at
+1:50:10 Anatolia time shifts that we're witnessing it in real time roughly a
+1:50:19 333-year time huh
+
+## Chapter 46: Lineage of Rubini (1:50:29)
+1:50:29 could be let's go so now we're in the 1500s which the
+1:50:37 story could be taking place before they pushed it down to the 1200s David rule bye
+1:50:46 was a central figure and they say Jewish messianism wow
+1:50:53 let's Translate let's translate for the hijack Jewish
+1:51:04 messianism we're talking about a meshiach a Hebrew machine okay
+1:51:11 so David roboti was a Hebrew machine
+1:51:26 husband of hand if
+1:51:37 this Dave is the husband and and Roger and Roger chola
+1:51:46 run Preston John is also the husband
+1:51:55 that we're talking about the same David's father of Solomon father of Hana
+1:52:04 father of axillar David VI husband of Lady Anna
+1:52:10 husband of Lady and uh
+1:52:21 it's a play play okay
+1:52:28 Birdman and rub activate let's go for the Dismount about nugget
+1:52:36 so this David the first Dewey Dodie radon rodon is like Rhode Island it's it's like Reed or red shout out to the
+1:52:45 temple all right it's um yeah it's like red Ruddy
+
+## Chapter 47: Identity of Rubini (1:52:55)
+1:52:55 it's the same as jadaron
+1:53:09 is this president estimated before 11.95 right Circle 1200
+1:53:16 right Circa 1200 right around 1200 right
+1:53:25 or we talking 15 honey right okay
+1:53:43 he uh is a figure of Hebrew hamashiach messenger David
+1:53:51 or Christopher John Sign in
+1:54:01 a symbol of a Hebrew hamashiach the firstborn like an anointed
+1:54:10 Covenant
+1:54:20 father of Hanan h-a-n-a-n right
+1:54:27 I know father of uh Hana okay
+1:54:36 so David the first is Roger Roger Chola II
+1:54:43 chatteron Pastor John is David the first
+1:54:50 king of her body God in mind there's no separation both have uh
+1:54:57 Queens called Hannah Sons called Hanan and then there's even more information
+1:55:04 you know as you you know princess limbo and all that you know I'm saying now we could really
+1:55:11 put this family tree together right you want to do your genialities man go to jenny.com because this is your genealogies
+1:55:19 David the first is Pastor John Preston John is David and his son is
+
+## Chapter 48: Perfection of the father (1:55:29)
+1:55:29 also a David called the axolot David extra large means that these are the leaders during
+1:55:37 uh this Babylonian captivity you know I'm sad this is why he is the excellent David
+1:55:44 he's David is six salsa of Babylon because you're in Babylonian captivity Persian captivity all that
+1:55:52 right so okay at the same time this is Persian captivity is going on you got Nebuchadnezzar kidnapping the most
+1:56:00 prized smartest children of Judah and Israel and all that and does he get Daniel yeah he gets Daniel
+1:56:09 who is killing it son of David and Kelly it means what what is the meaning of
+1:56:16 Killian as I get back on this damn flow according to Rashi Rabbi Isaac said that
+1:56:26 some questions whether some question whether Abigail was pregnant with or through David or her first husband in a
+1:56:34 ball remember she uh uh he ended up what happened to the ball
+1:56:42 let me go get the story I think he yes I gotta I got him over there
+1:56:49 what happened to Abigail's first husband I mean I know I know she was widowed right so
+1:57:00 what happened come on come on up AI what happened to Abigails
+1:57:09 first husband come on let's go
+1:57:18 ah it was Widow right so the ball's death and Abigails met marriage to David when Abigail returned home she finds her
+1:57:25 husband drunk from feasting like a king like a king like a king right and waits until
+1:57:32 morning to tell him what she has done his heart then strangely turns to Stone and he dies 10 days later struck by
+1:57:40 Hawaii okay we gotta get on this Abigail flow man shout out to Lady dragons on the
+1:57:48 wall so she is the mother of Daniel
+1:57:56 and Daniel was put into captivity through uh Nebuchadnezzar or Genghis Khan
+1:58:03 and is this how Genghis Khan had to drop on President John because he had his son and his son was very important pressed a
+1:58:11 job who is David we just established that so there was no confusion Hawaii
+1:58:19 arranged that Killian would resemble David So Daniel who is killing him Sign in
+1:58:27 resembles his father so much is it possible his name Killian which is
+
+## Chapter 49: Messianic mechanism (1:58:35)
+1:58:35 translated Perfection of the father he resembles his father so much
+1:58:42 his name means Perfection of the father foreign
+1:58:49 which could also be referring to Hawaii it is of reference to or cause of that Legend wow
+1:58:58 so Daniel's important Daniel cool miss important he is a Perfection of the father he is a perfection
+1:59:07 of David and this is why it was so important to Nebuchadnezzar and this is why Daniel was popping off
+1:59:15 and was ended up he got the keys of the to the kingdom right just like Joseph Rosa right so a while had him on comb he
+1:59:24 rose up right he was on kumice right foreign
+1:59:37 I think they put this Daniel they try to put him around but 900 or something like that but remember
+1:59:45 the three major chronological touches let's go
+2:00:02 sixth Century 16th century 1500s David Rubin
+2:00:09 central figure of Hebrew hamashiach this paper not only identifies this
+2:00:16 Messiah press their job right Messiah
+2:00:27 messenger search for Hawaii and David God
+2:00:34 forerunner's identity in his lineage it is it also proposes that the
+2:00:42 appearance of David rubini and the Vatican and at Royal as well as Imperial courts May provide
+2:00:50 for a better understanding of messianism's inner mechanic mechanism and possibly establish a direct parallel
+
+## Chapter 50: Origins of Islam (2:00:59)
+2:00:59 to early Islam hmm
+2:01:12 reminds me of a joke time flow how Arabic was first used by the sons of
+2:01:18 Jakarta and how there is a proper era that is in Israelite
+2:01:25 the proper air proper is Israel Arab improper
+2:01:32 is these other tribes like Ishmael it's an Arab improper go get that drop
+2:01:40 go click the link in the press the series man so it appears to be a stretch Beyond Reason to willfully construct the connection
+2:01:48 between seemingly unrelated events that occurred almost a thousand years apart or did they however while history does not repeat
+2:01:56 itself prophecy is perpetuated and that creates historical patterns with its with all its pitfalls against tradition
+2:02:04 but also cooperated by it it also or excuse me it allows for a thesis that the origins of Islam spiritual
+2:02:13 leadership may have laid an Ethiopia in substance and substantive if not decisive ways
+2:02:21 and if we're talking about the origins of Islam and Ethiopia then you gotta ask yourself man who's
+2:02:29 the king of the Ethiopians and where is Ethiopia and yeah we know Islam like Christianity
+2:02:37 is getting their uh spiritual Foundation from the tenets of the code of Hawaii
+2:02:45 that's gonna go right back to David or the president and this is all they're connecting with this Jewish messianism or Sign in Hebrew
+2:02:53 hamashiach foreign is that Ishmael and Isaac had to be
+2:03:02 separated but they go back to the same route
+2:03:16 they gotta go back to Abram who has a visit from melchizo deck or
+2:03:26 pressed their job which is an energy that is forever one Shepherd
+
+## Chapter 51: Prophecy and patterns (2:03:37)
+2:03:37 let's keep going it's getting good already I'm in the second paragraph wow you see what we got to pick it up from here next time so
+2:03:45 all right let's let's see what they got to say this is uh
+2:03:52 I get an article by AJ Dewey's deuce d-e-u-s all right let's go
+2:03:59 David rubini in early Islam and Ethiopia let's talk about let's talk about Arab problem
+2:04:15 in fact it may open the road to establishing Islam as a Triumph of Jewish messianism and Prophet Muhammad
+2:04:23 as a Failed Messiah himself or perhaps a forerunner is expected that such a thesis will be passionately rejected or
+2:04:32 even termed as anti-semitic however such a dismissive dismissal rest on a willful
+2:04:40 academic misunderstanding what the prophesied ultimate goal of messianism is a new judaic religion
+2:04:49 under Jewish leadership in simplistic terms the end of Prophecy Finds Its renewal and a new judaic religion
+2:04:59 given that rabbini's error Mark the height of the murderous
+2:05:06 pan-european in quit Inquisition by the Catholic Church oh because again this is 15 hundreds man
+2:05:15 this is after they have done their palpable of 1452 same subjugate all you pagans and heathens enemies of Christ
+2:05:24 vanquished and take their lands movable and immovable Goods Perpetual slavery right right 1452 cut
+2:05:33 foreign 16th century so given that David rubini
+2:05:41 era marks the height of the murderous pan European Inquisition by the Catholic Church the start of the
+2:05:50 pro Protestant Reformation reformation and also Messianic aspiration to the world dominance by the Ottoman rules
+2:05:58 the Holy Roman emperor empire and others right black ass King Charles and that same time we in the 1500s or not is we
+2:06:05 in the 1500s or not black ass King Charles more and more more wool
+2:06:14 we can't talk about uh Islam without talking about the more and more war Moab in them right Moab in there
+
+## Chapter 52: Alliance mission (2:06:25)
+2:06:25 the dominance by the ottoman rulers the Holy Roman Empire and others this was a time with no shortage in all sorts of
+2:06:34 profit and Messiah and aspirants tradition accounts
+2:06:42 an obedience story dressed as a Muslim claiming to be a descendant of prophet Muhammad the
+2:06:50 Jewish David rubini stepped into Messianic tradition as a forerunner to the Messiah he traveled to Jerusalem
+2:06:58 where he was joined by 70 elders with the aim to re-dedicate the temple his mission was to forge a grand alliance
+2:07:06 between the Catholic church and the Jewish Kingdom of kabar k h a i b a r
+2:07:13 north of media where his brother is said to have ruled at that time the Ottoman Empire was in the process of marching up
+2:07:21 the balka in order to break down the Holy Roman Empire after it had Sign in
+2:07:27 Incorporated Jerusalem Medina and Mecca into its Realm
+2:07:34 a few short years earlier who beating was joined by the aspiring Messiah Solomon Marco
+2:07:43 m-o-l-c-h-o after gaining some support from Pope Clement VII the parents set out to enlist the latter's enemy
+2:07:52 to enlist the enemy Solomon's enemy the latter's enemy Emperor Charles V
+2:08:00 against the Ottoman Empire this Mission ended in Malco being burned at the stake and rubini being imprisoned by the
+2:08:07 Inquisition so they bringing us you know I'm just reading it I don't know and you know
+2:08:15 I don't you know I don't know where they are getting any facts of him saying he's a descendant of Muhammad and this this and this but let's get let's get some
+2:08:23 eggs out to bath water all right so this solid man was supposed to be one of the forerunners of this
+2:08:30 Messiah flow as well all right so after gaining support for Pope Clement to seven the pair set out to enlist the latter's
+2:08:39 enemy Charles V against the Ottoman Empire and then
+
+## Chapter 53: Mission failure (2:08:46)
+2:08:46 this Solomon Marco was burned at the stake and where Beanie was in prison by the Inquisition which tells you what
+2:08:55 hey Charles wasn't interested in going against the Ottoman Empire man
+2:09:03 oh no It's A Confederacy Psalms 83.
+2:09:18 black ass King Charles the fit 1500s black ass King Charles is rolling in the
+2:09:26 1500s right oh honey I Charles here you go
+2:09:34 so they try to get Hardy eye Charles to go uh against these uh mores
+2:09:41 the ottoman Turks right he says what foreign
+2:09:49 we working together boss okay
+2:10:01 why it's getting paid for the Dismount let's go so now
+2:10:10 David Rubin is imprisoned by the Inquisition despite a rich troll
+2:10:17 literary evidence the Traditions leave a lot to be desired in terms of transparency who were they
+2:10:26 David rubidi and Solomon Monaco and they burned Solomon at the state man
+2:10:33 I mean that would be called a crucifixion right that would be called a martyr martyrdom right
+2:10:41 how could two Jews have gone on a rogue Mission Messianic mission
+2:10:49 while at the same time getting access to the highest ecclesiastical Royal and Imperial courts
+2:10:56 and to the top leadership of global rabbitic jewelry were not for Rich independent
+2:11:04 testimonies one might think that the bear was based on more fabric mere fabrication was the story where has manipulated
+
+## Chapter 54: Conquest of the land (2:11:14)
+2:11:14 to the extent that success students could not get a grasp of their parents this paper establishes the identity of
+2:11:22 both David rabini and Solomon Marco and the historic Sidelines it becomes rather evident that they were playing all sides
+2:11:29 in Grand treachery that aimed at the conquest of the Promised Land by the Messianic pair
+2:11:39 it's rabbitic henchmen including and right up to the Sanhedrin through the Fulfillment of Prophecy others were Sign in
+2:11:46 manipulated to go to war for them the greater context is embedded in the book holy enemies of Freedom how Martin
+2:11:54 Luther's Martin Luther unleashed the beast of anti-Semitism his book sought to investigate the contextual causes
+2:12:02 that could have led to Luther's change from addressing Jews as welcome perspective Converse to finally wishing
+2:12:10 them summarily killed it established that the parents of rubini and Malco and
+2:12:17 their influence with the converso communities had a direct impact on Martin Luther's anti-semitic settlements
+2:12:26 okay because Yeezy said rabini himself provides for a direct lead to the nasara
+2:12:34 n-a-s-a-r-a in the Quran and the foundation of Islam okay yeah we we know that Islam is a recent
+2:12:43 Foundation it is not the same as the muhammadin uh Pagan worship all that Cube stuff comes from the Muhammad and
+2:12:51 paganism and syncretinize into a new religion the newest religion but let's go
+2:12:59 the leaders of the sorrow it turns out we're not Christians but rather Jews who believed in Jesus as the Messiah oh
+2:13:08 in the western Arab peninsula lies the second most important religious Center of Islam Medina the oldest Moscow
+2:13:16 situated there according to tradition Prophet Muhammad migrated to Medina after having run into troubles with the authorities in Mecca which is believed
+2:13:24 to be the birthplace of Islam it is also the primary place to which Muslims travel for their pilgrimage to Copper
+
+## Chapter 55: Khabar identified (2:13:33)
+2:13:33 right we also got them doing a pilgrimage in America in Mecca around
+2:13:39 Indiana walking around a giant Cube Ishmael was a McGrady
+2:13:49 1600s and so 1700s and so their holiest place of worship about a
+2:13:57 hundred miles north of Medina lies the Oasis of college bar a center in Judaism since Antiquity amidst a stone desert
+2:14:05 the old side of Calabar is a light Forest of date palms that is dotted with
+2:14:12 Runes of forces and run down hunts according to Modern experts David rabini
+2:14:21 claimed from the biblical tribe of Reuben made obvious by his choice of name
+2:14:28 as well as Brotherhood with David King which is what like a
+2:14:37 it reminds me of that uh Shiloh kind of flow
+2:14:44 SoMo of Cal of carball so they said made obvious by his choice
+2:14:53 of name but maybe it's not so obvious maybe they gotta dig a Little Deeper did he claim to be from Ruben or he's
+2:15:02 saying I am king of Judah who by default will be king of Reuben God he wrote
+2:15:09 Monty and all he tries because the scepter don't depart from Judah in the tents of Judah are raised up first right
+2:15:19 all right so is it so obvious by the choice of Nay let's go because David's Own Story calls
+2:15:28 the town habon h-a-b-u-r rather than khabar whoa a quick detour is necessary
+2:15:36 in order to establish its later identification
+2:15:45 David's own story says hi boar rather than copper
+2:15:55 I'm just gonna put this to the side this is interesting man so oh man
+
+## Chapter 56: Geographic analysis (2:16:02)
+2:16:02 let's correlate this for me man King David how they spell it high oh Sign in
+2:16:26 oral h-a-b-a-r how am I spelling it
+2:16:40 yeah so you've got Hab you are
+2:16:47 h-a-b-u-r okay biblical
+2:17:05 hmm River in Mesopotamia is situated between bollock
+2:17:12 b-a-l-i-k-h and Hot Boy River I was looking at you know see what pops
+2:17:22 up cardboard triangle I bought a river
+2:17:35 upper Hubble all right all right
+2:17:46 okay this is how I this is how we got to press the 105. now we started digging on
+2:17:55 this hot boy Rivers all this High board towns and in America
+
+## Chapter 57: Mapping the land (2:18:03)
+2:18:03 just for fun hold up like Drop you having too much fun yeah
+2:18:10 you know what I think I urge you man I think we heard it man down
+2:18:18 City America I don't know man
+2:18:25 I don't know I guess now they will just change it to
+2:18:32 harder huh how boys we change the Armory thing
+2:18:40 Harbor City Harbor Town oh man
+2:18:52 I bore h-a-b-o-r wow
+2:19:04 [Music]
+2:19:08 important Eastern airflowing of the Euphrates is still Bears of name
+2:19:19 Eastern affluent of the Euphrates
+2:19:29 according to Noble jewelry since we're talking more and more in Islam and all that might as well get the
+2:19:36 perspective of this map that is referred to on this Noble Drew Ali drop they say to look at this map for the orientation
+2:19:44 right to see what the profit Noble Julie talking about North America and this would be like
+2:19:54 that uh Great Salt Lake Utah flow right ancient ocean right
+2:20:01 uh huh all the rivers combined coming together you got the river Euphrates
+2:20:10 and then you know that'll be basically like a Mississippi River today
+2:20:17 as the land separate and you got Zion where Cusco like Peru
+2:20:24 soccer Obama on top floor okay we take these Maps very seriously
+
+## Chapter 58: Noble Drew Ali map (2:20:35)
+2:20:35 they take these Maps very seriously what they say about this map again
+2:20:46 okay this map should be used when studying
+2:20:59 the teachers of our prophet as found in Quran right so as we talk
+2:21:07 Islam we got to talk Quran and we gotta talk the map that should be used when studying the teachers of their prophet
+2:21:14 and this map as the Euphrates River where the Mississippi River would be Sign in
+2:21:21 okay they take their math very seriously
+2:21:31 they said something is east of the Euphrates type thing right they talking about uh
+2:21:47 this River though all right
+2:21:57 it rises in mouth Macias 50 miles north of Assam rasana head of
+2:22:05 the spring flows Southwest and parting great fertility to his Banks like the Mississippi in the Winding Way Through the midst of
+2:22:13 the desert and falls into the Euphrates at carcassia after a course to the great extent
+2:22:20 navigable of about 200 miles
+2:22:39 carried away the Exiles of the transjordanic tribes of Israel
+2:22:46 very important haboah right let's go so because David's own story called The
+2:22:55 Town outboard rather than kabar again showing you that they put these this K in front of the H sometimes like
+2:23:02 Hanan would be called Kana ball a quick detour is necessary in order to establish this identification
+2:23:09 Muslim tradition does not put much importance on cabal or kieber
+2:23:16 or cover whoa whoa for the Dismount a foot of this man
+
+## Chapter 59: Cevera and Heber (2:23:29)
+2:23:29 we got that wall foot of this man
+2:23:37 call me Hano I'm like Hawaii
+2:23:46 let's go oh man this is too much this is too much fun
+2:23:55 I love getting the babies out of these type of links you know they might seem like they're talking crazy and then you start kind of showing and decoding these
+2:24:02 things right on your Facebook how this air proper flow works when they say Islam and others they're really talking
+2:24:09 air properly and when you talk air properly you gotta talk time man
+2:24:16 Yucatan man and her bar is kieber like cavera
+2:24:28 like quivera my Naga
+2:24:39 back it up about 100 miles north of Medina lies the Oasis of
+2:24:46 cavera or keeber let's go the Center of Judaism sensitivity or
+2:24:55 we're talking Eber Hebrew ancient Eber kavera that's all on
+2:25:05 our Maps right even the David Ramsey math got covered
+2:25:11 yeah man you've been surfing away man and it's for the way it surface only man for the this man
+2:25:22 yeah we know professor John is on the David Ramsey man they put him right outside the Pole
+
+## Chapter 60: Prester John location (2:25:30)
+2:25:30 right right outside the Earth Palm what
+2:25:42 yeah they got pressed right outside the wall
+2:25:51 foreign
+2:26:04 popping out of Ethiopia right who's the Rex niggles Sign in
+2:26:12 who's the Emperor of abyssinia I'll be seeing you
+2:26:19 foreign dates
+2:26:32 Egypt the Greek word talking about a mixed multitude like Moshe
+2:26:43 he's outside the wall with no cap on Antarctica's chest bone anywhere boss
+2:26:50 but we're talking keeper kebab Hebrew Hebrew
+2:26:57 Eber say it with me Ania
+2:27:03 [Music]
+2:27:07 oh we're just talking to non Ben David who also wrote the code set for Honda as well
+2:27:14 Moses Mama needed his rice to code Daniel L Rises writes the code and
+2:27:22 and on any uh Ben David writes the code except for him as well
+2:27:32 of course most shapes you got the tablets right he writes the coats so everybody's behind the code and
+2:27:40 what's Quaver about all right this is North America ball
+
+## Chapter 61: Seven cities search (2:27:47)
+2:27:47 West Coast right bearing straight or straight of annia azerith right
+2:27:56 foreign clearly it's a kingdom
+2:28:05 but why would they spell it with a Q we just showed you that the q's and K's
+2:28:12 like comb and k-u-m-q-u-n interchangeable put the K there let's see what happens you got key
+2:28:20 Vera they would spell it k-h-e-e-v-e-r-a KH
+2:28:27 we just showed you how they put the K next to the H and sometimes they take it off like Hanan and Kana right so put the
+2:28:36 k-h-e-e-v-e-r-a cavera or the v's are also B's in Hebrew they've they've changed the B's and v's and
+2:28:44 switch those around as well Keever keeber Eber
+2:28:52 this is what they do we're just talking about her boy
+2:29:04 oh salomonas are what he's talking about
+2:29:10 or Harbor right
+2:29:22 let's do this do it with me put in Quivira
+2:29:32 regnum key there
+2:29:54 for the this man cover is a place named by the Spanish
+2:30:00 conquistadors for the mythical cities
+2:30:10 yeah it's a very ancient city they said
+2:30:18 Coronado's looking for it in his Seven Cities that goes Ebola Expeditions Ebola
+2:30:26 is also shimbala Shambhala like the daughter Sheba Seven
+2:30:32 Cities of Gold
+
+## Chapter 62: Cevera wealth (2:30:45)
+2:30:45 let's go back Sign in
+2:31:04 floors between 14 50 17 and it's right right there in the ballpark of the 1500 16th century situation right
+2:31:13 it's all happening okay yep it's all happening in America boss
+2:31:22 or India Superior key bear Heber
+2:31:28 a ball all the same thing
+2:32:06 I'm just playing around with these spellings man they've been playing with us I'm playing back man keyboard
+2:32:14 keeper come on what you got oh okay
+2:32:24 okay balls he had his books written on his Arizona cover Grand conveyor we did a whole drop
+2:32:32 on this Afghan flow afghana that son of Saul or grandson of Saul
+2:32:43 in that one thousand dollar medieval histories of uh medieval histories of
+2:32:50 Israel ancient you know you know what I'm talking about the key bird is the keeper right
+2:32:59 is the cover which is the kivair manager for this map and it's all happened in Arizona
+2:33:07 Baba Cabello New Mexico I can't make this up the Seas or the K's
+2:33:14 and cues are interchangeable and look at the spelling right you take the key off the chaos you
+2:33:23 got the Hebrew or the Hub or that we're talking about which is the hybrid or kyber which is
+
+## Chapter 63: Cevera and Eber (2:33:32)
+2:33:32 the like the kyber crystals and the Lifesavers and the Jedi right
+2:33:43 like the Cyber like cyberspace right they put a c on it now they'll call it cyber
+2:33:50 I borea hyperboard hyper he is Heber Hebrew is also connected to
+2:33:59 the ancestor Ebert shout out to Gene D Matlock
+2:34:05 he even puts the C on a cavera with a q or with a C
+2:34:12 he Bearer is e-bird
+2:34:22 huh cavera is he birmanage
+2:34:31 [Music]
+2:34:33 cavera is Heber manager for the dismount
+2:34:43 Cabarrus Heber is a ball
+2:34:54 oh man so yeah they started going and we started going into the 12 tribes Esau flow
+2:35:02 is good Jacob's first born and one of the ten lost tribes in Harbor
+2:35:12 man and her boy is Heber or Eber
+2:35:24 it's a boy it's quavera
+2:35:31 and corvera it's right in your Facebook
+2:35:39 on this David Ramsey map
+2:35:51 say it with me body bag it's funny right in the face
+
+## Chapter 64: Biblical capernaum (2:36:01)
+2:36:01 and look at this river running through it whoa like the Hub or river Sign in
+2:36:09 look at all it this River connect huh
+2:36:22 because corvera is also this River connection like the Hubble
+2:36:30 cover provencya Kingdom next to Ania right
+2:36:39 foreign Spaniard Francisco Vasquez de Coronado led a large Expedition north from Mexico
+2:36:48 to search for wealth in the Seven Cities of Cibola instead of wealthy found indigenous Farmers living in an array of
+2:36:55 communities so he couldn't find the drop so he claimed the drop didn't exist where did he go kavera
+2:37:06 what is cavera Eber sometimes I put a K in front of it make it keeper
+2:37:14 and then they'll turn that into a cube make a key veteran with a v the key Veda is Eber
+2:37:24 U Ebro I see you
+2:37:38 quavera is
+2:37:45 Eber keeper keeper eBay
+2:37:55 do you see clear it's too much fun surfing away
+2:38:05 my dog yeah it's too much fun surfing away with you
+2:38:12 that's a good little book to get this is a great link I leave oh there's a few of them there's a few
+2:38:22 let's get it oh man oh man oh man yeah we touched on this one before
+2:38:30 it's getting bigger yeah if we touch on this one
+2:38:38 uh man I love surfing over here
+
+## Chapter 65: Phoenician king (2:38:53)
+2:38:53 let's get it from here about 5000 BC or earlier brilliant DFI Phoenician Naga
+2:39:01 all right shout out to my nuggets for the dismount 500 BC or earlier brilliant DFI phenicia
+2:39:09 Naga King a philosopher named cool Vera or Cuba or kubera is this Cuba man
+2:39:17 learn how to smelt gold copper and metal so his name is cavera his name is
+2:39:25 [Music]
+2:39:28 these activities took place and the name Kingdom named after him
+2:39:39 what's this got to do with the kyber crystals and the lightsabers man the kyber crystals the kyber crystals
+2:39:46 kyber Esky Vera which consisted of a group
+2:39:55 of craggy mountains and what is now the southeast Afghanistan now we're just talking about America balls stop it
+2:40:03 kyber pass we just talked about the kyber pass and it led us to Arizona Let's Go New Mexico let's go according
+2:40:12 to Hindu mythology kubera and God Shiva lived in the total Baron all right remember Shiva is what they want to
+2:40:21 Incarnate from Sheba or Shambhala or the daughter of the seven Seven Cities of
+2:40:29 [Music]
+2:40:31 so you gotta defy Naga king and a Sheba living in the total Barren mineral poor
+2:40:41 they say goldless frigid lofty okay oh they're talking about Western Tibet where's Indian Superior though
+2:40:49 the kyber its region is wealthy the kivara
+2:40:58 and North America or India Superior is wealthy abounds with rubies gold they're looking Sign in
+2:41:07 for the cities of oh gold is found in the mines in America in
+2:41:15 its vicinity and it the kivara kingdom or they say cavaria
+2:41:22 Province right here and while they keep trying to push this to Afghan the kavana province is right
+2:41:32 here man not over here boss but over here bro
+2:41:42 body bag yeah for the dismount
+
+## Chapter 66: Myth vs reality (2:41:50)
+2:41:50 body bag for the illusion the keyboard
+2:42:00 the Cabana got the gold the corvetta
+2:42:07 the cavera got the gold the corvetta the ebera
+2:42:16 in North America in India Superior got the golden who's
+2:42:22 his DFI Phoenician knocker would it be the same DFI nada
+2:42:31 you know found in the British museum
+2:42:41 would it be the same DFI for nation found on our ether packs
+2:42:49 are you the pack twos shout out to my lungs let's go to the maps man
+2:43:00 could this be the same Naga that's being deified like uh Sheba was defied into these
+2:43:09 other powers that they you know took the essence of real kings and queens and turn them into
+2:43:18 hijack energies like Shiva we're just talking about our Queen our mama Sheba
+2:43:27 did it do the same thing with that we it's the same place we're fighting
+2:43:37 Quivira on a David Rumsey map we find press the job
+2:43:46 in the British museum Circa 15 30 boss
+2:43:51 [Music]
+2:43:53 next to or in India Superior Cafe
+2:44:03 same play President John is located it's the same place as Corvair is
+
+## Chapter 67: North America as Asia (2:44:10)
+2:44:10 located in North America bucks oh we're just talking Asia yeah
+2:44:19 I think boss we just talking Asia boss a quick question does North
+2:44:26 America even exist I mean it's real food
+2:44:35 it's a good question the continent North America does not exist or could it just be part of Asia
+2:44:43 no it's just Asia balls Cafe Asia
+2:44:58 Asia and disappear pressed the job quivera
+2:45:05 said confetti okay
+2:45:18 and coveta is drum roll please
+2:45:27 best Dismount of all time Preston John 105 Shabbat shallow one to the cons we did it again
+2:45:38 Cabana is wealthy abounded in rubies gold is found in the mines in his vicinity and in the cavetta kingdom was Sign in
+2:45:48 likewise the ruling power in those early days the ruling power
+2:45:55 might not who is Preston
+2:46:16 huh it takes a special rule out to Surf this
+2:46:24 way foreign
+2:46:30 we derived our word Copper from cuvetta cubana's name KU beta
+2:46:39 is copper my nugget is cyber
+2:46:45 kyber like kyber crystals kyber is copper coveta is copper
+2:46:54 you got that Memphis Joseph Take the Wheel been taking that men's sauce with my
+2:47:04 family man for you know at least a couple weeks steady steady and we are popping off the
+2:47:12 water yourself go Holla At The guava yo Seth to real for that mem sauce that
+2:47:19 pure copper that could batter that Eber let's go eventually the nogas extended their influence all over India which
+2:47:28 India India's Superior if you've intuited that Afghan kyber kieber
+2:47:37 Hebrew Hebrew I'm out of here boss I'm out of here
+2:47:45 he threw Hebrew pronounced Keever with a
+2:47:50 k or a q Egyptian Capri o Egypt Egypt Capri you're also right here too
+2:47:59 [Laughter]
+2:48:04 Egypt Egypt Egypt's here too that Egypt is wearing whoa
+2:48:14 wouldn't that be Arizona like Grand Canyon then we just get from the Grand Pass cavera New Mexico
+2:48:22 Arizona Grand Canyon cavana is the Egyptian Kitty whoa
+2:48:32 best Dismount of all time wow
+2:48:40 we right there boss
+2:48:42 [Music]
+2:48:44 Arizona huh New Mexico Four Corners Utah right
+2:48:53 Egypt it's all happening in Asia
+2:49:05 or India Superior Kathy
+2:49:12 10 good China who was Pastor John
+2:49:30 because it must be the place of the ruling power right India Superior
+2:49:37 India Superior we're talking India right ruling power God
+2:49:46 coveta Kingdom likewise the ruling power in those early days
+2:49:53 copper right copper color compound here influence all over India Superior
+2:50:02 Afghan kyber Keever in afghanist who
+2:50:08 he's a grandson or son of Saul from Benjamin so Afghan is coming out the tribal Benjamin straight up
+2:50:17 remember Benjamin is a sinless man Hebrew is Eber Hebrew
+2:50:25 cavera is Hebrew Hebrew is Hebrew
+2:50:33 and it's proven Egypt is here the Greek Cafe the car battery Sign in
+2:50:41 Capri Capri the biblical caperna Ain't No Cap
+2:50:50 it's caperna all that is covered my nugget the biblical Capernaum
+
+## Chapter 68: Final conclusion (2:50:58)
+2:50:58 copper Capper is all happening right here in cavana right here
+2:51:06 in so-called North America where they just found the copper color cons the amaru cars
+2:51:17 quevada is everything which is why Coronado's looking for
+2:51:38 car
+2:51:41 [Music]
+2:51:42 you can't wait over here looking for it for a reason God looking for that gold look at the Gold because it's a bounding
+2:51:50 and gold this Felicia Naga got the drop who's the Phoenician Naga that they
+2:51:59 are saying became deified in the Hindu religion
+2:52:06 researched the Hindu David was research to Hindu Dave
+2:52:17 the biblical Capital so the story of the Bible is popping off right here in North America India Superior
+2:52:25 the Arabic cabal this Middle East flow is happening with the air proper it was just right here at India Superior
+2:52:32 Egyptian capris happening right here in India Superior we're just talking about the Hebrew Eber
+2:52:41 which they're calling key better with a Q right
+2:52:50 huh confetti Francisco de Coronado search for the
+2:52:57 what fabled mythical cities ago
+2:53:07 search for fabled cavera que Vera somehow link are they somehow linked
+2:53:15 you've intuited correctly boss and it goes into some real high power
+2:53:26 drop for high power not just connecting to drop you got the links is it mystical
+2:53:36 or is this induce all about India Superior the Hebrew
+2:53:43 Hebert he better evil
+--- END OF TRANSCRIPT (PARTIAL — tail pending) ---
+2:54:01 this uh Grand Pass is all about this book by
+2:54:20 this book by J D Matlock right from kyber kieber to Grand cavetta
+2:54:31 New Mexico Baba cavetta Arizona we're talking corvetta we're talking
+2:54:40 Eber talking Heber you're talking converter we're talking Eber
+2:54:48 we're talking the Hebrew Heber which is the Hubbard or a ball
+2:55:02 wow yeah David rubini right how do we get here again
+2:55:23 oh man this thing's 50 pages we still all with the first pack so good we got the foundation we
+2:55:32 building man ain't no time on the way remember this black ass King Charles is
+2:55:39 right in the middle of all this man wow so
+2:55:49 according to Modern experts David Beatty claimed descendant from the biblical tribe of Reuben made Eyes by his choice
+2:55:57 of name or was he king of robotic God uh as was a Brotherhood with David
+2:56:05 the David King of kabar and this kabar is also kieber my Naga is also
+2:56:14 habar or Heber because David's old story calls the town bar
+2:56:21 rather than cover and they just said her bar is khabar
+2:56:32 right his with a cute Cube which is what we're seeing right here
+2:56:42 on the David rumsy man hey this has been the 105th installment
+2:56:51 of the President John investigation where we keep the water flowing and keep the fire burning we are
+2:57:01 the evil rule we are the daughters and sons of eBird but what they'll say is
+2:57:12 any uh yeah it's all happening
+2:57:19 it's all happening it's all happening in Asia box
+2:57:28 where they just found the copper color and the copper
+2:57:35 is the cable and the kyber is the evil
+2:57:43 a welcome home tribe we did it again
+--- END OF TRANSCRIPT ---

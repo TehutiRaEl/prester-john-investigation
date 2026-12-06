@@ -1,0 +1,73 @@
+BROWSER REPORT — #054/#055/#056 (browser task ran 2026-11-29 03:32-03:38 PST, measured, 5 min)
+Source: live-browser handoff (browser-task:3108ea70-6f49-5208-abf4-68a9a92a9f14).
+Method: pause-first; panel read live from ~1:40:00 to the end. No video was
+caption-less; no bot check. For #54 the full tail is given verbatim; for #55
+and #56 the report gives the head of the tail (~1:40:00) and the final
+segments, with the middle in the saved panel PDFs (analysis/panel_pdfs/
+054_PtmOZ14Xj3Q.pdf, 055_oqFJF6uLsOI.pdf, 056_4uzIin943Z8.pdf) — NOT re-typed
+in full, to avoid inventing or mis-transcribing hundreds of segments.
+The verbatim tail text used for banking is preserved in
+analysis/tails/054_tail.json, 055_tail.json, 056_tail.json (overlap + beyond-cutoff
+segments). Note on method (report): the panel's text view cuts some long segments off
+mid-word; truncations are reproduced exactly as shown. For the final few
+segments of each video the fuller wording visible in the panel screenshot at
+the bottom is used. Chapter times below are the first transcript segment under
+each chapter heading in the panel. The transcripts are YouTube auto-captions,
+heavily garbled throughout; the text is what the panel shows, not corrected speech.
+CC button: on first load / paused view, all three players showed the CC control
+labelled "Subtitles/closed captions unavailable" — #54, #55 and #56 all read
+exactly that. For #54, after the transcript panel was open the same control was
+later shown as pressed, "Subtitles/closed captions keyboard shortcut c". No
+language label was shown in any transcript panel; the transcript text is English.
+The CC line therefore STANDS on all three files (per the #044/#045/#048 precedent).
+
+VIDEO #54 — https://www.youtube.com/watch?v=PtmOZ14Xj3Q
+"khandrop 2020 | #53 | Prester John or the Noble Ethiopian | A Romance of Swan Knights & Tangut Kings"
+Player duration 1:45:47 (playlist 1:45:48). Published May 5, 2020. 4,708 views. 214 likes.
+Chapters (18): 0:03 The history of romance; 1:49 Defining romance and heroes;
+5:52 Hebrew roots of romance; 10:37 The land of Israel in America; 14:49 Recovering
+Egypt and Israel; 20:08 The pomegranate connection; 24:29 Prester John and America;
+29:05 Hebrew principality in France; 33:33 Theodoric and Davidic kings; 37:20
+Reconquering America; 42:34 Prester John and immortality; 46:50 David's return and
+swan ships; 52:20 Olmec and Hebrew connections; 58:02 The She and Genghis Khan;
+1:07:09 Nehemiah and Jerusalem; 1:13:58 Fomenko's chronology; 1:20:44 Prester John's
+kingdom in Asia; 1:29:23 Lost tribes in America.
+First segment — 0:03 "the story oppressed Ajay it's too stole your romance".
+Last segment — 1:45:44 "a WoW".
+Full tail 1:39:59-1:45:44 (44 segments) is in analysis/tails/054_tail.json.
+PDF cutoff 1:44:05 (757 segs built); tail appended 12 segs -> 769 total.
+Overlap 32 — 29 exact, 2 truncations, 1 substantive (1:41:41: tail '...interesting
+right' vs PDF '...interesting you got cafe'; PDF governs).
+
+VIDEO #55 — https://www.youtube.com/watch?v=oqFJF6uLsOI
+"khandrop 2020 | #54 | Prester John, or the Noble Ethiopian | ELIJAH "John The Baptist" King of Kings"
+Player duration 2:15:25 (playlist 2:15:26). Published May 17, 2020. 7,760 views. 357 likes.
+Chapters (13): 0:14 Introduction to the investigation; 4:50 Does North America exist;
+9:12 Genghis Khan as a Black man; 14:46 The oriental leader Prester John; 22:43
+Connecting America to Asia; 29:54 Teachings of Sylvanus; 43:28 The Romani and the
+Grail; 49:45 Olmec and Mongolian connections; 1:03:01 Mongolian blue spots and melanin;
+1:11:03 King David and Prester John; 1:17:55 John the Baptist as Prester John;
+1:24:13 The Holy Grail and authority; 1:33:23 The lost tribes of Israel.
+First segment — 0:14 "[Music]". Last segment — 2:15:23 "you".
+Tail head 1:39:58-1:40:58 (9 segments, verified) + final segments 2:14:21-2:15:23
+(8) are in analysis/tails/055_tail.json. EXCLUDED: the report's 1:41:06/1:41:15/
+1:41:23 segments — their text appears NOWHERE in the saved panel PDF (the PDF has
+different segments at 1:41:05/1:41:12/1:41:20); the PDF governs the overlap region.
+PDF cutoff 2:13:36 (991 built, 993 after repair); tail appended 8 segs -> 1001 total.
+SEAM HOLE 2:13:36-2:14:21 (45s): the PDF print ends at 2:13:36, not 2:14:13 as the
+report's bracket claims; a follow-up panel re-read is planned to fill it.
+
+VIDEO #56 — https://www.youtube.com/watch?v=4uzIin943Z8
+"khandrop 2020 | #55 | Prester John or the Noble Ethiopian | Amazon High Queens & Rajadhiraja Jadaron"
+Player duration 2:56:45 (playlist 2:56:46). Published Jun 1, 2020. 6,606 views. 342 likes.
+Chapters (10): 0:00 Voynich manuscript mystery; 7:05 Prester John investigation;
+12:40 The Bering Strait connection; 22:20 Lineage of the exilarchs; 34:54 Decoding
+family histories; 50:17 Nestorians and Mongols (report) / The Nestorians and Mongols
+(PDF — kept, the PDF governs); 1:02:52 Forgotten maps and history; 1:20:05 Amazon
+Queens and Sheba; 1:46:28 Inscriptions in America; 2:20:18 Restoring noble identity.
+First segment — 0:00 "[Music]". Last segment — 2:56:42 "wha".
+Tail head 1:39:55-1:41:59 (15 segments, 15/15 exact) + final segments 2:55:32-2:56:42
+(10) are in analysis/tails/056_tail.json.
+PDF cutoff 2:55:08 (1277 built, 1278 after repair); tail appended 10 segs -> 1288 total.
+SEAM HOLE 2:55:08-2:55:32 (24s): the PDF print ends at 2:55:08, not 2:55:25 as the
+report's bracket claims; a follow-up panel re-read is planned to fill it.

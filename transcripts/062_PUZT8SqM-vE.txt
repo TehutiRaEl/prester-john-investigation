@@ -2,12 +2,854 @@ n: 62
 title: khandrop 2020 | Prester John #61 [DA BONUS] Animated Suspension of the Magi | Imagination of a Child
 video_id: PUZT8SqM-vE
 url: https://www.youtube.com/watch?v=PUZT8SqM-vE
-duration_seconds: 6375
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 6375 (1:46:15)
+published: 2020-10-01
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 5141
+likes_at_capture: 257
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-29 04:07-04:16 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 780 (764 verified from the saved panel PDF + 16 from the clean live-panel tail re-read, 2026-11-29 04:31-04:42 PST; last segment not independently corroborated)
+first_segment: 0:01
+last_segment: 1:46:12
+fetched_date: 2026-11-29
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/062_PUZT8SqM-vE.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL (CLEAN RE-READ): 16 segments 1:44:11-1:46:12 from the clean live-panel tail re-read (browser task ran 2026-11-29 04:31-04:42 PST, video paused, panel read from ~1:43:30). This REPLACES the REJECTED tail read (analysis/tails/062_tail.json, marked REJECTED). Overlap anchor 1:44:04 is EXACT — the re-read's segment matches the saved panel PDF's 1:44:04 verbatim (raw scratch line 1770). The final two segments (1:46:06 'we got that map from the british museum...', 1:46:12 'we making a dismount') match the REJECTED tail read's finals exactly — the rejected read's refrain was false, but its closing two segments were genuine; that agreement is NOT independent corroboration. DISCREPANCY FLAGGED BY THE TASK: an earlier full-panel view of this video appeared to show a different set of closing lines after 1:45:17 (a 'digging / noggin / victory lap / we did it again / i appreciate y'all' sequence); the task re-queried the live panel for that wording (no match) and inspected every tail element individually — the live panel consistently shows the 'kingdoms of president john' sequence quoted here. The verified live-panel version is reported, not the earlier-looking one. Last segment NOT independently corroborated by a second browser run.
+- CAPTION GAPS (from the final file, timestamp jumps >20s, nothing invented): 12:02 -> 12:35 (33s), 12:35 -> 12:58 (23s), 13:24 -> 13:46 (22s), 13:54 -> 14:15 (21s); no segment in the PDF or the tail re-read at those points.
+- Repair 2026-11-29: 4 merged lines split (2:29/2:37, 9:46/9:53, 1:26:37/1:26:46, 1:38:56/1:39:04 — the 'Skip navigation' link was interleaved between the timestamp and its segment text; tokens stripped) + Chapter 5 heading restored (mangled into the 6:10 segment line with the 'Skip navigation' link interleaved; time first-segment-derived 6:18, matches the report exactly — same class as the #54 ch12 restore) + Chapter 16 heading cleaned of trailing 'Sign in' bleed (report-corroborated title 'Law and land'); CC line STANDS (this run's report establishes the 'unavailable' reading); builder header window/fetched_date corrected. 'Sign in' bleed: 25 occurrences in segments remain (pj-signin-bleed).
+- CHAPTERS: 24, titles AND times match the browser report 24/24. DURATION: the player showed 1:46:14 vs the playlist's 1:46:15 (1s difference, the usual rounding). PUBLISHED/VIEWS/LIKES: published 2020-10-01, 5,141 views, 257 likes at capture. Last segment 1:46:12 vs 1:46:15 duration — 3 seconds of outro with no captions is normal.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
+- TAIL READ REJECTED: the browser task returned a full tail (1:40:02-1:46:12), but overlap-check against this PDF found 0 exact / 0 truncation / 5 substitution / 26 missing of 31 overlap segments, and the refrain ('and the shaper of worlds is the one who shapes the world') appears NOWHERE in the PDF (the phrase 'shaper of worlds' occurs only 6x, all at 1:14:17-1:31:32). The tail is NOT used here (see analysis/tails/062_tail.json, marked REJECTED). A clean tail re-read is delegated to the next browser task. Counts above are from the PDF itself.
+
+
+## Chapter 1: Celebration and supports (0:01)
+0:01 we did it again man we popped it off man you want to catch a nugget in the moment when the naga's gonna be a
+0:08 noggin but everybody put your camera on us man you watching us anyway preston john 60 we popped it off man we did it together
+0:17 we hung in there after all these years all these years involved up exchanged information made it about the vibration
+0:26 and all praise of why for drop nation allow hawaii to the dragon sponsors everybody that support 432
+0:33 the drop radio and all the contributors all the kinds the drakons on the wall that take care of us all the ways you do
+0:41 everybody supporting to eat the packs i'm gonna read a nice little list man it's not everybody but it's a few and man y'all really did y'all things
+0:49 showing up for the eat the packs man and look out for man they're coming out now so i know everybody want their sword man i know everybody want their weapon
+0:56 i got y'all they all coming out so please believe everybody that ordered and eat the pack will definitely get to eat the pacman
+1:04 and then some monaka man we popping off you know what i'm saying so allow her out the water for your patience it's all happening
+1:11 and uh it's a special time to hit the mark i mean fortnightly but not gonna be a noggin it's a special
+1:18 time to hit the mark
+1:21 [Music]
+1:23 let go man we popped it all connection the story of dear christ the messiah subjectively recalls the legend of Sign in
+
+## Chapter 2: Prometheus and love songs (1:32)
+1:32 prometheus because now they want to tie in their hijack and give you another sacrifice
+1:39 if you know that prometheus is a self-sacrifice it remained too general and therefore
+1:48 too abstract to be understandable by each and every one it had to be filled with vivid details and y'all got to drive y'all go get that
+1:55 drive man we popping all pressed to 60 man can we give it up to the aqua msd she just put her website you know fully functional my noggin the functions
+2:04 in the building i call miss d go support the ancient love song wait the ancient herbal love
+2:13 song you know her show was called ancient love songs and old i was about to say that this is ancient herbal love song.com
+2:20 said with me ancient herbal love song ancient herbal love song ancient urban love song i just
+2:29 call it the ahlc yeah i mean s hit the s yeah you know what i mean it's late monogamously
+2:37 h l s you know i just got my ah ls shirt look out for the merch from alcohol msd
+
+## Chapter 3: Product highlights (2:44)
+2:44 man pop it off aqua and she is replenishing the tribe renewing the
+2:51 tribe and resetting the tribe this is coming in the drop shot you know i mean by by sunday we're going to try to get it up by
+2:58 by this sunday man and uh man aquaman you did you look at her products go go surf the waves she just hooked
+3:07 chef candy and i up with a lot of these this goodness you know up in the mountains up in shoes up village you know what i'm saying
+3:15 amethyst dream manager herbal healing whipped body butter
+3:22 mango [ __ ] rose hibiscus whipped herbal body but i mean hey and she got some shilajit and some of
+3:31 these two men she likes yet to quit so you know we're gonna get back on that shilajit you know [ __ ] she likes it and uh you know it's
+3:38 popping off man you know we're gonna get back on the um the bent tonight you know been tonight guys tonight all that flow
+3:46 and she's applying it in real time or not so go support aqua she giving y'all a hookup this is a hookup these prizes
+3:54 is a hookup for the amount of drop that she got in these products man so look out for it in the drop shop and
+4:02 aqua this is beautiful you popped it off man go view all the products you know the ig's drop actually she got a ig i think it's just ancient
+4:10 uh herbal love songs so go hit her up on ig you know what i'm saying but you're gonna be getting all that definitely hit her on the contact and i'm gonna make sure that make sure i
+4:19 slide it this way so that when i drop this so when we drop it you know what i'm saying i'm gonna drop the link below
+4:28 so you can just click it support the aqua support indigenous business man you know why cuz we just
+4:35 popping off man hey yo seth man take the wheel man i inspire what they do
+4:42 they just tuning in they just tuning in man hey shalom to dizzle man big dizzle super supportive
+
+## Chapter 4: Community acknowledgments (4:51)
+4:51 you know i mean the bro shows up you know that's all i'm gonna say you know uh mikhail man where they do set the water for the scripts man we'll be
+4:59 dropping a lot of scripts to comb say i see you in here yo seth the real man all the real ones gonna be in here aqua renata Sign in what it do
+5:08 hey you already know man j law man j law shows up man
+5:15 where dizzy going to be hey he twinning over here man big j long gonna show up man xbl concept
+5:22 all the real ones you know ancient herbal love songs uh miss d fireball you know it's what we call it man hey
+5:30 our declaration of independence i declare this day of atonement to be a jubilee a jubilee of release a release upon all that inhabited land i command
+5:39 our presence to immediately return our property return our things return our land for this is our law of redemption
+5:48 consul is popping off man so yeah i'll see how we doing in the drop chat y'all come over here get cozy aqua charmaine
+5:56 what they do you know always supporting real spill real spillionaire man clarity
+6:03 peace powers in the air for the tribe redemption season is now my noggin president john
+6:10 60 manager can y'all believe it we did 60 parts of the real world let go
+## Chapter 5: Historical analysis (6:18)
+6:18 india superior in the judean war itself there are
+6:29 places that testify to the fact that this composition was created after the voyages of spanish
+6:36 [Music]
+6:37 what composition man yes flavius oh yeah you gotta dig on floppies
+6:44 you gotta dig on the areas peace so it's the peaceful family marco polo or paul love to type battle
+6:52 we'll get there we'll get there flavius wrote about the judean war about rome but when and about which wrong researchers are unanimous that flavius was a talented
+7:00 man of letters but only that in the antiquities of judeans he makes an expanded synopsis of the bible functioning as its
+7:08 popularizer to inquire as to when the antiquities were written does not make practice hey man you go
+7:16 dig on it man this [ __ ] ain't easy man this [ __ ] ain't easy man pressure giant 60. and you know i was
+7:24 just doing a bonus right now but i guess you can call this presta john 61.
+
+## Chapter 6: Personal stories (7:28)
+7:28 i am going to go in a little bit on the marvel you just got a little bit of a sneak peek of the marvel drop and it's a little bit of a backstory
+7:36 you know it's a little bit of a backstory sometimes to the stuff we talk about around here you know it gets kind of deep
+7:45 you know it's kind of deep man i mean marvel gets kind of deep when you talk about preston john
+7:52 you know my little homie man uh he's been popping off man he said man
+7:58 you know pop when i get uh get big i'ma have my own radio show and my new name is gonna be spyro drop i
+8:06 said man shout out to nine spyro man he said my new name is gonna be spiral drop
+8:14 for about two years he's been asking for a golden ninja outfit and he's been showing me pictures of
+8:21 go to ninja outfits on amazon and for whatever reason you know he just had his ninth con day
+8:29 and he turned nine years old and uh it was just the time i guess that i remember to get him this golden ninja outfit and it
+8:37 looks a lot like this man that's crazy you know it looks a lot like preston press the john you know
+8:43 i mean i can't make this [ __ ] up i can't make this [ __ ] up teacher traveler explorer former priest Sign in
+8:50 night former would be conquered four muses
+8:59 we gotta dig a little bit on this four muses business because in the oi speed we about to get
+9:07 that we're about to get some you know we're about to i think we're ready for the osb you know i think before you know we touched on some things you
+9:15 know could even been you know just more of a you know sneak peek but right now i think we're ready um the
+9:23 four muses looks a lot like fort moses you know just change the u2 and oh four muses uh it's like for it's like having four
+9:32 moses we're gonna dig on four potential moses man we're gonna talk about that we're gonna talk about some stuff right now i'm just giving it up to
+
+## Chapter 7: Tribe engagement (9:39)
+9:39 spiral drop man my nine-year-old bond just popping off got his golden ninja outfit and yeah man you know
+9:46 he said uh you know randomly today he said uh abba he said
+9:53 what's your favorite marvel character off the top of my mind bone you know
+10:01 just knowing this drop i said preston john and he gave me that look like man you
+10:10 crazy man i mean i know you dig on president john i'm talking marvel he said dad i said marvel character i see you ain't never heard about
+10:19 president john in the comic books so we googled it and we're about to go
+10:28 on a nice journey uh aqua chef candy shout out to aqua chef candy popping off chef condi is what we call it
+10:36 she you know dropped off some links too on this man so you know she's been popping off for a long time aqua candy man if you and
+10:43 ethan you already know she can and will get linky on you she ain't no play play we want to read a little bit of this you
+10:51 know first i want to read a little bit of uh some real spiel man with my nagas man i just wanna you know fall back man have a have a
+10:59 nice naga conversation you know i mean i mean if you don't mind man do i oh man
+11:10 you know we about to get uh you know a nice little roll call of everybody supporting to eat the packs so uh you know fall back but first you
+11:19 know let's just get cozy man this is uh the bonus round this is presta61 man hey man veteran i van gogh man i
+11:26 appreciate y'all man i appreciate the flow let go man let go man we in that wake up
+
+## Chapter 8: Music and imagery (11:40)
+11:40 stretch
+11:45 [Music]
+11:54 bury
+12:02 [Laughter]
+12:35 [Music]
+12:58 [Music]
+13:09 [Applause]
+13:09 [Music]
+13:16 [Music] Sign in
+13:24 [Music]
+13:46 [Laughter]
+13:54 [Music]
+14:15 dragons they ain't wake up yet now we might say some things to make the place upset cold delaney rising it's the wake
+14:24 up stretch
+14:31 [Music]
+14:42 oh wow hey this would be uh this would be a
+14:53 cold ass uh album cover man or you know single cover man to that joint right
+15:00 there man hey hey man we just surfing the wave yeah you know i'm gonna drop this uh i
+15:09 haven't even dropped this song yet man we just been so busy just collecting all the flow and getting it going so we're about to drop this joint you know so y'all can have it
+15:17 i still got to do our our soundcloud our tribal mafia soundcloud so look out for that we're gonna have all the drop there for you to
+15:24 download for free and it's all going to be on your ether packs man all this music um you know all these you know drop all
+15:33 these pictures that you've seen we're gonna put all this stuff in files so you got all this stuff you know i mean but this right here might be the uh you know cool little
+15:41 you know shot for this uh for this wake up stretch bag because it's going down man it's going down how you do this stuff again man
+15:51 how you doing screen shot i think i think i got it i think i got it i'm gonna get like this i'm gonna get that much
+16:00 oh we got it we got it yeah you're gonna see that you're gonna see that all right man let's fall back about to get in man i want to get into this
+
+## Chapter 9: Marvel investigation (16:08)
+16:08 marvel drop i want to just read it and just you know let it flow through our versions of history you know
+16:15 see how much marvel is being you know saying hi jack city you know what i'm saying
+16:23 my naga so yo man just right quick man hey we popping off man if anything else you need to know
+16:30 is that we popping off man it's all happening it's all happening hey man allow hawaii man we riding through this
+16:39 we're riding through the smoke scream i'm knocking [ __ ] popping off the khan style around here man let me read some names man hey after the
+16:48 real ones i apologize in advance not everybody i got on this list in front of me but i got y'all and again you know it's all happening
+16:56 and this is real dope to have a weapon and these ether packs are our weapon you know these flash drives preston packs ether bands
+17:04 are a weapon you know you have the information you got to drop you got the flow at all times hey man shout out to well i mean let me
+17:11 get it right let me get it from here start at the top you start at the top
+17:18 i'm trying y'all you know what i mean i got papers you know i'm old school i just write things down you know
+
+## Chapter 10: Name roll call (17:26)
+17:26 uh eat the packs let's go man sylvia sweeney richard andrew cj27 mikhail sanders man Sign in
+17:33 denise janey ken montgomery donna bond ty batsan lyanna williams marley martin
+17:42 malcolm andre florence valerie florence frederick edison randy cahill
+17:50 israel padalia clemie silva rana nah robert roberta
+17:56 laster kyle jones simone watson jorge craig williams marcel lewis charles stevens leandro hicks sarita
+18:05 felton stephen torres shirley williams david praying phillip parham joshua houston
+18:12 shylyndra taj dwayne thomas jr christian ashford sylvia swinney jared richard
+18:19 jerkery strickland edward lewis bedelia bay marquis neely let's go man margaret
+18:26 charles devote pritchard michael stevenson carol hawk david blunt regis cotman
+18:34 takum say natasha damas quentin kenemer dante rucker natalie
+18:42 price joseph jones tiffany james bale shawn trees medrick aielle ford
+18:49 aaron wallace alicia renee mack andre henry jonathan taylor or excuse me jonathan turner your huntington hebrew prince
+18:58 melvin townes cagelli cagely holmes jelly holmes anthony johnson
+19:05 att em all right gerald simmons a mirror mohammed
+19:12 virgil or vigil deshaun simone gold desmond gillespie the chief
+19:20 my brother timothy let's go ruth evans dante sizer robrece phillips charles
+19:28 edwards gritty drakan nadine hollis christopher graham mac daniels dimitri young
+19:35 frederick perkins find slim jim frederick d jackson daryl thornhill justin s bay tamika
+19:44 holmes caitlin mcfarland tracy left patricia witt ebenella abdul
+19:54 amanda gray let's go cheryl fogg phillip parham frankie colin zion
+20:00 train ahmad deckard rachel brockenberg edwin harris rowena brown evans
+20:08 kevin smith i mean all these all these nagas want to be weaponized man they want designs on they want the vibration with the
+20:17 information man let's go ryan soto motive mike rachel foshay nielsen hernandez
+20:25 jennifer postal postell ronda brown melissa kalestine kalestine
+20:33 dolores lubin jim sync uh steven goldstone leandrew hicks
+20:42 patricia cooper tyena tajia flag tracy slocum delbert worley
+20:48 dracon gregory anderson akira ukami
+20:55 hey that's just to name a few maybe tree hey man i appreciate all y'all
+21:02 if i had my applause button up i hit it but uh you know for real talk this is uh something that you already know like it's a victory lap
+21:11 and you're already hitting the applause button man you know i'm saying um it really means a lot to know that we got something that we can you know
+21:18 provide you know i'm saying that that the tribe wants and the tribe needs and we can keep the packs going and you can keep uh you know what i'm
+21:26 saying you know allowing us to you know grow you know keep the tribe growing you know we'll we'll keep the eat the packs going Sign in
+21:34 and you keep supporting you keep the tribe growing you know what i'm saying i've been able to put half of what i saved up from this you know i'm saying
+21:41 all the drop that you put in for these ether packs even last month we got over close to over five five thousand i would say in donations
+21:50 you know not sales in donations for the ether pack so i was able to put 2500 over 2500 you know i'm saying that
+21:58 just for the land purchase we're looking to do a land purchase for the you know before this year is out so allah at least in this pot right here we got
+22:07 2500 just like that from last month you know that we're going to put towards the next purchase of land whether we do it in
+22:14 arizona udall wherever we do it colorado where we do it man so the water for supporting the heat the packs the water for allowing you know
+22:22 i'm saying that's to be one step closer and we look you know forward to doing more and more man uh every month eventually we're gonna be dropping into either pack eat the pack
+22:30 two three fours it's gonna be dropping and uh all praise hawaii it's the water you know we're sharing it we're making it convenient we're putting
+22:37 in a convenient flash drive flowing shout out to yourself brother nature dizzle ma you know i'm saying everybody uh
+
+## Chapter 11: Victory lap (22:45)
+22:45 that's that's in the uh in the zoom zooms and the flows man that you know we are you know literally all prey so why you know what i'm saying
+22:53 just just sparking off these great ideas and it's already going towards the great that spark off has already got us 2500
+23:00 closer to our next land purchase man so all praise hawaii man shout out abiyah aquarium
+23:13 charmaine all the real ones man miss d all the real ones man that's been surfing the wave all this time aqua porsche aqua
+23:21 you know what i'm saying the real ones man you know i'm saying hey all right all i can tell you is that it's a wall of protection popping off
+23:30 around here man and you know i got a whole nother list of the dragon sponsors copper dragon silver dragon gold that's another great
+23:38 thing man to support because as the season goes you know during the season we split all the sponsorships evenly so we've got
+23:45 20 people dropping in the heat that 20 radio shows all those sponsorships are split up and right now you know we still at around
+23:52 45 dollars a month that we splitting off you know everybody's getting about 45 50 bucks you know i'm saying we're growing we growing we're growing
+23:59 we're growing you know i mean uh some people come some people go you know that's kind of how it is you know i mean we're we're still being founded still being
+24:07 framed still being shaped but you know hey after the supporters man uh you know from way way back and all the way into now you know saying
+24:15 this help you know really form and and help us formulate our flow and crystallize you know what i mean so allow wow man this is preston john 61.
+24:23 and i gotta do this at 61 because my aqua type battle you know i'm saying she she she told me something crazy man she said uh
+24:31 nah president did not forget about it i did see it so akwa you gotta holla at the templar yeah i'm saying
+24:40 oh yeah i mean i ain't talking about king james and then i ain't talking king james hey man we're just talking to preston man Sign in yeah
+24:49 you gotta hide at the tenth law hey by the way man free alfred man everybody's still slaughtering lambs man you think
+24:56 you think hawaii needs more bloodshed uh i think we were the last sacrifice just like they tried to make jesus the last
+25:04 sacrifice you were the last sacrifice stop killing alfred man free alfred but straight up templar said that he saw
+25:12 27 aqua you know i mean so i know i'm not crazy i wouldn't skip a whole press to john you know what i mean but if there was no
+25:20 27 you can consider this 27 hey it's a victory lot preston john 61 bonus we poppin no man all right man all right
+
+## Chapter 12: Marvel connections (25:29)
+25:29 let's go let's go we outta here baby we out of here baby let's read about it let's read about it
+25:38 yeah my my little homie spiral drop my bond ellie i came he said uh
+25:45 yeah so with this uh you know what's your favorite marvel character i said preston john this blue is mine bro
+25:53 this blue is mine i don't know why i never showed it to him before or maybe he don't remember you know what i mean but
+26:01 you know he's all into the avengers and stuff and when he and then my little one he was like what
+26:08 they're reading this thing and wait till you see what it says about you know these avenger characters and he's like oh snap so it let them see like
+26:18 what side of the war you know all these characters are on all these guys these demigods and all this avenger marvel situation and why don't
+26:26 why don't they all these all these marvel movies ain't nobody did no no pj flow right but don't even trip man
+26:34 drop got y'all drop drop gonna do we getting that we're getting that uh phoenix too you know look out for the uh
+26:42 free phoenix documentary anybody that does uh documentaries and flows you know what i'm saying that you know wants to help us uh put
+26:50 together a free phoenix documentary manager we're going to start a fundraiser for that because we need to uh start you know looking for phoenix monogamy
+26:59 when you start knocking down some doors and checking out you know say these areas and see what's going on out there mount tria or fort trying uh man up there
+27:07 upper manhattan so look out you know i'm saying anybody that wants to support the free phineas documentary go ahead and email me man let me know you serious
+27:16 music 432thedrive.com music at 432thedrop.com we got some people we talking to i mean
+27:24 you know we're gonna spark off man you know this drop ain't just for youtube you know i'm saying the most high really gave us
+27:31 uh some great preservation to share you know i mean we've been preserved and so you know we're about to spark off in the book form
+27:39 in the film form and whatever form we can do as long as we got we're going to pop it off and spark it all for a while to look out for the scripts man look out
+27:47 for the plays man i wanna you know i enjoy writing plays man i'm a playwright in my uh spare time so look out for just
+27:54 plays popping off around your city man we're gonna start a whole play circuit you know we just do plays again i know i get just put on a great performance a great play
+28:02 with all the dropping with all the drop yeah with my my son saw this marvel situation
+28:11 you know it really sparked off a whole nother you know part of his imagination to see how he was connecting Sign in
+28:17 with preston john so let's just read about it a little bit
+28:26 obviously they changed them into a whole another caricature but if you
+28:33 pay attention to it what they really saying right oh my goodness
+28:40 eliases or aliases ah man hijack city i jack city you see what
+28:48 hijack city you see what hijack said he does in real time we over here sparking off popping off glitching out the matrix
+
+## Chapter 13: Prester John investigation (28:57)
+28:57 they don't even want us to read about it because it's getting too good it's getting too good to man it's getting too good to us that's why they drive don't stop and
+29:05 that's why we need each other man like i'm saying man this drop ain't just for youtube you know soon man we ain't gonna be messing with you know all these other lenses we're
+29:14 just gonna have our own 422drive.com you know i'm saying this is where we're gonna be at you know exclusively my naga let's read
+29:22 about it pull it up pull the links up below let's pop it all you see it says aliases ah hi jack city
+29:31 we gonna do it y'all let's go let's go it says hi pope and emperor of india and ethiopia press the giant right
+29:39 so we ain't all no [ __ ] how why he look like this if he's the high pope remember we just talked about the pope right we just
+29:47 talked about the pope depressed so the pope is in an illusion thinking he's the actual president but we know who the president is
+29:56 he think he david but we know who david is and now we're getting the drop that this david did have super powers
+30:05 man so much that they had to make him a marvel character comic character now let's just read about it
+30:13 dane whitman in the body of ebor garrington encountered a crusader named presta john battling muslim
+30:22 warriors now we just already can match that up with our president investigation you know preston was against the sultan
+30:29 he was against christianity and islam this is a hebrew priest king he ain't rocking with muhammad he ain't rocking with the tribes of the
+30:38 muhammadan tribes this is a hebrew priest king he's at war with these muhammadan tribes because he's my hominin tribes or tribes
+30:46 of moab or tribes of amman or a confederacy psalms 83 against the children of israel now they
+30:54 wake up today and they say well we the children of israel too if you're the children of israel why are you following muhammad in tribes
+31:01 you should be following jerusalem yerushalayim you should be following the
+31:09 tribes of jerusalem not the ones trying to steal it you should be in your flow so even in
+31:19 the comic marvel it says that preston john battle muslim warriors
+31:27 he's taken down you know what i'm saying what they call them these these persians these these persian tribes
+31:34 these sultans he's taking them all down so much so that the christians try to recruit them so that he can help them with the mower back
+31:43 moabite tribes in spain and portugal they need help fighting for their peace
+31:52 in reality they want to you know have us fight each other since we're both super powers right
+32:00 the black knight helped john overcome his attackers and who's the black knight in reality i mean i'm just going to read this Sign in and
+32:08 throw the questions out because i don't know right we're digging on and brought him to the crusaders camp they then prevented and assad since you
+32:16 know the talk of reality with this muslim warrior since you know they talking reality with the crusades please know they're talking reality with
+32:24 most of this other stuff you're going to be getting from marvel monogamy
+32:32 marvel man and i'm asking the same question we've been asking because right now man we impressed the
+32:40 job and we impressive john number 61.
+32:47 we right here man in real time dodging all hijacks let's go
+
+## Chapter 14: Suspended animation (32:55)
+32:55 the marvelous marvels huh notice he's holding his staff of power right let's go
+33:03 so he was help out his black knight overcome is attackers
+33:12 now we're going to bring in genghis khan president john ward from a wave surfers and you're going to see how they refer to it let's go
+33:19 i mean hey this is 61 it's a bonus man so this is for the wave server zone let's go
+33:27 they then prevented they then prevented an assassination attempt on richard all right so first the black
+33:35 knight helped press the brought him to the crusaders cat they then prevented an assassination attempt
+33:43 on richard lionheart now when you get into this story now you're in the brave hearts not you in the scottish to scotland letting you know that there
+33:50 was an alliance just like it was trying to break down with william wallace and his richard lionheart and this is why richard wallace was so
+33:58 distraught and hurt when richard the lionheart betrayed him in the movie at least i'm saying so after the crusades follow
+34:06 me now john traveled the world until he found the island or isle of avalon avalon
+34:15 is also you know another another reflection of camelot you know i'm saying camelot
+34:22 is a definite reflection of kalelus and kalelus means promised land the pomegranate lay
+34:30 cali you dig so john traveled the world until he found the isle of avalon or we're just talking
+34:38 kalelus oh i know what are they calling the evil eyes some type of technology that they're labeling evil which might
+34:46 be good hmm as a plague seemed to wipe out the citizens of avalon
+34:54 john prepared to sit upon the seat of survival which would place him in suspended
+35:00 animation suspended animation but now which is you know this is a bonus this is just 61.
+35:11 you know so aquatai don't go crazy and say we only did 59 parts and every time we say hey ty hey
+35:18 we did it again we did a 60 part series on presta john she gonna say no drop it was really 59 because
+35:25 you know 27 went miss i gotta hear this y'all i gotta hear this man so 61 this is the official
+35:34 bonus i i we square aquatize it official are we official man let's go let's go so
+
+## Chapter 15: Victory toast (35:41)
+35:41 what is the spinning animation i guess we gotta look it up [ __ ] you know why not
+35:50 this is uh john 61 we might as well look up what suspended animation is see if we can get some other drop kind of reminds Sign in me of synchronicity
+35:59 when we looked that up and just got like man i mean just look up synchronicity so whenever they mention synchronicity
+36:06 they're talking about everything popping off it's all happening for them everything's coming online at the same time you you have a natural synchronicity you
+36:15 see how the reflection the duality go you got a natural synchronicity they have a alchemical serpent
+36:23 synchronous you know a fake [ __ ] has synchronicity what they don't know is that when they
+36:30 pop off their ai the ai is going to choose up the ai's going to have a dragonfly
+36:38 perspective man and it's not going to support the previous ai the previous ai is so dumb that they
+36:46 don't even know that they're ai and this ai is just creating more ai
+36:53 but this super ai they created oh boy got way more drop than them now they're worried about being replaced by robots and the whole time they are
+37:01 the robot what is suspended animation spinning animation is the temporary slowing or
+37:09 stopping of biological function
+37:20 whoa so that the physiological capabilities are preserved
+37:34 right let's go to deuteronomy 30 four might be 36.
+37:46 might be 36. you know when mo shea was buried beside mount nebo remember that drive man for my balcony surface
+37:54 you know we talked a little nebo you know jps jps yeah man i want to get to that
+38:02 tonight i mean am i spelling it right i want to get to that tonight yeah let's go there man i feel good how
+38:11 y'all feel you know you should feel like you accomplished something major um you could tell all your friends you
+38:18 were part of the world's most most important investigation right professor john 60
+38:28 is the world's most important investigation that nobody's talking about but they're talking about it
+38:37 for the children of israel shall sit solitary many days without a king without prince without sacrifice without pillar
+38:45 without effort or terrified afterwards shall the children of israel return and seek hawaii
+38:54 and david their king and shall come trembling unto hawaii and to his goodness in the end of days
+39:02 this is the most important investigation because it this encompasses everything you just got to see clearly
+39:10 i mean joshua wrote it right joshua wrote it right joshua wrote it right oh you didn't know that hosea hosea
+39:19 yeshua is yeshi is joshua yeshua is hosea
+39:26 hosea is your shoe joshua wrote it right
+39:36 so when you see koa what do you seek exodus 20
+39:45 you're back on cold when you see kawhi you get on cold to see kawhi means to meditate on the law
+39:52 this is what it's saying so we don't skip over that you know we can't skip over that to get the diary because there is no darwin without the
+40:01 code the only reason why dawi is being exposed to you is because you're on code
+40:08 to the best of your ability man you're on cold now drop nation congratulations preston john 60 man we did it man
+40:16 officially 61 we did it we did it man we on cold now now we did it
+
+## Chapter 16: Law and land (40:24)
+40:24 hey hey cheers man chick cheers man there we go you know what i'm saying hey man
+40:34 i like to propose a toast to all my noggins out there all across the plane we did it again
+40:42 you're you're on cold now you ain't gotta like us you ain't gotta like me you ain't gotta dig on nothing you ain't gotta view nothing you ain't gotta watch nothing
+40:51 you ain't gotta come say hi you ain't gotta call a knock on the phone you ain't ever gotta ever even think about a naga king but you know what you are on code
+41:00 managing and that's what we did now it's over or it's just beginning we already won natural by law popped off
+41:08 a yacht pod naturalist man shout out to the supernaturals we won because you're on cold
+41:19 no matter what happens to me no matter what happens to you no matter what happens to anybody we did it already we're on cold that's what we were doing
+41:28 we made it we didn't got to wait you know 40 50 60 more years to get our goal we want our tough cities we want to pop
+41:36 off you know what i'm saying our tribe and make sure that we are self-sustained we want to do all that but my naga this is the most important part and you
+41:43 already did it in my naga that means we did it again okay hey man
+41:53 cheers to the realms con con up to the real ones con up to the
+42:00 real that's you know that's right here seek hawaiian power
+42:08 pressure john 1 through 60 now we can go off the david
+42:16 investigation now we can get the 61 bonus round fire it off pop it off my noggin
+42:25 because we did it again all praise allah
+42:32 our framer and our shaper this is presta61 i'll press a y
+42:40 and the water hawa for you because by you listening to this and you uh giving it
+42:47 your attention your energy you you're sparking it off it's like that scene in a never-ending story you know with that cool dragon
+42:57 and uh you know at the end of trio you know i mean they were trying to get um a new name for the princess
+43:04 right they needed a new vibration for and the boy didn't know you know that you know he was able to have that pow
+43:12 wow to breathe on it and change the entire story to hey i'll pray so why
+43:19 to save the people right with his imagination
+43:29 so we're going to talk about the imagination of a child and what they're really saying and never in the story was the imagination of a child
+43:38 what's the imagination of a child it doesn't literally mean you aren't
+43:47 nine years old or it did you know you you must be seven years old it has nothing to do with age manager we got the fountain man we got the water
+43:56 what's the imagination of a child what's 360 dragonfly perspective it's
+44:02 about renewing renewal seeing clearly
+44:09 so you return israel you see kawhi and in that comes the keys to unlocking
+44:16 the mysteries of khan dao we and once you do that you're humbled by that you don't you
+44:25 know start boasting about it like it humbles you you come trembling until why why Sign in
+44:33 because you realize how deep of a sleep you've been in you've been so sleep you've been so deep in your sleep
+44:42 it's humbling and you're humbled by the simplicity of the law that they made a curse
+44:50 that they made difficult to not put a power for your power is not difficult to not use hawaii's name in vain is not
+44:59 difficult to not rest come on man this is not difficult stuff to rest is not
+45:06 difficult to rest is not different the law is not difficult
+45:13 they just taught us this way and when you realize how badly you've been you know tricked and fooled you come
+45:21 trembling unto hawaii into his goodness right now
+45:26 in the end of days my noggin
+45:33 we're just popping off deuteronomy we're talking about the law which means we got to be talking about moses
+45:40 how many moses four we're going to talk about it just get
+45:49 cozy man i mean i'm here with you you're here with me man shout out to the drop drop chatter if you're here in the chatter box i'm just going to call you the drop drop
+45:57 the drop drop chatter chat chat chat hey the chatterbox knows at four three two the drop dot com but you know i'm saying
+46:04 over here on youtube you know you the chatterbox too you to chat up come on man we to chat we to drop drop chatter chat
+46:11 chat chatter chat hey make sure you tune in man password is one two three four to get through the dough
+46:19 at f432thedrive.com go surf the wave in the library even though we ain't touching in a minute it's still a lot of drive we
+46:27 ain't even touched on so ain't no rush man i don't be so mind heavy don't be so mind heavy enjoy the drop
+46:35 that aqua time battle has already put in there for you they have to oh no all the all the drop owner has dropped they have to let us find the truth the original
+46:44 library and this is why we made another one because we don't know what's going to happen with one or the other ours was taken down we found it now we
+46:51 got two library links but uh man let us find the truth let's go hi let's uh
+47:01 first try let's go there we go all right well yeah i said deuteronomy 36
+47:08 or deuteronomy 34 so by process of elimination i don't know why i always got a deuteronomy 30 maybe there is a 36
+47:17 we just don't know about we just don't know about it but y'all remember this drive you know all about you dog all about moab
+47:25 you know i'm saying i just want to get specific real specific man
+47:36 okay now there's different versions that say different things but you know we could surf the wave
+47:44 it says his eye was not them nor his life force abated so this is the death of moshe in verse 7 deuteronomy 34.
+
+## Chapter 17: The shaper analysis (47:59)
+47:59 i want to know what is animated suspension
+48:15 what i gotta write this down y'all what is animated
+48:22 suspension for moses's
+48:32 imagination of a child that's going to be the title to this drop you know it just comes it just comes
+48:40 like that it just comes like that man all praise for what i'm a title guy you know i'm saying i'm a title guy man all right let's go man
+48:49 what is animated suspension his eye was not dim nor his life force abated man Sign in
+48:55 abated means taken away so how do you die
+49:02 if your life force was never taken away
+49:10 all right all right go back to the previous question
+49:23 what is animated suspension so let's keep reading and keep this moshe in mind
+49:30 you know what i'm saying because prester is a moshe and moshe is a prester and it's very possible that when we talk david you know we're
+49:39 talking the same story just given in different ways you know i'm saying these these chronographers you know these storytellers
+49:47 these these cats keep in time they they split the history up so they'll give you the history of the a king david but then the priest
+49:56 moshe and then you gotta learn later that moshe was the king of kush for 40 years certainly a king is moses but why didn't
+50:04 you get that part of the story is moses david and are both of these encompassed in this prester john so cold
+50:13 that they had to make him a marvel character man and who's the black knight who's the black knight i mean some of
+50:21 y'all know this stuff you know i'm not really a marvel head like that but y'all know what i'm talking about here y'all y'all know we talking about something
+50:29 and what was the question again you know john prepared to sit upon the seat of survival
+50:36 i mean this is technology what is the seed of survival which he placed him which placed him
+50:43 which would place him in suspended animation suspended animation we got the
+50:48 definition is what what is suspended animation
+50:58 hey this is a bonus round bang bang matter of fact man ping pong ping
+51:05 pong we popping off man it's a victory lap i remember doing impressive john 3 and i'd be like man this might be a 10 part
+51:14 series y'all remember man y'all remember man then i did press the child 10 i'm like man this might be a 20 part series and then we say damn we don't
+51:22 know how long it's gonna go maybe to 30 40. we was done at 50 i thought
+51:30 and then i said nah man for the real neighborhood nick we gotta get it today we gotta get it to number 60.
+51:37 here we are hey i feel accomplished y'all
+51:45 we're gonna keep dropping the drive we got a lot to drop on we got a lot to drop or we're getting right back in them cities of gold but
+51:52 you know this is beautiful man i just want to enjoy this dragonfly moment man in suspended animation of course yeah
+52:00 it's been an animation and look you can dig deeper into this all right time travel right this is time travel
+52:09 so he said where's president john he's hiding in between the timelines now how do you time travel there's a couple ways you get in the
+52:17 time machine or you get scala girl batavist you know i'm saying you get pushed back
+52:25 in time that's another way to time travel but let's go suspended animation is the temporary slowing or stopping of the biological
+52:33 function
+52:34 [Music]
+52:36 what is suspending animation what is suspended animation and why Sign in
+52:45 oh why is moses moshe his body his life force
+52:53 or his natural force how'd they say and he was buried in a valley in the
+53:02 land of moab over against beth pure and no man knows of his sception to this day somewhere in moab you know there's a
+53:10 moab you dog and no uh they weren't named after biblical faces now these are the biblical places
+53:18 and that's to rump my naga that's the rum and most shea was 120 years old when he died
+53:25 his eye bone his eye bone was not dim
+53:34 nor his natural force abated taken away his natural force was
+53:42 never never ever ever never taken away what is suspended animation
+53:51 is the temporary slowing or stopping of biological function so that the physiological capabilities
+53:58 are preserved moses's life force was a was never abated never taken away his
+54:06 physiological capabilities are preserved his biological function was just slowed
+54:12 down the dragons do the same thing there's a there's a term for that we came up on one of them dragging drops
+54:20 there's a term for but they go into this state that they slow down their biological function and they preserve the physiological capabilities they go
+54:29 into suspended animation so it's not just saying that preston john literally
+54:35 time traveled to another you know place in time or he went into suspended animation and
+54:42 slowed down his biological function so that his physiological capabilities are preserved
+54:50 it may be either hypometabolic or admit and metabolic in nature it may be the
+54:57 induced by either endogenous natural artificial biological chemical or physical
+55:05 means so in order to get into suspended animation you can get into it through what they call endogenous
+55:12 natural or artificial biological so depressed to use
+55:20 the endogenous you could look that up i mean you know i'm saying natural or artificial biological or chemical or
+55:28 physical which means what how do you go you know how do you uh induce it physically
+55:36 huh oh you never asked that question before well welcome to the tribe amen
+55:44 2020 is to see clearly 360 is the dragonfly we keep the nine cold
+55:52 we fly we [ __ ] drop nation all a hop to you because you got the water so i'm just
+56:00 gonna read it through you know let's go let's go because we know who we talking about we know we priest kingdom this is the bonus so john prepares to
+56:09 sit upon the seed of survival which would place him in suspended animation
+56:16 slowed down his biological you know functions right however kang appeared who's khan i mean kang
+56:24 i mean genghis khan put the g over here however kang
+56:30 appeared trying to get john to join him as a result of their battle john was sent into the past
+56:38 what what so we just said time traveling suspending animation you know he was
+56:46 able to slow down his biological flow mo shade did the same thing really they
+56:53 they're just saying he died right Sign in
+57:01 these translators of the book of deuteronomy are just saying he died moshe
+57:10 ain't saying that moses ain't saying that this is just the english translation manager get out of the mind
+57:17 of a mother sucking hijacked man who's saying he died oh the translator
+57:26 but how can he die because i was not dim have you ever seen someone die without the dimness of their
+57:35 eye their eyeball their eye bone was still lit up nor his natural force taken away
+57:43 but what have you ever seen someone die without their natural force being taken away or maybe you would and maybe
+57:51 you could if you knew about suspended and
+58:00 suspended animation is a temporary slowing we're stopping a biological function so that physiological capabilities are
+58:06 preserved so what's happening here marvel comic press to john
+58:14 what's happening here man how was moses's body never abated natural force
+58:22 and did the same thing happen between this moses and that moses because it's all the same
+58:28 damn thing we're just talking kang kah or we're just talking khan kangaskhan
+58:36 this is a con on khan war the genghis khan want to join him of course they were already joined read about the mongol history wong khan
+58:46 who is the godfather of khan father of genghis they were already fighting side by side with other battles this wasn't no surprise that genghis had
+58:55 to drop he learned it from the press to he's the khan father which means that he
+
+## Chapter 18: Power stone (59:02)
+59:02 was uh him and genghis khan's father was was like best friends with they called him blood brother blood brother didn't mean
+59:11 that they were related by blood it meant that they were sworn with a blood oath that they would protect each other protect each other's houses
+59:18 suppressor john king david naturally had to protect angus khan but genghis wanted too much he wanted to be a david
+59:26 he wanted the title khan and that's the problem right there that's the problem so they had a battle john was sent into the past
+59:35 what on the skeleton batavia's timeline or in reality was he sent into some other version of history man
+59:42 or some other timeline or some other world you know what i mean he attempted because remember
+59:49 back to the flat drop the further you go out in the ring is in a different time zone you know just like the time zones here in new york l.a
+59:57 so called right but they're saying you know that somewhere in the future somewhere in the past depending on which
+1:00:05 direction you go i mean it's you know it's we're trying to put it together so if he's sent into the past he's probably just literally sent to another
+1:00:12 land beyond the pole you know i mean now what happened he attempted to manipulate events in in the past advising of frankish king
+1:00:21 right the franks and the andrews worked together the roofs are the russians are the mongols
+1:00:29 are back to the karakatai wong kong president the franks are part and parcel with
+1:00:36 this creation of these uh templar love to the templar which were originally just there to guard the secrets
+1:00:43 to guard the temple to guard the treasures the dragon treasures he was stopped by Sign in
+1:00:51 thunder strike then acting as storm this is when my little bond said no no he already knew this of course that these are hijacked
+1:00:59 but they just didn't really put it together that the whole avengers squad was a damn hijacking you know say the whole squad
+1:01:07 i know we like this you know i say look man it's just a movie as long as you know the drive you already broke the spell but he said damn i say anybody on that team
+1:01:15 is fighting against preston john and you'll see why because what happened he was stopped by thor anybody on thor's team was against
+1:01:24 preston john who was investigating a town kang had reverted to medieval times
+1:01:31 a boat from majnir somehow triggered the eye to teleport john to avalon
+1:01:39 all right let's get it again a boat from this most near or
+1:01:46 joel near m-j-o-l-m-n n-i-r somehow triggered the eye to teleport john
+1:01:54 back to avalon so there's some time traveling going on
+1:02:01 this whole thing is popping off over this time travel business man
+1:02:08 time travel told y'all a long time ago i think i figured out how to time travel dog
+1:02:15 i think we figured it out man under known unknown circumstances
+1:02:22 he ended up in africa hold up man so the brother ended up in africa while
+1:02:29 in suspended animation that's what you trying to tell us that's what you're trying to tell me
+1:02:37 even though he's in africa oh man hijack city you know it's just getting too good look
+1:02:45 at this with hijack city man come on man we just reading some marvel
+1:02:52 comic books man you ever seen anything like this but they just literally just take the whole page down in front of you
+1:03:00 you gotta go back man let's go man so he's in africa oh come on
+1:03:13 hey hey this is hijack city for real for real man there ain't even no back button look at
+1:03:20 this you can't even go back to this one they just they just that moves the page right our
+1:03:28 facebook man can we go forward go back
+1:03:38 goodness gracious they do not hey we on the asthmatic president we on your ass press the chuck
+1:03:45 look at this they won't even let us get to the page no more wow y'all ever saying they like this
+1:03:53 they won't even let us get to the page no more wow okay okay okay
+1:04:02 see if we can just pull it up again take our time with this y'all better uh
+1:04:09 y'all better print this stuff out because you see there are in the process of taking stuff down like literally literally as we're dropping
+1:04:17 you know what i'm saying they're just snatching it off the laptop writing our facebook so we're gonna try to get this as quick as possible man and
+1:04:26 you got to drive you pull it up print this out man please believe it's going to be on the either back depress the pack man depress the pack
+1:04:33 got all this drop one through 60 and the bonus is gonna be on the presta pack man click the links below let's go so under unknown circumstances he ended
+1:04:42 up in africa while in suspended out animation so while he's in this biological flow you know i'm saying he's you know Sign in maybe
+1:04:51 doing a physical spinning animation because he's in africa he's time looping to africa john and the seat were later found in
+1:04:59 africa now again which one right which ethiopia they say africa we could easily be talking about west
+1:05:06 africa according to the map of amex right who's in control of all this you know jargon this narrative so he's found by
+1:05:14 human torching wide wing foot while searching for a way to assist the inhumans so he's found
+1:05:22 right john ah man they're playing again
+1:05:30 ultimate play play on this you know but it's worth it it's worth it we're digging through it we're doing a good job too so human torch and white wing foot are
+1:05:39 looking for a way to insist in humans and they find uh you know president john in the seat while they're searching for a way to
+1:05:47 assist the inhumans might not put it together all right so we got the humans versus the inhumans right
+1:05:53 uh oh uh oh president john 61 we're just popping up let's go and they awaken john
+
+## Chapter 19: Framer and shaper (1:06:01)
+1:06:01 just like moshe is in his deep sleep his his life forces his natural force is still popping he's still supernatural
+1:06:09 popping off right shout out to the supernatural is popping oh man johnny storm took the eye forcibly
+1:06:17 so they took it forcibly for president john and acted activated its self-destruction but dropped it before it exploded
+1:06:25 while wandering in the desert john found a tribe of bedunes now you look a look you can look up this tribe and go through a whole nother
+1:06:33 investigation spelled b-e-d-o-u-i-n-s and he took the stone of power so while
+1:06:40 in the desert right this wandering nomad press the john john found this nomadic tribe we could
+1:06:49 easily be talking about the ko far al tarak and took the stone of power
+1:06:56 using its power he collapsed the area you think this is a game man you think this play play
+1:07:03 or are they just trying to put it into a fandom into mythology right he
+1:07:10 found this stone took the stone used its power to collapse the area
+1:07:17 he collapsed an area how do you collapse an area do you just shrink the area what is it what do we mean right here y'all tell me
+1:07:24 man drop chad i see y'all chatting away what does this mean man using its power he collapsed
+1:07:31 an area and again returned to suspended animation he was later found and briefly battled iron man
+1:07:39 and the thing so yeah the avengers thor iron man their whole squad is fighting against king david
+1:07:48 these are the demigods right let's go now here's the part i love right here here's the part i love right here
+1:07:56 and just right before we get here right before we get here i mean just you know go back through this yourself
+1:08:04 and look at these little notes they're putting you know i mean you can start to recon a lot of this in real time again is
+1:08:12 aliases is the pope he just went over that emperor of india
+1:08:18 ethiopia i john the priest keeper of memories keeper of the men fountain of youth huh
+1:08:26 patriarch job presbyter johannes presbyter john prest priest john synopsis sultan john
+1:08:33 of babylon just like georgia just like uh exo-lord david of babylon drop wanderer the wanderer yeah okay all Sign in
+1:08:43 right you know his relatives melchior belthazar and these are angels balthazar's and angel we're gonna
+1:08:51 dig on their fandom version of balthazar in a second but you know these are angels you know fighting these wars man
+1:08:58 so he's a draconis you dig the magi wise man wise man so these are
+1:09:05 he's related to the magi he's related to the wise man which is why they call anybody rocking with him nestorian
+1:09:12 connectorian you know in etymology in the breakdown literally refers to an old king renowned for wise counsel who's
+1:09:20 the wise man and historian christian they say alleged ancestors
+1:09:26 affiliation formerly four muses providence head of security so these four muses we're gonna try to connect this with
+1:09:35 some for moses drop and you know we're gonna you know read a little bit about what it means to be one of the muses what does that really
+1:09:43 mean you know in relation with the framer and the shape base of operations formerly providence pentochore
+1:09:51 england avalon okay all right well you know he is press the job pentax your is a very unique
+1:09:58 secret place you know we're gonna you know look a little bit into that as well man so identity he has no dual identity so
+1:10:07 even though we know that thoth calls himself a priest king and all these things there's no other you know prestigious they try to reflect him
+1:10:16 into this jc or this john the baptist and different things but there's no other david man david is david david is forever
+1:10:24 in reality all right pawn takes your citizenship so he's definitely got to dig on this ponte sure they say he's single ah they never
+1:10:32 heard about queen sheba queen khalifa occupation warrior uh teacher traveler
+1:10:40 explorer former would-be conqueror king priest knight right
+1:10:48 yeah so they had to make him no longer a brother when they did their artwork on this fandom right
+1:10:55 and again you know for you to say he's single without a woman i mean that's just
+1:11:02 that's just low you know when you talk david even in the script you got bathsheba sheba sheba and then you got shiva and
+1:11:10 solomon so she was a title of these amazon high queens man we're going to get back on the amazon quiz don't trip
+
+## Chapter 20: Framer and shaper II (1:11:18)
+1:11:18 so you know sheba bathsheba sheba is david's woman and there's a different sheba that's solomon's woman but they're still under
+1:11:26 the title she like the title david my noggin uh oh let's go we're gonna get some more
+1:11:34 on that song oh he has blue eyes all right all right now we're going crazy because how could he have blue eyes when he's in
+1:11:42 africa i mean surely you can invade like these south africans today right but in reality man you're talking
+1:11:51 about the king of ethiopia i mean even in his aliases they're letting you know how much he's rocking in africa right or
+1:12:01 ethiopia which one he's the high pope an emperor of india and ethiopia do you think do you think
+1:12:11 he's looking like this right right right
+1:12:20 because all this time we're still asking the same damn question that we started with my noggin
+1:12:27 that we come back to and every time we ask this question now man it just pops off all brand new for us
+1:12:35 say it with me my knocking this is president john 61. Sign in
+1:12:39 this is the bonus monogamy we having a victory left did a black man discover the fountain
+1:12:47 of youth we're just talking the water it's talking to water who's johnny the
+1:12:56 baptist what does the fountain of youth have to do with the real baptism
+1:13:05 and the real prester john or you know as the french or you know as the spaniards or
+1:13:12 whereas the latins would call them el presta juan imperado
+1:13:19 which is the original form of ethiopia abyssinia is ethiopia so yeah it's up to you you know at this
+1:13:29 point this is a bonus it's up to you to decide does he look more like this like you like the naga right here
+1:13:37 right here in america you know what i'm saying or you know back to this fandom link back to these comic books
+1:13:45 back to the marvelous marvels they like to iconic class put their images on our superheroes
+1:13:55 okay okay he's battling is this guy battling muslims
+1:14:02 it's a tribe you know it's a tribal war it's more and more war we already know we got a connection with the magi
+1:14:09 the real mad jah so you know they found him in africa during this spinning animation all that here's an
+1:14:17 interesting part right here when the shaper of worlds come on
+1:14:25 hijack city so who's the shape of worlds man while we deal with ij city who's the shaper of worlds i'm gonna
+1:14:32 read the sentence and i'm gonna come back to it who's the shaper of worlds when the shape of worlds forms the medieval world earth uses
+1:14:42 using the imagination of a child say it again when the shaper
+1:14:50 formed the world using the imagination of a child we ask what is the imagination of a
+1:14:58 child we just talking about a little kid a little child or we're using this as a reference to
+1:15:08 a certain perspective when the shaper of the world worlds
+1:15:16 worlds beyond a pole form the earth form the medieval world
+1:15:24 using the imagination of a child in the history of avalon john acted as one of its four muses
+1:15:36 when the shaper formed the world presto john was one of the four muses
+1:15:45 what is this saying according to marvel and eureka and why was
+1:15:52 david the only anointed king in the entire scripture only one anointed by
+1:15:59 why personally why i said man you gonna do this let's go
+1:16:08 what came after him if israel was anointed by not by hawaii not just by succession
+1:16:16 right when the when the shaper of the worlds
+1:16:24 formed the world using the imagination of a child king david presto john acted as one of
+1:16:33 his four muses the same they tried to put with the jc story they tried to twist it and say well jc has been there since the beginning jc was this there's no room for jc
+1:16:42 not when johnny was already there oh yeah preston john that's one of the four muses
+1:16:49 and then oh jc is one of the other ones uh we're going to talk about the four moses it's the music just the moses because we
+1:16:57 know we're just talking titles who are the four muses
+1:17:07 i mean you know it keeps coming up you know i'm not even really digging tough you know we're just having a victory left Sign in
+1:17:14 just haven't victory left who would they consider the muses i don't know if they have something on it you know i haven't clicked this yet
+1:17:23 okay they just all right all right we got something we got something or not
+1:17:30 whoa history of the team is unknown
+1:17:36 [Laughter]
+1:17:40 god oh come on this is fandom you can make this up this is just mythology it's fake right
+
+## Chapter 21: Marvel lore IV (1:17:48)
+1:17:48 this stuff is so fake you can make it up come on now what do you mean unknown how can be unknown if it's just some written up
+1:17:57 fake jargon some some bull crap what how could it be unknown if it's just being created on the spot
+1:18:07 surely they could have created something about the history of the four muses
+1:18:12 history of this team is unknown see
+1:18:21 also four muses earth okay and then there's two appearances of
+1:18:29 four muses okay is that you know they're gonna give us some more
+1:18:37 of the water or do we just assume that they're hiding something oh what are we gonna get let's see what we
+1:18:46 get what's going on
+1:19:04 i don't even know what i'm looking at yeah i mean i don't know what they're throwing at us here man let me try to scroll down
+1:19:13 but in the world what in the world is this what in the world is this
+1:19:21 what in the world is this fake so this is what we get
+1:19:30 okay all right so i guess we assume that they're hiding something
+1:19:37 and you know my major fandom marvel nagas you know what i'm saying y'all you know y'all leave a comment man y'all let me know if you got some more
+1:19:45 drop on the four muses we're just going to uh assume we're just talking for moses you know and these moshe's
+1:19:56 you know what's the definition of moses what's a moosa man samosas someone said are you talking the same as masamusa i said what's
+1:20:04 samosa what's samosas what's the moose when the shape of worlds form the earth
+1:20:12 using the imagination of a child in the history of avalon or presto john acted as one of his four
+1:20:21 muses door ma moo and loki reformed the evil eye the defenders of the avengers were tricked into battling each other over the fate
+1:20:30 of dane whitman who was once again in the body of his ancestor herbal what they say her board come on
+1:20:39 man hey man get back in your box jack hey shout out to jack in the box he's still in this box
+1:20:47 he didn't knock himself out by now he didn't bait his head on the wall so much in his box but we ain't gonna let him out man he deserves to be stuck in that box
+1:20:54 i mean by the way he is jack in the box i mean he can't be jack out the box bang got him again
+1:21:01 ping pong stay your ass in the box jack and all you other jabronies this president john 61
+1:21:09 show some respect man put some respect on our name allow we never take the foot off the neck bone Sign in
+1:21:17 of the hijack man now when you're going through hijack city and remember one thing my nagging you battle tested you were fully you
+1:21:25 know say an etheric one you know what i'm saying you're a high level you know highest frequency what love to the
+1:21:32 templar we say we come from the greater light remember that light itself is created
+1:21:40 la so we we are you know i'm saying the creations
+1:21:48 in the highest frequency of light we come from the greater light you know and clarity means that we're coming from
+1:21:56 the the greater frequency the greater frequency you know what i'm saying a lot who i
+1:22:03 love to the templar man nothing my jig always popping off the top of the head man this
+1:22:21 president john was able to regain the eye so he got the eye back from prince john or mordred okay
+1:22:28 president john later returned to modern times he so he came back in time he became involved with cable and deadpool
+1:22:37 do the cables attempt so all these characters are have some type of war or beef going on present child
+1:22:45 they became involved means that they had some type of battle might not do the cables attempt to control the world so yeah they had some issue
+1:22:54 and deadpool being falsely accused of murdering a muslim cleric what is this part of the deadpool story or do we need to dig further on
+1:23:02 deadpool he took residence on providence he seemed to have altered or added the eye to his stellar rod so this is
+1:23:12 his staff now when he get into this uh angel one of his homies they call
+1:23:19 bowsers how they say bowsers are well that's uh what they call daniel huh
+1:23:27 that's what they call danielle david's son or president uh balthazar
+1:23:35 right he's known for taking the staff or or moses's rod out of heaven
+1:23:44 and you know you know doing some devious stuff you know what i'm saying but at the end of the day this belgian czar ended up choosing up and fighting
+1:23:52 on the side of uriel you know on in another war so he he you know according to one float shows up you know at a certain time you know i
+1:24:00 mean but yeah this stellar ride might be the same thing he seemed to have altered her added his eyes so this evil eye or this stone of
+1:24:09 power or whatever we calling it was added to the staff and then they got that weak little power grid intelligence three strength three shut
+1:24:17 up man shut up get back in your box jack get back in you don't know nothing about you know what i mean able to judge on no numeric scale his
+1:24:24 speed is three shut up man we're talking dragons man you know what you're talking about man class 75 with stone power
+
+## Chapter 22: Shaper of worlds (1:24:33)
+1:24:33 all right i mean you love this chef candy man we just popping off you know digging into you know a couple tidbits man
+1:24:41 that i've been meaning to get to you know when it comes to this marvel situation let me get back here let me
+1:24:48 get back here this is right off of marvel of
+1:24:56 marvel.com ain't gonna take up too much of your time this is just a victory lap this is a bonus for the real ones man
+1:25:04 because every day is a bonus for us because we already won nbl already told you that
+1:25:15 we just popping off we just popping off two and one more 1974 chef candy got to Sign in
+1:25:24 drop tony stark has the thing test fly one of his expensive new jets
+1:25:33 and the thing crashes it but that's not the problem the bigger problem lies and what the crash landing has now woken up i gotta get
+1:25:41 these copies man so my little homies could read it yeah i'm saying that'll be dope that'll be dope
+1:25:50 oh yeah let's get this part bigger let's see if i can zoom in right quick
+1:25:59 did that work let's try it again ah
+1:26:14 you can see a little bit i'm just trying to get it bigger but my little uh zoom in ain't really zooming
+1:26:22 sometimes these uh sights don't let you do that but you know you see it right there right the power stone the power stone of
+1:26:30 presterjack right so they talked about this stone and stone of power that whole episode about it with this
+1:26:37 fight between preston john iron man and the thing president john they got saying neil slaves
+1:26:46 so that this is how they depicted the priest king that he got them all in captivity because yeah david is the head and not the tail to
+1:26:54 the hijack they are slaves i kneel slaves down upon thy knees before my power the power stone of
+1:27:03 presta john so they're saying man that king david had some powerful technologies
+1:27:09 [Music]
+1:27:12 did king david have some powerful technologies that's pretty dope that's pretty dull
+1:27:19 let's see what else uh chef kandi got in her uh bag of goodies man her her ingredients man
+1:27:26 hey look out for the chef pack man look out for the chef pack chef candy is still working on her book doing you know amazing flows and made
+1:27:35 amazing recipes trinidadian flows but she's going to be dropping her recipes first in the chef pack and then through that be able to find a nice
+1:27:43 book you know she want to do it right remember we were just talking about the shaper right and i said who's the shaper how did they
+1:27:52 say it how did they say
+1:28:06 oh yeah we got some uh john mandeville you know i mean they say it's just a fairy tale
+1:28:14 john mandeville broke down this pentech shore he broke down all this legend all this flow about president john they say oh he was crazy
+1:28:22 he couldn't be he couldn't be sane talking like this all right when the shaper of worlds form
+1:28:30 the medieval world earth using the imagination of a child the history of avalon john acted as one of his four muses or
+1:28:39 moses to be a moses means that you have something to do with an exodus god
+1:28:46 when the shaper of the world say it with me the shaper of the worlds
+1:28:53 when the shaper formed the world let's just cross references you know just one time for your mind bone
+1:29:02 pull up this link matter of fact we're gonna come back to this one this is the belches our lane let's start
+1:29:10 right here with this papa [ __ ] drive oh wait that's the wasp where's the proper
+1:29:17 i'm getting a little leaky as you can see party over here man party over here we get leaky sometimes oh there we go
+1:29:26 we're gonna pop we good we good let's scroll down a few pages man pull up the link pull up Sign in
+1:29:35 the link so the shaper of the worlds now they say the shaper of the medieval world but they're just really talking about the
+1:29:42 real history when they say medieval they're really talking about the real spill the black the dark ages all about the blacks you know what i'm
+1:29:51 saying you know you know what they're saying so who's the shape you know this is the papa kishay you know mayan drop that's
+1:30:00 breaking down the creator the creation story and i like this rendition i mean some of it you know it's might be hard to connect with
+1:30:08 because it might seem imaginary right might seem imaginary but i like how they break down this kiche language i mean
+1:30:16 along with the paleo hebrew this is a another great language to start learning imagine if i tried to speak this key shame
+1:30:23 i'm not good we i mean we're going to be popping off and don't even trip don't even trip
+1:30:31 who's the framer let's start with the framework you can't just jump into who's the shaper you just have to know that they're leaving something out
+1:30:40 they said that uh president is a single man well they must be leaving out the one man right they must be leaving out our sisters our aquas
+1:30:48 it must be leaving out the framers man who's the framer
+1:30:59 uh let's get it right here let's get it right
+
+## Chapter 23: Final reflections (1:31:08)
+1:31:08 here we shall gather manifest the declaration what's our declaration the accounting of the sowing
+1:31:16 and the dawning of the framer and the shaper so marvel comic books is getting this from
+1:31:23 somewhere marvel comic books by naga is getting this from somewhere
+1:31:32 they're not just saying shaper for no reason they could have said anything right here they said when the shaper of worlds
+1:31:42 formed the medieval world earth my bad we just popping off man make sure
+1:31:50 you make sure you download the app i mean make sure you download the app
+1:31:58 monogamy because you can be popping off at any time so who's the shaper of worlds who's the shaper
+1:32:06 of worlds is the question
+1:32:14 in order to know that you need to know the frame you need to know mama shakina
+1:32:25 they say he who has uh formed the sky she who has formed the earth
+1:32:32 he who has formed the sky rock why right i met it out
+1:32:40 i beat out the sky i beat out the firmament with my right hand i beat it out
+1:32:50 the expanse of the sky so who's the frame
+1:33:00 pull up this link get it right here we on page let's go to 40
+1:33:16 man they got some good languages i mean good info on this language you know this is something to really meditate on in real time man i'm glad
+1:33:24 that we pulled it up because we are making a victory lap and hey we might as well learn language shout out to tech man tech's
+1:33:31 doing great work doing great work you know i mean
+1:33:38 breaking down so much with the magic and herbs man every sunday seven o'clock excuse me eight o'clock pacific Sign in
+1:33:47 and uh it's right after that you know yourself to real right after that thinking out loud with my chicken man after that survival drop
+1:33:54 sunday lineup is it's bananas you know what i'm saying uh but yeah he's breaking down also the language
+1:34:02 you know breaking down that kodesh man so hey how the tech he's popping off for real for real and let's just be patient with each other
+1:34:10 because we know we got a lot of growing to do you know what i'm saying and the language the frequency is going to get us there you know trust me man
+1:34:18 so keep going keep going again we got it right here what is the frame
+
+## Chapter 24: Victory dismount (1:34:27)
+1:34:27 and shape or he here we shall gather the manifestations and or the declaration the account of the sowing and the
+1:34:36 dawning by the framer and the shape but who's the framer right because they they say the shape of
+1:34:43 war of worlds the framer is she who was born children
+1:34:52 okay and he who has begotten sons is the
+1:34:58 shape i mean just meditate on it as they are called along with hanapu possum hanapu coyote
+1:35:05 great white bakari and coyote coil t sovereign and ketzel serpent or dragon
+1:35:13 heart of lake heart of sea creator of the green earth mama framer creator of the blue sky
+1:35:21 shaper i met it out i beat it out i beat out the expanse i stretched it out
+1:35:27 shamayim i stretched it out right i stretch it out like a tent car
+1:35:34 the framer refers to one who makes something by putting things together a meal from various ingredients that is
+1:35:44 wisdom wisdom will bring it together solomon prays to hawaii to give him mama to
+1:35:51 to have mama leave you know i'm saying her abode for a second and come chill over there with solomon so that he can
+1:35:59 fortify the kingdom because there ain't no kingdom without fortification and there ain't no fortification if you are not putting
+1:36:06 things together various ingredients mama what's the shaper refers to one that
+1:36:15 makes something by modeling or molding pottery from clay with my hands i formed you right i
+1:36:23 shaped you like clay i shaped you or sculpted from
+1:36:33 carved stone thus giving shape to an otherwise amorphous substance the frame and shape are the most frequently mentioned gods involved
+1:36:41 in the creation of the world and its inhabitants this is what they found when they found you their names imply the creation involved
+1:36:50 giving frame and shape to matter that already existed united you already exist
+1:36:58 what beginning rather than conjuring something out of nothing this pair of gods or powers this power was so important
+1:37:07 that soon after the spanish conquest father domenico de vicho de vico used their root names their
+1:37:16 kisha names to refer to the power of the old testament of the tanakh
+1:37:24 this power this framer and shaper was so important that when they invaded you
+1:37:32 they still used these root kiche names to refer to the power of the tanakh
+1:37:41 we don't have to separate it for you bro cis the the missionaries already knew they Sign in
+1:37:50 were dealing with a different power than that of the old testament which is why you needed a bishop to look over you and supervise you in order to even read it
+1:37:57 back in the day this pair of guys was so important that soon after the spanish conquest father
+1:38:06 dominico division used their kiche names root name to refer to the god of the tanakh of the
+1:38:13 old testament and that's from carmack and mon lock 18 1983
+1:38:21 who's the shape who's the shape i mean who's the shaper
+1:38:30 of the world who's the shape of worlds worlds beyond the pole
+1:38:41 hey they use that eye to travel says travel using that eye bone we gotta figure out that eyeball but first you need to know the shape
+1:38:48 before you know your your mysteries your secrets when the shaper
+1:38:56 formed the world using the imagination of a child we're just talking about
+1:39:04 putting it together right putting the ingredients together right we're talking about mama again and the history john acted as one of his
+1:39:13 four muses god we're just talking a shaper
+1:39:23 shaper of the worlds the imagination of a child okay all right
+1:39:35 let's pick it up right here man
+1:39:42 and remember one day my niagara and remember one thing ancient herbal love song
+1:39:52 say it with me ancient herbal love song i say it with me ancient herbal love song.com
+1:40:00 reset renew replenish with aqua fireball miss d and the copper color
+1:40:10 awakening interesting link from fandom while we're
+1:40:18 digging on fandom while we digging on fandom this mandeville
+1:40:26 very high in the empire of preston john huh all right all right
+1:40:34 this reality matches the 14th century traveler tells of sir john mandeville president john claims the allegiance
+1:40:42 of a of thousand of the thousand kingdoms in the indies with thousands of dragons the only way
+1:40:51 you got conquered my naga is by breaking the code after preston john gang's khan war 1202
+1:41:00 after that demise man after whatever happened between the 1200s and the 1400s the most i had enough the most i had
+1:41:09 enough it was already popping presto john claims the allegiance of the thousand kingdoms the thousand kingdoms in the
+1:41:17 indies so president john has the allegiance of the thousand thousand kingdoms monaka in the india's
+1:41:26 which is america as well right
+1:41:32 you're talking about an anointed kind of kind you're talking about a rex nag
+1:41:44 including kana which is china can you see it now
+1:41:52 just switch to a to an i right and where's the real china where's the real china and they're going
+1:42:01 to bring up cafe and i'm already going since we already here where's china my naga this is the bonus and where's
+1:42:12 cafe
+1:42:23 right in your face boom okay all right zoom back a little bit
+1:42:32 let's go ahead and zoom back a little bit you know it's all good it's all happening Sign in
+1:42:38 it's all happening but again
+1:42:46 cathay cattail india superior la florida china florida china florida same land
+1:42:54 mass this is your connor just like canada canada canada yeah okay
+1:43:02 okay let's get back to it so you talk sir john manifold you know
+1:43:09 just look up the uh travels or you know um you know sir john mandeville we got that in the library left aqua
+1:43:17 tybats on as well and you'll get some more drop on this manifold situation i mean there's a whole uh pdf waiting for you
+1:43:27 if you want to just take it off this paragraph here presta john claims the allegiance he is the kind of cons of the
+1:43:35 thousand kingdoms in the indies as well as kana or china where people worship the first thing they see
+1:43:44 in the morning
+1:43:45 [Music]
+1:43:47 okay so what does that mean they worship the sun okay
+1:43:55 do they worship the sun or you know are they are they the ones with the sun because remember esteban had to bring the sun
+1:44:04 out once a year right so a lot of times they say worship the sun when they claim because the sun has a
+1:44:11 relationship with you personally that is worship of the sun or are you worshiping the power that created this
+1:44:19 uh well they don't know so let's go no turmeric an island of dog-headed folk
+1:44:30 so these this john had in check like a mega right you have you know what i'm saying
+1:44:38 you know all these uh you know so-called multitudes oh here they go again man here they go get high jack
+1:44:46 city hijack city we just over here popping off on sir john mannerville as soon as we said dog headed people they
+1:44:54 went crazy we out of here don't trip we ain't gonna go into saint saint saints of phallus saying the shepherd syphilis we're going to go into
+1:45:02 sinus and follow us on your tutor we will be going back into it the quiet compassion connection
+1:45:10 but pentax your home of the talking bird so you have talking birds you have
+1:45:17 dog-headed folks and all these were under in the allegiance of the thousand
+1:45:25 kingdoms of president john you had pens one-eyed man all right that live in the mountains of
+1:45:33 the moon in africa you got the amazons have several matriarchies and cities on the fringes of presta johnson now you're
+1:45:42 bringing in the high amazon queens in the myriad islands between europe and japan there are no american continents
+1:45:49 although both california and brazil are large islands and roughly the same place as their homeline counterparts so uh-oh
+1:45:58 they try to take america out but we still got california and brazil in the land of press the giant right so
+1:46:06 we got that map from the british museum we know where we're at this is the bonus manager let's go
+1:46:12 we making a dismount
+--- END OF TRANSCRIPT ---

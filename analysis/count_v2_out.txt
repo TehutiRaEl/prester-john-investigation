@@ -1,0 +1,490 @@
+FILES: 51  SEGMENTS: 40330  SEGMENT-WORDS: 702279  HOURS: 92.7
+
+TERM                         FILES/51  SEG-HITS
+King                               51      2469
+John (as name, rough)              51      2448
+America                            51       945
+Israel/Israelite                   51       872
+Love                               51       616
+Nation                             51       497
+Water                              51       415
+Khan                               50       737
+Khan (title)                       50       737
+Priest                             50       702
+Kingdom                            50       510
+Family                             50       388
+Prince                             50       372
+War                                50       303
+South                              50       276
+India                              49       687
+China/Chinese                      49       600
+Kings (book)                       49       401
+Prester                            49       396
+Discovery                          49       203
+David                              48      1937
+Hebrew                             48       443
+Europe                             48       397
+Tribe                              48       306
+East                               48       266
+River                              47       522
+Earth                              47       320
+City                               47       310
+Chola                              47       256
+Promise                            47       192
+Return                             47       172
+Ethiopia                           46       657
+Solomon                            46       398
+Emperor                            46       320
+North                              46       263
+Africa                             45       337
+Empire                             45       286
+Truth                              44       175
+Hope                               43       150
+Moses                              42       613
+West                               42       200
+Mongol                             41       326
+Asia                               41       219
+Battle                             41       201
+Captivity                          41       197
+Christ                             41       184
+Gate                               41       106
+Egypt                              40       253
+Island                             40       241
+Rome/Roman                         40       226
+Sea                                40       162
+Gold                               39       140
+Fire                               39       137
+Journey                            39        96
+Babylon                            38       312
+Tree                               38       204
+Copper                             38       180
+Tartaria/Tartar                    38       159
+Jesus                              38       149
+Persia                             37       162
+Map                                37       162
+Blood                              37       139
+Jerusalem                          36       180
+Naga (v2)                          36       174
+Wall                               36       145
+Peace                              36        94
+Queen                              35       255
+Russia                             35       200
+Descendant                         35       154
+Greece/Greek                       35       151
+Faith                              35        81
+Georgia                            34       330
+Islam/Muslim                       34       218
+Mountain                           34       139
+Temple                             34        98
+Temple (generic)                   34        98
+England/Britain                    34        95
+Town                               34        87
+Lineage                            34        86
+Seed                               34        81
+Restore                            33       434
+Knight                             33       172
+Lost Tribes                        33       105
+Sun                                33        99
+Hidden                             33        69
+Exile                              32       149
+Ocean                              32        72
+Dragon                             31       740
+Vision                             31        56
+Genghis                            30       347
+Path                               30        82
+Bible                              30        73
+Church                             30        61
+Amazon                             29       161
+Vatican/Pope                       29       112
+Arabia/Arab                        29        93
+Giants                             29        87
+Desert                             29        72
+Code                               28       163
+Marco Polo                         28       115
+Slave                              28        91
+Joseph                             28        84
+Mystery                            28        63
+Atlantis                           27        91
+Judgment                           27        75
+Road                               27        69
+Garden                             27        68
+Warrior                            27        67
+Daniel                             26       339
+Daniel (v2)                        26       339
+Abraham                            26       114
+Mary                               26        64
+Star                               26        64
+Secret                             26        64
+Hell                               26        51
+Paradise                           25       115
+Sword                              25       106
+Zion                               25        73
+Explorer                           25        72
+Heaven                             25        66
+Chronicles                         25        63
+Clan                               24        89
+Edom                               24        52
+Spain                              23        65
+Eden                               23        63
+Air                                23        56
+Covenant                           23        49
+Silver                             23        48
+Scepter                            23        40
+Expedition                         22        58
+Wind                               22        40
+Serpent                            21        88
+Jacob                              21        62
+Media/Medes                        21        34
+Alexander                          20       134
+Wine                               20        49
+Conquest                           20        36
+Numbers (book)                     19        56
+Prophecy                           19        42
+Hosea                              19        36
+Turkey                             19        34
+Freedom                            19        34
+Monk                               18        69
+Tamar                              18        50
+Tamar (v2)                         18        50
+Valley                             18        48
+Sin                                18        47
+Dream                              18        28
+Jeremiah                           17        75
+Sabbath                            17        70
+Canaan                             17        51
+Sultan                             17        51
+Cipher                             17        50
+Voyage                             17        42
+Gog/Magog                          17        38
+Exodus                             17        36
+Catholic                           17        36
+Ancestry                           17        31
+Adam                               17        28
+Palace                             17        23
+Psalm(s)                           17        22
+Webster 1828                       16        43
+Forest                             16        37
+Bloodline                          16        34
+Noah                               16        30
+Iron                               16        29
+Honey                              16        28
+Genesis                            16        27
+Inherit                            16        27
+Revelation                         16        22
+Revelation (book)                  16        22
+Cave                               15        40
+Genealogy                          15        35
+Northwest                          15        31
+Moon                               15        29
+Isaac                              15        25
+Bread                              15        18
+Cush                               14        63
+Astronomy                          14        46
+Paul                               14        34
+Scotland                           14        27
+Castle                             14        26
+Isaiah                             14        23
+Wang Khan                          14        20
+Jesse                              13        64
+Assyria                            13        34
+Abyssinia                          13        33
+Crystal                            13        31
+France                             13        30
+Anan (Ben David)                   13        28
+Curse                              13        27
+Grace                              13        26
+Spice                              13        22
+Lie                                13        21
+Portugal                           12        35
+Emerald                            12        22
+Graal/Holy Grail                   11        76
+Romance                            11        46
+John the Baptist                   11        36
+Ezekiel                            11        32
+Slavery                            11        25
+Heir                               11        15
+Vow                                11        15
+Village                            11        14
+Oath                               10        22
+Bridge                             10        20
+Pharaoh                            10        18
+Kenite(s)                           9        49
+Eclipse                             9        29
+Calendar                            9        23
+Shem                                9        21
+Planet                              9        19
+Sambatyon variants                  9        15
+Firmament                           9        14
+Esau                                9        12
+Redemption                          9         9
+Elijah                              8        26
+Ark (covenant)                      8        22
+Swan                                8        20
+Fomenko (v2)                        8        19
+Southwest                           8        16
+Ham                                 8        15
+Katai                               8        15
+Sambatyon/Sabbath river             8        14
+Blessing                            8        13
+Matthew                             8        12
+Compass                             8        11
+Sapphire                            7        20
+Exilarch                            7        18
+Deuteronomy                         7        17
+Milk                                7        12
+Enoch                               7        11
+Tsar                                7        11
+Salvation                           7        11
+Maya                                7        10
+Amber                               7         9
+Atlas                               7         9
+Melanin                             7         8
+Globe                               7         7
+Antarctica                          6        66
+Black Christ                        6        41
+Comet                               6        15
+Rebuild                             6        13
+Maimonides                          6        11
+Silk                                6         9
+Caesar                              6         9
+Khanate                             6         8
+Peter                               6         8
+Northeast                           6         7
+Phineas                             5        60
+Voynich                             5        29
+DNA                                 5        13
+Deception                           5        12
+Viking                              5        11
+William Cooper                      5         9
+Southeast                           5         9
+Synagogue                           5         7
+Feast                               5         6
+Scaliger                            5         6
+Diamond                             5         5
+Pearl                               5         5
+Olmec                               4        43
+Cain                                4        34
+Cathar                              4        27
+Quran/Koran                         4        17
+Freemason                           4        13
+Encrypted                           4        12
+Jesuit                              4        11
+Oil                                 4        10
+Fortress                            4        10
+Reptilian                           4         9
+Cibola                              4         8
+Quivira                             4         7
+Flat earth                          4         5
+Carbon                              4         5
+Jade                                4         5
+Melchisedec                         4         5
+Ivory                               4         4
+Petavius                            4         4
+Astrology                           3        10
+Great Wall                          3         6
+Repent                              3         5
+Kublai                              3         4
+Dome                                3         4
+Turquoise                           3         4
+Coral                               3         4
+Zodiac                              3         4
+Diaspora                            3         4
+Kublai (v2)                         3         4
+NASA                                3         3
+Ruby                                3         3
+Onyx                                3         3
+Roraima                             2         9
+Appalachia                          2         8
+Three Moses                         2         7
+Qumran/Qum                          2         6
+Manna                               2         6
+Mendelssohn                         2         6
+Nimrod                              2         4
+Ireland                             2         4
+Japheth                             2         3
+Wales                               2         3
+Monastery                           2         3
+Silk Road                           2         2
+Leviticus                           2         2
+Illuminati                          2         2
+CIA                                 2         2
+Topaz                               2         2
+Incense                             2         2
+Sheikh                              2         2
+Samurai                             2         2
+Pirate                              2         2
+Sefer/Mitzvot                       2         2
+Code of Laws                        2         2
+Vibranium                           1        28
+Rockefeller                         1         5
+Smithsonian                         1         5
+Brass                               1         5
+Rechabite                           1         3
+Cintamani                           1         2
+Behold a Pale Horse                 1         1
+Zechariah                           1         1
+John (gospel)                       1         1
+Ice wall                            1         1
+Nephilim                            1         1
+Opal                                1         1
+Obsidian                            1         1
+Frankincense                        1         1
+Aloe                                1         1
+Equinox                             1         1
+Passover                            1         1
+Tabernacle                          1         1
+Apocalypse                          1         1
+New Jerusalem                       1         1
+Tangut                              1         1
+Xia                                 1         1
+Bagratuni                           1         1
+Rafinesque                          0         0
+American Nations                    0         0
+Patreon                             0         0
+JoiWorld                            0         0
+MHOE                                0         0
+Phut                                0         0
+Mizraim                             0         0
+Rothschild                          0         0
+Anunnaki                            0         0
+Quartz                              0         0
+Lapis                               0         0
+Myrrh                               0         0
+Solstice                            0         0
+Mosque                              0         0
+Kaiser                              0         0
+Armageddon                          0         0
+Rapture                             0         0
+Karaite                             0         0
+Kumisi/al-Kumisi                    0         0
+Etzanoa                             0         0
+Rajadhiraja                         0         0
+Jadaron                             0         0
+Sambatyon (as spelled)              0         0
+Soslan                              0         0
+Georgiy                             0         0
+Gurkhan                             0         0
+
+--- CHAPTER TITLES (all 51 files, raw) ---
+  5  conclusion
+  4  the fountain of youth
+  4  the quest for prester john
+  4  the legend of prester john
+  3  introduction and context
+  3  the tribe of moses
+  3  historical connections
+  3  introduction to prester john
+  3  the voynich manuscript
+  3  the babylonian connection
+  3  investigating prester john
+  3  defining the three indias
+  3  prester john investigation
+  3  prester john and genghis khan
+  3  introduction to the series
+  3  introduction to the investigation
+  2  the sambatyon river
+  2  war with genghis khan
+  2  locating prester john
+  2  marco polo's account
+  2  conclusion of investigation
+  2  prester john's kingdom
+  2  identifying prester john
+  2  final reflections and summary
+  2  community support and gear
+  2  prester john legend
+  2  legend of prester john
+  2  the history of prester john
+  2  genghis khan as king david
+  2  introduction and updates
+  2  nestorian christianity
+  2  mapping prester john
+  2  historical analysis
+  2  the legacy of moses
+  2  phantoms and duplicates
+  2  dynastic connections
+  2  the three moses figures
+  2  the holy grail and authority
+  1  reading isaiah chapter 40
+  1  discussion on faith and zion
+  1  drop nation mission and funds
+  1  understanding vibration and sound
+  1  role of women in the exodus
+  1  ancient maya texts and creation
+  1  midwife, patriarch, and law
+  1  prester john and historical analysis
+  1  the river of stone and sand
+  1  geographic placement
+  1  prester john and the levites
+  1  historical context of exile
+  1  hidden lands and identity
+  1  introduction to the myth
+  1  who was prester john?
+  1  mandeville's account
+  1  genghis khan relationship
+  1  perils of the sea
+  1  mapping cathay and tartaria
+  1  court of prester john
+  1  prester john's faith
+  1  hijacked history
+  1  provinces and marvels
+  1  christian battle customs
+  1  court daily life
+  1  cultural identity crisis
+  1  kereyid and mongol alliance
+  1  israelite connections
+  1  ethiopian nations
+  1  two zions theory
+  1  queen of sheba
+  1  library dismount
+  1  sonoluminescence science
+  1  legal hijack of 1871
+  1  resurrecting ancient texts
+  1  genesis in india
+  1  portuguese inquisition
+  1  transatlantic slave trade
+  1  the investigation begins
+  1  rethinking world history
+  1  the case for a new timeline
+  1  decoding prester john
+  1  king david and abyssinia
+  1  searching for the truth
+  1  columbus and the hebrews
+  1  the great khan's identity
+  1  the legend of the monarch
+  1  genealogies and titles
+  1  jerusalem and two zions
+  1  the king david connection
+  1  origins of the myth
+  1  spiritual roots
+  1  geography of the indies
+  1  whitewashing of the image
+  1  racial and religious symbol
+  1  portuguese exploration
+  1  the 1165 letter
+  1  defining a monk
+  1  the hoax letter
+  1  genghis khan connection
+  1  finding the kingdom
+  1  demystification of the east
+  1  color prejudice and captives
+  1  papal bulls and subjugation
+  1  wealth of ethiopia
+  1  contents of the letter
+  1  the sandy sea
+  1  the 10 tribes
+  1  the sabbath river
+  1  alternate history
+  1  origin uncertainty
+  1  tesla and energy
+  1  introduction to the saga
+  1  historical context
+  1  the journey of discovery
+  1  the court of prester john
+  1  life in ethiopia
+  1  debunking myths
+  1  supernatural powers
+  1  the king's search for youth
+  1  the pillars of storm
+  1  venice and the myth
+
+Saved analysis/term_counts_v2.json

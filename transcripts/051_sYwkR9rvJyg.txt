@@ -2,12 +2,912 @@ n: 51
 title: khandrop 2020 | Pt 50 | Prester John, or the Noble Ethiopian | Daniel al-Kumisi, Who Wrote the Code?
 video_id: sYwkR9rvJyg
 url: https://www.youtube.com/watch?v=sYwkR9rvJyg
-duration_seconds: 7239
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 7239 (2:00:39)
+published: 2020-01-24
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 4600
+likes_at_capture: 166
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-29 03:19-03:25 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 854 (840 verified from the saved panel PDF + 14 from the live-panel tail read, 2026-11-29 03:19-03:25 PST; single browser run, last segment not independently corroborated)
+first_segment: 0:00
+last_segment: 2:00:29
+fetched_date: 2026-11-29
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/051_sYwkR9rvJyg.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 14 segments 1:58:37-2:00:29 from the live-panel tail read (same browser run as the PDF, 2026-11-29 03:19-03:25 PST). Tail text verified against the PDF-verified overlap (from ~1:40:00): 3 overlap segments — 3 exact. The PDF governs for the overlap region; the tail text is used ONLY for segments after the PDF cutoff. Final segments use the fuller wording visible in the panel screenshot at the bottom, per the report. Seam 1:58:31-1:58:37 (6s): one segment may exist in the gap; not invented. Last segment NOT independently corroborated by a second browser run.
+- CAPTION GAPS (from the final file, timestamp jumps >20s, nothing invented): 0:07 -> 0:33 (26s), 2:30 -> 2:54 (24s), 28:34 -> 28:57 (23s), 29:38 -> 29:59 (21s), 50:01 -> 50:22 (21s), 1:05:36 -> 1:06:00 (24s), 1:13:18 -> 1:13:41 (23s), 1:20:16 -> 1:20:43 (27s), 1:21:33 -> 1:21:55 (22s), 1:24:09 -> 1:24:32 (23s), 1:36:43 -> 1:37:08 (25s); no segment in the PDF or the tail read at those points.
+- Repair 2026-11-29: mid-line '15:30' removed from the 15:30 segment (chapter-time chrome interleaved by the print layout under the Chapter 5 heading, whose time IS 15:30); trailing ' Sign in' stripped from 1:58:08 (the tail read gives the clean text — same class as the #47 2:20:19 strip); CC line REMOVED (this run's report does not establish the CC-button reading); builder header window/fetched_date corrected. 'Sign in' bleed: 25 further occurrences in segments remain (pj-signin-bleed).
+- CHAPTERS: 16, titles AND times match the browser report 16/16. DURATION: the player showed 2:00:38 vs the playlist's 2:00:39 (1s difference, the usual rounding). PUBLISHED/VIEWS/LIKES: published 2020-01-24, 4,600 views, 166 likes at capture. Last segment 2:00:29 vs 2:00:39 duration — 10 seconds of outro with no captions is normal.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The browser task quoted no segment count (the panel displays none); its first segment (0:00) and last segment (2:00:29 'hijack and bodybagging the illusion all praise are correct Allah Allah') match this file. The panel print renders only part of the transcript (to 1:58:31), so the tail was captured separately as verbatim text. Counts above are from the PDF + tail.
+
+
+## Chapter 1: Introduction to the investigation (0:00)
+0:00 who is Dan you I'll cool mici quoi me
+0:07 see qua qua Ebru so you see qualms
+0:33 spelled different ways this is originally how I learned it in the name
+0:40 L have a qua more Le Akeem which really stood out in my journey and you know I
+0:47 applied it to my journey and some called me le I came some coming L how I quoi I
+0:54 named my son le I came here have a qualm
+1:00 el-hawa the creator rises raises quoi oui c'est quoi
+1:08 so some spell it with a QAM I like both spellings I'd like to keep it old G to
+1:16 arise so sometimes you see with a cane right and it's one of those drops I don't even
+1:24 know what i'ma call it man we just gonna surf the wave on this one we're gonna dig on the sefirot mitts whoa dig on some things man dig on some stuff man
+1:31 just enjoy should by shuttle Rob to the home team I appreciate everybody man that's from the turf everybody is from
+1:39 the soil all my natural ones man all my real ones everybody choosing up all the
+1:47 tribe drop nation ain't high all the dragon sponsors on the wall keeping the water flowing at four three two to drop
+1:55 a I all the Guardians on the wall from Sign in
+2:02 playing the plane uh-huh allow she botched on the wall qua qua so
+2:13 really it's like it sounds like calm like come in come like so if you're sitting down I say come I'm saying get
+2:20 up and come over here you help me come so that's you know come qua come come
+2:27 and you can spell it with a K to arise
+2:30 to stand come stay come come qua Daniel
+2:54 L qua Daniel the riser Daniel the raiser
+
+## Chapter 2: Challenging mainstream narratives (3:06)
+3:06 hey this documents crazy man have you been looking at it already you'd be like what the hell hey I saw this and I said
+3:13 man this must be some drop for real for real because look at look at what they did to it it's like they've inserted in
+3:21 a [ __ ] you algorithm when they say [ __ ] and [ __ ] all day throughout all
+3:29 the UH you know say adjectives and it's a serious document but somebody inserted
+3:37 a bunch of [ __ ] [ __ ] Saul over the place just to distract you from getting the drop this is how serious this drop is becoming my people cuz I
+3:45 ain't never seen no [ __ ] like this before look at how he reads Daniel L Kwame C
+3:54 was one of the [ __ ] [ __ ] most prominent early scholars how can it be a [ __ ] a bullshitter scholar and a
+4:04 prominence guy alright so somebody has inserted a bunch of [ __ ] and bullshit's
+4:10 throughout this entire website called John kvco and you dig on it you got all the links
+4:19 below click the featured lakes man Daniel L Khaleesi
+4:27 quoi was one [ __ ] [ __ ] most prominent early scholars of the car
+4:35 Judaism he flourished at the end of the [ __ ] [ __ ] ninth or at the beginning of the [ __ ] [ __ ] tent
+4:43 alright so imma have to read this without all the hijack Norman I say dodge our own hijack but I'm gonna have
+4:52 to dodge his hijack for you on this one y'all I get behind me let's go let's go
+5:01 so Daniel was one of the most prominent early scholars of car it judaize Karns
+5:09 we're gonna get back today he floors at the end of the ninth or at the beginning
+5:15 of the 10th century so I just want to get back in the mindset of the non Ben David as we get into the sefirot mix
+5:24 well again you know back into the time frame and remember the Fantas and a
+5:30 duplicates remember the three major time since right then Anatoly Fomenko breaks
+
+## Chapter 3: Unraveling the timelines (5:38)
+5:38 down 333 years back so you can give or
+5:44 take 333 years respectively as one time shift so an event could be labeled like
+5:52 this eighth century seven hundreds and you can add three hundred and thirty
+6:00 three years or so and you'll be closer to the actual event when it took place and really the 11th century or so all
+6:08 right or you could take the other time shift 1050 four years or so so you can add
+6:16 that or take that away so something might be happening in the two or three hundred or the third or fourth century that really Sign in occurred in the eleven
+6:25 twelve century because they added another time shift a thousand years two thousand fifty three thousand fifty fault
+6:32 then you got a third time shift chronological Timeship of 1778 years so
+6:40 something's happening way in the B C's like King David it's happened way but six 700 BC but they don't shifted him
+6:48 back 1800 years so you got to add that to get to zero all right and then you added out a thousand and now you're back
+6:56 in the 11th century back in the 12th century but it's the same David right it's the same priest King it's the same
+7:04 anodd it's the same O'Shea reflected three or four times or five or six times
+7:11 all over the place in these time ships so we dodged you know I'm saying the
+7:18 hijack so that we can see in between the timelines and put Humpty Dumpty back together again huh
+7:26 let's go I'm just reading up I stumbled on his website so a-ha aloud Wow and it
+7:35 connected right into the Prestage on drive right into what we're about to get with this Effingham it's whoa because who wrote the navigation Skip book of the code right who
+7:43 wrote the code all right let's get going on Davi right quick let's go so David
+7:51 was one of the most prominent early scholars whenever they say that they're talking about a real one I mean Daniel so the question is I was talking Daniel
+7:59 Daniel and remember Daniel and the Prestidge on investigation we covered that it looks likely that Daniel Killian
+8:09 is the second son of King David Killian CH il EAB kilowatt so what's
+8:20 happening during the Babylonian captivity does Nebuchadnezzar or sentiment as our or Ganga's kind have
+8:27 Daniel King David or presto John's son in captivity is that how he won the war
+8:36 more or more did he kidnap one of Prester John sons his second boy now you got Daniel if
+8:46 he's the son of David it's the brother of King Solomon it's the brother of
+8:57 Absalom you know I mean and all that going on so just put this all in perspective this is Solomon's brother if
+9:06 this is the Dave or Dee Dee Danny and we're gonna cover some some things and you know we got a lot to figure out but
+9:14 these are the questions we're coming across in our investigation all right he
+9:21 flourished out there in the beginning of the 9th or the end of the 9th or the 10th century so they're putting them eight or nine hundreds you can add 300
+9:30 years today and you're getting what you know 1200 1300 let's go when was his Babylonian captivity some say it wasn't
+9:38 a 1300 right there he was a native of
+9:43 Dhamma God the capital of the province
+9:50 of cool nice or kwame's in the former state of table Ariston present dates
+9:59 some nonprofit sign in here an as it is show so he's right there in the Persian situation right Persian captivity
+10:08 Babylonian captivity let's go and he's shown by his two surnames the latter of
+10:15 which is found only her accused of her Kassadin carcass Sonny so he is a
+10:24 carcass Ani that's one of his surname all right trust me all this is gonna all
+10:33 this is gonna start popping out I've been doing some minor recon I've seen it already yeah I mean so should by shot awhile we just heard from the way it was Sign in
+
+## Chapter 4: Connecting Daniel and the kingdom (10:42)
+10:42 ghost go so remember that he's a Turkish son he
+10:49 remember the queues are also case just like this K and this claw could be a
+10:56 cute or a K like come see how they said Khun poom-poom
+11:04 climb or kun kun kill you in kun let's
+11:13 go this is getting this is to Rin this is
+11:20 too good cuz I gotta keep [ __ ] and bullshitting all over the place right that I gotta keep they [ __ ] going
+11:28 all throughout this [ __ ] right uh-huh the shitty [ __ ] Anna night I mean
+11:34 damn the [ __ ] [ __ ] fools let's go man it they own a [ __ ] right now don't let them distract you
+11:43 drop nation let's get this let's get this gold man let's get our gold back
+11:52 so remember daniel has two surnames the latter of which is found only in Kirk
+11:58 asani I found only in Turkish Sun and
+12:07 then we're gonna dig on this other Kirk is something to see something right clue that's takes us to Jacob
+12:18 so either Curtis on is his surname or they're saying that Curtis on he is writing about him and mentioning his
+12:24 surname we gonna get back today now since his attitude towards a non being
+12:30 David and his violent opposition to the Anna Knox so what's happening between
+12:38 him in this a non been Dave now a non been David just keep they give it
+12:47 further because then all these are David's right if Daniel is the son of David he's a David Solomon's are David
+12:54 all of these are David's and there's a nine right whoever this you know translates to and script
+13:01 you got a neon kingdom popping up right that they had to switch around a neon kingdom could it just be the anon
+13:08 kingdom kingdom of annia I straight up enough straight of Annie I remember the
+13:17 mythical straights of an ER huh let's
+13:25 get it big man let me get it big all
+13:33 right man full screen bigger man bigger
+13:42 man all right get all just pull up these links man we bout to get the mythical
+13:51 straights of Enya to be found the relationship between the new Spanish discoveries and the turnover and the
+13:58 Asian continent was not yet fathom but all of Marco Polo's kingdoms were placed close to hand in the northwest listen all of Marco
+14:07 Polo's kingdoms were placed in the northwest ready to be absorbed by forthcoming expeditions so they were
+14:17 doing expeditions to all of these kingdoms that Marco Polo was talking about now he's working for Genghis right
+14:25 so he's scouting for Genghis Khan Genghis Khan the Genghis Khan stole the
+14:32 car from President John so where are these kingdoms that Marco Polo was pointing out developing the idea little
+14:40 further after the discovery the mainland north of the Isthmus we find that the maker of the MS Malthus is now in the in
+14:47 the British Museum the we find that the maker of this M s map has placed Prester
+14:56 John priest-king Presta John and his Sign in
+15:02 neighbors not far from meshy go the name of the Maiko this map is not
+15:10 known but it bears evidence of having been drawn around 1530 and it plays
+15:16 Prestage on not very far from Mexico oh can you zoom in
+15:22 can we get some Odra notice this is in
+
+## Chapter 5: Geographic and historical mapping (15:30)
+15:30 the British Museum people they say right Marco Polo's kingdoms you see Prestage ah right this
+15:39 would be the straight of uh any on or the Bering Strait this is North America
+15:46 South America this is how it connects to Asia what else do you see see Mexico you
+15:55 see Cuba you see cafe right so we when we talk car a Cateye and when they talk car I
+16:03 ISM and putting the issues and the isms on some [ __ ] because they know that they're not the real deal let me eat
+16:11 some food Isham i eating real food no so isms and issues let you know is play play but they can't claim the real thing
+16:20 this is cafe these are the car cara means black in Turkic so you're talking
+16:26 black people right or copper color cars car Prester John right here in the four
+16:35 corners in 1530 this is what they were invading Columbus was looking for the
+16:43 grand kind genghis khan's and veining Prestidge on is all this the same [ __ ]
+16:49 let's go let's go
+16:56 [Music]
+17:00 so when we talk Daniel and if we talk press to John we talk King David then
+17:07 Daniel will be a son of Prester John right and President John is holding down America and all this is happening in
+17:17 America that's why you are the copper color braces value you the copper color
+17:27 cons failure now Daniel was having beef
+17:34 with another son of David if we follow that you know storyline i surf the wave
+17:41 this would be his brother a non son of david will be the brother of daniel if
+17:49 this is the dead which might just which might you know help explain the family
+17:58 beef that's going on because we we know that Absalom rose up against David in description right so the family was at
+18:06 war his attitude to a non Ben David and his violent opposition to the and nine
+18:15 nights right so the Anna Knights are followers of a nine they say the first
+18:25 cards Cara again means black when you talk are a Qatar you're talking black
+18:33 cat day this is very you know blurry but
+18:41 this is kata-kata cat a guitar you see India superior right here in the middle all right so
+18:49 you talk Cara Qatar you're talking to land and Presta John you're talking black cat day or Cathay
+18:58 Prester John is the ruler of three India's car oh let's go here we gonna
+19:08 get we're gonna get on this Jacob carcass sodding so he had this position against his brother now they had varying
+19:18 outlets or perspectives on how they were going to flow you know I mean and we're
+19:25 gonna get more in today so the first car Sign in
+19:31 it's anons followers and immediate successors are characteristic of this place in Cara
+19:39 isn't Cara isn't remember we're just talking the car
+19:47 at first he esteemed a non highly so first he looked highly on and on calling
+19:53 him Raja Hamas Hamas skin limbs skilling chief of the scholars so first Daniel
+20:01 was calling a non chief scholar but later he despised him and called him chief fool chief or the foods I so
+20:09 neither Daniels opinions were respected by the car or nevertheless Daniels opinions were respected by the cards so
+20:19 you got a Naaman David who's too you know I'm saying one of the first car hits and then you got Daniel who's also respected by the car yet so both of them
+20:27 are car at guitar all right they're both of the car khatai Mongol family great one family they're both most likely
+20:37 brothers and looks like to me you know I mean so far which is why you know even though they're beef and Daniel still has
+20:45 a whole you know group of carry it's rockin with Daniel you got a whole group of carry its rocking with an I remember
+20:54 the car it's let's go put up this link history dot history
+
+## Chapter 6: The quest for Prester John (21:04)
+21:04 today calm search for Prestage on this
+21:13 just put you're gonna write here this Prestidge on the bishop concluded was sad to be of the ancient race right solely they keep calling you right to
+21:22 your face so-called Negro in America so-called Negro in America telling you
+21:35 right to your face bone who you are the same play play this is America people
+21:42 this map is in a British Museum in 1530 people my people my people they keep
+21:52 saying that you are the most ancient race man alright let's go you were in the most
+22:00 ancient race of those Magi who were mentioned in the gospel alright so dice to hijack but they had to keep
+22:08 mentioning you just like that isus had to call himself the son of David Daniels
+22:14 the son of David kill you they had to link themselves in with the car guitar
+22:22 and to rule the same nation as they did trying to speak it up from here there is
+22:29 a certain basis of contemporary fact behind the odd story in 1141 now this is when it really seems to be popping off
+22:38 12 century man so much duplicates and phantoms coming out to two eleven and
+22:44 twelve hundred who they call the seljuk sultanate Sinjar we're just talking more
+22:50 on more this would be a more right Islam Islam right let's go so somebody was against this and it was
+22:59 no Christian in one of the decisive battles in the history of Central Asia
+23:07 was to feed it at cut one near summer con by [ __ ] people the who car cut I so
+23:18 we just getting some backstory before we get into the separate comments well we always do that so that when we read this document that
+23:25 is you know basically expanding the principles behind the commandments in
+23:32 Exodus 20 into 613 positive and negative Commandments meaning you know thou shalt
+23:39 do this that's positive negative is thou shalt not do that so we'll get back in today as to who wrote that because again
+23:48 they say that Moses wrote that or Moses Maimonides Moses son of my mind Rambam which is very similar to AMRAAMSign in
+23:58 right the Moses and the B C's I'm wrong
+24:05 very similar right I'm wrong Rambam all right and then they say that a knob-end
+24:13 David wrote the code the same book set for Hamid swung in 770 so did Moses mama
+24:19 need is right in 1168 or then an Amin David writing in 770 his Moses David
+24:29 split up and given different names and titles that's a possibility the way that
+24:37 this is unfolding anything's possible so we're just surfing the way of asking questions we don't have all the answers we never said we did just enjoy the
+24:47 investigation that drop nation has been putting together brick by brick now the corocut i who had recently
+24:56 migrated to central asia from their previous home in north china north china
+25:08 [Music]
+25:13 India superior right North America South
+25:22 America this is another old Matt 1548 so you got a map here from 1530 saying what
+25:31 India superior Prester John Cathay Mexico and much much more
+25:38 Sepang goo and all this you know Japan China is all right here man Japan China
+25:46 love China the China look China so why
+25:55 is China here in 1548 why is cat they cut tail
+26:01 what does Cathay me it means uh Pure Land Pure Land what does Calais lose me promise Wayne
+26:10 Pure Land why is Cathay exactly where Calais loose would be why is this exactly where
+26:19 Calais lose promised land would be why is that exactly where Prester John is
+26:25 Cafe India superior who was pressed to
+26:30 John are we just talking David immortal
+26:37 David that will rise again search for
+26:43 Hawaa and David York uh come
+
+## Chapter 7: Origins of the black Cathay (26:51)
+26:51 Mexico Moshi a mess she what his Moses have to do with David why is messy Moshe Mexico right by David
+27:00 are they just the same people because
+27:06 you got a priest king and a priest king let's go
+27:12 India superior Cathay China China China
+27:19 tangu it's a lot about that tango remember that let's go let's go we just
+27:28 talking about quoi to rise Khun Cara
+27:48 Cafe is Qatar Qatar is cat tail cat a or
+27:59 car tau is cat eye is Cafe is Pure Land
+28:06 is Cole a loose is the land of Prester John 1530 British Museum
+28:15 you dig on India's superior this is the
+28:22 superior India where it's all happening at let's go because this map maker has a Sign in
+28:34 place president John not very far from Mexico Messi motion God
+28:57 Angela David the six Auslan of Babylon and Georgia son of Raja Raja the second
+29:06 jet arrived I mean we're just talking to
+29:13 12th century who's Raja - Raja Chola
+29:20 generai Oh
+29:25 Prester John Preston - did a black man
+29:38 discover the fountain to you
+29:59 did a black man a car a car it means Black Rock with me let's go
+30:14 Cara guitar cat a black cat a a land of
+30:23 a pure land of copper color cons who had migrated to Central Asia from their
+30:31 previous home in North China China where
+30:39 they going because this will be Asia this will be India you get it it's just
+30:46 talking right here let's go did a black man discover the fount of you I'm just
+30:56 talking about this black priest king everybody know here brother I'll press the one press to Joe
+31:06 Emperor Dennis I was seen eum's Ethiopia
+31:10 which one which one we do surfing away
+31:19 baby - surfing loud car black black man
+31:29 Thai who had recently migrated from North China come because China is Cana
+31:39 the CH is not sure it's cut Cana so you can talk about the Kinze Oh
+31:47 [Music]
+31:48 now when you dig on the cans dynasty you're talking about the kingdom in domination it's one branch remained
+31:56 under the can what does the can have to do with the K Knights or the wrecker bikes
+32:03 remember that Prestage Andhra so this was the mixed multitude that was rocking with mache or David
+32:12 right whale or Jethro would be a kid night not a Midianite like they say he's a canine so this is Jethro's group just
+32:21 as Moses his father-in-law's group the Kenites and they're also connected with the wrecker bikes those were the ones
+32:29 that were too pure to drink wine you know I mean so what to say about Cara
+32:35 kata-kata guitar the Cara or black cat I
+32:45 wore a branch of the kittens captain's cafe who had ruled over North China
+32:53 Katniss cat they sometimes they say cath
+32:57 nice right because when you talk aids on
+33:06 you're talking Russia or the roofs who's ruling Asia who's ruling Russia roofs
+33:13 wisdom is the Conqueror of fortune who's rockin with my mom who's rockin with the town what kind of forever
+33:23 hooman Ida Oh whom Onaga oh who my daughter is rocking with the town who
+33:31 are the Russians roofs Mongols are the Russians Mongol means great ones which
+33:38 is talking Cathay right because this is Klan Ross roofs roofs Sign in
+33:44 found in cafe or Katniss so the roofs
+33:53 are found in cafe Katniss Katniss
+34:00 calf day khatai Cara could type Restuccia who are the roots we're just
+
+## Chapter 8: The legal code debate (34:10)
+34:10 talking about the lost tribes of Israel identity David Solomon press to job
+34:18 priest king did a black man discovered the Fountain of Youth
+34:25 I mean everybody's searching for him
+34:42 everybody's looking for press teacher I mean you know I didn't have a title for
+34:53 this I was a surfing the way but it really looks like we are digging on priest-king press teacher we are we're
+35:00 also gonna do a dismount with the sefirot mints whoa - man but this might be this might be a PJ had by the end of the day I didn't mean for it to be but
+35:09 uh seems like a while why he's bringing us right all right back home Prester cha
+35:19 America
+35:30 Karl Katoch cafe let's go
+35:37 so the car or the black guitar branch of
+35:43 guitars who ruled it over North China where's North China
+35:53 this is Lahaina what's north China cat a
+35:57 cat I cath miss what kind of forever
+36:09 Prestidge on the land of Prester John
+36:13 north of China uh-oh branch of the king
+36:27 look look look look go it is from the name of these people that could tie the
+36:34 name of which Marco Polo gave China Marco Polo gave his name to China so you
+36:42 know this is play play then they took that name and called it another place on
+36:50 the other side of the world when in reality Marco Polo's right over here in
+36:57 the land of Prester John did a brother
+37:04 discover the Fountain of Youth you're
+37:15 looking in Africa everywhere in that Asia until they get all over you way
+37:22 over here to India superior Ethiopia which one everybody's digging
+37:33 on the ladder there's this King David drop to hearing these David's before Genghis Khan took the title David one
+37:43 Magi who said who was said to be black making him the Ethiopia's King ninth
+37:51 great-grandfather something like that so they're trying to trace ancestry to this black man I mean it's a no play play
+38:01 they know presage on is a brother so when you see a map like this this guy to wake you up my Naga
+38:09 this guy to wake you up cuz this whole land is named I for a black man or a car
+38:16 a car a car karma means black right a
+38:26 car okay tie and that's the name are Sign in
+38:36 Coppola gave to China cafe is derived
+38:41 cafe is cut I let's go who's Daniel Quan
+38:50 who's Daniel Kwame
+39:00 Wow who's Daniel quoi now he's having
+39:11 this beef for his bro
+39:13 Anna over some particulars you got the
+39:30 link so he could really dig on so daniel
+39:38 favored a rigorous interpretation of the Torah so he they're saying Daniel was keeping it tighter than enough in a
+39:47 sense and I was there discrepancy was who was keeping the Tanakh better it wasn't about the town move because both
+39:55 of them are carrots encouraged by definition don't rock with the town move so when you're looking at a knob-end
+40:03 David
+40:17 [Music]
+40:27 a century sage right founder of the anti
+40:37 nights full of these lengths is exactly PT calm then you know regarded by the
+40:44 car rights right Cara cafe Cara black a tenth century quarry account related by
+40:53 Al Perkis on II remember the cook assignees Becky
+41:06 remember this Carcassonne E which is we're gonna get into the this is how they spell it as well
+41:13 Kirkus Adi I let's go
+41:23 [Music]
+41:28 Kirkus ani so a 10th century car yet account related by i'll Carcassonne II
+41:35 or Jacob places his appearance between 754 and 775 so they're saying he wrote
+41:44 the code in 770 he wrote this sephirah hokhmah duo and 770 the report states
+41:51 that anon was the first to bring to light a great deal of the truth about
+41:58 the scriptural ordinances he was learned of the lore of the rabid Knights or the the priests the priesthood they tried
+42:08 their utmost to assassinate him man but the almighty prevented them from doing
+42:14 so so he was protected by the Creator he just had an internal beef with his bro
+42:22 Daniel as to how rigorously to keep certain aspects of the Tanakh the Torah
+42:30 specifically and they definitely were against you know I'm saying the towel move and they will definitely be against
+42:39 some new testament situation for shellfish oh because all this is just happening there's no room for none of
+42:46 that lying [ __ ] that the New Testaments talking about when this is just happening in the 12th century 13th century because an on wrote the code
+42:54 just like Moses mama need is alright
+
+## Chapter 9: Moses Maimonides and Anan Ben David (43:02)
+43:02 [Music]
+43:04 Moses my mine so there's a lot around Sign in
+43:15 these particular books and it's not just to suffer harm its whoa it's many books that this David Anan Ben David who is
+43:24 Moses mama needed his son of I'm Rob or my mind I put it all together now I mean
+43:33 we're you know inching you know steps closer to seeing was really popping this mission of touring review of the Torah
+43:40 was conceived an all-inclusive how likho compendium this is from my Jewish learning calm
+43:49 Moses mama need is right ranks among the greatest most innovative Jewish legal texts of all time but what about Allah
+43:56 Ben David because they're saying the same thing about him and they're writing the same exact book Moses Ben my mind right
+44:05 also known as Rambam don't just sound like I'm Ron Moses in the Bible right is
+44:12 son of Imran this is rambha come on man
+44:30 [Music]
+44:31 the Mishna tour is introduced by several hobbits well book of Commandments and this is what we've been digging on we
+44:40 are gonna come with the part four we just focus on this or exclusively you
+44:47 know but it's the sefar hamed's whoa look a Commandments right breaking down
+44:54 the Ten Commandments or nine spiral into 613 and we said did Moses come down from
+45:02 that mountain was just ten or nine you mean or did he come down with 613
+45:08 specific that they sort of you know push together very vaguely into what they
+45:15 call two in Commandments today yet 248 positive in 600 365 negative making 613
+45:24 now this has a new translation of Rambam who is moses definitive work now this
+45:33 moses my mind follow me now again this
+45:40 moses my mind it's said to be writing
+45:47 this this Torah book of Commandments not whether he's revising it they're saying he's revising it but maybe they're just
+45:54 hiding the fact that it's really going down right here his mom Anita is just most che but he's writing a set for hime it's whoa right
+46:02 this is all happening we're in the 12th
+46:10 century early 13th century but the book is really being ridden around eleven sixty eight so this is twelve century
+46:18 1168 is when the book is written according to this Moses my mind
+46:28 rights to Safra hamed's whoa which mama need is actually roped some earlier some years earlier mama need is
+46:37 enumerated the traditional 613 laws and it's wool of the Torah suffer harm is
+46:44 whoa right let's go back to a non
+46:50 mundane and I've been David I ruler of
+46:58 the Anna Knights the car you right head of the Jews he's an exile arc during
+47:05 Babylonian exile now we got a lot of evidence pushing this Babylonian exile
+47:12 situation into the 12th century 13th century even Anatoly Fomenko is pushing
+47:19 it right there so hey that means this an island David is really rocking in the
+47:26 12th century and he wrote the same code in 770 and nine wrote the definitive code of his order that set for Hammad's Sign in
+47:35 well book of precepts so he wrote the
+47:40 sefirot much well in 770 did we find a
+47:54 glitch in the matrix people because who else wrote the code Safra hamed's whoa
+48:04 mama neat is actually wrote some here's earthy and he's popping off we
+48:16 so how can Moses write the code 400 years after a knob-end David wrote the
+48:26 code see these are interesting questions
+48:33 to ask and that's all we do in drive nation is not have all the right answers but ask the right questions we do our
+48:41 best to ask the right questions now let's go back to Daniel now that we can
+48:47 see the Phantoms and duplications you'll set the real bill bringing that out man doing an excellent job excellent work
+48:55 I'll praise a while for the bro so a knob-end David and his bro Daniel we're
+49:03 having an issue over what Daniel favored a rigorous interpretation of this Torah
+49:12 the following decisions of his have been preserved it is forbidden to do any work
+49:19 whatever on the Sabbath even to clean their hands with that with powder or to have any work done on the Sabbath
+49:26 Vietnam Jew weather crew choose gratuitously or for wages or other any other conversation the burning of lights
+49:34 is forbidden not only on Friday evenings but also on the events of the festivals into this the description in Levi or
+49:43 Leviticus against that's 23 verse 40 of the trees which according to Daniel were
+49:52 used to erect the saqqaq the phrase Perez hard are the fruit of goodly trees is more definitive definitively or
+50:01 definitely explaining I Capote tamarine branches of Palms upon being distinguished for its beauty
+
+## Chapter 10: Daniel's role in the legal code (50:22)
+50:22 there is undeniable evidence which is talking about
+50:27 whoa whoa whoa whoa whoa whoa whoa I pay
+50:38 attention cuz we just said a knob-end David wrote the code right we've been digging this get parts one through three of the several how much water we're
+50:47 gonna keep it going we're gonna try to get all of them man it's gonna take some time but steady water all right so who
+50:55 wrote this separate how much would they say Rambam right Rambam romba all right
+51:08 he said he was 33 so that's 33 plus 11 35 1168 did Moses
+51:15 Rambam write the code in 1168 the set
+51:24 for high meets world with Commandments 613 is this what Moshe wrote romba or is
+51:35 this with an on Ben David room small man
+51:46 or is another suspect that just popped
+51:51 up in real time if Daniel if this is Daniel which is looking like more and
+52:00 more and this might solidify right here because he's he's also one of the most
+52:07 prominent early scholars a non man David is the most prominent right now Daniel
+52:14 is the most prominent and then Moe che Moses mom Anita is is the most prominent
+52:26 ranks among the greatest and most innovative Jewish legal texts of all time right this is the mission of Torah Sign in
+52:33 a towering figure the most prominent a
+52:40 towering figure some Oh shame in my Ma's the most prominent he's a towering figure and I've been David's the most
+52:49 prominent Daniels the most prominent now
+52:57 watch this who's the third suspect of who wrote the several hundreds would
+53:05 Daniel wrote several works in the Hebrew language all of which have been lost
+53:15 [ __ ] lost it's the only one that got
+53:19 right right he [ __ ] lost so all of
+53:28 Daniel King David's second son son of David all of his works except for a few
+53:37 quotations and fragments have been lost just like the works of my mind I'm wrong
+53:46 Rambam an odd an odd Rambam AMRAAM my
+53:56 mind how many times i gonna play with who wrote the code David an odd Daniel
+54:07 or Moses who wrote the code who wrote
+54:15 the code and are they all just wanting the same or a very tight connection tighter than
+54:24 tight like brothers a Brotherhood or the same Daniel wrote several works and
+54:32 Hebrew there's undeniable evidence that he compiled a legal code Oh
+54:41 the sefirot mitts whoa book of Commandments I'm out of here people whoa
+54:50 I didn't see this coming I didn't see this Cup I didn't see Daniel being a new suspect this is the
+54:58 press a giant investigation first I didn't know what I was you know really dropping on I was just had some time to
+55:07 drop some drop and it became the president John investigation this has morphed in front of your very eyes and
+55:14 depressed John number 50 and that's how I wanted to pop off Prestage on number
+55:20 50 and don't trip cuz we're gonna go to presage on number 64 the homey nip
+55:27 resting power to Nipsey Hussle the great neighborhood knit we're gonna go to presage on 60 could we do it for the
+55:35 street we do it for the prisoners behind the wall we do it for the real ones from playing the play so a high man y'all
+55:44 y'all seen the metamorphosis of Prester John 50 right before your eyes cuz I promise you I didn't intend for it to be
+55:52 if I did I probably wouldn't have done it now cuz I would have thought I don't got time for that right now I don't have
+55:59 time to dig like I wanna do but you know what a wild made us dig like we want to do this is Hawass you know presage on 50
+56:08 this is dedicated to Hawaa hawaai she bought shallow harm to the tribe she's a but tire
+56:17 all praise our you know magnificent patient loving created that is patient
+56:24 with his children at all times patient with his children at all times fighting for his children
+
+## Chapter 11: Historical analysis of sects (56:31)
+56:31 press a job 50 let go who wrote the code
+56:35 who wrote the code who wrote the code it
+56:44 looked like Daniel wrote the code this is undeniable evidence that he
+56:50 compiled a legal code the Sepher ha
+56:55 Mitch whoa I'm surfing away so you see Sign in
+57:15 how they hide our history gonna act like a rabbi this Aaron Ben Elijah these you're talking about the real people they just got their names you know kind
+57:23 of kind of funky kind of funky all right
+57:37 so Daniel also wrote the sephirah hokhmah swirl book of Commandments and a work on the rights of an air intense the
+57:46 latter against which saadia director is Paula Mick so when they say that all
+57:53 these other codes were written by Moses mom Anita is right when they say that
+58:02 and I say Moses wrote this code Moses rambha wrote the Zephyr homage
+58:11 swell right and these are all these books that are also attributed to Moses
+58:25 the book of Judges the book of civil laws acquisitions damages purity sacrifices I mean utterances holding
+58:32 this book of women family law so moses wrote a lot man or Daniel wrote a lot
+58:40 man remember they say Daniel stuff was lost is it just found but under a different name title place time remember the three
+58:50 major chronological time [ __ ] are these all the works of daniel or or are we
+59:00 just talking to now and i'm ben david
+59:06 who also wrote the sefirot miss work
+59:11 book of precepts man Daniel wrote the
+59:19 code to suffer harm it's whoa book of Commandments my checker he also wrote
+59:29 commentaries on the pen to talk to Joshua and to judges we're just talking
+59:38 about a book of Judges the sufferer shall fatigue uh-oh
+59:47 Daniels books are popping up cuz Daniel also wrote what they call common terms I
+59:56 said eyes the translation did he write judges all right they were not running
+1:00:03 commentaries but explanations to certain passages and contain also digressions
+1:00:08 alright so remember you got two surnames
+1:00:17 he's shown by his two surnames the latter which is found in Kirk asani
+1:00:24 and then we also got that this Kirk asani had mentioned you know something to do with it so let's let's go to this Kirk assignee
+1:00:33 pull up the lane you're just talking Jacob now a carry it dogmatist so he's a
+1:00:45 carry dodged a hijack I know das too [ __ ] high right now he's a also prominent person right he he's a
+1:00:54 carrier exit exit exit who flourished in
+1:01:03 the first half of the 10th century 900 was a native of Kirk hacia his ekwa a
+1:01:14 quarter Sami the circus Circassian and
+1:01:21 what sounds like circumcision room which at the time probably still fell under kazar Overlord [ __ ] remember the black
+1:01:29 kazar in sorry just talking Constantinople Azaria muzaka most sock back to Moses let's go
+1:01:43 937 kurkistan he wrote in Arabic word to us on the Jewish precepts oh he made it he may have written it in Arabic but he
+1:01:51 wrote it about the Hebrew commandment so this is another Hebrew even other kind of time into Arabic I under the title
+1:02:02 kitab on war known in hebrew this set for high me or all me or raw high so we Sign in
+1:02:11 got another suffered written by jacob with the subtitle kitab I'm sorry suffer
+1:02:17 mince whoa Oh another sufferer miss whoa
+1:02:24 shaken in the commentary entitled Oliver ha ha deke suffer I did not on these
+1:02:32 those portions of Torah which do not deal with the laws interest interesting
+1:02:40 huh have y'all ever heard of Jacob
+1:02:43 Carcassonne II the first of her
+1:02:54 Cassini's magnum opus is the most important which not only provides valuable information concerning the
+1:03:01 development of cara cara katha the throws light on also on many questions
+1:03:08 in rabbinic judaism it compromises or comprises three excuse me thirteen treaties each divided into
+1:03:18 chapters and the first four treaties from an introduction to the whole work in the first treatise of
+1:03:25 eighteen chapters Carcassonne ii gives a comprehensive survey of the development of hebrew movement so hard eyes to
+1:03:34 hijack the material for which he drew not only from the works of his predecessors devi
+1:03:42 whom he mentions but also from his personal appearances in the learned circles in which he moved the
+1:03:51 enumeration of the sex is giving in chronological order beginning with the
+1:03:58 Samaritans in concluding with the sect founded by Daniel so Daniel got his own group anon got his
+1:04:07 own group mom Anita has got his own group right is it all the same or is it just the same family of David's
+1:04:16 same family of Davis at least furgus ani declares Rapa Knights the
+1:04:25 rabbit Knights to be a Jewish sect of Jeroboam remember King Jeroboam let's go
+1:04:34 although he did not make its appearance until the time of the Second Temple in opposition to them is that doc said oak
+1:04:43 a disciple of and T genus of Sarko and found in his own SEC revealed part of
+1:04:51 the troops on religious subjects while an on Ben David disclosed the whole Oh
+1:04:59 so he gave part the part of the truth and now was giving all the try this is why you never hear of an on or the car
+1:05:06 it's but now you know what he's talking car a could tie black cat thing
+1:05:15 I mean wow it truly is moving water around here
+1:05:24 truly is moving water around and I why
+1:05:36 yeah yeah okay okay okay at cafe car
+1:06:00 black and go get on these cans we're
+1:06:07 gonna get back on his cans so you got
+1:06:17 this sect of jeroboam or this group over
+1:06:21 here all right and you got this in
+1:06:29 opposition to them the doc revealed part of the truth Wow a knob-end David this close to home
+1:06:38 so so doc was giving part of the truth and I was giving the whole according today however in spite of Kirk assignees
+1:06:47 admiration for a nun so both Daniel was admiring a nun at one time Kirkus Annie was admiring the nun
+1:06:55 so now I must have been you know pretty admirable you know I mean however they changed whatever views they got in Sign in their own sex
+1:07:05 he often disagree with him an explanation of certain precepts I so they both had their own explanation I
+1:07:13 check this right here let's talk about Christianity because some of our brothers and sisters today are still
+
+## Chapter 12: Religious identity and critiques (1:07:21)
+1:07:21 practicing Christianity in the deepest way deeper than deep because once you are in indigenous Hebrew mentality and
+1:07:29 you're still connected to this you know HaMashiach you're Howard Shia situation you're you're in deeper than a Christian
+1:07:36 at this point because you've paved your own path to hijack yourself you've tied
+1:07:44 in and synchronized the poo sandwich of something that was symbolic of you
+1:07:51 reflecting you and you tied it into Genesis and you tied it into all over
+1:07:59 the place so that you can find Christ all over the place and all you did was hijack left and right from your mama
+1:08:06 from your ABBA so now we're venerating and idolizing on your how a shy a son instead of the
+1:08:15 actual messenger who's the messenger who's the anointed king if you're not
+1:08:26 not gonna find a land named Jesus but you might find the land of Prester John priest-king wongkom
+1:08:39 you might find a superior land that you are the Khan and that you connect to in
+1:08:45 reality and these ancestors will return not Jesus your ancestors your ancestors
+1:08:55 let's go but what happened let's clarify it for
+1:09:03 the brothers and sisters that still in Christianity Kirkus Ani includes Christianity among the Jewish sects in the third treatise
+1:09:12 he says that the religion of the now he got it right yeah man look at this [ __ ] [ __ ] Christians that's a
+1:09:22 keeper right dude as practice at present has nothing in common with the [ __ ]
+1:09:29 teachings of East Zeus so let's let's stop bullshitting for a second so he's
+1:09:38 saying that there's of course there's major differences in how they rolled out Christianity all right but let's even
+1:09:45 look further at this there's Kirk asani this jacob was saying that the christian
+1:09:53 religion has nothing in common with the teachings of jesus right with what it's supposed to be talked right what's
+1:10:02 supposed to come out of his mouth you know i'm saying and and you know being all about to his relax because the christian the christians took it a step
+1:10:10 further and they don't even give him [ __ ] christians don't care about israelites they say they're the new is realized they're spiritually israel you
+1:10:18 know i mean screw all that even though in revelations it says that the jerusalem will fall like a bride prepare
+1:10:26 for her groom there'll be 12 gates for the twelve tribes but if you ask the modern Christian but what about the
+1:10:32 Israelites they're like okay I don't what do you mean the State of Israel now I'm I'm saying you are the tribes of
+1:10:41 Israel that's going through the 12 gates and if there's 12 gates that means it's important that means that they're gonna come back
+1:10:49 and these tribes are gonna be redeemed now that's not taught in Christianity and that's not even the teachings of this isus but we're really talking
+1:10:58 Joshua aren't we and what we're really saying here is that this Christianity
+1:11:06 has nothing in common with Joshua isus is the reflection of Joshua there's - Sign in
+1:11:14 Joshua was right there's only one kid to call - and one real Joshua and the
+1:11:21 teachings of this [ __ ] [ __ ] Christianity has nothing in common with the real Joshua and definitely nothing
+1:11:31 in common with [ __ ] Jesus according to Kirk asani
+1:11:39 the Christianity of his day originated with Paul the Apostle and loved to tie
+1:11:46 battle because it's a simple question what does Paul with this Paul let's go
+1:11:55 this dude is for the dismount pressure John pity we popping off we will do 51 we'll come
+1:12:05 back with some giveaways for 51 you know I mean cuz I didn't know this was coming up so this caught me off guard so we're gonna do our giveaways maybe maybe do
+1:12:13 like a live you know Live premiere something like that of 51 and I mean maybe we're doing premiere this one
+1:12:20 maybe we'll do a premiere of this yeah hi so if you're watching this this might be on the premiere man but here let's
+1:12:27 come I appreciate y'all man much uh-huh to get the presage on 50 is you know
+1:12:36 truly Baruch a means that we've had dedication through many years you know I mean and we did it together and we had an investigation that we can tell
+1:12:43 anybody and go get that playlist you know I mean we got to play this right on four three two drop calm so if you ever just want the playlist or you know we
+1:12:50 made a playlist on YouTube you can check it out but anytime you want to just fall back and just get it over and over again man and just surf the wave one through
+1:12:58 fifty man 1 through 60 man you know we got that for you so this is a basically our Signature Series cuz presage on
+1:13:07 combines everything combines the orientation of a while you know I mean it combines you know the search for
+1:13:15 David Hosea three and five man search search
+1:13:18 for dahui Hosea three and five I mean
+1:13:41 Prestidge on priest-kings looking for this black man right looking
+1:13:49 for this black man this could tie this call right it's Corey it so we're talking nine Ben
+1:13:59 David you know it's the picture I want
+1:14:03 you to remember we talked presage ah this is the picture I mean this gives
+1:14:12 you an idea of what we're talking about when we talk Kathy we're talking Kath
+1:14:18 miss which means we're talking you the
+1:14:24 priests the Knights and when we search for presage on we take it back to Joshua
+1:14:31 which is Hosea Joshua is Hosea
+
+## Chapter 13: Prophecy and immortality (1:14:49)
+1:14:49 let's get it out to see SB Hosea 3 verse
+1:15:00 4 for the Israelites must live many days without king or Prince so without your priesthood without your come without
+1:15:07 your priest king without sacrifice sacred pillar without f5 or household items afterward the people of Israel
+1:15:16 will return why welcome back and seek
+1:15:21 Allah and David their King when
+1:15:30 afterward when in the last days what Sign in
+1:15:38 days the last days this is a prophecy my not your in the last days of this
+1:15:44 particular float we in the doorway we still popping off and we are beginning
+1:15:53 to return and seek which means to investigate right so we are in a Presta
+1:16:00 john number 50 investigation seeking
+1:16:04 Hawaa and david asking questions like
+1:16:24 did a black man help rest a while King David did he discover the Fountain of
+1:16:32 Youth and does that mean he's immortal so when yours now seeking him in the last days David in the last days you're
+1:16:42 seeking a con that is immortal with the
+1:16:47 Fountain of Youth get all this truck
+1:16:56 whoever drinks of his water three times having without having eaten will have no illness for thirty years and when he has
+1:17:04 drunk of it he will feel as if he has the finest meats and spices for it is full of Huaraz grace a person who bathes
+1:17:13 in this fountain whether he be of a hundred or a thousand years will regain
+1:17:21 the age of 32 how many baths did you take priest king
+1:17:31 press 2 John King David know that we were born and blessed in the womb of our
+1:17:41 mama five hundred and sixty-two years
+1:17:45 ago this letter is written 1165 people
+1:17:56 so you're gonna have to go back five hundred and sixty two years from 1165 to
+1:18:02 know when an on ben david or this david cuz this is the anon ben david right so
+1:18:09 his dad david or his granddad or grant great-great Grandpop's or whichever
+1:18:15 Roger - Roger you want to talk about - no this estimated date of this arrival
+1:18:26 you're gonna have to get to track when you talk about press to talk no we're just talking about more
+1:18:36 recently 1,200 in other words Oh
+1:18:46 since we have bathed in the fountains six times so they took six baths in other words President John was letting readers know that by the miracle of the
+1:18:54 Fountain of Youth he was 562 years old and going strong as a result of this interpolation building on the Fountain of Youth Herodotus has
+1:19:02 identified Ethiopia 1,500 years before Europe's difficulty in making contact with President John Dan was of no moment
+1:19:11 Silverberg agrees for he was immortal oh my goodness for the his realize we live
+1:19:22 many days without a king and Prince and without a priest King Kai afterwards the children of Israel will return
+1:19:31 see--koala their power and David why in the last
+1:19:37 days are you seeking David because David
+1:19:46 is he mortal he was five hundred and
+1:19:54 sixty-two years and going strong that means he wasn't dying off that means genghis khan never killed him he's
+1:20:04 coming back question John
+1:20:11 [Music] Sign in
+1:20:16 Prestidge on black black guitar at ika
+1:20:43 who wrote the code now according to Jacob Kirk assigning the christianity of
+1:20:51 his day originated with paul who ascribe divinity to jesus uh-oh so now we got your hotshot has all
+1:20:59 this divinity he's mentioned all throughout he's the image in Genesis you know 1:26 you know I mean he's all this
+1:21:08 stuff but Paul gave me the drop that's why you love Paul so much even Paul say
+1:21:15 he's a Benjamin right now I love to tie battle who has much drop we gonna get
+1:21:23 you on this Paul the Apostle have anything to do with Marco Paul Marco
+1:21:32 Polo
+1:21:33 oh yeah like how they do that you know
+1:21:55 they put some famous people so that you got a research even more
+1:22:15 Marco Polo is Marco Paul she dropped some specific dress I can't
+1:22:25 wait to dig on the drop that she drive
+1:22:32 man it was breaking it all the way down he showed the routes of Marco Paul or polo
+1:22:40 oh just surfing the way yeah we just
+1:22:53 talked about Marco Polo or Paul bodybag
+1:23:00 didn't know I mean body bag daniel body bag for the illusion cuz
+1:23:11 when we talk polo were just talking paul marco polo's kingdoms were placed close at hand
+1:23:17 he plays president john not very far from mexico Marco Paul right Paul was
+1:23:25 exploring right Marco Polo was exploring right huh
+
+## Chapter 14: Power, politics, and the Vatican (1:23:32)
+1:23:32 ty battle got to drop our sisters are aquas got to try for real this is
+1:23:38 driving nation Marco Polo or the Apostle Paul you're just talking Genghis Khan
+1:23:48 right you're just talking in the Vatican you're just talking to Vatican which is also by - Chi Chi now that we can over
+1:23:56 stand when we talk Paul we're talking polo you're talking Genghis Khan when you
+1:24:06 talk daddy kind you're talking bad to
+1:24:09 car come on play with me now uh-oh uh-oh
+1:24:32 this was actually pointed out in that thousand dollar book nine hundred and ninety-nine dollars it costs on Amazon and it's the grandson of Genghis Khan
+1:24:41 you know you dig on thirteen Vatican
+1:24:51 reveals secret archives Kangas Khan's grandson demanding a maje from the Pope
+1:24:59 because he was the original Pope well not the original because that's just a priest king right so that's his after
+1:25:07 Genghis Khan stole the comps and presto John came to your land right had a war took the Khan
+1:25:14 now he's pressed to John now he's King David now he's the car and that's when
+1:25:22 the Vatican popped up just surfing away who controls the past
+1:25:34 controls the future put the link Lord of the West back to car look at that Sign in
+1:25:41 brother right there man he went he's the
+1:25:49 became the great kind he was surfing
+1:25:52 through this and was all this again have
+1:26:03 to do with the grand Kanye and Grand
+1:26:04 Canyon surfing the way it is the reason
+1:26:17 for the color of the Vatican back to God yellow or golden so the Vatican is bad
+1:26:24 to come come all these archons and it
+1:26:31 sent the third all these archons man boggles the Khanate great Connie the
+1:26:40 Russian horde lose the roofs who's the
+1:26:43 roof was the roofs was the roofs was the
+1:26:55 Mongol who's the great so this is a war more and more kind on Khan everybody wanted to title everybody wanted the
+1:27:03 land of the car right the good land the India's superior length right and you
+1:27:12 got Marco Polo or Paul who's placing presage on riding near Mexico this is
+1:27:21 Paul connected with this anointed Christianity which is got connected with this Vatican connected with this back to
+1:27:28 Chi now that we can overstay that
+1:27:35 Vatican is back to come and Marco Polo it's just talking about
+1:27:43 Paul I quite tie you got to drive by the
+1:27:49 way did a black man and discover the
+1:27:55 fount of you who wrote the code was it a
+1:28:01 non ben david in the year 7 70 AD
+1:28:09 [Music]
+1:28:10 was it his brother Daniel was it mache
+1:28:17 mama needed seven seventy and I wrote
+1:28:28 the coal sefar hymens whoa oh no Daniel
+1:28:42 Daniel wrote several works in Hebrew they were lost though [ __ ] lost compiled illegal coal to suffer on this
+1:28:50 wall huh no Moses wrote all these books
+1:29:02 or all these Daniels books or all these anions books cuz they seem to all be
+1:29:07 writing the same set for I miss you I
+1:29:16 miss whoa book commands and all these
+1:29:26 other books but all this has to do with the car it's
+1:29:35 in the Qatar and these are all connected with the families and wongkom and was
+1:29:42 Jade Jacob cook Turkish sunny talking about was Jacob talking about he's
+1:29:49 saying that nothing that this Christianity is really backing up with this Joshua is supposed to be kicking
+1:29:59 that Christianity of his day originated with Paul or polo or Vatican or bat-zooka
+1:30:07 or Ganga sky who rolled up on press teacher who ascribe divinity to this Sign in
+1:30:13 zeus and a prophetic inspiration to himself now he's a prophet now Marco Polo's a prophet now gang his kind is
+1:30:22 his God I mean he became God I and then his sons our sons of God so now
+1:30:31 they're the East Seuss's they're the East soup it was Paul or polo that
+1:30:38 denied the necessity of carrying out the 613 commandments so Marco Polo or Paul
+1:30:47 denied the commandments now you got the Vatican batuk on teaching and taught
+1:30:54 that religion consisted in humility and the first Council of Nicaea adopted precepts which did not occur in the law
+1:31:02 Gospels or acts of this [ __ ] [ __ ] the possible got that right man got that
+1:31:08 right and it goes a man so they were against any hijack they were trying to be hijacked free these car it's even
+1:31:17 fighting amongst themselves Daniels and anions they try to get the pure water that's all they wanted was the pure water they all respected each other and like
+1:31:25 they were killing each other none they were just trying to get that water that pure water
+1:31:35 [Music]
+1:31:38 and that's that Kirk assignee drop so
+1:31:45 that's that Jacob dropped his Daniel drop and they say Kirk assign he also wrote amazing amazing documents to oh
+1:31:56 now the tradition persist in the sefirot
+1:31:59 Kabbalah of Abraham died ooh uh-oh David
+1:32:09 Mann see how much we got to dig know which adds that an odd was descended
+1:32:16 from the Davidic line so he's a David but as he showed heretical tendencies he
+1:32:24 was not named exile are a more detailed version of the story is quoted by the
+1:32:31 12th century car yet Elijah who ascribes into the time century rabbin eyes in
+1:32:40 this version 2.x alert was given to an odd younger brother see how they had issues who was gonna be the leader who's
+1:32:49 gonna be the axle art during this Babylonian Babylonian captivity or this
+1:32:55 gang is kind captivity an on their upon dry lead a group of sectarians who set
+1:33:03 him up as their own eggs lard this led to his arrest he was sentenced to death for defying mer they're trying
+1:33:10 to assassinate him for to find the khalif's confirmation of his brother now listen up man this is the issue and
+1:33:19 ain't that and now I want to shine on him all right let's get this for the dismount
+
+## Chapter 15: The story of Daniel and his brothers (1:33:25)
+1:33:25 he's get his foot it is now and it's getting skidded so here's the
+1:33:36 story it ain't it ain't that and I wanted to shine on him right it's that his younger brother was set up by the who the Khalif now this is
+1:33:44 Babylonian exile art so this Khalif must be one of the Sultan's or you know I
+1:33:52 mean rulers in of Babylon whose you know I'm saying oppressing Israel right so this is an oppression this is an
+1:34:00 invasion this is a Babylonian captivity the Khalif could be one of Genghis
+1:34:06 Khan's people right so this Khalif is
+1:34:12 now appointing he's appointing a Naja younger brother instead of a nod the Sign in
+1:34:19 only reason why nine wasn't named XLR and his younger brother was named XLR it's because this Khalif wanted to
+1:34:28 confirm the khalif's confirmation so it wasn't pure water and that's why they
+1:34:35 said we're gonna do it ourselves we're gonna you know say make sure you got your office ourselves we're gonna get
+1:34:42 you your spot ourselves so the XLR was given to an odd younger brother by who
+1:34:50 the Khaliq right so it wasn't by the Hebrews so the Hebrews had to rally and put their own XLR Cup because in
+1:34:58 captivity they would put an extra-large over you from your family though so why
+1:35:07 I mean how does this add up with this Daniel situation you're all right it's for the dismounted man is this one be
+1:35:16 the greatest discipline of all time I mean for real we're talking Daniel his attitude to Anand and David is yada yada
+1:35:24 and if Daniels the second son of David and another son of David and the Khalif
+1:35:32 which is probably never connects are follow my follow the flow is it Nebuchadnezzar I remember in that story
+1:35:40 when he when when he rolls Daniel up when he raised Daniel
+1:35:54 it's getting man this is beautiful for this man why
+1:36:08 [Music]
+1:36:27 [Music]
+1:36:43 [Music]
+1:37:08 [Music]
+1:37:13 so we got Daniel you know starting to overstay and Daniel chapter 9 verse 27
+1:37:22 he shall make a firm covenant with many for a week and for a half a week he shall cause the sacrifice and offering
+1:37:30 two seats all right so let's go all
+1:37:41 right now you got Cyrus king of Persia a war was revealed unto Daniel whose name
+1:37:48 was Bell tent Bell test huzzah and the word was true even a great warfare and he gave heed to the
+1:37:56 word and yet understanding of the vision
+1:38:03 know what I want to get it back right
+1:38:18 before they even talk to Cyrus talk let's go back to Nebuchadnezzar
+1:38:24 Nebuchadnezzar named him bell chessy
+1:38:31 belteshazzar all belteshazzar mastered
+1:38:34 in musicians so yeah he saw this dream
+1:38:44 he was afraid there we go
+1:38:56 belteshazzar let not the dream or the interpretation of fright be belteshazzar answered and he said my lord the dream
+1:39:02 be to them that 8d so he told him to dream first 25 and it came upon King
+1:39:10 Nebuchadnezzar at the end of 12 months he was walking upon the Royal Palace of Babylon the King spoke and said it's not this great Babylon which I have built
+1:39:18 for a royal dwelling place I'll keep thinking about the Khan dynasty but the high Jackson I'm saying think about Genghis and Batou as we you know read
+1:39:27 this ok Nebuchadnezzar are to be it has spoken the Kingdom is departing from thee by verse 30 the same hour was theSign in
+1:39:36 thing fulfilled upon Nebuchadnezzar and he was driven from man and he did eat grass and oxen so he went through this
+1:39:42 transformation right then he finally blessed the most high at the same time I
+1:39:52 understand and return it to me and for the glory that came in my majesty and my splendid returning to me now high and
+1:40:01 Nebuchadnezzar I praise and extol and honor the king of heaven so now now he's getting it right now he's getting it
+1:40:07 it's girls girls go for the dismount
+1:40:20 bell Belshazzar the king he made a great feast to a thousand of his lords and drank wine before the thousand beltasar
+1:40:29 while he tastes the wine commanded to bring the golden and silver vessels which nebuchadnezzar his father had made
+1:40:37 out of the temple which was in jerusalem
+1:40:46 let's go then was Daniel brought and before the king the King spoke and said to Daniel aren't out Daniel who was the children of the captivity of Judah right
+1:40:55 so we're talking about Daniel during
+1:40:58 captivity during captive
+1:41:17 talking to cards and trying to dodge all
+1:41:23 these hijacks like an on Benjamin got
+1:41:32 Ishmael Daniel forbade the eating of those animals used for sacrifice so he's just trying to keep it to the cold why
+1:41:40 cuz remember he's one of the four
+1:41:42 senators man right we're talking killya
+1:41:59 bright kill II have also known as Daniel
+1:42:05 the second son of David king of Israel
+1:42:10 David Killian second son of se second
+1:42:15 son of David unlike his haha yeah man
+1:42:24 yeah man yeah man this is a dismount we'd be talking about unlike the other
+1:42:34 of David's three elder sons so you got Daniel you got his older sons right you
+1:42:42 got ad Donnie John Absalom right you also got Solomon right you got Amnon
+1:42:58 which has got to do with a knife with
+1:43:06 this am how to do with an eye who were important
+1:43:16 characters in second Samuel Killian is the only one named in the list of David's sons and no further mention of
+1:43:23 him is made they are hiding Daniel even though there's a book of Daniel it doesn't mention that he's the second son
+1:43:30 of David king of Israel and that's very important which means they're hiding something no further mention is made of
+1:43:38 him though being the second son killya was not a contender for the throne of Israel even after the death of the
+1:43:47 firstborn I'm not or a nine who so
+1:43:58 they're all writing the code right in their own way an odd been David or am
+1:44:04 nine huh who's writing the code in 770 wrote the definitive code of his order
+1:44:12 all right em9 or Ana one letter rule
+1:44:21 let's go he may have died before his Sign in
+1:44:27 father did Daniel died before David well I guess the real question is did a black
+1:44:37 man discovered a founder you cuz anybody would die before David when he's 562
+1:44:47 years and going strong for he for he was
+1:44:55 immortal
+1:45:07 anybody would die before david for easy mortal hosea 3 and 5 for the israelites
+1:45:17 will return Sika wah and David for he is immortal in the last days for he is
+1:45:25 immortal now David sons now remember all them are immortal in
+1:45:34 that sense because David or Daniel the second son of David
+1:45:42 later rabbinic traditions named him as one of the four ancient Israelites who
+1:45:49 died without sin he is a sinless man so
+1:45:57 this is why he's trying to keep it to the cold this is why he's fighting an odd or his brothers about the cold
+1:46:05 Benjamin is also sticking to the code yes shy David's father so David comes from this cold his dad is
+1:46:13 a sinless man his son is sinless his sons are righteous even if they're not
+1:46:19 perfect the righteous in Emraan and Rama is the father of Moses Moses who my mom
+1:46:29 I'm ROM or rambha we just talking Moses
+1:46:36 romba who also wrote the same code
+1:46:42 around the suffer harm is what Sam colt
+1:46:50 is Dan
+1:46:57 [Music]
+1:47:00 Daniel wrote several works legal code set for helmets what and now we see why he was up against his brother because
+1:47:09 one his brother was put over him by the Khalif now who's the colleague at this
+1:47:18 time we're just talking that began as our gang his counted in and then I mean
+1:47:27 they did Genghis Khan or Nebuchadnezzar I put Daniel over a nine
+1:47:32 probably because Daniel was rocking with the Khalif so he would make sense that
+1:47:41 the Khalif would choose Daniel to be the Exile are in his own way over a knife
+1:47:53 Daniel who was of the children of the captivity Babylonian exile our let's go
+1:48:01 let thy gifts be till I sell so he said man I heard you can interpret and loose
+1:48:09 knots now if thou can read the writing and make known to me the interpretation you shall be clothed with purple man I'm gonna hook you up I don't put gold
+1:48:17 around your neck you shall rule as one of the three kingdoms bodybag Daniel
+1:48:25 Daniel Daniel so he was putting Daniel over him
+1:48:30 over an I was that drop on a nine
+1:48:35 [Music]
+1:48:41 which adds that a nod was descended from David but he showed theoretical
+1:48:47 tendencies he was not named ads alarm an ons younger brother remember Daniel is Sign in
+1:48:56 younger then an odd right Daniel died
+1:49:03 without sin he is of his three elder sons right
+
+## Chapter 16: Dismount and conclusion (1:49:11)
+1:49:11 so Daniel alright son of David dick David has three older sons and a nine or
+1:49:20 Amnon Absalon and a Dodge and I my older sons so let's go back and we start from
+1:49:30 the way for real for you right now man is as though one of the this one add up his wave serves of all time for us man
+1:49:37 and how loud was his super dope I'm so grateful that his presence I'm fifty
+1:49:42 popping off all Iowa in this version the
+1:49:54 XLR or excellent cocked was given to a nuns younger brother or Amnon younger
+1:50:00 brother who Daniel right anand arup on rallied a group of sectarians who set
+1:50:07 him up as their own axel are so you see the story coming out nebuchadnezzar
+1:50:14 appointed daniel he wanted to give Daniel he said you shall rule as one as one of three in the kingdom
+1:50:26 now Daniel surely deserves to be raised up but we're not really over standing that Israel has to choose their XLR and
+1:50:34 it has to be and all along their flow and anon was supposed to I guess get that drop at that time
+1:50:50 and now I was supposed to get the drop so his younger brother instead was giving and they had to rally up so that
+1:50:57 they had their own davidic EXA lock their own leader from israel chosen by israel even though daniel surely you
+1:51:04 know deserve to be raised up from their perspective our man the hijackers anointing you over everybody israel's
+1:51:13 not annoying to you over everybody Genghis Khan is or Nebuchadnezzar re is the shuttle manasa or Vatican or the
+1:51:19 Batou car is annoying to you the invaders are knowing to you not us
+1:51:27 so with it anon do here I lead a group
+1:51:36 he tribe DUP and they set him up as their own as their own XLR this led to
+1:51:46 his arrest by who Genghis Khan today and where Nebuchadnezzar I'll be putting it together he was sentenced to death and
+1:51:54 me when he tried to assassinate him by refusing the Khalif or the hijacks confirmation of his brother his brother
+1:52:03 right so now a nod is being jammed up because his brother David his younger brother right David's three
+1:52:12 older sons as m9 is being raised up by who never kanessa so he's putting
+1:52:21 bouncers are then commanded Belshazzar
+1:52:29 that they clothed Daniel with purple and put a chain of gold around his neck and made proclamation concerning him that he should rule as one of the three in the
+1:52:37 kingdom and that night Belshazzar that child being King was slain and Darius the Medes received the kingdom being
+1:52:45 about threescore and two so he's 37 32 years old so now they changed ruler ships under the Babylonian Kingdom so
+1:52:55 now even though Daniel was raised up he has to now prove it all the way again you know I'm saying but he was raised up
+1:53:01 for a second under Nebuchadnezzar or Belshazzar it was clothed with purple or
+1:53:11 gold around his neck made proclamation concerning him he's gonna rule you
+1:53:17 should rule so he was raised up as a ruler now we've compared and all-praised
+1:53:27 a while put together the storyline on the script with the proper timeline that's really popping off at least but Sign in
+1:53:34 at least Wow it's about shallow why are
+1:53:44 we talking to nine right or am nah let's go at least in 770 which lines up with
+1:53:53 the forbidden histories of America by Daniel low so faintest old Texas remember Solomon the Builder who was
+1:54:02 Solomon the son of David that would make Daniel Solomon's brother this is all happening whether at seven
+1:54:10 hundreds or what are we talking about the same code same exact code again it's popping off
+1:54:19 with mo Shaye sever harm is whoa way over here in the 12th century which
+1:54:28 might push all this Daniel all this Babylonian stuff to the 12th century
+1:54:32 13th century we're talking m9 or Anan
+1:54:43 it means faithful the oldest son of David so he was supposed to be ex lawyer
+1:54:52 he's the oldest son of King David he's
+1:55:02 the oldest son of David although he was heir apparent to David's throne I'm not his best remembered for the rape of his
+1:55:10 half-sister Tamar daughter of David and my car despite the biblical prohibition of sexual relations between half-brothers
+1:55:19 and sisters Amnon had an overwhelming desire for her so is this why I am nine or anon he's
+1:55:29 not mentioned okay let's go back is this
+1:55:39 why he's not mentioned as one of the Israelites ancient Israelites that died
+1:55:45 without sin just like David you know murdered a man to get to that
+1:55:54 Bathsheba's situation and Solomon came out out of that right did Amnon you know
+1:56:04 go to that rape situation and you know whatever the case was and that's why he's not mentioned as a sinless man but
+1:56:11 you know who is Daniel is and who was supposed to get who was supposed to get
+1:56:17 the car well Don is the oldest son right he's supposed to get the car but it was
+1:56:26 given to Daniel by way of this Khalif but you know the creator's always at work just like he raised up Cyrus right
+1:56:34 and the Babylonian captivity so really he went to the right person he went to the sinless man and went today for that
+1:56:42 time period a fellow prisoner identified in another carrier work as the Muslim jurors the theologian founder of the
+1:56:51 Hannah fight school of Muslim jurisprudence advised him to bribe the officials and obtain a hearing before cleve in order to claim that he represented a different faith is
+1:56:59 distinct from that of his brother so they was about to put him to death he's going through trials for his life man
+1:57:08 and this is all really happening that's why we are bringing this out to this Kirk asani none of them survived the ANA night
+1:57:16 steadily decreased in number and were absorbed into the later carry it so this particular group rocking with a Naaman David later had to rock and try but with
+1:57:25 the other carriers under Daniel under Jacob under it was the other one Daniel
+1:57:34 Jacob of course you know he got the wongkom you know me press the John you got the Moses mom Anita's represent his
+1:57:44 car it's you know I mean so these car remember just is referring to these black this blackness this blackness and
+1:57:54 as Daniel being lifted up by Nebuchadnezzar and is that why they had to form their particular Ana night
+1:58:02 situation and you know anoint uh a non secretly his XLR cuz he was the oldest
+1:58:08 son of David car the car I the black ones did a black man discover the
+1:58:18 Fountain of Youth the immortal priest King for he was immortal and could wait a while longer
+1:58:25 to be discovered Prester John was in the most exclusive club of personalities who
+1:58:31 had staying power for centuries not
+1:58:37 years or minutes staying power staying power means what that in the last days
+1:58:45 you're still gonna be searching as you search for your creator you also search for the kind staying
+1:58:55 were looking for him for all so long
+1:59:08 500 years 1145 to 1645 he was immortal
+1:59:16 he had staying power he was 562 years old 500 years
+1:59:25 562 years old who was Prestage on whose
+1:59:37 Prestage on the people of Israel will
+1:59:42 return see Kawara and David who was
+1:59:49 Prestidge on 500 years who wrote the
+1:59:58 code a high for surfing the way for real you seen the metamorphosis of President
+2:00:05 John 50 right in your face ball I didn't see it coming they didn't see coming but it's he should by shot a wild man to
+2:00:14 the whole team Allah Allah enjoy the flow download the app so you surf in the wave all she
+2:00:21 bought it alone not just on YouTube but in real time ain't - I eat the scribe from putting in him rounds dodging a
+2:00:29 hijack and bodybagging the illusion all praise are correct Allah Allah
+--- END OF TRANSCRIPT ---

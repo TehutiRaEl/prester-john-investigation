@@ -2,12 +2,1374 @@ n: 122
 title: Prester John #119 | Noah's Ark in North Carolina, Mt. Ararat PILOT Mountain, Doctrine of Discovery
 video_id: 3SJo_AwNo_g
 url: https://www.youtube.com/watch?v=3SJo_AwNo_g
-duration_seconds: 11105
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 11104 (3:05:04)
+published: 2023-03-31
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 5653
+likes_at_capture: 367
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-12-02 12:16–12:28 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 1318 (verified by count from the saved panel PDF + verified tail read: 1301 from PDF, 17 appended from tail)
+first_segment: 0:01
+last_segment: 3:04:57
+fetched_date: 2026-12-02
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/122_3SJo_AwNo_g.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space. Tail (after the PDF cutoff at 3:02:41) from the live panel read in the same browser run (analysis/tails/122_tail.json), overlap-verified against the PDF.
+- This report carries NO 'First 3 transcript segments:' block: the first segment is PDF-sourced only (the panel print is the source); the last segment was verified against the report's tail block.
+- Report format for this batch: numbered chapter lists ("N. TIME Title", time first), plain-line tail blocks, no separate overlap anchors, no first-3 block; corroboration is from in-range tail segments where the PDF overlaps the tail (>=5 EXACT, or unanimous agreement where the overlap holds fewer than 5 segments -- thin-overlap rule), and from the report tail block + last-segment check where it does not.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button was ignored for this batch per the assignment, so no CC-button reading is established — the "Show transcript" panel is the source of truth.
+- Repairs (3): Variant-H split 29:18/29:26; Variant-A split 2:56:10/2:56:19; staging PARTIAL footer dropped (finalize appends its own END footer).
+- 'Sign in' bleed: 39 segment(s) contain the trailing "Sign in" UI token (page-chrome bleed, same class as the 2709 counted across #001–#119); flagged, NOT bulk-stripped — cleanup pass is ledger item pj-signin-bleed.
+- CHAPTERS: chapter times in the report are Chapters-tab times; this file's times are first-segment-derived (0-6s after the report times, as elsewhere).
+- FIRST-SEGMENT FLAG: the first segment is 0:01 ('on November 7 1953 as the first more being Monroeville'), not 0:00 -- the PDF print governs; the report's ch1 time is 0:00. Recorded, not smoothed over.
+- DURATION: the stub said 11105s; the report player duration is 3:05:04 = 11104s, consistent with the last tail segment at 3:04:57. The report duration governs.
+- TAIL: 13 in-range segments (3:01:03-3:02:41), 13 EXACT, 0 SUBST; 17 tail segments appended after the PDF cutoff at 3:02:41.
+- REPAIRS: 1 Variant-H split (29:18/29:26 -- 'tsB Skip textB1 navigation textB2', textB2 'off we') + 1 Variant-A split (2:56:10/2:56:19).
+
+## Chapter 1: Pilot mountain introduction (0:01)
+0:01 on November 7 1953 as the first more being Monroeville
+0:08 settlers from Pennsylvania made the arduous Trek to their new home dare watch out
+0:16 they were encouraged by a brief sighting made from a little Hill in Virginia we saw the Pilot Mountain in North
+0:25 Carolina and rejoice to think that we would soon see the boundary of North Carolina
+0:33 and set foot in on our deer land oh Pilot Mountain
+0:45 there's something about Pilot Mountain let them know that they can set foot on some deer land
+0:51 it was like a new beginning man and we'll Pilot Mountain
+1:05 1755 fry Jefferson map shows the first depiction of Pilot
+1:14 Mountain and the sorrow Town range
+1:21 it is inaccurate but instructive early European Senators called it Mount
+1:28 Ararat after the biblical flood story or simply the stone
+1:34 had why you think they gotta always just like President Johnny could be like well it's a myth but according to a mythology
+1:43 it's inaccurate but instructors they ain't gonna tell you why it's
+1:51 inaccurate they're just going to say trust me man it's not right but there is Mount error at Sign in
+1:59 in North Carolina and shout out to a plain true dot info
+2:07 we're gonna get it again you know drop this gym I had to look it up I had to dig on this man so I've been
+2:14 digging all day man on Mount Ararat in this Pilot Mountain situation man it's crazy talk I mean we know we're in the whole world
+2:23 but when things like this come out or you know been out you know what I'm saying and we look at it with a dragonfly a dragonfly perspective
+2:32 it's amazing it's amazing the consistency is it's amazing the validation
+2:40 it's like you you open up one investigation another investigation another investigation opens up everything starts to really form a
+2:48 beautiful geometric pattern we ain't got to be no Scholars and researchers of Harvard and Yale we just
+2:58 nagas in the ghetto nagas in the project naga's in the hood
+3:06 and we're able to serve the wave on a certain frequency that even their Scholars of high Academia came
+3:13 uh connect you know they they know some things we don't know but we also Vibe with some things that came
+3:20 Vibe with you know what I mean so we can connect things linguistically you know um I mean just deserve the way
+3:28 man so you know just check this out man
+
+## Chapter 2: Noah's ark and ancient roots (3:37)
+3:37 we're gonna start the story right beautiful pilot map
+3:49 now you just got that Pilot Mountain was also called mount air rack
+4:00 and if you know Mount Ararat like we know Mount Ararat according to the Book of Genesis chapter eight that's where
+4:07 Noah's Ark popped off at right that's where they hit dry ground I'm not saying this is the highest point of elevation in North
+4:16 America but it's one of the highest points um in North America and you know Hawaii don't got to set you on the highest
+4:24 point or why it's going to set you on a point that is fruitful for you right so it's not about us finding the highest
+4:32 point to say that's what knows art got to be it's not that simple man it's really like how fruitful is it you know when you
+4:39 look at the waterways of North Carolina man how all that really connects back to the Chicago Cherokee as well I mean this
+4:46 whole Cherokee store man this car Qatar because the Cherokee is the karaoke or the Cara cut Thai
+4:55 we're talking about black cat thing we're talking about the melanated indigenous people of the pure land promised land now
+5:03 I ain't tripping right this this do look like a one of those tree stumps right
+5:10 I mean I I can't make this stuff up this do look like an ancient tree you know according to the way we've been
+5:18 surfing when mountains with trees okay let's keep that in mind
+5:25 keep the tree in mind keep the tree in mind
+5:35 I mean I ain't tripping right this dude look like a mighty tree stopper
+5:54 hi Jay got our pistol out you know you could tell these are real demonic creatures right here
+6:03 you could just read their Spears and they just really see my thing on demon time you know they just invaded somebody's land the
+6:11 blood it's still sizzling on the ground and they're happy boss you see you see these same type of smiles when they're
+6:19 hanging nagas on trees and the whole family's watching us being hung on trees you see the same type of Sign in
+6:25 looks and smiles and comfort and Delight real demonic man
+6:33 what you got a pistol out for you want to shoot you an engine you want to shoot you some engines some Native Americans
+6:42 subnautis they want to shoot them a okay
+6:53 oh fear of bears now I think they want to shoot them an engine Target
+7:00 shoot these hijacks match look at these high Jazz man I can't tell
+7:08 what this is you know what's going on here I don't know what's going on right here
+7:15 folks I don't know what's going on over there either man
+7:23 not I mean this this frequency ain't ancient to the Americas right this is
+7:31 not this is what we're dealing with you know I want y'all to understand what we're doing now they want to be all about hip-hop
+7:39 culture now they cool with baggy pants right now this is how they came This Is How
+7:48 They Came oh yeah man we talking Pilot Mountain it's gonna unlock a lot of things it's
+
+## Chapter 3: America as the first continent (7:57)
+7:57 gonna unlock a lot of stuff look at this man so for the sake of wave surfing I mean
+8:05 this is the fifth wave and I guess it's just popping off think of this as the actual location of Noah's Ark
+8:13 and when you talk about Mount Ararat you're not you know talking about a uh at least biblically speaking you're
+8:20 not just speaking about one particular Mountain per se you're talking about really a mountain range so there's a lot of mountains and mountain
+8:29 ranges and we're just trying to zero in so I'm not saying oh there's got to be the mountain could it be a part of the mountain range
+8:37 is kind of what we're saying back to the understanding that when the flood
+8:44 you know hit these great you know Windows of water you know coming in from beneath
+8:52 from above everything right it's all happened in the the waters Rising on a flat plane you know not all land gets submerged at
+9:01 the same time and as the waters go down not all land get you know appears at the same time and it appears you know
+9:09 that America uh India Superior
+9:17 you know uh might have come out the primordial Waters first
+9:26 left to a plaintruth.info man we're just surfing away right go get the last drop and that's according to a Harvard
+9:36 uh a Harvard scientist man biologists geologists America's the old world we're talking
+9:45 John Lewis Rudolph agassi's first born among the continents right
+9:58 now this could only make sense on a flat plane not a round ball that's why orientation is so imperative
+10:07 at firstborn now you can see as the water is receding the lands that are popping out first is where civilizations
+10:14 popping off first and that's a body bag for the illusion that is out of Africa Theory because now you got to prove that they're on some
+10:23 higher elevation man you know what I'm saying I mean if you got the highest mountains popping off
+10:31 here the high big biggest trees long you know tallest tree everything's popping off it's letting you know man that this is
+10:40 first born among continents and we don't need a Harvard
+10:46 scientists Harvard uh you know professional you know biologists Sign in
+10:53 geologists to let us know if we know orientation that not all land is going to appear out of the waters
+11:00 first so surfing away you know with this Harvard biologists and geologist is America the
+11:10 firstborn company coming out the water that doesn't make it better than the other places we saying that it's all connected it's all
+11:18 happening Africa America all these lands plus many more lands are still connected that's one body
+11:26 right you don't got to separate the body we're not in competition we're just in an investigation to get clarity so
+11:34 that we can all be on the same page right the same flow and stop putting each other down if we say we're indigenous say oh well you just trying
+11:43 to running from your african-ness uh we saying this is ancient Africa this is ancient Egypt this is the firstborn continent out of
+11:52 the primordial Waters everybody should get down with that everybody should should be seeing clearly
+12:00 so you're not running from America on the flip side anybody running from Africa in our African Heritage on the
+12:07 flip side y'all are running from your ancient India Superior amaru Khan
+12:14 kale loose Royal Israelite Heritage that popped off right here because it's first born that means
+12:22 Mount Ararat Noah all this stuff has happened right here popping off and this is where this Atlantis flow is connected
+12:30 to keep asking the question did Leviathan sink Atlantis I think Leviathan could
+12:39 you're talking Levi a wise Dragon the Creator's dragon we popping off man are y'all with me man
+12:47 I was popping off right I'm reaching maximum pop off y'all with me man
+12:57 you think this is irrelevant man your orientation you ain't got time for
+13:06 [Music]
+13:09 I enjoy popping off with you because if it wasn't for you I don't know who I'll be popping off with my nagas
+13:18 friends naga's got so many defenses up not just
+13:27 been so hurt been so scarred and they lie they ain't trying to you know really hear nothing right they just
+13:35 wanna tell you everything you know it's so hard to reach through so many layers and
+13:42 thick you know what I'm saying thick mounds of wing wang to try to reach
+13:49 but something about this frequency is really reaching the knockout somehow it's easier to connect certain
+13:56 elements of this investigation it should get easier you know I like to compare things a lot with martial arts like
+14:04 a sidekick should get easier seven years later after doing Sidekicks for seven years you know what I'm saying
+14:12 you know you weren't able to hold your leg up like that at first but now you got higher you over there man you got a bladed foot man you out of here man
+14:21 right so explaining something that seems so complex should
+14:27 get simple over time you know if it is being validated you know what I'm saying
+14:36 if the waters flow and the water when it comes to the ancient Love Song is always going to be flown
+14:44 so we're talking first born among continents America has been falsely denominated
+14:52 knew in other words this ain't there ain't
+14:59 nothing new about America this is the ancient first born world Sign in
+15:12 hers was the first land dry land lifted out the waters hers was the first Shore
+15:18 Washed by the ocean that enveloped all the earth besides and while Europe was represented only by Islands Rising here
+15:27 and there above the sea America Atlantis already stretched in an unbroken line of land from Nova Scotia
+15:36 to the Far West Far West who was President John
+15:45 found you in this in the Far West which is really the Far East you know I mean we're just talking orientation you know
+15:54 I'm not saying literally this is east and literally this is West we know that we have our own indigenous orientation
+16:01 we know that East and West is really clockwise and counterclockwise you know North is the center and South is
+16:09 everything outside the center you know what I'm saying away from the center you're talking the whole entire Antarctica is South but it surrounds you
+16:18 right so all that is so East and West is clockwise counterclockwise
+16:25 North is the center your compass is always going to point to the center of this land mass this particular Earth
+16:33 Pond right so first born my Naga is first born so I'm just saying
+16:48 they over there freestyling and profiling the Gibson girls
+16:58 on what could be the Mount Ararat this is
+17:05 this is like a museum artifact in him right because to you it'll just be like a mountain unless you knew
+
+## Chapter 4: Pilot mountain as a landmark (17:13)
+17:13 that it was a holy place a significant place
+17:26 this was a destination right this Pilot Mountain and why was it why would it be called
+17:33 Pilot Mountain Pilot Mountain
+17:41 who was piloting right I'ma have fun digging on this man you know I mean because it's just you're gonna see so many coincidences
+17:50 that you like nah man like this gotta It's gotta be the spot I mean why would they call it Pilot
+17:58 Mountain Man they're gonna have all kind of their reasons man but just think about it in terms of a ship we're talking ships
+18:06 that ship has a captain or you know they might call a captain a pilot all right all right
+18:14 all right or Noah's Ark is like a spaceship I'ma go there because I'm by not getting the back of the class is
+18:21 like hey no hey drop this could be a spaceship for my naga in the back of class I hear you man
+18:29 this could be a spaceship all right you know I'm talking about you know man it could be a boat or it could be a ship
+18:37 in space either way there's ships in space and then they made it to State Park like
+18:45 they do all our other you know sacred places right Grand Canyons you know they got to get paid now they're getting paid
+18:54 now they gotta get paid you gotta visit it pay some admission fee hiking trails places you can go
+19:02 places you can go they got little pinnacle they got big pinnacle
+19:09 Pinnacle right all right all right man they they popped off fireworks man
+19:21 to celebrate them you know turn into place into an amusement park
+19:34 1967 needed to raise over 300 000. which would be 2 million a day or in 2017. to
+19:43 attract matching grants to establish the state park the organizers held a huge event of course they came with their cash Sign in
+19:52 and said hey either way this this got to be off limits there could be places they can go
+19:59 they could be places they can't go you know what I'm saying complete with fireworks atop the mouth
+20:06 man so they just popped off man look at this man hi Jackson you know the ancestors turn it over man
+20:14 just what the fizzy but the fizzy Pilot Mountain today
+20:27 they're going to show you some stuff but they ain't gonna show you really anything you know I mean most of the best pictures taken on the
+20:35 pilot are taken from the Overlook of the top of the little pinnacle all right
+20:44 okay looks like oh man where's uh which where's the homie uh mud flood man University man
+20:53 we got you know we gotta look into this man man you know what I'm talking about
+21:04 Pilot Mountain routes to the top it's like all these different routes to get to the top the route was used by
+21:11 almost everyone right from the start at first a rough trail with hand and footholes than the use of ladders to bridge the
+21:19 worst Parts later server wouldn't stare waves were built if you look closely you can see the last one which began here
+21:27 continue here leading to the trail Summit popular routes to the summit before
+21:36 climbing on the big Pinnacle was prohibited oh now you can't climb over there bro
+21:43 certain places they gonna show you some places they ain't gonna show those old pictures
+21:55 I mean you kind of tree stopped popping off here man that's all I'm saying
+22:02 [Music]
+22:04 hold up man about to get into it uh this is just the intro
+22:18 first uh fair use in your Caboose bomb we're gonna look at some things because
+22:24 we researching we researching we are teaching and doing some
+22:31 scholarships so uh good people at YouTube and my my knocking behind the scenes at YouTube make sure we straight all right let's
+22:39 make sure we're good because it's mhoe man most times over everything all right
+22:45 let's go back this is Pilot Mountain 1942.
+22:55 I love to Kipper cat one two three
+23:09 if I'ma let it play and then uh I'm gonna bring it back just meditate foreign
+23:17 [Music]
+23:30 looking for Noah's Ark Jackson
+23:36 [Music]
+23:38 hijacked I'm gonna go hang a knot I'm gonna go shoot them an engine
+23:46 I'm hijacking
+23:47 [Music]
+23:50 making money
+23:54 [Music]
+23:59 complete forgetfulness match of Who We Are relax Sign in
+24:08 don't slip off the cliff like Jake don't go crazy I don't see no hiking boots
+24:14 [Music]
+24:26 foreign
+24:28 [Music]
+24:50 [Laughter]
+24:52 [Music]
+24:54 throwing a cigarette butts all around sacred land
+25:03 I mean by this time birthday Grandpa's their fathers have done so much killing
+25:12 they just it's just it is what it is I feel they could just walk around and do whatever they want to do
+25:24 this is Heaven for the hardship this is hijack heaven
+25:34 look at him it's happy happy for no reason it's happened glad that they're not being destroyed by
+25:42 plagues in Europe you found some new life with great weather in America
+25:50 the new world the new world is with the cup
+25:55 [Music]
+25:58 a new world to who a new world to the high gym so yeah managers you know clearly we see
+26:06 a giant tree stuff all right so Pilot Mountain is more like pilot trip pilot tree
+26:18 but as a dietary is it the mountain that Noah pulled up in
+26:28 really gotta look at the geography around the Carolinas you know how it was so fruitful man it is so such fruitful
+26:36 land you know connected with Virginia witches you know virgin land Virginia man there
+26:44 is an Ararat Virginia as well so could this mountain range be one of the same thing from Virginia through North Carolina
+26:53 if that's the case then where with you know once we established that this mountain range is the spot that we got
+27:01 to establish which spot exactly Noah pulled up and was it the Virginia side was it the North Carolina side of Mount
+27:10 era you know what I'm saying but we're going to catch the hijacked slipping we're gonna catch the high chance
+27:18 slippers man all right so check let's go and I'm actually about something
+
+## Chapter 5: Community engagement and research (27:29)
+27:29 you know I would say unrelated but it is related because we talking about the Indians right so
+27:36 I love to Mac Mac man you know Mac Mac brought up a real important uh update on things so hey Matt Mack always popping
+27:45 on always uh showing up I know I don't ever um uh like promote you know what I'm saying
+27:52 when I'm a drop any type of live flows you know what I'm saying but some of my doctors just are always there
+27:59 anyway man like they just there man so y'all know y'all are man and we will get more of a schedule I'm thinking about
+28:06 opening up our Channel membership feature you know I I haven't even you know looked into it or thought about it
+28:13 before but you know it's a good way to raise funds for Joy world for building we can do uh fundraisers over there belly flop fundraisers where you bring
+28:22 up topics like map just brought up that we're gonna dig on and you know things like this man and uh we can do that and Sign in
+28:29 do more lives you know just for the members flow you know we'll make it something very reasonable like a dollar a dollar ninety nine
+28:38 you know maybe like yeah two bucks a month man all right all my nuggets that could Rock for two dollars a month that'll be a great you know fundraiser
+28:47 for us and then we'll do fundraisers within that and just pop off you know great topics man um great discounts you know to the Drop
+28:55 Shop mhoe all that flow just by supporting us man and putting in that two dollars Man Two Dollars make you a
+29:03 holler on the on the trail Man Two Dollars will get you on the trail man so
+29:10 um but yeah we're definitely thinking about doing that maybe starting next week so we can uh flow with more live flows but somebody not is always there
+29:18 in their lives and I really appreciate y'all real talk um your energy is always amazing no matter how many people you know are there to show up for but
+29:26 we'll start doing more announcements man and look out for the membership the drop membership man uh 1.99 we popping off we
+29:35 gotta here we on the trail oh we on the Jamal key trip we talking about pilot
+29:44 Mountain big pinnacle little Pinnacle right
+29:53 [Music]
+29:56 we just got that it's also called Mount error we're gonna get back to it we're gonna take our time with this this is
+30:03 pretty awesome man all right so I mean you know
+30:08 [Music]
+30:10 where did Noah pull up at what we say Pilot Mountain metamorphic
+30:20 crystallized or quartzite Manon
+30:31 have you ever heard of this before what so
+30:39 a modern doctor saying is an isolated Rock Hill what they call a knob a ridge
+30:46 or small Mountain that rises abruptly from a gently sloping or vertically or
+30:53 virtually level level error level what they call the tabletop mountains
+31:02 right like they call the Mesa so this is all the same thing that's what they're calling the monotona
+31:09 okay okay southern Africa similar formation of
+31:16 granite is known as copy so
+31:22 they're getting Granite you know this type of crystallized materials stores quartzite
+31:30 hard non-foliated metamorphic rock which was originally pure quartz
+31:37 sandstone Sandstone is converted into Courtside through Heating
+31:44 and pressure usually related to tectonic compression with an organic belts pure quartzite is usually white to Gray
+31:53 you could do a whole drop on Courtside and I'm sure you're gonna get a whole lot out of that and you gotta think
+32:00 this whole mountain is this quartzite right because Pilot Mountain is a metamorphic quartzite
+32:08 that's what it is it's quartzite all right rising to a peak 2421 feet
+32:16 did Hawaii have Noah pulling up on the court side by Naga right up on the courts right up on the crystal to get Sign in
+32:24 that vibration above sea level because the sea level had to drop after the flood
+32:33 and which level place was Noah assigned to pull up to which
+32:40 level plays we're talking level we're talking Madonna which means we're talking
+32:46 virtually level surrounding playing virtually level surrounding play
+32:54 it just abruptly Rises like a landing like a landing uh pad right like a landing pad
+33:03 virtually level like a landing pair a landing dock where I go right over
+33:11 okay I'm trying to tell you we putting some things together today so
+33:19 all right I'm gonna mention one more thing that I'm gonna get into something from Mad
+33:26 Mac which I think is amazing and just worth you know worth some insight you know I want to
+33:35 get your Insight on you know what I'm saying I'm not doing this to show you something or teacher I want to I want you to show me you know what I'm
+33:43 saying I want your opinions man leave a comment just like Matt Mack did and you know we'll get to it manager when we get
+33:51 to it man we're gonna keep building because Brick by Brick we gotta rebuild our house man
+
+## Chapter 6: Geology and tribal history (34:01)
+34:01 did Hawaii have Noah pull up on this quartz man 2421 feet above sea level
+34:11 assistant is one of the most distinctive natural
+34:20 features in the U.S state North Carolina it is a remnant of the ancient chain of
+34:27 Sora Town mountains now all right so now that we know that this is related to a mount era
+34:36 and we also know that Ararat is not just describing one mountain but a chain of mountains you pretty much have something
+34:43 that is indicative of this ancient chain whether we're talking era or what they
+34:52 call sword Town mountains yeah
+35:04 sword tab albums which are sometimes called the mountains away from the mountains are an isolated mountain range
+35:12 located within Stokes in Surrey sorry
+35:20 counties in the United States of state of North Carolina U.S state of North Carolina
+35:28 so now they're calling it an isolated mountain range they're called soaring town because
+35:35 they're saying it's called the mountains away from the mountains did Hawaii have Noah pull up in an
+35:43 isolated mountain range that is away from other mountain ranges on a level a modern
+35:52 knock virtually level surrounding play did Hawaii have Noah did a war have Noah
+36:00 pull up on a virtually level surrounding plane isolated isolated isolated away
+36:09 from the mountains isolated the mountain away from the mountains
+36:17 okay all right now the sore Native Americans sorenagus
+36:30 I done told you we gon stumble on some stuff
+36:37 who sees it who sees it if you see it before I see it
+36:44 in fact hey if you see it right now man just do me a a quick solid and just leave a number
+36:51 nine in the comments section a nine stands for the nine code manager the nine code that we follow Exodus 20 God Sign in
+37:00 is saying come just just let me know you see it before
+37:07 you go ahead we all seen this right we'll see a couple things
+37:14 see a couple things one we see that this sorrow
+37:23 is the car who or who's President
+37:30 the car we keep talking car we they keep bringing a car right even the Mars are bringing the car we talk about the car at the tie because
+37:39 Preston John this yellow Dashie you know what I'm saying they're they're leading the
+37:47 the black Cafe car means black and turkic they say they say it means to read in Hebrew you can have your own
+37:55 translation with the Kara like karate right and in karate you do katas and I'm
+38:03 talking about the karakatta katai is Cathay katai katai which means pure land or promised land
+38:12 so it's the black nagas of the promised land or the melody melanated copper colors of the pure land I mean you know
+38:21 this is how We're translating the Qatar car Qatar so you know first born of mother continents
+38:31 we talking to Carlisle oh yeah yeah we got some Carolina Drive I forgot
+38:39 man love to a plan true Christ so first let's get it from here
+38:51 I'm gonna get another man this is the best belly flop of all time right so the root word of Carolina is Carl Carl
+39:00 which means black and turkey in Arabic Lena refers to small young palm tree
+39:08 we we dealt with this in President John 118 I'm just going to keep going all right so all right all right we're talking tender tenderness
+39:17 there's also a mount era next to Paradise California where what are the odds
+39:25 what are the odds man we're talking Cali
+39:34 we're talking Carolina we're talking Virginia era
+39:42 we on an investigation we're not you know just looking in one place you know I
+39:49 mean but I understand we talk car they're also talking car imma come right back to this coming right back to
+40:03 we're talking SARS oh boy with these one letter rules man
+40:10 left the buttless because we're really talking car which is how they connected the car
+40:18 alignments with the sorrow and the sorrow tab huh
+40:29 you're going to see how this also connects to the sheikamagua because you're just talking to Cherokee could you talk in the car and the chair
+40:37 they don't say chair it's the same CH as this CH here
+40:44 car now who put the S on it you know why you know what I mean
+40:51 we're talking car and even if you take the ass off the sorrow you know you you got this Aura situation like the air
+40:59 rack like the aura R you got or right or
+41:06 hey just a some word magic right so Cara Aura horror
+41:13 or or a suing speaking tribe or the indigenous people of the Southeastern
+41:21 woodlands in the Piedmont area of North Carolina Carl Atlanta near the sardtown mountains east of the
+41:29 Pilot Mountain North of the yard King River now you also see Sarah Sign in
+41:37 and they were calling us Sarah's son sorry sons of Sarah sons of car
+41:46 like the car katana like karate like the karaoke or Cherokee
+41:54 let's go just having fun now the sorrow Native Americans the Region's
+42:02 earliest known inhabitants called the mountain what they spell j-o-m-e-o-k-e-e
+42:10 jumbo key now we know these J's are new so what what was this really pronounced you know what I'm saying but they got the key at
+42:18 the end or the card milky all right meaning great guide
+42:28 so we're talking we're talking Pilots and great guides now wouldn't know I
+42:37 have to guide be a guide or a pilot on this ship huh
+42:45 is the great guide uh referring to the pilot itself or is it referring to
+42:53 Hawaii as the great guide of the ship um you know what this what did this flat
+43:00 level you know situation here this this quartz and this flat level piece of quartz
+43:08 uh have to do with guiding Noah's Ark is the question we're talking about the
+43:15 big Pinnacle the little pinnacle it said you know they call it the knob right
+43:24 there's even something called the Moors knob Yeah the more is not uh around this area as well just look up
+43:32 Moore's knives okay okay yeah
+43:43 yeah we're gonna come back to this so we can go more into the jamoki trail because it's going to connect to this mountainous to Sea flow which is going
+43:51 to connect to this cling man cling man Appalachian Trail flow we're gonna get to as we go
+43:58 like I'm saying this this investigation goes deeper and deeper man right in your face oh man
+
+## Chapter 7: Biblical geography and migration (44:12)
+44:12 my error at a slow cap inactive volcano in Eastern Turkey so this is where they want to put it
+44:23 they want you to think that the real error that Noah pulled up to is this
+44:30 volcano and that's why people are asking oh is
+44:37 Pilot Mountain volcano they said novice it's just uh a flat level
+44:46 you know uh Mountain they want you to believe them the
+44:53 malaria of the Bible is this inactive snow cap volcano in Eastern Turkey
+45:01 mentioned in the KJV and on the seventh day of the seventh month the ark came to rest on the
+45:09 mountains of era Mount Ararat is known as part of the pilot mountains in North Carolina as a
+45:18 throw-off because the Mount Ararat in North Carolina fits the biblical description of the resting place of
+45:26 Noah's Art way better than its counterpart in Eastern Turkey Bang body bag
+45:34 body bag for the illusion cause we're seeing that already with all these coincidences and validations
+45:43 just with common sense you think that's the spot where civilization is popping off with
+45:51 Noah After the flood or was it right here in America boss with the fruitful ad Promised Land
+45:59 Garner Eden land Atlantis tried to hijack if these Egyptians uh you know Sign in
+46:09 uh Poseidon's people you know Atlas in them you know Zeus in their e Zeus in there
+46:16 still got you worshiping yahawashah is Zeus in there you didn't change the biblical story you keep the biblical story you keep the New
+46:25 Testament Zeus and then they came here with that new test attach it to your to not like a
+46:33 syncritic poo sandwich gave you a new hero that's not even mentioned at all the entire old so-called Old Testament
+46:43 and now they call this the so-called new world I want you to think he was popping off
+46:53 in Eastern Turkey in the snow-capped volcanoes man okay I need you to have some common sense
+47:02 nothing about the biblical scriptures saying anything about Eastern Turkey it just said that the art came to rest
+47:11 on the Mountains of Ararat Mount Ararat is known as part of the pilot mountains in North Carolina as a
+47:18 throw on so they're calling it The Pilot mountains as a throw-off
+47:25 because the Mount Ararat in North Carolina fits the biblical description of the resting place of Noah's Ark
+47:34 so since the Bible mentions the Mountains of Ararat and you have several mountains in that area according to 1951
+47:42 map from the Library of Congress plus when we factor in the Arab River
+47:50 all right this is very important this Ararat River era Virginia Ararat North Carolina all
+47:57 of the said area place names suggest that the biblical Mount Ararat was in North Carolina
+48:05 which means that the real ancient turkey was in the Carolinas North and South Carolina
+48:12 [Music]
+48:15 man they done duplicated our entire Asian world over there and call this the new world
+48:24 man dead but we're just talking car
+48:32 which they call sore this is just off the Wicky
+48:39 I ain't even had time to dig deep yeah oh none of this I'm just surfing away with you
+48:51 what's the star it's the car a boss it's the car
+49:05 it's the car they lived in villages near the Catawba
+49:17 River their first European and African contact was with the the Soto Hernando
+49:25 de Solo Expedition man it's hijacked man this hijacked man 1540 so this is all
+49:33 connected with the estebaniko flow yeah yeah cities of God they're looking for
+49:42 the Cities of Gold can you please keep that in your recollection at the Forefront of your mind bone as we dig on these cars as we dig on the
+49:52 SARS as we dig on Noah's Art what do you think Hawaii had them pull up somewhere other than the cities ago
+50:00 where the sotos Expedition is looking with a Coronado Expeditions cutting through Arizona cut through New Mexico
+50:12 follow me man huh it's all biblical right in your face
+50:18 like I said the investigation here at 432 to drop radio Real Talk man with drop Nation
+50:28 when it comes to the histories they've given us we're learning to combine certain elements
+50:36 of each of these histories to form a picture which is forming a picture and with that picture
+50:45 we can you know look at the details of that picture and then use that as sort of a blueprint to get any of the hard Sign in
+50:54 hits uh with anything else that might fit that picture you know what I'm saying this picture was informed by some
+51:02 just guess or Theory you know this picture comes together because these histories are coming together to form the pitch
+51:10 we can put the biblical ancient Hebrew history and connect that with the indigenous
+51:17 American history and you will see a picture emerge right and then you connect that with the Mongol history this Genghis Khan
+51:26 karkatai press the John with the Chinese flow the Gins and man
+51:34 the johns or you know I'm saying all these dynasties coming together the Yuan dynasties you start to see all these Phantoms and
+51:43 duplications and it really appears that it all started with the ancient world history which is the ancient
+51:51 Hebrew history which is the ancient American history which is the ancient Mongol history because the just means grade one which is this Moorish
+52:00 history as well yeah then you tie in all this Hindu
+52:09 history and you still gonna find a King David flow I mean watch how we just flow with this you know with the biblical flow indigenous flow watch this man so
+52:17 and the flow because the car we can connect the car with the car guitar that's the flow right just see how this picture
+52:25 using that blueprint I know I could just using the blueprint can give us the hard hit in the hard head
+52:34 forms an even greater picture and we've been able to form greater and greater pictures of what things could be
+52:42 and don't come over here and tell us that's not what it is we searching for what it could be get out of our classroom man go over
+52:51 there with uh you know with the hijack public school education man you know what I'm saying go over there with people that don't like asking questions
+52:59 man but over here we want to investigation when we see Cara we see karate man
+53:07 we see Cara right I'm not look I'm not the one talking car
+53:20 so they say it means black and Turkish and that this is the ancient turkey okay let's flow with that then black okay we know what they mean right all right
+53:29 copper color people okay let's go I'll just say black so we know we sing we're talking Pilot Mountain
+53:37 land of black people man because we're talking Carolina Caroline right South Carolina a North Carolina
+53:45 [Music]
+53:49 karate people are what black people okay also known as the sorrow right or the
+53:57 saracen sarsons right
+54:13 [Music]
+54:26 [Music]
+54:41 black people got it
+54:43 [Music]
+54:46 because they would tell us that we got slave master last names when in reality the slave master took our names and wore
+54:54 it like a like a football jersey with our names on his back
+55:01 and say hey now I got a title I'm the Andrews I'm the davises you know I'm the battles Sign in
+55:11 I'm this stuff that wasn't their names when they came here man they stole Royal titles and
+55:21 they wore it on their back like a football jersey but when I talk sorrow I'm talking black
+55:31 and you better believe I'm talking Israel see how this connects they talking Cara
+55:41 talk about indigenous America history we talking cars which is also connecting us with the Mongol history
+55:48 King David and Genghis Khan flow which is back to the Biblical history we're talking lost Trials of Israel
+55:55 so writing a baseball in the Israelite history Biblical history connects directly with the indigenous American history connects directly with
+56:04 the flow who is President John I mean he must be real
+56:15 real car you know real car
+56:21 Preston must be a real car it must be a real
+56:30 knock red ready car
+
+## Chapter 8: Doctrine of discovery impacts (56:37)
+56:37 just like these knockers right sorry
+56:45 car a
+56:54 Cara people also known as the sorrow
+57:05 for the sorrow sins which is very important because we're
+57:11 going to talk Doom diversity from Sister Mac Mac my bad Mad Max was
+57:19 just an intro you know I do long-winded intros man but just remembering they attacking
+57:27 non-Christian lands 1452 right apparently the pope has renege this in
+57:35 some type of way recently or something right so we never heard them retract anything but now they have uh they have a fancy
+57:42 word for Mac Mac questions this word they're using but just know that
+57:49 this is their battle battle plan they didn't write this so that you can read it
+57:57 and these aren't white people going against black people these are
+58:03 so-called royal black families in Europe conquering these Kara these melanated
+58:11 tribes of America this was a black on black war or more and more war whatever you want to call it
+58:19 this was this was some negative stuff all right and they used other people you know
+58:28 and now they hide behind them today but as I belong
+58:35 I mean we know what Charles Kinto looked like man we weighing all in singular premises with due meditation and noting that
+58:44 since we had formerly by other letters of ours granted among other things free and ample faculty to the afro said king
+58:53 of Fun Zone to advance
+59:00 search out so what happened to the car the people of the car in line is the the Tsar
+59:07 what happened to all these tribes that they're over there posing and taking pictures walking around Carefree
+59:15 but still holding there I mean they they still strapped right they still got guns and rifles
+59:22 they're people since 1452 even way before obviously you know Sign in
+59:31 laughs we're doing the worst they were here grinning because they're
+59:39 from the worst how I said I'ma send the words to your Heathen your land's going to be trotted
+59:46 down by the Gentile now the Gentile could be melanated to
+59:53 please believe it that's why you got to know a tribe you could be a jam time right
+1:00:01 which just means that you're outside the house of Israel by Blood that's all that man
+1:00:10 you know you could be a gentile and be a goalkeeper that's all good you got a place we all got to serve right but you know
+1:00:18 you got a place that's how Hawaii you know uh puts the order down so
+1:00:28 these people are the worst of the evening they came to invade search out capture
+1:00:36 Vanquish and subdue all Sarah's ooh laughs all services
+1:00:44 [Music]
+1:01:07 all services come
+1:01:18 because the car like the Carolina car liner
+1:01:24 or the car tie or the car key Cherokee like the Chica manga
+1:01:37 are the Tsar or the sorrow Sands they lived in villages near the Catawba
+1:01:47 River first European and African contact was
+1:01:53 of DeSoto the early Explorer John Lawson included them in the larger Eastern
+1:02:00 suing Confederacy which he called the Esau Nation whoa
+1:02:12 oh brother what's my bro uh the bully Slayer man
+1:02:20 great drop all the time man Brava Bravo
+1:02:27 oh baby so they just brought a ride home
+1:02:34 to Isaac's Sons right Jacob and the Esau Nation
+1:02:43 now just because John Lawson included them in his flow of the Esau Nation doesn't mean that you know all this was
+1:02:52 you know Esau or Jacob or this or that but the hard head is that
+1:03:01 clearly you're seeing a Biblical connection that started with it indigenous American connection
+1:03:09 it's not to prove all the saracens must be Isa or not it's not to prove that all the all the
+1:03:18 Kara must be Esau is to prove that hey we're on a path to establishing the
+1:03:25 Bloodlines right here in America and they're not gonna say this is the
+1:03:32 Esau that he saw they're gonna put a w instead of a u
+1:03:41 H but we done dog on the guitar but before and this connection with this is why
+1:03:50 known as the Kataba Indian nation and you know
+1:03:57 this is Easter flow which is real funny when we talk about you know there uh Jesus Connection now they call that
+1:04:06 East right but we were just talking Josh we're just talking Josh so the Ace of flow can connect to the E
+1:04:13 soft flow or it can connect to an Issa like Joshua or Yeshua right
+1:04:20 that's what I'm saying yeah don't don't let them corner you into one thing
+1:04:29 just take it for what it is they're talking about tribes in America who this one Explorer John Lawson Sign in
+1:04:37 includes him and lumps them all together with who he's calling the Esau nation which is not just
+1:04:44 one try biblical tribe of Esau but connected with the bloodline just connected with the bloodline
+1:04:53 talking car or SAR
+1:05:02 they even put the shield on it man Shula Shula I mean they got the X on they name
+1:05:11 themselves the name they call themselves as lost to history but the charity called them anasuwa
+1:05:19 Allah the DeSoto Expedition traveled through the schwala province so now you know
+1:05:27 that shawala is the Tsar is the car at 15 before okay okay
+1:05:35 all right Okay so Brava breath
+1:05:43 we just got way deeper than expected it happens when you are
+1:05:50 you know walking in between these uh drops here man sometimes you step into a pothole man
+1:05:57 let's get back to Pilot now man if I go crazy on the sorrow Kara and uh
+1:06:06 all this water flowing right here it might be getting too deep for some nights
+1:06:13 our US Route 52 passes through the town of Pilot Mountain near the mountain which is about 20 miles Northwest of
+1:06:21 Winston salaam all right we got a Salem situation we got a lot of Salems
+1:06:28 this uh you know Jerusalem flow and the City of Mount Airy oh like
+1:06:38 Ararat like Ararat so instead of saying about Ararat they gonna call it Mount Airy ain't this
+1:06:46 something man Ager why not just say Mount Ararat but oh it's the city of Mount Ariel
+1:06:55 where's Mount Airy oh it's just a small City so why call it Mount Airy it's just a play on words man they just
+1:07:04 talking about Aaron because that's what the Pilot Mountain is
+1:07:12 so we're gonna come right back here to the Jamie Okie Trail and see where that leads us maybe to the mountains to see
+1:07:22 foreign
+1:07:26 [Music]
+1:07:30 means great guide or Pilot from the language of the Sora or the car or the source says
+1:07:39 who wants inhabited the scenic area Park offers beautiful campsite oh go
+1:07:47 crazy go crazy just pay top dollar and book with us
+1:07:55 where adventure begins huh huh another breadcrumb they're letting us know in all these
+1:08:04 on all these uh you know Trails here man what it is man all right you've seen it all come
+1:08:11 together just you know in this long intro right so they're letting you know it's where adventure begins man all right
+1:08:21 and normally that is go over our heads but this might be where adventure begins right for Noah that is for Nola that is
+1:08:30 right this might be where Noah pulled up at is that why they're saying where adventure begins I don't know man could
+1:08:38 be something it could be nothing but they sure are hiding it I mean even here they're not calling it Mount Ararat
+1:08:45 how come you're not calling it error right here man huh
+
+## Chapter 9: Appalachian range origins (1:09:05)
+1:09:05 Bravo Brava brava
+1:09:16 Pilot Mountain best known landmark true account of the battle of Pilot Mountain Sign in
+1:09:24 that never happened I wonder why boss did you just poison the people didn't
+1:09:31 have to fight
+1:09:46 wow in the beginning Once Upon a Time Once Upon a long time ago what is now the Western Piedmont of North Carolina
+1:09:54 was covered by a shallow Sea called impetus sounds like Hubert yipit sound like what
+1:10:02 they call in Jupiter you know what I'm saying because they're just talking Atlantis right Zeus right let's go lapping
+1:10:10 at the base of the world's oldest mountain range the Appalachian okay
+1:10:17 that's another validation body bag for the illusion another one man there is endless body bags to why this
+1:10:26 can very possibly be a true thing that this Mount Ararat mountain range
+1:10:34 is the home of the landing site of the ship whether flying or on a boat
+1:10:43 of Noah we're just getting body bags after body bags right so
+1:10:50 to know that this is connected with the Appalachian right love to Natural by law who dropped
+1:10:57 on an appalachic Ridge it's just just go go to natural by law on the YouTube man
+1:11:05 and his dick on his Appalachian drop because he connects it with the press to flow very very masterfully
+1:11:13 and uh if this is the oldest metal Range man says uh the world's oldest mountain
+1:11:23 range the world Craig Top Flight security of the world Craig
+1:11:30 the world's oldest mountain range manage the world's oldest
+1:11:40 do you think Noah pulled up on the world's oldest mountain range
+1:11:48 and with the world's oldest mountain range I also have maybe some of the world's highest elevations that would
+1:11:57 peek out the prime mortal Waters first over here in India's Superior boss
+1:12:05 it's a good question it is the world's oldest mountain range the appalache remember that song we played from a wave
+1:12:12 surface live you know we did our live drops and this is some forgot who it's from but it was like uh
+1:12:21 President John Appalachians come to baptize you with me and we know President John was using that Fountain
+1:12:28 of Youth he wasn't no Christian in the ocean baptism he was baptizing you with the Living Water but Naga took a dunk in the living water
+1:12:37 turned back to the age of 32. and this is where the Christians get the baptism from the idea of it is that we had Waters
+1:12:46 that would turn us back to youth we could be old and go back to Youth by The Living Water
+1:12:53 they say okay we're going to baptize you in the name of the Father the Son sprinkle some water on you
+1:13:03 press the giant of appalachic can't baptize you with me yeah they connect president Appalachian
+1:13:10 right so world's oldest mountain range appalache see his name for the father of Atlantis
+1:13:19 by who I wonder who named it after the father of Atlantis then I just say Jupiter reminds me of this
+1:13:28 eupitis like Peter and we're talking Peter when we're talking Pope right because they're rocking on the rock of
+1:13:36 Peter Jupiter that is Jupiter is Jesus is Zeus Jesus
+1:13:44 easels cause there ain't no J cause there ain't no j right in your face man
+1:13:56 right in our face bone to see was named for the father that Natchez hundreds of millions of years ago
+1:14:03 trillions of years ago somebody named this is Sign in
+1:14:11 which sounds a lot like Jupiter the father of Atlantis are we just talking to Zeus
+1:14:19 so this is the Zeus uh C letting you know we're talking Atlantis
+1:14:27 boss right right in America right which means we're talking old world
+1:14:34 situation right can't be a new world if we're talking Atlantis is all I'm saying they can't call this land a new world if we're just
+1:14:42 talking Atlantis it's an O it's the old world
+1:14:50 foreign father of Atlantis Atlas Atlantic Ocean right so
+1:14:59 a significant amount of volcanic activity occurred on the floor of
+1:15:06 egyptus Unto the East creating a strain of islands primarily today's
+1:15:13 URI which they spell u-w-h-a-r-r-i-e for my nagas listening in now moral
+1:15:21 Mountain State Park again attorneys in the state parks BLM
+1:15:29 they own the land they put it in federal land trust over 770 million acres of
+1:15:35 land today in the federal trust right sorry towns and pilot mountains
+1:15:44 so the primary string of islands are saying are the SAR towns and finally my Pilot Mountain in this urari situation
+1:15:52 now called Morrow Mountain okay
+1:16:03 so now we got an Atlantis connection to this North car situation
+1:16:10 crazy man okay okay
+1:16:18 all right
+1:16:37 oh and this is why there's these flat mountains because these Monon docks right one resulted was one result was
+1:16:46 the creation of several modern dots so these flat flat level mountains man this is BS man
+1:16:53 you know this is straight cappery never in the history of cappados and natural take the wheel man so
+1:17:02 isolated remains of the early island chain often composed of quartz quartzite as is Pilot Mountain strongly resistant
+1:17:11 to erosion so this is their excuse to why it's still in such great shape after millions
+1:17:20 of kajillions of years because it's strongly resistant to erosion
+1:17:27 got it and what about the Mount Ararat connection
+1:17:51 okay okay
+1:18:04 so the 1755 fry Jefferson's map shows the first depiction of Mao
+1:18:12 of Pilot Mountain that we've just been digging on in the sorrow Town range of the car arranged it is well they call it
+1:18:20 accurate Capri early European settlers call it Mount error so why are they
+1:18:27 calling him out here why out of everywhere we ain't talking about no Mormons in Utah oh the Mormons
+1:18:35 just named it after the biblical stuff because now they came here and they knew where they were
+1:18:43 they're in the old world boss you're gonna have to dig on why would these
+1:18:49 knucklehead ignorant European settlers unless they weren't so ignorant unless they weren't White
+1:18:57 yeah unless they were black Royals of Europe still in power
+1:19:05 like King George in there early European settlers called him out Arab because they knew where they were
+1:19:14 boss after the biblical flood store so we're gonna get back to this you know Sign in
+1:19:21 I want to dive back into this Doom diversity situation led to my aqua macmac
+
+## Chapter 10: Genealogies and colonial records (1:19:34)
+1:19:34 wow they had too much popping off leaving
+1:19:42 great comments man y'all really keep us going y'all really keep the Trap going
+1:19:54 or your apartment off man my nugget Burgess Pierre popping off man we talking about lineages and
+1:20:03 this is my kill he said man that's crazy I'm a director senator of my care and your bones my surname paternally is very cast which
+1:20:10 is Frank a great grand my great-great-grandfather and his father's name is Mack Burgess Mac is a
+1:20:18 derivative of my kid their middle names were Thaddeus Theodore and we've always
+1:20:24 been from here not Africa also those Roman rulers in America
+1:20:33 were originally from America they knew where whom was is no such thing as coincidence
+1:20:40 shaking my head how we've lost so much but we're regaining uh memories and no time we'll get back to our original
+1:20:48 place and write all this land and straight up man either I'm making it up or it's a strong
+1:20:56 coincidence LOL also I found these records in my paternal ancestry on the Ross family trip oh man
+1:21:04 Jewish they have it named I'm the Senate of the Ross ruse family tree as well
+1:21:14 I'm not just talking about that that Ruth Linda and Rosslyn right
+1:21:26 talking about Clan Ross which means we talk in the and Ruth
+1:21:36 connected with the Kings the queens of Israel Jerusalem
+1:21:46 who they call the sorrow or the Arab or we're talking Arab proper
+1:21:54 genuine Arabs connected with the Eber flow
+1:22:00 drop time Yucatan back to Mexico or x marks to spot the last letter of
+1:22:09 the Hebrew the tile wisdom is the Conqueror of Fortune yeah those worlds right
+1:22:17 found in Cafe calfness Strong associated with Glenn Roth
+1:22:24 we're just talking and Andro some spell it a-n-d-r-o-s right or
+1:22:33 us which they get the Russia from we're just talking Asia
+1:22:39 the three Indians so my cons breaking it down connected with the Bruce Ross flow hey
+1:22:48 how to defend thank you thank our creator for Bros like you help me put the puzzle together
+1:22:56 and they were off Alabama Tuscaloosa the Riverside County after the Alabama cars Tuscaloosa cars
+1:23:06 and uh you know all the Ross roofs man you know who know the truth all the tries because we all connect with that
+1:23:14 town those those two sticks coming together like Ezekiel 37
+1:23:21 yeah I mean that's the entire tribe it's not just you know the tribe of this and the tribe but not
+1:23:29 it's our entire tribe the entire house of Jacob and everyone choosing up you know what I'm saying gotta reach that
+1:23:38 time we're just talking to Andrew Ross but Mad Mac popping off okay I thought
+1:23:47 the family man could come on Rockwell hey I have to use the water for the love
+1:23:54 John Doe show them off to the cons bought a car a my cow Sign in
+1:24:01 I think I hope I'm saying that right I'm a cow uh I bought a concert
+1:24:08 [Music]
+1:24:09 of course I could check it out Lord of the Rings they have Swan balls oh man I gotta dig on that he said I believe they were elves and
+1:24:18 they try to hide the Hebrews under this elf title and also they had the white man to cloak
+1:24:25 on there no man can Pierce through man I'm telling man we can't make this stuff hey how about a gun Terry Easley what it
+1:24:34 do you don't know until you Recon the President John investigation hey praise the most time they were talking mhoe
+1:24:43 kind of pink dime Duchess AI we're gonna keep the water flowing all right spot
+1:24:49 selling one tonight Israel went through definitely doing man ah pilot oh he's on
+1:24:58 that pilot flow Pilot Mountain could mean first
+1:25:05 while he's on that flow and did they add the a to the end of clay
+1:25:11 loose and head east connection with kale loose Calusa
+1:25:17 Florida gardening my Naga popping I'm a lot of problem and Charles Johnson man a Mortal Kombat dude
+1:25:26 T Brian what it do she didn't get the notification man you know you know how they do you know you
+1:25:33 got to keep checking for the drop hey how to use I'm going Blue Sky all right all right Nigel ranking what it do
+1:25:42 family real with a dude Crystal Edison for the AIA huh now Mad Max said hey Khan tried leaving
+1:25:51 before but tried leaving before but was the leading you know they'd be deleting maybe I want to say Dana 85 of our
+1:26:01 comments around here man uh I just you know we just know that we don't see our true numbers
+1:26:09 whatever numbers they say you know what would not cause you know rocking rocking the tribe it's probably only ten percent of how many Noggins is
+1:26:18 really rocking and driving so we are playing their game of algorithm just to reach my all across the
+1:26:27 plane as quick as possible but we know the truth but yeah we got you man
+1:26:34 uh check out router's article today is the palpable repealed repealed or just repudiated that's the fancy word I was
+1:26:43 looking for repudiating oh man we gonna dig on the meanings of this because it says Vatican
+1:26:52 repudiates colonial era doctrine of discovery and this is what we're reading Papua boo
+1:27:00 doing that versus 1452 is the doctrine of discovery
+1:27:07 was it repudiated or repealed Mac Mac Wanna Know
+1:27:26 well it feels repudiated for them to say it was repudiated they pretty much say okay we're casting it
+1:27:34 away we're going to reject it we're going to discard it uh they say to put away to divorce as a
+1:27:44 wife in other words we don't have any ties we don't want to we want to announce
+1:27:51 or denounce our ties to this uh way of thinking which way of thinking
+1:27:59 you know uh well we want to repudiate our ties to invading you
+1:28:07 searching you out like DeSoto Columbus uh
+1:28:14 Cortez Coronado right fry your knees in there right
+1:28:21 we want to separate from this invasion because if we don't publicly separate Sign in
+1:28:30 then we're still technically actively invading and we don't want to
+1:28:39 we don't want to on paper be invading you no more so we're going to cast that away our connection to
+1:28:47 this palpable this Bulldog this this you're upset so to invade search out capture
+1:28:57 you know we want to repudiate we we want to separate from the capturing of you indigenous
+1:29:04 Americans Israelites we don't really want all paper
+1:29:12 for them to know that we're capturing Israelites vanquishing Israelites
+1:29:20 subduing all Israelites because we're talking the sorrow or the car
+1:29:28 and who we call pagans because you're not down with Zeus you're not down with Jupiter you know so
+1:29:36 your enemies of our anointed Christ in Greek means anointed
+1:29:45 and their anointed is Zeus Jupiter bang right so
+1:29:53 got it if you're against Jupiter Zeus or Jesus same person
+1:30:01 then you're the enemy right so wherever you you know wherever so plays we're going to take your kingdoms but we
+1:30:09 want to repudiate separate on paper we want to separate on paper the fact that we're taking your
+1:30:16 kingdom while hiding the fact that you have kingdoms we moved into your castles we took over
+1:30:24 your kingdoms which kingdom kale loose the American Empire
+1:30:32 loose India Superior Jerusalem you know what I'm saying
+1:30:41 Eden corver Eber
+1:30:49 we want to repudiate separate divorce the fact that we're invading
+1:30:56 subduing and vanquishing the Kingdom of Israel and all your ductums principalities your
+1:31:04 dominions your lands your possessions all movable and immovable Goods we want to repudiate separate divorce the fact
+1:31:14 that we're taking everything from you to this day
+1:31:25 to this day we want to repudiate that
+1:31:31 all Goods movable and immovable whatsoever Hell whatever you got possessed by there but
+1:31:40 we want to repudiate the fact that we're reducing you to Perpetual slavery
+1:31:48 yeah we want to hide that you know because it means forever which means we're still doing it
+1:31:57 your taxes we got you in prisons still doing and to apply and appropriate to
+1:32:05 ourselves and to our successors or descendants as it says
+1:32:12 in the 1828 Noah Webster dictionary definition of an American now applied to
+1:32:18 the descendants of Europeans born here
+1:32:28 so all you gotta do is be born here and you get some of this kingdoms doktums possessions
+1:32:36 you can come from Europe and be born here and you get all these possessions kingdoms do because you've invaded
+1:32:44 if you're a product of the invasion but you're low-key happy about the invasion because without the invasion
+1:32:52 Columbus and them DeSoto and them Coronado and then Cortez in them without them without estebanico
+1:33:00 he wouldn't be here and you're glad to be here so you also subconsciously have to be
+1:33:09 glad for The Invasion and that's a warring frequency with these indigenous nagas who can't be Sign in
+1:33:16 happy with your Invasion because we lost everything you gained everything you gain you gain more life even if but
+1:33:26 I I wasn't the one that did this but you gained more life than you would have had over there
+1:33:34 you gained and now our lives are without kingdoms doctors
+1:33:43 principalities dominions possessions
+1:33:49 all movable and immovable Goods our lives are without this because now
+1:33:56 they're held and possessed by you and we've been reduced to Perpetual
+1:34:04 slavery I want to repudiate the fact that us as a church as a Papal C is married
+1:34:15 to this contract of the papal bull
+1:34:28 I want to repudiate fact that it was issued from the papacy
+1:34:37 to reduce saracens they call Muslims in parentheses for a reason
+1:34:45 because it ain't that that's conjunction and love to let us find a true Muslims
+1:34:55 etymologically means people of the promise we're just talking Promised Land anywhere it goes
+1:35:04 people of the promised people that submit to the promise perpetual
+1:35:14 slavery I want to repudiate that because they want to seize all
+1:35:23 non-jeus non-jupiter lands and they come to Atlanta Atlantis because Atlantis was our Atlantis was
+1:35:30 already doing this that's why I got you know completely annihilated by Leviathan so
+1:35:39 yeah the natives the Noggins got enslaved right perpetually
+1:35:47 I want to repudiate my connection to this marriage this contract
+1:35:54 of appropriating to ourselves and our successors your things right
+1:36:03 and converting your things to our use and profit we can't let you know we profited off of this I want to repudiate
+1:36:12 that now belongs to your people
+1:36:20 by his authority not Hawaii's Authority lawfully not Hawaii's law Acquired and
+1:36:29 possessed and defenses so I didn't give you these lands these people Treasures
+1:36:37 these secrets these islands lands harbors and seas
+1:36:44 it's not your right they say oh if it of right belongs to us
+1:36:54 it ain't your right I think you notice
+1:37:01 and this ain't the new world and I think you know this
+1:37:09 Mad Max notice you know Mad Mac notices she said hey Carla man they keep deleting this comment but
+
+## Chapter 11: Repudiation of colonial doctrine (1:37:16)
+1:37:16 routers got an article and says to Papa boo repealed or just repudiated
+1:37:24 the Vatican repudiates Colonial error doctrine of discovery now did they
+1:37:32 is rejecting it the same as repealing it because to repel it now you're talking about revoking it
+1:37:40 now we're talking about something being done repudiated just means that you're just separating from the idea of it
+1:37:50 but you're not canceling the document you're not changing the battle plan
+1:37:57 your letting us know that this is still your plan to it has to be because we're just talking about Sign in
+1:38:05 Perpetual slavery that means forever
+1:38:22 they can't revoke it it's perpetual they can't revoke it it's perpetual
+1:38:35 did they just repudiated repeated you know what I'm saying
+1:38:45 repeating a to Cast Away to reject maybe they're just rejecting it guarding the idea but are they truly
+1:38:54 revoking right they're putting away divorcing there's separate they're severing on
+1:39:01 paper their connection to this invasion to this genocide on Hawaiian seed
+1:39:09 on a wise remnant but we're gonna get into Deuteronomy 28 for the dismount because you was meant to be the head not
+1:39:17 to tell but because we didn't listen because we were out of code we got the curse part of the curse is
+1:39:25 that they're going to come and do what what invade you the worst of the Heathen put
+1:39:32 you in Perpetual slavery
+1:39:40 they're gonna Vanquish you capture you subdue
+1:39:47 all saracens folks
+1:40:00 good question Matt Mac good question because what does uh
+1:40:08 uh repel repaired ah see to repeal means you re you're
+1:40:18 revoking boss what does it mean to revoke or what does it mean to abrogate
+1:40:26 repealed annulled by the act of authority so if it's abrogated then you're using Europe
+1:40:33 authority to fully annul the situation not just hourly
+1:40:40 dismiss yourself from the table and put away what you've done publicly
+1:40:50 cast it away no we're talking about Annoying it for good but you can't do it for good
+1:40:58 because this slavery is Perpetual in your eyes what does it mean to revoke
+1:41:08 love to mad man reverse boss
+1:41:16 to revoke us to reverse so to reverse it means that they're going to do what you gonna do for us Mr Pope man
+1:41:27 to reverse it means that they are going to reverse the invasion have they done that are they going to do
+1:41:34 that or is it Perpetual slavery no the Pokemon saying are gonna reverse The Invasion
+1:41:41 stop searching you out stop capturing you stop vanquishing you I'm not going to reverse that
+1:41:51 what's the reverse of vanquishing is to restore you are they saying they're going to restore you what's the reverse of capture that's to
+1:41:59 free you freedom subdue freedom let you rise then I say they're gonna
+1:42:07 let you rise you know he's just gonna repudiate it
+1:42:13 say oh you know I discard our connection with that but they're not going to reverse it
+1:42:23 they're not going to revoke it are they they're not going to repeal it are they
+1:42:33 I don't think so and I leave thee I'll leave a router link for you that Mac Mac was
+1:42:42 referencing Vatican repudiates Colonial air Doctrine
+1:42:53 because it is a doctorate for us to be in Perpetual slave
+1:43:02 Vatican City marched 30 Vatican which is the Vatican or batikan House of the Khan Sign in
+1:43:09 is the original Vatican on Thursday formally repudiated
+1:43:17 they didn't reverse anything they just casted it it's guarded it
+1:43:28 this had a speech to me it is out of speech just a speech a worthless speech but they're not going to reverse the
+1:43:37 invasion and I reverse the Captivity they're not gonna set you free because
+1:43:43 we're talking Perpetual slippery let's go the Vatican on Thursday formally repudiated the colonial era doctrine of
+1:43:52 Discovery used centuries ago to justify European
+1:44:00 Conquest invade search out capture of Africa and the Americas
+1:44:09 [Music]
+1:44:10 old world saying it is not part of the Catholic Church teaching whoa that's it
+1:44:20 that's repudiation 101. you know it's not a part of our teaching anymore
+1:44:24 [Music]
+1:44:26 we don't have nothing to do with that ball then why did you issue it if it's not part of your teaching
+1:44:37 if it's not part of your teaching Pope Nicholas the fifth why did you issue it
+1:44:45 you can't come back 500 years later 600 years later and say you know what that's not really
+1:44:54 a part of our teaching we're not really down with that but 500 years ago we was all with the shits
+1:45:01 we love to invade you capture you and subdue you take your kingdoms
+1:45:10 possessions dominions we love that we love taking your goods we love Perpetual slavery
+1:45:18 we love appropriating to himself our successors our descendants
+1:45:27 amen because in the old world
+1:45:35 in 1828 love the top battles they know who
+1:45:41 the people that looked the color of that copper
+1:45:48 that were found here not brought here by the Europeans but found here boss
+1:46:05 Khan means priests in Hebrew but now applied to The Descendants so
+1:46:13 they could take the kind they could take your titles as long as they're born here not from here but just come over here
+1:46:22 invade you search you out capture you and then they have babies that are bored here and now they're the natives
+1:46:32 now now it's as if they are the ones founding because they're boring
+1:46:40 this is hijack 101. now they got the car but in Jewish they say Colin
+1:46:47 c-o-h-e-n Cohen is the car and American
+1:46:51 [Music]
+1:46:53 don't sound like American it's c-a-n I mean if anything is pronounced can can I have an apple can I
+1:47:01 have an apple American I'm American I'm American not
+1:47:13 kid car going crazy not kid con right so they
+1:47:21 took the con which means priests they took your priesthood they took your Priestly things
+1:47:31 movable all movable immovable Goods they took your
+1:47:39 possessions they took your kingdoms your domain they took everything man they Sign in
+1:47:47 they took the car and they applied it to their descendants
+1:47:54 born here boss they took the cup and they applied it to their
+1:48:02 successors so on one end it says to appropriate
+1:48:09 to himself and his successors the Kingdom's due to all the things that belong to the Noggins and convert them to his or their use and profit
+1:48:18 they can take your things put you in Perpetual slavery and apply it appropriate to themselves and their
+1:48:25 successors your kingdoms your things your stuff they can take your car
+1:48:35 even though you're the native copper color Naga found here and now apply an
+1:48:42 appropriate to himself and to his successors right descendants same
+1:48:50 they're doing it in a compressed way right here with this definition of American they they stole the car
+1:48:58 they stole the car they stole the car and they're applying it to their descendants
+1:49:06 they stole the car the kingdom they stole your dominions they stole the car
+1:49:14 and they applied it to their successors descendants
+1:49:26 they didn't repeal this thing they didn't reverse this thing they didn't revoke this thing left to Mac Mac
+1:49:33 they're just saying it's not part of our teaching after 600 years boss the Vatican acknowledge of the statement
+1:49:40 it's just a statement it's not even in law you know nothing's been annulled
+1:49:48 they put away their wife but didn't really do the paperwork to divorce this this this Heathen Heath in this practice
+1:49:55 they just made a statement the Vatican acknowledging the statement from its culture and human development department
+1:50:03 it was even by the pope it was a statement by the department of culture and human development
+1:50:11 that papal documents from 15th century were used by Colonial powers to give legitimacy to their actions which
+1:50:19 include slavery boss and the biggest known slaves you
+1:50:27 keep hearing about are these Negroes right negro chattel slave happening at the same damn time
+1:50:35 does Columbus sells the ocean blue in 1492. that they said anything about you over here in ships we're gonna get that
+1:50:43 Deuteronomy 28 for the death smell man they brought you from here and
+1:50:53 brought you to Spain brought you to Portugal brought you to West Africa brought you everywhere
+1:51:00 they took you back to bondage you wasn't supposed to see that way no more you're supposed to be the head not to
+1:51:08 tell they took you back to Egypt they took you back to bondage they didn't take you to America they
+1:51:15 took you back to bondage from America or they brought you in boats to to the
+1:51:23 islands or they took you from the islands and brought you to Florida Alabama yeah you got on boats but she was
+1:51:33 already found here and they brought you from here because it's all start here because this is the first board land
+1:51:41 coming out the water Yeah man so they
+1:51:48 are repudiating historical research clearly demonstrates that the papal documents in question
+1:51:55 written in a specific historical opinion linked to political questions have never been considered expressions of Faith
+1:52:03 Department said wow Sign in
+1:52:13 the Vatican departments admitted at the Bulls which gave political coverage to Spanish and Portuguese conquests in Africa and the Americas quote did not
+1:52:22 adequately reflect if not adequately not exactly
+1:52:30 kind of but not exactly the equal dignity and rights of indigenous you think because last time I checked they were
+1:52:38 invading searching out vanquishing taking all Goods movable and immovable Mana
+1:52:46 taking dominions land but that doesn't adequately reflect equal rights you think
+1:52:55 you think man it doesn't adequately adequately reflect reflect dignity
+1:53:02 quote it's only just to recognize these errors acknowledge the terrible effects of this assimilation policies and the
+1:53:11 pain experienced by indigenous peoples and ask for pardon oh you want forgiveness fool you're gonna have to
+1:53:18 talk to the Creator about invading Israel in Israelites
+1:53:26 you're gonna have to talk to Hawaii you think you can make recommends you fool
+1:53:41 the Roman Catholic church has long face accusations of being complicit with Colonial abuse is committed by Western Invaders and their descendants
+1:53:50 successors still in the car claiming to be spreading the Christian faith this is all we've been saying in a
+1:53:58 nutshell but it came from their Department it didn't come from the pope it was not
+1:54:07 a revoking was a repudiating left a Madman let's go
+1:54:16 remember one thing why not love to my balcony service man we've
+1:54:25 been talking about this right off the balcony seven eight years ago man
+1:54:38 all right buckle your boot bones it's gonna be one of the greatest Dismounts of all time
+1:54:45 you know how we do
+1:54:58 I'll lead us document you know we keep having to find it again and again and keep taking it down make sure you
+1:55:06 all this stuff make PDFs of all these links man I know my Aqua Tracy got us battle be popping off making sure she
+1:55:15 keeps the records for us as well it happens around quads in real time man you know
+1:55:24 come on man I mean this is the John excuse me St
+1:55:32 John's University
+1:55:33 [Music]
+1:55:38 uh document um from John Pierre Ruiz The Exodus of Empire toward a post-colonial reading of
+1:55:46 Christopher Columbus's El Libro de la profesias and we're talking to Pope we're having
+1:55:54 papacy you know starts off in 1892 with Pope
+1:56:00 Leo the 13th celebrating Columbus in the following words and they're
+1:56:08 celebrating the invasion right because even in 1892 and this is what we're catching red
+1:56:15 handed oh this didn't reflect this doesn't reflect the Catholic Church yes it does yes it does man because for Ferdinand
+1:56:24 and Isabella you got life by Columbus and all these invasions and
+1:56:34 expeditions all this colonial colonizing all this searching out invasion you got more life
+1:56:41 man the pope was still celebrating this in 1892 the Columbus quadrant centennial Sign in
+1:56:51 now that four centuries have sped since the ligaryen first under God's guidance
+1:57:00 touch Shores are known beyond the Atlantic the whole world is eager to celebrate
+1:57:07 the memory of the event and glorify its author you're praising God
+1:57:14 for this Invasion
+1:57:15 [Music]
+1:57:17 1492 Columbus sells the ocean blue this is 400 years celebration of
+1:57:24 Columbus invading searching out indigenous people and all these all
+1:57:32 these other mercenaries coming over right so don't tell me Suddenly It's not in your
+1:57:39 DNA suddenly you want to repudiate it you were still celebrating this stuff a hundred years ago man
+1:57:47 you were still outwardly celebrating this you still are because you need this you need this Invasion to exist
+1:57:56 you hijack you want us to be in Perpetual slavery you need this Invasion to exist what did Columbus say
+1:58:12 yeah you remember out the Bible detected that Colombia in civilian spag
+1:58:20 these are folios straight from Columbus's manuscript yeah
+1:58:27 El Libro de la professi that's the book of prophecies compiled by Christopher Columbus himself it says what this is
+1:58:35 the beginning of the book or collection of October takes or authorities sayings opinions prophecies
+1:58:43 concerning the need to recover the holy city in Mount Zion
+1:58:51 and the discovery and conversion of the islands and Indies don't this sound like the same doctrine
+1:59:00 of Discovery search them out invade seek capture this is the same palpable he's
+1:59:07 just putting it in his El Libro de la professi's book of Prophecy so again this is not preserved in the
+1:59:15 biblical attack of Columbiana and civilian Spain 1501 1502 this is what they're celebrating 400
+1:59:23 years later with the choir just continual event and this is what they still celebrate to this day The Invasion
+1:59:30 the capturing the thievery the genocide the massacre of our people the massacre
+1:59:38 of Israel the prophecies concerning the need to
+1:59:46 recover the holy city in Mount Zion what has that got to do with America boss if this is not the old world
+1:59:55 the holy city you're talking about Jerusalem you're talking about Eden
+2:00:05 talking about India Superior they said he's lost looking for India or he thought he was an Indian no he knew he
+2:00:12 was an Indian Superior old world that's why he's talking prophecies that's why he's rocking with
+2:00:19 the book of Ezra so so close looking for the people that's why he's looking for the grand car
+2:00:26 he's searching talking about China this is China you just forgot this is Cafe Marco Polo called China Cafe Cafe is
+2:00:35 Qatar we're talking car again karakatta now we're talking the great one history now we ask who who was
+2:00:43 President John and why did Genghis Khan still the car
+2:00:52 because God has come Genghis Khan stole the priesthood this is why you gotta dig on the great one so-called manga which means great one
+2:01:01 history connects directly with the biblical flow connects directly with the indigenous America flow
+2:01:09 don't you know Columbus is looking for the holy city Columbus is looking for Zaya Sign in
+2:01:17 to convert you Indians you nagas
+2:01:26 in Zion so they sent missionaries to convert US and Zaya
+2:01:35 and one of the things the scholars we used to ask uh I believe was Thorogood how are we going to convert Israelites
+2:01:43 to Christianity I guess they had to give us a new test and give us a new hero a brand new
+2:01:49 romance Templar Take the Wheel Columbus was looking for the holy city
+2:02:01 let's go back to Mount Airy and just like that as
+2:02:08 we smooth our way into the best Dismount of all time man and we'll keep digging man I mean this is just to bake our
+2:02:16 noodle you know a little noodle Baker fresh right on time for this Shabbat we're about to close out with this
+2:02:24 Deuteronomy but I'll leave you with these error links and we'll get back into it man the Mount Ararat man all
+2:02:31 right so now we did all that to establish the camper in the holy city Columbus is looking for the holy city the doctrine Discovery is all about the
+2:02:40 invasion of the Holy Land The Promised Land that's what the sorrow car belonged to
+2:02:47 and this is where Mount Ararat is
+
+## Chapter 12: Historical mapping and maps (2:03:01)
+2:03:01 so now you could just you know hike certain areas
+2:03:11 this elevation says 4 000 feet highest point six thousand one hundred feet
+2:03:20 all right again playing true
+2:03:27 play true got a little Drive man you know I'm gonna dig on a lot more man
+2:03:36 it's because you know we we can at least decipher um you know what they be trying to say right
+2:03:43 but again it connects back to this pilot mountains and they're just throwing a saw because they want us to know that the
+2:03:51 real Mount Ararat in North Carolina fits the biblical description
+2:03:59 of the resting place of Noah's art box they want us to think it's way out in
+2:04:06 Turkey Eric North Carolina Eric
+2:04:18 unincorporated community in the Long Hill Township of Surry County North Carolina
+2:04:24 situated on air ride is situated on or his name for the Ararat River again this Arab River plays heavy air
+2:04:33 ride is along the former Atlantic we were talking about Atlantis and
+2:04:40 Yadkin Yad now the yard is like the youth or the yacht in Hebrew right okay
+2:04:47 which means what to uh worship okay okay
+2:04:56 yeah right Railway line from Mount Airy
+2:05:04 or error but it is not going to say about error right you know so no it's just a small
+2:05:12 City nothing look nothing over here boss to Rural Hall okay okay
+2:05:25 one percent African-American 93 white ain't that so ain't that something I
+2:05:32 hate that ain't that a son of a ain't that a some of us let's check out the
+2:05:41 ncpd.org for North Carolina pedia they shout out to my North Carolina family man I got family man all
+2:05:50 throughout North Carolina man uh my grandmother has her people from South Carolina yeah I'm saying my my Sign in
+2:05:58 Pop's people from Georgia and Louisiana you know I mean so we all over man we all over here man
+2:06:06 Cali all over this mess so all right sorry this is interesting okay
+2:06:15 this is more validation all right so ncpd.org says the mountain is an isolated Peak
+2:06:23 remember it's like the mountain away from mountains isolated surviving from ancient mountains
+2:06:31 this is from North Carolina pedia.org they're talking about all the pilot
+2:06:39 mountains so this is the one we talk about they have eroded away so this it just
+2:06:47 survived the erosion that's why it looks like a giant tree stump right the P classified as a Monda knock stands
+2:06:55 1500 feet and again wouldn't that be the perfect Landing place for Noah's ship
+2:07:12 so they're saying it's 1500 feet above the surrounding country Society served as a landmark a landmark a landing strip
+2:07:20 a landmark for Indians uh and then Pioneer white settlers like we
+2:07:29 got in that video right hijacks it appears as Mount Ararat or
+2:07:35 stone head on the fry Jefferson Man car economy wow
+2:07:43 so they're telling you to your face that this Pilot Mountain right
+2:07:55 appears as Mal Ararat or stone head now who's this song man
+2:08:03 is it a ancient stone carving is it a giant man I don't know
+2:08:09 mud Falls will take the wheel man but we're not making this up this ain't no new Scion on these Maps it was called
+2:08:18 Mount Ararat but now they change it to Pilot Mountain like these other potted mountains as a throw wall
+2:08:27 but what's a pilot all right
+2:08:37 Mount Ararat or stone hot stone head on the fry Jefferson map 1753 Mount Ararat on a college map
+2:08:46 c-o-l-l-e-t 1770 and the price map 1808 in subsequent Maps show it with the
+2:08:56 present name called gemaki back to that right j-o-m-e-o-k-e-e
+2:09:06 by the Indians meaning the great guide like Noah like Noah's Ark
+2:09:13 like Hawaii the devil's dead on Pilot Mountain is a small Grotto and whenever they say
+2:09:20 Devil's then now you know we talking dragons because something even translated uh
+2:09:27 one of the names they call it we'll get it man but they translated it as burning or the burning so something
+2:09:35 was was burning but we're talking dragon fire whether we're talking controlled uh you know
+2:09:44 hijacked nuking and burning up the place I don't know but the Devil's Den is typically code word for dragon's dick if you know what I
+2:09:53 mean on our investigation we we have a book called uh the devil tree
+2:09:59 of El Dorado which is another Mountain tree stump called the devil tree and it's clearly a tree stuff Mighty tree
+2:10:08 stump like Mount or Rima and it's the home of these dragons and it's the Lost World they call it if they're talking about the dragons and
+2:10:16 it's explorer that literally saw the leathery wings of these dragons as he was up there
+2:10:23 but it's called the devil tree right so when they call things like leviathans even referred to as Satan they said uh
+2:10:32 in the etymology of Leviathan on etimon etymology so they like to refer to our Sign in
+2:10:39 dragons as Devils demons right Christians do you know because that takes the
+2:10:46 that takes the blame off of them if we are looking at something else as a devil and not the adversary being
+2:10:54 the ones that are invading us searching us out and capturing us
+2:11:01 vanquishing us that's the enemy right that's the adversary that's Satan right that's your acetone
+2:11:09 that's your adversary these dragons was helping us not fighting against us it was fighting
+2:11:16 against a hijack so the hijack called the dragons adversaries or Satan's or
+2:11:22 Devils uh you see it's word play but there is a Dragon's Den
+2:11:29 on this mount air rack all right from which a steady breeze blows all the time and that's
+2:11:37 it says see also the Brushy pounds man okay okay
+2:11:44 making my Dismount man I mean but interesting uh pilot plot twist right so
+2:11:53 check out uh oh yeah yeah I mean go crazy you know
+2:12:01 like I said I barely had time to search out and finding maps and all that but I'ma look for it man y'all y'all do the
+2:12:09 same Mount Ararat Stone head fries Jefferson map 1753
+2:12:31 all right a lot of stuff is really pretty
+2:12:38 smoothness but I pull it up and you can let me know what you can find on it all right that's gonna take me to the same spot all right perfect perfect
+2:12:46 perfect we're gonna see these Maps on our destination so yeah we can look
+2:12:54 and get more details on hey okay I already got it up I already got it up
+2:13:02 like I said you know everything's pretty small it's hard to see but apparently you know the Mount Ararat is
+2:13:08 literally titled Mount Ararat on this map sorry that it's hard to see but you know you see that it it's a real thing
+2:13:18 fry Jefferson Matt was a surveyed in 1749 by Joshua fry this is off the North
+2:13:25 Carolina room.wordpress.org so separate substantiating recounters man talking
+2:13:33 this Mount Airy flow right because the early European
+2:13:40 settlers call it Mount era after the biblical flood store so
+2:13:52 [Music]
+2:14:00 so Maryland like Marion Virginia like virgin land uh Carolina's
+2:14:08 like the Cara we're starting to really see clearly and why would these early European
+2:14:15 Invaders call this Mount Ararat and then change the name to Pilot
+2:14:21 Mountain you feel me if it was just some play play you wouldn't have to change the name you wouldn't have to change the name
+2:14:30 but here you see Ararat River Okay cool so they blew it up for us so that we can see because the other one
+2:14:38 was so small ah okay so that's upper sardtown
+2:14:45 yeah yeah the yard kit or Deep River
+2:14:52 in the Arab River come come
+2:14:59 right in your Facebook we're talking America right Sign in
+2:15:13 and they said also see the Brushy mounds and they referred to right here one sees the Brushy Mountains and the Blue Mountains and the high range beyond the
+2:15:22 New River so this is a high highest mountain range it's isolated and there's perfect flat
+2:15:31 Landing areas that used to be trees giant trees huh and you're talking Noah's Ark right
+2:15:41 and you're talking to Carolina's in Virginia and all this fruitful eating type of land seems like the perfect Landing place for
+2:15:48 Noah not that snow-capped volcano in Eastern Turkey right
+2:16:05 Pilot Mountain the public are informed that the Ascension to the top of the Pinnacle has been made safe and Easy by
+2:16:13 iron handrails in steps where it was necessary and a good Carriage Road much farther up the mountain
+2:16:21 then formally Travelers passing across Blue Ridge can visit this place and only
+2:16:29 lose four miles of the road of the route but you're gonna have to pay as man and a horse per day
+2:16:38 we gonna get some Shillings out of you look at this giant tree stuff man
+2:16:45 oh everything else he wrote it millions of years and now it formed the perfect look like a pyramid right
+2:16:58 first no depiction of Pilot Mountain to appear in a newspaper engraving from the weekly Chronicle and Farmers register in
+2:17:06 Salem OR Jerusalem North Carolina
+2:17:12 Pilot Mountain the Civil War all right in 19 1861 in February the state of Care North
+2:17:21 Carolina held a referendum voters would decide two issues first should North Carolina call a convention to decide
+2:17:30 whether to secede from the United States of America and if so who should represent each voting district at such a convention the final tally was announced
+2:17:38 on March 10th Tar Heels citizens and voted by narrow margin of 661 votes not
+2:17:45 to hold a secession convention and they had elected representatives should such a convention be held who
+2:17:53 would have voted 74-46 against secession even saw most people realize that if a
+2:18:01 convention were called the secessionist driven by hysteria would manage to find a way to win the vote so the convention vote
+2:18:09 itself is more important should we break off or should we stay with the rest of the hijacks is what
+2:18:18 they're trying to say well should we do our own thing yeah man hijacks trying to figure out how to cast
+2:18:27 lots in the Promised Land then they had uh they were overwhelmed
+2:18:35 by events and the worst disaster in the history of the United States would be underway right from the start there was zero chance that that the Confederacy
+2:18:42 would succeed and in the end it would be those who oppose the disaster who paid the high price
+2:18:55 I'm belly flapping but take your time really dig on this because you see I was a this is all connected to
+2:19:03 Naga Wars all our Indian wars were happening all during this time that they're invading and they're trying to figure out how to
+2:19:11 divide Our Land
+2:19:30 hijacks it and I mean this is who all these hijacks we saw in the videos related to
+2:19:37 their ancestors were on the front line of this massacre over all these hundreds of years
+2:19:46 so they can go now with their dresses on and their rifles and act like it's all to the good Sign in
+2:19:58 yeah you're talking demon for real you're talking adversary for real
+2:20:12 you know so these are all the Articles you know about this Main Attraction there bring your children bring everybody
+2:20:20 to Pilot mouth oh it's a peculiar formation
+2:20:32 oh man you know we're gonna dig on it some more I'm just you know just pretty amazed man
+2:20:40 at what we're finding so far what we cooking up man cause a person who raised the report Mitch took a cargo
+2:20:48 of cooking Stones being hard to Saint East Island's hardware store
+2:20:58 come on man just digging on it with y'all man belly
+2:21:10 flopping y'all got the link take your time with this I mean trees like you man what I see
+2:21:17 a mighty tree stuff is this what Noah pulled up back
+2:21:25 now they got their buggies horse and buggy now they posed with their rifles
+2:21:35 and their pistols that peaceful group and the buggy came
+2:21:44 around yeah okay okay this peaceful group with their rifles right
+2:22:08 because I'm trying to figure out this says apparently a huge crowd attended and the aeronauts human and canine returned safely to
+2:22:18 Earth the hell we're talking about it before so
+2:22:26 some show to be performed on Labor Day at Pilot map a huge crowd shows a
+2:22:35 and the aeronauts human and canine so they got their dogs or we're talking about dog-headed people I don't know man
+2:22:43 it's crazy though these shows were produced by the by the
+2:22:50 grace Shannon company just over a year ago another of the aeronauts L and Odell was killed with his balloon person to
+2:22:58 flames and collapsed sending him plunging 300 feet to the car they better stop playing Hijack will be
+2:23:06 on that play play slipping and falling
+2:23:17 oh that's that's why they call it Pilot Mountain Man this is crazy talk
+2:23:35 and Years Gone and Years Gone by used by Indians as a guide or Pilot man
+2:23:44 who else was using this as a guide who else was using it as a guide or a pilot if it was used All This Time by the
+2:23:52 ending could it have been used by Noah himself is that possible
+2:24:00 why are they using it as a guide would it not be a guide a great guide for Noah
+2:24:17 and now they popping off man okay
+2:24:29 I mean you see how much it's a wealth of information in this uh link right here it's amazing North Carolina room dot
+2:24:37 WordPress is popping off on this Pilot Mountain Mount Airy flow man you go dig on it man I'm just
+2:24:46 tripping man this is awesome back to the video okay all right let's go
+2:25:03 great book here out of the North Carolina Gazette second edition a
+2:25:10 dictionary Tar Heel places by William S Pat just looking at some of these definitions uh
+2:25:20 [Music]
+2:25:21 they got air down here era community in Surry County or Arab River
+2:25:30 okay area River rises in Virginia slow and flows South across Surrey Sign in
+2:25:38 County into Yadkin River pairs on the college map so another Source telling us that it is on all
+2:25:46 these Maps the collet map 1770 named for the biblical mouth era
+2:25:55 why are they telling us this it could have been a coincidence that it's called air retina it's named
+2:26:04 for the biblical male era it's a it's a connection it's a Biblical connection they're not going to tell you it's the
+2:26:12 original right let's go
+2:26:24 you know they also said his spells sometimes with a t like a t a r Tara tar
+2:26:33 you see me kind of just searching this Arab River flow
+2:26:39 just trying to get some glimpses at this River just searching
+2:26:47 just searching investigating with my nuggets this is from Mount Airy news where I connected
+2:26:55 with my air rat now they talk about protecting the river land uh-huh
+2:27:04 the Arab river is seen from the Green Way below East Pine Street
+2:27:11 Saturday the city voted on an easement for the parcel of land north of this area where the greenway will be extended
+2:27:20 federal government has a long history of setting aside land to protect it from development or established parks and now
+2:27:28 Mount Airy Iraq officials have taken similar action on property along the
+2:27:35 Arab River Mass so now they talk about protecting protecting right after they invade after
+2:27:43 you invade you want to protect ain't that so that we were talking a lot about this
+2:27:50 Jamal key right they turn it into a campground
+2:28:03 now they say hey man this is where it all pops off you want to talk Beginnings man hey
+2:28:10 this is where it all begins Jamal key means great guy they say us from the language of the sorrow or the car okay
+2:28:18 Pilots so great guy this is where all the Adventure begins balls
+2:28:31 Genesis chapter a this is where all the Adventure began
+2:28:51 Genesis chapter 8 whatever version you're getting you know it's good to compare
+2:28:58 just so you're gonna have that this art kitchen rests on the mountains of era
+2:29:10 just looking if anyone uh had any other word except for Ararat maybe that can
+2:29:15 also give us another ping pow you know thank you
+2:29:23 ran into this cardu situation which is another bread uh bread crumbs you know I
+2:29:30 mean another Trail to follow what the car do but something tells me that they're just trying to tie that more into the turkey
+2:29:37 flow you know but we searching we searching
+2:29:56 Brazilian version about car do right and cordu until these locations became convolated
+2:30:05 the tar gun target meme for Genesis 8 Genesis 8 interpret error as
+2:30:13 call drone or encardo so now you could probably cross reference this car do and see
+2:30:22 you know if there's any car do flow in North Carolina you know it's called drone flow you know you've
+2:30:31 seen anything else connecting this cardia situation because this is what they're trying to use to put it over there you know
+2:30:40 connected with Armenia turkey and you know so-called old world over there
+2:30:54 I'm just digging on those blood search for or knows our certain searches for Noah's arm Sign in
+2:31:03 so what kind of ways they've been searching man I'll leave the link you you search it out you let me know man
+2:31:11 the Torah does not describe any particular holiness about the art and so little attention is
+2:31:18 given to its fate after Noah's departure so they just forgot about it huh at the end of Genesis Flood narrative
+2:31:27 when the flooding subsides the ark is set to come to rest on the mountains of era oh
+2:31:35 so that's one mountain right it's a mountain range it's plural it's the mountains keep that in mind because this
+2:31:43 error act all the way into Virginia too so it could be in Virginia right could be
+2:31:50 with the air rap Paradise in Paradise California man so come on could be a Cali I don't know
+2:32:00 the book of jubilees specifies a particular Mountain naming a little bars I didn't even know about
+2:32:07 that name l-u-b-a-r that's another hard hit to look up all right all right
+2:32:16 fascinating fascinating recap
+2:32:27 back to the car do flow we gotta look into that car do
+2:32:35 New Zealand hoax you know everyone's searching it's kind of like Preston right it's kind of like the Cities of Gold
+2:32:44 kind of like Atlantis right everyone said they found it but nobody believed him
+2:32:51 over there over here nobody will leave got astronauts looking for this stuff
+2:32:58 man now just side note there's also a Mount
+2:33:04 Gilead North Carolina just side no side no it's all Soul mouth clearly North
+2:33:12 Carolina Town Creek Indian mounds downtown Mount Gilead just know there's also about Gilead
+2:33:21 North Carolina all right let's keep that in mind keep it in mind for the dismount
+
+## Chapter 13: Deuteronomy and conclusions (2:33:32)
+2:33:32 now this your monkey Trail leads around the base of the pinnacle
+2:33:39 just picking up from here the grassy Ridge Trail also connects to the corridor Trail which goes to the parks
+2:33:46 river section and to the mountain to Sea and sword town roads so we've been talking sword town but what's up with
+2:33:54 this mountain it sounds like I don't know Intrigue to me you know what I mean so the mountain Sea Trail
+2:34:03 long distance truffle hiking backpacking traverses North Carolina from the Great Smoky Mountains to Outer Banks the
+2:34:10 trails Western endpoint is at the cling man's dog the clay man it's getting crazy but it
+2:34:18 connects to the Appalachian Trail right natural by law Take the Wheel so
+2:34:26 yeah yeah this mountain to Sea Trail ain't nothing to see here balls I've been to
+2:34:34 all the state parks nothing to see here boss nah man it's a lot to see it's a lot they won't let you see
+2:34:43 and if you can see clearly from this high elevation you said you have a perfectly flat Horizon which is
+2:34:51 impossible on a bar Earth a lot of these mountains you wouldn't even be able to see from that distance on a ball Earth because of the curvature
+2:34:59 but they call it a mirage it's okay boss it's a flat play yeah man uh
+2:35:07 what's this clay man's dog about making it this man asking some questions whoa interesting
+2:35:16 clean man's Dome is a mountain in a Great Smoky Mountains of Tennessee Tunisia
+2:35:24 and North Carolina in the Southwest United States its name in Cherokee is Kawaii Sign in
+2:35:35 meaning Mulberry Place wait a minute I call Cap I'll call Cappadocia once
+2:35:43 again you think this Cherokee name just means Mulberry man I think we gotta look a little deeper
+2:35:51 into this name Kawaii right I think so
+2:36:00 why you know Eve uh you know like Adam and Eve they say Noah is like the second Adam
+2:36:08 right because he repopulated the Earth according to the biblical story so
+2:36:15 he would be like an atom you know his wife would be like an e for God she is also called after
+2:36:24 life for existence since she's the first mother Eve is also known as Kawa in The Book of Enoch with the
+2:36:32 c-h-u-a-h-qa or Hawa sometimes you take the C off the chaos right Kawaii or Hawaii
+2:36:39 existence she's the mother of existence got it she's named after existence got it
+2:36:46 very simple hit the Easy Button that's simple so its name and Cherokee is Kawaii like
+2:36:55 Kawaii almost like Eve man but let's go let's go I'm just putting this together in real time with you man we talking
+2:37:02 about this clean mess doll that said the highest mountain in the Great Smoky come
+2:37:10 on man we got these highest mountain points right you think Noah put up on one of these high mountain points
+2:37:17 this flat level type points right where he can land on a flat level playing right that they're
+2:37:26 calling maces or whatever names they use it right now they're saying his name means Mulberry man I mean let's let's look
+2:37:34 more into this man Kawhi right Kawaii
+2:37:41 no searching in the concordance they didn't have it with the w but they have it with the V and if you remember clearly
+2:37:50 if you remember clearly boss according to the ancient Hebrew chart
+2:38:07 oh they took it down wow y'all see this I'm glad y'all was here to witness this
+2:38:15 with me man cause this is the one that we always like to use and suddenly it's Error 404 you know what the 404
+2:38:24 stands for side note is it stands for room for for this is I
+2:38:31 believe in Pennsylvania or wherever where the they invented the internet and this is where they would uh do the
+2:38:38 correspondence from and whatever people were searching they would have to you know try to find the answers and send it
+2:38:46 back and when they didn't have it it would say error and they'll send the air to room 404 anyway
+2:38:54 took the Hebrew chart down ain't that something was let's look uh elsewhere paleo
+2:39:02 Hebrew same one
+2:39:09 oh there we go I'm glad we are resourceful man let's go
+2:39:18 so the Kawa the wa again means security the how or the hey means reveal breath
+2:39:25 look like look out mountain right look reveal you want that look you want that Revelation you want that ah because the
+2:39:33 sound is an ah why every breath is wow in hell that's your feminine and your
+2:39:42 mother not your not the man with the arms raised that's your mother feminine that's Mama
+2:39:49 wow that's masculine that's the security that's the father giving you that additional security right
+2:39:57 that hook you hooked in you you're anchor that's your anchor that's your foundation so we say it's the breath and the
+2:40:06 security or breadth and the foundation or the foundational revelation that's your Hawaii that's every breath
+2:40:13 inhale feminine exhale masculine right so Sign in
+2:40:21 they're talking why but they changed the wall to the Vive right with the V
+2:40:29 they went from the WAW to the VAV so when you look at a while
+2:40:38 sometimes they got the of uh the Hava or Eva or Kiva right or they'll do like
+2:40:48 um hey yeah they'll put the yaw in there in place of the Y as well right so
+2:40:55 they did the same thing with this word kawaii they they took the Y out and put a v or a v
+2:41:08 now check it with the V we're at the VA the valve which is the wa
+2:41:15 they said before it this name means
+2:41:25 Mulberry place okay that's all they gave was Mulberry place we look up kovalev or Kawaii in the
+2:41:32 Hebrew it says to burn scorch and they just talked about the devil
+2:41:41 mountain or whatever you know so they're talking about dragons I'm out of here boss get my teeth
+2:41:51 popping off it over two hours all right but kaval to burn to scores
+2:41:58 now there was also a fire that popped off like 500 Acres burned down around this area so but
+2:42:06 you know its name comes from the Hebrew to burn so we could easily be talking dragons as well
+2:42:14 Brown driver Briggs burning right burning cabal verdict but that's not the
+2:42:22 only definition from csmedia1.com
+2:42:33 it says the word wait or hope comes from the Hebrew verb Kawa
+2:42:41 now they put the W on it before in the strong Concordance I look up Kawa and it comes up nothing
+2:42:48 boss I gotta put the v in to get the burning the scorching if I just put the W what
+2:42:56 do I get nothing boss I get no results right I
+2:43:06 get no results I get no results found but with the video I get this Burning burning
+2:43:14 scorching yet there's a Hebrew verb Kawa that exists that's not in the strongest with
+2:43:20 coordinates meaning to tarry weight or hope and what were they hoping for when they
+2:43:28 were in that Arc waiting for dry land in the Fleur right what were they carrying for sending the dove you know
+2:43:37 to find some dry land right what were they hoping for what were they waiting for so the indigenous
+2:43:46 I think you're calling this Kawaii the indigenous
+2:43:53 are calling this Kawaii because they are waiting there or hoping
+2:44:04 and what has it got to do with the burning the burning ones the seraphine the dragons
+2:44:13 that's a lot more than Mulberry place I would say whether we talking Bernie scorching or whether we talking waiting
+2:44:22 on Hawaii hoping in Hawaii hoping for that dry land after the flood could be talking Noah's Ark we're
+2:44:30 talking era right and there's a lot of other areas you know to look into of course they got the
+2:44:38 turkey flow but you got Virginia as well and Pennsylvania
+2:44:44 uh uh Australia yeah okay and we've got some more areas to look at
+2:44:50 too so just keep that in mind man just looking at arid meanings you know they just always want to take us to
+2:45:00 Turkey man so but this area meaning sacred land or Highland so Mount Airy just refers to a
+2:45:08 Highland or sacred land which is what we're talking about with the Pilot Mountain right Sign in
+2:45:15 high elevation isolated a mountain away from other mountains flat
+2:45:23 flat area tree stump like sacred right so it has to be connected to the sacred
+2:45:30 land or the Promised Land or we're just talking about America we're just talking about a man
+2:45:37 the Euphrates in America right because they weren't also connected to the mountainous plateau in Western Asia
+2:45:45 but where's Asia boss from which river from which flow in different directions the Euphrates we
+2:45:52 talk of Mississippi that we got to be talking Carolinas we got to be talking the South right
+2:46:01 all the way up to the north so area connect the name area connects
+2:46:08 to Sacred land or Kawaii
+2:46:21 Mulberry place or the place that you're hoping and waiting and tearing
+2:46:29 for one the Creator to save you out of this flood because only
+2:46:38 this one family emerged according to the script right so God
+2:46:52 yeah there's there's even a place in North Carolina called the Noah's Ark wildlife and I said come on Bob
+2:47:01 so we're not always looking connecting North Carolina to Noah's Ark not just Mount Ararat that happened to be named
+2:47:08 Ararat which means sacred high place but we're talking about Noah's Ark and
+2:47:17 this is Noah's Ark wildlife Association in North Carolina man I'm just saying too much validation too many
+2:47:26 body bags hey like I said man we out of here with this man uh
+2:47:34 do it around between me right because the one they like to focus on and say oh
+2:47:42 yeah y'all got it wrong it says Hawaii with senior backing ships to Egypt Deuteronomy 28 60 yeah on a
+2:47:51 journey I said you should never make again this is out the new international version
+2:48:00 or why I would send you back to Egypt and ships
+2:48:09 so is this telling us that um saying I'ma send you back to a
+2:48:17 particular place urge both you know perspectives um
+2:48:25 if it's a particular place and if Egypt is America
+2:48:32 Egypt also just means bondage so Egypt could be wherever it is taking place it doesn't have to need a
+2:48:41 particular area but if it is just designating the old age of America
+2:48:50 certain area in America because the entire America is you dig in there
+2:48:58 a way which Allah said you know say it's just one way you know oh yeah he
+2:49:06 was taking ships uh from Africa and you know even in that would make sense taking his
+2:49:16 shifts from Africa to America but we're supposed to be being brought back in Egypt right to
+2:49:24 Egypt so if the narrative is the transatlantic slavery we were brought out of Africa to America
+2:49:33 and you're reading the prophecy saying that I must stay back in ships to Egypt on a journey I said you ain't gonna ever
+2:49:42 make a game even that's a body bag that we can't be coming from Africa going to Egypt on a boat if they find us in Africa then we
+2:49:50 don't have to take a boat to get to Egypt over there we would have to take a boat to get to Egypt over here
+2:50:01 you don't always have to take a boat across the Atlantic Ocean box you could be found anywhere in the Caribbeans Sign in
+2:50:08 Haiti anywhere and brought to a specific miseryem location if you're talking
+2:50:14 location if you're just talking bondage bondage could be anywhere and this could be translated you know I'm gonna sit
+2:50:22 back to bondage and ships whether they're taking you from America uh Africa Australia anywhere I'm sending
+2:50:31 you back to slavery and there you're gonna offer yourself for sale to your enemies as male and
+2:50:39 female slaves but can't nobody buy your back or as some would say redeem you can't nobody buy you out of this
+2:50:46 captivity can't nobody redeem you can't nobody save you but the most high
+2:50:54 because you know they bought us so they couldn't mean I couldn't literally no one can buy you because they did buy it so
+2:51:02 you know never in history did we offer ourselves as slaves and people turn that down but
+2:51:10 did they redeem us could they bring us out of this Perpetual slavery no the pope is just now saying uh
+2:51:19 well what do you say I'm going to repudiate what do you say man
+2:51:25 not even the Pope the department the department of human affairs
+2:51:34 under Pope Francis is now talking about repudiating this colonial era doctrine of Discovery because they didn't
+2:51:43 discover man they didn't discover nothing man nah
+2:51:55 we were supposed to be the head not the tail they didn't buy out of this perpetuals ever too they just repudiated they're
+2:52:03 not even reversing it to this day so getting back into bondage
+2:52:11 is what the translation is translated we were taken into bondage again and we weren't supposed to you know go that
+2:52:20 route again we're not not supposed to go that way again we're not supposed to be the tail again we supposed to be the
+2:52:27 head but they're smile
+2:52:39 you know no matter congratulation you get
+2:52:54 you're supposed to be the head not the tail that's your order that's your design to go back to bondage it's a way that
+2:53:02 you are not supposed to be gone you're never supposed to see that again you are making it possible
+2:53:11 by not witnessing why not witnessing our code
+2:53:19 the code of the cons is the code of conduct the code of the cons is the code of Khan
+2:53:29 duct then the curses of disobedience
+2:53:38 but now you say hey man in the morning verse 67 if only we were evening in the
+2:53:45 evening if only it were morning you weren't supposed to be in mourning you're supposed to be
+2:53:53 enjoy and peace we decide to serve other gods here we go
+2:54:01 again so Hawaii brought a nation we that is in the midst of this shall
+2:54:11 Mount up higher and higher that's 43 right verse 49 of why would bring the nation against
+2:54:19 against you from far from the ends of the Earth don't that sound familiar
+2:54:26 and now they've invaded vanquished captured subdued and put us in perpetual
+2:54:33 servitude because they have swooped down like a vulture
+2:54:41 a nation who's totally don't understand with feared countenance that's not
+2:54:47 regard the person of oh nor so favored to the young and he shall eat the fruit of your cattle
+2:54:56 from the ground right movable your immovable Goods until thou be destroyed Sign in
+2:55:03 Vanquish subdued Perpetual Avery
+2:55:13 it's supposed to be us we're supposed to go by this way again right
+2:55:23 in the wash I'll bring you back into bondage in ships we didn't all come here on
+2:55:31 ships we were brought back into bondage and ships they found us here and brought us
+2:55:38 back into bondage and ships dropped us off all throughout the islands all throughout Portugal and Spain they brought us everywhere in bondage in
+2:55:46 their little ships 40 at a time 60 at a time there wasn't no millions of people from Africa coming over here they found us here and brought
+2:55:55 us back into bondage back into Egypt when I'm talking about one designated
+2:56:02 air talking bondage by the way where I said unto you thou shall see it no more
+2:56:10 because you supposed to be the head and not the tail because if you're working diligently you
+2:56:19 keep the bow into the voice of Hawaii your power to observe to do all his Commandments
+2:56:27 which I command you this day that Hawaii will set you high like era
+2:56:36 [Music]
+2:56:37 like Pilot Mountain high above all the nations of the Earth like the prester come like the America
+2:56:46 God and all these blessings all this is about ruca shall come upon you and
+2:56:55 overtake you have you ever been overtaken by Baruch by blessings have you ever been overtaken what's the last time you remember being overtaken by
+2:57:04 Baruch you woke up and said man I have so much Baruch today all day I just got blessed all day
+2:57:12 that's supposed to be your day every day manager if you shall hearken shall listen to the voice of Hawa
+2:57:20 man Baruch shall you be in the city but roof shall you be in the field but Rook shall be the fruit of your body your children Baruch shall be your land the
+2:57:29 fruit of your land in the food of your cattle the increase of your kind and the younger your flock Baruch shall
+2:57:36 be your basket in needing needing Trope you're Baruch when you come in you're Baruch when you go out and Hawaii will
+2:57:45 cause your enemies that rise up against you to be smitten before you don't that sound like King David
+2:57:53 something like that Covenant I'll walk out with David that Covenant of Peace in Psalms 89 where he calls David his
+2:58:01 firstborn Bond who is President John Hosea 3 and 5 Israel returns
+2:58:10 because you are hearkening diligently observing the Commandments keeping the
+2:58:17 code ktc got to be a lifestyle not a hobby our mission at 432 to drop radio is ktc
+2:58:27 mhoe keeping the cold most of everything that's our mission we can't do everything perfect we know but that's
+2:58:35 our goal as nagas as a tribe period can no one take that away from us man that's in a hard ball
+2:58:43 that's why we was raised up you ain't gotta like us but you go on respect who was raising us up man
+2:58:51 and our enemies Hawaii will cause our enemies that rise up against us enemies
+2:58:59 adversaries Satan's Devils Invaders hijacks that rise up
+2:59:08 against the Khan that rise up against the cons to be smitten
+2:59:17 before us they shall come out against us one way and flee before us seven ways Sign in
+2:59:25 what's the last time you saw them fleeing seven ways not knowing which way to go fleeing because they are afraid
+2:59:31 they're afraid of us they're afraid of you cause now you got the Magic Eye you got
+2:59:39 the dragonfly perspective which they call the evil eye the one with the Evil deadly glads
+2:59:48 because you see clearly because they have tried to extinguish Your Capacity to see the light
+2:59:57 but they can't put out this fire cause the fire keeps burning in the water keeps flowing
+3:00:08 Allah
+3:00:11 [Music]
+3:00:15 Allah was this has been the
+3:00:23 119th installment of the press to John investigation and I wanted to do it in a way that you know you even know he was searching for
+3:00:31 the president but you knew we over here in the Holy Land The Promised Land talking about air riding Pilot Mountain
+3:00:39 talking about Noah and who is Noah but a priest and King priest king progenitor
+3:00:47 of these new tribes right in the so-called New World After the flood
+3:00:56 priest king is no Shem is a priest king as well right
+3:01:03 so is uh Abraham so is Isaac and so is how qua Jake
+3:01:14 and so are you you are the collective hamashia you see clearly together we do this
+3:01:22 together we rise together we fly together dragons on the wall Allah
+3:01:33 119th president Johns look out for 120.
+3:01:38 coming in hot my knives yeah
+3:01:46 Deuteronomy 28 says the Lord they pronounce it Yahweh then they say it's
+3:01:52 from Strong's 30 68 which is from java say it with me body bag
+3:02:01 cause we just said what they replaced the W's with these all right
+3:02:09 and instead of saying how wide would a w they say V
+3:02:15 and turn the Y into uh by
+3:02:24 they turn the w into a v they turn our security right they they
+3:02:32 tweaked the frequency of our security right in a baseball and we need our security because we ain't about that vein security we don't
+3:02:41 want no vain breath we don't want no vein security no vanity on the wise name we're observing the Commandments
+3:02:49 keeping a cold so why would why would you change why would the hijack change your W to a
+3:03:01 maybe so you can uh say when you talk about the Lord instead of Hawaii
+3:03:10 they say yeah yeah way they don't say why right
+3:03:17 this Yiddish is out of control modern Hebrew is out of control paleo Hebrew return
+3:03:25 to wow
+3:03:32 the water for surfing the wave with the cons we're gonna keep the water flowing keep the fire burning if you made it
+3:03:41 this far you made it to the end man you you barely flopped you did what you had to do to get here to the Dismount go
+3:03:49 ahead and leave a number nine in the comments for the night called keep supporting our fans keep supporting Joy
+3:03:56 world I'm not good why is it a cause for your continuing support and AI raising
+3:04:02 it up to the 20kmar remembers mhoe most high over everything balls and
+3:04:10 everything you're doing to help us man help us contribute to our land help us contribute to the movement man you know
+3:04:17 I mean to make sure we have a presence make sure we're protected make sure the tribe is all the way up all the way on
+3:04:25 Kong Kong you're doing it for us man and we stay most over everything man
+3:04:31 yeah man we gotta everything happening the orders are
+3:04:41 going out and we support we appreciate your support and we support you but notice so hey man I'm gonna press the
+3:04:49 flow and the most high over everything is forever water to the cause stay up
+3:04:57 sooner choose up foreign
+--- END OF TRANSCRIPT ---

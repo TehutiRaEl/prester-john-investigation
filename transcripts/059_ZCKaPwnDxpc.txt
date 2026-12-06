@@ -2,12 +2,1506 @@ n: 59
 title: khandrop 2020 | Prester John #58 | Hindu Kush Ethiopian Kofar-al-Turak Kinite Guardians of the GRAIL
 video_id: ZCKaPwnDxpc
 url: https://www.youtube.com/watch?v=ZCKaPwnDxpc
-duration_seconds: 11951
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 11951 (3:19:11)
+published: 2020-09-02
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 5689
+likes_at_capture: 272
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-11-29 03:44-03:53 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 1403 (1380 verified from the saved panel PDF + 7 from the live-panel tail read, 2026-11-29 03:44-03:53 PST + 16 from the follow-up seam-fill read, 2026-11-29 04:07-04:16 PST; the seam-fill re-read confirms the 6 finals 3:18:16-3:18:57 verbatim (the 3:18:32 re-read is a truncation of the banked text, which is fuller))
+first_segment: 0:02
+last_segment: 3:18:57
+fetched_date: 2026-11-29
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/059_ZCKaPwnDxpc.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space.
+- TAIL: 7 segments 3:18:08-3:18:57 from the live-panel tail read (same browser run as the PDF, 2026-11-29 03:44-03:53 PST). OVERLAP = 0 segments: the report gives NO verbatim text at/near the PDF cutoff (finals only); the finals rest on the report's statement that they were 'verified in full by element read' and on the seam. A follow-up panel re-read is delegated to corroborate them. SEAM FILLED 2026-11-29: the 16 segments 3:16:02-3:17:58 were inserted from the follow-up panel re-read (browser task ran 2026-11-29 04:07-04:16 PST, measured); the re-read confirms the 3:15:55 overlap segment and the 3:18:08 boundary segment verbatim, and confirms the 6 final segments 3:18:16-3:18:57 verbatim (the 3:18:32 re-read is a truncation of the banked text, which is fuller and stands). The seam is now continuous (3:15:55-3:18:08, max jump 11s). Last segment IS now independently corroborated by the second browser run (the seam-fill re-read, 2026-11-29 04:07-04:16 PST).
+- CAPTION GAPS (from the final file, timestamp jumps >20s, nothing invented): 33:38 -> 34:22 (44s), 1:01:42 -> 1:02:04 (22s), 1:11:27 -> 1:11:53 (26s), 1:37:04 -> 1:37:36 (32s), 1:45:34 -> 1:45:57 (23s), 1:48:48 -> 1:49:26 (38s), 1:52:31 -> 1:52:53 (22s), 2:07:55 -> 2:08:21 (26s), 2:09:43 -> 2:10:08 (25s), 3:09:46 -> 3:10:20 (34s); no segment in the PDF or the tail read at those points.
+- Repair 2026-11-29: 6 merged lines split (6:22/6:29, 10:03/10:12, 13:51/13:58, 21:41/21:50, 1:15:20/1:15:36, 1:39:17/1:39:24 — the 'Skip navigation' link was interleaved between the timestamp and its segment text; tokens stripped) + 3 token-only strips (34:31, 1:05:34, 2:53:16 — continuation word + 'navigation' on one line, same pattern as #58 52:26); CC line STANDS (this run's report establishes the 'unavailable' reading); builder header window/fetched_date corrected. 'Sign in' bleed: 42 occurrences in segments remain (pj-signin-bleed).
+- CHAPTERS: 38, titles 38/38 and times 37/38 — Chapter 27 is 2:00:49 in the PDF (raw line 1875: the first segment under the heading) vs 2:02:49 in the report; the PDF governs and the report's time is recorded as uncorroborated, not used. DURATION: the player showed 3:19:10 vs the playlist's 3:19:11 (1s difference, the usual rounding). PUBLISHED/VIEWS/LIKES: published 2020-09-02, 5,689 views, 272 likes at capture. Last segment 3:18:57 vs 3:19:11 duration — 14 seconds of outro with no captions is normal.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button read "Subtitles/closed captions unavailable" on this video while the "Show transcript" panel was present and full — the CC button is NOT a reliable caption check; the panel is the source of truth.
+- The browser task quoted no segment count (the panel displays none); its first segment (0:02) and last segment (3:18:57 'john 59 man we did it again my nagas presta john 59 all day') match this file. The panel print renders only part of the transcript (to 3:15:55), so the tail was captured separately as verbatim text. Counts above are from the PDF + tail.
+
+
+## Chapter 1: Introduction to series (0:02)
+0:02 you believe in superheroes my nag
+0:06 [Music]
+0:12 manny over here trying to give us super nagas we just got the noggins with the super powers
+0:22 we got our superpowers right here man it's the vibration welcome to press the job installment
+0:33 number 58 in the investigation
+0:40 we on the warped
+0:53 love the natural by law just had his first baby bond man love to his queen love to the uh you know hardy family man
+1:02 and it's beautiful man the witness a brother man just you know continuing to spiral up that's a strong man you know it's a strong
+1:11 first and foremost you know as a rider as a rider and a real one for our creator hawaii
+1:18 you know the bros always been sturdy man always had perspective on them and uh i can't thank the bro enough man for the wave and the
+1:26 and the energy man and the constant recon so yo man shout out to natural bylaw and man that's our brand new
+1:33 fourth wave music supervisor man you know what i'm saying as well as cj battle man it's popping off so hey did
+
+## Chapter 2: Flat earth investigation (1:40)
+1:40 they just hit us with the flat earth map man how did we just get hit with the flat earth Sign in
+1:47 come on man these things be acting crazy though they just be like a part of your investigation he's gonna slide it in
+1:54 here come on man they ain't just gonna come up with this world beyond a pole japanese thousand-year-old mac and it's
+2:04 flashing right on face man is that some first all right let's go let's go before they was putting some popeye's
+2:12 chicken over me you know when you're jamming this up hey man shout out to the real ones and you know i mean we got the supernaturalists popping off so baby
+2:20 bonds in the building and we with you man and we know we rock and steady man in the world's beyond opposed man
+
+## Chapter 3: Uncomfortable truths (2:30)
+2:30 preston john 58 it's amazing because we did it together we're right here together and we're surfing the wave together
+2:37 and uh the perspective is growing and you know don't come over here for the comfortable truth you know what i'm saying this is sometimes uncomfortable
+2:45 and sometimes unfamiliar we're asking questions that you you might have never formulated and maybe you have maybe you thought about the same thing
+2:54 man you know saying uh just needed a uh you know maybe a format man to help put it in man but we're here with you you know i'm saying
+3:02 nobody gave us anything nobody gave us no answers man no solutions to nothing you know only our creator you know has
+3:11 put this investigation and flow within us the president john series brings in the supernatural right
+3:18 it brings in the mis the mystical the mysterious you know what i'm saying also brings in you know just the time period that's supposed to be the dark
+3:26 ages and we know so little but yet with perspective we're learning so much you know what i'm saying it brings in dragons by nagi
+3:35 you know what i'm saying it brings in the code most of it most of all it brings in the code you know i'm saying david that we can only have the connection with hawaii
+3:44 because of the code so we when we say keep the code we're saying you got to keep the code for it all man
+3:51 you got to play for it all monogamy you got to keep the code for it all you got to win that you got to win that
+3:58 battle you gotta get the robbers out your head bone all that bs you thinking all that stuff that ain't nothing get it out your head man
+4:06 you're making you're creating you know a quasi reality you know aka illusion in your own head
+4:13 get out your own way stop thinking so much be still you know what i'm saying it's time to pop off man stop being so
+4:23 heavy stop being so emotional stop being silly man you know what i mean that's what we got to do right now man president john makes us stop being silly
+4:32 and it makes them stop looking at us like we silly man because we claim a real inheritance when we talk about the kingdom of president john
+4:40 not one other so-called race on earth has ever ever ever ever talked about
+4:46 claiming that the inheritance of president because we know we're talking about
+4:54 king david we know we're talking about khan moshe hakai moshe you know i'm saying the tribes of moses
+5:02 mashikins mexicans mashikins mexican mashike the chicano or the shikhans
+5:11 the shi khan's they say chicano we say shikha
+5:18 shi ka who's the she who's the shia who's the tango where's tango Sign in
+5:26 back to the swords of the east where's the east presto john brings in orientation so now you can you know i'm saying
+
+## Chapter 4: Exploring sacred maps (5:35)
+5:35 really get into the maps and see you know which way is uh you know saying towards the paradise towards towards the garden of eden towards the
+5:44 tree of life how does mount rarima play we got to get back into the tree of life i mean the source of the oronaco flow in the amazon
+5:52 flow the ganges we're going to talk some rivers today man we're going to talk a little goes on
+5:59 guzar euphrates you know what i'm saying we're going to talk these people that are supposed to be the sons of goose
+6:06 how this connects to the guzzana and possibly the goes on i'm just talking about the ko far you
+6:14 might know him as kefirs kiffers and the slang had some type of derogatory slang for negro or black
+6:22 but we're reading about the the the deja da jaw and islam the jaw got the kefir
+6:29 written on his head bone the kefir which they say just means um you know some type of infandel but
+6:37 who else do they call infidels the ko fara al tariq are called the infidels the nine muslims unbelievers yeah that
+6:46 would be king david he doesn't believe in your muhammad and tribal you know powers you know i'm saying so we would be the non-believers to you
+6:55 and the anti there christ in christianity where we stand is between it all my not
+7:02 we stand in the center of it all the originators and all this other stuff is
+7:09 spiraling around us it's like walking in you know a room blasted apart full of
+7:17 your culture your thoughts your connection you got to put humpty dumpty back together again christianity christianity took a little
+7:25 bit of us to form something real because they have to slay the dragon so they took some of that and they built
+7:33 you know their situation islam took some of that and they built their situation we're talking about the hebrew rule
+7:42 those that cross over my knot cross over what the water or the frequency
+7:51 press the job you know puts the x push the mark you know i'm saying right on the spot but not
+7:58 where's the land of prestige who are you hey before we pop it off we got to eat
+
+## Chapter 5: Tribal shoutouts (8:08)
+8:08 the pack ones going out man so i can't be prouder and you know more excited about the product that we popping off with that's going to have all this you know drop
+8:17 everything that we're coming with is going to be on one spot man we just call it the one stop spot for the drive eat the packs man so
+8:26 shout out to clemmy silva rena aqua what they do roberta last roberta laster kyle jones
+8:34 simone watson jorge craig williams marcel lewis charles stevens leandro
+8:41 hicks sister riri would it do stephen torres shirley williams david abreu phillip
+8:49 parham joshua houston sheila and drake taj what it do dewayne thomas jr would it do christian
+8:58 ashford sylvia sweeney jared richard i'm talking edu his life my noggin jerky strickland edward lewis but
+9:06 padelli bay and so much more man that we got brand new dragon sponsors copper dragon silver dragon gold after all y'allSign i in will be reading the
+9:15 list next time of all our new sponsors so bear with me on that but we got it and we appreciate the flow we thank you all for being a part of the flow
+9:23 for the radio show for the ether squad so that we can break bread you know i'm saying with what almost 20 other ethos
+9:31 eat the squad members we gotta eat the payouts going out next week so it's just right on time for a tribal shabbata flow you know i'm saying
+9:39 beautiful pow wow and this is what we're doing you know writing your facebook so support to eat this eat the pack support the tribe support
+9:47 the sponsorships as well and thank y'all for the contra contributions from the cons and the contributors man making it happen for us man because
+9:56 right now we know a migration must be had you know we must build our safe cities we must build our tough
+10:03 cities and uh with that you know it's going to come stuff that you know might be a little bit mystical you know
+10:12 being out there with the mountains and trees you know i'm saying it might almost look like mythology might knock when you see these stars
+10:21 right on your head when you see these dracons [ __ ] you know i mean rising quan
+10:29 you know what i mean it's all happening so you're gonna remember things that we went over thus far i mean we're all we're on
+10:37 installment number 58 we started this over four years ago
+10:46 and you know what monaka we still here and we're gonna do it for the real neighborhood knit man rest in power
+10:54 wings up all the real ones man wings up i'm saying we're losing lives every day so you know i mean
+11:03 if we ain't tapping there man if we ain't tapping in all is lost so we got to keep it going for
+11:10 our youngsters man you know i'm saying we got to be there for them we got to do this for them we cannot expect and rely on our youngsters
+11:18 to have access to the same information that we've had access to as they're shutting down the internet and that's why the ether packs is so important
+11:26 because you're going to have it on the file you don't need the internet because you're going to have to drop on you you know i mean for what you want it's going to be there
+11:33 so you know our youngsters ain't going to be able to get the same access man so we gotta pop
+11:41 off or not let's go man we on the war path man price is going now
+11:48 [Music]
+
+## Chapter 6: Prester John investigation (11:53)
+11:53 let's talk about
+11:56 [Music]
+12:05 so it says dane whitman in the body of earbor garrington encountered a crusader named preston john battling muslim warriors the black
+12:14 knight helped john overcome his attackers and brought him to the crusaders camp
+12:23 they then prevented an assassination attempt on richard the lionheart so now you're getting into facts
+12:32 now you're getting into scotland and braveheart watch that braveheart movie man and put yourself in
+12:41 you know as usual it's been iconoclastic you know this the images have been changed put Sign in
+12:49 yourself in william wallace's shoes man for the scots who's who's princess scotia
+12:57 who's scotia man so this superhero now check it look at his
+13:05 aliases all right high pope and emperor high
+13:12 pope an emperor of india and of ethiopia
+13:19 so when we talk about the hindu kush we're talking india khan we're talking india superior khan when we talk about ethiopia we're still
+13:27 talking hindu kush india indians indeed you negro right we're not talking about
+13:36 africa ethiopia they got their own you know bloodline situation you know holly selassie
+13:43 and their roster flowing i ain't here to disrespect they flow i'm just saying my naga this is ethiopia right here and
+13:51 this is where you come from my doctor and president john's people is still right here and king david's people is still right here
+13:58 in the neighborhood near you and it seems to be a lot of people duplicating
+14:05 our lineage our royal lineage our connection and ain't nobody telling
+14:13 us who we are where's the tribes of israel where's
+14:21 judah where's that frying who's the naga in compton watts
+14:28 englewood long beach who's in naga you know what i'm saying all across the plain in this war that
+14:36 war all throughout the knowledge told texas man houston h town man who's these
+14:44 [ __ ]
+14:45 in chicago south side north side west side all over
+14:52 gdb who are these nagas popping off these are some real street warriors right here i mean
+15:00 surely if we were all focused on one task oh boy i'm just saying you know our identity
+15:10 keeps being stolen the khan keeps being taken and the one people that ain't even
+15:18 asking who they are no more they're just saying we from somewhere in africa
+15:26 in this time of need in the end of days why isn't this super continent
+15:34 that we're all from called africa why is it any government in africa reaching out
+15:42 to these [ __ ] these knockers that have been sold off of ships and lost everything we got these super
+15:49 rich countries all throughout africa because this you can't give us both narratives and say you know oh we there's nothing we can do you know
+15:58 we're a poor country and all that and then saying ah africa's the riches this and the riches that if they got the riches this and of course the rich get richer the
+16:06 poor get poor i guess everybody's corrupted huh i mean if we was from africa i'm sure
+16:15 that they would ask for something back some type of reparation some type of some something
+16:23 my nagging this is africa this is egypt this is atlantis atlanta
+16:30 shout out to my nagas in georgia atl know what i'm saying i mean look man
+16:38 don't you get tired of this [ __ ] having to prove yourself we're just talking about the high pope
+16:46 and emperor right emperor of the abyssinians let's go man we're going to pop off this time so Sign in
+16:53 get president john 57 we're gonna you know we're about to hit cruising altitude don't even trip i'm just kidding i'm just getting cozy i suggest you do
+17:02 the same thing because we're on the warp path
+17:08 [Music]
+
+## Chapter 7: Kefir and infidels (17:14)
+17:14 hypo so who's the high poke now who's the high poke now
+17:24 you gotta understand something man this superhero right here man this is who popped off the entire
+17:31 crusades man you know what i'm saying the whole crew said everything was around this black man
+17:40 they were looking for the superman with the super lamb with the super plan and they wanted him to fight against genghis khan and
+17:47 the other moors right because they heard what he was doing to the persians and at maddie's and all that
+17:54 he heard about the ko far out tariq and you're about to see how this all connects because the cold far become the
+18:03 kefir in their religion it's these people
+18:11 that in reality is just you know slaying the mohammedans so they get demonized and this
+18:19 antichrist got the kefir on his head and then now it's a it's a racial slur but it's been a slurs
+18:27 their own derogatory flow but it's relating to a very secret group called the cold far out to rock
+18:35 if you ain't ever talked about the cold far off to rock and it's for sure not a whole lot of information around the cold front to rock
+18:43 there's a whole lot of mystery around the cold far out to rock you must begin to connect the coat far with the kefir mono
+18:54 because these were the tries that were slicing and dice in the muhammadans man in the name of hawa
+19:02 what did they got to do with the wrecker bites what have they got to do with the kidnites what do they have to do with the tribes of kane
+19:12 so some of y'all get it twisted man um you know i read different comments some some folks might think that you know kane is
+19:20 the seed of lucifer you know that's that's more of a christian approach we're going to read it you know we're going to get it genesis you know we're going to get it
+19:29 but you know kane was still blessed or by root by the creator
+19:37 anybody that touched kane got punished right so that mark wasn't no mark of of uh you know evil you know
+19:46 satanic mark not that was a mark of protection why not that was a mark of protection x marks
+19:55 the spot and these tribes of cain that were protected under hawaii through this mark of
+20:02 protection they were also protecting david they were also protecting preston john and they were rocking with them the
+20:11 kenites the wreckage the ko far out to rock the sons of ghouls connected to the
+20:19 guzon and the guzana or the gozan river connected to the euphrates i'm just saying it's preston john 58 we
+20:28 popping off
+
+## Chapter 8: Future research plans (20:35)
+20:35 yeah we're going to connect a few things man we're going to connect a little bit more into the karakatai
+20:44 genghis khan you know war more and more you know i mean we're going to connect some of that green knight go back to Sign in the green knight
+20:52 talk about that the connection with the holy grail connect the great knight with the black knight which we're going to start off doing right here back to the
+21:00 record wreck goodbye get into that jeremiah 35 talk some romances love to the templar talk some heroes man like
+21:09 partseville connect that with the president john legend right and then get back in that water into the san benion
+21:18 the sandy sea also known as the wild guardian of the lost tribe so
+21:25 that's just the play you know for today uh the water for you know just enjoying the flow over here man enjoying the information
+21:32 and the vibration because again don't come over here for the information this is tribal i'm just doing this for the try i'm not trying to rush to get to nothing
+21:41 we got it all spread out it's a beautiful palette going on i got a nice canvas i'm painting over here fall back man get about my way
+21:50 get about your own way man surf the wave get you a a surfboard mini surfboard eat the pack what
+21:56 and then you pop it off love to y'all y'all a lot of people people calling it the uh the surfboard the the mini surfboard i guess i guess it do
+22:05 look kind of just like a surfboard i still gotta call i still that's the bad that's to eat the eat the bad
+22:16 yeah you know i i looked at it differently i said oh you know this doesn't look a circle i wasn't even thinking circle man it just came out looking
+22:23 wavy man get your heat to pack man let's pop off man so the investigation you know again we're not the only ones
+22:32 investigating they've been searching for presta john for a mighty long time and you have to wake up monogamy cause
+22:41 they only officially stop the investigation once they found me and you
+22:48 once they found us off off the books the investigations off the books but they're still doing it
+22:57 once they uh you know what i'm saying same thing with antarctica you know i mean once admiral bird found what he found suddenly ain't nobody want to talk
+23:06 antarctica no more y'all don't want to talk antarctica no more but it don't mean that they still ain't rocking out in antarctica
+23:13 right so they just got off the books with presta john we picked it up didn't know that it's oppressor john studies in yale and
+23:21 harvard and they got their own professor john studies and it's all about this so-called black man
+23:28 this so-called black man and we've been asking the same damn question professor johnny on your ass man wait on
+23:37 your ass man it's president john 58 man we on your ass press the child hey man we almost there man
+
+## Chapter 9: Priest King David (23:45)
+23:45 don't y'all feel it don't you feel yourself getting closer to the priest king man
+23:53 to get closer to david you know i mean is to
+23:56 [Music]
+23:57 you know remember how great things are you know what i'm saying when you're in the flow
+24:06 that even though israel wanted a king they wanted to be ruled like the nations
+24:15 hawaii gave them saul to rule them like a king they cried and cried and cried and
+24:23 didn't want to be ruled by a king no more so they got a car
+24:31 they got a priest king so there's a difference between a king and a priest king my knock and all this is in hawaii's plan Sign in
+24:39 hawaii's flow to make david you know have the keys have the pow wow
+24:48 an interesting question man uh that keeps coming up on the survey you know love to everybody taking up the tribe up surveys click the link below
+24:55 take the tribe up survey man first clip all you gotta do is fill out the tribal form and then you're going to get the tribal survey you know what i'm saying
+25:03 within a few days and then from there you do the survey so then we're going to get back to you from there my nagas but
+25:12 yeah man but uh yeah man you know one of the
+25:19 questions is who was our savior the last question is who is our
+25:26 savior and that's the one that really uh you know i could try to i could try to make it uh you know
+25:35 something light but it it's just not light you know i mean it's surprising the answers then i'm that i'm receiving man
+25:44 i'm getting the howard shy's i'm getting all kinds of things man you know what i'm saying everything but hawaii i'm even getting king david
+25:54 somebody put king david you know and i see where they're going here they're connected you know i'm saying i i think i know what they mean but still
+26:01 we got to be clear my knocking the only savior we got is our hawa is our frame and shape
+26:11 through that we can have a messenger and a connection and the keys through that connection
+26:19 there ain't no script that tells us to wake up seek our creator and anybody else
+26:27 nobody else there's no script that tells you to search for
+26:33 or seek after nobody else but hawaii and when you connect that you get the
+26:40 keys to you know start your oppressor investigation into yourself into your regal naga flow
+26:50 there's no script that tells us to connect to no angels yes we know we got protectors on every realm we know you know i'm saying we got
+26:58 you know strong princes strong cons and the angels and the two cons you know and the jacob flow but ain't no script tells us to seek
+27:06 after any angel or any dracon we're just talking press to john khan die we that's what our script tell
+27:16 us to do hosea 3. chapter four and five verse four and five so who is president
+27:25 john and why is he being you know why is he looking like this man you know i'm saying why is he looking
+27:31 like this so they say you know crusader named
+
+## Chapter 10: Avalon and time (27:40)
+27:40 preston john battling muslim warriors who's that
+27:49 i mean you talking about israel versus moab or moau as the president john legend and his sources by keegan brewer says mohawk
+27:58 genghis khan changes is from a place called al m-a-m-o-a-l and i said that sounds very close to moab
+28:06 they say moab they say my wife either way it's a more and more war popping off now
+28:14 somebody called the black knight which in the uh parsival
+28:20 you know romance investigation over there and you know they got different um they got different types of uh
+28:29 participle write-ups you know what i'm saying we're gonna get one of them but you know the black knight in some cases Sign is in the son of president time
+28:37 but it says the black knight helped john overcome his attackers and brought him to the crusaders camp they then prevented an assassination
+28:46 attempt on richard the lionheart and i hear in different parts of the investigation that president john was allied with this richard
+28:54 the lying heart and it makes you look at the movie braveheart a little different what else does it say after the crusades john traveled the
+29:02 world until he found the island of avalon there he gained the evil eye hmm
+29:12 sounds like that the jaw that one eye deja man all right let's go man as a plague
+29:19 seemed to wipe out the citizens of avalon john prepared to sit upon the seat of survival which would
+29:27 place him in suspended animation my [ __ ] is this play play or does something like this go down
+29:35 suspended animation however kong appeared uh oh
+29:42 who's this is this genghis khan i'm just putting it together with you man we surfing away trying to get john to join him
+29:51 as a result of their battle so they had a battle john was sent into the past
+30:00 we keep asking his press to join hiding in between the timelines my noggin how was he sent oh man
+30:13 we on the water
+
+## Chapter 11: Chronological shifts (30:23)
+30:23 this is presta job installment 58.
+30:38 my naga um
+30:43 how was preston johnson to the past
+30:51 i know what you're thinking you're thinking deloreans you're thinking uh back to the future i get it i get all right let's let's say it like this
+31:00 other than a time travel machine mechanism situation we could talk about that too we could talk about that too we we could
+31:09 talk time machine by not but other than that how else could he be possibly saying in the past
+31:19 anatoly for the main goal my naga three major chronological time shifts
+31:26 333 years 1053 years 1770 years that's how they threw king david
+31:34 back into the past they shifted time my nagging they
+31:38 shifted time
+31:51 my noggin is shifted time so you thinking presta john king david bc
+31:59 700 bc moses the black pops up what year 200 300 something like that
+32:09 moses mama needed we got the reflections of david david sauceland
+32:15 roger hiraja chola lev no dango daiwe
+32:22 i mean hey
+32:29 it's everywhere david is everywhere when you research the buddha the
+32:37 connection with the buddha and solomon i mean is the buddha just david's son solomon but not
+32:51 it seems like we just been reflected and photocopied all and all these religions and all these there all these other cultures Sign in of these
+32:59 people has been stolen and you got to say
+33:03 [Music]
+33:05 if you don't have your own history then who the hell are you and if you're all using our history then who are we
+33:14 we are on the war path
+33:23 and the price is going up all right back it up man i want to go back to the
+33:30 seat of survival the end suspended animation man we got we got to back this up
+
+## Chapter 12: False messiah and idols (33:38)
+33:38 let's go back to this evil eye situation
+34:22 so to the muslim to the muslim
+34:31 to the islamic or to the [ __ ] it's all respect we're just digging on things don't mind us you know don't mind us we just you know
+34:41 we're just the hebrew waking up that y'all helped put to sleep so don't mind us popping off you know i'm saying don't be so offended by everything
+34:48 you know i'm saying you know that we would recover man we're just recovering ourselves man and sometimes we got to snatch ourselves
+34:57 out of you because you have taken pieces of us and they flipped it and the average
+35:05 you know islamic muslim you know [ __ ] tribal member they won't get it because they've been
+35:13 taught differently if you've been taught a different meaning then you're gonna pop off with the same
+35:20 generic you know what i'm saying recycled you know practice and program response if we talk about you're
+35:29 throwing stones and it's against our code to throw stones because throwing of stones when you're throwing
+35:38 stones at these larger stones and collecting your stones together this is pagan rituals this has nothing to do with
+35:46 hawaii this has nothing to do with hawaii why are you throwing stones what's this shumash about
+35:57 mars my [ __ ] saturn my noggin that's what you're throwing stones at mars and saturn
+36:06 these are the gods of the ammonites these are the gods of the moabites you're still worshiping the gods of the ammonites and moabites
+36:15 so of course they would flip the messiah and they would call david the false messiah even though in the hebrew flow
+36:24 that weed is coming back you know what i mean elijah we connected to john the baptist elijah david flo
+36:31 that's what we talking about new test gives you a new hero a new romance now you got this christ business and then they say you're anti you're
+36:40 anti r e zeus with your anti zeus see you're the antichrist
+36:52 okay i mean the survey is very important man there's a question that says what's the difference between
+36:58 zeus jesus and yeah i was shot trick question of course some people
+37:06 actually said uh well zeus is jesus but yeah i was shy that's the hebrew guy damn
+37:15 damn damn i ain't trying to embarrass nobody but but man we should be embarrassed man we had a sad state of disregard man
+37:24 but we're having fun we're rejoicing because we know we've taken a big step man we are reversing the curse and when you Sign in start
+37:32 to reverse the curse man you start to see that the false messiah is david that they're calling
+37:39 the false messiah connected kefir with the ko far
+37:47 they say he's one eye now we're just comparing this right quick to a marvel write-up on president john of
+37:56 course marvel has gotten you know putting together a lot of dropping between that animation situation
+38:02 suspended animation should we recon suspended animation do you think we had the energy
+38:12 technology to do something like that well we had according to president john letter
+38:19 magic mirror that he could see throughout the whole kingdom ring that he can disappear you know what i'm saying i mean
+38:27 of course you know you got the san benite river you know we're going to get back into this river of stones precious stones
+38:33 i mean hey so the magi you know this is greater magic you got you got
+38:42 the greater light greater magic we ain't just talking walking on water we're talking about parting the water mo shea style pardon
+38:50 the jordan joshua style so who's their antichrist
+38:57 what is this i got to do with this we're going to read it tomorrow that said the evil eye right
+39:05 possibly the most frequently quoted reference to deja is that he's blind in one ah
+39:12 hmm y'all is blind one uh
+
+## Chapter 13: Locating Prester John (39:22)
+39:22 hold up man love to everybody man supporting the flow on ig man shout out to everybody you know saying uh you know just giving
+39:31 giving great energy i'm real i'm real slow with the dms but i will be uh getting back man and making sure we all you know i'm
+39:39 saying checked in all right shout out to the real one man out here in l.a making it happen man marquis diamond
+39:46 my my big bro man my big bro making it happen man you know everybody is uh everybody got a role to play
+39:54 you know what i'm saying that's how i see it man hey man you over here supporting the flow man supporting droplets man hey shout out to
+40:01 mikael it's all happening man we're just getting wavy over here on ig eat the beds eat the packs popping off and yeah
+40:10 you know we were dropping you know these eat the gold packs and uh you know this was going to have the whole presta john investigation on it
+40:18 the press to pack one manager 32 gigs of presta john series videos links math books
+40:25 all that's available now man for the pre-order and it looks like that man it's a beautiful you know capsule
+40:33 you know got the logo engraved man bing bow so you know just it's a collector's item man they got the whole president john
+40:40 series but i just want to talk this one eye situation right quick man first of all
+40:49 where is the land of president john if this is mexico i know it's a little small and blurry but
+40:57 riddle me this man let me get my zuma managi
+41:08 this is north america and we're gonna ask that question again about does north america actually exist or is
+41:16 this really asian that they've trained us and brainwashed us to call north america okay are we in asia
+41:24 right now mexico cuba cafe india superior so we Sign in
+41:35 talk hindu hindu you're in india man i don't know what else to tell you man
+41:43 mexico india where's tibet right around what memphis tennessee right around this area
+41:51 prester john where's this right around what utah arizona grand canyon oh we're just
+41:59 talking about the grand car grand canyon straits of ania
+42:08 presto john cafe mexico let's go it's a beautiful day
+42:18 where are you you already home and we're just talking about being blind
+42:26 in one eye this is off one of the maps in the latest map pack so
+42:34 my naga oh yeah this is the david rumsey man i can't make this [ __ ] up i didn't draw
+42:43 this so what's this one eye situation about why did they fuzzy up his eye like this
+42:51 man i mean this is an actual serious question to a serious investigation yeah i mean just fall back and you know
+43:00 try to figure this [ __ ] out with us man
+43:03 cuz they said he's blind in one eye
+43:14 is preston john their antichrist and their what they call dijo
+43:23 what they want to call a false messiah because they want their muhammad and their flow to have their own they got their own hero
+43:30 they got their own romance he will pretend to be the messiah
+43:38 to see the people by showing them amazing power same thing with the antichrist oh he's just going to deceive deceive deceive they're not telling you that they
+43:46 already are deceiving us how much more [ __ ] how much more deceived can we be
+43:54 now we got to worry about some further deception they got us thinking about a futuristic
+
+## Chapter 14: The Evil Eye device (44:02)
+44:02 deception monarchy while they're literally deceiving us right now with this covet situation with this tenderoni situation with all these
+44:10 trafficking you know what i'm saying sick sick [ __ ] situation was you know what i'm saying they're deceiving us with this organ organ
+44:18 [ __ ] melanin organ situation man this is this is madness man
+44:25 and we're worried about future deception of a future deceiver coming
+44:33 when we've been deceived the [ __ ] out of how much more deceive can the naga get
+44:41 so any pretend deception they want to start talking about you know it already that they're deceiving you
+44:49 it's the uh you know what i'm saying kettle calling the you know you know what i'm saying you know what i mean kettle calling or something black you know you know what i'm talking about cap
+44:57 calling the kettle popcorn you know what i'm talking about i mean how can a deceiver call you the deceiver
+45:05 that's the point okay y'all gonna say yeah man it's the uh it's the uh cap
+45:13 i want to say the cap calling the kettle black how much more deceived can we be man it's it's really crazy you know i'm saying so
+45:21 he will pretend to be the messiah and deceive the people by showing them amazing powers amazing powers
+45:30 amazing powers Sign in
+45:42 what to say about his eye there he gained the evil eye as a plague
+45:52 as a plague seemed to wipe out the citizens of avalon he prepared to sit upon so they don't really tell you
+46:00 they don't tell you specifically what this evil i mean can we click it
+46:08 it is hyperlink let's see if we can get some in and put recon on this evil eye you know maybe they'll give us some more drop
+46:16 but it's very interesting man that we're just talking about an eyeball or are we
+46:24 maybe the i thing is stands for something else man let's see placed in the care of president john until it
+46:32 seemingly exploded the device we're talking a device
+46:40 all right i mean hey you take it where you will the device actually split into six pieces
+46:48 and spread throughout the globe becoming the focal point of the avengers defender's
+46:55 wars this the whole infinity stones my lag and what's the president john drop got
+47:04 to do with the shinto money stone back to the sangre la
+47:17 yeah man i mean i'm just digging on it with y'all they're talking evil eyes we're just thinking
+47:25 eyeballs but what is this you know i mean if he what does his eyeball represent well i mean
+47:33 is it the collection of these six pieces that were spread throughout the world that when they're brought together form
+47:42 some type of super weapon i mean we are just talking uh animated
+47:50 suspension that's kind of like what uh oh boy thanos was putting down right
+47:57 once he had the stones but you think his play play later preston john carried a new version
+48:06 of the evil eye called his stellar rod
+48:13 sounds a lot like a emerald staff or a sapphire stick
+48:23 or a stellar rod all right okay this is just the intro on my knock
+
+## Chapter 15: Prester John aliases (48:32)
+48:32 we on the waterfall so look at all these aliases high pope
+48:41 well someone's taking that now emperor of india and ethiopia john prester john the president john the
+48:49 priest did they say john the baptist yet reflections keeper of memories
+48:58 is the naga getting back your primary man left lefty yosef patriarch john presbyter johannes
+49:08 presbyter john priest john synoptic sultan john of babylon see now they're giving us a little extra
+49:17 drop what is a synopsis let's learn some new stuff man let's see
+49:25 where they take us man let's see where they take us i don't know where they just brought us back nah man you ain't gonna do that man
+49:34 you ain't gonna do that man we're just talking one eye huh one eye
+49:41 huh okay eat the gold press the pack
+49:48 synopsis meaning of synopsis the baby
+49:56 boy
+50:16 snaps they trying to switch it up on us man
+50:36 [Music] Sign in
+50:38 descendant of the gods originate african monarchy what they say
+50:48 are they just talking ethiopian all right
+50:56 okay so legend name french male legend name so they ain't telling us nothing
+51:04 everywhere else it says a meaning over here just says legend name name of a legend so we ain't getting
+51:11 that new from that little site man you know i mean i might have to do etymology on it man
+51:19 let's try an emoji let's see we got let's see oh [ __ ] oh they flipped it [ __ ]
+51:28 shin [ __ ] now this okay okay
+51:43 foot putting that foot down
+51:51 let's check out shin office
+52:01 they ain't giving us much on this we just keep getting foot
+52:06 zyno's form foot foot
+52:19 foot foot strange foot y'all let me know if y'all see anything
+52:27 else on this i mean let me get out the zynos and just put in this presta
+
+## Chapter 16: Genghis Khan conflict (52:43)
+52:43 synopsis king of ethiopia you know i'm just over here just wave surfing right quick man just
+52:50 seeing uh there's any leads man so i just you know just looking around
+53:01 seeing some nubian connection ethiopian connection
+53:10 land of nubia ruled by synopsis
+53:23 presta john is called synopsis king of ethiopia
+53:31 okay okay okay all right i just wanted to you know see where they're gonna take us
+53:41 so then he got this evil eye he got his suspension his animated suspension here comes kang
+53:49 or kyle which which which car trying to get john to join him
+53:56 as a result in reality they say that genghis khan tried to get you know preston john to give him his daughter to
+54:04 mary so i guess that would be joining him he wanted his daughter president john got offended and said man you ain't no david like what are you talking about man i
+54:12 i adopted you bro i took you in i'm your kind father me and your papa was was blood brothers man
+54:20 which means that you know saying we protected each other so i'm protecting you genghis genghis wanted to join into the family right
+54:29 he tried to get john to join him that didn't happen professor john king david wouldn't give
+54:37 genghis khan his daughter to mary as a result their battle popped off
+54:45 john was sent into the past so now they they changed the story they pushed the timeline
+54:54 back he attempted to manipulate events in the past advising a frankish king
+55:00 to battle vikings um we read uh that the franks
+55:11 and the uh ruse clan ross are part and parcel with the uh popping off of the knights
+55:18 templar this uh alliance with the franks you know keep hearing about that he was stopped by thunderstrike Sign in
+55:27 then acting as thor who was investigating a town kang had reverted to medieval times a boat
+55:35 from mile zolner somehow triggered the eye to teleport john
+55:42 back to avalon and where's avalon where's camelot where's kalelus
+55:51 where is the land of presta john under unknown circumstances he ended up in africa while in suspended animation
+56:00 y'all think they're making this stuff up man all right john and the seat were later found in africa by human torch
+56:08 and wyatt wingford while searching for a way to assist the inhumans and they awakened john
+56:16 johnny storm took the eye forcibly and forcibly and activated its self-destruction but dropped it before
+56:24 it exploded while wandering the desert john found a tribe of beijing's videos b-e-d-o-u-i-n-s
+56:33 now this ties into the braggart tony dynasty man so that these these folks ain't playing with us man but they are playing though you know
+56:41 what i mean but they ain't playing this is going to start connecting to the bragging tony dynasty and the georgians man
+56:49 so you're connecting this con war going down this eye business these uh the shintomani these
+56:57 these stones breaking apart this thanos all this [ __ ] is happening all right using his power he collapsed
+57:04 an area wait break it down break it down so they took the stone of power john found a tribe of b and took the
+57:12 stone of power so was the war with genghis khan also
+57:19 involving the stone of power using its power he collapsed an area and again returned to suspended
+57:26 animation where it's been where's president john mid-height man in between the timelines he was later found
+57:34 and briefly battled the thing and iron man now we also know that presta john was written about
+57:42 and uh marco polo right
+
+## Chapter 17: Mythical journey (57:52)
+57:52 one of my favorite series man and i guess they just got too real you know what i'm saying they said nah two seasons is enough for this
+58:01 too many nagas is uh energizing off of this one right here yeah you know go check it out though on
+58:09 netflix neck flizzle come on hi jiggle i jizzle
+58:19 so who is the mythical all right dodge to hijack because they gonna tell you man they couldn't they could not convert genghis khan or
+58:27 president john and his people to christianity they had a hard time with trying to convert some hebrew priest kings man so let's get out the
+58:36 mind of a hijack let's get it from here
+58:48 so they got this character nyan walking alone in the desert and the desert is going to play because we're going to tie this into the coat far out to rock
+58:55 these nomadic uh desertous tribal you know folks connect us with the wreckabides jeremiah 35.
+59:04 all right let's get it so nion these are all mongols right [ __ ] means great ones these are all
+59:12 negroes nagas nyan says he was alone in the desert dying when he encountered a man who saved him through supernatural
+59:20 means shout out to the supernaturals they walked together for weeks nion says without food or water and without any
+59:28 thirst or hunger this man is preston john so wandering through the deserts so you Sign in
+59:36 got con david connected to these palaces and all the splendor and you got them connected you know saying to these uh nomadic
+59:44 flows you know going from place to place we've all heard the stories nion says descended from the magi
+59:52 cast shadows in the night resides by the river of heaven so we're
+1:00:01 going to talk about uh this euphrates we're going to talk about this goes on connected to this river man
+1:00:09 which imparts everlasting i i i we're just talking the fountain
+1:00:18 right what's the question what's the question my nag
+1:00:23 did a black man discover the fountain we're talking everlasting life and let's
+1:00:31 just talk uh you know a little a little cold far out to re
+1:00:38 out to rock if you keep hearing this turn but you know before this you probably heard that term uh
+1:00:46 never you know you probably never heard no one talking about the ko far out to rock until we started to rock
+1:00:55 all praise of what we started to rock out and suddenly this tribal group started popping off man
+1:01:03 we did uh you know a couple swing buys on this but you know let's just get a quick uh update you know what i'm
+1:01:11 saying for the for the wave surface man amen you just uh started digging on this over here you
+1:01:19 press that red button you want to check us out see we're talking about hey you know hey welcome welcome to the water
+1:01:27 and by the way man we on the warpath
+1:01:42 who are the ko far out rock
+
+## Chapter 18: Khazars and lost tribes (1:02:04)
+1:02:04 talking green knights we're talking black knights
+1:02:14 we're talking hundreds of kings my niagara 300 kings 4 000 princes dukes earl's baron knights
+1:02:22 knights green knights black knights here he seems to have become an alternate version of president john
+1:02:30 himself so they're talking about the two different versions of this president john letter but check this out indeed it is very likely that some sort
+1:02:39 of identification between president john and the king of israel between the remote realm of christians and the final refuge
+1:02:48 of the 10 lost tribes lies buried in the very sources of this legend this possibility seems
+1:02:56 very close to the surface in the early central asian version provided by hue of jabala with its intimations of
+1:03:03 tartars and the king of the kazaars remember we looked at the term tartars in the 1828 noah webster dictionary
+1:03:12 and we got we got hell it literally says hell
+1:03:22 so who's in hell who's the dijon right who's their antichrist who who's the tartar who's the king of
+1:03:29 territory only a generation of bishop after generation a generation after bishop hugh the
+1:03:37 celebrated jewish traveler benjamin of the doula described the relationship he had heard between four of the lost tribes and a nomadic
+1:03:46 people caught the cold far out to rock or not
+1:03:51 and this is when we began to rot this is this ain't the fairy tale monoga
+1:04:00 this is real history recon and putting together you know the travels of john mannerville
+1:04:07 l l dad el hadani we're talking manassa been israel and his world Sign in
+1:04:15 we are putting it together by knocking in real time so check it let's tie it into
+1:04:23 real time history right since they wanted to you know we can't
+1:04:31 even go to marvel without them talking about real-time history so this traveler benjamin of the doula
+1:04:39 he says you know what man right by these four tribes where we talking about the northern tribes you know what i'm saying i mean right by
+1:04:48 the four tribes what are we talking about the southern charge in the northern tribe a nomadic people called the ko far
+1:04:56 out to rock you're going to see the kefir kefir you know dodge the vowels
+1:05:05 on the central asian steeps
+1:05:14 where's asia okay the code for out to rock evidently we're not christians
+1:05:23 but their purported relationship with some of the lost tribes resembles that of prester john
+1:05:34 the relationship they had with the lost tribe seems very familiar like the one president has with the lost tribe is it possible that
+1:05:43 it's all one and the same thing that when we talk kara katai which is a title kara means black or
+1:05:51 melanated copper color katai is cathay is pure land so you just talking about the kappa kala khan
+1:05:59 on the pure land is the karakatai south carolina north carolina
+1:06:13 it's the karakatai same as the ko far altour
+1:06:16 torah rock
+1:06:33 is the cat far the same as the keffer the same as the slang for the black man slang for the term
+1:06:41 negro we're just talking the slang right
+1:06:48 racial term caffeire also cat free
+1:06:56 or cat fur you see how they switch up the vowels a racial slur used to refer to
+1:07:05 blacks black people who is their deja this is just a good
+1:07:15 question who's the deja or who they call it a false messiah
+1:07:22 who has these amazing powers he got to eat that he got the magi flow right you got the magi flow
+1:07:32 blind in one eye right but what's this one eye situation about we're just talking the stone of power
+1:07:43 but the deja is sometimes said to have the word infidel
+1:07:50 cafe written in between his eyes possibly on his head bone his forehead
+1:08:05 if caffeire is cold fur then surely i can connect the cold coffee with the infidel car
+1:08:13 if cat fear is coffee then surely i can connect the caffeire or the coffee
+1:08:20 with the infidel kyle surely man
+1:08:35 surely man
+1:08:40 what's this infidel about
+
+## Chapter 19: Slurs and infidels (1:08:59)
+1:08:59 oh yeah yeah we all get into the zen the khana and the china
+1:09:08 who are the ko far and why are they being referred to as Sign in
+1:09:18 infidels the code for our tariq army was victorious and slew many of the persian hosts
+1:09:27 i mean the masterpieces of hebrew literature selections from 2 000 years of
+1:09:35 jewish you know you go to click on it for the rest of the title man by kurt levion all right so
+1:09:44 ko far been whipping up on persian ass man right he slew many of the persians and the king of
+1:09:54 persia fled only with only a few followers to his own country he fled to his own country with only a few
+1:10:02 followers from the ko far they showed him much honor and sent a dispatch to the ko
+1:10:09 far their allies reporting reporting the matter to them
+1:10:21 who's the allies the jews in this case we're talking about the 1200s but not we ain't talking about the jewishes
+1:10:30 we're talking hebrews so these hebrews took counsel together
+1:10:38 and resolved to propitiate the king on account of the hebrews who were in
+1:10:43 exile now we're talking exal arks then the king entered their land with an
+1:10:53 army his army and stayed 15 days and they showed him much honor and also sent a dispatch to the ko far
+1:11:01 out to wreak their allies so these ko fars are allies with these hebrew
+1:11:08 exile arcs and the masterpieces of hebrew literature the ko far are allies with these
+1:11:18 jews and exile or these exilers right okay
+1:11:27 because they're being called infidels
+1:11:53 the cofer al-tariq evidently were not christians but their purported relationship with some of the lost tribes
+1:12:01 resembles that of president john and could have something to do with the making of the presto john
+1:12:09 legend what do you think that these cat fear or cold fears have to do with the presta john
+1:12:17 legend what's it got to do with the rivers what's it got to do with the gouza or the guzana
+1:12:24 what's it got to do with the infidels i mean real talk
+1:12:29 i'm just thinking that
+1:12:37 if the disjoint who who's their antichrist
+1:12:44 the false messiah they say is having this infidel
+1:12:51 cat fear written in between his eyes and then we have here that you know
+1:12:59 they're a lie's message right the jaw is blind in one eye and there is written in between his eyes the curve
+1:13:07 the word cat fear or unbeliever
+1:13:16 infidel so here we go again with this infidel business or this cafe will be readable only by the believer littered
+1:13:24 literate or illiterate non-believer so they're calling this guy a non-believer
+1:13:31 infidel and i said man if we're going to connect the cafe to the cold fare out to rock
+1:13:38 we're connecting the cafe to the kofi surely we can connect the infidel i mean surely we can connect the infidel
+1:13:48 and well well well hey man sometimes you just gotta surf
+1:13:54 the wave man
+
+## Chapter 20: Cain and protection (1:14:08)
+1:14:08 let's get it over here we're about to get a Sign in
+1:14:14 some connections man in real time especially when we get into these record
+1:14:25 bikes man because this is all the uh minority
+1:14:33 report when you talk record bites you know you're talking about the stuff that ain't nobody barely talking about you know the ko for al tariq who's going
+1:14:41 to bring up the code for al tariq out to rock why would anybody talk about the cold frog to rock
+1:14:49 until you realize how they're rocking
+1:14:59 until you realize that they are victorious and slaying all these mohammedans and i'm saying and we're going to keep reading and get all this other
+1:15:06 connection with it this is what's happening so they become demonized in the muhammadan religion
+1:15:12 and now they are the infidels right now it becomes a racial slur but it's
+1:15:20 just equivalent to negro cafe
+1:15:36 hey man you talking about the same cafe
+1:15:45 that's rocking shoulder to shoulder with preston john
+1:15:52 resembles that of preston john the infidel let's get this out of the uh
+1:16:01 benjamin after doula travels now it says benjamin is one of the very few writers of the
+1:16:08 middle ages who gives us an account of the subjects of president john right
+1:16:15 they were no other than the infidels he goes his word again but now they're being called the sons of goose or the ko
+1:16:24 far out to rock who's gonna rock with us man
+1:16:32 but look how they demonize them already look the wild flat-nosed mongols
+1:16:41 from hell right tartary steeps is the the depths of hell and so we got tartary means hell right
+1:16:54 sid not puss yeah we gotta get back on that center box man
+1:17:04 let's get it from here media presta
+1:17:14 why they trying to put preston in hell man why do you think you know why is it being
+1:17:26 compared to this frequency that is only talking about this corruption only talking about
+1:17:34 hell and now well it's not in use anymore
+1:17:39 hell is not in use no more
+1:17:48 hell but they just don't use it to refer to hell no more
+1:17:56 well well we're talking tartery though right hell so you see when they want to make you
+1:18:04 into the devil that's just the devil you know i'm saying the pot calling it the kettle black is that what it is the popcorn and kelp black
+1:18:12 all right man shout out to y'all man i said that the cap the cap calling the killer the pot calling it kept black man
+1:18:21 a wild flat nose negroes mongol just means great ones from hell though
+1:18:29 you know but now they're called infidels
+1:18:33 just like this
+1:18:44 infidels right infidels right i mean just count the infidels infidel
+1:18:52 infidel infidel huh infidels Sign in
+1:19:00 manage can we stop playing what is this cat fair racial slur talking about black people
+1:19:07 talking about negroes why is it written on the head bone of their dijon
+1:19:14 the infidel on their forehead because he's not a true muslim
+1:19:26 so he got this cat fear written on his forehead ball
+1:19:41 talking about black people
+1:19:51 infidels now they call him the subjects of presta john but we're just talking about the karakatai
+1:19:58 president john's people man so we're just talking about the ko far
+1:20:06 what does ko far have to do with caffeine that's the question what does caffeine have to do with the dijon
+1:20:14 their antichrist or anti you know they're anointed or anti they're anointed you're anti they're anointed because
+1:20:21 they want you to have a new hero a new anointed but david is forever they don't want you to know that i want you to connect to forever
+1:20:30 the water that flows on this earth forever it flows through order over chaos
+1:20:37 we don't need no false miracle work that's their religion right i mean who
+1:20:44 fits this you don't hear about david walking around healing people right this is a new testament
+1:20:53 so it's like they've duplicated it and created their own dijon in the new test
+1:21:01 but to all them you're the antichrist because this is just islam's antichrist everybody got their version
+1:21:08 everybody got their version but it's the same damn thing we're just
+1:21:15 talking infidels right infidels car now the interesting thing
+1:21:24 check this out sons of goose let's just serve this way right quick who's the ghouls
+
+## Chapter 21: Sons of Cush (1:21:32)
+1:21:32 who's the goose
+1:21:42 who's the ghouls well who's the oohs
+1:21:52 who's those off the templar breaking down that beautiful joe flow man i mean get in the classroom every tuesday
+1:22:00 seven o'clock pacific who's the ooze who's the ghouls who's the iran who's the messex
+1:22:07 who's the most socks who's to moses and did you know there was a mess check in the shim and then they made another mess check in
+1:22:16 the jpeg to throw us off there's two mesh checks we're gonna
+1:22:24 touch on this some more man i'm just talking about oohs i mean goose i mean the sons of goose
+1:22:31 we can't talk goose my nagging if we're not gonna talk the uh
+1:22:38 how they say goes on
+1:22:58 we're just talking about praising my knife praising this is out of
+1:23:07 some straight up drop drop who are the 10 tribes we might end up doing a whole series around
+1:23:16 you know this and other documents connected with it where the 10 tribes you know i mean by a
+1:23:23 naboor all right but goes on is as it is said the river of gaza so
+1:23:34 you're talking about a river it's connected with this euphrates flow we're about to get that Sign in
+1:23:42 i'm just you know trying to see clear when we talk about the sons
+1:23:49 of goose what does ghouls have to do with
+1:24:00 ooze and why is there no more genealogy over here
+1:24:07 you know why is this just cut off he's saying none of these handsome brothers had families man should we believe that
+1:24:16 why are they hiding what are they hiding about the tribes of moses what are they hiding man about the
+1:24:23 karakatai in the dark ages i mean there's nothing going on here right is this connecting with the bezen team
+1:24:31 empire mazaki the most sock the founder
+1:24:41 why are there two mess checks even graham hancock pointed it out
+1:24:55 oohs ghouls
+1:25:06 so when you see a mess check these are all the same ancient names my
+1:25:14 naga of the meshech phoenician what they say slave cast well the hebrew slaves will be talking about
+1:25:21 tribes of moses's mashika the mexicans it's the same thing as the match shacks my naga
+1:25:29 connect that back with the whole capital [ __ ] flaw
+1:25:36 let's go man we're on a war path who's the cappadocians
+1:25:46 naga this is what happened in 15 1453 one year after the papal bull doom diverses they said subjugate the sarah's
+
+## Chapter 22: Cappadocia history (1:25:54)
+1:25:54 sins they went after the tribes of moses they went after the tribes oppressed to chime or not
+1:26:03 before that we were rocking in multiple areas man holding down it because we had the three india's on point the three india's on pouring
+1:26:11 but suddenly through a swerving something happened cappadocia or mazaka the original name
+1:26:21 for this city that eventually became kazaria he noted that his name was derived from most sock
+1:26:29 also known as what meshech
+1:26:36 one of the grandsons of noah are we talking japeth or are we talking
+1:26:43 shim mo sock the founder of the clapped ocean
+1:26:51 or moses the founder of this tribe that is the karakatai
+1:27:01 mosaic's name suddenly suggests or suggests some of a semitic
+1:27:08 shimetic derivation so we're talking jpeg when we talk moshe are we talking
+1:27:16 shim when we talk about shay we're just dodging the hijack and we're dodging in between the timelines saying
+1:27:25 what happened to the timeline of mashay just do it for yourself because i've done it
+1:27:32 for myself just type in sons of ooze you're not gonna find nothing sons of whole sons together son's a mess
+1:27:41 check you're not gonna find something but you know what somebody is referring to the sons of ghouls
+1:27:50 and there's a big shroud of mystery around the cat for the cafe altar rock which are doing
+1:27:59 nothing but rock and steady with the priest king president john because the ko far alta rock
+1:28:06 have some type of relationship with the lost tribes that resembles prester john
+1:28:26 matt message share medic they're saying all that survived was his Sign in
+1:28:35 reputation but if we never heard about him how could his reputation survive
+1:28:41 as the founder of cappadocious the only way his reputation can survive
+1:28:48 is if we're talking moses that's a reputation that has survived you know what i'm saying throughout
+1:28:56 you know the shuffling of things you know what i'm saying but we're just talking about a foundational legend for the region that
+1:29:05 was older than the adoption of greek myths so all this saturn kronos business
+1:29:13 all came later so you can't look at those things and say well that's history
+1:29:20 the greek myths came after the foundational legend
+1:29:28 they turned us into you know mythology in early roman
+1:29:34 in the early roman empire people outside cappadocia had heard of mosaic too the jewish historian josephus
+1:29:44 even tried to fit him into biblioth biblical genealogies by equating him with meshech
+1:29:52 okay although most stock is an intriguing primal ancestor moses is an intriguing
+1:30:00 primal what does it mean to be prime optimus prime how many primes are the sentinel prime how many
+1:30:07 primes are there so moses is a prime
+1:30:14 khan he's a prime transformers my night i he unfortunately
+1:30:22 remains completely obscure way i thought his reputation
+1:30:32 his reputation hints at a foundation i thought he had a reputation by knocking but he is completely obscure
+1:30:42 so they changed the city's name to mazaka through a swerving from his mo sock's named through or what mazaka threw a swerving
+1:30:50 the city was called through a swerving that's when they started switching it all up man that's when they started changing it all up monogamy
+1:30:58 we right here man and the price is still going up on these high jacks because we know we on the warpath
+1:31:06 so through a swerving you lost all connection with your intriguing prime
+1:31:14 ancestor do a swerving it seems like the genealogy just disappears
+1:31:22 through a swerving monogamy we're just talking the messex
+1:31:29 who's the phoenician slave cast who's the mess x
+1:31:36 what's moscow about what's most sock about
+1:31:46 what are the mad jar and what are the magi about did you know it was all one thing
+
+## Chapter 23: Meshech founder (1:31:55)
+1:31:55 as these mesh checks grew in numbers they ultimately became the terror of the entire ancient world
+1:32:04 what the messex became the terror of the entire ancient world you
+1:32:12 know that's interesting what did josephus say about the entire world
+1:32:21 hey after the tribe man we're in the book of joseph is book one
+1:32:29 let's go chapter six let's get right to it let's dig through these genealogies
+1:32:37 get to the most shocking so this mo sakini is the most sock we talk
+1:32:44 about and joseph is what they say he tried to fit him in Sign in
+1:32:50 he tried to squeeze this character here right
+1:33:06 the jewish historian josephus tried to fit him in to biblical genealogy
+1:33:13 okay he equated him with meshech most side message my naga
+1:33:20 you know how big that is do you know how big that is we're talking about the founder of the
+1:33:29 cappadocious we're talking about the intriguing primal ancestor with a name that's connected to shem
+1:33:37 that means they can't keep throwing them on jpeg which means we are exposing a lie they can't keep lying
+1:33:45 to your face about this mess check and they gotta tell you the truth about why they went after the byzantine empire
+1:33:53 one year after the papa boo doom that versus 1452 1453 no more byzantine
+1:34:04 who's most sock
+1:34:09 why'd they change the city's name
+1:34:23 the myth of moses mosaic the founder message meshika moshe
+1:34:37 was a lost memory a fragment of an abandoned past
+1:34:45 a casualty of the adoption of greek mythology because of greek mythology
+1:34:54 the memory of our founding primal ancestor is no more
+1:35:02 we don't see it clearly we just see it through christianity add in the imposition of greek rule and
+1:35:10 the expansion of christianity in a series in a society defined by
+1:35:16 greatness and romanest and christianity moses has become meaningless
+1:35:23 mo sock the founder has become meaningless what happened
+1:35:32 what happened to mozart josephus tried to fit him in
+1:35:39 what do you do then he said okay let's talk thobu and and the dobalites
+1:35:47 which are now called the iberies and the moshikini were founded by mozart
+1:35:56 this came out of nowhere we were just talking about double doble lights grecians and iberians
+1:36:06 and he comes from left field the most shocks the most shakines founded by most side so you just fit it in right there right
+1:36:14 now they are the cappadocians right now he's squeezing in the cappadocian history that we just was reading
+1:36:22 who's the founder of the cappadocians right most like the founder has become
+1:36:30 meaningless most like the founder of the cappadocians
+1:36:48 and here's the hint he gives since he just squeezed them the hell up in here he said there is also a mark
+1:36:57 of their ancient denomination still to be showed
+1:37:04 what mark is he referring to
+
+## Chapter 24: Cain vs Abel sacrifice (1:37:36)
+1:37:36 now i need to surf the wave let's just ask a few questions first let's uh empty the cup of everything we
+1:37:44 think we know we have to be willing to look at genesis and flip it because maybe they flipped it maybe they
+1:37:52 didn't you know kane was giving uh you know
+1:37:58 his you know sacrifice was herbs and you know what i'm saying you know you know natural you know i'm
+1:38:06 saying you know these these natural elements abel had the the animal you know sacrifice you know Sign in
+1:38:13 and so now kane's supposed to have this this uh this offering should i say is this offering
+1:38:21 of grains and and you know uh you know now suddenly this this
+1:38:27 offering is despised rather than the slaughtering of
+1:38:36 this animal right okay what about your offering you must be stingy kane maybe you didn't want to give up not
+1:38:43 nice you just wanted to offer some some grains and stuff some oats
+1:38:51 was kane a car it was
+1:39:00 the khan and the khan 8 connecting with this ken knights and these wrecker bites i mean
+1:39:09 you know how was things flipped i mean love to uh templar he's digging on seth and set and you know this whole connection you know we don't know how
+1:39:17 these characters were changed man love to max spirits rest in power who literally you know was breaking this down you know that
+1:39:24 these two brothers have been flipped you know in the christianized canonized version of the story
+1:39:33 we got to be willing to at least look at it right empty our cup so we're just talking about this to
+1:39:40 ball situation uh-huh and really we're just talking about a mark and i just want to look at it
+1:39:48 because some folks will look at kane and they'll say you know lucifer lucifer i mean yeah if
+1:39:56 that story played out that particular way and you just slayed able and that's just what it was or was it definitely we weren't there we
+1:40:04 don't know we're reading this stuff years later we don't know so we got to stop pretending like we know what happened with cain and abel
+1:40:12 because we don't know the real story about what happened uh but max beers you know goes into the abel being the bail
+1:40:20 he says you know the a bell is the bear and the bail was changed to about he didn't go in on
+1:40:28 the game but khan i mean could we be talking about just the the cons you know what i'm saying i mean
+1:40:36 this is the first side right of adam so there's a lot of con business going
+1:40:45 on with this k and to know that he was baruch even even in this story after the slaying of his brother abel he
+1:40:54 said nah man you know don't you know now i got to be driven away right you have been driven away from the face of the earth
+1:41:01 thy face your face shall be shall i be shall i be hid and i shall be a fugitive in the vagabond
+1:41:08 in the earth it shall come to pass that everyone that finds me shall say to me shall slay me
+1:41:15 then hawaii said nah man ain't nobody gonna touch uk or vengeance shall be taken on him sevenfold
+1:41:24 and hawaii set a mark on kane lest anyone find him should kill him so he got a mark right
+1:41:35 now this is not just a physical situation this is a spiritual you know i'm saying uh
+1:41:42 you know a spiritual force field whatever you want to call it a a a baruch
+1:41:49 a straight mark of peru that is salvation for king this mark equals salvation for cain we're just not
+1:41:57 taught that in religion you know i'm saying this mark equals salvation for kane anybody that touched him
+1:42:04 will be getting touched back seven fold then it talks about dwelling in the land of nod
+1:42:12 on the east of eden man where's this north america situation popping off man all right then you got another enoch Sign in
+1:42:20 right you know all that's popping off so it's a lot going down with kane man it's a lot going down with the
+1:42:28 duplications and uh you know we're going to relate these cane cane nights to this ken knight which
+1:42:37 compares you know back to this red whale jethro media knight situation because the media knights are the ken
+1:42:43 knights but are they the canines is this the mixed multitude of abyssinian
+1:42:52 these canites that were protected sevenfold by hawaii with a mark of protection that were you know
+1:43:00 pretty much rocking shoulder to shoulder with the tribe of judah shoulders shoulder with the karaka tie shoulder to the shoulder and what
+1:43:07 they're calling the ko far out to rock that they say is resembling that
+1:43:14 oppressed to john these kafar out to rock that's being flipped into something
+1:43:20 of a infidel situation again sons of ghouls right go far out to rock
+1:43:28 an infidel situation suddenly we got an infidel issue right suddenly we have a slur going on
+1:43:37 to the black people suddenly we're just talking infidel monogamy
+1:43:46 something we're just talking infidels man
+1:43:54 so there's a lot going on with the coat fall
+1:44:04 this is how we're just putting this together in real time man um you know i'm just deep in the investigation with you man
+
+## Chapter 25: Recobites oath (1:44:13)
+1:44:13 and it's going to lead right here to these candidates because we know we're just talking about the canines in this mark situation
+1:44:29 uh what did josephus say there is also a mark on their ancient come on man i can't make this stuff up
+1:44:46 right there's a mark on their ancient denomination still to be show
+1:44:55 so you know how you got like the first noah and you got the second note you know excuse me the first adam the second adam uh
+1:45:02 in the selling of joseph talks about it in 1700 um samuel c was the author selling of
+1:45:10 joseph talks about the first adam and the second adam so the first adam would be adam you know
+1:45:17 and the second adam would be noah because he's repopulating the earth right
+1:45:24 now you got shim popping up so you have a noah which is a atom
+1:45:34 and then you have this you know atom atom right so adam adam has a son k
+1:45:57 but you know look at it different ways who's telling you the story let's just you know see what we got here empty a cup we're just surfing away
+1:46:05 don't don't get in your feelings no don't say ables bad we got to be willing to say anybody's
+1:46:13 anybody we have to undo the curse reverse the curse it don't mean we go crazy and start
+1:46:21 slaying the babies out the bathwater and going crazy just means that we have to be willing to empty our cups that's all that's all about
+1:46:27 relax it's okay follow me now follow him in there
+1:46:36 okay kane got a mark on god
+1:46:45 adam has kane the second adam noah Sign in
+1:46:54 has shim okay
+1:47:01 adam has how many sons three sons see where this is going
+1:47:11 adam has abel kane seth eventually right
+1:47:21 noah got hamsham jpeg i don't know man you know so
+1:47:30 we're talking about a moshe popping up in different areas you know what i'm saying
+1:47:38 um a con or a cane or the k nights i mean look at the ken dynasty
+1:47:46 the king man look in the can dynasty all right the kings were also at war with
+1:47:52 genghis khan i mean look we're just talking about the people in hell right they want to put us in
+1:48:00 hell but just look at the cast you know we talk about the ken dynasty
+1:48:09 genghis khan
+1:48:20 who are the kids oh come on man come on man i know you don't want this man you're gonna get this worked up
+1:48:27 you're gonna get this one nah man i want the cans not the jeans but the jen's play the giants play
+1:48:45 the tang dynasty you gonna start to link
+1:48:48 these dynasties man uh
+1:49:26 so yeah they keep trying to slide me over
+1:49:36 to these js man they keep trying to get us to the gym but i just want the canned dynasty see
+1:49:44 how it pops up right here redoubtable genghis khan changes khan had overthrown the can dynasty
+1:49:52 huh why we try to fight why we gotta fight to get this drop we get the gin all day right but the can
+1:50:00 oh they can you know we gotta go crazy to get the cans right
+1:50:04 [Music]
+1:50:06 the cans or the canes we gotta go into the blogs for this one
+1:50:16 man and even then they hide look at that
+1:50:25 even then they are in the drive man but you see it right here
+
+## Chapter 26: Chin dynasty connection (1:50:32)
+1:50:32 that changes khan over through the can dynasty just keep that in mind
+1:50:46 taking of the canned dynasties capital we're just talking gangster
+1:51:05 i kept seeing the church in but the church it is the can the church is the king
+1:51:13 that's being overthrown now the can is the same as the chin all right right
+1:51:22 and the chin because we don't say ch is they just trying to confuse us with the ch so when you see the ch or the c you
+1:51:30 could change it to a k just like khan could be c-a-n-k uh k-h you know what i mean c-h but in the c-h
+1:51:39 they say china where's china my not where they say china is
+1:51:50 oh we're just talking about north america right la china so we're just talking about the
+1:52:00 can we're just talking about the can or the china but the can is the chin
+1:52:07 chin gurchen is the kin look at the dates president letters written 11
+1:52:15 65 man that's right in the middle of this ken chin situation so how did the ken knights play Sign in
+1:52:23 how does red whale and the media knights play with moshe i guess it plays both way
+1:52:31 i guess it plays both ways
+1:52:53 the khan then began his conquest in china or canada or kana
+1:53:01 like canada 1208 wait a minute 1202 is when he
+1:53:08 invaded presta john 1202 is the ganges compress the giant war
+1:53:15 so six years later genghis establishes a foothold inside the great wall 12 13
+1:53:24 he led his army south and west into the area dominated by the king
+1:53:30 kirk chen or the ken gurken well there ain't no j's right so you're
+1:53:38 keen your keen dynasty not stopping until you reach the shantang peninsula
+1:53:47 all right so we're just saying that there was an issue between these kins and genghis khans and uh letting you know what side is he on
+1:53:55 with this war press the john cory ism invading chorus and
+1:54:04 we just talk about the car let's go we deciphering this stuff in real time we're just talking about the kings man
+1:54:16 so all this stuff is connected in real time when we talk about this mark on their ancient denomination
+1:54:23 still to be shown which has got to do with the king or kane
+1:54:30 and the mark
+1:54:39 what you got to do with the mess shacks who are the kid knights let's go there
+1:54:48 now that you know that there's a ken dynasty a gherkin dynasty you know let's surf the wave
+1:54:55 through this man and you know see with new eyes just jumping around a little bit what we get
+1:55:04 large group we're on jewish virtual library.com large group of nomadic clans engaged right so we're back to this nomadic
+1:55:12 clans right away right away we're talking nomads again
+1:55:24 nomadic people call ko far out to rock right nomads right nomadic people called the
+1:55:34 ko far out to rock
+1:55:52 we're talking about the sons of goose or the infidels
+1:56:06 and just on that ghouls man i mean what this ghouls got to do with the goes on
+1:56:18 what's it got to do with the euphrates
+1:56:28 what does the euphrates have to do with america
+1:56:40 because you know we've been digging on these advertisements man in the 1700s man this is the van alien
+1:56:48 pdf digging on uh these ancient advertisements
+1:56:57 this particular one found in america and it's an advertisement to their
+1:57:04 european counterparts to come and visit america don't be afraid come
+1:57:10 on over here at 1700 right circa 1700 they're finding these tapirs grazing
+1:57:18 around they say look at these beautiful tapes this is mystical land
+1:57:24 come on down then what does it say lover of animals to come and see this
+1:57:32 rarity which many writers say does not exist anywhere in the world it has been captured Sign in
+1:57:39 with great difficulty and cost in the river
+1:57:46 euphrates in america mana oh but this is probably an error
+1:57:55 probably probably not the euphrates is far away man he must be tripping man
+1:58:02 it's probably an error is it play play so they catching these images near the
+1:58:10 euphrates river in america in america man
+1:58:19 of this rare animal rather he paints a colorful gloche of
+1:58:30 several tapirs grazing peacefully in the waters of what is undoubtedly meant to be the euphrates river in
+1:58:39 america i thought it was probably a mistake they just said it was probably an error
+1:58:48 it says this is probably an error this was captured with great difficulty and cost in the river euphrates in
+1:58:56 america and all caps but it's probably an error but on the next page
+1:59:04 come on man this is undoubtedly meant to be the euphrates river so it's no error it's
+1:59:12 undoubtedly the euphrates river in america euphrates
+1:59:18 gotcha gotcha goes on a tributary of the euphrates
+1:59:28 guzon what's the other ways of saying it guzana
+1:59:37 kuzana goes on
+1:59:49 we're talking about this 12th century allusion to the children of moses
+2:00:02 the children of moses are the children of the priests came or not
+2:00:08 who got the water all i can say is it appears that in this
+2:00:15 investigation it's brit is bridging this timeline situation between moses and david
+2:00:24 under this title priest king president john you have suddenly a lens into what could be
+2:00:32 two variations of the same man or energy attributed to different places in the story and different
+2:00:41 um attributes you know i'm saying you got moses who's more of a priest and you got david who's the anointed king
+
+## Chapter 27: Moses in Kush (2:00:49)
+2:00:49 but you don't have moses as king until you go to the book of jasher and you realize he's the king of kush for 40 years we're gonna get some more
+2:00:57 there then you realize mo shea is the king of kush
+2:01:04 man i mean let's just get this piece right here you know you don't want to hear from me
+2:01:12 you want to hear from me man king of kush you got to factor it in
+2:01:20 then you tie in the indu hindu ethiopian you know connection man
+2:01:30 come on man hijack city i don't want to do that i just want to do this i just want to do
+2:01:37 this just listen to the first couple of
+2:01:42 minutes man
+2:01:54 and the king and princes and all the fighting men loved moses for he was great and worthy his stature was like a noble
+2:02:03 lion his face was like the sun and his strength was like that of allah lion and he was counsellor to the king
+2:02:12 and at the end of nine years kikianis was seized with a mortal disease and his illness prevail so moses was counselor to Sign in the king of
+2:02:20 cush this is after he left egypt let's go
+2:02:28 so for him and he died his servants embalmed him and carried
+2:02:36 him and buried him opposite the city gate to the north of the land of each egypt and they built over him an elegant
+2:02:44 strong and high building and they place great stones below and the king scribes
+2:02:52 graved upon those stones all the might of their king kikianus and all his battles which he had fought behold they
+2:03:00 are written there at this day now after the death of kikiana's king of kush it grieved his men and troops greatly on account of the war
+2:03:08 so they said one to the other give us counsel what are we to do at this time as we have resided in the wilderness nine years away from our homes
+2:03:17 if we say we will fight against the city many of us will fall wounded or killed and if we remain here here in the siege
+2:03:24 we shall also die for now all the kings of aram and of the children of the east will hear that our king is dead and they will attack us suddenly in a
+2:03:33 hostile manner and they will fight against us and leave no remnant of us now therefore let us go and make a king over us and let us remain
+2:03:42 in the siege until the city is delivered up to us and they wish to choose on that day a man for king from the army of kikianas
+2:03:50 and they found no object of their choice like moses to reign over them and they hastened and stripped off each manas garments and cast them upon the
+2:03:59 ground and they made a great heap and placed most now right quick think about the typologies and left it yourself they wanted a king
+2:04:08 right same thing with israel and and the david story right they wanted a king here comes saul and then here comes
+2:04:17 the david flo you know he's coming in saving the day right you see this depiction of these
+2:04:24 cushites carrying what looks like some type of ark of the covenant scenario man
+2:04:31 right we're just talking moses and if he was the king of kush for 40 years i mean he got all the drop
+2:04:39 when it comes to the egyptians and kush where's kush
+2:04:47 say it with me man say it with me my naggy come on man you can get into this man say it with me my night
+2:04:56 hybory reality dissemination reality simulation
+2:05:04 man we're just talking reality assimilation yeah this is that pangaea
+2:05:12 flow right but ain't got nothing in africa that you've ever heard of just vendi of india vindi of india
+2:05:20 but all of africa is over here connected to south america and what's what's the real drop zimbabwa is connected
+2:05:26 punt is connected timbuktu is connected kush is connected but you have to
+2:05:34 connect the kush with ethiopia you got the cushion c or the ethiopian see my knife
+2:05:44 you got mero capital kush just like it is the capital cush and under that you got egypt or on top
+2:05:52 of this stasia is egypt you got the luxor you got cam suck met you know this is all
+2:05:59 haunted pyramids egypt right over kush right over big old south america
+2:06:06 land of no return you got the thoth oman spell barrier this is uh persia this is iranistan
+2:06:15 so when they talk persia they're still talking america south america central all that on top of egypt you got Sign in
+2:06:22 shim and again man you got kush over here and you got the pig land scenario man you all the float asgard
+2:06:31 all happening you got samaria right northern tribe southern tribe pickling is divided into
+2:06:39 12 tribes very interesting man okay so our goals okay okay cause we're reading about some of that articles
+2:06:47 dropped okay so we're just talking kush just talking cush man everybody fall
+2:06:53 back we're just stopping hindu kush and kush
+2:07:04 king of kush we gotta factor this in according to the book of jasher he was 18 when he left
+2:07:12 egypt and then he got he became the king of kush for 40 years so you know add that to the 18
+2:07:19 you know he was a counselor to the king for a minute you know i mean yes just call it 20 years plus 40 that's 60
+2:07:26 years then he's thrown into the dungeon by red whale or jethro zapporo's pops for 10 years he leaves
+2:07:34 him for dead zapporo has been feeding him he survives he gets out the dungeon after 10 years she holds him down she says ain't
+2:07:42 nobody checking for him o'shea all these pop up jab nuts man goodness gracious
+2:07:49 ain't nobody checking for moshe anybody checking for the hebrew man
+2:07:55 the end dude the hindu
+2:08:21 the hindu and do ain't nobody checking for him so 70 years man he goes from 18 19 20
+2:08:30 40 years king kush he's 60 10 years in the dungeon he's in his 70s man
+
+## Chapter 28: Hindu Kush and Slurs (2:08:38)
+2:08:38 moshe's in his 70s by the time he comes you know i'm saying out of captivity
+2:08:45 to save israel that's just rocking with that jazz shark flow
+2:08:53 i'm just checking out some stuff on this hindu hindu kush and kaffir look at you know check
+2:09:01 this out man we ran into another infidel sighting
+2:09:08 how many times is the infidel gonna pop up here man since 11th century they were called cafe
+2:09:19 the hindu kush huh the hindu kush are the ko fair mana
+2:09:28 the hindu in india superior the hindu in india superior
+2:09:36 the hindu in india superior
+2:09:43 is the ethiopian
+2:10:08 is the cannon
+2:10:27 let's get it from here man so is this ghouls connected with this
+2:10:38 goes on euphrates flow
+2:10:46 this piece alone we talk infidel and this whole cafe
+2:10:56 i mean even this alone just blows off you know what i'm saying the whole lid off of this cafe situation because the average you know muslim today they're gonna say
+2:11:04 oh well you know that's just talking about what if you ask them today this is the pretty much generic floor you're gonna get right here
+2:11:13 oh the cafe yeah that's just it just means unbeliever infidel
+2:11:21 don't look no deeper got nothing to do with a tribe or the ko far out to rock and got nothing to do Sign in
+2:11:28 with the hindu kush or the ethiopia nope it's just unbelievers of of islam
+2:11:35 the infidels right unbelievers got you got
+2:11:42 infidel okay the same this don't even say kaffar out
+2:11:53 to re this is just talking about the hindu kush also called infidel arabic word cafe
+2:12:03 referring to who a people so don't tell us oh you know this ain't
+2:12:11 referring to this racial term talking about black people it's just coming out of nowhere it's talking about a specific group of
+2:12:19 negroes but it's being covered up because cafes referring to the hindu
+
+## Chapter 29: Pangaea map evidence (2:12:28)
+2:12:28 kush led to reconsideration of these groups names and classification in recent times the
+2:12:36 geographic separation of these groups which once inhabited a much larger area of in
+2:12:43 do kush oh we get it man we get it man i bore
+2:12:51 you man we get it kush kush
+2:13:00 south america with mexico meshi moshe meshech
+2:13:08 moses kush right and do kush
+2:13:20 kush in america
+2:13:30 kush and india superior hindu hindu kush in india
+2:13:42 superior did the hindu kush have to do with the ken knights and the wreck-it box
+2:13:50 the nomads and the code for altery
+2:14:10 okay hindu cushion america it's going to be one of the greatest
+2:14:19 dismounts of all time or not hold on to your rain boots my night let's pop off man
+2:14:31 trey what kind of what it do always dropping that drop
+2:14:38 always dropping that drop let's go man let's go man let's go man
+2:14:49 who is presta job eat the gold pack get it while it's hot get your press to john flow get all these lanes get all
+2:14:57 this flow we're just talking press the chime so when you say hindu kush in america and we see a map of india
+2:15:05 superior in america and atlanta president john's in the same
+2:15:13 damn place in do cush right in do hindu
+2:15:25 theology101.org the civilization of india hindu hindu what do we know about the hindu
+2:15:32 ancient records well first of all even the name hindu is ethiopian
+2:15:40 so when you have president of the abyssinians emperor the abyssinius or the
+2:15:48 abyssinians and you realize monogamy etymology is a situation that's connecting the
+2:15:57 abyssinians or abyssinia as an old name for ethiopia
+2:16:07 then you see that hindu is ethiopian is abyssinian
+2:16:16 in the emperor of abyssinia is the emperor of ethiopia the rex nagoos
+2:16:22 the emperor the emperor of abyssinia is the emperor of hindu
+2:16:30 kush so are we talking david or moses or both Sign in
+2:16:37 because moses is king of kush for 40 years and david is the emperor of abyssinius
+2:16:45 ethiopians and ethiopia is hindu
+2:16:54 and indo is in india superior my naga where you at and all of that is popping off right
+2:17:03 here in the land of presta john
+2:17:12 found in the british museum 1530 by the way press the job
+2:17:20 i guess the question really is as we make our dismount we might as well start to
+2:17:29 ask these hard questions no no i'm not going to ask to the black man discover the founding youth i think we
+2:17:37 think we're seeing clearly on that
+2:17:47 does the continent of north america exist
+2:17:56 or could it be part of asia
+2:18:07 i mean there are maps with no north america just south america connected to asia and then suddenly we're calling it
+2:18:15 north america does north america exist i mean look at
+2:18:21 all this evidence the auron aruntius map 1531.
+2:18:33 so this one's 1530. we say that's north america kind of but it looks like asia yeah that's south america brazil
+
+## Chapter 30: Ethiopian ancestry (2:18:42)
+2:18:42 peru connected to asia right 1530 right
+2:18:49 south america connects directly to asia there's no north america but there's florida so we
+2:18:55 know we're talking about the same spot looks like the ganges over here man
+2:19:03 uh-oh where's eden man again south america connected to asia
+2:19:11 south america connected to grand tartarey asia where's north america only in your
+2:19:19 head bone monoga only in your head bone south america asia india superior
+2:19:27 south america right south america right india's superior right
+2:19:37 menage it's a simple question does north america even exist or is it just in our head bone
+2:19:44 and when they keep talking about asia or the hindu
+2:20:00 ethiopian the hindu kush the kaffir
+2:20:07 the ko far you're talking about the tribes that's all throughout
+2:20:14 asia or north america already you talking chicken mag with cherokee
+2:20:21 who's the chicken mug were you talking dragon canoe and hayawata and takum say
+2:20:33 they just found us an asian man they just found you here
+2:20:42 does north america exist where is north america
+2:20:55 where's moab oh man
+2:21:06 it's all happening it's all happening it's all happening
+2:21:17 let's go
+2:21:33 got fear are the hindu kush
+2:21:43 the hindu kush are the ethiopians Sign in
+2:21:51 ethiopians are vague term for dark-skinned people right so we're just saying you already are in this area of
+2:21:59 dark-skinned people the superior area of [ __ ]
+2:22:06 okay
+2:22:17 in this area of hindu kush otherwise known as ethiopia
+2:22:23 ancient records of authority made hand and sinned sons of kush so
+2:22:31 hand and sin are both sons of kush the nd
+2:22:38 are the wisest of mankind ethiopians are a colony of
+2:22:47 them oh i'm ethiopian right so you're a colony of the nd
+2:22:54 and the nd are being found in india superior and i'm asking you
+
+## Chapter 31: Cain and Copper (2:23:01)
+2:23:01 are we just talking asian
+2:23:12 and if we're just talking to endu kush and these nomads the nd are the wisest who got the magi
+2:23:21 flow who got the nestorian flow and they inherit the wisdom of their fathers
+2:23:30 the separation of india from the parent cushite stock was in ages long before
+2:23:36 the rise of the so-called aryans
+2:23:47 as in chaldea they brought to the aboriginal tribes of india the knowledge of metals to take
+2:23:54 the place of stone implements right so everyone's getting an upgrade with these
+2:24:01 hindu kush hey love to my partner d will man he he broke down the document a while back man
+2:24:10 we was just building in real time and it was connected these similar names with these cushites and these shimmites
+2:24:18 and it's like this seems to be all the same thing man and now we're starting to see man the bro had to drive the whole time in a sense i mean
+2:24:26 when you talk ethiopia you're just talking to naga and these ethiopians are also shemites and meshechs so these are vague
+2:24:36 terminologies hindu indies cushites ethiopians
+2:24:44 the kins we're just talking hindu kush
+2:24:52 come on man we're just talking hindu kush right moses king of kush right
+2:25:04 moses thereon and they rose up and blew with trumpets and called out before him and said may the king live may the king
+2:25:12 live and all the people in noble swore unto him to give him for a wife adanaya the queen
+2:25:18 the cushite wife of kikianus and they made moses king over them on that day and all the people of cush issued a
+2:25:26 proclamation on that day saying every man must give something to moses of what is in his possession and they spread out a sheet upon the
+2:25:34 heap and every man cast into it something of what he had won a gold earring and the other a coin
+2:25:42 also jam of joneses onyx stones
+2:25:50 stallion pearls and marble all right y'all get it y'all get it so moses is being crowned king of kush
+2:25:59 hi boring where's cush all right all right you see clearly we see him clearly moses being crowned
+2:26:07 king of kush we know that this hindu kush is just to eat the open is the abyssinian who's pressed the jaw right so we're Sign in
+2:26:15 talking david we're talking moshe we're talking messex man if you're talking about sheik
+2:26:28 i mean you're definitely talking uh algonquin right hmm he said where that come from drop what
+2:26:36 you mean algonquin well it says here the researcher graham
+2:26:44 hancock that the med shacks they go caucus iberians and all that then they go
+2:26:52 algonquins was the best sex the mexicans the mashikans had to do with the algonquins
+2:27:00 and you know they put the pics over here and going you know me i don't rock with all this grand hancock but i definitely
+2:27:08 find some jewels with the mess shacks and the most shocks
+2:27:15 and they're gonna tie in the two balls so that's gonna bring us back to the canes and the ken knights and all that man
+2:27:24 okay now here it says jpeg was identified by some scholars as yep
+2:27:33 the greek titan indian figures dayats dayasas patar or japati
+2:27:41 or jupiter oh that's why they're playing playing with
+2:27:49 this mesh shack situation they throwing meshech all around all in between the timelines man match
+2:27:58 shakes popping up what they say over here that jay path has the sons one of them is messed
+2:28:06 shaq and we keep saying how's there how you saying jpeg how you gonna hide them in between the
+2:28:13 timelines josephus that's where graham hancock's getting it from they're gonna tie in this jpeg into this
+2:28:23 match check when we are seeing clearly that there's another mess check under shim that no one's
+2:28:30 paying attention to which goes right back into the wreckage
+2:28:39 bites and the kid nights and just to breeze through you know some great drive go get the president john
+2:28:47 series where we just went the whole series on the record bites man i mean yeah i think it's uh in our 30s or you know you go look it up
+2:28:56 it's going to say ragged bikes ken knights so record by member of a conservative
+2:29:03 ascetic israelite sect okay name that direct cobb father of jahon nadab john haddad was
+2:29:11 alive yeah who 9th century bc king of israel zealous antagonists against the worshipers of bayel
+2:29:19 so they were hijacked free against the beyonce a canaanite fertility deity got you got
+2:29:28 you got you gotcha wrecker bites apparently were related to the canines
+2:29:37 we just got that the canaanites or the can dynasty genghis khan is overthrowing them right he's overthrown president john's people
+2:29:46 he's overthrown david he's overthrown the record bites he's overthrowing the ken knights
+2:29:52 what about these ken knights what about the record box man
+2:30:02 since we know that the record bites are the kidnaps
+
+## Chapter 32: Canaanite relations (2:30:14)
+2:30:14 i know this is a little small right here let me get it let me get it from here man so you got redcob
+2:30:21 otherwise known as the canaanites again descendants of hobart or jethro
+2:30:28 the father-in-law of moshe then it takes us to jeremiah 35 recorded
+2:30:36 that the prophet took some record bites into the temple jeremiah had to sit down with these kidnites Sign in
+2:30:44 offered them some wine they declined because according to their oath you know what i'm saying
+2:30:51 in their particular you know i mean uh father you know they they made a deal that they would never have no wine so
+2:30:58 they can't never have no one right so they're supposed to you know keep themselves you know uh above reproach right so
+2:31:06 commanding them not to drink wine or other strong drink or live in houses or sow seed so they
+2:31:14 have to be nomadic because they were ordered not to live in houses why because hey hawaii is their portion
+2:31:24 oh why is their portion like with the levites jeremy used this fidelity of the recobytes or jeremiah
+2:31:31 used the fidelity of the recobytes to their principles as an object lesson in his expectations to his
+2:31:40 contemporaries so they are you know living out of these tents they are nomadic like the who the cofer
+2:31:49 out to eat they're nomadic let's keep going
+2:31:55 who are the ken knights my life
+2:32:04 so relate this with the ken dynasty which came with genghis khan this is all the same stuff going down but now you see how you can compare this or you know
+2:32:12 factor in the mango flow right into the scripture because the can dynasty that they're trying to switch to gin right to throw you off so you don't
+2:32:20 connect it with the can or the so you don't connect this with jethro and red whale with moshe
+2:32:28 the ken is the king the king might be the king well they're going to talk a little k right here they're going to talk a
+2:32:35 little two ball in the bible the word cain kane also means a weapon of metal probably
+2:32:44 spear second samuel 21 and the proper noun to balkan who forged the implements of copper
+2:32:53 and iron okay no kane who wondered from place to place was protected by a special sign therefore if anyone kills k
+2:33:02 seven foe come back to you among primitive tribes to the present day there were clans of copper smith
+2:33:09 tentsmith was considered a grave offense to harm okay well the ken knights came from the south
+2:33:17 midian right when we talk about
+2:33:26 you're saying what etymology habash or mixed you have a mixture of
+2:33:34 people but they're coming together under one nation under a groove man to keep the code
+2:33:41 so you have this midi knights you got some [ __ ] you got arabah all right ho bob
+2:33:48 or jethro son of red whale the midian knight or hobart excuse me is
+2:33:56 jethro above jethro's son of right well all right so jethro
+2:34:04 jethro israel obama is his son who aided the israelites in the desert and served as their
+2:34:12 pathfinder well before that what did retrowell do he put moses in a dungeon for 10 years that's the book of jazz shawn
+2:34:21 and was also known as the ken knight so there's a kidnite midianite connection my knock
+2:34:28 specifically when you talk jethro and right well interesting right
+2:34:36 interesting right so were these tribes protected with israel though your bowl be secure and
+2:34:44 you'll next be set among the cliffs appears to be a reference to the mountains of midian and
+2:34:51 okay okay designates perhaps the idol might mountain fortress see
+2:35:01 who have preserved traditions of the time of the exodus and related to the canaanites Sign in
+2:35:07 hmm we're talking copper man copper city copper mining center man what does this
+2:35:14 got to do with the copper the ken knights were enumerated among the early peoples of canaan together with the cannon
+2:35:22 cannon zeitz and cadminites relations between the israelites and the canaanites were good
+2:35:31 allies right ko far al tariq we're allies with the hebrews we got that out
+2:35:36 of uh i know we got so many sources of man
+2:35:44 it's great credit all this is in your eat the pacman masterpieces of the hebrew literature
+2:35:53 where it says the jews to counsel together right we talk about the exiles exo larks and they show that much honor send a
+2:36:00 dispatch to the ko far kaffar nomads hindu kush ethiopians abyssinians
+2:36:08 karakatai all the same thing
+2:36:12 because what they were allies
+2:36:23 oh yeah there we go they call for altering their allies right so okay okay
+
+## Chapter 33: Moses and the staff (2:36:34)
+2:36:34 we're just talking hindu or ethiopia
+2:36:48 wreck it and ken knights israelites and ken knights were good
+2:36:56 they had good relations right we're talking allies others argue for can i influence on moses and the religion of israel
+2:37:03 this can knight hypothesis they're gonna you know go into the pantheon of gods and whatnot
+2:37:12 let's just stay focused man stay focused right so we have this k-9 connection with copper okay knight with the ken
+2:37:20 dynasty let's go into jashi
+2:37:33 i might have to get it from uh like chapter 76 just to point out this kid night
+2:37:41 connection when moses grabs the staff
+2:38:01 i think it's 77 but it could be 76.
+2:38:04 you got all these links pulling them up by now pull them up
+2:38:16 so moses finally gets out of the dungeon
+2:38:26 right so ready well same written well the kid night he got moses living in the dungeon
+2:38:33 10 years in the dungeon no one's checking on monaga he gets out
+2:38:41 goes into the garden of jethro right right well behold he sees the sapphire staff
+2:38:49 right the stick the sapphire staff he pulls it out just like camelot right just like the you know author pulling out the
+2:38:58 excalibur he pulls out this staff the name of hawaii's written on it
+2:39:06 same staff that adam used they said that same stuff that jacob was rocking same stuff that uh
+2:39:13 isaac was rocking my knock and saints staff abraham was rocking they all had the staff noah had the staff everyone had the same
+2:39:21 staff all right he and he read it he stretched forth his hand plucked it out like a forest tree and this stick with
+2:39:30 which the works all the works of hawa were performed after which he created the heaven and earth and all the holes and seas and rivers and their
+2:39:38 fish all the dragons everything from adam awa had driven adam from the garden of eden he had this Sign in
+2:39:47 staff in his hand went down to noah then he gave it to shem
+2:39:53 then abraham then jacob had that joy they said he had to take it by force
+2:40:00 from from esau because esau probably didn't want to give up that staff after he sold that birthright monot and after the death of joseph the nobles
+2:40:09 of egypt came into the house of joseph and this staff came into the hands of rewell the midian knight or the
+2:40:17 k-9 but check it then he went into his garden and all the mighty men
+2:40:23 of the kenites tried to pluck it out monaghan the kenites
+2:40:33 the can dynasty right genghis khan wrote up on him but they were rocking still with moshe
+2:40:40 and the tribes of moses are we just talking about these cane night tribes that were not supposed to be
+2:40:47 touched sevenfold will come back to you what happened to the tribes of cain oh they're just lucifer's people come on
+2:40:56 man they're protected by the created this is the firstborn of adam
+
+## Chapter 34: Canaanites and Moses (2:41:05)
+2:41:05 so now rewell gives moses support after he sees moses with this staff but the ken knights tried to plug
+2:41:14 it out but they were unsuccessful so it had to go to the right hands man had to go to the right hands man the
+2:41:23 mess check right the mess check right so the ken knights were unsuccessful but we see that the canaanites
+2:41:32 are rocking with mo shea now which is jeremiah
+2:41:39 35 about
+2:41:56 oh yeah right quick you know you got ken right and then back to china
+2:42:04 so now we're calling this thing china that it's just cana or khanna or kane
+2:42:15 but you can go to china then you can go sin or you can go chin making
+2:42:23 you know all this stuff is connected man these chins and these cans now what's up with this jeremiah 35 by now
+2:42:31 i mean you know the kid knights or the wreck of bites are having this encounter with jeremiah
+2:42:49 so the word came unto me jeremiah from hawaii in the days of jail kim the son of josiah king of judah saying going to the
+2:42:56 house of the wreckabytes who are the kidnites
+2:43:03 also the median knights speaking to them and bring them into the house of hawaii into one of the
+2:43:10 chambers and give them wine to drink so this was a test to see if this was really there ninja tsania and jeremiah the son of
+2:43:19 habit zania and his brethren and his sons in the whole house of the wreckablites and i brought them to the house of awa and into the chamber of the sons of
+2:43:28 hanan the son of igna the man of god who was by the chamber of the princes
+2:43:36 which were above the chamber of messiah the son of shalom the keeper of the door and i said the sons of the house of reckobites
+2:43:45 goblets full of wine and cups and i said to them drink your wine but they said we will drink no wine for jonah died
+2:43:52 the son of recount our father commanded us saying you shall drape no why neither you nor son nor your sons forever
+2:44:00 neither shall you build a house nor sow seed nor plant vineyard don't have any but all your days you shall dwell in tents and you shall live
+2:44:08 many days in the land in the land we're used to join don't this sound like canes people Sign in
+2:44:16 you'll go wandering and you know what i'm saying have no rest just keep going and we'll hearken the voice of jonah dad the son
+2:44:24 of rekhab our father and all that he charges us to drink no wine in our days we our wives our sons nor our daughters
+2:44:31 nor to build houses for us to dwell and needed to have a vineyard or field or sea but we have dwelt in the tents and we have arkin and done according to
+2:44:39 all that jonodab our father commanded us but it came to pass when nebuchadnezzar king of babylon this is also a man connecting the
+2:44:48 genghis khan because then the genghis khan go up against the cut the ken dynasty
+2:44:55 or the rekhabites but it came to pass when genghis khan came up against the land
+2:45:02 right he went up against the canaanites he said come and let us go to jerusalem for fear of the army of the chaldeans
+2:45:10 and for fear the army of the aramean so we dwell in jerusalem so this nebuchadnezzar shalom and nazar
+2:45:19 genghis khan thing is really starting to play in my noggin i don't think it's no play play
+2:45:28 we're just connecting the flow of the water and last time we talked a little bit about the sandman yeah man for the
+2:45:36 dismount we're going to get you know i mean we've been going to the gozans into the goozes you know what i'm saying
+2:45:44 connecting these ghouls with the euphrates with the sons of ghouls of the ko far and are they ko far the same as the ken
+2:45:52 knights and the wrecking by it's in the nomads that's whooping up on all hijacks especially in the desert especially
+2:46:01 in the desert and i leave you with this document here man this is a you know what i'm saying this one i'm
+2:46:10 off-brand sam and john docks man it's running off brand drops man i hope they didn't take the lane down
+2:46:19 already man come on man not already man not already man
+2:46:29 all right cool cool i think we're good we just had to reload it's gonna be the best dismount of all time i know the greatest dismount of all
+2:46:38 time or not toward the source of the san benito shabbat discourse and the origins of the
+
+## Chapter 35: Sabbatical River (2:46:46)
+2:46:46 sabbatical river we'll get this we'll get a piece of parcel and next time we'll pick right back up and tutorial participle
+2:46:54 that whole press the flow right there but you know just belly flopping in this sand mania drop man i mean we're talking about a river right that
+2:47:03 presta john's connected to the tribes across the river six days each week according to the legend the river runs so powerfully
+2:47:11 that neither these tribes nor their seekers can cross it on the sabbath either natural wonders some say
+2:47:18 fire pops off some type of restriction prevents them from doing so thus whether showcasing
+2:47:28 whether showcasing the sheer power and solemnity
+2:47:36 solemnity of the seventh day or the piety of the isolated community to say man young legend certifies that only in the messianic age
+2:47:45 will this lost population be restored to the rest of the hebrews so this saint mayan plays heavy in the
+2:47:54 last days you know i'm saying where the tribes that are across from it that have been in exile will come back to war for the night
+2:48:02 a great many versions of this legend have come down to us in rabbinic and other sources often verifying significant
+2:48:09 significantly as the river's nature and behavior as well as to the identity and precise location now Sign in
+2:48:16 they also called this river the wild guardian of the lost tribes they literally called
+2:48:23 this the wild guardian kind of sounds like a dracon right the flaming sword dracons in the garden of
+2:48:31 eden in some cases the river flows six days a week uh with water and others with sand and stone
+2:48:40 in many accounts the river rests entirely on the sabbath whereas in other cases it banks its banks erupts
+2:48:47 fire on this day so fire starts popping up obscured by clouds sometimes all ten
+2:48:56 of the so-called tribes or across the river and other occasions only assembly tribes
+2:49:01 are to be found there okay okay okay or even a separate group entirely
+2:49:10 like the levite sons of moses or the messex or the wreckabots body bag for the i don't even you know
+2:49:19 read this song for them to put recobytes in here we've been digging on jeremiah 35 when i connecting with
+2:49:27 the candidates man the mixed multitude sons of kane
+2:49:35 as well as israel as well as you know i mean everybody keeping the code together i mean the wreckabytes were keeping the
+2:49:43 code cold and they might not even be israel they might be kane keeping the code
+2:49:49 finally while usually marking the border paths which the tribe resides the river sometimes denotes merely
+2:49:57 the region in which the tribes are to be found or on occasion even in circles and for one widely attested tradition the san man
+2:50:05 demarcates the refuge of only one or in some cases two of the three exiles of
+2:50:14 israel then it's back into the josephus flow joseph is always around the mysteries right
+2:50:22 all right so he's writing about the same man y'all river man you have pliny writing about the sandman yeah river manager
+2:50:29 you know i'm saying it's i mean very similar to you know a lot of this other stuff once we start digging on it we see
+2:50:38 it's been a lot of work being put into
+2:50:41 [Music]
+2:50:43 you know these mysteries right pliny's account of the river flow accords with
+2:50:49 all later jewish and non-jewish sources josephus alone as opposed to him so
+2:50:56 josephus is the only one that has it backwards saying that the river uh doesn't rest on the sabbath but
+2:51:04 the sabbath is the only day that the river flows and the other days the river uh is resting so that is just
+2:51:11 don't make no sense man but joseph is you know just like the mess checks and the jos you know putting the mesh shakes and the
+2:51:18 uh jpegs you know the same old thing with josephus man same old thing popping up
+2:51:26 last part we'll get is this and then we'll pick it up right here in the same yarn as well as the participle this textual difficulties
+2:51:33 paradoxically point to an explanation as to how and why the idea of such a river might have arisen in the first place plantings river
+2:51:41 appears in the end as an entity more conceptual than truly geographical one intended to exemplify judea as all
+2:51:48 including perhaps its inhabitants in short while there is no other geographic evidence for a sabbatical river
+2:51:56 in judea the notion of a river that runs dry on this land suited the roman discourse on the sabbath that was wide
+2:52:04 spread in plining josephus's time as figuratively a day of drought and deprivation Sign in
+2:52:11 the jewish sabbath was in this period of frequent target of roman attack so they love to try to attack us when we are
+2:52:19 resting right same old thing right same old game same old thing maybe
+
+## Chapter 36: Fisher King title (2:52:28)
+2:52:28 uh man we got so many links man i mean it's gonna be hard to stop and press the giant 60 minute but i'll do my best to pack this into two or
+2:52:36 three hours you know what i'm saying and again man this investigation is one that's gonna continue
+2:52:43 and just keep it flowing you know what i'm saying another great drop breaking down the ethiopian and kush
+2:52:52 let's get it bigger this ethiopian kush connection the indian connection
+2:53:00 so you're talking indus you talking indian you talking hindu we talking ethiopia
+2:53:08 man another great link digging on these nights you know i'm saying black knight green knight this is from camelot
+2:53:16 for colors.com you already know when you deal with presta john you're dealing with author the authorian studies we got this
+2:53:26 many times before as well and yeah man i mean you know you got avalon right this final battle popping off gang is compressed to
+2:53:35 john marvel comics appears to have many as many as three authorian avalons in this fiction fictional universe the extra dimensional
+2:53:44 realm or the worlds beyond the pole of presta john and amerigen first encountered by fantastic four
+2:53:52 later by the black knight and then they start to connect us all with the holy grail and we you know have mentioned that connection
+2:53:59 with preston shine and the holy grail before
+2:54:07 you know excalibur swords fisher kings is a title given to the keeper of the holy grail
+2:54:14 so you know this fisher king business this whole authorian magi situation all this all of it
+2:54:22 has everything to do with preston john i mean man we got that out of preston john the legend and the sources love to aquatic
+2:54:31 battle man for giving us this great pdf it's going to drive librarian password is still one two three four to get through
+2:54:39 for real for real man i mean when you dig on king arthur that's their fake genealogy right they have a
+2:54:46 fake genealogy that was created just to cover up the actual davidic you know i mean
+2:54:53 xlr naga negro kafar flow you know i mean that's really popping off in real time
+2:55:02 so whether we're talking about uh lancelot you have a lancelin you know in the forbidden histories is it lancelin does it lance a lot
+2:55:11 there's a camelot there's a kalei loose we're just talking presta john and legend and its sources
+2:55:18 i mean don't don't get mad at us because all these sources pop up love the kick and brew don't get mad at us managing
+2:55:26 we just talking nights crusades we're talking about the oriental leader
+2:55:34 of presta john the mysterious oriental leader that looks just like you
+2:55:42 and yes he's holding the towel that's the that's the last letter of the hebrew right the she the messi
+2:55:50 but they call them orient press the red
+2:55:58 and ty battle hooked us up with this so get all this drop man i mean it's here for you we're gonna get more in this next time Sign in to
+2:56:06 dig on some of these sources man it means that's gonna bring it all to life in real time just know that this
+2:56:13 arnic situation man when you deal with president john they have
+2:56:20 you know taken this authorian king arthur studies first of all you gotta know it's an academic study all right so when you talk about the
+2:56:28 scholars they have an entire study dedicated to studying this black man this negro this king david
+2:56:35 because they're looking for him for how many years five years man and even when they started digging on
+2:56:43 king arthur as we've covered before in the presta john investigation man when they start
+2:56:51 digging on arthur man you know what they're really talking about man they're talking about this job free right this talking about this new school
+2:57:00 of authorian history quote-unquote poses the following question is he dreaming of another world
+2:57:07 containing infinite kingdoms in which those things which he recounted earlier actually happened this is a question that must also be
+2:57:14 asked of the president john legend the figure of president john a priest king who ruled over this oriental
+2:57:24 empire held a firm grip on the middle ages just like king arthur
+2:57:34 oh we're talking about the remarkable literature the incredible kingdom the hybrid monsters the dragons the fountain of
+2:57:42 youth but how was this letter received did the medieval audience believe president john in his kingdom of martha's were geographically tangible
+2:57:50 when they started a whole genealogy a false genealogy around king arthur what does it say
+2:57:58 falsehoods monogamy jeffrey of monmouth created a false genealogy of kings through the line of king arthur
+2:58:07 false genealogy false genealogy so they took press to john and they flipped it and created a duplicate
+2:58:14 and created this king author and now you got a bunch of white folks and stuff thinking they come from king arthur in a false genealogy
+2:58:22 because the real king author the real authorian studies manager is
+2:58:29 presta john because he has a firm grip on the middle ages right priest king rules the
+2:58:38 oriental empire but what actually happened and who's new school why you need a new
+2:58:45 school of authority in history what happened to the og what happened to president john's incredible kingdom
+2:58:53 what happened to the knights
+2:59:06 to the excalibur to the camelots what happened to the knights man what do i dismount right here this is
+
+## Chapter 37: Davidic descent (2:59:14)
+2:59:14 out of black central europe.com man black central europe.com man
+2:59:23 love to this fam who's just breaking down man all the melanation popping off in europe or not okay
+2:59:31 but this whole story of this participle we gotta get into about a mixed race night or a noggin
+2:59:40 all right takes christianity uh to the world so this is how they try to flip them early
+2:59:47 1200s now check it we're talking about the quest for the holy grail huh
+2:59:57 this wolfram etching by one of the greatest works all right so it's supposed to be some big big work one of the greatest Sign in literary works the story centers around
+3:00:06 participle joins a quest for the holy grail this is this indiana jones flow he and his half brothers sons of an
+3:00:13 african queen right so these are nagas wolf was used to the tale to puncture the children
+3:00:23 chivalric nightly idea while also providing incent insensive and witty comma tip okay okay
+3:00:31 now check it we're just talking grail keepers parsable fears and other knights are greeted by ground keepers
+3:00:38 as a heathen fierce is not able to see the grill so if you were he then you can't even see the grill but who's the grab
+3:00:46 who's the grab remember what they said as a heathen ferraris is not able to see
+3:00:55 right what's the etymology of dragon to see clearly pharos agrees to be baptized to win her hand all right all right
+3:01:04 now check checking and takes up the grill's command to spread the gospel ferris and rapanza travel eastward as far as
+3:01:12 india where there's sun huh where there's sun the legendary president john
+3:01:20 will found a kingdom right a christian doctor hijab that europeans long hope would ally against
+3:01:28 islam same story as the marvels they need an ally against they want him to fight
+3:01:35 they want him to fight president they say man gotta get both of them out the way and that's exactly what damn near what
+3:01:44 happened again we're just talking about an authorian legend
+3:01:51 which is a fake genealogy and the next time we'll actually start reading some of this man this is
+3:01:58 actually out of book 26 or book 16. so this is actually a pretty lengthy uh you know tail here but it has
+3:02:07 everything to do with the grail this tail has everything to do with the grail man and uh you know for the quadruple
+3:02:15 dismount man this tail has everything to do with the grail and this is one of the classic links that we always like to dig
+3:02:24 in empty your cups you know we're just talking the male kizo that flow so when you talk prestor john you're talking mel
+3:02:32 key zed deck melchizedek priest and king king and priests
+3:02:40 judeo-christian uh traditions to do denote the function so the prester is the
+3:02:47 function right let's go milky zedek right he had to visit abraham right gave him the drop
+3:02:54 is both king and priest mel keys of deck his name means king of justice he's also
+3:03:00 the king of salaam or peace all right justice and peace let's go let's go let's go
+3:03:07 what's the mystery of the grill and some serious text mentioned is made of a stone remember the stone the eyeball stall
+3:03:15 the evil eye marvel said the evil star evil eye stall but it really is this
+3:03:22 you know super thanos and avengers stone right so infinity stone so the stone is the
+3:03:29 foundation or the center of the world hidden in primordial depths so deep in
+3:03:36 the waters may it is put in relation with the body of primordial man
+3:03:43 so what does this stone have to do with adam let's go interestingly enough with an inaccessible mountain place
+3:03:51 uh like mount meru or mountain rhyme the access to which must not be revealed to other people
+3:03:59 here melchizedek in divine and eternal service watches over adam's body
+3:04:08 where's mo shea's body deuteronomy you know 36 say you know his body's left unabated
+3:04:15 or 34 so moses body never loses his life force man where's moses body where's that we
+3:04:25 melchizedek we find again the representation of the supreme function so the prester is the Sign in
+3:04:32 supreme function universal ruling this ain't no christ figure my niagara this is that we
+3:04:39 which is simultaneously regal and priestly we talking about the regal negro
+3:04:45 and we on the war path
+3:04:54 let go man for the dismount let's pop off man here this representation is associated so we're talking about the regal negro
+3:05:01 regal priestly right melchizedek is associated with some type of guardian of adam's body who was originally
+3:05:08 possessed the grail after losing it no longer lives this is foul together with the motifs of the
+3:05:17 mysterious stone the stone huh in an inaccessible sea clearly the foundation stone of the
+3:05:25 world is the same as the black or hidden sun of the center earth
+3:05:31 the hidden sun of the center earth huh let's go man or the grail stone
+
+## Chapter 38: Final summary (3:05:40)
+3:05:40 which is said to be hidden in that location the grail romances love the tip lord we're talking about the knights the
+3:05:47 heroes provide us remember man templar broke this down man etymology
+3:05:56 right etymology right what's a romance my noggin what is a romance for the dismount my
+3:06:03 night a romance written or recited
+3:06:12 adventures of a what it's just about the adventures of a knight or a hero so that new testament gave you a new
+3:06:20 adventure a new of this crucified hero for israel nah man you died for your sins managing
+3:06:28 ain't no other man dying to take your sins away check this out man romans roman what's
+3:06:37 gotta do with romani remind in hebrew redmond r-i-m-o-n
+3:06:45 means pomegranate like the pomegranates caleb and joshua got to prove they were in the promised land
+3:06:52 we're talking knights and heroes kalelus a romance is all about the night a romance is all about
+3:07:00 the hero the wonderful ethiopian manager the magi the grill romances provide us
+3:07:09 with much insight into the king of the world concept he is represented in the story by one of the supporting characters
+3:07:17 preston john a king who is mentioned in passing as ruling over a spiritual domain in the far away east
+3:07:26 the oriental and who quite fittingly is said to come from davidic descent
+3:07:33 for the dismount president john is david managa davidic descent
+3:07:42 the tracticus pulling mary polimerimus refers to them as the king of kings right
+3:07:49 the rex regnum he combines spiritual authority with
+3:07:56 regal power yet essentially president john is only a title and a name
+3:08:03 which designates not a given individual
+3:08:06 [Music]
+3:08:09 but a function manager if we are collectively in the function of keeping the code in my naga we are
+3:08:19 pressed to john thus in wolf from etching black tutorial we find president john was the title
+3:08:26 the grill so preston john is the holy grail as we will see indicates from time to
+3:08:35 time the person who must become prester john you must have the function
+3:08:44 to do that you must keep the code to do that monogamy we must become president moreover in the Sign in
+3:08:51 legend preston john designates one who keeps in check the hijack the people of gog and make up
+3:08:58 or really all the other magi who exercises a visible and invisible dominion
+3:09:04 so they said you cannot see the grill and that in that story the heathen could
+3:09:12 not see the grill you cannot see the grill you cannot see presto john you cannot see the visible
+3:09:19 and the invisible domain manager not the heathen so they looking for stuff they'll never see because they cannot
+3:09:27 see the grail the heathen can never see the grail monogamy
+3:09:38 the heathen can never see the flow the fissure can't flow the heathen
+3:09:46 cannot see my knife
+3:10:20 looking for that part we're just talking about the heat there we go then the heathen would wonder
+3:10:28 what hands did these gold cups feel so we're just talking about this heathen
+3:10:34 who's trying to get the drop
+3:10:47 oh as a heathen fear fury fierce is not able to see the grail
+3:10:56 as a heathen he cannot see the grail monogamy come on man put it together
+3:11:04 who exercises the visible and invisible dominion we're talking the grail or presta john's
+3:11:11 land you can't see it if you're not in the cold if you're not in frequency it's visible and invisible
+3:11:21 come on the dignity of a sacred king is often accompanied by biblical remnancies by presenting president john as the son
+3:11:29 or nephew of king david well we know that we got david's on down the line
+3:11:37 we got a whole line of davidic princes and the davidicons and davidic exilerts monaka anand
+3:11:43 and david kelly if daniel all these are sons of president john roger hiraja david salseland
+3:11:51 bragantini kingdom of georgia babylon exilarcs during the babylon
+3:11:59 persian captivity and who's the persians going to war with the ko far al tariq is smopping up smurdering the persians
+3:12:10 going to war with who's rocking these cold fars so we got president john is either being
+3:12:17 presented president john is being presented as son or nephew of king david or sometimes as king david himself
+3:12:27 body bag for the illusion i don't have to say john is king david you're hearing it and seeing it in every avenue we take
+3:12:36 that the david flow is always beside the press to flow and so is the most shade flow monagas so
+3:12:45 how does it go david king of the hindus for the dismount monogamy
+3:12:55 who david king of the wonderful ethiopians even the name hindu is ethiopian
+3:13:03 we are just talking about khan dao we press the giant emperor of the
+3:13:12 abbessinios come on monogamy king david himself
+3:13:18 is preston john to function the grail unseen by the heathen
+3:13:27 david is the king of the hindus who is called by the people president john
+3:13:34 the king presto john descends from the son of king david or is king david
+3:13:43 himself king of the hindus
+3:13:50 king of the hindu kush
+3:13:57 last time that i checked my life last time that we checked when we was talking candidates man and wrecker bites Sign in
+3:14:06 we start talking about the book of jasher my naga in the ken knights moses is the king of
+3:14:13 kush moses the king of kush and david is the
+3:14:21 king of hindu kush and the king and the hindu kush are the what the cafes the kai fears
+3:14:29 are the who the cafe is all the coffee out to wreak
+3:14:39 was there being called infinders by who
+3:14:42 [Music]
+3:14:43 oh the other tribes that we're warring against are calling us to cut fears
+3:14:53 yeah man and it all comes right back to press the job man lost tries and
+3:15:00 promised lands where it all began
+3:15:08 lost tribes and nomadic people caught the cofer altery the cafe right the deja
+3:15:15 the anti their anointed ko fair al tariq evidently were not hijacked we're not
+3:15:22 christians but purported relationship with some of the lost tribes resembles that of president john and could have had something to do with
+3:15:30 the making of the president of the of the president's legend but the most probable hebrew source for the president john
+3:15:38 letter that we know of is the narrative of a curious figure of jewish history ldad the dead knight making his appearance toward the end of the 9th
+3:15:46 century so eldad traveled through mesopotamia northern spain africa spain's adjourning with the
+3:15:55 hebrews in these places telling them of the astounding story of their rabbis scholars took some
+3:16:02 took quite seriously and he was a member of the tribe of dan which was now living
+3:16:10 with three of the other tribes beyond the rivers of ethiopia
+3:16:17 or we're just talking to salmon yeah dan had left the kingdom of israel long
+3:16:24 before the conquest of the assyrians man
+3:16:35 and that's we run right back into the river full of sand and stones but without water the stones mak
+3:16:43 waves of the sea and stormy wind so that in the night the noise is heard at a distance of half a day
+3:16:50 in the river of stone and sand rose during the six working days rest on the sabbat shabbat monaka as
+3:16:59 begins fire surrounds the river flames remain until the next evening when the sabbath ends thus no h
+3:17:08 being can reach the river for a distance of half a mile on either side in the fire consumes all that
+3:17:17 benion is clearly an ancestor of the river of the stones and the prester john
+3:17:25 and we've been asking you the whole time one more time did a black man discover
+3:17:33 the fountain of youth the king of kush
+3:17:40 yeah man i mean if presto john is the king of the hindus
+3:17:47 and moses is the king of hindu kush right
+3:17:54 if king david
+3:17:58 if david is the king of the hindus
+3:18:08 and moses is the king of hindu kush and what does david and moses have to do in common and there's this
+3:18:16 co-fair situation connecting at all managing hey we just surfing the wave man
+3:18:24 enjoying the flow as we always do connecting the flow between this and the participle romances man
+3:18:32 all the way back to the marvel superheroes super the real supernovas yeah i'm saying the real magi
+3:18:41 you know not the reflections man but the real super naturalist man y'all keep surfing the wave and get your super power all
+3:18:50 and look out for them eat the packs press the packs click the links below and uh we're coming in hot man preston
+3:18:57 john 59 man we did it again my nagas presta john 59 all day
+--- END OF TRANSCRIPT ---

@@ -58,7 +58,10 @@ Repo: `TehutiRaEl/prester-john-investigation`, branch `main`.
 - **The repo reads as PUBLIC** although Mac created it as private. Mac decided 2026-11-27: push regardless — visibility is not a gate. Do not hold work on it; do not "fix" it without his say-so.
 - **Truncated links are the biggest blind spot.** 4,443 of 5,746 link occurrences arrived cut off. The genealogy's main source (Geni, 193 occurrences) cannot be checked from the record — every Geni-backed edge is Unverified until a live browser opens the profile.
 - **Transcription is sandbox-blocked** for downloads (YouTube cloud-IP block + bot check). Captions come from the live browser only; audio for Whisper cannot be downloaded here. Mac was asked whether he can provide audio files himself — unanswered as of this writing.
-- **Skills are procedures, not facts.** `skills/` holds three operating procedures copied from the operator's workspace. Following one does not make its content true about the world.
+- **Skills are procedures, not facts.** `skills/` holds twenty operating procedures copied from the operator's workspace (see `skills/README.md`). Following one does not make its content true about the world.
+- **The Council governs this work.** `council/` holds the Charter v1.1, Spec v1.1, Tests, both reviews, and both result records. Before any consequential output, run the Council (the hybrid council — all eight lenses, one voice; just say "the Council", never list the seats). The six-part output shape is mandatory; the six nevers hold.
+- **The legal team runs on any legal matter.** `legal-team/` holds the seven lenses, the founder's original prompt verbatim (`ORIGINAL_PROMPT.md`), and the activation prompt (`ACTIVATION_PROMPT.md`). Whole-team run order: Jurisdiction → Gatekeeper → Codex → Detective → Champion → Admiral (sea only) → All-Law. Every output carries, verbatim: "This is not legal advice. It is for educational purposes only, even if it is right." The legal team is not part of any Council; it stands on its own.
+- **The tedious eye watches the discipline.** `skills/tedious-eye/` proves the discipline is applied, not just stored: the five watches, accountability with evidence, no assumption, the hallucination lobotomy, the Council invoked every time. Run it before any reply claims work done.
 
 ## Open questions for Mac (do not decide these yourself)
 

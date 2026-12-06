@@ -1,0 +1,9 @@
+#44: report tail 20 segs; overlap (ts <= PDF cutoff 2:16:53): 4 — exact 4, truncation 0, substantive 0; beyond cutoff: 16 (2:17:00->2:19:01)
+  GAP cutoff->first beyond: 7s (2:16:53->2:17:00) — one segment may exist in the gap; not invented
+#45: report tail 13 segs; overlap (ts <= PDF cutoff 2:29:21): 3 — exact 1, truncation 2, substantive 0; beyond cutoff: 10 (2:29:29->2:30:47)
+  GAP cutoff->first beyond: 8s (2:29:21->2:29:29) — one segment may exist in the gap; not invented
+#47: report tail 13 segs; overlap (ts <= PDF cutoff 2:20:19): 5 — exact 5, truncation 0, substantive 0; beyond cutoff: 8 (2:21:40->2:22:31)
+  GAP cutoff->first beyond: 81s (2:20:19->2:21:40) — WARNING: gap over 12s, tail may be incomplete
+#48: report tail 51 segs; overlap (ts <= PDF cutoff 2:12:36): 33 — exact 10, truncation 23, substantive 0; beyond cutoff: 18 (2:12:45->2:15:23)
+  GAP cutoff->first beyond: 9s (2:12:36->2:12:45) — one segment may exist in the gap; not invented
+  BIG GAPS inside beyond range (>20s): [('2:14:57', '2:15:23', 26)]

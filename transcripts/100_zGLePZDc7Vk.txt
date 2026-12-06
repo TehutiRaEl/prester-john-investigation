@@ -2,12 +2,1646 @@ n: 100
 title: Prester John #98 | ALGIERS in America, Greater New Orleans, Tunisia=Tenisa=Tennesse, KARANKA-HAWAH
 video_id: zGLePZDc7Vk
 url: https://www.youtube.com/watch?v=zGLePZDc7Vk
-duration_seconds: 13866
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 13865 (3:51:05)
+published: 2022-06-21
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 4945
+likes_at_capture: 260
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-12-01 01:53-02:03 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 1613 (verified by count from the saved panel PDF + verified tail read: 1586 from PDF, 27 appended from tail)
+first_segment: 0:13
+last_segment: 3:51:00
+fetched_date: 2026-12-01
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/100_zGLePZDc7Vk.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space. Tail (after the PDF cutoff at 3:47:27) from the live panel read in the same browser run (analysis/tails/100_tail.json), overlap-verified against the PDF.
+- This report's first-3/last are PLAIN blocks: the first segment is PDF-sourced (the panel print is the source) and was checked against the report's first-3 block; the last segment was verified against the report's tail block.
+- Report format for this batch: numbered chapter lists ("N. Title — time"), plain-line tail blocks, no separate overlap anchors; corroboration is from in-range tail segments where the PDF overlaps the tail (>=5 EXACT, or unanimous agreement where the overlap holds fewer than 5 segments -- thin-overlap rule), and from the report tail block + first-3/last check where it does not.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button was ignored for this batch per the assignment, so no CC-button reading is established — the "Show transcript" panel is the source of truth.
+- Repairs (4): Variant-A split 1:36:16/1:36:24; Variant-A split 1:50:31/1:50:38; Variant-A split 2:27:53/2:28:01; Variant-A split 2:36:52/2:36:58.
+- 'Sign in' bleed: 47 segment(s) contain the trailing "Sign in" UI token (page-chrome bleed, same class as the 1899 counted across #001–#098); flagged, NOT bulk-stripped — cleanup pass is ledger item pj-signin-bleed.
+- Duplicate timestamps in the PDF build (the panel shows two entries at one second; kept as separate segments): 2:00:06.
+- CHAPTERS: NONE -- no 'In this video' Chapters tab and no chapter headings in the transcript panel or the PDF (same class as #88).
+- DURATION: the stub said 13866s; the report player duration is 3:51:05 = 13865s, consistent with the last tail segment at 3:51:00. The report duration governs.
+- TAIL: thin overlap -- 3 in-range segments (3:47:03-3:47:27), all EXACT; 27 tail segments appended after the PDF cutoff at 3:47:27.
+- DUPLICATE TIMESTAMP: 2:00:06 has two segments ('same' / '[Music]'); kept as separate segments (panel shows two entries at one second).
+- REPAIR NOTE: the 2:27:53/2:28:01 Variant-A line ('...must not encroach on Skip another ... navigation 2:28:01 your') is the same shape as #98's 3:37:35/3:37:43, so the established SPLIT_A + trail-append governs; the alternative join reading was considered and the #98 direct precedent governs.
+
+0:13 law wow
+0:30 we still got the fire burning we still got the water flowing
+0:41 shallow water try welcome back to the greatest investigation on earth
+0:49 the president john investigation installment number 98
+0:56 we turn it up if you ain't here for the tribe
+1:04 you need to exit out the back though
+1:20 i know who got the fire burning man
+1:38 man you know when you stare at a picture and they look so familiar like man i notice how well it's like one of those aquas that's in
+1:47 every family every naga family kind of aquatic just like this
+1:55 tomorrow you know dig on this aqua from algier they call her a black moorish woman
+2:05 amoresque yeah we do it for the aquas around here
+2:18 man i better back back it's president john 98 you better back back man if you ain't here for the try
+2:25 for the shot about time for hawaii we keep the cold
+2:35 cold keepers it's aqua is a cold keeper man
+2:42 white linen gold thread on aqua Sign in
+2:50 she got some pomegranate earrings man like why you know she laid out man she laid out man
+2:59 it's my goal right here man white linen gold thread
+3:07 blue purple red it don't seem like her outfit is more
+3:15 than an outfit you know and these do seem like little pomegranates man
+3:22 it seems like her outfit is like made out of some impenetrable high technology
+3:31 know like some dragon flow you know like it's impervious to to fire
+3:39 this is like a superheroes outfit man you know me
+3:50 yeah she popping off all the way man and uh yeah let me just take it on this
+3:59 i don't know man it seemed like a a a dragon queen you know me
+4:06 even her back looked like um this type of leather you know this type of not even leather man like
+4:14 you know what i mean high-tech high-tech
+4:26 it's beautiful man you know what's this golden this golden brave man man this is some
+4:33 all this looks like technology to me man like some armor that's what i meant you know like
+4:40 some armor like uh man what's that marvel movie and they're all in this type of
+4:47 dragon armor man this look it look like some dragon armor man all right i'm just going to say it looks like some dragon arm
+4:55 some type of green dragon armor type of flow man i mean aqua it's popping way off man y'all gotta
+5:04 go ahead and pay attention to the aqua a little bit you say that aguas from algier what they
+5:13 say let's back it up
+5:25 they say my aqua right here it's from algier
+5:33 we get to thinking about morocco and we like yeah we know algiers always next to morocco
+5:43 1856 we know a lot's happening in 1856 i mean
+5:50 ishmael still migrating and stuff you know it's all happening over here we know
+5:58 algier is very close to morocco and we got morocco over here you know what i'm saying i mean so where's lg
+6:08 where would be algier if morocco's over here then i got the surfing wave in your
+6:16 comments man like i'm telling y'all y'all the reason we on the road to preston john one on it might not
+6:30 make you my knock is still popping off man
+6:38 nuggets is popping off man hey shout out to melvin harrison no knowledge no lodge the most
+6:46 hunter for chad lil man dragon slay
+6:52 ogx r626 let's focus on this oh shout out to my aqua jackie anthony
+7:00 she's over there dropping that drop i think i pulled up some of her drop around here if not we're gonna pull it up aqua
+7:08 jackie we appreciate you recon as always is such a big part of this investigation i'm glad you've been able to see it
+7:16 through to the end which is really the beginning you know the end is the beginning getting the press to john 100 is the end of
+7:24 you know this particular push you know i'm saying but it's also the beginning of a brand new push you know that we're going to be exclu exclusive right there at
+7:32 432thedrop.com we ain't going nowhere we're just not going to give youtube all this drop no more man you know we'll stillSign do in some drop on youtube
+7:41 but pretty much you know we're going to be running our flow you know at home you know we'll be at home anybody that wants some home
+7:48 cooking come over here to four three two the drop dot com jackie anthony gonna be there we all the way up so
+7:56 yeah hey uh i mean y'all got us here i don't i don't know you know a lot of my nuggets that's dropping this drop you
+8:03 know a lot of people brand new to surfing the wave you know as far as in this fifth wave that we got popping up look out for the fifth wave
+8:11 because i'm pushing so hard to get to 100 this week i'll be ready to push the fifth wave you know what i'm saying at 432drop.com and you know shout out to
+8:19 the ether squad so the water for bearing with me you know allowing me to get this off my chest clear the space out so i can come in
+8:28 brand new for the fifth wave and get ready you know i mean to be popping off exclusively at 432thedrop.com download the app my naga please download
+8:37 the app for free in your app store 432 to the drop radio and uh you know enjoy the heat the squad enjoy the the new schedule that should
+8:46 be going up by sunday and we all the way up man the waterfall your support all your contributions and you know this is some of the
+8:54 greatest contribution right here these comments man oh g x r says what algiers
+9:03 is near or located near the mouth of the mississippi river and i said whoa
+9:11 we popping up we popping up i'm popping
+9:21 i found the queen yo oh we found the aqua she popping up
+9:30 she poppin she poppin they trying to throw the aqua way across
+9:38 the world across the plain and we say nah man the last time that i checked
+9:47 algier is pretty near morocco
+9:57 algeria morocco jeremiah morocco every map has algeria connected to morocco we said cool
+10:05 that's good to know and it's always like this big chunk of algeria and morocco is a little smaller
+10:16 then you got tunisia
+10:22 [Music]
+10:24 tunisia tanaja tunisia tinney tunisia
+10:36 why does that remind me of tennessee yeah i'm saying we just popping
+10:45 tunisia tennessee tunisia tennessee i don't know could be something
+10:53 could be nothing but algeria is connected to morocco managing
+11:00 morocco is here you did
+11:09 concoct we got to talk concocky we're going
+11:20 the indigenous nagas you know all this june 10th business is really you know around this galveston texas flow it has
+11:26 a lot to do with this con car hawaii and we're going to dig on some of these you know indigenous nagas this is just
+11:34 as important as the comb safe flow you know we got the tacoma safe for flow popping off where it's popping off and at the Sign in same time because nagas is at war
+11:44 you know all this is still happening um everywhere you know what i'm saying so we got to start talking told texas
+11:51 hey i mean all this is connected again man um shout out to my queen man chef chef
+11:58 connie man we was looking at this i guess they'll call it a bus boost bus you know
+12:05 but you know statue half statue and uh i'm like yeah this is supposed to be
+12:14 in morocco like algier you know over there you know the middle you know or you know north africa right north africa
+12:23 it's supposed to be in north africa now we know we're in uh northwest of maxim right northwest
+12:30 africa remember them moorish maps but she said yeah but
+12:36 the article's from the detroit institute of arts and i said damn damn damn
+12:44 right under lake michigan is morocco i said chef candy we
+12:57 i mean why would the detroit museum of arts have the aqua
+13:04 and detroit is right underneath or you know right above morocco morocco
+13:12 morocco yeah it's a more and more war man
+13:19 so this aqua you know this publishing has everything
+13:28 to do with the detroit institute of arts man they want to talk algier
+13:37 1856 right and algae is over here
+13:44 is over with is over here
+13:52 cuz morocco's over here huh if morocco's over here in algeria
+13:58 it's connected to morocco morocco's right here and right around here must be algier
+14:07 what the hockey say man aqua i don't know i don't know um
+14:13 algiers is located near the mouth of the mississippi river oh you mean like the nile river
+14:22 oh man oh man oh man
+14:31 we're locating the aqua you know we are locating the aqua they try to put her in algeria over there but algiers over here
+14:40 located near the mouth of the mississippi river it is the west bank of the greater new orleans area
+14:48 we pop it
+14:59 welcome to the greatest investigation in the history of youtube we did it together job nation man
+15:08 [Music]
+15:09 any award i get we get you know what i'm saying we share you know this flow this
+15:16 priest king priest queen akwa ahmad famous shaper we got the flow
+15:24 we popping up we shared its frequency it's unraveling
+15:32 all the mysteries and that's why we can't keep giving it to yt man youtube plus they still got like
+15:41 two strikes on your books so you know they can you know pop off at any time another
+15:48 reason why i'm going in they're just making me go in i'm going in you know what i'm saying so one more strike
+15:56 who knows man but you know after i get to 100 i ain't even going to be tripping you know i'm saying after i get to 100 i know we did it we hit our Sign in
+16:04 mark man i'm ready to pop off and take the wheel at 432 to drop radio exclusively man
+16:13 algiers is over here algiers is over here we already know it because morocco's over here and we said where's algier the aki heard
+16:22 me say it and he said hey algiers located near the mouth of the mississippi river it is the west bank of the greater new orleans
+16:30 area it is also the site of many naval installations some that have closed over the last 10
+16:38 to 15 years many historical records show ship departures from the poor algiers point
+16:46 so they got a port called algiers point and it's a port just like morocco just like morocco
+16:56 i mean i can't make this stuff up man oh my goodness oh my goodness
+17:03 my goodness my goodness our jeer
+17:12 over there also has a bunch of ports algiers
+17:20 oh man this is cracker i gotta i gotta get it north africa yeah
+17:28 we're in africa right
+17:37 i gotta get it big so on the top of this algeria they got algiers point up here this is
+17:45 algiers right at the you know right in the middle right in the point and it's connecting all this to the
+17:52 mediterranean sea very strategically you know this is where they set up shop this is a tennessee i mean uh tunisia
+18:02 tunisia tennessee tonicia tunisia
+18:10 tennessee tennessee tennessee take me to another
+18:17 you already know it man focus on these three man
+18:22 that means everything is over here boss
+18:41 focus on the big three right here man and if morocco's over here
+18:52 thing they're connected to spain and we're in spain you know what i'm saying we're spayed man
+18:58 all this looks like a farsi now all this looks like some made up stuff in the recent you
+19:06 know ages you know this is recent makeover because if this ain't algeria and if this ain't morocco
+19:13 and if this ain't tendency tunisia then what is it
+19:22 it can't be barbarian because they're not the barber they're not the swan the swan is the american
+19:30 i mean they telling on themselves so with this algiers point man
+19:38 caught him slipping boss caught up slipping balls
+19:45 it's too easy
+20:02 ah some of your comments i can do a whole
+20:09 presta john just based on your comment you know i mean because it connects it's so wavy it's just so
+20:18 wavy and i ain't talking navy but i am talking algiers point you know what i'm saying and i guess that's the
+20:27 point we all point man we are on point
+20:34 i mean let's wrap this let's wrap our noodle around this man this is mind-blasting information oh gee
+20:41 xr not everyone got this drop you know what i'm saying but everyone got a drop
+20:49 and with all this drought we got a wave and all the waves are connected from the beginning Sign in
+20:57 to now to the future it's all the water it's all that men's sauce
+21:04 algiers is located near the mouth of the mississippi river or the now that when you think about
+21:13 this egypt flow wouldn't they set up shot right there by the now egypt
+21:22 hmm okay okay boss okay box
+21:47 okay just remember the treaty of fort wayne
+21:56 with these treacherous nagas we got real noggins and we got
+22:04 treacherous knives gave up 20 29 million
+22:10 700 530 acres in one treaty
+22:18 of nagaland for the settlers of illinois in indiana
+22:33 indianapolis illinois indiana
+22:39 morocco this is where they set up shop so that treated fort wayne they were
+22:48 they did it because it was feeding them it was them making an alliance
+22:55 which is why they didn't need to inform to cope say the shaunae they didn't need to inform the creek
+23:02 about this or the seminal about this why because it was benefiting them
+23:11 this was benefiting these hijacks making a covenant against you the comb say couldn't drive them up
+23:19 because they were the masterminds behind the whole thing you know imagine going to try to tribe up
+23:27 with someone who has mastermind the plan against you
+23:34 illinois in indiana 30 million acres of land giving up just like that
+23:43 to the settlers who's settling my naga this this ain't hard to do
+23:54 say hard to do man the tribe of ishmael migration 1785-1905
+24:03 who's settling in 1809 that you're giving up 30 million acres of land uh to the
+24:10 settlers who are the settlers who is migrating come on man you got caught red-handed
+24:19 again so that 30 million acres went to benefit you
+24:31 got them boss they happy about this treaty man our ancestors hope we are fulfilling their hopes and
+24:40 dreams by being here our ancestors we're so happy to give up 30 million
+24:48 acres of land now they're happy because they got 30 million acres for themselves and right after this to come say with
+24:55 the war and all the nagas went to war the real nagas not the treacherous nuggets
+25:05 let's go
+25:23 so they got algiers point over there and a hive to
+25:31 og the og xr626 many historical records show ship
+25:38 departures from that port that port algiers point to many ports parts of the central and south america
+25:47 and caribbean land you know what i think care if i think error we're going to talk arab you know
+25:54 error proper we're going to talk some air properly we're going to let our foot off the neck ball of hijack city hijacking everything we're taking
+26:02 everything back boss we're taking everything back boss hey love to the broke man so algiers is over here and that got meSign in looking at
+26:11 ideas you know over here man as long as we got the water flowing and
+26:19 the fire burn we good good
+26:26 the aqua's in algiers yo new orleans
+26:34 uh if you got that drop on our ig about that whole lost city popping up out of louisiana
+26:42 they found a whole lost city a whole naga city i mean we see that they have flooded
+26:51 our cities right we're just talking louisiana
+27:00 you know this is where my dad's people from you know what i mean louisiana and new orleans all this man so
+27:07 uh you know this georgia south carolina you know all all of us got these roots man so
+27:17 they say first settled in 1719 annexed by the city in 1870
+27:25 i'm just talking algae things to do hop on a ferry and head to old algiers
+27:34 old algiers for leisurely sightseeing i bet and one of the best views of new orleans
+27:41 skyline you ever see old algiers huh how old man
+27:50 it ain't planned built up along the riverfront 1719 algiers is new orleans second oldest
+27:59 neighborhood home to four to five generations of local families and rich with history dating back to the
+28:07 colonial period okay hold out jesus
+28:17 how much y'all want to bet that these old buildings been here long before columbus
+28:25 like old morocco huh oh yeah over rocco man
+28:33 hold out jizz that's all they give us that's it oh man
+28:44 y'all in that play play around here you're on that play play man let's dig on something
+28:54 somehow jerry's drive man because you see so algiers was founded on the west bank of
+29:02 the mississippi river a year after new orleans was founded let's dig on this one you know we're just gonna
+29:09 surf the wave on some drop man aqua she been here in a long time right
+29:18 historic neighborhood about jeer's point okay okay
+29:32 come on man with the history here we go initially this area was called kings
+29:38 plantation like a slave plantation in legit like
+29:47 slavery morocco whoa and it was we're enslaved africans were held
+29:54 after their arrival in algiers
+30:10 history of slavery in algeria
+30:29 so slavery finally got abolished in algeria by the french in 1848 we're talking about a town they say was
+30:36 set up in the 1700s it was where the slaves used to go where they first stepped off the boat
+30:48 this arab they got you know i i said i'm talking some arab drop and they bring up some arab connections man this is getting crazy
+30:57 man this is getting crazy oh we're just talking about jerry yeah uh morocco era
+31:05 got it now we're talking air proper Sign in
+31:20 the barbary slave trade refers to slave markets on the barbary coast of north africa
+31:27 which included the ottoman states of algeria tunisia
+31:34 and triple latitania and the independent sultanate of morocco
+31:40 between the 16th and 19th centuries god that's around the same time as
+31:48 the little ice age right it's all making sense
+31:57 it's all making sense so european slaves were acquired by barbary pirates
+32:03 [Laughter]
+32:05 in slave raids on ships and by rays on coastal towns from italy to netherlands so this is when you got a lot of
+32:14 white slaves you know what i'm saying when we said oh well you got you
+32:23 white slaves over there and then you send them on boats over here and now they want titles because they're getting
+32:30 out of slavery so they take the titles of the indigenous cons con they're coming together of opposites
+32:39 gods yeah that's how you slay the dragon they all chemical dragon that's that cannabis
+32:51 so slavery has everything to do with algeria over there come check
+33:01 slavery has everything to do with algeria over here
+33:12 god man i'm out of here man i'm outta here boss let's press the 98 man we got here
+33:26 come on man let's go let's go i'm gonna do this for my nagas that need this you know what i'm saying my noggins that need this
+33:34 this water this fire this is amazing drop i'm i'm just pulling up links at this
+33:43 point i got some things i wrote down a long time ago i didn't even got to that stuff i'm just pulling out i'm just we just
+33:50 dropping that drop we just popping off man let's go initially this area was called king's plantation what's the king who's the
+33:58 king talked about king charles in it
+34:05 and it was where enslaved africans or indigenous americans that were put in captivity
+34:14 were held after their arrival in the region before they were ferried to new orleans you had to check in in algeria
+34:23 morocco because they were controlling the slave trade
+34:35 yeah boss we see you now when this when the spanish gained control of algiers
+34:43 they sold off much of the property to private owners and plantations sprung up bang bang bang
+34:51 after the louisiana purchase of 1803 left the coutu mayo covering a lot of this as well
+34:58 algiers gained a more diverse population including americans germans irish and italians
+35:06 oh yeah everyone's welcome to the promised land everyone's welcome to the promised land
+35:14 let's go it's a melting pot now industry in this neighborhood included ship building lumber wax sugar coated
+35:22 coal depot stockyards in 1850s algiers became a major hub in the railroad industry where freight and passengers
+35:31 were moved across the mississippi on barges passengers right
+35:40 let's go because they migrated 1895 a great fire destroyed about 200
+35:48 homes wow that's a big fire that's a god that sounds like dragonfire you know what i'm saying
+35:54 i sound like dragonfire 200 homes with one fire united Sign in
+36:01 pulled up the last time 200 homes got lost with a single fire
+36:10 in algiers in louisiana including the duvergey
+36:19 plantation house which had been used as the courthouse so this this house right here probably got a
+36:26 whole lot of truck you know this is like headquarters you know what i'm saying
+36:33 this is like hijacked headquarters right here man
+36:42 i'm just popping off with y'all man don't mind me okay
+37:09 plantation algiers point involved evolved from the
+37:16 plantation of bartholomy duverger the duverger home was built in 1812 through 1816.
+37:26 it's crazy it sounds like around the same time as the tecumseh wall
+37:33 matter of fact
+37:46 and like i think it's exactly the same time as that tacoma city war
+37:59 so while israel the prophet tens got to hawaii
+38:07 are getting mowed down by general harrison and all the hijacks push my taha
+38:15 all these tribes are fighting against tech against israel
+38:24 they're building stuff they're migrating they're getting 30 million acres of land they're getting you know ohio you know
+38:34 they're getting all these things in one big swoop they're getting everything they're getting all your stuff
+38:43 now was it built then or was it that's the 65 million dollar question
+38:52 was it just built then do you believe it or was it already there and they just took it over you know i mean that's what's you know that's what we need to know
+39:01 it serves as served as the algiers courthouse so what's the chances come on man
+39:10 he's backing up for a man algiers is located near the mouth of the
+39:17 mississippi river it was the west bank of the greater new orleans area
+39:25 we're talking about the slaves were coming before they go to new orleans they had to go through algiers and then they got ferried off man and
+39:33 who's controlling algiers morocco and some more and more war
+39:41 it is also the site of many naval installations i bet it's a treaty of peace and friendship
+39:49 right we're talking about the port many historical records show
+39:57 ship departures from that port algiers point to many parts of central and south america and the caribbean
+40:08 you talking algier 1856 we got you aqua
+40:17 and she said you got me i'll go we got you let's go she said did you find me
+40:26 while we know where you at we know you are it was destroyed by the great fire of
+40:35 algiers in 18 95 and replaced by the current courthouse in 1896.
+40:43 so all they got is sketches because the real one was destroyed and there was this current one built now
+40:53 might be something like this now
+41:13 something like what it could have looked like before yeah i mean Sign in
+41:22 more recent probably after the fire so
+41:30 became a courthouse right yeah practicing that law huh and them
+41:38 sciences and laws so i guess it would look like today you know what i mean
+41:46 we're just talking old algiers algiers point
+41:53 my naga i can't make this stuff up okay
+42:03 so that's the der virgie plantation huh
+42:18 destroyed by dragonfire with 200 200 homes maybe man just surfing the waving out jigs man
+42:28 so we see clearly that you know it's a lot going on
+42:37 crossing the mississippi rift i mean all this sounds too biblical right
+42:45 settled 300 years ago well maybe that's true maybe that's true
+42:56 let's keep going so we're talking louisiana let's talk talk texas
+43:04 let's talk to texas man let's talk to karan kawa people i left all my noggies dropping on this
+43:11 on ig um you know wherever you dropping it i'm seeing it man connected with this juneteenth thing it's also connected directly with our
+43:20 investigation who's the kharan kawa
+43:24 [Music]
+43:30 right all this car business right the car on car
+43:38 hawa you'll see why i say that in a second where indigenous people centralized in
+43:46 southern texas set out to talk texas along the coast of the gulf of mexico
+43:55 largely in the lower colorado river and brazos river valleys they consisted of several independent seasonal nomadic
+44:03 groups all right that's that's just wanderers right just wanderers
+44:11 going from place to place who shared the same language in much of the same culture from the onset of
+44:17 european colonization to karakawa had violent encounters with the spanish now you're going to read about some of this saying
+44:26 hey these cars were nobody's play play they whooped the spanish ass man you
+44:34 know what i'm saying like this is a big deal i'm glad we finally get into it because we've been talking to shikamaga
+44:41 but at the same time the chickamaugas is popping off you got this karankawa popping off and
+44:48 are they separate people
+44:50 [Music]
+44:51 we know that shikamawa didn't call themselves that she come out so we're gonna match up you know
+45:00 what's happening until texas with what's happening you know throughout this whole chicago flow you know what i'm
+45:08 saying uh where were they first at dragon canoe
+45:22 i think they started around tennessee or oklahoma
+45:38 um chicamoga cherokee refers to a group
+45:48 that's separated from the greater bodies cherokee so of all these we the people all right we're talking Sign in
+45:55 karma right cherokee is also cara carr
+46:02 i think we're talking the same nagas body bag for the illusion we're talking to kara ko kawa or kara
+46:10 kahawa we're talking karaki karaka cherokee right but we don't say
+46:19 the ch like che it's always a hard k in our asian languages so we don't have no
+46:25 china it's kana kenna khanna khan house of the khan is china but they
+46:32 moved it over there when china khan is over here home of the kara khan
+46:40 the cherokee so dragon canoe
+46:51 you know is their khan at the time in 1776 when all these american revolutionary wars is popping off which wasn't about no british versus
+46:59 america it was about a more and more war for the promised land
+47:09 so the followers of ski gusta or red chief dragon canoe
+47:16 dragon canoe move with him in the winter of
+47:22 1776-1777 down the tennessee or the tunisia river
+47:32 away from the historical or real town and then to come say you know links up and you know he's he's
+47:40 a young one when they pop off but then he grows and starts leading his own you know uh war gets the hijack
+47:48 that's when you get to kum says return right here you know i mean and it's all happening so
+47:55 we're asking some very pivotal questions right now man about these cars
+48:02 car car this tennessee flow too
+48:11 the car car which is chair key monogamy
+48:21 these are the same nagas as the cherokee and these specific nagas we're digging
+48:28 on that was whipping up on the spanish are the same as the called because they're named after a
+48:35 river of death but chica magua which still has the hawaii at the end because the ua is
+48:44 hua even that silent g wah like agua agua
+48:52 agua so it's all while no matter if you're looking at the chickamauga
+49:03 yeah and who's enslaving the chickamauga morocco
+49:11 tunisia tunisia tunisia reminds me of
+49:28 tennessee tennessee tennessee through a winding through a swerving
+49:38 tunisia tunnels tunisia ortana you put a a at the end you got tenacious
+49:47 tunisia tunisia tanisha you put an a at the end of tennessee you got tanishi
+49:54 or tunisia they just put it to you and hope you don't see through the bull crap right but
+50:03 if algeria is over here because morocco is over here and they're migrating while they're
+50:11 getting all this 30 million acres of land just talking about morocco we know algeria is connected to morocco
+50:19 then tunisia or tennis see so while these nagas in tennessee is popping off
+50:28 or tunisia
+50:40 to amnesia for the ta is tana c oh we outta here man hey Sign in
+50:48 we popping up we sing clearly
+50:54 360 dragonfly perspective
+51:04 sorak with me let's rock with
+51:21 go winding river
+51:39 in korean t-n-t-e-n-e-s-i tennessee japanese tenishi
+51:47 tunisia tunisia yeah what does tennessee mean
+52:00 i don't know man what they say i don't see nothing man they don't know
+52:06 but they may not know boss huh they said
+52:13 they said did you actually mean tunisia i said what does tennessee mean
+52:21 they say you mean tunisia
+52:30 boss what kind of nagas did they encounter in tunisia tennessee
+52:36 them cherokee them karaka right chickamauga that was fighting back fierce of violent they encountered some
+52:45 dragons which will make them tenacious tunisia is tenacious is tennessee
+52:53 tennessee tennessee take me to another place
+53:02 hey talking tunisia man okay
+53:10 aqua we got you there's one thing you need to know is that the tribe got you let's go
+53:17 because you're in algiers and we're just talking algeria 1800s we're talking about that too
+53:28 we got you aqua you in 1856 yeah we got you our class it's all happening
+53:37 and the comparison you know that you're about to see going on right because 1856
+53:46 even when the clemson went down already the same seminal that started with them
+53:53 same seminar that started with tech was still by his side
+54:01 still tribing up with the tribe even in 1856 now he got the texas indian wars which
+54:10 are the kharan or kara
+54:19 southwest indian wars navajo wars california indian wars everybody at war
+54:27 no but they're in an american revolutionary war that and that ended that's over right yeah
+54:35 american revolutionary were over right there their revolution is over you know what the revolution is man complete take over
+54:43 whether we talking chickamauga the karaka cherokee or
+54:51 the kara kahawa texas nagas that we gettin on in galveston texas man
+54:59 you know what i'm sayin that's the same cherokee the same cara car
+55:05 that we talking about here
+55:28 so his car on car was
+55:38 i'm about to get this history love to the fam man
+55:51 see if i got okay well i'm just going to call him the car on car
+55:58 nation would it do you see here that it's also spelled what Sign in
+56:05 [Music]
+56:07 with a c car on car but you see the n is now changed to hua
+56:14 right now we're talking about the khan kahua kara kahowa hua awa bay
+56:22 is a northern extension of matagorda bay located in jackson in matagorda counties in texas
+56:30 talking texas indian wars texas indian wars texas indian wars you see how we
+56:38 are putting the pieces together because the this can't be no different than the cherokee right
+56:46 they're just renaming the war but now they're making their way into this told texas and they've been already scrapping with the spanish by this time
+56:55 they've been scrapping the whole time in texas
+57:08 they even got a street named after the kharan kahawai spell with a c
+57:15 but with the hua at the air a car on kahawa street
+57:25 they naming all these streets after these indigenous nuggets man
+57:40 going to talk about this corpus christi man because i think this is the town that they put the street in
+57:48 it's crazy man it's crazy it's crazy talk
+58:14 everywhere we're about to get on the importance of this because whether we're talking to chikamak or
+58:20 joshua or hawaii or kihawa you know what i mean like a wise name is
+58:29 everywhere in our indigenous flow the na hawato a wahawa
+58:37 i am that i am we're talking existence and you want to exist on your land you want to exist as a car
+58:46 as a car and car or car key
+58:56 oriented from the southeast to the north west but meanders as it reaches the north to the confluence with car and
+59:04 kahuwa creek so they got a creek named kara kahuwa
+59:11 says the name car and kahua derives from the term that formerly referred to the kara
+59:19 so why would they now put the hawaii at the end of it unless it was already there you just got to put these two spellings together and you're going to get the
+59:27 correct spelling card
+59:36 who resides on the shores texas spanish royal governor martin martine de alacan was the first documented european to
+59:44 tour the bay so we're going to talk about every time he was touring this tour in the bay that was getting torn up
+59:52 they just talking base right we still talking algier we still talking bass
+59:59 let's go talking bays and nails man you know
+1:00:13 how does it relate to june 10 let's talk about that uh june 19 1865.
+1:00:19 whoa
+1:00:32 that's really close to this 1856 day let's just keep my aqua
+1:00:39 mind my aqua right now is the centerpiece of our investigation man can we just talking algiers
+1:00:47 louisiana we just talking louisiana now that's when they say algiers we talking louisiana
+1:00:55 all right let's go we're talking new orleans car car com let's go Sign in
+1:01:07 1865 general granger announced the end of slavery from the balcony of the ashton villa in galveston texas
+1:01:16 texas now was it the end of slavery or was it just getting started how could it be the end of slavery
+1:01:24 monogamy when you're still at war so
+1:01:32 [Music]
+1:01:34 what happened to the captives of the nagas in these wars from here to the philippines right
+1:01:42 slavery wasn't over for them because you're still fighting for your lives you weren't no homeborn slave brought
+1:01:50 over here on a boat they just found you here man you've been fighting the whole time you ain't no slave
+1:01:58 they had to bring in slaves until their algiers point or whatever indian captives you know what i'm saying and ship them here and
+1:02:06 ship them near with their fairy boats or slave boats they call them fairy boats because in
+1:02:13 some mythologies the fairies are the dragons and the dragons are the fairies so these are the boats that they were
+1:02:21 shipping the dragons around we see clearly
+1:02:28 galveston island was a slavery empire he's still talking algeria
+1:02:37 founded by french pirate john lafitte french pirate john laffey
+1:02:47 who's who want to bet he's a noggin man i want to bet he's a man right he
+1:02:53 was financed by two brothers jewish traders joe and maureen de la porte yeah the jewish
+1:03:02 have been behind in funding and in league with this confederacy
+1:03:08 they were known as karamkawa traders and super cargos for la feet growing
+1:03:16 incredibly wealthy and discriminating the indian population all called kara kawa
+1:03:24 subsequently deemed and sold as african or negro slaves so first they are called karum kahuwa
+1:03:34 you went from karam kahwa to african negro
+1:03:41 slaves is israel a homeborn slave for the booming cotton track
+1:03:50 you went from car and car from the cherokee car to africa man i need you just to think
+1:03:59 about that galveston was not just a random or half
+1:04:12 hazard place picked to announce the emancipation of slaves in texas it was a territory harboring
+1:04:19 a slave trading empire that refused to give up its practices and broke away from mexico because of
+1:04:27 slavery had been abolished and insisted texans free all slaves within six months of settlement the secession produced the
+1:04:35 republic of texas general james long aimed to liberate texas from spanish
+1:04:43 rule but we was already fighting the spanish we was already fighting the spanish
+1:04:51 let's go and formed a slave laundering venture with la fee a gulf of mexico pirate
+1:05:00 the importation of slaves into the united states corporation have been banned since 1808 however it
+1:05:08 was legal to buy and sell slaves who were already in the country ping pong
+1:05:22 when they got here they made a bunch of aquas they looked just like this aqua here right
+1:05:33 she went from karanka africa with a stroke of a pig Sign in
+1:05:41 hey naga's build in nagaville this looks like the niagara field uh joy world fence man that's cray cray been building fences for a long
+1:05:50 time i see let's go man so this is crazy man so
+1:05:57 it was legal to buy and sell slaves who were already in america which are the indians right
+1:06:04 la fetes gang would capture indigenous nagas indigenous texans from its coast who were cinnamon colored with negroid
+1:06:13 features as well as from ships in the gulf of mexico and caribbean they smuggled them either to lafitte's
+1:06:23 base at galveston in texas or to bowie's island in vermilion bay west of new orleans
+1:06:33 army captured an indian maid brewing the hostility between general long's wife jane
+1:06:42 the karakawa indians during the colonization of texas first colony austin colony
+1:06:51 shout out to my nagas in austin man five eyes i know you paid attention kia long also known as kian or kiyamata
+1:07:03 so let's back this up since la fetes army captured in indian made brewing
+1:07:13 an indian maid okay there we go so she's an indian man she's an indigenous kind
+1:07:23 which brewed hostility between general long's wife jane in the karaka wa indians during the
+1:07:32 colonization of texas's first colony austin colony kia long
+1:07:41 also known as kia or kiyamita mata any references to kia is that of a slave
+1:07:49 made without any other supporting details of our history so they captured this
+1:07:58 naga queen this aqua she only appears in literature in
+1:08:05 proximity in galveston throughout texas in the midst of kara kahua hostility and revenge for attitudes of retaliation
+1:08:14 towards colonizers in opata territory could it be kia long is the indian made capture brewing the
+1:08:21 hostility between jane long kara kahawa indians and lafayette's army during the colonization of
+1:08:30 texas let's get his last part says slave and lifelong companion of jane long
+1:08:39 13 year old keon and jane spent a freezing winter alone why is it freezing in texas
+1:08:47 because it's the end of an ice age across
+1:08:56 from galveston in 1828 while texas was still part of spain hmm
+1:09:06 the women survived by shooting birds and catching fish and they shared with their loyal dog because the women were afraid of the
+1:09:14 karan kawa indians who lived nearby they ran a red flannel pity coat up the flagpole and periodically
+1:09:22 fired off the cannon to give the impression that the fort was still protected by soldiers
+1:09:29 so that's jane and keith who herself is a car car
+1:09:36 now she's being taught to fear then they got they red flag up right
+1:09:43 they're the red flannel all right james long died leaving jane to become a
+1:09:52 very wealthy land owner with the first land grants colonies of texas should she get a grant nah
+1:10:00 she's you know jay is general long's wife now jane could be herself a karaka
+1:10:09 you know he could have took it taking a texas you know indigenous sister as well so i don't want to say she's from anywhere i
+1:10:17 don't know we don't know but she became a wealthy landowner with the first land grants colonies of texas austin colonySign in
+1:10:25 and the title of the mother of texas stealing the aboriginal title from
+1:10:31 texas's first families so his wife hijacked
+1:10:39 the aboriginal title from the first families of texas she's the new mother of texas that's what she's that's what
+1:10:46 this author's saying that's crazy man hey huh man that's that's some deep drive
+1:11:09 they don't know what car kahawa means right we we can connect it to cherokee but
+1:11:16 they have no idea let's let's you know look at some theories the kara kahawai names origin
+1:11:24 is from the caves of el paso people worship it to this day worship what the cave
+1:11:31 early speculation involves the name that neighboring tribes had for the kara kawa the name kharan khan was theorized to
+1:11:41 originate from related peoples living nearby who called the dog the term clam or glam and to
+1:11:49 love and delight so they went to the dogs of nowhere they just start talking about dogs
+1:11:57 these dog heads man i always want to bring dogs up man and bring dogs into the pit
+1:12:04 to like to be fond of kawhi okay that's karen kahuab
+1:12:11 could mean dog lovers or dog raises come on man
+1:12:18 all that kara kahawai call themselves the wrestler so
+1:12:30 along with the karan kahawa you know this this represents a group of tribes is like the cherokee because we're just talking cherokee
+1:12:38 and one of these one of them is also called the tan kah wah yeah i mean so we all got the awa in
+1:12:47 their names all right let's uh see what else we got on this
+1:12:55 car kahua
+1:13:06 and you know notice they got this street in corpus christi right corpus christi texas
+1:13:14 which is the ultimate slap in the face to name hawaii's people
+1:13:23 or rename your new hijack area after their christ
+1:13:31 the corpse of christ corpus christi is talking about the the body of christ on these hebrews you know what i'm
+1:13:40 saying and name a street after um in a city called the body of christ
+1:13:46 because they were hijacked by christians ain't that the ultimate slap in the face man
+1:13:55 this is crazy
+1:14:09 i'm just looking up this corpus christi drive place names you know
+1:14:18 let's see what we got so you got tan ka hawa street see hawaii is everywhere
+1:14:26 hawaii is everywhere man and that's the time kawa so how did it go from time
+1:14:34 kawa to the hua they did the same thing here with the karakawa
+1:14:42 but it's the hawa what's this hawaii about it what's the hawaii hawaii all about
+1:14:52 karan kahawai and corpus christi hey that's
+1:14:59 called ron kowal where's the hawaii let's go man
+1:15:06 then they got refuge county so
+1:15:14 it's a lot going on in texas man it's a lot happening in texas Sign in
+1:15:21 shout out to yourself man this is joseph maria maria
+1:15:28 they say he's about you know around 1789 now this is going to seem like it's overlapping with what we
+1:15:36 know about the shikamagwa the sharaki the karaka
+1:15:44 right kara karaka
+1:16:01 i'm popping off you know what i mean and i'm just going man i'm going for it man y'all y'all with me let's go
+1:16:15 wow we popping up we popping now we popping up
+1:16:28 let's take this amazing journey and just remember to comb say while we do you know let's go joseph
+1:16:36 was the most prominent kara kawa figure during the spanish kara kahua war
+1:16:44 in the late 18th century so if he's the most prominent figure yourself
+1:16:52 we must pay attention to this prom this naga of prominence what was he so prominent for
+1:17:02 he united the tribes in the 1700s
+1:17:15 same time as the shikamaga war the same time that the combs say is
+1:17:25 driving them up to the best of his ability
+1:17:45 and again they're in corpus christi which means what corpus a body cod
+1:17:52 a christ body yeah they have a whole feast called corpus christi of their blessed sacrament
+1:18:00 kept on the thursday after trinity sunday the city of texas is named after the bay
+1:18:07 which was so-called by spanish explorer alfonso alvarez de caneda
+1:18:14 who discovered it on corpus christi day in 1519
+1:18:22 so he named the whole city after the corpus christi day because he found it on the cop on this christy day yeah i
+1:18:32 mean so he said hey i found new land on corpus christi day this is corpus christi bay
+1:18:47 let's read about it yosef is the most prominent karaka wow
+1:18:59 figure during the spanish karakawa war in the late 18th century he
+1:19:05 united different karakawa peoples he sparked the abandonment of the westa
+1:19:13 signora del rossioros a rosario mission he sparked the abandonment
+1:19:24 that means he emptied house he emptied the missionary house man
+1:19:30 this yourself is popping off man keep the drugs going for yourself man
+1:19:48 we're just talking about mo you know when we talk mari you know more we're talking about moo you know what i mean
+1:19:55 talking about that man talking about yourself right so
+1:20:06 wow he sparked the abandonment of the nuesta senora de rosario mission
+1:20:16 and he demonstrated that the car and kawas held the most outstanding power
+1:20:23 on the texas coastal beach these dragons was popping off man
+1:20:32 most outstanding power of the
+1:20:43 gowanpike tribes of the kara kawas joseph maria or
+1:20:51 more or more grew up in and out of the mission rosario
+1:20:59 where he learned the catholic faith and the spanish language so he learned they stuff a lot of us grow up in these Sign in
+1:21:06 churches we we learn the new testament we learn english but we still popping off and this sounds
+1:21:13 like what yosef is doing in the mid 1700s the presidential captain louis carzolla
+1:21:20 imprisoned yosef because the goat pipe or the gua is like agua right away
+1:21:30 leaders slaughtered a cow without fryer joaquin the escobar's permission all right so they imprisoned him for
+1:21:38 slaughtering a cow after being in prison for an undisclosed amount of time
+1:21:47 yosef escaped to the coast where he led a band of apostate native peoples they called him apostates because they
+1:21:54 weren't down with the faith they turned they abandoned the fake right you know him for abandoning these their
+1:22:02 missions man he may not has abandoned a mission man or you know he made the hijack abandoned
+1:22:10 their mission and made nagas abandon the hijacks mission i mean what was he really in prison for
+1:22:18 man so he led his nagas
+1:22:24 on raids against all these hijacks the presidio la bahia
+1:22:32 and the missions on rozero rosario and the western
+1:22:41 the spaniards responded by sending expeditions unsuccessful and punitive in design that targeted all karaka
+1:22:50 all cherokee karakol why not just those of yourself try they say bad we're just talking try
+1:23:00 so he's gathering to try to fight all hijacks just like to come say man man i like it this is the press the hour
+1:23:07 we're talking all the chiefs man all the priests kings the chiefs rocking in cold with our creator
+1:23:16 gathering the tribes of israel fighting against the hijacks that wish to invade the holy city
+1:23:25 because columbus knew exactly where he was going know exactly what he wanted to do
+1:23:36 yeah you know to recover the holy city of mount zion
+1:23:48 is what columbus in his own words is saying he's having prophecies to invade
+1:23:57 israel why not and discover you and convert you with their missions
+1:24:05 of the islands of the islands of the indias
+1:24:12 and of all people man and all nations for the spanish crown
+1:24:20 and who's fighting against these hijacks man did you forget what the spanish crown
+1:24:27 look like you forget what king charles look like
+1:24:41 they're conquering the holy city they're conquering jerusalem and mount zion they're conquering the land of the prestige
+1:24:48 this is the press the hour but not
+1:25:01 can't talk preston without talking our oppressors right here at home our
+1:25:07 priests our chiefs our kings our queens that gave it all they had
+1:25:19 not everyone tried up with the car car cherokee chicamagua whatever you want to call them but it's all happening at the same time
+1:25:27 mid 1770s so they tried to
+1:25:38 target yosef but it was punitive unsuccessful in march 1778
+1:25:48 joseph and eleven other karakas killed all the members
+1:25:57 of this spaniard you know uh invasion expedition right they killed all the spaniards except for one Sign in
+1:26:06 louis antonio andre not a cool expedition that was mapping texas bays this is what they were doing
+1:26:14 to anyone coming around trying to you know do recon on their homeland
+1:26:22 imagine someone coming up to your land mapping it out all the time like whoa out of here hi jack
+1:26:30 the kara kawas murder of the shipwreck personnel have become normalized so there was this
+1:26:38 was normal they would uh shipwreck them that's why they were called pirates right these are the
+1:26:45 pirates my name so it would take the shipwrecked personnel or you know
+1:26:53 their stuff became normalized on the texas coast and it exemplifies
+1:27:01 what little power the spanish had in the region because who had all the power the karaka hawaz held the most
+1:27:09 sustaining power the most outstanding power on the texas coastal bed
+1:27:21 so they would shipwreck these hijacks take the things and that's how they were popping off man
+1:27:30 harvesting these shipwrecks served as a valuable source of trade goods man for the car come out everybody say hey you coming around here cool
+1:27:39 come on back come on back and they left one alive you know for whatever reason
+1:27:49 july 25th 1778 with a substantial amount of rifles bullets and powders acquired from
+1:27:57 andre's ship because they still took all his things it's louis antonio andretti they left him alive but they still took his things you know what
+1:28:05 i'm saying yosef and his tribe forced the abandonment of mission rosario
+1:28:13 they forced the abandonment of the spanish mission 22 out of 31 remaining neophytes decided
+1:28:23 to accompany joseph to the coast so i guess this is 22 out of 31
+1:28:32 people that were being taught in the missionary the captain of la bahia with 57 men sailed after the fleeing car
+1:28:41 kawas but yo says forces ambushed the chasing party killed one pursuer and caused the
+1:28:48 rest of the spanish troops to retreat and just pay attention to the numbers you know i'm saying these were like
+1:28:56 small skirmishes but they led to bigger you know because it's all happening you know i mean like
+1:29:04 this was covering not just yosef's group but this was happening throughout all the karakas and these cherokees and these shikamagua
+1:29:13 dragon canoe
+1:29:14 [Music]
+1:29:16 comb say yosef
+1:29:27 three months later the governor of texas baron de rapidia granted a pardon for the neophytes excluding
+1:29:33 joseph and his companion matteo but the runaway american indians
+1:29:40 remained on the impenetrable coast so he said look y'all could come back all y'all that helped him i'll give you
+1:29:49 a pardon but i need your help but nah these americans remain
+1:29:59 the spanish saw joseph as the primary agitator among the coastal american indians and believe that his death would result in the rest
+1:30:08 of the car kawas returning to civilized life if we kill the head you know take off the head of
+1:30:16 the snake that's how they thinking about it but they don't know they're dealing with dragons with multiple heads leviathan Sign in dragons
+1:30:24 man we keep growing our heads back right and we keep popping on
+1:30:32 the spaniards concocted all manners of plans to apprehend or assassinate yourself
+1:30:39 they requested fake peace talks setting up fake peace talks
+1:30:46 because he wasn't down for no treaties of pieces and friendship fake peace talks with the karakawa
+1:30:55 leaders but planned to hang yourself as soon as he appeared they implored other karakawa chiefs to capture him and
+1:31:04 imprison him so other cherokee karaka were turning on yourself just like
+1:31:12 the cherokee and the calm said the same thing was happening here was happening there in texas
+1:31:26 this is why we are connecting directly to texas so what are you talking i mean when you talk texas
+1:31:35 you also talk in california right you know we got a strong connection you know what i'm saying
+1:31:44 oh this is kara key or car on kawa i mean however you want to say it all this is sheikah maga flow
+1:31:59 so they said man we kill him then we can civilize them according to the spaniards
+1:32:06 accordingly the spaniards concocted all manners of plans to apprehend seth they requested fake peace talks a
+1:32:14 plan to hang yourself they implored other karaka chiefs to capture and imprison him they jailed his bro
+1:32:22 jose louise as leverage and they even
+1:32:30 they even discuss having a ship full of soldiers fake a shipwreck to lure the apostate carrick kawas into a trap
+1:32:39 yet yosef remained out of the spanish reach and the conflict between the colonizers in the car and kawas increased
+1:32:47 as did their suspicion towards each other most significantly the kara kawas suspect the spaniards sought their
+1:32:54 absolute annihilation like this is what we know now even today our nagas today still don't think the hijack wanna
+1:33:02 absolutely annihilate them but they're doing it in their own special way chemtrails and
+1:33:10 you know stuff they want to put in your body you know so they they plan for our annihilation
+1:33:19 right the karaka knew that yosef knew that he knew that the peace though i mean come on man if if you moorish
+1:33:28 today looking at these treaties of peace what do you think about them now you think it was worth it or should you have tribed up with your
+1:33:36 with your bros with your sisters and took care of business or were you too set on being covetous
+1:33:42 you hated us so much you rather risk being put in captivity by a real oppressor right
+1:33:50 or are you still the real oppressor they wanted their absolute annihilation
+1:33:58 these suspicions were well founded the spanish attempted at least three different extermination plans each failed
+1:34:07 war with the karkawas was a major detriment to the spaniards primarily it contributed to near collapse of a spanish presence in texas from 1780 to 1785.
+1:34:21 five years without the hijack that's called paradise it also devoured much needed manpower
+1:34:29 left the citizens of bahia paralyzed unable to tend their cattle their fields spanish was going through torment
+1:34:37 from these dragons and when presidentials made their expeditions against the karkawas a lack
+1:34:45 of watercraft man they could never follow the american indians through the maze like
+1:34:52 bay systems so you had to flow the water they couldn't even follow you in these things
+1:35:01 to attack the karakawa on their island often spanish patrols would spot the coastal american indians offshore in their Sign in canoes and shout at them to come
+1:35:10 to shore and they like hey man come over here man and so they could properly enact their punishment
+1:35:17 yosef and other karakawa chiefs further confounded the spanish patrols by employing elaborate smoke signals and
+1:35:25 using information from native people living in la bahia so they had their own connection of nagas and espiritu to santa to learn
+1:35:34 troop movements moreover the karakawas traded their weaponry directly and indirectly to other naga
+1:35:42 groups indigenous groups opposing the spaniards who bolstered the pressure on the spanish
+1:35:51 elsewhere across texas so they kept that pressure on the neck bone of hijack city shout out to the bro yo seth
+1:36:00 shout out to the car kawas they kept that pressure on
+1:36:08 kind of like uh you know star wars you got the rebellion right the rebellion got to keep the pressure on the hijack right
+1:36:16 yeah i'm saying this is the rebellion monarchy all you're hearing about is nat turner but you got a bunch of nat turns that
+1:36:24 were successfully kicking you know but time and time again with rebellion after rebellion after rebellion
+1:36:32 but now we just call them chickamauga chickamauga war chickamauga war barbary war you know rebellion after rebellion
+1:36:39 after rebellion to come say war you know i'm saying rebellion after rebellion after rebellion texas indian wars
+1:36:47 and they officially are popping them off in 1844 but we're reading right here that yourself was popping it off way before
+1:36:56 that he's popping off in 1770s and stuff you
+1:37:03 know what i'm saying from 1782 to 1786 hostilities hostilities persisted
+1:37:13 stock continued to be stolen fear continued to entrance citizens of the corporation
+1:37:20 and the karakawas remained the dominant coastal power
+1:37:28 and just you know i'll leave it late for you we can dig on it more you know i mean this is a great great read but just know that
+1:37:39 when all was said and done they said that he got killed by um some apaches
+1:37:47 they didn't go into detail but they say uh
+1:37:56 so they had some peace talks you know they kept trying to have peace talks but you already know we weren't having that and they
+1:38:03 weren't you know true to that anyway so this piece was precariously achieved one of the most foremost challenges to the peace talks came in december 1789.
+1:38:16 when a rumor spread that the spanish had captured yourself
+1:38:26 and his son through treachery now i want to say this around the same
+1:38:35 time that dragon canoe died you know i mean but you know look it up i mean i mean we're just talking to cherokee cherokee car a car let's keep
+1:38:44 going we got some good job man hey this is hey preston uh 98
+1:38:53 don't be late we popping up
+1:39:09 so how did he die yourself how did they say he died a rumor spread that the little spanish
+1:39:16 or that the spanish had captured yosef and his son through treachery
+1:39:23 bound them and shot them to death because sergeant antonio trevino happened to be in yosef's
+1:39:32 father-in-law settlement at the time the rumor was squashed trevino explained that the apaches or Sign in
+1:39:41 the le pawn indians had killed yourself and his son not the spaniards
+1:39:48 damn so he was killed by indigenous khans
+1:39:55 he wasn't killed by the spanish all that fighting in spain is to be killed by your own brothers didn't they say that they tried to set
+1:40:04 traps for him tried to get his own people other chiefs to assassinate him and it looked like it finally happened
+1:40:12 through these apaches or this sector of apaches under the banner of lapon indies
+1:40:21 they killed him and his bond how where and why the apaches kill yourself
+1:40:28 and his son are unknown war between the karakawas
+1:40:40 and the spanish ended with the re-establishment of the rosario's mission in 1789 so
+1:40:49 after he died in 1789 after making them abandon this mission they set it right back up
+1:40:57 re-established it the year he died and founding the nuestra sonora they'll refute refugio mission
+1:41:05 in 1793
+1:41:16 refugio refugio so this city was founded
+1:41:25 on the back for the head bone of the death of yosef and his bond
+1:41:32 this city is refugial county this was the birthplace of baseball great nolan ryan okay wow
+1:41:40 translates to shelter in spanish because they needed it however there are at least three common
+1:41:48 pronunciations of this name referral referee referral refurial right refugio
+1:42:03 there's a lot happening in corpus christi texas yeah we know it's a big football town
+1:42:14 a lot of ball games being played 1789 on the timeline
+1:42:21 in the middle of the chickamauga
+1:42:34 while the slave trade is popping off right barbary because they are enslaving the
+1:42:41 swan knights because barbara is swan in hebrew swan knights are you we're talking so venus taught
+1:42:50 texas and genealogy never connects we're talking told texts we're talking
+1:42:59 texas we're talking the barbers being enslaved
+1:43:09 pirate raids yeah
+1:43:33 you can look up battle after battle after battle
+1:43:41 and you're gonna see yourself there okay so dragon canoe died at night or 1792.
+1:43:49 wow so they took out two prestors man two priest kings in a matter of three years
+1:43:58 from 1789 1992 this was a big a big time
+1:44:06 big losses for the shikima karaka karakawa
+1:44:19 then the treaty of fort finity right around this time not involving us but people that wanted to
+1:44:27 you know do these treaties on our behalf and the more on more wars and you got fort finity you know treaty
+1:44:37 selling a bunch of land right around this time and you got the florida fort wayne 1809 treaty so they say no
+1:44:46 major war because we're doing the treaty we got 30 million acres of land in 1809 takum say said enough
+1:44:54 and you know y'all hijacked better not step foot not one foot on this land you hot damn better nuts that one damn Sign in
+1:45:01 foot on this left or else we going to war he tried them up and that's what happened and that's what kept happening
+1:45:10 that's what kept happening that's what kept happening and now we're in now we're in tow texas
+1:45:23 so they set up this mission right on his head bone in 1789 yosef sparked the conflict more than a
+1:45:32 decade earlier and by uniting discordant karakawa tribes asserted his control
+1:45:40 over the spaniards although yosef attacked the spanish he did not intend to rid them from the coastal
+1:45:47 plains rather he wanted to continue using the spanish as a resource you don't know his dog on plans shut the wrecks
+1:45:55 trying to speak for the man let him speak for himself yeah he had to use him as a resource wreck their ass take their bullets
+1:46:04 you know what i'm saying it's war you don't mean he wanted to hijack there forever he didn't intend to rid of them then why
+1:46:11 is he why is he popping off man just to show dominance okay
+1:46:20 the guap leader derives a portion of his power from his enemy yeah wrecked it his familiarity with the spanners
+1:46:28 customs and language gave him diplomatic and military edge edge when compared to other karakoa leaders and
+1:46:35 the spaniards this kind of reminds me of that joseph brett too you know he
+1:46:42 was very pivotal uh popping off uh the chicamoga wars to come say war but he was also very
+1:46:51 diplomatic you know he was trying to find solutions on both sides but you know at the end of the day he was with his people you know what i'm saying
+1:46:59 and uh you know even tecumseh was trying to meet with harrison and them to at least discuss
+1:47:07 how this war was going to go down like that's just traditional you know you're going to have a war with somebody you have a sit down first you know so
+1:47:15 they didn't intend on doing no treaties they trying to say that the treaties are or void the treaties are fake the treaties can't be real
+1:47:22 can't go in effect if all the tribes ain't down with them if you're not including the shawnee you're not including
+1:47:31 you know what i'm saying the the uh the creek and the seminole you're not inclu you're not including a lot of nuggets you're just making treaties
+1:47:38 giving up land 30 million acres 30 million in one treaty 30 million
+1:47:46 imagine i had 30 million joy worlds and i can give a joy world to every naga
+1:47:55 imagine that dream of mine to give a joy world to every not an acre and land to every night
+1:48:04 you had it already one treaty gave it away was it worth it
+1:48:16 delaware tries was it worth it miami was it worth it lenape was it worth it
+1:48:23 choctaw wasn't worth it chickasaw was it worth it 30 million acres
+1:48:34 no i think if they can do it again they would choose life over the hatred they got in their heart bone over the
+1:48:41 covetous for the promised land they at least could you know you you would rather be a servant in the house
+1:48:48 of hawaii than be destroyed forever be oppressed forever in the house of hawaii
+1:48:57 we we don't oppress our servants you know we all serve in this house you know what i'm saying but
+1:49:04 with this hijack you got over you right now you paying taxes man you know what i'm saying you serve
+1:49:13 you're getting massacred our people are dying every day now check this out check this out man Sign in
+1:49:21 it's preston98 watch this man y'all ready to go there man i brought you all through the story
+1:49:30 to go right here to this point right y'all ready for this i told you it gets better we ain't even get started yet we're gonna get stuck
+1:49:38 let's go let's go and the spanish inclined to cloak their
+1:49:49 world view over other native peoples unknowingly reinforced joseph's authority by treating him as the centralized leader for all the karaka
+1:49:58 award after pedro perez's disastrous death
+1:50:05 cause if you read back it says that these nagas really weren't on no play play you know what i'm saying
+1:50:14 they tried to set up some peace talk sent this dude named perez man
+1:50:22 and it went all the way up you know what i mean they said the car kawas
+1:50:31 all right so 1787 angel angelino mapping expedition on the gulf coast had gone according to
+1:50:38 plan this altered when joseph ordered his wife to accompany him back to san antonio
+1:50:45 for the second round of peace talks with martinez martinez pacheco she refused now why did she refuse why
+1:50:55 did the aqua refuse that's that's interesting they're saying yourself became angry and that's all they tell you about that
+1:51:02 then they say the kara kawas became angry at joseph with arguments escalating so
+1:51:12 maybe they were angry that his wife wasn't going or you know i don't know with a with arguments escalating
+1:51:20 the commanding officer of the spanish soldiers pedro perez stepped in with his troops to calm down the situation they say this is their account this ain't
+1:51:29 what actually happened he ain't here to tell his side of the story this is the hijacked side of the store
+1:51:36 perez comes in to calm down the situation then an intoxicated karakawa
+1:51:43 named chipedo alright so they already are slandering this dude right so this don't really sound like the truth already but
+1:51:52 an intoxicated karakawa named torpedo walked behind pedro perez
+1:52:00 and shot and killed him so he got shot in the back of the head by a drunk cherokee or karakawa
+1:52:09 a skirmish between the karkawas and spanish ensued resulting in two caracas karakawa's and the spaniards fleeing to blah by
+1:52:18 here so that set off a bunch of stuff that's their story but just know that
+1:52:26 they came for peace dogs we kept killing you know what i'm saying and then the apaches killed yourself
+1:52:39 after pedro perez's disastrous death joseph lost his influence and other karakawa leaders
+1:52:47 so he could have been set up you know like they tried all these schemes right they could have had somebody in his own camp act like they were just drunk
+1:52:55 do some crazy stuff and then say see he don't have control over his own people you know i mean they could have set the
+1:53:02 whole situation up man knowing our people how we be you know i mean just just look at neighborhood nip man let's go
+1:53:11 it's still happening today our own people right our own people right our own tribe right
+1:53:21 the story is repeating itself so yo seth they say lost his influence
+1:53:29 and other karma kawa leaders such as chief bao balthazar whoa where did this come from right
+1:53:38 all right so enter into the story chief balthazar with a name like bald desire you got to Sign in
+1:53:46 dig on it what's going on with this he's a karakawa right he's another he's
+1:53:54 a nod but they have him as the one that came in
+1:54:02 stepped into this you know situation after joseph's death he steps into position
+1:54:09 into the position created by yourself which is the khan of khans right he was he was the khan of the of the karakawa
+1:54:17 so now balthazar steps up as the khan to win peace with the spaniards
+1:54:25 so you don't go to war with them like yourself did he goes for peace he does treaties
+1:54:33 and because of this peace they venerate they venerate balthazar
+1:54:42 he becomes a saint to the spanish catholics oh
+1:54:56 [Music]
+1:55:02 we popping
+1:55:16 got him
+1:55:18 [Music]
+1:55:20 it could be something it could be nothing man but
+1:55:30 three wise men or magi right now we're back to the press to flow because he's considered one of these magi and he's
+1:55:37 depicted in the new testament as an ethiopian that's paying obeisance to baby jesus right he's one of the magi
+1:55:46 the ethiopian but you're not linking him to being the king of kings wrecking the goose president john right
+1:55:54 and you're not linking this jc baby jesus to joshua or gets a cuado
+1:56:02 then you say whoa was you know preston you know there when joshua was born
+1:56:09 moses is possibly nephew you know joshua could be you know miriam's son according to the
+1:56:17 quran they have this teaching you know some do you know that mary and jesus is miriam and joshua reflections
+1:56:26 duplications and this baby jesus that got the prestiger there that got the star of bethlehem and the shooting star just
+1:56:36 like the combs say this dragon in the sky it's prestors there this meteor's there
+1:56:48 because joshua is the rainbow dragon you know i mean so three wise men or magi from the east are
+1:56:56 described in the gospels as having seen a new star dragon star with a tale
+1:57:05 and journey to pay tribute to the child marked as divine by the heavens because they came because they saw the dragon the wise men were
+1:57:12 often depicted as kings priest king right and by the renaissance the youngest was
+1:57:22 frequently depicted as an african depicted as an african
+1:57:32 really we're talking the new testament
+1:57:40 okay so we're talking african are we talking to copper-colored khan now let's go here holding a gold vessel containing a
+1:57:49 mirth containing mirth a precious resident from arabia we're going to talk arab
+1:57:56 we're going to we're going to talk a rabb and africa used for perfume so where's
+1:58:04 africa we're in northwest africa right according to a maxim his portrayal reflects both the ethnic
+1:58:13 diversity encountered by renaissance painters and a port like venice frequented by more
+1:58:22 african traitors and also the concept of christ's promise of salvation for all his people the splendor of the king contrastsSign in with the simplicity of the
+1:58:30 holy family chubby little angels sing the words described on scroll glory to god in heaven peace depend on
+1:58:38 earth accompanied by others playing flutes and violence right
+1:58:44 we're talking balthazar
+1:59:00 y'all popping off man and we still got the fire burning okay okay just checking gotta make sure
+1:59:08 we still got the fire burn chief about the czar steps into the position
+1:59:15 as a con that was created by yourself gathering the tribes
+1:59:22 he goes for peace with the hijack though and perhaps this is why they venerate say
+1:59:29 our magoosh why he's paying homage to baby jc
+1:59:38 in the roman catholic church now they i mean they put this story in different places you know
+1:59:46 timelines is crazy right now beltazar is also a character in
+1:59:57 novel which is happening around the same you know seventeen eighteen hundreds of this bounces are spelled exactly the
+2:00:06 same
+2:00:06 [Music]
+2:00:08 it could be something could be nothing we're investigating monogamous we're investigating
+2:00:18 follow the star of bethlehem
+2:00:29 [Music]
+2:00:33 founders of duplications i mean you tell me my knives
+2:00:45 we popping off you know uh president john you know he's a marvel
+2:00:52 character i'm gonna go from uh beltazar to presto john
+2:01:00 official handbook of the marvel universe master edition number 24.
+2:01:06 shout out to keith pollard and joe rubinstein all right so you know
+2:01:14 initially they were trying to see how they gonna make the presta look super duper in the goose
+2:01:23 they didn't turn them into a caucasian yet but you know you know that's just how they were starting off you know
+2:01:36 then you got the modern version now he's a caucasian but he got this
+2:01:44 deceptor though this rod like he got dragon armor like dragon scales going on man
+2:02:00 presto john we want to put their faces on everything
+2:02:10 presto john alias wanderer okay dual identity none he's just depressed
+2:02:20 preston john's existence is not known to the general populace of present-day earth except as a
+2:02:28 legendary character don't that sound just like us but this is a marvel biographical description
+2:02:40 he's an explorer a traveler he's a priest and a king
+2:02:47 okay they say major enemies
+2:02:58 prince john or john do the mystic man that sounds like gang is man that sounds like genghis khan
+2:03:07 they got him at six one two hundred and ten pounds oh man here we go
+2:03:14 they want to put blue eyes on blonde hair concoct we just popping up Sign in
+2:03:23 i can't make this stuff up let's go
+2:03:34 i will also appoint him first born i'm just talking presta john highest of the kings of the earth
+2:03:42 i'm just talking press to john because the covenant has been sworn into david
+2:03:55 forever i will establish your seed and build up your throne to all nations you are
+2:04:03 the firstborn i have found david my servant with my holy oh you have i anointed it not you
+2:04:11 he's my anointing i don't care what you saying you can't twist the story up my hand shall establish him my arm shall
+2:04:19 strengthen him and the enemy can't even mess with him man
+2:04:26 nor the son of wickedness afflict him and i will beat the pieces his adversaries and smite them that hate on
+2:04:34 him hate on die we don't trip i know we've been out of cold for a long time but
+2:04:43 hawaii's faithfulness and hawaii's mercy my mercy shall be with him and through
+2:04:50 my name shall his horn be exalted not david's name a wise name
+2:04:58 you know like uh kara
+2:05:06 wow
+2:05:20 what is hawaii what is
+2:05:27 hawaii love to my aqua tracy lay
+2:05:40 i'm still in that press to pack i'm still in that uh you know these are links a lot are on the presta pack
+2:05:47 already you know she re calibrated them man yeah she added a lot of great links and you know things that
+2:05:54 we had covered pdf the man and i'mma call him the the drop pbs man tracy's drop media
+2:06:02 but uh it's amazing and i'm in it right now these links that uh we pulled up before this is a good one though i want to
+2:06:10 start with man let me actually let's see
+2:06:38 i mean aqua tracy led you got to drive if you got the drop
+2:06:53 i am that i have
+2:07:05 told moshe to tell you nagas i exist they said you know he said who
+2:07:13 what should i tell them to call you you know i mean what what frequency should they call on they gonna say who sent me
+2:07:21 hawaii said i exist tell them i exist man i am
+2:07:28 i am that i am is a common english translation of the hebrew phrase a uh i see a right we keep getting that
+2:07:42 that's what they translated at so you got to go further because you know hawaii's name ain't gonna be
+2:07:51 in wikipedia i mean you gotta know hawaii's name will not be in wikipedia i mean you know
+2:07:58 not when you're looking up looking for they might sneak it in with the h.u.a or something but
+2:08:06 they're not gonna put it in wiki man you're gonna have to go further you have to go further
+2:08:15 if you wanna know if you don't care you don't care but if you wanna know you gotta go further but look how easy it is to go
+2:08:22 further i am who i am i will become what i choose to become i am what i am to be
+2:08:31 to be established to become is that in hebrew how do you say that in hebrew
+2:08:39 i will be what i will be i create whatever i create what should we call you tell them i'm the creator i create i
+2:08:47 am the existing one we're going to talk existing because you can't keep seeing h u a hawa Sign in
+2:08:56 everywhere and not know what it means so what does hawa mean in the kara khan awa
+2:09:03 people existing
+2:09:13 the traditional english translation within judaism favors i will be what i will be because there is no present tense of the
+2:09:21 firm to be in the hebrew language i like i create whatever i create too i mean hey i like
+2:09:30 create because when they talk hawaii or hey i am
+2:09:37 to exist to be that is also i create so you got i am the creator i exist the creator we're talking the
+2:09:47 existing one hey i share a in the first of the three responses
+2:09:56 given to moses when he asks for hawaii's name in the book of exodus is the first person form of
+2:10:04 hey god love to the bro lex we have to know hawaii's name ain't
+2:10:14 gonna be and no wikipedia man you gotta go further if you don't know this by now it's pride and ego holding you back
+2:10:24 it's covered as holding you back and you can't be a cold keeper with a covetous heart you got to let that go empty your cup
+2:10:32 and get that water get that men flow so when they say aya it is
+2:10:41 hey right to be
+2:10:43 [Music]
+2:10:44 i am i was i will be how easy is this to continue my nugget so to know that i am that i am or i
+2:10:53 create what i create is hair than what's hair
+2:11:03 yeah we know the indians sounding like you know hey uh hey uh on all the modern indians right but the
+2:11:11 og nagas of india superior would say
+2:11:20 what is hey we gotta know i mean we need to know
+2:11:31 hey straws concord in this number h1961 love to the rolex man hey
+2:11:39 but you see this w here don't ignore it don't ignore this w phonetically because that hall
+2:11:47 makes all the difference in your wow don't skip over this hall
+2:11:56 because you want your yeah don't skip over the hall for the y'all
+2:12:04 what is hey right a beacon all together b
+2:12:12 you see that x right there man because two cross sticks come together to exist these tribes exist
+2:12:21 through hawaii we are accomplished hawaii has come hawaii has committed
+2:12:28 come to pass continue we are talking to exist
+2:12:38 we popping so if hey us to exist
+2:12:48 how did they get to yahweh 1869 hypothetical reconstruction of the tetragrammaton
+2:12:56 based on the assumption that the tetragrammaton is the imperfect non-perfect
+2:13:04 of the hebrew verb so they imperfected the
+2:13:10 awa perfection is based on the ins assumption that the
+2:13:17 tetragrammaton you're yod hey why hey yo or yah
+2:13:24 right is the imperfective mana of the hebrew verb
+2:13:31 which is the earlier form of haiya Sign in
+2:13:35 [Music]
+2:13:36 you got to go further that's why we popping up we're popping up we popping
+2:13:46 so they up to all the scholars that you know hawa puts in place to give us
+2:13:54 the bits to pieces to get the babies at the bathwater but we gonna continue and drop nice when we call on the creator when we call
+2:14:02 on existence i am that i am
+2:14:10 exodus what is exodus three you know what i'm saying i am that i am i will be what i will be i will be who i will be i
+2:14:19 create what i create who i create i shall prove to be whatsoever i shall prove to be
+2:14:28 i am the existent one man we just talking existence existing huh
+2:14:36 it's easy right because hawa is the earlier form of heya
+2:14:43 means to exist and hawa which is the earlier form of heya was or in a sense
+2:14:52 the one who is the existing we popping up
+2:15:00 yeah so whether we talking about i am that i am
+2:15:05 [Music]
+2:15:06 existing i am the existing one is literally hawa
+2:15:14 which is the one who is existing which is the earlier form of heya so they went from aya
+2:15:21 to hey uh well they went from hawaii to heya to aya
+2:15:28 yeah and you know hawaii's name ain't gonna be and no wiki man
+2:15:37 hawaii's name ain't gonna be in wiki man so if they're giving you hey you gotta go further
+2:15:47 to the one who is the existing hawaii and then you got to go further to the pikto paleo
+2:15:55 and know that when you get that strong power in you your house
+2:16:02 and you start to gather that gum and you walk through that door that entrance that dog
+2:16:09 and you get that breath breath ah
+2:16:17 i have a revelation i want i walk through a door with my family my tribe i got that strong power
+2:16:27 i got that breath you get that whoa you get that added security man you get
+2:16:34 that hook you get that foundation you're keeping the cold you got to hawa you got the breath
+2:16:42 of security and you got that secure breath ha-ha
+2:16:47 [Music]
+2:16:50 is hawaii which they call hey or a sheer or you know a uh
+2:16:58 a which was here which was earlier
+2:17:05 hawaii which is the fifth and sixth letter in the pictopalio hebrew manager
+2:17:14 with no ya in front of it you went through the door and got hawaii you didn't go through the door together
+2:17:22 with your family your tribe led by your strong power your strong power didn't lead you your tribe through the door
+2:17:30 didn't gather you tried you up to bring you through the door to give you y'all you got
+2:17:40 then you got your zaya mount zion you got your da wee hosea 3 search for hawa and kandawi Sign in
+2:17:50 because mount zion has one shepherd mounts on
+2:17:57 we'll cut you off that's how we eat that's how we get our
+2:18:03 food we gotta cut off the hijack that's how we get nourished if you don't have your yah before your
+2:18:12 food your nourishment you're on that play play because
+2:18:19 the actual hebrew yeah has everything to do with work right
+2:18:26 worshiping who the creator didn't say i am worship no you know the worship the existence
+2:18:35 the one who is the existent one should be automatic because you got your revelation
+2:18:42 and now you got your foundation that's how easy it is to continue
+2:18:52 all you got to do is look it up i am that i am say what's the creator's name oh i am that i am what are they calling it
+2:19:01 oh it's the singular imperfective form of heya which is the imperfective form
+2:19:10 of hawa which is the fifth and the sixth
+2:19:17 pictopaleo ebiru meaning a secure breath a breath insecurity a breath of security which is
+2:19:25 your framer and your shape or your arm because when you breathe you first gotta inhale that inhale is
+2:19:34 your hamage the feminine the masculine is the exhale why they say the dragons sound like he's saying why when he's burning you down
+2:19:43 they say wall i say why the dragons sound like he's saying whoa
+2:19:49 [Music]
+2:19:52 while he's giving you that added security so you can have a foundation so you ain't
+2:19:59 you know anything other than firm fixing and movable out here man now we can eat together cut off this hijack
+2:20:08 and be nourished then we can start building our wall our tent wall
+2:20:15 for joy who's gonna be surrounded in it who's gonna be contained contained
+2:20:22 who's gonna help us build it up from the mud so we can worship blue purple red our creator
+2:20:31 and throw away this hijack and put that work in with our hand bones man
+2:20:39 and it keeps going right this this story tells our story and we gotta see that the code is already here for us
+2:20:48 to keep already locked in for us to keep man hey hello we popping
+2:20:56 we popping up we poppin yeah we found you my queen you in algiers you in louisiana
+2:21:04 yeah okay
+2:21:19 so let's get it from here as we start to near our disk now you know start to think about making a dismount
+2:21:30 i mean we don't talked about the car car
+2:21:33 [Music]
+2:21:35 then they get this chief beltazar after joseph dies balthazar ends up being this this saint you know i'm saying with this
+2:21:43 three magi flow man okay
+2:21:53 hawaii said my name shall his horn be exalted i said what's his name
+2:22:00 we popping off second letters
+2:22:10 chapter 6 verse 55 we're gonna get some more of this Sign in
+2:22:17 address i love this address man all this i have spoken before you a while because you made the world for our sakes
+2:22:27 as for other people which also come from adam you have said that they are nothing
+2:22:35 hawaii you said there ain't nothing man compared to your treasure ones
+2:22:42 they are like unto spittle and has like in the abundance of them
+2:22:49 like a drop that falls from a vessel and now a while behold
+2:22:56 these hijacks these heathen which have ever been reputed as
+2:23:04 nothing have begun to be lords over us now they got something
+2:23:12 and now they've begun to devour us they're making treaties on us man but we your people whom you have called
+2:23:20 your first born you're only begotten
+2:23:30 so there christ replaced the entire nation of israel because we are we are the firstborn
+2:23:39 even david is called the firstborn we're going to get the targum translations because they go in on these psalms and
+2:23:46 it's going it's going to be my blessing remember we talked about psalm 74.
+2:23:51 they got a whole another translation of psalm 74 with this leviathan flow man remember about the leviathan meat
+2:23:59 to the righteous in the wilderness they got a whole nother translation in the targum script of psalm 74.
+2:24:08 ain't even got much to do with i mean all right we're going to talk about let's go for the disc man
+2:24:16 but we your people whom you called your firstborn your only begotten your fervent lover are given into their hands man
+2:24:24 if the world now be made for our sakes why do we not possess an inheritance man
+2:24:30 what happened to our land oh treaties how long
+2:24:37 shall this endure so this targum flow aramaic you know
+2:24:46 originally spoken translation of the hebrew bible they say that a reader or professional uh translator would give in the common
+2:24:55 language of the listeners when he was not hebrew this had become necessary near the end of the first century
+2:25:03 as the common language was aromatic aramaic hebrew was used for a little more than
+2:25:12 schooling and worship the translator frequently expanded his translation with paraphrases explanations and examples so
+2:25:21 it became a connoisseur writing down the targum was initially prohibited nevertheless some target
+2:25:29 writings appeared as early as the middle of the first century
+2:25:38 oh no at first they were not recognized as authoritative by the hijack
+2:25:46 some subsequent jewish traditions beginning with the babylonian jews back to babylonian captivity exile exile
+2:25:54 exo-larks right let's get it accepted the written targonium targanim as authoritative translations of the
+2:26:02 hebrew scriptures into aramaic so some jewish traditions accepted
+2:26:10 the targa today the common meaning of targom is a
+2:26:17 written arabic translation of the box only yeah midnight remember yemen
+2:26:23 yemen the son of or he's one of the ancestors of joktan or something right so
+2:26:31 they continue to use the targum liturgically all right all right let's
+2:26:38 go so it's a cool link i'll leave it all for you you can get different uh Sign in
+2:26:46 psalms translations with it let's just let's you know bounce around and see the difference in the targum now
+2:26:55 again it could be something could be nothing i can't say they're accurate maybe they're just giving you another interpretation of what's going on
+2:27:02 you know with certain things but we got a lot out this targum especially with the psalms 110 drop my lord said to your lord they want to
+2:27:11 say oh but david's calling jesus lord no he says my master
+2:27:21 my master
+2:27:32 come on man god i gotta get instead of saying oh the lord said to my lord it says
+2:27:39 hawaii said in his degree to make me lord of all israel now you know we talking david and i know
+2:27:46 jc hawaii said in his degree to make me lord of all israel but he said to me
+2:27:53 wait still for saul of the tribe of benjamin to die for one reign must not encroach on
+2:28:01 another and afterwards i would make your enemies a prop for your feet how many times has he told david i'm gonna make your
+2:28:10 enemies your footstool he just said in psalms 89 i'm going to smash your enemies to pieces man
+2:28:18 so you know we talking darwin but the christian uses this and the christian light uses this to
+2:28:26 explain how there your howard shine how their christ is worshiped by david it says my lord
+2:28:32 said to your your lord said to my lord so your lord is this and my lord is
+2:28:40 come on man wait still for sahul the tribe of benjamin to die for one reign must not encroach on another and afterwards i
+2:28:49 would make your enemies a proud for your fee hawaii said by his decree to give me the dominion in exchange for sitting and
+2:28:57 study of torah wait at my right hand until i make your enemies a prop for your feet hawaii setting his decree to
+2:29:05 appoint me ruler over israel but hawaii said to me wait for saul of the tribe of benjamin to pass away from the world
+2:29:14 and afterwards you will inherit kingship and i will make your enemies a prophet for your feet these are three different translations of psalms 118 and none of
+2:29:22 them got nothing to do with jesus christians let's go
+2:29:33 psalms 18 and we read this a lot right with you know smoke coming out his nostrils you know
+2:29:40 fire out of his mouth but instead of you know i don't know if they're trying to hide the dragon or are they trying to give another
+2:29:49 interpretation of who the dragon is is uh smiting but let's read a piece of this
+2:30:00 verse seven when i am in distress i pray in the presence of hawaii and in the presence of my
+2:30:07 power i make supplication and he accepts my prayer from his temple and my petition
+2:30:14 is his in his presence is received by his ears and is granted this is david popping off
+2:30:22 hawaii trembled and shook and the foundations of the mountains tired and split
+2:30:30 for he was angry with it now instead of saying smoke went up from his nostrils it says
+2:30:38 the arrogance of pharaoh went up like smoke my nod whoa come on man
+2:30:48 now this don't mean that smoke didn't go over his nostrils but it's giving you another perspective of this smoke
+2:30:56 and that who got the smoke was pharaoh now why would they hide this pharaoh Sign in
+2:31:02 situation we're talking david how can we talk how can we be talking david and pharaoh at the same time
+2:31:12 when i think of pharaoh i think of egypt i don't know about you
+2:31:22 it says pharaoh the wicked so you know maybe they're just saying wicked in general and calling all the wicked pharaoh
+2:31:31 but they're speaking of specific pharaoh they say the arrogance of pharaoh went up like smoke
+2:31:40 then he sent his anger like a burning fire that consumed before him his rebuke burns at his utterance
+2:31:49 like coals of fire and he bent down the heavens and his glory was manifested a dark cloud a path
+2:31:58 before him so he was manifested in his strength over swift cherubs
+2:32:04 and he proceeded in might on the wings of the storm stormway
+2:32:12 so instead of flying on the wings of the wind it says he manifested in his strength
+2:32:19 over swift cherubs now he just hopped on a chair
+2:32:27 he manifested in his strength and he proceeded in might on the wings of the storm way
+2:32:35 and he made his presence dwell in the midst and surrounded himself with the clouds of his glory as a covering and he made favorable reigns to fall on
+2:32:44 his people and mighty waters from the masked clouds of darkness on the wicked from the eternal
+2:32:52 heights awa gave a shout from heaven the most
+2:33:00 high raised up his utterance he casts hell and coals of fire his he sent his words like arrows
+2:33:09 his word like arrow and scattered them he sent many lightning bolts and confounded them
+2:33:15 and the depths of the sea became visible and the pillars of the world were uncovered oh i thought you were spinning
+2:33:23 on the ball you don't have no pillars a spinning ball ain't got no foundation but hawaii said that we were firm fixed
+2:33:32 the foundation was fixed fastened still my confirmed fixed immovable
+2:33:41 pillars of the world were uncovered at the rebuke of hawaii from the utterance of your mighty wrath
+2:33:57 so instead of smoke out of his nostrils fire out of his mouth like the dragon flow they're talking specifically about
+2:34:04 pharaoh going up like smoke which could still be talking dragon flow burning down
+2:34:11 the pharaoh and what does that got to do with david and what is david got to do with moses uh oh
+2:34:19 oh boss oh boss it sounds very emotious right we don't talk before about
+2:34:26 the possibility of both of these characters you know being parts of each other moses
+2:34:34 and david being parts of each other you know what i'm saying it's possible that uh
+2:34:41 proster john is a combination of david and moses got all these powers like most shame like this high level
+2:34:51 uh merlin you know merlin is also a take on moses you know so moses is moshe and all these are titles
+2:34:59 right there dawud is a title so these are titles for these mighty nuggets now
+2:35:07 psalm 74 right because oh man oh yeah we just got psalm 89 too
+2:35:17 yeah i mean we're doing a lot of comparisons right now yeah i mean just right quick psalms 89
+2:35:27 man it's the tar conversion of just the opening of that um
+2:35:33 i will praise the kindness this is a good lesson uttered by abraham who came from the
+2:35:41 east uttered by abraham that comes from the Sign in
+2:35:48 east okay let's go i will praise the kindness of hawaii forever from generation to generation
+2:35:55 i will make known your truth from my mouth for i said
+2:36:04 the world will be built by kindness you will establish your truth in the heavens i will make a covenant with abraham my chosen
+2:36:13 i confirmed it with my servant david whoa
+2:36:20 we are popping oh man so this covenant hawaii established with david
+2:36:27 it's the same covenant with abraham but it's confirmed through david
+2:36:38 so anyone claiming abraham the promise of abraham ishmael lights and whoever wants to claim abraham even lot wants to
+2:36:45 claim abraham and lot ain't even the seed abraham he's the nephew of abraham that's
+2:36:52 abraham's brother's bond still baruch they were still
+2:36:58 giving blessings right but they're not within this confirmation
+2:37:07 of the inheritance the heritage the royal throne is established confirmed through thy we
+2:37:15 i will establish your sons forever and for every generation i will build your royal throne forever
+2:37:37 so in the tanakh 1917 it says i have made a covenant with my chosen it it ain't talking about abraham here right
+2:37:45 i mean it is but they don't say it you know i'm saying but we know we're talking us we're talking abraham we're talking isaac i have sworn into david my servant i
+2:37:53 have confirmed it right i will establish your seed and build up your throne to all
+2:38:00 generations forever manager forever and the heavens
+2:38:11 will confess your wonders a while also your truth in the assembly of the holy one
+2:38:22 i will not violate my covenant and the utterance of my lips i will not
+2:38:30 change this forever talk is forever my noggin with david once i have sworn by my holy name
+2:38:40 i will not lie to david his sons will exist forever and his throne is bright as the sun
+2:38:48 before me his targum got to drop
+2:39:01 and i will make him first born of the kings of the house of judah let's be
+2:39:07 specific now so just as
+2:39:16 address it says address just brought out that
+2:39:23 hawa whom has called thy firstborn
+2:39:30 we your people whom you called your firstborn we we are the firstborn
+2:39:38 in 89 in the tonight it calls thy wee
+2:39:49 he says hey you shall call me father thou are my father rocking my salvation and i will appoint him first born
+2:39:58 the highest of the kings of the earth we're talking the prestige
+2:40:07 here it says i will make him first born specifically first born of the kings of the house of
+2:40:15 judah the highest of the kings of the earth so whoever holds the scepter out the
+2:40:24 house of judah is the highest of the kings on the earth plane period and there ain't no play play and we pop in
+2:40:33 we popping off i will preserve my goodness to him forever Sign in
+2:40:39 and my covenant is constant for him i would set up his sons and daughters
+2:40:46 forever in his throne for as many days as the heavens will last let's go
+2:40:56 the goat so when we talk psalm 74 just like we
+2:41:03 read psalms 18 it's like you know they they brought the pharaoh into it the arrogance of pharaoh went up
+2:41:10 like smoke let's let's read psalms 74.
+2:41:16 i'm just surfing the wave looking for um you know how they'd be saying um you know how we was talking last time
+2:41:24 man about this leviathan right thou didst break the sea in pieces by
+2:41:33 thy strength thou didst shatter the heads of the sea monsters in the water
+2:41:40 thou did crush the heads of leviathan
+2:41:46 thou gave him to be food to the folk and have it in the wilderness so
+2:41:54 you know if we're just looking at this you know food to the people in the wilderness well we know we're talking hawaii's people back to the mana flow
+2:42:01 but here's another way to look at it it's a completely different way to look at it we're just talking psalm 75.
+2:42:13 yeah some even say uh you crushed the heads of leviathan you fed them to the creatures of the desert it went from the
+2:42:22 people in the wilderness to the creatures and i said whoa why they saying creatures
+2:42:30 you go from folk in the wilderness to creatures in the desert
+2:42:40 and what food are we talking about some say meat all right some translations say meat
+2:42:48 hey hawaii said all the borders we're talking the boundaries of the earth man
+2:42:55 talking to earth puns huh targom what is you saying about this
+2:43:03 psalm 75 let's go right to it
+2:43:12 but hawaii is the king whose holy presence is from of old verse 12.
+2:43:19 one who carries out redemption in the midst of the land you cut off the waters of the sea by your power
+2:43:28 you broke the heads of sea serpents you don't even say leviathan it just says sea serpents
+2:43:38 and drowned the egyptians at the sea back to this pharaoh talk you shattered the heads of pharaohs
+2:43:46 warriors whoa
+2:43:54 here it says you shattered the heads you crushed you shattered the heads of
+2:44:02 the sea monsters in the waters you crush the heads of levite
+2:44:08 and the tar garment rings you shattered the heads of
+2:44:15 pharaoh's warriors first said you broke the heads of the sea serpents drowned the egyptians at the sea
+2:44:23 shattered the heads of pharaoh's warriors you handed them over for destruction to the people of the house of israel
+2:44:30 whoa so instead of you getting leviathan me food right
+2:44:41 it was the people according to the targon the warriors that got handed over for destruction to the house of israel
+2:44:49 which is why i said why did they suddenly start calling them first of all folk inhabiting the wilderness
+2:44:58 when the righteous are in the wilderness and we're looking for this righteous you know flow then they start calling us creatures in the Sign in
+2:45:06 desert and i said that seemed like a slap in the face now we know they talking about the tribe of israel but what we're being fed
+2:45:15 is pharaoh's warriors for destruction not that we're eating them but we're literally being
+2:45:23 they're being devoured or destroyed by us because handing over pharaoh's warriors according to the targon
+2:45:32 he's handing over pharaoh's warriors to the folk right the folk the creatures
+2:45:42 which are the people of the house of israel
+2:45:54 for the dismount we popping though we popping
+2:46:01 press the giant installment number 98 my roll to 100.
+2:46:11 [Music]
+2:46:17 so instead of leviathan being crushed
+2:46:27 the heads of leviathan are the heads of the pharaoh his people are being fed
+2:46:35 so they may be devoured in war by the tribe of israel in the wilderness
+2:46:44 the creatures
+2:46:45 [Music]
+2:46:47 the folk inhabiting the wilderness are
+2:46:56 the people of israel and we didn't eat their corpses because their corpses
+2:47:04 were tossed to the jackals that's how their corpses were devoured
+2:47:12 but hawaii shattered the heads of leviathana pharaoh's warriors
+2:47:20 you handed them over for destruction to the people of the house of israel and their corpses to jackals
+2:47:28 wow what a death what a difference a translation makes man
+2:47:38 so are we talking about leviathan being crushed and fed as fool
+2:47:43 [Music]
+2:47:45 or are the pharaoh's warriors being called uh more sea serpents
+2:47:55 the heads of the vibe maybe they were trying to conjure up
+2:48:01 leviathan then you know they were just called the head to the vibe they were fed to the creatures now they
+2:48:10 were fed to the tribe of israel the people of the house of israel but
+2:48:16 their corpses were fed to the jackals they were destroyed as all this is saying is that they were destroyed
+2:48:24 you split the spring from the rock and it became a string primary man from the primary rock
+2:48:32 yourself we outta here you dried up the ford of the streams of arna whoa
+2:48:40 whoa now we're back on the r9 flow we're talking about forwards again
+2:48:49 oh man it's all happening now
+2:49:01 oh yeah oh yeah okay we popping
+2:49:24 we're gonna do our dismount you know back to this oh yeah yeah yeah man huh yeah yeah katan is the first king of yemen they were talking yemen knights i
+2:49:32 knew it connected with katan which is john time which is the son of evil we still got to talk over
+2:49:40 sheba shambhala right havala okay i'm just Sign in
+2:49:48 seeing what we got we got popping off at 99 man going back in on shabala flow okay
+2:50:02 we got some more more symbolic flow rainbow dragon flow okay
+2:50:09 where's that antion floyd oh yeah we just talking about the press we're just talking preston john don't
+2:50:17 mind us
+2:50:32 okay it's just reminding me when they say the
+2:50:40 four reminded me of this drop on this ford business what they
+2:50:48 just saying get that again you shattered the heads of pharaoh's
+2:50:58 warriors you handed them over for destruction to the people of the house of israel and their corpses to jackals you split the spring from the rock and
+2:51:05 it became a stray you dried up the ford of the streams of the arnon and the fort of jabock and the jordan
+2:51:14 were so powerful why did they are not here what does it say over here
+2:51:22 a ford shallow crossing place this is from bible odyssey.com marsh river or stream
+2:51:29 where firm footing is available until roman occupiers built the first bridges in palestine
+2:51:36 all crossings of water were by boat or through available fords such forward crossing points mentioned
+2:51:43 in biblical stories include one on the jabock an eastern tributary to the jordan
+2:51:51 or yardin crossed by jacob and his family
+2:51:58 there were also fords on the jordan itself crossed by various groups
+2:52:05 fords of the wilderness the fort of anya whoa it didn't say arnon did it it
+2:52:14 didn't say arnon did it we caught him slipping boss more proof they changed all the antions
+2:52:22 to mother sucking arnons they've been changing the antioxidants in real time get presto john number 41
+2:52:32 because this arnon antion has everything to do in the connection to the jordan
+2:52:39 forge leading to babylon presumably through the euphrates dead sea we're talking utah great so man
+2:52:46 we just we popping up we popping we popping up annie uh
+2:52:54 say it with me not any uh let's go let's go let's go
+2:53:02 so they say four is an antion this one says you dried up the four to the strains of arnon oh boy ford of cherbock
+2:53:09 and the jordan same place right the same four the fort of antion eastern river
+2:53:16 draining into the dead sea we're talking about jabock jordan
+2:53:23 antioch but here is the forward of the strains of arnold
+2:53:32 for the dismount my nugget for the dismantle yeah they crushed the heads of the pharaohs
+2:53:40 and later these jabroni say they crushed the heads of leviathan and gave him to be fooled to the folk in habit in the
+2:53:47 wilderness i mean it could all be happening we don't know we investigate
+2:53:55 and we pop it off
+2:54:14 oh yeah yeah yeah this one got three targum translations in psalm 76 from the telahim
+2:54:21 tovi tovia and songmore all right recall the difference just looking at that creature things
+2:54:29 that you gave him as food for the creatures of the wilderness you broke open the springs and taurus Sign in
+2:54:37 you shattered the heads of pharaoh's warriors you handed them over for destruction to the people of the house of israel
+2:54:45 and get in the corpses the jackals there's a big difference oh
+2:54:52 thou did break the pieces the heads of the dragon whoa they didn't even say leviathan they said
+2:54:59 the dragon thou did give him for meat listen to this man
+2:55:09 not food meat to the ethiopian nations man whoa say it with me
+2:55:17 body bag for the illusion so who's the ethiopians anything to do with africa over there or
+2:55:25 everything to do with africa over here shallow we're talking about the abyssinians right
+2:55:35 i'm talking about i'll be seeing you abyssinia old name for ethiopia so before they
+2:55:43 make ethiopia a certain place just like rudolph sanders says in lost tribes and promise promised lands ethiopia is a generic title generic
+2:55:52 epitopes burned greek greek word meaning burnt burnt face people originally from the
+2:55:59 arabic is the original ethiopia which became
+2:56:07 abyssinian in the latin the name for the region said to be from america meaning makes like the mixed
+2:56:14 multitude of emotion moshe meaning different races dwelling there different tribes
+2:56:21 abyssinia i'll be seeing you
+2:56:31 ability
+2:56:46 so to crush the heads of the dragons or pharaoh's army and give him give them as food or meat or
+2:56:55 over for destruction to the people of the house of israel means that the ethiopian nations are
+2:57:04 the house of israel or that the house of israel will be concluded in the abyssinian mixed multitude ethiopian nation
+2:57:13 body bag for the illusion body bad for the illusion let's
+2:57:21 having go much fun popping off my noggin press john 98 man
+2:57:30 aqua we got you aqua popping off in algier
+2:57:37 which is over here we got you it's just so cool that we know how jeers
+2:57:45 over here aqua allahu ah that we can find you in louisiana
+2:57:54 you know man um talking about this a-wrap you know we talked about the
+2:58:02 joke time flow before the jock time katan ancestor of several southern arabian
+2:58:11 tribes arab genealogists hold qatar
+2:58:20 [Music]
+2:58:30 he's the first king of yemen which is the yucatan
+2:58:38 yoktan yucatan and his son and successor
+2:58:45 the first person who spoke arabic came from the loins of eber ibaru or cavera
+2:58:53 or eber everest this is but the legendary formula of the tradition that catan was the progenitor
+2:59:00 of the southern arabs or arab proper so who's the proper arabs let's see about it let's talk about it for the
+2:59:08 dismount while the ishmaelite arabs were originally from non-arab stock what does it mean they're both from abraham how Sign in
+2:59:17 come they're not both arabs stop because an arab is an a
+2:59:24 is a rabbi a rabbi is an arab
+2:59:34 right so you got to be a khan baruch from hawaii and code to be a true proper arab they took the customs of the of the coal
+2:59:42 keepers into married with genuine arabs of the stock of choctaw
+2:59:53 being therefore called musta wraps sound like musty man musty rash man and mustard mustard
+3:00:04 another son of choctaw was called girl home immigrating to northwest arabia founding
+3:00:11 the kingdom of hagas or hajj or hajjah that j
+3:00:20 ain't true so we might just be talking about hawaii but we just know that this era propers and there's pretending arabs man
+3:00:28 the ishmaelites migrating these other tribes that are claiming to be arabs are not proper arabs how do we know
+3:00:36 how do we know let's get some confirmation aqua let's get some confirmation
+3:00:44 like i said arab is a rabbi i don't know about this story here but i'm just looking at error airben
+3:00:52 his rabbi right this is just looking at the correlation of the letters
+3:01:00 rabbi means teacher master and judaism or rabbi
+3:01:07 [Music]
+3:01:09 remember the rush in hebrew the rush is the head right
+3:01:18 so the rash is the head of a man
+3:01:25 rush head first top beginning so their rabbi is coming from this
+3:01:33 beginning this this this top is first this head of a man
+3:01:41 when we breaking it down and picked up a rabbi right you got the ba so the house so
+3:01:49 it's the head of the house or the master because the ba in hebrew is the house or the bot
+3:01:58 family house the head of the family the head of the man of the the head of the family you know head the
+3:02:06 first the top got it the master right who's the master the rabbi
+3:02:14 or the a-rad right
+3:02:21 we're taking it all back taking all this back
+3:02:32 let's go quickly here man rabbi it's a funny article from israel forever.org the arabs are our
+3:02:39 cousins not the muslims so let's just get to it
+3:02:52 ishmael was not a muslim he was an error but we know now that ishmael was not a proper
+3:03:00 air ishmael were originally of non-arab stock
+3:03:07 they adopted arab customs intermarry with genuine arabs or
+3:03:15 the arab proper of eber
+3:03:28 and israel jews often call arabs cousin and that is because as arabs they are our cousins they are not our cousins by virtue of them being muslims
+3:03:37 because that's a new faith or the muhammadin traditions you know i'm saying we do not call malaysians or pakistanis
+3:03:45 cousins because while they are muslim they are not arabs in short we do not call any of the muslims who are not arab cousins
+3:03:53 and we would call any error regardless of his or her religious affiliation cousin it's just that simple Sign in
+3:04:00 okay while muslims around the world may consider abraham as their spiritual father they keep claiming abraham right
+3:04:09 that does not make them offspring of abraham because lot is not an offspring of abraham the father of isaac and ishmael
+3:04:20 but ishmael is not an error proper there were no muslims of biblical ties i
+3:04:28 feel i need to repeat that in case it is not quite clear there were no muslims in biblical times
+3:04:36 body bag for the illusion ishmael was not a muslim man
+3:04:44 no therefore the ishmael that reconciled with isaac and stood beside him at the grave of their father
+3:04:51 he was not a muslim it is a belief in islam that any land
+3:04:59 they ever control must remain muslim land forever they want everything for him and kush regardless of who was there
+3:05:06 before and who managed to fight back and regain sovereignty afterwards likewise they claim ownership over people
+3:05:14 from before muhammad ever walked the earth they retroactively claim ishmael as a muslim islam is their faith and
+3:05:21 they can define it however they want they can make it out to have been ishmael that was about to be
+3:05:29 sacrificed rather than isaac and that's what they say oh ishmael was the one that abraham was going to sacrifice ishmael was the one that got the blessing right
+3:05:38 yeah we're talking about the monster rash man the mustard raspberry
+3:05:47 are the ancient arab speaking jews that's interesting but we're just talking about seeds of choctaw in hebrew
+3:05:56 and the moosie rabs over there it said that they are in the jewish encyclopedia the most to
+3:06:02 wraps is that they're formed through this intermarrying with genuine arabs
+3:06:13 they're mixed in through the mother through the maternal love
+3:06:20 wiki just calls them arab-speaking jews okay largely mitzrahi jews and miss
+3:06:28 ribby robbie jews who lived in the middle east in north africa
+3:06:36 so the moors would be muster wraps okay gotcha they're not arabs they're mustard a
+3:06:44 robbie or a rabbi hey just some you know food for thought
+3:06:54 man you know what i'm saying true it spit it out but arab don't have no other meanings that really associate heavily to this stuff and now that we
+3:07:02 know what a muster rabb is that they're hijacking through the maternal line
+3:07:11 arabic speaking jews but they're converts they're not real evil ruse
+3:07:19 got it she said got it she said that makes perfect sense you you you speaking clearly
+3:07:28 we're just talking abra we can't talk about
+3:07:36 you know i mean without talking the keeber the hebrew the iba root
+3:07:45 the hebrew well you know everybody want to hijack the hebrew rule
+3:07:53 behold now the simple fact left the view zone.com the cabaret are the keyberry or the
+3:08:01 people of the kyber and in star wars they got the lightsabers with the kyber crystals right which is the hebrew
+3:08:10 the kabari are coolberry like cuba
+3:08:17 the hindu god of wealth and region of the north so here comes the hijack because they want to put it in
+3:08:23 india over there not india superior that is in simple language the kyber kiber which is also copper Sign in
+3:08:32 that's where they get the word copper and and cyber put the cy cyber k's and c's interchangeable
+3:08:40 [Music]
+3:08:41 its region is wealthy oh we're talking the cities of gold abundant rubies gold is found in the rivers in this vicinity
+3:08:50 yeah they're looking for the gold rivers here and it was likewise the ruling northern power in those days yet
+3:08:58 and so hebrew was the ruling power right we just got this the real air proper this is yet another important view in
+3:09:05 which the kyberry are to be considered they are the hebrew eye or the hebrew
+3:09:15 let's go back let's go back let's go back
+3:09:22 edward pacoq also provides us with enough information to intuit accurately the relations
+3:09:30 that the phoenicians and the jews had with india and ancient times it is evident that the land which once
+3:09:37 set forth to distant conquest and the foundations of such thriving settlements these tartarian tribes must have vastly
+3:09:45 retrograded in the scale of civilization tartarian
+3:09:54 again they want to bring us to india over there they they want to throw their tartarian-ness
+3:10:02 on the presta they want to hijack the scepter
+3:10:09 we say tartaria oh
+3:10:17 [Music]
+3:10:18 you mean grand tartary which is connected to south america which is north america
+3:10:27 so your india kivera can't be over there man not when we have it on the maps
+3:10:34 over here man anya
+3:10:42 yeah we back on our indiana flow my nugget we back in the entire flow and we talking about
+3:10:49 kivera eber anya caveira america cavera antion
+3:10:59 they changed antionna arnon right but they're talking about bordering the jordan and all this drops so you know we talking biblical land right here in
+3:11:08 america any uh key vera is
+3:11:14 what they're calling tartary or we're just talking asia or
+3:11:22 we're just talking india superior my naga khan scope
+3:11:30 for this man so this gran tartary tartarian asia all that must have vastly retrograded in the
+3:11:39 scale of civilization what can be said of the present semi-barbarous lands which produced the hivites for these were the people of
+3:11:48 keva or hever heber eber joktans pops
+3:11:56 yucatans pops it is but too evident that an immersed immense retrogression and civilized life and in
+3:12:05 the arts of war and peace must have taken place in the tartarian regions we have no right to assume that any of the great families of mankind were less
+3:12:13 civilized than the egyptians we formed a component part of the same immigration the people of kiva eber however seemed
+3:12:22 to have been scattered over the surface of kama the hebrews were scattered huh
+3:12:28 eber kieber kiva kovara was scattered huh though they are found principally in the vicinity of gaza come on Sign in
+3:12:37 let us take now a view of the maritime portion of this remarkable country where the most interesting monuments still remain establishing the fact that
+3:12:46 ancient greek connection with india so often alluded to by so many writers so per per tenaciously denied
+3:12:55 by some so-called by others some suspected by others there to the north dwell
+3:13:03 the singularly indigenous and the enterprising people of phoenicia
+3:13:11 we're talking horizonte because we got a phoenician horizonte let's go their first home was afghanistan
+3:13:18 now we're talking afghan again just like we're talking arab propers we've been talking afghan man
+3:13:26 yeah you got the book thousand dollar book right
+3:13:34 afghan man cause afghan is the son of
+3:13:51 going the wrong way
+3:14:09 all right so afghan again is the son of jeremiah
+3:14:20 you're a mao this is the reason why the ancient israelites from the tribe of benjamin
+3:14:27 are the rulers in afghanistan so they can't talk afghanistan without talking to tribal benjamin khan we got them exactly where we want them we got
+3:14:36 them pinned against the wall right now man jamming their ass jabbing up their red bones man hijack city you're gonna feel this work
+3:14:45 because the ancient israelites from the tribe of benjamin are the rulers of afghan why because the
+3:14:53 son of king saul one of his sons that they don't speak about is your mahu or jeremiah
+3:15:01 who had a son afghani afghan is the grandson of king saul
+3:15:09 jeremiah died approximately at the same time as saul afghanis secured a high position in the
+3:15:18 rule of king david so you can't talk afghanistan without talking david because afghana was in the court of
+3:15:26 david and the royal court of solomon you can't talk afghan without talking the core
+3:15:34 of the davidic dynasty man the first home was afghanistan i guess
+3:15:41 so we're talking hebrews that is the land of the olfi like oh fur uh-oh
+3:15:50 or the serpent tribe or the dragons my naga whose symbol was the dragon free figure
+3:15:58 this people were styled by ko or the
+3:16:06 or the hairs my log is that hey because you know sound like look like hayes to me
+3:16:15 and we already know when we talk hey we got to bring it on home
+3:16:24 bring it on home man bring it all back bring it on back to ania
+3:16:41 wow are you surfing away with me my noggin
+3:16:51 did you know i'm surfing away with you
+3:17:05 wow we can't talk hey yeah without talking a while right
+3:17:16 earlier form of haya the one who is the existing hawa
+3:17:25 they're talking hey
+3:17:49 oh yeah the ethiopian nations the house of hasherah
+3:18:01 they're talking hey we talking hawaii they're talking that high as hayes we're still talking to the Sign in
+3:18:08 hebrew rule from the keeber heber to the grand cavera or kivera with a k
+3:18:16 and this is why it's on the map with a q u i v i r a and again with a q
+3:18:25 u i v i it's also with a q here or a k okay
+3:18:32 when india ruled the world we're talking india superior man popping off man preston
+3:18:40 98 we're talking ania the river salmon
+3:18:49 this is at the lost tribes world history by zevery ben dor midnight perhaps he also was attracted by the
+3:18:57 comment on the rapid tides the tides that govern them which may have struck him as a possible
+3:19:05 allusion to the river sambanyan's mythical behavior
+3:19:12 using ortilius's map which places azerite on the asian side of the straits he was able to come up with a plausible
+3:19:19 trajectory leading the ten tribes all the way to new spain or mexico
+3:19:30 president john not too far from mexico right this is a separate document man
+3:19:38 mythical straits anti-all right has placed president john and his idolatrous neighbors
+3:19:46 not very far from mexico we know he's fighting idol worshipers right it's a more and more war
+3:19:55 morocco they're setting up idols
+3:20:02 morocco setting up idols y'all muhammad in there mecca now the cube
+3:20:16 yeah river say man yeah where is it why is it seem to be connecting with
+3:20:22 this antion flow another document said that the seminar might be found in the connection between
+3:20:31 asia and antarctica or australia let's go using ortillius is map which places
+3:20:39 azerite azerith on the asian side of the straits he was able to come up with a plausible trajectory leading the 10 tribes all the
+3:20:47 way to mexico the path he proposed also explains some of the american indians rights and
+3:20:56 customs on the way from azerite to the kingdom of ania not the river the kingdom of antioch now
+3:21:03 we're talking about antion regnum right still talking north america
+3:21:12 america antion regnum r-a-g-u r-e-g n-u-m means kingdom
+3:21:19 coverer antion kingdoms kingdoms kingdoms take out their kingdoms their dukedoms the principalities
+3:21:30 we're talking about near mexico
+3:21:31 [Music]
+3:21:33 on the way from azerite to the kingdom of antion the 10 tribes he asserts picked up some customs and rights observed in that kingdom and province
+3:21:41 careful to provide a complete picture of the possible path to america
+3:21:50 some maintain azerites and grand tartary
+3:22:15 you got over here as land right well you know what's happening man
+3:22:22 we know where grand top terry is that it said it is set in address it is across the
+3:22:29 river euphrates so grand tardie is tartary connects with this river euphrates
+3:22:36 then when we talk tartary and they call it grand Sign in
+3:22:43 tartary and it's just north america that means euphrates is right over here
+3:22:51 balls and cathay why wouldn't it be we're talking about paradise
+3:22:58 gran tartary right so jaden broad
+3:23:10 gen broad maintains azerith as in grand tartare
+3:23:17 across from the river euphrates the ten tribes went to the deserts of tartary and from there to the land towards the island of greenland
+3:23:26 oh the greenland just freeze over two in the ice age because in that part it is said that america is not surrounded by sea
+3:23:34 not surrounded by sea and greenland and in other parts it is enclosed by the sea and it's almost an island
+3:23:42 we're talking greenland right thus we have at least three paths the ten tribes could have taken to america
+3:23:49 atlantis i can't make this up the straits of ania
+3:23:56 and green we'll be back in this document man we're just talking about the mythical straits of antioch
+3:24:04 british map 1530 presta john america
+3:24:12 india superior anyone
+3:24:19 [Music]
+3:24:26 okay we got the annie on wreck so we've been connected to
+3:24:36 asia here asia there oh this is russia right oh look at oh oh where can we found my noggin look who we found for
+3:24:44 the dismount arserath whoa
+3:24:51 ours of wrath is in gran taurie across from the river euphrates
+3:25:02 harzard right by the strait of ania
+3:25:14 now where would the euphrates be huh and it would be leading to
+3:25:21 the center of the world ours with waters you could take right to
+3:25:32 this to the center of the world my nod
+3:25:40 your play play we got annie on here arts with here and here we go
+3:25:47 quivera you see how you were holding down all
+3:25:56 this paradise leading to what paradise
+3:26:04 oh oh oh hey man we catching them slipping man the r9 is the antioxidant they call it
+3:26:13 the border between moab and mri it's right because they all are encroaching
+3:26:23 on paradise the fort of antioch
+3:26:32 we'll be back you know digging on what they're saying about annie uh man cause you know they they got things to
+3:26:39 say here and there now and again they got something to say
+3:26:46 let's back it up out of the lost kingdom of antion regna mystery of
+3:26:56 ancient british columbia canada we talked about the kingdom of antioch
+3:27:05 already right the mysterious kingdom of antioch kingdom my naga annie i'm regnum right
+3:27:13 british columbia vancouver all this right so stewart howe bancroft wrote
+3:27:21 it is scarcely possible to exaggerate the importance of this information given as it was by actors in the scenes represented Sign in many of whom have departed
+3:27:30 from this life and all of whom will soon be gone to no small extent it is early
+3:27:37 historical knowledge absolutely rescued from oblivion you're being rescued man my nugget
+3:27:45 of which if lost no power on earth could reproduce we're talking any uh arthuri ropes rights
+3:27:53 in the limbo of imaginary exploration there is perhaps no more important minutely mapped
+3:28:00 and at the same time fantastically varying country in that which includes the famous kingdom or prophets of any uh
+3:28:08 with which the more famous straight of the same name the history of this trait is remarkable
+3:28:15 enough to be worth setting down briefly even though the proportion of fact to fiction in a narrative
+3:28:22 be of the slenderest so they can't tell fact from fiction when it comes to annie uh this is what they say man it's what they
+3:28:32 talking about when they talk eddie on we gonna get back in it though yeah we're talking kingdoms and
+3:28:39 dominions dukedoms and principality
+3:29:02 pope nicholas defeat is showing this 15 uh 1452
+3:29:08 [Music]
+3:29:09 this is the letter of war decree that they all use manager all these treaties are based a lot on this you know what i'm saying columbus came with all this
+3:29:18 manifest destiny based on this we weighing all and singular the premises would do meditation and noting that since we had formally by other letters
+3:29:27 of ours granted among other things free and ample faculty to the africa said king alfonso
+3:29:36 to invade search out capture vanquish and subdue all saracens
+3:29:51 subdue all saracens
+3:30:00 talking the lost tribes of israel right we're talking you we're talking to ruse
+3:30:11 talking to sarason's head subdue all saracens man
+3:30:22 saracens man israel are sarah's sons sons of abraham sons of sarah
+3:30:31 daughters of sarah and abraham subdue all saracens
+3:30:40 and pagans whatsoever who's calling us to pay the christian enemies of christ
+3:30:49 wheresoever place and the kingdoms dictates principalities dominions possessions and all movable and immovable goods whatsoever held in
+3:30:56 possession by then what subdue all these
+3:31:04 nagas the tribe of israel the seeds of da we
+3:31:12 because they're enemies of our of their anointed which is jupiter which is zeus so if
+3:31:21 your enemy of zeus they came after you and took everything they took your kingdoms and they took your dukedoms and they took your
+3:31:28 principalities but we're still talking about any uh the kingdom and dominion
+3:31:39 they took your principles they took your kingdoms they took your principalities they took your dominions
+3:31:48 they took any uh changed it to arna in all moveable and immovable goods
+3:31:56 whatsoever held and possessed by them and to reduce their persons to perpetual slavery now we're talking barbary slave Sign in
+3:32:04 trade and to apply and appropriate to himself now we're talking algier louisiana managing
+3:32:14 slavery to apply and appropriate to himself and his successors descendants
+3:32:23 the kingdoms the dukedoms the counties the principalities the dominions the possessions and the goods and to convert
+3:32:30 these nagas to his or their use and profit you think it's play play because they
+3:32:39 say they have authority they have done it just fully and lawfully
+3:32:45 acquired and possessed your islands lands harbors and seas
+3:32:54 they possess all that because they now belong to king alfonso and his descendants
+3:33:08 descendants successors descendants of europeans born in america can now take the title of the copper
+3:33:16 color tribes found here in america which are the con
+3:33:27 because his successors now get the drop right what drop
+3:33:35 your principalities your dominions and your kingdoms and everything movable and immovable man
+3:33:43 you think it's play play for the dismay lost tries and promised lands
+3:33:52 by ronald sanders i'm just back here in the prologue man let's get it bigger
+3:34:01 so like i said king david is is their antichrist is there deja they call it
+3:34:10 but let's talk about this cafe right kafir which means basically you know uh someone who's a non-believer
+3:34:19 or you know whatever so they're talking about this catalan map just recon the catalan map
+3:34:34 a relative secularization or at rate d christianization has set in and has not merely abandoned the pious symbolism of
+3:34:43 the traditional map monday but more significantly transmuted it this change is most dramatically evident at the two
+3:34:50 extremes of the old kimini the east and the west now at the right and left
+3:34:57 instead of the top and bottom they change all orientation
+3:35:04 east and west now at the right and left instead of the top and bottom east and west used to be top and bottom for at the furthermost
+3:35:13 east of the inhabited world the catalan map gives us not the terrestrial paradise but combo
+3:35:20 lock a garden of eden for worldly
+3:35:26 entrepreneurs like the polos whoa we talking america
+3:35:33 presided over by the enthroned figure of the great khan rather than of christ
+3:35:43 whoa so christ is a hijack the great khan is who is over the garden of eden
+3:35:52 and at the westernmost extreme that had on the atlantic just beyond and above the strait of gibraltar
+3:36:01 we see a figure at once decorative and useful that nowadays seems common enough on maps but it's making here its first
+3:36:09 known appearance on the world map a compass rose now if we consider for a moment the world model the gothic
+3:36:17 cathedral this figure appears to be standing more or less in the position of the rose window the change
+3:36:24 of content seems genuinely prophetic wow so you know this
+3:36:32 this map is giving them a different type of flow it says for one thing the iconography is
+3:36:40 elsewhere on the map rather free of explicitly christian symbols for for another there is an odd serenity about it all
+3:36:48 odd serenity wise with nothing of the terror normally to be found in christian visions of apocalypse and antichrist Sign in
+3:36:57 there's something very serene about this antichrist what is it what's serene about the anti there
+3:37:04 anointed what's serene about the apocalypse the revelation they're revealing the depiction of antichrist is
+3:37:12 especially startling why and what is the largest and most elaborate scene on the map
+3:37:18 we see a benevolent medieval monarch in a three-pointed crown the only king by the way who is standing
+3:37:28 on the whole map holding out two branches of a golden fruit towards his followers nobles clergy peasants
+3:37:36 burgeois who are gathered around him in various postures of obesity they are surrounded by trees flowers and more of the golden
+3:37:45 fruit all suggesting a dominion of abundance and tranquility why does this antichrist seem to be so
+3:37:53 tranquil so serene so oddly serene because the antichrist for them
+3:38:00 the antichrist for the muslim is king david and the people that are at peace are the tribes of israel manager
+3:38:10 how can this man be anything but a savior but there is nothing of the tradition imagery traditional imagery of
+3:38:17 jesus about him there's nothing about jesus about him but he's a savior
+3:38:25 or one cent from hawaii who is our savior because hawaii is our only savior isaiah 43
+3:38:33 but david is sent he is anointed you got a covenant with the creator so their depiction of an antichrist is
+3:38:42 startling oddly serene because it suggests a dominion of
+3:38:48 abundance and tranquility yeah man
+3:38:58 something is very serene and tranquil about who they call their cop four but what did they say about the cav for
+3:39:07 al torah page 44 indeed it is very likely that some
+3:39:14 of identic identifications between president john and the king of israel between the remote realm of the
+3:39:22 christian so-called and the final refuge of the 10 lost tribe lies buried in the very sources of this legend
+3:39:30 what is president john got to do with the king of israel king david this possibility seems very close to the
+3:39:38 surface in the early central asian version provided by hue of jabala with its intimate intimations of
+3:39:46 tartarus over grand tartary and of the kings of the khazars remember that's just mazaka and mosaic
+3:39:54 all these are israel all this is america only a generation after bishop hugh the celebrated jewish traveler benjamin of
+3:40:01 the doula described a relationship he had heard about between four of the
+3:40:08 other lost tribes and a nomadic people who are wandering people called the ko far out to rock and we don't rocked out
+3:40:17 about this how to rock before you know connecting them to the so-called desert tribes of the prester
+3:40:25 this is the mo the mixed multitude they were rocking with president john they're rocking with king david they're rocking with the house of israel because
+3:40:33 there is a relationship between them the quote for altar rock evidently were not christians
+3:40:41 but their purported relationship with some of the lost tribes resembles that of president john and could have had something to do with
+3:40:49 the making of the latter's legend so preston john got something to do with the ko for out to rock but what's the kafar
+3:40:58 for the dead smile my night we just putting this all together for the dismount what's the kefar
+3:41:05 hey love to the aqua man love to the aqua tracy
+3:41:12 lay who brought us back to this dijon flow in the press the pack to look out for Sign in
+3:41:21 and yeah they called it the jaw the great
+3:41:29 deceiver called the greatest sea with the infidel the deja is sometimes said to have the
+3:41:37 word infidel remember we just talk antichrist right and what they say about the antichrist is ali serene is tranquil because it's
+3:41:46 paradise and there's one khan who's standing on the whole map and that's islam's antichrist
+3:41:54 but it's so peaceful and so oddly serene now we're to the cove for our altar rock
+3:42:01 they got some type of connection resembling that of presser jaw and what is a ko far
+3:42:08 they spell it k-o-f-a-r for the dismount love the aqua tracy let what is a kaffar
+3:42:20 the deja is sometimes said to have the word infidel or cathar written in between his eyes possibly on
+3:42:29 his forehead but this word will only be perceived perceptible the true muslims and no one else so
+3:42:36 his third eye his pine cone well only the frequency would only be picked up by the true muslims the error
+3:42:45 proper the people of a promise love to let us find the truth you see how we got right back here man
+3:42:53 they say he's blind in one eye and there is written between his eyes caught for unbeliever right because he
+3:43:01 don't believe in no cries you don't believe in no cry you know believing those zeus
+3:43:08 very important is that the word kafir will be only readable by the believer non-believer let him be educated
+3:43:17 from oxford and harvard will not be able to read it kyfar
+3:43:24 the kaffar is the ko far out to rock the khafar who they're calling antichrist
+3:43:40 we'll be back talking daniel man we're gonna get into this damn story even deeper man but you know that's for president ninety
+3:43:48 nine we talking this y'all can't farm for the dismount the kaffar is their antichrist got it
+3:43:55 the deja has miraculous powers like president john he can hold the power over the old earth
+3:44:03 like presta is like king david king david is their antichrist they don't want to talk preston because president
+3:44:10 is their dijon they call him the fake messiah or anti-there christ
+3:44:17 yeah islam has a christ islamic christianity ain't too different he will pretend to be the messiah
+3:44:25 deceive people by showing them amazing powers now we're talking dragon drive man who's the kaffar who's the kaffar al- tarak who's rocking
+3:44:34 with president john the khan of shimbala
+3:44:53 we got all the drop you know this you know this for the diss man for the triple trifecta
+3:45:01 dismount like we always do about this time top of the soul bone margie hey welcome to
+3:45:09 hey welcome to the future man and like i said you know reaching preston 100 is not
+3:45:16 a culmination of the entire investigation it's just that we reached a major checkpoint that we can all be proud of his drive nation man because
+3:45:26 president john is the priest king of the far east where you at where you
+3:45:34 at we're talking magis like bow desire huh yeah
+3:45:41 okay okay king of the indies huh
+3:45:48 this is their deja this is their ko far you don't believe in a power he believed in hawaii catholic encyclopedia riley says Sign in judging
+3:45:57 from the details of the letter it is certain that the recipient was no mythical personage so he's not a myth
+3:46:05 according to the catholic encyclopedia sending the apostolic benediction to the famous and high
+3:46:12 king of the indians the pope said that he had heard of him from many persons and common reported
+3:46:20 more especially from master philip our friend and physician who had talked with great and honorable men of your
+3:46:28 kingdom we'll be talking about it too we're going to talk to the honorable drop nation and get
+3:46:36 deeper into president john's kingdom and the 99th is stomach
+3:46:43 for the press to investigation it's all happening
+3:46:54 they even said they're uh they're dijon
+3:47:03 i mean it's cray cray
+3:47:19 back to the cities of refuge we're about to talk in louisiana we bout to talking about algiers man
+3:47:27 here we go man here we
+--- END OF TRANSCRIPT (PARTIAL — tail pending) ---
+3:47:29 [Music]
+3:47:31 the go of the antichrist is y'all must occur at the end of days yeah preston whom i will raise up
+3:47:38 unto you he will be jewish
+3:47:47 are we talking about the king of israel got you slain by muslims oh he's slain by uh
+3:47:57 the muslim jesus is who's gonna take out king david they say huh
+3:48:06 yeah okay so this is their story my nagging they
+3:48:18 sticking to it man
+3:48:29 how they said somewhere that he's supposed to be holding a a magic scepter or something like that man you know
+3:48:37 but there will be fire oh we're just talking to preston man
+3:48:44 wow oh who oh who was president
+3:48:54 who is the meteor thrown from the clouds with such violence that by collision is set on fire
+3:49:07 who's the alchemical dragon that they want to slay with the coming together of opposites
+3:49:16 okay what is a churro
+3:49:23 in uh 1828 okay an angel different faces you know
+3:49:31 ezekiel's vision got cherubs flying on the wings of the wind songs they
+3:49:43 no more morocco nah you can't have any superior
+3:49:49 you can't have la china you can't have any uh
+3:49:54 [Music]
+3:49:55 you can't have kavir you can't have jerusalem jerusalem you you can't have any of this man
+3:50:04 for having kush ham and kush because we are flawed in antioch
+3:50:13 we are flowing to the promised land to the mysterious kingdom we are back we are no longer a mythological
+3:50:21 ridiculed by word manager you can't do this to us no more moab you can't do this to us no more ma
+3:50:30 the queens are back the cons are back
+3:50:36 and we surfing away this was the 98th installment
+3:50:46 of the president john investigation we do it for the ox we do it for the hot quads and we're gonna find out more and more
+3:50:53 about the more and more war in the next installment of the presta series the waterfront and
+3:51:00 nick uh
+--- END OF TRANSCRIPT ---

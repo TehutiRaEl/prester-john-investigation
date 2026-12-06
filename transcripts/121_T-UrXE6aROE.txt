@@ -2,12 +2,1525 @@ n: 121
 title: Prester John #118 | The Broken Staff of the Wicked, Sceptre of Rulers that Smote our People in Wrath
 video_id: T-UrXE6aROE
 url: https://www.youtube.com/watch?v=T-UrXE6aROE
-duration_seconds: 11811
-caption_source: UNKNOWN (not determinable from this sandbox)
-transcript_status: NOT TRANSCRIBED
-fetched_date: 2026-11-26
+duration_seconds: 11810 (3:16:50)
+published: 2023-03-29
+channel: 432 The Drop Radio (@432thedropradio)
+views_at_capture: 2709
+likes_at_capture: 156
+caption_source: YouTube "Show transcript" panel, English (auto-generated), live browser, 2026-12-02 12:16–12:28 PST
+transcript_status: TRANSCRIBED (YouTube auto-generated captions, verbatim as shown)
+segments: 1466 (verified by count from the saved panel PDF + verified tail read: 1436 from PDF, 30 appended from tail)
+first_segment: 0:00
+last_segment: 3:16:40
+fetched_date: 2026-12-02
 
-NOTE: No transcript text is present in this file. Caption retrieval was BLOCKED in this sandbox on 2026-11-26:
-- youtube-transcript-api: RequestBlocked (YouTube blocking requests from this cloud-provider IP).
-- yt-dlp: proxy RemoteDisconnected + 'Sign in to confirm you're not a bot'.
-Caption availability for this video is therefore UNKNOWN, not 'none'. Do not treat this stub as evidence the video has no captions.
+NOTES:
+- Spelling is exactly as the auto-generated captions show it, including mis-transcriptions. Never completed by guesswork.
+- Source: saved PDF of the YouTube watch page with the transcript panel open (analysis/panel_pdfs/121_T-UrXE6aROE.pdf), text-extracted with pdftotext and rebuilt one line per segment; wrapped panel lines joined with a single space. Tail (after the PDF cutoff at 3:12:21) from the live panel read in the same browser run (analysis/tails/121_tail.json), overlap-verified against the PDF.
+- This report carries NO 'First 3 transcript segments:' block: the first segment is PDF-sourced only (the panel print is the source); the last segment was verified against the report's tail block.
+- Report format for this batch: numbered chapter lists ("N. TIME Title", time first), plain-line tail blocks, no separate overlap anchors, no first-3 block; corroboration is from in-range tail segments where the PDF overlaps the tail (>=5 EXACT, or unanimous agreement where the overlap holds fewer than 5 segments -- thin-overlap rule), and from the report tail block + last-segment check where it does not.
+- Chapter start times are derived from the first segment following each chapter heading in the panel (the extraction shows no separate time on the heading line).
+- The player CC button was ignored for this batch per the assignment, so no CC-button reading is established — the "Show transcript" panel is the source of truth.
+- Repairs (10): Variant-A split 22:15/22:22; token-only strip 35:15; Variant-B split 39:16/39:26; Variant-A split 1:01:45/1:01:52; Variant-A split 1:41:20/1:41:27; Variant-A split 2:16:33/2:16:40; token-only strip 2:33:55; Variant-A split 2:56:33/2:56:40; staging PARTIAL footer dropped (finalize appends its own END footer); heading Sign-in strip ch15.
+- 'Sign in' bleed: 42 segment(s) contain the trailing "Sign in" UI token (page-chrome bleed, same class as the 2709 counted across #001–#119); flagged, NOT bulk-stripped — cleanup pass is ledger item pj-signin-bleed.
+- CHAPTERS: chapter times in the report are Chapters-tab times; this file's times are first-segment-derived (0-9s after the report times, as elsewhere). The report's chapter list ends at 55:56 (ch15 'The Two Sticks') despite the 3:16:50 duration, as shown by YouTube -- no chapters exist in the report beyond 55:56, and none are invented. One heading was cleaned of trailing 'Sign in' bleed (ch15).
+- DURATION: the stub said 11811s; the report player duration is 3:16:50 = 11810s, consistent with the last tail segment at 3:16:40. The report duration governs.
+- TAIL METHOD FLAG: the transcript panel's text view truncated at 256 KB and the panel initially auto-followed playback, so the tail was verified by pausing the video, scrolling the panel to the end, and reading the final segments individually -- a different tail-read method from #120/#122 (whose tails came from the panel text view). The 30 tail segments are recorded verbatim from that read. The tail starts AFTER the PDF cutoff (3:12:30 > 3:12:21), so there is NO PDF/tail overlap; corroboration is via the report tail block (30/30 positional) and the last-segment check only. 30 tail segments appended after the PDF cutoff at 3:12:21.
+- REPAIRS: 5 Variant-A splits (22:15/22:22, 1:01:45/1:01:52, 1:41:20/1:41:27, 2:16:33/2:16:40, 2:56:33/2:56:40) + 1 Variant-B split (39:16/39:26) + 2 token-only strips (35:15, 2:33:55) + 1 heading 'Sign in' strip (ch15). The token-only strips are no-timestamp cases: the chrome tokens sit mid-phrase with no second timestamp, so 'Skip'/'navigation' are stripped and the surrounding words kept -- there is nothing to split, and no text is invented.
+
+## Chapter 1: Intro (0:00)
+0:00 foreign we're gonna have a good time doing the
+0:13 ultimate belly flop session to all the kind Dynasty waking up
+0:24 choosing up rising up dropping up and vibing up
+0:31 welcome to the 118th installment of our President John investigation
+0:40 [Music]
+0:42 It Don't Come Easy man I mean I just have to have to keep the fire burning the whole time
+0:49 we had to keep putting a Another Log on the Fire Keep twisting up another lock for the cons what are they you know or here surfing this wave with
+0:58 us or not you know we appreciate every drop of water along the way you know every
+1:06 every wave every Ripple you know I'm saying everything we've had to go to as a adversity obstacles you know I'm
+1:13 saying uh when they thought our fire was out
+1:17 [Music]
+1:19 sparked right back up on him right so what we have learned that throughout the years this dynasty these cons you know this
+1:29 water does continue this water does keep flowing this investigation continues the fire keeps burning man in Sign in
+1:36 you know once it's once it's up then it's up man you know right now what's up man so I know the ruach is on fire
+1:44 and we want to investigate we've done a lot throughout these years man but
+1:51 I got a lot of tabs up and I have no idea what I'm about to get into I have no idea what we about to get to like I
+1:59 said this is going to be the ultimate belly fly session
+
+## Chapter 2: Belly Fly Session (2:08)
+2:08 [Music]
+2:10 hello so
+2:19 if you surfed away you know president I was 17 116 115.
+2:30 you know we didn't connect to some of that Marianne and flow we're done talk some jock time Eber
+2:37 uh Hebrew proper Hebrew or air proper flow you know I mean
+2:45 you know we're gonna load this up there we go I mean so you click below you're gonna have this playlist popping off for you and uh it's
+2:54 been a collection throughout the years man of
+3:00 over 117 drops even though this is press the 118 you know we have some other
+3:06 Presta drops along the way man
+3:16 [Music]
+3:20 wow I I
+3:30 you've been traveling this way with a knock you've been surfing away with a knocking back then you deserve an opportunity to badly
+3:39 fly and look out for us we're gonna start having some belly flop fundraisers man time that we just go live and just you
+3:47 know let the cons pop off you know ask a bunch of no relevant relevant questions you know relative to our
+3:56 investigation um you know things that we should dig on and maybe we could do live digging and raise you know raise funds for Joyride
+4:04 man I think that's a great idea to continue the water flow of Joy world man and a knock is already beginning to
+4:12 continue in the water for Joy world hey how to man and you know you already know what's happening man so just keep
+4:20 checking in on us help us reach our goal 20K we reach 10K now we're reaching 20K
+4:28 man I think that's awesome and uh you know we're gonna keep it going up man you know you know we're ready to pull off a beautiful fence building journey
+4:37 man keep the teams coming in and circulating man and that's the vision is to always have knockers stopping by man
+4:44 building for Joy world and once we get our fans up then we're paying it then we could start talking about that water like we're talking about how to
+4:52 get that living water and popping off on our land man so
+5:02 [Music]
+5:06 always showing up for the cause David a and all my nuggets we've had over 250
+5:13 eight 259 donations so far man a lot of anonymous family my Anonymous cards checking in all this
+5:20 mess so keep checking in for Joy World click the link below it's on all the drops because this is our tribal team project andSign in you're
+5:29 helping you know make sure we have more than enough for the next project we're just gonna keep popping off so starting with the fans we focus so we focus on
+5:37 our fans uh but while we doing now we also insulating our shed man and shout out to con quad bag man putting so much
+5:44 so much hard work man all my [ __ ] that have touch Joy world man shout out to y'all you know you are man I'm a fist
+5:51 building nuggets man you know we're gonna keep it flowing man hit us up four three two the drop at gmail.com if you
+5:58 want to become a fence building and help out and do some rotations with the cons to keep building because everybody can't you know be in one place at one time
+6:06 we're gonna need a steady floor of cards showing up man and you know building on the land man and this is how we're paying it forward man and you know hey
+6:15 hello wow man we need a wall of protection blue purple red white linen gold thread man Exodus 26 and go go dig
+6:25 on a hop to our 500 goalkeepers for your Baruch and I know we got a thousand code
+6:32 keeping families do we got five thousand code keeping families because if we do then just putting in one dollar as a 5
+6:40 000 code Keepers we can easily keep the building flowing man and you know keep all our all our dreams going man you
+6:48 know whatever we're building we can work together with five thousand code keeping families can you imagine how you can just pop off okay we need to
+6:57 raise you know uh a hundred thousand all right man let's put in a dub you put in 20 bucks now we raise a
+7:06 hundred okay man so that's the vision right here to say can we start with 500 code Keepers 500 code keeping families
+7:14 can we keep raising that up to five thousand go giving families because then we building our land super fast man we
+7:21 building more than than just one piece of land we just gonna continue to buy land and build so that's the vision man you mess with us man you rocking with us
+7:29 man you surfing you know the wave with a Naga man that you know support the vision whenever you can man twenty
+7:37 dollars goes a long way when you got 500 code Keepers it's all like that's all we gotta say man so Allah
+7:45 the water for your support for MHL e man a hop to the artist musicians Hub
+
+## Chapter 3: MHL (7:52)
+7:52 man uh Marquel and uh man just been really making sure our Spotify you know
+7:59 I'm saying is customized Manny this is our flow man to do it for the most time man to let you remember man
+8:07 that this is most high over everything man we got our roots that you know is being inspired by putting the Creator first man you put the Creator first man
+8:16 you most of everything a fashion brand created to inspire and Empower individuals with the Naga rules man the
+8:24 indigenous Roots we strive to celebrate our Rich Heritage and bring a sense of belonging because they trying to tell us we don't
+8:33 belong right so we gonna represent that in our garments just look out for us man through our unique stylish and
+8:40 culturally significant designs left in my [ __ ] this is MHO we do for the most time and this is also support our land man so
+8:49 allow uh hey it's looking fluid man hey after my cars getting the patches man the patches are popping off
+8:58 you know it was different thousand selections man when you run out the patches man
+
+## Chapter 4: Most High Fashion (9:05)
+9:05 all the you know it's just it's right bold and your baseball letting them know you got the futuristic patch man you got Sign in
+9:14 you know maybe just check it out man my jig is just popping off the patch game is incredible you know I mean you can put it on your Letterman's
+9:21 you can put it on your ponchos man look out for the mhoe Poncho we're gonna do a separate image we Kickstarter because we
+9:29 want High fashion garments man but we most high fashion so we should have the most beautiful garments Fabrics we need
+9:36 space to work we need real designers you know I'm saying just like my [ __ ] popping off man so my [ __ ] up enough
+9:43 we need some more real designers man you know not or no play play man that y'all for real got the vision man y'all
+9:51 stepping into reality man right now we're in the vision of my Jacob man you know what I'm saying that's as real as you're gonna get so
+9:57 you gotta be a real designer real you know creative like the Bro Ma you know what I'm saying he's really just leading
+10:05 the way man so hey how diesel fetty man that Ethan's about to hit there's more than one brand when we talk most high fashion we got mhoe and the Bro
+10:14 disability J log coming with the eighth uh The Ether and that's also most high fashion so
+10:22 Khan we inspired across the plane man to pop off most high fashion man you got your brand it's most high fashion let us
+10:30 know man so we can make sure you LinkedIn man to most high fashion man so just press the flow has inspired so much
+10:39 look out you know I'm saying for the press that John designs the Phoenix Designs I mean just look out for us man
+10:46 it's mhoe man subscribe to her you know emails and make sure you are getting the latest man
+10:54 you know you're not saying just just sign up man you know what I'm talking about you got the shot popping off
+
+## Chapter 5: Shot Popping Off (11:02)
+11:02 you got the embroidery popping off so the first round took a little longer than we wanted because everything still needs to be linked in beyond the scenes
+11:10 everything had to be linked in everybody had to make sure you know they were communicating now we should be
+11:17 flowing man like you know pure water flowing so you know the turnaround is pretty quick I mean um you know Chef
+11:25 candy personally is you know getting these done you know taking them to the shop out here in L.A um you know I mean then we got the embroidery connect and then you know I
+11:34 mean so it's a bunch of moving pieces but you know when you order we at least say give us about a week and a half two weeks you know I mean uh you know
+11:41 because a lot of it is customized you know to order you know I mean we don't have a big Storehouse so when you order it that's what we get in May you know
+11:49 what I mean so give us a week or two by knocking you know we'll keep checking in with you and we'll make sure we do a much better job at uh you know just
+11:57 communicating making sure everybody knows what's happening man because while we dropping this job we want to make sure that you are you know you know
+12:05 fully uh you know getting your appreciation as you are showing appreciation and we're gonna have so many deals for my real wave Surfers man
+12:12 you know what I'm saying so this is just the beginning the bucket hats on code man all the shirts styles
+12:20 yeah Me denim jackets beautiful designs of nhoe fitted
+12:27 embroidery like I said all this it's imagine it popping off on your chest ball a lot of my life is already popping
+12:35 off with the sky hoodies and getting all the colors you like on that man so kind kind of make what y'all like man Sign in
+12:42 what y'all Style what's your style you may Joey what's your style
+12:49 so we got a full shot popping off man left my I.T nagas again and uh the drop Shop's gonna look a lot like this too you know obsessed so look
+12:58 out for that piece by piece man it's a clean flow man it's a beautiful thing man you know I mean
+13:06 write a sit on your chest I still like this plain white Joy man you know
+13:14 and then we're gonna come with the white logos you know the classic white flow man so I got y'all man I got y'all we got you my [ __ ] got you most time
+13:23 fashion for the real knockers no fast fashion you want to make sure you know we doing the Cottons is 100 doing our
+
+## Chapter 6: Mhoe Dot Clothing (13:31)
+13:31 best to make sure you know the same stuff that's bad for the environment everything we're using we want to be good for the environment
+13:39 and so hey look out for the press to home you know look out for everything happening thank you checking in mhoe Dot Clothing
+13:47 click the link below man and pop off man you know y'all let us know man what you like
+13:56 I see my [ __ ] you know a real creative man y'all really be popping off with you know all types of amazing colors that
+14:03 like okay they're gonna pop off with the sky blue okay yeah
+14:11 and it's just cool to see you know say how you know all my nuggets you know I'm saying no
+14:18 matter you know what color you like no matter what style you like you represent man it's real cool to see you man we m-h-o- e
+14:28 man so just look out for us by knocking man it's all happening right on your Facebook running real time we do it for
+14:36 the most high over everything you know what I'm saying um we celebrate the most times firmament we celebrate the handiwork of Hawaii you
+14:44 see it in the Artistry man um you know this is a living uh you know portrayal of you know
+14:52 everything that we know has been created for us you know what I'm saying so we want to represent and
+15:00 make sure nagas know whenever we go wherever we go that It's the Most High over everything you know we put the Creator first
+15:08 uh This Ain't No Illusion you know what I'm saying we really are stepping in you know to these shoes that were meant to be filled you know to be code Keepers
+15:16 again so you know this is our reminder man and uh you know this is our praise you know what I'm saying to the Creator
+15:26 um instead of wearing Nike and Adidas and everything else you're gonna wear m-h-o-e you know I'm saying we're gonna rock something that is benefiting
+15:34 our land is is giving our our code our rule number one you know right on our chest right on our you know
+15:42 right on our uh fitted you know what I'm saying bucket whatever we thought and we rocking it man most high fashion so
+15:49 that's the vision man and you got it and you rocking it I mean you know okay I might want to get some fuchsia going
+15:57 man I think I need to pop off with this one next man Y'all Gonna See drop step out with something you know real real fluid man walk through the city of
+16:07 Harlem haul that camera out of it you know hey man hey out to my Harlem Nights man it made your way man
+16:16 you supporting yeah I mean so let's go man fair use in your Caboose ball just want to say hey out to the cons man Sign in
+16:24 just let you know we're coming with man and uh say no play play fair use in your Caboose man we're gonna
+16:32 barely fly if I don't know where we're going I don't know what we gonna talk about man but you surfing away with me all right
+16:40 I'm surfing away with you I'm surfing away with you let's go just gonna click on some links I got like
+16:47 hello windows and lots of tabs man so these are things I just wanted to get back into uh stuff I kept up you know
+16:55 just for future reminding and different things and this is why I'm belly flopping in this is uh
+17:03 you know one dealing with the Moorish perspective from a plaintruth.info you know let's just you know jump into
+17:14 you know I got a lot of stuff up okay Mount error right next to Paradise California wise
+17:21 that's interesting because um yeah okay it's good hey look at us man
+17:29 what a belly fly we're talking car can tie let's go right here whoa
+17:38 I mean I just gotta keep backing it up to keep backing it up all right
+17:44 all right okay history shows us over and over how the white man broke their treaties with the
+17:52 natives without conferences stopping say man you came more what's up man you ain't
+18:01 gonna more this up man we just belly flopping y'all over here trying to more it up more up the place I Gotta Give
+18:09 real translations and everything you kicking over here because this is prestatron 118.
+18:16 can't be on no play play we on 118.
+18:22 history shows us over and over how the white man broke their treaties with the name stop stop
+18:30 just stop it man just cut this just cut it just cut this you know just cut it out man
+18:37 foreign because we know who made treaties with the hijack we know about the treaties of pieces and
+18:44 friendship you talking about the treaties with the natives your Treaty of peace and friendship was
+18:53 with the hijack on to come says hair bomb all Dragon canoes have bone on the head bone of the
+19:00 sheikah Cherokee the ones that made no treaties you made the treaties with the European
+19:08 and the European looked just like us too car I'm not even talking about the so-called
+19:15 white man those Europeans those Spaniards those Portuguese look just like you
+19:27 they made treaties with their lineage that was in America right the lineage of moabites the lineage of
+19:35 Canaan nice the lineage of amorites made trees with they people in Europe
+19:41 treaties of pieces and friendship that's the Psalms 83 Confederacy dog
+19:49 they're Confederate against Israel the Confederate against hashara they're worried about what's coming
+19:57 we're not they're worried about the creators get back we're not because all this time we've been getting our butts
+20:03 whooped we've been in solitary for many days without a king huh
+20:16 are we popping off we popping off my night
+20:25 this scripture this chapter of the book of Hosea
+20:32 chapter 3 is giving you the full play you're getting the whole play if you want to know why this happened is
+20:40 telling you if you don't if you want to know why you're in solitary without anyone helping you
+20:49 it's because you're in captivity it's telling you and these nagas These [ __ ] have made
+20:59 treaties of pieces and friendship and they because of the treaty they can't help you because they're loyal to the enemy right Sign in
+21:07 so because they're loyal to the Invader invading the continent of America and they can't help their enemies right
+21:16 they can't help the enemy of the invader that would be us they can't help us because they make treaties with the
+21:24 Enemy they can't help the enemy of the invader Psalms 83.
+21:35 we're gonna take our time with this this is Preston 118. I assume if you're here you're here for the long huh
+21:42 you're here to get calls you man so put on your cozy slippers you know the ending is trying to get us into this algorithm of shortened content Tick Tock
+21:52 Instagrams now you can only make a one minute video I can't just pop off on IG like that
+21:59 it's crazy right like they don't want these three hour drives right they don't want you to getting cozy they don't want you to put on your cozy slippers
+22:07 so we're gonna get cozy while we can get cozy over here and then guess what you you safe over at home at four three to
+22:15 the drop.com man so come over to 432 to drop.com and get cozy man you know relax man
+22:22 go up in the drop drop chatter chatter chat chatter just relax man
+
+## Chapter 7: Dropcom (22:29)
+22:29 it's kick back get a bit of Chatterbox man shout out to Tracy let always popping off some
+22:36 pertinent information we might get this for the Dismount man some San Andreas drop
+22:42 come come big tell me what it do you think it's on the rock walls like the water tell me we gonna dig on it
+22:52 yeah man you know we dropping man we just popping off Mr Kum say panther
+22:59 we ain't here man so get over here and get cozy you can see the ladies dropping on IG you can see the latest drop it on
+23:07 YouTube you can come over here man surf the wave listen now I'm going to drop shop become a dragon sponsor go in the drop Library
+23:16 that's what we got our books matter of fact we need to get that we need to go on a drive Library man let's go to the library
+23:23 let's get a Flutie let's look for forbidden histories of America because it's going to connect to some of this Morris Drive man this is
+23:32 this is a very Vintage Press the child right here where I kind of just pop off all over the place but if you know this man like that's how
+23:40 we started you know we didn't know we didn't know about what we're going to do or what we're going to talk about we had no idea what's happening next we had no
+23:48 idea we was searching for Hawaii and King David we had no idea we was Hosea 3 in this place up man but that's marked
+23:57 the spot Dragon Child AI we had no idea
+24:06 oh yeah okay they want to play with already earlier on this play play I was on this play plan
+24:15 it's all good y'all it's all good it's all good you know we are transitioning to a new server so some of the pictures might be
+24:23 we just gotta go off the uh off the title man my bad you know it's all good they got some some of the
+24:32 pictures of some dance so excuse us we just going through you know a transition to another server that we ain't getting
+24:40 hijacked and you know jammed up so you know be patient with some some things might be a little down right now
+24:48 but let's go you can still get it though
+24:59 oh we got a lot of Drive man I'll tell you that much we got a lot of dry imma go fast oh okay we got something we
+25:08 got some pictures popping up okay okay it's all happening let's go Sign in
+25:20 [Music]
+25:25 and as I scroll just to appreciate the wealth of knowledge right here you left the aqua type bad side and all the record Keepers man making sure we got
+25:34 the knowledge Let the Letters find the truth my night people say man you know what what book
+25:44 should I read man just just belly flop man let's go
+25:58 I just see a lot we gotta get back into like Manassas we might really be belly flopping man
+26:04 I'm a gift for being histories first okay hey we got pictures
+26:12 we got pictures at yourself Doug you know the great you know we're completing the great word hey
+26:20 after the high con hire more reading this live in an ether at 432 to drop.com get in the classroom of yourself every
+26:27 Tuesday uh 10 o'clock Pacific now following uh thinking out loud with my [ __ ] at nine o'clock Pacific you know
+26:36 yeah Pacific time yeah new schedules coming in high I got y'all
+26:43 we got you so everyone could be organized and know when the cons are popping up
+26:51 uh parcel oh man oh man it's crazy
+26:58 [Music]
+27:00 we got all the attitude for the medical love to awkward time and just go crazy figure out this timeline with it not
+27:09 I'm taking it easy yeah serpents and dragon oh boy oh
+27:17 [Music]
+27:21 it's a lot of drop in here man Drop libraries popping off look out for the new one man we're gonna make it like a search box and everything it's gonna be
+27:29 crazy man so you could go right to the one you're looking for hey yo
+27:42 hey I told you we still work and we still operate we're just in transition my life
+
+## Chapter 8: The Consequences (27:54)
+27:54 oh wow
+28:03 [Music]
+28:06 thank you oh yeah
+28:13 oh yeah all right so you're getting cozy you're gonna drive Library you popping off
+28:22 it's not a drive happening belly flopping let's go back foreign
+28:39 shows us his story shows us over and over how the white man broke their treaties with the
+28:46 natives without consequences see how they just try to slide the white man into the picture like a straw man
+28:54 just and if he didn't know no better you would just say oh the white man did this to me nah you know what happened
+29:05 it's not as many treaties a peace and friendship we know this but you know now we could put things together
+29:14 let's go without consequences so the consequences is what they're afraid of right because
+29:23 [Music]
+
+## Chapter 9: The Press to Flow (29:26)
+29:26 like I said this is Hosea 3 really culminates the press to flow that's why when you look at the prester playlist Sign in
+29:37 you know we got it right here and your face this is the you know Credo of the press that John flow Hosea 3.
+29:51 for the children of Israel shall dwell many days without king or Prince without sacrifice or pillar without
+29:58 ephide or household gods or what they call terrifying any
+30:05 any of the stuff that had you going off because you know you got into these rituals you don't need that stuff if you don't
+30:14 have no sound mind if you're not mhoe most of everything you don't need you don't need your magic
+30:22 you don't need your sacrifices you don't need none of these things you know that come with understanding you
+30:30 know what I'm saying you need to be in solitaire but afterwards the children of Israel shall return seek the Creator and David
+30:39 their King and they shall come trembling to Hawaii into his goodness in the latter day put
+30:48 down your household Gods man now why
+
+## Chapter 10: I only am your savior (30:56)
+30:56 because we was a woman an adulteress even as a while loves a child children
+31:04 of Israel but they turned to other gods put down your gods
+31:12 the purpose of the press to investigation is not so you can get a bunch of information and so that you learn to put down your gods
+31:20 and see that the world is a magical place when you can see clearly
+31:28 they turn to other guys they love cakes of raisins so I bought her to me for 15 pieces of silver in a homework barley a
+31:36 half home or a Barnet and I set into this harlot Thou shalt sit solitary
+31:46 okay no can't no one save you except Hawaii Isaiah 43 I
+31:54 I only am your savior and nobody on the side other than the Creator
+32:00 Creator only is your savior the Creator only I don't know why that's so hard for
+32:08 knockers to get they want someone else to save them we're not asking for King David Preston trying to save us we're asking for a while to save
+32:17 because when a wise saves us Hawaii sends a messenger directly
+32:28 Moses Joshua cut Ezekiel
+32:38 estrus car managa The Maccabees man
+32:46 a while since priest car to come say to try to gather the tribe
+32:53 for freedom but now they want to make treaties so they say the white man did it
+33:01 but we know what definition of white they try to use they try to use the status of white the high Beyond it's a
+33:09 fork tongue it's English but it's not their fault it's not the Moore's fault it's not the moabites fault
+33:17 Joshua had a job to do Joshua you know they say got tricked to not clear out
+33:25 all the hijacks so the hijacks became a thorn in our side I know it's our fault we went after idolatry we played the
+33:33 Harley we played the Harley but thou shall not play the Harley but we played the Harley
+33:43 I'm not giving you your priest king so that you can boast about it I'm giving you your priest king so that you
+33:49 remember that you lost everything to stop playing the hardest so you can
+33:55 gain everything so you can return Israel you don't seek David first you have to Sign in
+34:04 return You Gotta See You Gotta ask for forgiveness for playing this Harley
+34:13 for your ancestors forgiveness ask a while to forgive them
+34:21 cause everybody's at play you know it's all happening everything you're doing now affects them affects our ancestor
+34:28 everything we're doing now affects the whole world present past future everything we're doing now
+34:36 man we're playing for keeps everybody rooting for us and everybody ruined against us but everybody that matters rooting for us
+34:45 you know what I'm saying to return and seek Hawaii that means you keep the
+34:53 call mhoe most high over everything no killing No Stealing keep your Shabbat
+35:00 pop off right no Covetous no false witnessing
+35:07 tear your brother down purposely there's a frequency that comes with a
+35:15 false weddings frequency that comes with a covet is Noggin it's a frequency that comes with a knock and it can't honor they framing they
+35:24 shaver above
+35:26 [Music]
+35:29 come on it's a frequency I'm not gonna puts vanity on a breath insecurity
+35:37 an adulterous Naga talk it hard
+35:40 [Music]
+35:42 for the children of Israel shall sit solitary solitary boss
+35:48 how many days many days boss without a king boss no Queen
+35:56 none of your things but afterwards shall these Noggins pop
+36:03 off and return and seek the Creator then you seek David right so now we're talking Preston John we couldn't have
+36:12 got there without first being ktc keeping a Coke keeping our surprise
+36:20 no power before power none of these religion and calling on this person and that person none of that stuff you seek the Creator you desire
+36:29 the Creator only now you can see your water flowing and you can get that hamashiach messenger
+36:38 flow that only leads you back to your water because you back in cold now you deserve
+36:44 your water you deserve your Shepherd and David is one Shepherd the one Shepherd forever Ezekiel 34 Ezekiel 37.
+36:56 David has been risen up in the end of days whom I will raise up unto you Jeremiah 30.
+37:06 manager we're not just getting one scripture and taking it out of context we're getting multiple
+37:13 Witnesses of the same End of Days event that you come trembling to his goodness
+37:20 in the end of day multiple Witnesses of seeking Hawaii first
+37:29 and David to come cause you've gone many days in solitary without the car without the car
+37:39 and now that you back in cold to see Kawaii is to be back in cold
+37:48 because you're seeking the code you're meditating on awaz law God now you are
+37:58 getting back your die we your Shepherd forever the prester is forever that's why they're looking for this Noggin for
+38:06 over 500 years the Portuguese right multiple Witnesses Sign in
+38:17 Jeremiah chapter 30.
+38:30 repetition breaks the spell repetition breaks the spell repetition
+38:37 [Music]
+
+## Chapter 11: Thus speaks AWA (38:41)
+38:41 so listen man these are the words that came to Jeremiah right from Hawaii saying thus speaks AWA so
+38:50 this is coming directly from the Creator in terms of what we are gathering Out of This Book of Jeremiah
+38:58 I'm not saying trust one book trust one author this is multiple Witnesses of seeking the Creator and kandawi King
+39:07 David we're talking the seed of David so ah to the Aquas we're talking
+
+## Chapter 12: The Seed of David (39:16)
+39:16 the seed of David how do you preserve a lineage without preserving the seed man
+39:26 the seed like you plant a seed like you can't be against planting seeds and you like to plant a garden and then we're
+39:33 talking about the seed and how naturally the ox we have seed that's already alive
+39:41 and active in us you know and then we get the soil rights and that soil that egg you know
+39:49 pops off right so we need each other period Point Blank you gotta follow the seed and realize
+39:57 these hijacks these oppressors didn't hijack every Naga seed when they came to this land
+40:04 they didn't intercept every Naga that was making love to his woman and say nope you can't pass that seed
+40:13 nagas was fighting their ass the whole time when Indian Wars from the shikamagua to the Texas Indians man so
+40:20 nagas was still being Naga still fighting the hijack still dying and living to fight the
+40:28 hijack of course they were having seed they knew they had to preserve their seed when did the hijack Mix us out when
+40:35 do we have time to be mixed out are we still fighting in Indian Wars up until the 1900s
+40:45 30s 40s when did you get mixed up because that's what they like to say us black people in America are just mixed
+40:52 out mixed with white come on bruh they they intercepted every nagacy to a point where we mix out
+41:01 all these millions of nuggets mixed out or did they just teach us that we from Africa and teachers that we got mixed up
+41:09 by the white man and who was supporting this white man mixing us and all this white man situation man
+41:18 oh history shows us over and over how the white man broke the trees with the night white man came over here just mixed us
+41:26 up none nah man [ __ ] that look just like us came over here man
+41:36 and they use the white man as a straw man like they're doing right here they don't sanctify the white man
+41:44 nah white man was used and white man abused right with that little power they got as landlords they abused and they
+41:53 turned on their uh Moorish friends and also uh stab them in the back obviously but whose fault is
+42:02 that y'all gave him the power to do that to you now we don't know who's truly running things
+42:09 if I had my vote I'd say that a [ __ ] that just like me is running some stuff I'm not gonna look just like me
+42:16 family's looking just like us it's still running there but we're talking the priest king so the
+42:23 prester is higher than y'all the prester is higher than y'all King David is forever
+42:32 the function is higher than all y'all hijacked put together that's the secret that's the secret boss Sign in
+42:40 yeah man it's getting real clear man multiple Witnesses of Hawaiian condyle
+42:50 we the return of darwi yeah that says why the power of Israel
+42:59 saying right you all the words I have spoken unto you in a book for load the days coming
+43:07 says a while that I will turn in other words turn back the Captivity of my people we just read that in those
+43:15 eight five what's Hosea chapter 3 Shallotte Israel will return right see Kawaii let's go
+43:24 multiple Witnesses This is Jeremiah now
+43:32 the days come right we're talking end of day it's coming it
+43:39 hasn't happened but it's coming I will turn the Captivity of My People Israel has it happened yet
+43:48 and Judah you think the the uh the issues you think the issues are over there
+43:56 saying yeah you know the Creator is going to turn our captivity nah man none of them is really talking about
+44:04 freedom they they looking good right now in the system right the issues I'm not talking about Judah I'm talking about
+44:12 the issues right they're not over here begging the Creator for freedom from their captivity man
+44:19 they don't feel like they in captivity in America come on man you know who's begging for their captivity
+44:27 to get the enemy's foot off our neck all these bills and taxes and hard
+44:35 breaks for a Naga all these setups all these traps for a noggin prison system
+44:43 poison food poison education system spraying the naga's air cutting off our
+44:50 water supply not again get real corn
+44:58 can't even make real popcorn no more man I'm not gonna try to get land gotta pick top dollar
+45:06 top Diggity dollar nah man
+45:13 they could do whatever they want you know but us we asking for our captivity to be turned man
+45:21 My People Israel my people Judah we're asking for captivity to be turned back
+45:28 said so why I would cause them to return to the land you see what I'm saying man
+45:36 if this is all we talk about right now in president 118. we've done our due diligence
+45:43 because this is all it's about everything we've shown you Joy world mhoe it's all it's about is returning to our
+45:51 land securing Our Land keeping our cold most high Fest
+45:58 nagavir tribe of Music return to the land is all we doing
+46:05 I will cause them to return to the land that I gave to their fathers and they shall possess it
+46:14 what happens when you possess the land that means there ain't nobody possessing you do you do you remember what that feels
+46:21 like that you possessed the land but they didn't
+46:28 possess you now you've been possessed the whole time a walking zombie brainwashed you thought
+46:38 you was from Africa are we about to get back into that that Moorish document you thought you was
+46:45 from Africa back all right let's go man let's go man I guess we in Africa you know I guess we had north west of Maximum right
+46:53 let's go man verse 4 Jeremiah 30. and these are the words that Hawaii spoke concerning Sign in
+47:00 Israel concerning Judah for thus says why we have heard a voice of trembling
+47:09 of fear and not of peace let me back it up man I need you to
+47:19 hear the words real clear and these are the words that Hawaii
+47:29 spoke concerning Israel and concerning Judah thus says Hawaii
+47:39 We Have Heard a Voice of trembling
+47:49 we're talking framer and shaper we are my Abba We Have Heard a Voice of triplet
+47:57 of fear and not of peace kanagas is afraid afraid when you walk out the door afraid
+48:05 when you're inside your house afraid when you wake up afraid when you go to sleep what does that sound like
+48:11 Deuteronomy 28 God he's supposed to get Baruch when you walk in Baruch when you go out but we're
+48:19 in the curses because we out of code right so we're getting cursed but Israel's supposed to return right
+48:26 return the days come that I will turn the Captivity of my people
+48:34 cause them to return to the land verse 6 asks you now and see whether a
+
+## Chapter 13: Return to the Land (48:42)
+48:42 man does travail with child what wherefore do I see every man with his hands on his Lawns as a woman introvert
+48:50 why am I seeing y'all looking like y'all women in labor why do I see grown ass man looking like
+48:58 they women in labor why are y'all faces are turned into pounds why y'all so afraid this Hawaiian popping up this is
+49:06 Hawaii popular a last for that day is great so that
+49:13 none is like it it is a time of trouble I said trouble unto Jake
+49:24 but out of it he shall be saved
+49:35 so no matter how much the hijack kick us while we down deep down inside they know we gonna get that get back 100.
+49:44 but not because there's no JC or no Muhammad but because the Creator
+49:51 personally our framer our shaper personally we have a contract with not through nobody else
+49:57 [Music]
+50:00 we gotta return directly to our creator to even access the water the Fountain of you
+50:08 even have the privilege the privilege of having a Shepherd forever and being the flock of the shepherd to be the flock of
+50:16 the shepherd the one Shepherd repeatedly is being told to us in our scripture that Khan David got the car
+50:25 out of it he shall be saved it shall come to pass in that day says Hawaii that I will break his yoke
+50:34 from off your neck no more captivity no more not having land for free water
+50:42 for free free air clean air and will burst your bands and strangers shall no more make you
+50:51 they slaves Bond Man but they shall serve a while uh oh sound
+50:58 like Hosea 3 right second witness right
+51:08 and they shall serve the Creator and David their King
+51:18 second witness that this David situation is happening Hosea 3 said end of days Jeremiah 30
+51:25 says whom I will raise up unto them come
+51:34 I said I can't make this stuff up Sign in
+51:41 we impressed the 118 but I'm still kicking in like it's pressed to eight you know what I'm saying
+51:47 because this is the foundation and repetition breaks the spelling they don't have all these scriptures for
+51:55 Christ talking about Christ will be risen up to us and some profit backing that up there's no scripture like Isaiah 3 talking about search for the Creator
+52:04 and JC there's nothing like that they got to keep trying to find ways to squeeze this
+52:11 hijack in to the Torah to the tonight but Hawaii ain't no confused author
+52:18 ain't no author confused is very clear that you have a Shepherd being raised up
+52:24 [Music]
+52:27 so don't be afraid Jacob don't be dismayed Israel I will save you from afar and your seed for the land of their
+52:34 captivity and Jacob shall again be quiet and at ease and None Shall make him or
+52:41 her afraid I'll correct you but I ain't gonna make a fool
+52:50 end of you yeah for I will correct you and measure because you've been out of code right
+52:57 Harley tree idolatry but I would not utterly destroy
+53:06 yeah we've formed a grievous wound a grievous
+53:13 wound to our creator we have to fill that wound of turning to other powers outside of our power we have to feel
+53:21 that hurt we feeling it right we feeling it but our seed will return
+53:32 a c right you will serve the Creator again to
+53:41 serve the Creator is to keep the code when you keep the cold your Shepherd return
+53:49 your land return whom I will raise up
+53:57 I can't make this the preacher Preacher Man ain't gonna give it to us straight up Preacher Man got a Doctrine to follow
+54:06 you go to theology school to put this scripture together to break you down
+54:12 and to open you up to a new hero but this don't say JC is bigger is enough
+54:20 it says David whom I will raise up unto them and that's when you get saved
+54:33 that's when your seed returns from captivity that's when you were at ease and
+54:41 we say but you got to seek the Creator directly
+54:50 and you do that by keeping it cold in Exodus 20 got us in cold look out for the goalkeeper series popping right off
+54:57 after this and once you're back in call we talk
+55:04 press the John King Dave one Shepherd is not confusing
+55:14 so why do they make it confusing boss because they have intentions
+55:22 what are their intentions both to extinguish Your Capacity to see the life
+55:31 according to the Virginia House of delegates By extinguishing the Light they take
+
+## Chapter 14: The Ancient Love Song (55:39)
+55:39 away your source which is why they have to plug you into something new they call
+55:46 it an excellent new tune but we fight for the ancient love song that is the frequency of our creator
+
+## Chapter 15: The Two Sticks (55:57)
+55:57 we fight for the two sticks coming together the house of Israel coming together for Joseph The Stick of Ephraim
+56:06 and all the house of Israel his companions behold I'll State I'll take the Stick of Judah
+56:15 and the tribes of Israel his companions I'll put them unto I put them unto him together that's when
+56:23 x marks despite two sticks come together we'll do it
+56:31 to make them one tribe right one stick that's the whole moral to the entire tonight
+56:38 we just read it in Isaiah 3 that Israel will return seek the Creator you returning is coming together as one
+56:46 tribe that's when the whole tribe returned another we got in Jeremiah 30 that you go return to your land right and that
+56:55 returning is the old tribe one stick one try one drop
+57:02 now we got a third witness right we got Hosea Jeremiah now Ezekiel and Ezekiel bore the sins of Israel for
+57:11 over 430 days for all their sins he had to lay in cow dung on one side bound to the floor and then get flipped
+57:20 over to the other side for another hundred and something days that's torture that's crucifixion man 430 days you're strapped to the floor
+57:29 eating cow dog that's torment like that's don't let me talk about Jay don't even talk about JC
+57:36 that's 430 days straight bound to the floor JC checked out easy
+57:43 Ezekiel was punished and purified for the sins of Israel the entire tribe
+57:51 so he deserves to be holding this stick together he earned the right to hold the stick
+57:58 with both tribes northern and southern tribes of hashara all the tribe becoming one state he represents that he bore the
+58:08 sins of Israel and Judah he could put the sticks together this is a credible Witness
+58:15 and what do we get with these two kingdoms coming back together I will save them
+58:26 not JC third Witness if JC was that important this would say Jesus will save them he'll be all over
+58:33 there tonight because it's prophesied the Son of God will come no the firstborn according to Psalms 89
+58:42 firstborn is David and the tribe of Israel is also called the firstborn right so
+58:51 JC fall back you just duplicating you're just reflecting it's just a phantom
+58:58 hijack Phantom the credits that I will save them out of their Dwelling Places wherein they have
+59:05 sinned verse 23 get it back neither shall they defile themselves anymore with their Idols just like Hosea 3.
+59:15 you see how this is flowing preaching man don't give it to us where the water's flowing they just got their
+59:23 theology school Doctrine they try to poison us into Opening Our Hearts to JC
+59:29 call on JC I will say that David's getting
+59:39 encompassed with enemies he prays to the Creator directly the Creator personally hears David personally saves Dave
+59:47 are you calling on some hijacked for most however everything I said most high over everything boss
+59:57 I will save them out of their Dwelling Places wherein they have sinned
+1:00:04 parlatry and will cleanse them so shall they be my people
+1:00:13 this is the first step you keep the call and I will be their power
+1:00:22 and my sermon David shall be king over there I can't make this stuff for my nug
+1:00:32 I'm not making no Doctrine now I'm reading surfing away and letting the water flow letting that ruach flow with the consSign in
+1:00:40 we've been doing this you know for a beautiful journey man so I just had to
+1:00:49 re-45 the purpose of this press that flows not so you get information about the magical mystical Preston
+1:00:57 the hijacked the hijacked love talking press the child they just don't like talking president to us they like talking press it down to each
+1:01:04 other in Harvard and yeah they don't want to talk about President John in the neighborhood but I was talking President John behind the wall
+1:01:13 we're talking President John in the community now we got the books man we got the library car
+1:01:20 and my servant David shall be king over there Hosea 3 and 5 says search for Hawaiian King David Jeremiah 30. serve
+1:01:29 the Creator and David your king whom I will raise up unto them and then you are now being able to come together as two
+1:01:37 sticks into one stick which is the tile which is the mark which is the sign which is the Covenant
+1:01:45 they want to put JC on the top no hi Jack you don't put Jake Jesus on this tab
+1:01:52 the tower represents the entire tribe coming together crucifixion of the entire tribe because of our idolatry
+1:02:02 our detestable things our transgressions we were crucified we were mold
+1:02:09 you know we were Massacre man on this land
+1:02:17 genocide to the extreme hatred to the extreme to this day policed by our adversaries
+1:02:26 but Hawaii said we're going to be saved out of our Dwelling Places our cities
+1:02:34 everywhere that we've still been in transgression transgression you know what I'm saying but we will be cleansed man
+1:02:42 Israel returns seeks the Creator right because to do that now you my people
+1:02:51 and I will be the power of my servant David shall be king over there
+1:02:57 and they all shall have one shepherd man
+1:03:06 this is a perfect time to introduce Jesus Muhammad all these religions
+1:03:15 we don't need religions we just need Hawaii and Hawaii will give us our one Shepherd which is the priest kind Khan
+1:03:24 David who is a forever God forever come whom I will raise up I will raise up
+1:03:34 you thinking Jesus was being raised up hell no David whom I will raise up Ezekiel 37
+1:03:43 verse 24 1 Shepherd Khan they shall walk in my ordinances observe
+1:03:50 my statues they shall ktc they shall dwell in the land just like Jeremiah 30.
+1:04:03 as soon as you returned Hawaii's bringing you to your land that he's promised you right your heritage is restored your
+1:04:11 priesthood is restored we shall dwell in the land that Hawaii
+1:04:18 has given unto Jacob the tribes of Israel I surround
+1:04:25 my servant were in your father's dwell and they shall dwell the red they and
+1:04:33 their bonds and their children and their children's children forever
+1:04:42 and David my servant right it's the Creator popping off it's Creator talking
+1:04:50 my sir is Who David who Psalms 89 89 is called the firstborn by
+1:04:58 cause you're talking about the frequency that's familiar with the credit you're talking about a melchizo deck flow and somehow I feel like the same
+1:05:07 elkizedek that visited Abraham it's the same energy of the ruach that David had that's what made him so familiar Sign in
+1:05:16 and beloved and established among the Creator forever and David my servant shall be
+1:05:23 their prince their Khan for ever David is forever kind
+1:05:33 moreover I will make a covenant of peace with them so this Covenant of Shalom comes with the prince the Khan that is
+1:05:41 forever the servant of Hawaii you don't get there without being in code and seeking the Creator first
+1:05:50 directly gotta seek the directly the Creator directly you gotta be encode directly with Hawaii
+1:05:59 then you get your Forever Prince or Khan then you get your Covenant of Peace then you get your land and dwelling securely
+1:06:08 and safely on your land once you're in that Covenant of shallow one you can have shalawang
+1:06:16 it shall be Everlasting Covenant that means it don't ever end they want their slavery to be forever you you're looking
+1:06:24 at crypto and going further into captivity Hawaii said nah my Covenant is forever you can get out of this captivity you
+1:06:33 don't have to go into the metaverse man you don't have to go into the metaverse you can go back into your Covenant of
+1:06:40 Shalom of Peace which is an Everlasting Covenant and get your land back and be established with real things
+1:06:49 yeah real minerals real gold real water I will establish them and multiply them
+1:06:57 and I will set my My Sanctuary in the midst of them forever
+1:07:04 my Dwelling Place also shall be over them and I will be their power and they shall be my people
+1:07:13 in the Nations all them hijacks go no I am a wild that sanctifies
+1:07:21 sanctifies the people man the tribe When My Sanctuary shall be in the midst
+1:07:28 of them forever repetition breaks the spell
+1:07:39 foreign
+1:07:55 [Music]
+1:08:10 [Music]
+1:08:12 Jeremiah 39 say what but they shall serve the Creator and David there
+1:08:22 witness number two whom I will raise up unto them
+1:08:26 [Music]
+1:08:32 witness number one for the children of Israel's house said solitary many days
+1:08:41 time's up my nuggets time to pop off Now's the Time you been without a car
+1:08:49 but you gonna return
+1:08:50 [Music]
+1:08:52 and when you do you ktc you seek the credit you keep the code you keep the ordinance as the statues
+1:08:59 you remember Hawaii you desire why and you get your one Shepherd Ezekiel 37
+1:09:06 one Shepherd you get your one Shepherd back that comes with the Covenant of
+1:09:13 Charlotte that comes with your land not a Muhammad not a JC no disrespect to all my [ __ ] doing what you do but this
+1:09:23 this is a sound and a vibration that they can't teach us
+1:09:29 we can't be in their doctrines man that's our captivity Israel never had a prophet outside of
+1:09:37 Israel and we're talking about a seat of David and JC can't be a seed to David if he's Sign in
+1:09:45 in Immaculate Conception car
+1:09:48 [Music]
+1:09:51 he's the son of God we ain't got to be seated Dave he's a Sonic he comes from the Virgin Mary he ain't got no Daddy right he can't be the seed of David but
+1:10:00 the prophecy is at the seat of David but they want to call him son of David but he's not the seed of David he's an
+1:10:07 Immaculate Conception body bag for the illusion seed of David the loins is important
+1:10:19 it's important it matters it matters the seed matters you plant your garden the seed matters
+1:10:28 we plant Israel the seed matters Khan three Witnesses
+1:10:36 we out of here man like I said we belly flip
+1:10:42 [Music]
+1:10:44 all right here we go we're talking supreme law of the land I just had to make sure we understand who got the supreme law
+1:10:53 and what's coming with it let's go Mount Ararat a snow cap inactive volcano in Eastern Turkey was mentioned in the KJV
+1:11:02 Bible as the legendary Mountain where the biblical Noah uh the ark landed all right so
+1:11:14 he gonna bring it right home to the Carolinas now we're talking car like the car Qatar
+1:11:21 and on the seventh day of the seventh month the Arcane arrest in the Mountains of Ararat
+1:11:28 now it's funny because they they love quoting the Bible but
+1:11:37 you know they don't really wanna keep the cold you know what I'm saying they don't want to serve the Creator
+1:11:44 only you know I mean they don't like talking King David they want to talk their profit right but then they want to go quote the Bible
+1:11:52 forked tongue man Mount Ararat is known as part of the pilot mountains
+1:11:59 ah in North Carolina all right let's get the drop as a throw-off because the amount of air
+1:12:08 ride in North Carolina fits the biblical description of the resting place of Noah's Ark way better than this counterpart in Eastern Turkey
+1:12:16 and that might go into again how the elevation of the lads here you know
+1:12:23 might be much higher than other places you know what I'm saying maybe the water already you know maybe these lands popped about
+1:12:32 the water like like they say you know what I'm saying in the uh Manny P hall books and whatnot not the cootie Mayo right so that's what
+1:12:41 make this land more ancient is that as the flood as the water succeeded you know subside it went down not all the
+1:12:49 land popped up at the same time these lands are on different elevations and the Americas are high up there so
+1:12:57 North Carolina these pilot mountains he's saying has a throw off
+1:13:04 they're calling it Pilot Mountain okay part of the pilot mountains let's look we gotta dig on it because the mountain
+1:13:13 Ararat in North Carolina fits fits the biblical description of the resting place of Noah's Ark way better
+1:13:20 than this counterpart to Eastern Turkey since the boat mentions the Mountains of Ararat and you can or you have several
+1:13:28 mountains in that area according to uh 1751 map
+1:13:35 from the Library of Congress plus when we factor in the area Ararat River Ararat Virginia and Ararat North Sign in
+1:13:44 Carolina well all of the said area place names suggest that the biblical Mount
+1:13:50 error was in North Carolina which means that the real ancient turkey you know the Moors call themselves the Turks
+1:13:59 right we we haven't been through this right so they claim to be the ancient Turks right okay
+1:14:07 was in the Carolina in car and ancient turkey just means black or melanated right so copper color
+1:14:17 Cod is a car black Cafe oh there they go the root word of Carl Islands car car car
+1:14:26 which means black and Turkish man I'm reading with y'all man we just don't been through this you know
+1:14:35 many times man so it's almost like we know it's coming in Arabic Nina refers to a small young
+1:14:43 palm tree it is a direct quranic name figuratively Lena means tender
+1:14:51 tenderness delicate yes Carolina or Carolina is of Turkish Islamic origin
+1:14:59 Ally which is no surprise to me since we have over 500 American cities and towns that are
+1:15:08 Arabic and orange now the root of the Arabic is coming out the ancient picked up paleo Hebrews so
+1:15:16 that's a way for them to kind of throw some you know sort of a smoke screen you know okay well there's an Arabic meaning where there's
+1:15:24 also a Hebrew meaning why not give both why not give the Arabic meaning and the ancient Hebrew meaning as well why stop at the air
+1:15:31 because if that's the most ancient pop off that's when we are reading about air proper right Arab Pretender air proper
+1:15:41 who spoke this Arabic first right let's remember that
+1:15:49 and the Jewish encyclopedia and we're digging on air proper jock
+1:15:55 time flow come on man come on man
+1:16:07 all right we're talking jog time Sunny evening you know you know I'm sorry I'm just barely flapping with some links man that's relative and relevant
+1:16:16 dr's descendants right so why stop at the Arabic unless unless you want us to dig deeper right so that's
+1:16:24 cool that's cool because hey I I got time we're gonna get back on this coffin Drive how this connects to Alexander the Great
+1:16:33 you know what I'm saying and how it connects to the Asia right here which is America
+1:16:42 Asia proper right so Jack Todd and Arabic literature Bears the name Qatar right so we read about
+1:16:50 President John Clark the Katan also connecting with his joktan or Yucatan like the Mexico meshika flow jockton is
+1:16:59 described as the ancestor of several South Arabian tribes now pay attention because they want to talk Arabic to us
+1:17:08 right right the mowers want to talk Arabic to us right without us I mean I guess you force us to go deeper because you're gonna have
+1:17:16 to address this job time situation situation talking Eber right and you want to say
+1:17:23 you Hebrew or Hebrew so you got to respect Eber lightweight respective
+1:17:30 and I think we haven't been a figure for ether a lot man say it with me either lock body bag for the illusion you gotta
+1:17:39 respect Eber because you're always claiming to be the same as the Hebrew right so you respect Eber and the younger son of Eber
+1:17:49 is Jakarta who is the progenitor of 13 Arabic tribes
+1:17:57 now are these Muslims man are these Islam are these sons of evil Sign in
+1:18:08 Shiba over avilia yeah the younger
+1:18:17 he who humbles himself we got to be humble about this the place of settlement of doctor's
+1:18:25 descendant is given us from Mexico and Yucatan like Choctaw
+1:18:35 let's go in accordance with this statement Arab genealogist hold Katan to be the first
+1:18:43 king of Yemen so yeah is the first king of Yemen right before they go into the Islam flow it's
+1:18:51 Choctaw not Islam son of evil okay before you
+1:18:58 Islam us and make us think Arabic means Islam the Arab had nothing to do with Islam
+1:19:06 this is when you make a Extinction between Arab proper and Arab Pretender
+1:19:16 and we don't have to make it we're getting it in the Jewish encyclopedia right so his son's successor yah rule the first
+1:19:23 person who spoke in man so that when you talk Arabic to us and trying to make us feel like you're
+1:19:30 talking about a tribe outside of the Hebrew Eber
+1:19:40 was the first person to speak Arabic man which means as a Hebrew son of Eber
+1:19:47 Hebrew Hebrew has a Hebrew you see the connection between the Hebrew and the Arabic and what came first
+1:19:56 this is a body bag for the illusion if the Hebrew came first and you can't just give us the Arabic meaning of things
+1:20:03 because the Arabic meaning ain't the original meaning cause yarub the grandson of evil was the first to speak Arabic
+1:20:11 but this is but the legendary form of the tradition that Jack Todd or Katan was the progenitor of the Southern Arabs
+1:20:20 now who's the southern Arabs the Arab proper
+1:20:27 proper books so by the time you Arabic us today Moors
+1:20:36 the ishmaelite Arabs were originally of non-arab stock
+1:20:39 [Music]
+1:20:43 Third Man hand rub right body bag for the illusion to be of Arab stock you're of a rabbi
+1:20:51 star because the Arab is a rabbi yeah a lawgiver what law Exodus 20 God is in cold the
+1:20:59 Commandments of the creator you got to represent the Commandments of Hawaii to be a true era we can't be a
+1:21:07 pretender man you can't be pretending to be a rabbi
+1:21:14 you're out of code so if you're out of our cold then you would be considered a heathen right
+1:21:21 Heathen a gentile not because you are by Blood a moabite
+1:21:28 but because you are out of code and you are worshiping idols and that makes you an error Pretender
+1:21:37 but the true Arab language comes right from the Eva rule son of Eber jockton yarub flow
+1:21:48 comes from Arab problem so there is an Arabic that's proper
+1:21:57 right and that area proper connects to the Eber flow
+1:22:05 and the Eber is the Hebrew in the beginning of 13 Arabic drives doesn't mean 13 Muslim tribes or Islamic
+1:22:13 tribes it means Arab properties people that are law givers it means he's the progenitor of 13 a rabbi
+1:22:22 a rabbi a rabbi they put the C at the end right but you have a rabbi
+1:22:30 that these 13 a rabbi tribes are law keeping code keeping law giving tribes
+1:22:42 nothing to do with Islam nothing to do with Muslim everything to do with the code of Hawaii Sign in
+1:22:49 everything to do with the Eber rule the cover the keeper okay
+1:22:56 that is a error problem but these hijacks man
+1:23:07 hijacking our flow hiding in the tents of a rabbi
+1:23:14 are but pretending to be a rabbi they adopt Arab Customs
+1:23:22 they enter married with genuine Arabs the house of Judah the house of Israel
+1:23:28 they had to marry in to try to get their land to get you know land rights to get
+1:23:36 to be genuine
+1:23:37 [Music]
+1:23:39 a rabbi but they ain't nothing but the mustard right
+1:23:45 being therefore called musterad most Iran another son of Catan who was called your
+1:23:53 home immigrated to Northwest Arabian found in the Kingdom of ajaz this tradition was properly invented a ladder
+1:24:02 at a Latter Day in order to establish a close relationship between the northern and southern a rabbis because it is
+1:24:09 added that Ishmael married a woman of the tribe of girl and became a member so Ishmael
+1:24:16 is also intermarrying with hey genuine Arabs
+1:24:24 to try to get the proper because without without the women that they're taking from our tribe without
+1:24:30 our Queens without marrying into our Queens
+1:24:36 hijacking our Queens raping our Queens their line would be pretending their
+1:24:44 Heritage would be pretending they they use the women to form the matriarchies so that they can have some proper
+1:24:51 genuine a rabbi blah blah so they to this day the Jewish go
+1:24:59 through the mother to prove you're a Jew because they need genuine a rabbi connection
+1:25:07 will happen to the Sea they skipped that over because we're being hijacked we're being invaded
+1:25:15 we're being killed off right there's a new you know now to be an American
+1:25:23 they can just be born here right they could just take the title it's the same thing they just taking the title oh we're gonna take the women through the
+1:25:30 women we'll have the time we're going to circumvent the seed to this day they want to circumvent the sea act like we
+1:25:38 washed up act like we don't exist like we just been intercepted and hijacked out come on man we've been fighting the
+1:25:46 whole damn time we've been fighting the whole damn time talking air prop
+1:25:57 Yeah man so
+1:25:58 [Music]
+1:26:01 they want to talk Arabic when they talk these Lena flows and
+1:26:12 saying this quranic name that means oh Islamic name nah man we're talking Arab proper
+1:26:20 proper genuine proper talking Choctaw
+1:26:29 rub the first to speak Arab proper from Eber this is not Islamic or quranic
+1:26:38 stop the play play this is Katan this is the karakatai
+1:26:50 karakata delicate tenderness Sign in
+1:26:56 black tenderness man so they come to the conclusion oh we
+1:27:03 have over 500 cities man that are Arabic and origin or Arab
+1:27:12 we're talking Southern air air prop from the line of time
+1:27:21 to be a rabbi you gotta be from this Choctaw flow
+1:27:29 younger son of Eber and progenitor of 13. a rabbi law giving law keeping
+1:27:39 code keeping tribes to be a Arab you must be of the line the loins of
+1:27:47 jockton Qatar all right that's why his son yaaru
+1:27:53 is the first Naga speaking Arabic man we're talking Arab
+1:28:02 probables so don't tell us about these things in
+1:28:08 Arabic and origin when the origin of the Arab a rabbi is Choctaw
+1:28:18 Kata proper genuine
+1:28:26 I ain't talking musty Rhymes man okay I talking mustard man I'm talking to Moose
+1:28:34 nah I'm not talking Ishmael I ain't talking Moab I'm a respectfully
+1:28:40 talking Arab proper from the loins of Choctaw from the loins of evil very
+1:28:48 simple a wise not the author of confusion so the origin Arabic and origin must go
+1:28:56 back to Eber must go through Choctaw Ka there's also a mount error at next to Paradise California
+1:29:05 I think that so what are these eyes all right Paradise or put a rice or pottery
+1:29:13 the original Paris Paradise why do all ancient cultures but Rome
+1:29:21 haven't at lantis cosma cosmography according to John John Luis rodolf
+1:29:31 Aggies agazis renowned biologists geologists from Harvard America is the old world
+1:29:39 and he States let's follow what is John Louise State this renowned biologist this renowned geologist from Harvard
+1:29:48 what does he talk about I mean this would be an expert what does he say quote first born among continents
+1:29:58 didn't we just say America has a higher elevation manager now we got validation from
+1:30:04 Harvard let's go let's go let me get it bigger man this is great man
+1:30:15 first born among continents America has been falsely denominated the new world
+1:30:21 hers was the first dry land lifted out the water said the wall
+1:30:31 so you say in America popped about the water before Africa that's why that's why these pyramids are
+1:30:40 older I ain't caramel take the wheel and we out of here
+1:30:48 first dry land out the water first dry land lifted out the water hers
+1:30:55 was the first Shore Washed by the ocean that enveloped all earth besides and while Europe was represented only by
+1:31:04 Islands Rising here and there above the sea America Atlantis already stretched in an
+1:31:12 unbroken line of land from Nova Scotia to the Far West boss oh yeah we're talking Pacific now lemerion man
+1:31:21 California Moon so when you're looking for the Press that's why they stopped looking for
+1:31:29 President John when they found us here they found the old world they knew they was in the right spot first born among Sign the in continents America
+1:31:37 has been falsely denominated the new world when it's the old world hers was the first dry land
+1:31:46 lifted out the water hers was the first Shore Washed by the ocean
+1:31:52 that enveloped all the Earth so they just had some islands over there man
+1:32:00 but the elevation since it was higher when the water you know once you got the flat drop you see that water goes up water go down
+1:32:08 Hawaii opened up those windows man the firmament you got Waters popping off the Springs beneath can raise up the water level then you
+1:32:17 got lands disappearing or you can open up you know what I'm saying you know the great you know beneath and
+1:32:25 a lot of water to go inside and lower the water you know levels and you see lands popping up in America is first
+1:32:34 born so we're talking Israel first born we're
+1:32:41 talking David firstborn this is why coincides would press the job being right here in India
+1:32:48 Superior because we're talking first ball I pressed it first born
+1:32:56 he's on the continent that's first born and that's why they call it India Superior
+1:33:04 very simple fair use in your Caboose book man
+1:33:16 [Music]
+1:33:20 right so it's the only place in the whole world right the the known Earth
+1:33:27 that you see South America and what does it say Florida Mexico
+1:33:34 this is 15 48 my nugget gastaldi man
+1:33:41 India Superior right because America's first born
+1:33:48 and it's popping out the waters first man he's talking about unbroken access
+1:33:57 through Atlantis man you see it right here except they call it Greenland boss uh oh
+1:34:06 what's up with Grayling man not a lot of people really talk regularly man what's going on in Greenland man
+1:34:15 what's happening in green I think it's time you know to really start asking some questions around here
+1:34:24 terra fuego Tarzan Cafe which is China
+1:34:32 love China in case you didn't think Cathay was trying India
+1:34:38 India Superior Florida Mexico right so this is just more validation
+1:34:46 first born among the continents America is falsely denominated new world when it's the old world
+1:34:53 cup first try land lifted out the water first dry land lifted out the water
+1:35:03 on the whole earth at least this part of the earth play you know what I'm saying so how big was the flood
+1:35:12 you know these are the questions we ask first ball
+1:35:20 okay let's talk about more is where brown skin people of all faiths
+1:35:27 and custom matches Islam thank you okay so ammonites moabites Israelites all brown
+1:35:36 all more all face right that's why we got to make a distinction
+1:35:44 it's not just about being any more if you're of all faiths that means you're uh practicing idolatry Customs like
+1:35:54 throwing stones at merculus yeah yeah see that goes under the more category Sign in
+1:36:01 we're just talking Islam you know what I'm saying or Christianity you know or Buddhism whatever you do
+1:36:08 we talking about ktc keeping the code so we got to be more than just more right we gotta be
+1:36:16 the tribe of Jacob again right we got to be ashural again we got to be the tribe that was given the code
+1:36:27 that's going to return from captivity there's also two sets of mores the more
+1:36:34 spell with the double O are the Moors from Europe and Africa the more spelled with the AMU you are are the more is for
+1:36:43 move Atlantis aka lemaria the American you got to make up your mind folks
+1:36:50 because Atlantis and lemeria were two warring frequencies you got dragons
+1:36:58 you got snakes you got um alchemical Serpent and you got our
+1:37:07 chemical drag so move the Americas
+1:37:15 was it on a different frequency than what you're calling Atlantis and Atlas is just I was son of Poseidon
+1:37:24 imagine with the Zeus flow again right outside and wanted to claim this land and this is where Egypt's coming out of
+1:37:32 the sons the daughters of Poseidon hijacks the Zeus in them the family the Confederacy
+1:37:41 Atlantis was not supposed to be permanent the Creator destroyed Atlantis Leviathan was sent to destroy Atlantis yeah man
+1:37:51 Leviathan cracked that thing down oh boy let's tell the truth if we're talking more
+1:37:59 talking Moon oh yeah now we're talking action frequency now we're talking Pacific we're not talking about what's happening
+1:38:06 in the Atlantic with Atlantis that's two Warren frequencies even the Cities of Gold would tell you that
+1:38:13 keep in mind that you have the title more more
+1:38:17 [Music]
+1:38:19 in the word America but what about Amari
+1:38:27 Theodore Roose what about my kid that I want to talk about the Forbidden history has ever met they don't expect
+1:38:35 us to go further just like with the air proper right for example Amara tomorrow Inca
+1:38:44 so this is when they're you know doing their Duality to hoodies and thoughts you know I mean they want to do the word
+1:38:52 play so America got to be Al Morocco right it has nothing to do with
+1:39:01 Theodore Theodore's uh my care Mary got nothing to do with the the Hebrew families the davidic princes it got nothing to do
+1:39:09 with David and President John I got nothing to do with that right you got to do with a miracle of a spoosh yeah
+1:39:18 all these other things they teach us in hijack history oh
+1:39:23 [Music]
+1:39:24 well we know Khan in Hebrew means priests I don't know about Arabic
+1:39:30 the air proper Hebrew Khan means priest so they giving you the the hints or
+1:39:37 we're talking about the dragon the car the Amar rule the dragon right a maximum like Mexico
+1:39:49 let's go oh the whole world was named after Moshe
+1:39:55 the Mexican etymology is very powerful true science the Ouachita Moors are the oldest
+1:40:02 indigenous people on the planet stop it we're not on the planet first of all if you want to tell us the truth get us off a Sign in spinning ball second of all
+1:40:11 how you clean the Ouachita is the oldest tribe on the entire Earth plane that's a very bold statement it's very bold
+1:40:20 statement I was going to leave that alone because that's how bold of a statement that is you just gonna say that oh this tribe's
+1:40:28 the oldest on the whole planet does the Otis make you the most righteous I'll let you think about that
+1:40:36 it's older always better I'll let you think about that
+1:40:43 but you want to be the old days whether you encode or not then uh you know you have to come with
+1:40:50 some receipts man let's go man all right we're talking about Amari
+1:41:02 so the so-called blacks in America for the most part are the Berber more and the American land mass was also
+1:41:11 known as Alma Rock okay this is a recorded fact oh oh you mores in your facts I'll tell you
+1:41:20 man it's recorded now you know what else is recorded you know what else is recorded but foreign
+1:41:27 histories are recorded as well paid 70 of the PDF 62 of the book let's go I'm talking to
+1:41:37 Mary I'm talking to maruka ain't you talking that too
+1:41:44 we got to go back in history since they want to talk history right
+1:41:54 to realize this thing called kale lose is promisling
+1:42:01 to realize you know when we talk and lay loose we're talking the land
+1:42:07 [Music]
+1:42:09 of America let's get this bigger all right
+1:42:19 so when I talk to Marvel com Erica morica morica more and more more atlantically loose
+1:42:27 means promised line they admit this as the promised land they admit this is the old world but
+1:42:35 then they try to claim it with their Duality double talk Fork time they don't go further past Al Morocco C
+1:42:45 Al Morocco now we talking we're talking kaleo's artifacts in
+1:42:54 Arizona we're talking about Cibola Shambhala the kaleidos record speaker theodorus as
+1:43:03 the leader of many peoples who leave the Roman lands remind me which means pomegranate in Hebrew I don't know what
+1:43:11 it means in Arabic but in Hebrew Ramon r-i-m-o-n means pomegranate and
+1:43:19 then Joshua had to bring back the pomegranates to prove he's in the Promised Land so the Roman comes from remind meaning
+1:43:29 the pomegranate connected with the promised land boss they stole the title Roman to connect themselves to the promised
+1:43:37 land but we are the remnant we are the wrong we're we're the Remy you know I'm saying we're the rimmer we're the pomegranate nuggets that's why you had
+1:43:45 the pomegranates you know fastened to the fringes and on the garments they represented the pomegranate as proof
+1:43:53 that they're in the promised land kale lose we're talking Cali
+1:43:59 okay we're talking land of America right septomania except means seven now we're
+1:44:06 talking Seven Cities of Gold and they came to the promised land for far I had to find a goal right said he's a goal they're Sign in looking in the Andes
+1:44:15 they're looking at Utah they're looking in Mexico for the gold the Seven Cities decept who's the king of septomania that's the
+1:44:23 King of the Seven Cities that goes see the Moors ain't talking about the Seven Cities of God that's mythology now right they ain't
+1:44:32 talking to dragons that's mythology right they're not talking Indian Superior boss because now you're gonna have to connect it with the King except
+1:44:40 Manny and the kaleidos records speak of Theodore Roos now we're talking roofs right like rooster Don right
+1:44:49 as the leader of the many peoples who lead the Romani lands for kaleus
+1:44:57 775 A.D we're talking 775 A.D I don't know you
+1:45:08 know what timeline they are when they talk about being the oldest and this and this and that
+1:45:16 this recorded fact but they say you blacks are Barbers Barbara
+1:45:24 y'all remember the Hebrew word of the day because they want to speak Arabic but we talking Arab by proper Eber right Eber
+1:45:33 Babar uh Hebrew word today uh
+1:45:49 Hebrew word of the Earth
+1:46:02 [Music]
+1:46:08 spell it right Barber there we go
+1:46:17 oh yeah yeah okay Baba
+1:46:26 [Music]
+1:46:29 oh they got barber's shop that makes you think about the barber shop huh because then they're going to the bar
+1:46:37 bar or the beer time man stop playing man what's up I'm out here
+1:46:50 Swan that sounds familiar to y'all
+1:47:24 yeah they're really on that play play
+1:47:33 Hebrew word for swine straight up okay I gotta I gotta do all this to get
+1:47:41 the draft you see an ordinary Naga gonna give up they're not gonna keep on digging
+1:47:49 they're gonna see barbar and Barbershop and beard and Bubba they ain't gonna get to drop the Hebrew word of the day
+1:47:58 SWA Right Barber Barber
+1:48:05 why is that important you know look like I said we haven't I didn't know what I was going to talk about we just barely flopping enjoying some great links that
+1:48:14 we didn't kept up you know throughout the years man all right so we're talking barbars and swans that's the Hebrew word
+1:48:23 of the day Barber Barber
+1:48:31 so when they saved the Berber code word is Barber why is that important
+1:48:38 why is the Babar important just keep reading
+1:48:48 so we're talking 775 A.D you know we're in the timelines we don't know could be 1775 but let's go theodorus is none
+1:48:58 other than the Hebrew when they say Jewish I'ma help them out right the Hebrew Khan of the Seven Cities ago a
+1:49:06 Romani Hebrew stating southern France now we could be talking about just Canada or Canada Sign in
+1:49:14 he is the son of the first Hebrew Khan of septomania also called
+1:49:20 Theodore theoderic Thierry or a Mary right
+1:49:28 so before they give you a conclusion of Al Morocco as America or America America there's a person named amariken 775.
+1:49:39 this person is a Hebrew God it's the kind of the Seven Cities ago with not the lamb be named after this cup
+1:49:47 he is also called my kid which means the mark the sign the tile the Covenant
+1:49:54 told Jerusalem through toward the ruse or Ross Clan Ross let's go got Theodore Roose
+1:50:03 or also imattery a-m-e-r-y Nehemiah catif Namo amor benamo
+1:50:13 it's also known as Theodore reek king of Saxony and his name was Duke of bavari he and
+1:50:22 his brothers were great warrior David David princess now why isn't it the more
+1:50:30 the more is talking about these David princes when we talk about America why do they bring it to
+1:50:39 this you know uh um
+1:50:45 you know this uh Al Morocco this a moon rock like why we gotta go to
+1:50:54 a whole nother God a whole other power because to them they they can only move with permission
+1:51:01 of the Pharaoh I get it they're tapped that in tied into Egypt they're tied into thought they're tied into Atlantis
+1:51:08 right the Moors Gotta Love Atlantis the true cause gotta love the original
+1:51:16 the ancient love song
+1:51:17 [Music]
+1:51:18 those are the real dracons the real con the real dragons not the snakes
+1:51:26 not the cobras not the alchemical serpent not the sinusify like dog-headed not uh
+1:51:35 Anubis in them right not Thoth and I Moon Rock nah we ain't got to go to um
+1:51:41 ameroco all right but not it's very simple Hebrew word of the day SWA
+1:51:49 or bar Barber Barber Barber barber shop
+1:51:56 for the barber the naga's in the barbershop are the Same by bars right right the Same by bars are the same swans
+1:52:05 why is this important because these David princesses and Thomas Charlemagne which means the great king
+1:52:14 on the death of his father my kid Theodore in about 765 A.D Nehemiah theodoric becomes the Western axelar
+1:52:23 these are the rulers during the Hebrew captivities Babylon and all that stuff we digging on leader of all the Hebrews
+1:52:30 of the revived Western ramani Empire there were two separate Roman Empires right
+1:52:39 which one was run by us which one was run by there it's 770 which was the phantom man which was the duplication which one's the the
+1:52:48 real thing the real reminding the real killing who's the real America Promised Land Camelot is King Arthur is King David
+1:52:57 Phantoms of duplications they created Arthurian Heritage and lineages as a farce as a
+1:53:05 falsehood to tie themselves into King Arthur to tie themselves into some type of antiquity they can't tie themselves
+1:53:12 into the seat of David not even JC because he's an Immaculate Conception stop the play
+1:53:19 775 A.D Nehemiah Theodore reconquered the American Empire a kalamus how to get
+1:53:28 his name is it amen ra is it Al Morocco we're talking kaleus Sign in
+1:53:35 calenus was ruled by surveillance or taxes taxes tall Tech tall taxes Sylvanas
+1:53:46 salima Khan so now we're talking Solomon when we talk America yeah we're talking King
+1:53:55 Solomon the Builder son of David the building the hereditary ruler of this former
+1:54:04 Jewish or Hebrew word Romani Colony Calais was founded in the first century
+1:54:10 BC by the axillar Babylonian because he's in Babylonian
+1:54:16 captivity which is a very general type of way of describing
+1:54:24 this type of captivity because it seems to be stretching for damn they're over a thousand years
+1:54:32 known as Sylvanas oh God so Venus oh God is the founder of kalalos and Sylvanas totax is coming
+1:54:42 in the lineage of oh God right now who's all gone
+1:54:48 who's Bravo are we talking King David
+1:54:55 [Music]
+1:54:57 the first ruler of kaleidos the Promised Land we're talking about shape flow
+1:55:06 talking the same thing it's David Moses man what's the old God have to do with the
+1:55:13 ogam script what is this so Venus got to do with Solomon the Builder and who's the Bravo
+1:55:21 Solomon II Babylonian acts like Nazi of Maura ruler of Sumer Sumer said in Britain parentheses over talking America
+1:55:30 Sumer a great Romani Hebrew ruler Soldier
+1:55:36 ancestor of the Swan nights so when I talk Hebrew
+1:55:45 when I talk Hebrew word of the day and I say Baba and they say Barbershop and I say these [ __ ] in the barbershop
+1:55:54 are you they're also known as the swan Knights but you didn't know that the Hebrew word
+1:56:01 of the day Swan is Barbara unless you've been you know surfing wave or press the John investigation
+1:56:09 but they're not going to tell us that on their websites they're just gonna say uh the so-called blacks in America
+1:56:17 [Music]
+1:56:18 are mainly the barbar uh Barber mobile remember the more they just said are brown scampi
+1:56:26 so let's decipher to Hootie talked brown skin copper color nagas in America are
+1:56:34 for the most part Barbers right swan
+1:56:43 Swan nights ping pow also known as barbar
+1:56:52 Cuts in
+1:56:55 [Music]
+1:56:58 to The Barbers more than the barber shop the barber is the night the prester is a Knighthood the function
+1:57:06 protecting the secrets of kale loose King Arthur and Camelot in the round table look how this
+1:57:15 look how this original is being duplicated into this King Arthur fake ass story right so
+1:57:22 these Swan nights and they're gonna call us they're going to call us Bourbons right America so-called blacks mostly your
+1:57:31 barbers and this land was once known as America okay so let's kill
+1:57:38 you know these lies and clarify this for these double talking Fork tongue the
+1:57:45 Hootie talking [ __ ] man because this is this is [ __ ] dumb at this point cause you're not doing this for the real Sign in
+1:57:52 nagas man this is this is not for us man this is Blacktop you the blacks you're
+1:57:59 not so-called black you black you black because you ain't giving us the trip and this don't go out to all my [ __ ]
+1:58:07 that fall under these batters of Moors and this and that some of y'all just doing something that feels good to y'all
+1:58:15 cause you got the information you got some Sciences you think you got some histories until you Recon the Press of John investigation you realize you don't
+1:58:23 know [ __ ] you don't know [ __ ] about America you don't know [ __ ] about these Maps you don't know nothing about the
+1:58:31 barbars who you thought the swans were who did y'all think the swans were
+1:58:39 why didn't y'all tell us we were knights in America it's got nothing to do with Islam that's why got nothing to do with Islam
+1:58:48 would you call us the barber Moore's the brown skin swans right yeah you call us the
+1:58:56 because the brown skin Swan nights Barbara
+1:59:05 we're talking salima had a fleet of trading vessels right
+1:59:12 Solomon has a fleet of vessels that are ships of salima
+1:59:24 or Swan Boats yep I'm still talking the American Empire
+1:59:31 [Music]
+1:59:33 still talking America did you know that in America in America in America
+1:59:42 and India Superior you got oppressed
+1:59:48 [Music]
+1:59:58 [Music]
+2:00:04 the calm of septamania Seven Cities of Gold Indian Superior
+2:00:12 Cafe China Florida Mexico they want to call it Morocco
+2:00:21 they want to say you're a Berber Hebrew word of the day
+2:00:28 we ain't talking era we're talking Arab proper
+2:00:33 [Music]
+2:00:40 we're talking American Empire talking about the ruler of Sumer yeah
+2:00:49 Sumer Samaria talking Swan nights
+2:00:57 the ships of Solomon of Solomon the Swan Boats that carry the swan
+2:01:04 Knights the barber right not the Berber the Baba
+2:01:12 the ships are shaped like the swan with the cells like the wings of a beautiful
+2:01:21 gliding White Swan imagine the Majesty of these ships of Solomon shaped like beautiful gliding white swans carrying
+2:01:30 Swan copper color copper color Swan nights that they want to simplify as being the
+2:01:39 Berber moons these barbers
+2:01:49 are Baba Swan nights
+2:01:56 Swan nights and Swan Boats Swan nights and Swan Boats the ships are shaped like swans with the cells like
+2:02:05 the wings of a beautiful gliding white swan after after the defeat of surveillance or taxes the members of the Royal Family
+2:02:14 we're talking Royal nagas sent back to Europe where they were under the protection of Nehemiah Sign in
+2:02:22 Theodore Roose and his family because in Asia there in Asia there Asia
+2:02:29 here we had the David axolocks papa no this was a David on David battle popping off this is in Israelite on Israel war
+2:02:38 popping off in the 700s because they didn't annihilate the members of the royal family they
+2:02:46 were under protection they just had to come up off the land
+2:02:54 after the days of Solomon the kingdom is divided just like the scriptures say we're talking Solomon the Builder
+2:03:03 the Kingdom's divided there's a David on David War is reclaimed by my kid who's also known as a Mattery which is where you're
+2:03:11 getting America then it talks about the ogres and Dane
+2:03:22 and tawatha and then another version of this that they left out says were the all Mech heads are found
+2:03:30 talking about the same told Texans you know I'm saying so now they put the almec flow to
+2:03:38 then you trace this same line into Mexico and this is why the Jews can't claim
+2:03:46 this leaves because they gotta claim to be the tall tax now they got a claim of if traveled into Mexico
+2:03:53 they gotta claim to be Israel the third no these are copper color nuggets man this is Negroes so-called
+2:04:02 African-Americans man Israel III went South to the total Tech lands of Mexico and his grandson makir amarik also known
+2:04:11 as Mexico to the totex madrigue and the Welsh genealogies was the grandfather of type of zine who
+2:04:19 was also called Israel the seventh or Eid wall so we tracing it from Savannah so Texas
+2:04:26 oh God the swan nights into Israel the third into Israel the seventh the priest
+2:04:33 of quetzalcoatu which is Joshua man who left Cholula you know what your
+2:04:41 loser chalula is a real special place right here in America right who left Cholula for Rhoda
+2:04:48 the kingdom of Rhoda or red is right there in the four corners now called Rhode Island over there in
+2:04:55 the east coast but it's originated like Maine was manane was right there in the four corners
+2:05:04 Arizona New Mexico same as the kingdom of Rhoda and the 1000 A.D now we're
+2:05:11 talking about the toe text papa no they knocked it and then popping over talking about the Anasazi migration love to the
+2:05:19 haka he rejoined the remnant of the road Dodge who left East who led East and
+2:05:26 then back to Europe and some of the Latin Jewish or these Hebrew rodons in Latin America
+2:05:34 settled in Northwestern Spain now you got the Jews being expelled from Spain right 400 years after that but not
+2:05:43 the Moors the Jews or the Hebrews they they didn't expel their own people
+2:05:51 they expelled the Hebrews under the title more it's just like they putting us under the same titles see how this
+2:05:59 is being duplicated in these fake genealogies like King Arthur
+2:06:05 [Music]
+2:06:07 just settled in Western Spain whereas trained Warriors they were welcome to fight listen up manager
+2:06:15 they were welcome to fight to preserve the freedom of Northwestern Spain from the Muslims that's why that that's why
+2:06:23 Islam don't talk about us that's why Islam these mores ain't talking about America
+2:06:35 we talking America it's saying America's El Morocco come on uh amen ra right
+2:06:44 America is a man is my kid who's also is called Sign in
+2:06:51 America's named after Mexico of the tall tanks grandfather of Israel the seventh who is the priest
+2:07:01 of Quito or Joshua who left chalula for Rhoda this is the
+2:07:08 lineage of America
+2:07:14 [Music]
+2:07:15 his grandfather and married grandfather is Israel the Third
+2:07:21 cause his grandson my care and Marie or Mexico
+2:07:31 was the grandfather of Israel the seventh who became the priest of Joshua
+2:07:38 or quinceaque yeah they fighting to preserve
+2:07:47 the freedom of these Hebrews in Babylonian captivity from the Muslims
+2:07:54 that's why the Muslims don't talk about us these nagas
+2:08:01 the lineage of amarik or America they don't want to talk about this they want
+2:08:07 to just say hey you non-researching uh black man hey you so-called blacks
+2:08:14 are for the most part you so-called blacks are for the most part uh Berber moves we got a research
+2:08:21 Hebrew word of the day Barbara Swan we got to get the Forbidden history of America connected by bar to the SWAT night
+2:08:30 and connect the Moors to you know any generic term meaning great because I want more I want to be
+2:08:38 great I want more popcorn popping off about this popcorn man I want more I want I want gray but to be
+2:08:46 great you got to be a rap right to break it's like you still the great title more
+2:08:53 to be great you got to be an air proper you can't be pretending
+2:09:02 you got to be cold Keepers you got to be you're going to be Yucatan right you
+2:09:09 talk Mexico you talking Yucatan you talking Choctaw you gotta be Hebrew
+2:09:16 you can't be playing with us You Gotta Be You Gotta Be genuine Arab
+2:09:23 you can't be musty raps nah man can't be of non-a-rabbi stock you can't
+2:09:32 be pretending you got to be Private Ryan you got to be proper
+2:09:39 for the most part blacks in America are bird Moors the American land mass was once known as Al Morocco and that's a
+2:09:47 recorded fact huh ping pow no stop to play play
+2:09:54 I call hijack cause I'm Morocco America is not coming from Al Morocco you're stemming all your flow from
+2:10:03 davidic priest Kings you're getting your flow from the car I know you want this to be Africa boss
+2:10:13 because it's an untold story you know hush hush about the Moors that's like a big secret truth is that the Moors weren't are the
+2:10:22 aboriginals the indigenous inhabitants of North Central South now you speak in general uh Blackness or brownness or copperness
+2:10:31 but we're talking tribal you can't put us in these black holes we're not talking trying you talking tribe you're
+2:10:38 just not outwardly talking tribe unless we dig and all over Drew Ali and we realize you talking moabites amorites
+2:10:45 Canaanites hitting you ain't talking to Israel you ain't talking the tribe of Joshua you calling Joshua the Joshua the
+2:10:53 robber you're saying he's robbing the lands from you you're saying the most highest taken land from you Sign in
+2:10:59 or we were re-establishing our Terrain our inheritance our heritage
+2:11:08 now you're you're following the gods of Atlantis you're not following the Creator but yeah you know
+2:11:15 if they say you from Africa is because on their Maps North and South America are northwest
+2:11:23 Africa and Southwest Africa or like they keep saying a maxim or Mexico or Messi
+2:11:31 which means Moses there's a hijacking Moses right in your face boom with DMX
+2:11:39 [Music]
+2:11:42 and that's a recorded thing stop it man you want to talk mound builders man sure you do man
+2:11:51 hi Jackson
+2:11:53 [Music]
+2:12:01 Israel the third went South to the tauteed lands of Mexico you want to talk to Max
+2:12:12 want to talk about Maxim his grandson is America
+2:12:20 America is the grand son of Israel the Third America is named after the grandson of
+2:12:28 Israel the third who is the grandfather of the priest against a kawab Israel the seventh
+2:12:38 and that's why the Mormons claim kitsakowada
+2:12:44 as their Jesus but they just mean Joshua and that's the way they try to curve
+2:12:51 this Christ business to kawada talking Joshua
+2:12:58 let's go foreign you know Joshua's gonna be brought up because he's done so much to lead you
+2:13:05 back to the promised land we're just talking kaleos he had to fight all these hijacks had to fight all these Confederate tribes
+2:13:14 against Israel Joshua had to go head up with them all he had to stop the Sun from moving to
+2:13:23 finish a war to finish a battle he had to stop the waterfalls to let the tribe pass on dry land he had to stop the moon
+2:13:31 in her tracks you thought you heard this before man
+2:13:39 hear it again cause they ain't heard it yet they ain't heard it yet they duplicating
+2:13:46 condyle we until this hijack King Arthur genealogies right
+2:14:00 [Music]
+2:14:02 we had to preserve freedom from these moabite tribes and Canaanite tries
+2:14:11 and Abel right tribes Ishmael like tribes Edomite tribes
+2:14:18 that want to claim the promised land because they thought they had the birthright
+2:14:27 topaz song was called lane calvo or lancelin sound familiar King Arthur Lancelot
+2:14:37 Atlanta leg I can't make this up of Camelot no kale loose
+2:14:50 it all keeps going back to the David family right
+2:14:59 back to the prince made Doc and then with the Welsh flow Alabama
+2:15:05 Georgia huh come on
+2:15:12 so we get out that IJ real quick they want to claim it Al Morocco
+2:15:23 we are claiming a Marik it's not it's not a stretch to put the a Sign in
+2:15:31 at the end right it's not crazy Barbara swan
+2:15:39 Swan night my kid or I'm madari
+2:15:47 Q huh
+2:15:52 [Music]
+2:15:56 I mean sometimes you just gotta go a little further
+2:16:05 to claim what's ours funny we talking that more man gets a
+2:16:14 koala drop as we make our Dismount again you know this is just a great belly flap session with some tabs we add up you know we got
+2:16:24 through a few you see why we don't press the 118 because all it tags is a few for us to pop off all this time but
+2:16:33 we gotta keep reinforcing our foundation the more we build the more we reinforce the foundation we don't just talk about something so completely
+2:16:40 different and press the 118 then what we've been you know building on you know I'm saying like we always keep
+2:16:49 an open Bridge you know what I'm saying for the brand new wave surfer the cross you know I mean
+2:16:56 so that they can belly flop so hey look out for a brand new series called Mormons digging deeper man
+2:17:04 these are the type of things we're talking about when we talk indigenous truth indigenous nag Express to John the India Superior clay loose
+2:17:12 first reference to dark skin as a curse and mark from God and later day Latter Day Saint writings
+2:17:21 can be found in the Book of Mormon published 1830. it refers to a group of
+2:17:27 people called the laminites hmm
+2:17:36 and states that when they rebelled against Hawaii they were cursed with the skin of
+2:17:43 Blackness second Nephi chapter five verse 21.
+2:17:53 so this is where Elijah's came from Christianity and all this
+2:18:01 a lot it's a lot making my Dismount let me get some water man all right so
+2:18:10 we making a Dismount man but this is what this so-called curse your skin being occurred so that they can make this
+2:18:19 bright white Angelic race a thing now so now there's more brown skin more it's
+2:18:28 now a curse but it's interesting
+2:18:34 [Music]
+2:18:39 that these black people are at least in the Book of Mormon mentioned right by color it's not just
+2:18:46 Solomon in the script saying you know uh skin of uh you know
+2:18:54 my skin is black you know it's it's a try right a whole bunch of people call it laminites
+2:19:03 foreign
+2:19:05 [Music]
+2:19:15 but this Blackness has a curse you know and as it spread to Christianity and they taught they people and then racist
+2:19:22 minds of black people being cursed by God you know it had it has some roots in reality and it has
+2:19:31 a lot of bull crap right obviously uh we are the you know beautiful copper colored tribes
+2:19:40 you know the color of the the Earth the soil the red ready so that's not a curse we're protected by the sun we got Sign in
+2:19:48 melanin popping off crystallizing magnetizing but the curse
+2:19:56 they are kind of telling you in a very Shady dualistic way
+2:20:04 that these nagas are under some type of curse because they ain't listening right like Deuteronomy 28.
+2:20:13 because they're rebelling against the Creator based on our idolatry now that's true
+2:20:21 there's Tiding it into the skin of Blackness because the people of the book at the center of it all are so-called
+2:20:29 black people but to tie in their whiteness and to make themselves and angels and pure
+2:20:39 they gotta act like they are the correction they are the new chosen ones
+2:20:46 because they're not cursed they don't have black skin but why does the sun curse you
+2:20:54 if you're not cursed by the Creator why can't you stand in the Sun
+2:21:05 so you're cursed by the sun because you're getting sunburned all the damn time and skin cancer and all this [ __ ]
+2:21:12 but your whiteness is a blessing I don't think they really believe that in 2023 a
+2:21:20 lot of them want some of this melanin right melon is 400 a gram right melatonin melanin melanin and they want
+2:21:27 the Blackness now right they they want the curse now right so it's a very Fork time do Duality type of flow but you see
+2:21:37 the source of a lot of their their wing wam you know just popping off in real time we'll leave it like this man
+2:21:46 [Music]
+2:21:47 in the investigation we're talking Moshe
+2:21:52 [Music]
+2:21:55 let me talk Moses and David you know we'll do it like this go back in the Book of Joshua just pull up the
+2:22:02 link below another oldie but goodie for the try try that's been surfing away
+2:22:12 we'll pick it up over here
+2:22:16 [Music]
+2:22:17 oh yeah oh yeah chapter 76.
+2:22:27 for this man
+2:22:35 [Music]
+2:22:38 Moses the son of amram was still King in the land of cush in
+2:22:45 those days so
+2:22:56 if you ain't got this before Moses is not just oh let my people go Prince of Egypt you
+2:23:05 know Moses was the king of kush man
+2:23:13 so when I make it when I make a King David comparison I'm not coming out of left feel no you know I mean we're talking about two kings
+2:23:22 two kings that are both going against Giants all right they got the giant flow going on they got a priest and King flow going
+2:23:30 on they got magic scepters staffs you know just press the job really seems to be
+2:23:37 combining and putting the story back together again even the timelines back together again the more we do that this motion
+2:23:47 flow really starts to merge with this that way flow now whether we're talking tries or Levi Sign in
+2:23:54 we're talking tribes of Judah we know we're talking Israel you know what I'm saying and you know this or that either way we know
+2:24:03 we got one Shepherd and we know the SEPTA never departs from you die who die I will die from
+2:24:10 Judas so you know we know that in these end days as these Khan's tribe up
+2:24:19 that we all become this Priestly Vibe we got the code you know in us you know what I'm saying so
+2:24:26 let's go man it's pretty amazing Moses king of kush
+2:24:37 praise k Moses was still king of kush in those
+2:24:47 days and he prospered in his kingdom so he's the king of kush not Israel right now he's the king of kush I just need
+2:24:55 you to book a gesture right your Charlie took this out the original
+2:25:03 you know I'm saying biblios right the original books they they took it out right so you gotta say why
+2:25:12 it brings the king vibe to Moses and then they distorted the King David Vibe because you don't really get the
+2:25:20 priest vibe unless you really Recon depress the flow and you realize you know he was an anointed king right it's
+2:25:29 different than King Saul he was anointed personally by a while King Saul was you know still raised up
+2:25:38 and was given special powers and you know a close connection with the Creator for sure but Hawaii knew that wasn't the
+2:25:46 permanent one Shepherd David came he was anointed by the holy old holy oil of a while
+2:25:54 to be the priest came to be kind forever David Came Forever Ezekiel 37 Ezekiel 34
+2:26:02 uh Jeremiah 30 whom I will raise up unto them Isaiah 3 search for a y and Khan
+2:26:08 David your king man so we had to connect all these Witnesses in the script and
+2:26:16 outside digging on the Genghis Khan press the John King David Invasion taking on his kale loose flow
+2:26:24 Solomon Solomon the Builder Sylvanas to Texas oh God flow Barbara flow Swan night flow
+2:26:33 and see how it merges with this Moses story right so he's the king of kush got you
+2:26:42 and all the children of kush love most remember man he conducted the government of the children of kush and Justice and
+2:26:50 righteousness and integrity so they all loved them all the children of course love Moses just like the
+2:26:58 children of Israel right but before he popped off with the children of Israel he was popping off a kush for 40 years
+2:27:10 Danny was thrown in the dungeon for 10 years by his father-in-law or Jethro according to the book of jasher
+2:27:18 who thought he was lying about being the king of cooks and thought he didn't get an honorable discharge because he didn't want to have babies with the kushai
+2:27:27 woman because I was against his flow she was mad at him she said man he ain't even trying to have babies with us he ain't no real son of kush so they said
+2:27:35 all right man look we got to listen to her um but we're gonna give you an honorable discharge to give him a bunch of gifts
+2:27:42 he goes now you pick up in the Moses story helping out the poor and all that
+2:27:49 Daughters of right well but after he had a talk with uh you know right well Moses uh well
+2:27:58 threw him in the dungeon he threw him in a dungeon for 10 years and the only person checking for the
+2:28:04 Hebrew man was the poor didn't matter you know saying what
+2:28:12 you know if she was this a daughter of Judah you know I mean why did Hawaii send support you know why Sign in
+2:28:19 didn't Hawaii sing a daughter of Ephraim to take care of Moses you know what I'm saying support was very
+2:28:28 very special she was the only one checking for
+2:28:35 emotion right so she feeds him these 10 years secretly in the dungeon she had his back for 10 years
+2:28:43 he gets out because she tells her dad hey you might want to check on this Hebrew very well said hey if he's alive
+2:28:52 fine you can let him out and she knew he'll be alive because she was taking care of him you know I mean he lets him out
+2:29:00 Moses gets out pops off and goes and free Israel and goes to say Let My
+2:29:07 People Go but he goes to the Pharaoh right so that's after being king of kush for 40 years
+2:29:14 that's after being in a dungeon with only zapore checking on him for 10 years and he still goes and frees and saves
+2:29:24 the tribe of Israel man by that time he's in his 70s 60s 70s
+2:29:35 we're talking praise King talking Pastor John priest king so we talk press to John we're talking
+2:29:42 priest king Moses priest king Joshua priest King David we're talking to priests Queens you know like support
+2:29:51 we're talking priest Kings like Miriam anahana Lady Hannah man we're talking
+2:30:00 priest case man like lady Lily priest Queens like lady Lilith man we're gonna get back on our Lilith flow
+2:30:08 man we talking about Deborah you know prophetess man so we're talking
+2:30:15 the Royals the Royal House the Queens the king coming together in the priests to keeping a call
+2:30:24 that's the press to flow it's not just a one-sided investigation we're talking Quinn Khalifa we're
+2:30:30 talking Lady Shiva Bathsheba is daughter of the seven daughter of the
+2:30:40 Seven Cities ago daughter of the oath Sheba ishimbala Shambhala is Ebola
+2:30:47 spelled on the maps with a c i b o l a symbol
+2:30:55 sometimes with a V's Civ IL
+2:31:01 or cev sometimes you know but it's still Sheba
+2:31:10 [Music]
+2:31:13 so the children of kush love Moses all the years that he reigned over them and all the inhabitants of the land of kush greatly feared them why because he's rocking with
+2:31:21 the Creator but they're talking about respect man verse 3 chapter 76 book of jasher
+2:31:28 I was sure and in the 40th year of the reign of Moses over Kush the what
+2:31:36 40th year right Moses was sitting on the Royal Throne
+2:31:43 while Queen adenai was before him and all the nobles were sitting around him and the queen Adonai now that's who they were
+2:31:51 had um arranged as his wife of kush but he didn't want to have no babies with her because she was a good shot woman
+2:31:58 right so and plus well actually this is right before he made support you know so you know he
+2:32:06 he's waiting on his coin right and all the nobles were sitting around Queen Adonis said before the king and Princess what is this thing with you the
+2:32:15 children of kush have done for such a long time surely you know that for 40 years this man has reigned over Kush he
+2:32:22 has not approached me so she's just mad that she wasn't getting her you know I mean so no babies
+2:32:30 you know what I mean no no lineage out of motion motion nor has he served the gods of the Sign in
+2:32:37 children of God so here's what this is all about he's not serving our gods
+2:32:47 he ain't approaching me and he ain't serving our God our power
+2:32:54 who's the good shot guys so he's King over kush for 40 years without serving any Kush side gods that
+2:33:02 Moses is the greatest of all time he's the king of kush for 40 years and didn't even have to bow down to their gods
+2:33:11 Queen didn't even approach her right now therefore here all you children of
+2:33:19 kush let this man know more Reign Over You he is not of our flesh so she's hating behold my son manakush
+2:33:30 is grown up he's let him Reign Over You Now her son was from the previous marriage she had to one of the kings of
+2:33:38 kush alright so they gave Moses another man's wife you know I'm saying who had uh died in battle and he was a great man
+2:33:47 of kush and that's why really Moses too didn't want to approach her he respected the former king of kush she didn't want to take his wife but that was day
+2:33:55 tradition you know I mean so she said let this man no more rain over you he's not of our flesh behold my son is growing up let him Reign Over You
+2:34:04 for it is better for you to serve the son of your lord than to serve a stranger so now she called Moses a strength a
+2:34:13 slave of the king of Egypt wow you know
+2:34:20 you know Moses left Egypt right now she calling him a slave of the king of Egypt
+2:34:28 the king of Egypt was like his bro right like you know his uh adopted dad right
+2:34:35 and all the people and Nobles of the children of kush heard The Words which Queen Adonai had spoken in there is and all the people were preparing the
+2:34:44 Ascension the Ascension until evening in the morning they rose up and made man of course son of
+2:34:52 kikiana's King over there so that's when Moses got the honorable discharge and all the children of kush would not
+2:35:00 dare to stretch forth their hand against Moshe for Hawaii was with Moses and the children of kush remembered the oath
+2:35:07 which they swore into Moshe therefore they did not harm then no harm
+2:35:14 to him but instead the children of kush gave many presents to Moses and sent him from them with great honor I told you he
+2:35:23 got an honorable discharge from being king of kush for 40 years
+2:35:30 so Moses went forth from the land of cushion went to find a home and ceased to Reign Over Kush
+2:35:37 and Moses was 66 years old when he went out the land of kush for the thing was from Hawaii
+2:35:46 so he was really training he was getting trained up as a king so you think he laughed from being King
+2:35:54 because and then he wasn't king of Israel I mean you know David is
+2:36:02 king of Israel but they don't no one wants to call Moses king of Israel because that's not a part of I was written in a story but he was the king
+2:36:10 of cook right and Israel did follow Moses out of Egypt
+2:36:18 so in the wilderness who would be the king who's the kid they might not
+2:36:26 be presenting it as he's anointed king but he's the one with in the burning bush getting the word from the Creator
+2:36:34 right he's the prophet right but you're not gonna call him the king
+2:36:43 but he would be the car man she Khan is Moses Khan mashikon Mexican Sign in
+2:36:52 it's messy like a maxim right Messi car is what I'm talking
+2:37:01 the heathens got Kings we have come that makes a little clear you talking about praise God
+2:37:08 you got Moses brother Aaron flowing you know who had the direct position
+2:37:15 responsibility you know of popping off this priesthood you know I'm saying just like to come say and his brother
+2:37:23 tends schawatawa who's known as the prophet
+2:37:31 you know Phantoms and duplications man so Moses was 66 years when he went out from the land of kush
+2:37:40 so if he was 66 years when he got the honorable discharge for the dismount and he was put in a dungeon for 10 years
+2:37:49 after he goes in to Midian you know pops off Seven Daughters well right
+2:37:58 draws water boom boom he's over there hauling that ready well
+2:38:05 hold up man this is first of all he's 66 years
+2:38:11 for the Dismount man he's 66 years old when he leaves Kush he's put in the dungeon for 10 years that makes him 76
+2:38:20 when he gets out to dungeon and starts popping off for the Creator to free Israel out there
+2:38:27 Egyptian captivity right but he ain't the king of Israel
+2:38:35 he's just the person that fall okay gotcha foreign just like David right one
+2:38:42 Shepherd hmm
+2:38:53 all right for the period had arrived when he had appointed in the days of old to bring forth Israel from the Affliction of the children of ham so
+2:39:02 Moses went to median beyond the supervised region of Egypt for he was afraid to return to Egypt on account of
+2:39:10 pharaoh and he went and sat at a well of water met him so here's a story that picks up in the Bible right the Seven Daughters are very well the Midian night
+2:39:18 went out to feed their father's flock they came to the well and Drew water
+2:39:27 to water their fathers fly and so the Shepherds of Minion came out and drove them away Moses rose up helped and
+2:39:35 wanted to flock and they came home to their father well and told him what Moses did and he said they said an Egyptian man
+2:39:43 has delivered us from the hands of the Shepherds he drew up water for us and water to flock and well said to his
+2:39:52 daughters where is he wherefore why you left the man it went well set for him fished and
+2:39:59 brought him home so first he treated him real good real honorable he ate bread with him they broke bread
+2:40:07 together Moses told him the whole story how he fled from Egypt how he reigned 40
+2:40:15 years over Kush he's telling him the whole Amazing Story and that they have to worry at taking the government from him and had sent him
+2:40:23 away in peace With Honor he's telling him man I got an honorable discharge but I ruled the
+2:40:31 kingdom with Justice dignity Integrity they kept it cold I didn't bow down to your gods
+2:40:38 and very well had heard the words of Moses and red will say within himself
+2:40:44 I will put this man into the prison now
+2:40:59 so Ray was listening to all this stuff and saying man I don't believe a word this man's saying I'm glad he saved my daughter but Sign in
+2:41:07 it sound like to me he must be concealing something
+2:41:14 [Music]
+2:41:16 I will put this man into the prison house whereby I shall conciliate the children
+2:41:24 of kush for he has fled from them so in Retro's eyes Moses is fleeing from
+2:41:31 Kush instead of getting an honorable discharge he's fleeing from the king of Kush right he don't believe that he's the actual
+2:41:40 king of kush and got an honorable discharge he said he must have fled
+2:41:48 and they put they took and put him into the prison house and Moses was in prison 10 years
+2:41:59 you thought it was play play 66 when he got out
+2:42:09 put in the dungeon 10 years
+2:42:17 and while Moses was in the prison I was the poor the daughter well took pity over him and supported him
+2:42:29 [Music]
+2:42:35 the Creator could have sent anybody his sense of poor to give Moses support and break bread with a man give him that
+2:42:43 water all the time not sometime
+2:42:54 she didn't forget you know I mean she was there all the time for my night
+2:43:04 so Moses must have I mean Hawaii must have some real Ahab for for the median nights especially since
+2:43:12 they were apart of this migration as well you know eventually well got in line in order
+2:43:20 with things and they all were playing together
+2:43:29 this mixed multitude they say abyssinia means mixed multitude right last time I
+2:43:36 checked
+2:43:47 Abyssinian old name for Ethiopia Arabic or Arab proper habasa come
+2:43:57 meaning what mixed mixture like the different races or tribes right it's a mixture of tribes
+2:44:06 it's a tribal mixture when you're having Abyssinian you have an emperor
+2:44:14 or car
+2:44:23 El Presto why the emperor de los
+2:44:32 abasinios abyssinia the mixed multitude just like Moses right
+2:44:40 who's leading the mixed multitude the 12 tribes of Israel the median
+2:44:49 nights cannites anybody else rocking with them who's leading the abyssinio who's the emperor door
+2:44:58 see the Moors don't big up pressure John that's the body bag that they're afraid of David they call them Dijon
+2:45:06 and the Quran he's the Dijon they call him Antichrist and Christianity they secretly put you against King David
+2:45:16 while claiming somebody else is the machine is the messiah supposed to take away your sins lead you
+2:45:25 to the promised land outside of Israel now we got one Shepherd forever bubbles
+2:45:33 we see Kawaii then we get on board with the water flowing with the scepter of King David
+2:45:42 the scepter of Judah that will never depart
+2:45:45 [Music]
+2:45:48 abyssinios different races different mixture Sign in
+2:45:55 of tribes does it mean we just make style it means those are the tribes of Israel and the
+2:46:04 tribes rocking with them during this you know restoration period this Promised Land
+2:46:13 you know restoring period that you are now getting your land back again out of bondage
+2:46:20 and again it's going to be a mix a mixed multitude it's not just going to be Israelites that get to rock with what
+2:46:28 the creator has to offer you know for the promised land forever you know those Gentiles that are also rocking in cold
+2:46:38 are gonna be serving the house as well right this mixed multitude
+2:46:48 must be in order there's an order to this multitude to this mixture you don't just have a multitude a
+2:46:58 mixture you know what I'm saying what I order
+2:47:07 when you talk Covenant of David
+2:47:12 [Music]
+2:47:15 the mercies of Hawaii forever to all generations I make known Thy Faithfulness with my mouth for I have
+2:47:22 said forever is Mercy built in the very heavens thou does establish your faithfulness I have made a covenant with
+2:47:31 my chosen I have sworn into David my servant another Witness
+2:47:39 JC don't have as many witnesses and it's not they got to make a whole new testament to make a whole new hero man whole new
+2:47:47 Romance but Hawaii has sworn into David my servant forever I will establish your
+2:47:56 sea sound like you got washed out don't sound like you no more it's not
+2:48:05 like we got a Remnant forever I will establish your seed
+2:48:15 that's why we're talking about seed
+2:48:24 and build up your throne to all generations I have found David
+2:48:34 with my holy oil I have anointed I have anointed him with my hand shall be
+2:48:41 established my arms shall strengthen them the enemy shall not exact from him none nor the
+2:48:49 sons of wickedness afflict him I will beat the pieces his adversaries before him and smite them that am you're an
+2:48:58 adversary of the president you on the wrong side
+2:49:04 a while gonna beat you to pieces Smite all the adversaries of the Preston
+2:49:12 all of them all up
+2:49:25 my faithfulness my Mercy shall be with him and through my name so his horn be exalted
+2:49:39 I would set his hand also on the sea that water his right hand on the rivers
+2:49:45 he shall call unto me you are my father my power and the rock of my salvation
+2:49:53 and I will appoint him first born
+2:50:01 firstborn land first born Bond King David
+2:50:08 the highest of the kings of the Earth
+2:50:20 you don't get no hide in the Preston the one appointed
+2:50:28 first born I'm not talking about I'm a rock I'm
+2:50:38 talking about I'm madariq talking about swine nights and barbares not berbers barbers Sign in
+2:50:46 Hebrew word of the day swan Baba
+2:50:59 first born Bond first born among the continents we're talking about Rick right America
+2:51:06 [Music]
+2:51:08 firstborn Bond first born first born
+2:51:16 first born they gotta line up firstborn continent got in line up with
+2:51:24 the firstborn Bond now we could talk about India Superior and now we can talk President John
+2:51:34 who is the first born by who is present time
+2:51:46 this has been the 118th installment of the presser John investigation
+2:51:52 hey in full effect right here only at 432 to drop radio
+2:52:00 and you know we'll keep it on YouTube at least to press the 120.
+2:52:04 and then look for us to pick it up and press the 121 right here at home at 432
+2:52:11 thedrop.com when we got the library flowing you know
+2:52:18 where the cons are popping off where x marks the Spy where the two cross sticks are coming back together the two sticks
+2:52:26 into one tribe one five and we are getting the home of drop
+2:52:34 Nation more secure for you so please be patient with us in the water for helping us reach our goals man enjoy World manager
+2:52:42 you know surfed away with all the radio shows popping off tribal music's popping off man we live right now man popping off to try with
+2:52:51 Music Man the water for keeping the lights on continuing to hit up our PayPal we appreciate you Manny
+2:53:01 supporting our fence in real time getting us to the 20K Mark we appreciate you for that we just home man we
+2:53:09 I'm back home surfing a wave and a myrique the American Kingdom connecting America with the makir which
+2:53:18 is the mark the sign not the AL Morocco
+2:53:26 we're talking America we're talking Amari my kid
+2:53:33 America dropping Road uh type of zine in Israel the seventh the kids
+2:53:41 the mix Co-op America of the tall tanks bringing us back to some famous some
+2:53:50 taxes genealogy never connects this Solomon the building
+2:54:03 ships of Solomon and Swan Boats and the swan nights the Babar akazine
+2:54:14 I ain't talking their Barbers but we are talking first born
+2:54:24 we ain't talking about Morocco but we are talking almarrique America
+2:54:33 's first born among the continents is very important we're talking old world and they're telling you that in Harvard Man
+2:54:40 in Harvard Man first born among the continents America
+2:54:47 has been falsely denominated the new world falsely called the new world falsely called the new world when it's
+2:54:54 the old ancient world because hers was the first dried land lifted out the water
+2:55:07 which makes it India Superior boss
+2:55:20 first born the highest of the kings of the Earth forever will keep my mercy and Sign in
+2:55:27 my Covenant shall stand fast with him his seed also will I make to endure for
+2:55:34 ever as his throne and his throne the scepter
+2:55:41 as the days of Heaven so you better keep my law
+2:55:48 because if you don't keep my law you don't walk in my ordinances you got to keep the cold this is the most important part if they profane my statutes and
+2:55:56 keep not my Commandments then I will visit their transgression with the rhyme you're gonna get your butt whooped you're gonna be in captivity you'll be
+2:56:06 the tail not the head their iniquity with Strokes but you know what man you know what man
+2:56:14 you know what I mean my Mercy my Mercy will I not break off from David
+2:56:26 nor will I be false to my faithfulness my Covenant will I not profane because I
+2:56:33 made a covenant without we that's why it's so important to search for the Creator and Khan David
+2:56:40 not JC because my Covenant is with David and I won't profane it nor alter that which
+2:56:49 has gone out of my lips once have I sworn my holiness
+2:56:55 surely I would not be false unto David
+2:57:08 and his seed shall endure forever
+2:57:37 foreign
+2:57:42 [Music]
+2:57:48 [Music]
+2:57:55 [Music]
+2:57:58 43 Verse 11 I even I I am Hawaii
+2:58:04 beside me there is no savior David can't save you you need the Creator to save you and to
+2:58:12 present you the one Shepherd forever and David needs to fly the righteous
+2:58:20 shoot the fly right to come together and being cold
+2:58:27 but they can't save you only who I could save you to bring you to the promised land
+2:58:33 [Music]
+2:58:36 because beside me beside the Creator there is no savior Christian
+2:58:54 foreign 11 verse 1 and there shall come forth a
+2:59:03 shoot out of this stock of Jesse oh another Witness
+2:59:12 because Jesse's the father of David another Witness how many is that six
+2:59:22 and a twig shall grow forth out of his roots and the spirit of the Creator shall rest upon him the spirit of wisdom and understanding the spirit of counsel
+2:59:30 and might the spirit of knowledge and the fearful wild in his Delight shall be in a fearful wild and ye shall not judge
+2:59:38 after the sight of his eyes neither decide after the hearing of his ears but with righteousness shall he judge the
+2:59:45 poor and decide with equity for the meek of the land and he shall Smite the land with the rod of his mouth
+2:59:56 and with the breath of his lips shall he slay the wicked and the righteousness shall be the
+3:00:03 girdle of his Lords the sea faithfulness the girl of the girdle of his Reigns Sign in
+3:00:20 Isaiah 14.
+3:00:23 [Music]
+3:00:25 and Hawaii would have compassion on Jake and will yet choose Israel so before you
+3:00:32 say that we in this religion we need to be for the moabite tribes nah man
+3:00:40 will yet choose Israel even in the Quran it let you know but why is not going to forget about Israel
+3:00:47 and set them in their own land and The Stranger
+3:00:53 the mixed multitude right abyssinia strangers shall be joined or joined himself with them
+3:01:02 and they shall cleave to the house of Jake
+3:01:09 this mixed multitude Abyssinian gonna have to follow the one Shepherd when they cleave and the people shall
+3:01:16 take them bring them to their place in the house of Israel shall possess their
+3:01:24 just like we were possessed just like our land was possessed we're going to possess our land and them who's them The
+3:01:33 Stranger who's the stranger anyone outside the house of Israel that wants to join
+3:01:40 themselves with Israel with the cold with a wise people of the promised land right
+3:01:49 anybody that wants to join in the Covenant of David of righteousness Psalms 89.
+3:01:56 first born right you want to join yourself into this wave you're a stranger
+3:02:04 [Music]
+3:02:05 you will be a servant in the land of Hawaii and that's a good thing because we all got
+3:02:12 to serve in the Kingdom of the creator that's not a bad negative slavery situation uh the hijacked turn it into
+3:02:21 Shadow slavery we have servants that are happy to be in the house of Israel
+3:02:29 because every Kingdom has servants right just like you serve your house at home you serve your house of Israel but
+3:02:38 there's order in The Strangers no matter how righteous you are you're not going to have no order over
+3:02:47 righteous Judah or righteous at Friday or righteous Manasseh that's their Birthright
+3:02:55 but your righteousness gets you into the house so that you can serve in your place
+3:03:04 cause we gotta bring you to your place you don't just get to take our birth right because you choose to keep to come
+3:03:14 you don't get annihilated because you choose to keep to come you don't get wiped out because you choose to keep the code you don't get our inheritance
+3:03:22 because you choose to keep it cold you get brought to your place and you serve in the house of Israel
+3:03:29 and that's a beautiful thing to serve in the promised land and not get annihilated because you got the heart that doesn't contain Covetous right
+3:03:38 you don't want the children of Israel's things you're not Covetous right you want the children of Israel to
+3:03:46 return Kai because you're not Covetous right and because you're not covetous and you my Naga
+3:03:55 can be a servant in the house you can serve Hawaii by serving the house and you won't be wiped out you
+3:04:04 won't be washed out that's your gift your gift is not the inheritance of Israel you don't take the place of righteous
+3:04:12 Judah because you chose to keep the code you chose up because you wanted to survive you chose up because you wanted
+3:04:20 salvation you don't choose up to take our things like your people been doing man that's Sign in
+3:04:27 hijacked City and that's what they're learning in these doctrines is that they can be spiritual Israel as Christians
+3:04:36 that we all washed out now and they can replace us even cold Keepers oh I keep the code so forget about the tribe of
+3:04:45 Judah no if you're outside the house of Judah and you keep the cold the people shall take them bring them to
+3:04:54 their place and the house of Israel shall possess them in the land of Hawa for servants
+3:05:03 and for handmaids and they shall take them captive whose captives they were and they shall rule
+3:05:11 over their oppressors
+3:05:13 [Music]
+3:05:17 it's about rulership being the head not to tell once we're back in code that's our natural place you don't get to have
+3:05:25 our place because you are a code keeper you keep the code so that you in your house are saved by Hawaii
+3:05:33 you don't take our things hijack if that's how you feel get in the back of the line because you ain't gonna make it your heart is too Covetous you ain't
+3:05:42 gonna make it if you want our things your heart is too confidence man you ain't gonna make this
+3:05:48 uh Voyage man get to the back and learn but if you want the tribes
+3:05:57 of Jacob to return you want these so-called Negroes that are not a part of these moabite Canaanite tribes don't
+3:06:04 worship their false guys false idols and only serve the Creator
+3:06:11 and because we ktc we are now remembering conda we for 90.
+3:06:21 if you want to choose up you don't choose up to take our inheritance you choose up to save yourself man because it's the right
+3:06:29 thing to do because you love Hawaii because you want to put most high over everything you should want to help us come back together not coming between us
+3:06:38 and fit in with us no you should just all you should only be about helping us come back together then
+3:06:46 show us that you ain't got no Covenant son you gotta prove this [ __ ] RJ you gotta prove it hi Jay you a stranger you gotta prove that you
+3:06:56 have a heart for Hawaii and that you want what Hawaii wants which is the restoration of the Kingdom of Israel
+3:07:04 and you should be pushing us to come back together not get in between us and say I'm more righteous than that brother over there that brother over there is the seed of
+3:07:12 Jacob you should be helping him be righteous not boast that you got more knowledge over him or her both that you got more
+3:07:21 code keeping in you no you don't you still cover this you still jealous of that Naga even when he sleep
+3:07:28 even when Jacob sleep they still jealous of us oh I keep my Sabbath but they don't
+3:07:36 when you cover this and they're not Covetous of you they know who they are
+3:07:44 help Jacob come back together and stop being jealous of Jacob help the house of Israel come back together stop being jealous of the House
+3:07:52 of Israel served of one power true most high over everything
+3:08:00 then you could be a stranger and serve in the house and that is your order
+3:08:10 that is your Birthright to serve our Birthright is to rule
+3:08:17 your Birthright is to serve and as we rule we serve Sign in
+3:08:24 cause that's our position is to rule by serving and serve by rulings
+3:08:32 to be asked a large to be caused that's our order but out of order we
+3:08:39 don't keep the code we become the town we become the servants and y'all rule
+3:08:44 over us but they shall take them captive whose captives they were
+3:08:53 yeah that's a big part of the story Preacher Man ain't talking about right and they shall rule over their
+3:09:02 oppressors wow
+3:09:06 [Music]
+3:09:09 who or who was President John at the water to the con Dynasty man we did it again
+3:09:17 onward and forward look out for the code Keeper Series we picking and writing right up you know I think we're on uh
+3:09:26 number five or six you know what I'm saying we're doing all nine codes you know we kind of going in
+3:09:33 kind of reverse order so to speak but you know we're going to end with putting no power before power so you already know that part nine you know is really
+3:09:42 part one right we just belly flopping and getting it you know as we you know feel we need to hear it you know
+3:09:51 um in this timely fashion right now you know we started with adulterers we went to vanity talked about Covetous and
+3:10:00 false witnessing we talked about murder mortar I say murder sure got the more in it
+3:10:07 mortar you can't spell murder without the more because it's been a more and more war and the cons that look like us like
+3:10:16 Preston or at war with other cars that look like us and we are unrivaling the story and the
+3:10:25 truth and the press to John investigation the water my cause for surfing the wave
+3:10:32 nine above the barrier high up in the ethic with depressed
+3:10:39 popping off we got some more flat drop on the way as well and of course President John installment enough number
+3:10:47 119 right around the corner 119.
+3:10:54 installments amazing I mean these three hour drops is
+3:11:01 like watching Avatar it's like making 119 avatars just popping on man with
+3:11:09 that truth with that drive with that vibration because you didn't come over here for information you came here for the vibration
+3:11:17 so with that would tell you man stay up my night stay high my nugget stay with the
+3:11:24 vibration there you know a great Dismount right here back to the drop chatter box man
+3:11:41 and it's like uh one of these last Instagram drops man I hope you surfing away on the IG man we've been having fun
+3:11:49 popping off make sure you in the classroom at IG you know I mean we we give certain drops there that we
+3:11:57 don't drop off on YouTube you know I mean certain drops on um YouTube that we don't drop on IG
+3:12:07 and even though we are off Facebook you know a lot to my it now because we are gonna Link in
+3:12:14 um a Facebook page you know for my nagas on Facebook to get the drop on Facebook so I know it's important you know some
+3:12:21 people have their favorite platform so we don't want to forget about my face but not it's popping off so I'm not gonna be
+3:12:30 off on Facebook you know messaging [__] you know what I'm saying but we at least gonna be still having a stream
+3:12:38 drop you know coming and connecting to the Facebook not just man there and we're growing right here man it's a fun
+3:12:46 place you know that we're performing a bridge to the cons over here to connect to the YouTube Flow so that they can sit
+3:12:54 to the see the check out the three hour drops as well man it's a great job I'm Gonna Leave You with love to the water priest or
+3:13:04 in the day that the Lord shall give the rest from thy travail and from the
+3:13:17 a Lego reaches for itself
+3:13:28 a kind of magnetism a bridge forms a bond
+3:13:35 water seems to know its own and reaches for it
+3:13:40 [Music]
+3:13:42 what the difference between Saturn and water and living water is that there's a voltage in living water
+3:13:53 is that when there's a voltage the water reaches for itself
+3:14:00 a kind of magnetism a bond
+3:14:07 water seems to know and it reaches for
+3:14:14 the difference between between saginant water and living water is that there's a voltage in living water
+3:14:21 [Music]
+3:14:29 [Music]
+3:14:46 [Music]
+3:14:54 [Music]
+3:15:17 [Music]
+3:15:22 in these grocery stores and Rock
+3:15:33 Moses hit the rock to get the water because a Bridge
+3:15:40 Water seems to know high voltage water but when you keep the cold difference
+3:15:48 between stacking Water by not killing each other
+3:15:57 is that when there's a voltage water reaches voltage you raise the frequency of your
+3:16:06 house
+3:16:07 [Music]
+3:16:19 [Music]
+3:16:31 reaches for itself
+3:16:35 [Music]
+3:16:40 Dynasty stay up suit up choose uh
+--- END OF TRANSCRIPT ---
