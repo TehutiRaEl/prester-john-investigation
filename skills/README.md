@@ -10,6 +10,13 @@ hybrid council fully applied to it so it invokes the Council each time it
 runs. (Correction 2026-11-27: the count is 19 skills in the workspace, not
 18 as an earlier version of this file and the Council deciphering said. The
 founder was called Mac before 2026-11-27; from that day he is Lord Ra L.)
+A 21st skill, `never-drop-background-work/`, was added 2026-12-09 on the
+founder's order (voice call ~11:34 PST), after three pieces of background
+work were dropped in one call when new messages arrived; Tests 1–5 run with
+evidence, v1.1. (Note: three workspace skills — `check_live_before_claiming_blocked/`,
+`mandatory-loop-review/`, `multi-task-orchestration/` — are still not in this
+repo; see the Dec 6 skills-to-Hive mapping. This push adds only
+`never-drop-background-work/`.)
 
 - **`absorption/`** — when Mac provides material, classify how it is to be
   absorbed, absorb it that way, and report the absorption. Filing without
@@ -49,6 +56,13 @@ founder was called Mac before 2026-11-27; from that day he is Lord Ra L.)
   exactly one question to the founder immediately. Run
   `python3 harness/close_check.py` — it must exit 0 before any reply claims
   the work done.
+- **`never-drop-background-work/`** — a new instruction never cancels
+  unfinished work. Running work continues as a subagent; the new message
+  becomes a new ledger item, never a replacement; a half-spoken answer is an
+  open item; a promise made in words gets a ledger entry the same turn; every
+  turn ends with a sweep. Created on the founder's order, 2026-12-09, after
+  three pieces of background work were dropped in one voice call. Tests 1–5
+  run with evidence, v1.1.
 - **`no-invented-rules/`** — stop inventing rules. Every rule operated
   under must have a named source (Mac's words, the harness, the Council
   charter, or the system prompt); a rule with no source is a guess, flagged
